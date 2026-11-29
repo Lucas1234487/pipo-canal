@@ -739,6 +739,10 @@ def fundo_rua(ctx, S):
     for k in range(5):
         ctx.rectangle(k * 260 + 40, 1660, 150, 22)
     ctx.set_source_rgb(*BRANCO); ctx.fill()
+    if S.opts.get("faixa"):   # faixa de pedestres (ep019): lajotas brancas no asfalto, sob os pés de quem atravessa
+        for k in range(8):
+            x0 = 40 + k * 140
+            forma(ctx, [(x0, CALCADA + 130), (x0 + 96, CALCADA + 130), (x0 + 74, CALCADA + 235), (x0 - 22, CALCADA + 235)], BRANCO, sombra=False, lw=4, seed=S.seed + 200 + k, amp=0.8)
     _poste(ctx, S, 90, CALCADA + 40, 560)
     _semaforo(ctx, S, 960, CALCADA + 40, 520)
     # chuva na rua: agora é a camada genérica chuva_tela (render2d, depois do fundo), que vale em qualquer cenário
@@ -2395,6 +2399,8 @@ CENARIOS = {
         "calcada": {"x": 540, "chao": CALCADA + 10, "escala": 0.85},
         "calcada_esq": {"x": 300, "chao": CALCADA + 10, "escala": 0.85},
         "calcada_dir": {"x": 760, "chao": CALCADA + 10, "escala": 0.85},
+        "faixa": {"x": 540, "chao": CALCADA + 205, "escala": 0.75}, "faixa_esq": {"x": 200, "chao": CALCADA + 205, "escala": 0.75},
+        "faixa_dir": {"x": 880, "chao": CALCADA + 205, "escala": 0.75},
         "loja": {"x": 620, "chao": CALCADA - 10, "escala": 0.7},
         "semaforo": {"x": 960, "y": 650}, "poste": {"x": 210, "y": 520}, "ceu": {"x": 540, "y": 230}}),
     "onibus": dict(fundo=fundo_onibus, frente=frente_onibus, ancoras={
@@ -2570,6 +2576,81 @@ CENARIOS["cretaceo"] = dict(fundo=fundo_cretaceo, frente=frente_cretaceo, ancora
     "chao": {"x": 540, "chao": 1000, "escala": 1.0}, "chao_esq": {"x": 300, "chao": 1000, "escala": 1.0},
     "chao_dir": {"x": 780, "chao": 1000, "escala": 1.0}, "vulcao": {"x": 830, "y": 520}, "ceu": {"x": 540, "y": 300}})
 ASSENTOS["cretaceo"] = set()
+
+
+# ---------- FLORESTA ANTIGA (ep019): copa de árvores, troncos, raios de luz, folhas caindo, dois galhos com um vão para o pulo
+FLOR_Y = 900
+
+
+def _folhagem(ctx, S, x, y, r, cor, seed, n=9):
+    rr = random.Random(seed)
+    for i in range(n):
+        a = rr.uniform(0, 2 * math.pi); d = rr.uniform(0.0, 0.85) * r
+        bx = x + math.cos(a) * d + 8 * math.sin(S.tv * 1.3 + i + seed)
+        by = y + math.sin(a) * d * 0.7 + 5 * math.cos(S.tv * 1.1 + i)
+        forma(ctx, pts_elipse(bx, by, r * rr.uniform(0.38, 0.6), r * rr.uniform(0.3, 0.46), 14), cor if i % 3 else clareia(cor, 0.12),
+              sombra=False, lw=4, seed=seed + i, amp=1.0)
+
+
+def fundo_floresta(ctx, S):
+    S.comp = True
+    K = (lambda c: tuple(min(1.0, c[i] / S.T[i]) for i in range(3))) if S.T else (lambda c: c)
+    c1, c2 = {"dia": ("#2F8F6A", "#E8F2A8"), "tarde": ("#C75B2F", "#FFD089"), "noite": CEU["noite"]}.get(S.ceu, ("#2F8F6A", "#E8F2A8"))
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgb(0, *K(hexc(c1))); g.add_color_stop_rgb(1, *K(hexc(c2)))
+    ctx.rectangle(0, 0, W, H); ctx.set_source(g); ctx.fill()
+    S.comp = False
+    # troncos distantes (névoa)
+    for i, x in enumerate((90, 250, 420, 600, 760, 930, 1040)):
+        w = 46 + (i * 17) % 34
+        _ret(ctx, x - w / 2, 0, w, H, mix(hexc(c1), hexc(c2), 0.55), 0.55)
+    # raios de luz
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_ADD)
+    for i, x in enumerate((180, 470, 760)):
+        sw = 22 * math.sin(S.tv * 0.7 + i)
+        ctx.move_to(x + sw, 0); ctx.line_to(x + 120 + sw, 0); ctx.line_to(x + 520 + sw, H); ctx.line_to(x + 260 + sw, H); ctx.close_path()
+        ctx.set_source_rgba(1.0, 0.95, 0.6, 0.10); ctx.fill()
+    ctx.restore()
+    # copa no alto
+    verde = hexc("#2E9E4A")
+    for i, (x, y, r) in enumerate(((100, 90, 300), (460, 40, 330), (840, 100, 320), (1060, 60, 260))):
+        _folhagem(ctx, S, x, y, r, escurece(verde, 0.25), S.seed + 900 + i * 17)
+    # troncos grandes laterais
+    tr = hexc("#7A4B2C")
+    for i, (x, w) in enumerate(((70, 190), (1010, 210))):
+        forma(ctx, [(x - w / 2, -20), (x + w / 2, -20), (x + w / 2 + 30, H + 20), (x - w / 2 - 30, H + 20)], tr, sombra=False, lw=6, seed=S.seed + 930 + i, amp=1.2, sombreado=0.1)
+        for k in range(7):
+            yy = 120 + k * 270
+            traco(ctx, [(x - w * 0.25, yy), (x - w * 0.1, yy + 60), (x - w * 0.2, yy + 120)], lw=6, cor=escurece(tr, 0.4), seed=S.seed + 940 + k + i * 9, amp=0.6, alpha=0.8)
+    # galhos com um vão no meio (o pulo)
+    for i, (x0, x1, y0, y1) in enumerate(((60, 500, FLOR_Y, FLOR_Y - 8), (660, 1040, FLOR_Y - 60, FLOR_Y - 52))):
+        traco(ctx, [(x0, y0 + 6), ((x0 + x1) / 2, y0 - 4), (x1, y1)], lw=52, cor=INK, seed=S.seed + 950 + i, amp=0.8)
+        traco(ctx, [(x0, y0 + 6), ((x0 + x1) / 2, y0 - 4), (x1, y1)], lw=40, cor=tr, seed=S.seed + 952 + i, amp=0.8)
+        traco(ctx, [(x0 + 30, y0 - 6), ((x0 + x1) / 2, y0 - 14), (x1 - 30, y1 - 6)], lw=7, cor=hexc("#9A6338"), seed=S.seed + 954 + i, amp=0.5, alpha=0.8)
+        for k in range(3):   # folhas penduradas no galho
+            fx = x0 + (x1 - x0) * (0.2 + 0.3 * k); bal = math.sin(S.tv * 1.8 + k + i) * 5
+            forma(ctx, pts_elipse(fx + bal, y0 + 48, 24, 46, 12), verde, sombra=False, lw=4, seed=S.seed + 960 + k + i * 5, amp=0.7)
+    # folhas caindo e vaga-lumes
+    rr = random.Random(11)
+    if S.vida:
+        for i in range(14):
+            u = (S.tv * 0.09 + rr.random()) % 1.0
+            x = rr.uniform(60, 1020) + 40 * math.sin(S.tv * 0.9 + i); y = u * (H + 60) - 30
+            ctx.save(); ctx.translate(x, y); ctx.rotate(S.tv * 1.1 + i)
+            forma(ctx, pts_elipse(0, 0, 11, 22, 10), hexc("#8FD14F") if i % 2 else hexc("#E0B03C"), sombra=False, lw=3, seed=S.seed + 980 + i, amp=0.3)
+            ctx.restore()
+
+
+def frente_floresta(ctx, S):
+    verde = S.tc(hexc("#2F9444"))
+    _moita(ctx, S, 90, 1980, 1.2, S.seed + 990, verde)
+    _moita(ctx, S, 1000, 1990, 1.3, S.seed + 995, verde)
+
+
+CENARIOS["floresta"] = dict(fundo=fundo_floresta, frente=frente_floresta, ancoras={
+    "galho_esq": {"x": 290, "chao": FLOR_Y - 14, "escala": 0.85}, "galho_dir": {"x": 850, "chao": FLOR_Y - 66, "escala": 0.85},
+    "vao": {"x": 580, "y": FLOR_Y - 80}, "copa": {"x": 540, "y": 200}})
+ASSENTOS["floresta"] = set()
 
 
 def tem(nome):

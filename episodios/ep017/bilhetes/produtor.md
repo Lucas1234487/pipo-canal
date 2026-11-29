@@ -1,0 +1,4 @@
+ep017 C produzido (O2+O3+O4). 35,0 s, upload.mp4 3,12 MB (640k/720k+80k), qa_check APROVADO sem alertas. Estouro em 17,05 s (quatro).
+Paleta abertura mostarda/praia dia; música viagem nivelada (WORK/som/viagem_nivelada.wav, dynaudnorm do CC0 do repo, voz-música ~21,5 dB, silêncio 16,62-17,45). Estouro: zoom_blur + reação ohh sem som + flash; sons pop2+boing+p_4. Chiado: fire-crackling x1,8. Whoosh manual (automático desligado por causa do silêncio).
+Risco menor: prancheta fica vazia ~0,4 s; S1 (2,5-4,1 s) quase parada além do aceno.
+Correção (ep017): 7 achados aplicados (som do estouro pop2 x2,6 + p_4 x1,6 em 17,08; quadro 1 com Pipo/MAR/fumaça desde 0 s e título à esquerda do sol; termômetros mantidos em 2,1-4,1; prancheta já com texto; Pipo abaixo das raias; sem texto de topo no chinelo; saltos de 110 px no amigo e na Pipo). Re-render+compose, qa APROVADO, upload 3,12 MB, 35,0 s.

@@ -142,6 +142,16 @@ def test_qa_pipo_ok_passa():
     assert "corpo da Pipo" not in rep and "borda" not in rep
 
 
+def test_qa_pipo_em_cima_do_botao_reprova():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58], "texto_b1": [0.30, 0.35, 0.70, 0.45]} for i in range(20)}, [0.2, 0.62, 0.8, 0.68])
+    assert "em cima de texto/botao" in rep
+
+
+def test_qa_pipo_roca_texto_so_alerta():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58], "texto_t": [0.30, 0.30, 0.70, 0.42]} for i in range(20)}, [0.2, 0.62, 0.8, 0.68])
+    assert "encostando em texto/botao" in rep and "em cima de texto" not in rep
+
+
 if __name__ == "__main__":
     fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for f in fs:

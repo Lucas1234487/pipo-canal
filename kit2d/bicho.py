@@ -155,7 +155,7 @@ def _anim(st, t, seed):
     anda = bool(st.get("anda")) or abs(vel) > 25
     ph = seed * 0.37
     P = dict(t=t, seed=seed, expr=expr, pose=pose, anda=anda,
-             olhos="frente" if esp in ("gato", "tiranossauro") else st.get("olhos", "lado"),
+             olhos="frente" if esp in ("gato", "tiranossauro", "macaco") else st.get("olhos", "lado"),
              look=LOOK.get(st.get("olhar", "camera"), (0, 0)), olhar=st.get("olhar", "camera"))
     base = LID[expr]
     P["lid"] = _piscada(t, seed, base) if expr != "feliz" else 0.0
@@ -856,7 +856,12 @@ def desenha_bicho(ctx, st, t, pal, seed):
     S, P = _anim(st, t, seed)
     vista = st.get("vista", "frente")
     ctx.save()
-    if S["nome"] in DINOS:
+    if S["nome"] == "macaco":
+        if vista != "frente":
+            ctx.restore()
+            raise SystemExit("bicho: macaco só tem a vista 'frente'")
+        bx = _mac_frente(ctx, S, P, st)
+    elif S["nome"] in DINOS:
         bx = _dino(ctx, S, P, st, vista)
     elif vista == "cima":
         bx = _cima(ctx, S, P, st)
@@ -1286,3 +1291,64 @@ def _dino(ctx, S, P, st, vista):
     if vista not in tab:
         raise SystemExit(f"bicho: {esp} não tem vista '{vista}'. Vistas: {', '.join(tab)}")
     return tab[vista](ctx, S, P, st)
+
+
+# ============================ MACACO (ep019, 29/11/2026) ============================
+# macaquinho (primata pequeno de árvore): olhos SEMPRE na frente (é o ponto da história), orelhas redondas, rabo enrolado.
+#   vista "frente" (única). Extras: mira [dx, dy] (px locais: linhas de mira tracejadas saindo dos dois olhos até o alvo, com anel);
+#   braco_dir 0 a 1 (o braço direito estica para cima/mira; anime com muda); bracos 0 a 1 (os dois braços para cima, agarrando o galho).
+# Teste: kit2d/testes/macaco. Design próprio.
+ESPECIES["macaco"] = dict(cor="#A8683A", cor2="#F2D2A8", orelha="#E9B58A", campo=120)
+
+
+def _mac_frente(ctx, S, P, st):
+    sd = P["seed"]; t = P["t"]; expr = P["expr"]
+    cor, cor2 = S["cor"], S["cor2"]
+    bal = math.sin(t * 2.2 + sd) * 6
+    bd = clamp(float(st.get("braco_dir", 0.0)))
+    bb = clamp(float(st.get("bracos", 0.0)))
+    tubo(ctx, [(60, 150), (150, 178), (214, 150), (210, 96), (176, 74)], cor, 26, sd + 1)        # rabo enrolado
+    for i, lado in enumerate((-1, 1)):                                                            # pernas e pés
+        x = lado * 58
+        tubo(ctx, [(x, 120), (x + lado * 14, 178)], cor, 44, sd + 30 + i)
+        F(ctx, EL(x + lado * 22, 190, 38, 16, 14), S["orelha"], sd + 32 + i)
+    F(ctx, EL(0, 60, 96, 108, 26), cor, sd + 40, sombra=True, sb=0.16)
+    F(ctx, EL(0, 84, 58, 76, 18), cor2, sd + 41, lw=0)
+    # braços: esquerdo (lado -1) e direito (lado 1)
+    for i, lado in enumerate((-1, 1)):
+        k = bb if lado < 0 else max(bb, bd)
+        sx, sy = lado * 84, 10
+        mx, my = lado * (118 + 20 * k), 70 - 60 * k
+        hx, hy = lado * (96 + 62 * k), 120 - (250 if k > 0 else 0) * k + (0 if k > 0 else 0)
+        if k <= 0:
+            hx, hy = lado * 108, 130
+        tubo(ctx, [(sx, sy), (mx, my), (hx, hy)], cor, 28, sd + 50 + i)
+        F(ctx, EL(hx, hy, 22, 20, 12), S["orelha"], sd + 52 + i, lw=4)
+    # cabeça
+    for lado in (-1, 1):
+        F(ctx, EL(lado * 90, -94 + bal * 0.2, 30, 32, 14), cor, sd + 60 + lado)
+        F(ctx, EL(lado * 90, -94 + bal * 0.2, 17, 19, 12), S["orelha"], sd + 62 + lado, lw=0)
+    F(ctx, EL(0, -92, 82, 76, 28), cor, sd + 64, sombra=True, sb=0.14)
+    F(ctx, [(-58, -112), (-28, -126), (0, -108), (28, -126), (58, -112), (62, -70), (36, -34), (0, -26), (-36, -34), (-62, -70)], cor2, sd + 65, lw=0, amp=0.8)
+    olhos = [(-27, -98, -1), (27, -98, 1)]
+    oss = []
+    for i, (x, y, lado) in enumerate(olhos):
+        olho(ctx, x, y, 21, 22, P["look"], P["lid"], cor2, sd + 90 + i, pupila=P["pupila"], feliz=P["feliz"])
+        oss.append((x, y, 21, 22, lado))
+    sobrancelhas(ctx, oss, expr, sd + 7)
+    for lado in (-1, 1):
+        ctx.arc(lado * 7, -66, 4.5, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
+    boca(ctx, expr, 0, -46, 1.5, sd + 66)
+    # linhas de mira dos dois olhos até o alvo
+    mira = st.get("mira")
+    if mira:
+        tx, ty = float(mira[0]), float(mira[1])
+        ctx.save(); ctx.set_dash([16, 12], (-t * 50) % 28); ctx.set_line_width(6); ctx.set_source_rgba(1, 1, 1, 0.95)
+        for x, y, lado in olhos:
+            ctx.move_to(x, y); ctx.line_to(tx, ty); ctx.stroke()
+        ctx.restore()
+        r = 30 + 5 * math.sin(t * 8)
+        ctx.arc(tx, ty, r, 0, 2 * math.pi); ctx.set_source_rgba(1, 0.85, 0.2, 0.35); ctx.fill_preserve()
+        ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.stroke()
+        ctx.arc(tx, ty, r, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(3); ctx.stroke()
+    return {"corpo": (-215, -150, 225, 210), "rosto": (-90, -170, 90, -26)}

@@ -998,6 +998,13 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
     if crianca:
         sob = tuple(v * 0.7 for v in sob)
     ex, erx, ery = P["olho"]
+    ex0 = ex   # bochechas e nariz ficam no lugar; só os olhos vão para os lados
+    # "olhos_lado": 0 a 1 (true = 1; anima com muda): afasta os olhos para as bordas do rosto, como o pombo (ficção do ep019)
+    kol = st.get("olhos_lado") or 0
+    kol = 1.0 if kol is True else max(0.0, min(1.0, float(kol)))
+    if kol > 0:
+        ex = ex + (rx * 0.86 - erx * 0.3 - ex) * kol
+        erx = erx * (1 - 0.12 * kol); ery = ery * (1 + 0.12 * kol)
     ey = hc + (16 if crianca else 6)
     olhar = st.get("olhar") or e.get("olhar", "camera")
     look = LOOK.get(olhar, (0, 0))
@@ -1019,7 +1026,7 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
     # ASSINATURA: bochecha-grão (grãozinho de milho rosado em cada bochecha, sempre)
     corado = e.get("corado", 0.0) + (0.15 if crianca else 0.0) + (0.25 if st.get("blush") else 0.0)
     for sx in (-1, 1):
-        cx, cy = (sx * (ex + 4), ey + ery + 20) if st.get("olhos") == "marcantes" else (sx * (ex + 20), ey + ery + 16)
+        cx, cy = (sx * (ex0 + 4), ey + ery + 20) if st.get("olhos") == "marcantes" else (sx * (ex0 + 20), ey + ery + 16)
         if corado > 0.3:
             ctx.save(); ctx.translate(cx, cy); ctx.scale(30, 17); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
             ctx.set_source_rgba(*ROSADO, min(0.55, corado * 0.6)); ctx.fill()
