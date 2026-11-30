@@ -1,0 +1,2329 @@
+{
+ "paleta": "pessego",
+ "musica": "/home/claude/2026-11-30_M/som/aventura_nivelada.wav",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": true,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "escrivaninha",
+   "paleta": "pessego",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: plano aberto",
+   "liga_com": "Amanhã começa dezembro (a folha de novembro vira) e o tênis parado na mesa",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 0.0,
+     "riscado": 29,
+     "acoes": [
+      {
+       "em": 0.02,
+       "faz": "muda",
+       "prop": "mes",
+       "para": 1.0,
+       "dur": 0.9
+      },
+      {
+       "em": 0.9,
+       "faz": "muda",
+       "prop": "marca",
+       "para": [
+        1,
+        1
+       ],
+       "dur": 0.01
+      }
+     ]
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "envergonhado",
+     "acoes": [
+      {
+       "em": 1.06,
+       "faz": "expressao",
+       "para": "triste"
+      }
+     ]
+    },
+    {
+     "id": "te",
+     "tipo": "tenis",
+     "x": 0.22,
+     "y": 0.8,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.45,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 0.52,
+       "faz": "squash",
+       "forca": 0.08
+      }
+     ],
+     "poeira": 1.0
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.55,
+     "y": 0.835,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "lista",
+     "itens": [
+      "ACADEMIA",
+      "DIETA",
+      "CURSO",
+      "LER MAIS"
+     ],
+     "riscos": 0
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.89,
+     "y": 0.8,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.76,
+     "y": 0.8528,
+     "escala": 0.52,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 1.06,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 2.29,
+       "faz": "pula",
+       "altura": 16
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.152,
+     "texto": "ANO QUE VEM EU COMEÇO",
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "dur": 0.2
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.3,
+   "cenario": "escrivaninha",
+   "paleta": "pessego",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: close no rosto dela",
+   "liga_com": "você já falou: ano que vem eu começo",
+   "zoom": 1.7,
+   "cx": 0.37,
+   "cy": 0.552,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "neutro",
+     "acoes": [
+      {
+       "em": 2.9,
+       "faz": "expressao",
+       "para": "charmoso"
+      },
+      {
+       "em": 3.53,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.4053,
+     "y": 0.7638,
+     "escala": 0.5882,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "lista",
+     "itens": [
+      "ACADEMIA",
+      "DIETA",
+      "CURSO",
+      "LER MAIS"
+     ],
+     "riscos": 0
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.1641,
+     "y": 0.752,
+     "escala": 0.5882,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.4,
+       "faz": "pula",
+       "altura": 10
+      }
+     ]
+    },
+    {
+     "id": "cn",
+     "tipo": "caneta",
+     "x": 0.5465,
+     "y": 0.8049,
+     "escala": 0.6471,
+     "camada": "topo",
+     "acoes": [],
+     "rot": -8
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.37,
+     "y": 0.3549,
+     "texto": "VOCÊ JÁ FALOU...",
+     "tam": 36,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 2.32,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 2.85,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.37,
+     "y": 0.3549,
+     "texto": "ANO QUE VEM",
+     "tam": 38,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 2.9,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t3",
+     "tipo": "texto",
+     "x": 0.37,
+     "y": 0.402,
+     "texto": "EU COMEÇO",
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 3.45,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "em": 4.39,
+   "cenario": "escrivaninha",
+   "paleta": "menta",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: mesa com tênis, prato de salada e livro",
+   "liga_com": "Academia, dieta, curso",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "cansado",
+     "acoes": [],
+     "olhar": "baixo"
+    },
+    {
+     "id": "te",
+     "tipo": "tenis",
+     "x": 0.2692,
+     "y": 0.6346,
+     "escala": 0.6923,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.48,
+       "faz": "entra",
+       "jeito": "cai",
+       "dur": 0.4,
+       "som": "pop3"
+      }
+     ],
+     "poeira": 0.9
+    },
+    {
+     "id": "pr",
+     "tipo": "prato_salada",
+     "x": 0.5,
+     "y": 0.6346,
+     "escala": 0.6538,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.15,
+       "faz": "entra",
+       "jeito": "cai",
+       "dur": 0.4,
+       "som": "pop3"
+      }
+     ]
+    },
+    {
+     "id": "li",
+     "tipo": "livro",
+     "x": 0.7308,
+     "y": 0.6346,
+     "escala": 0.6154,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.67,
+       "faz": "entra",
+       "jeito": "cai",
+       "dur": 0.4,
+       "som": "pop3"
+      }
+     ]
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.3231,
+     "y": 0.8769,
+     "escala": 0.5385,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "lista",
+     "itens": [
+      "ACADEMIA",
+      "DIETA",
+      "CURSO",
+      "LER MAIS"
+     ],
+     "riscos": 0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7,
+     "y": 0.8669,
+     "escala": 0.4308,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.39,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 4.48,
+       "faz": "pula",
+       "altura": 20
+      },
+      {
+       "em": 5.15,
+       "faz": "pula",
+       "altura": 20
+      },
+      {
+       "em": 5.67,
+       "faz": "pula",
+       "altura": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 6.3,
+   "cenario": "escrivaninha",
+   "paleta": "menta",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: os três objetos escorregam pela mesa até a folha de janeiro",
+   "liga_com": "tudo empurrado pra janeiro",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 1.0,
+     "riscado": 29,
+     "acoes": [
+      {
+       "em": 7.27,
+       "faz": "muda",
+       "prop": "mes",
+       "para": 2.0,
+       "dur": 0.6
+      },
+      {
+       "em": 7.97,
+       "faz": "muda",
+       "prop": "marca",
+       "para": [
+        2,
+        1
+       ],
+       "dur": 0.01
+      }
+     ]
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "cansado",
+     "acoes": [
+      {
+       "em": 7.27,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "te",
+     "tipo": "tenis",
+     "x": 0.22,
+     "y": 0.8,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.63,
+       "faz": "move",
+       "para": [
+        0.78,
+        0.66
+       ],
+       "dur": 1.0
+      },
+      {
+       "em": 6.63,
+       "faz": "escala",
+       "para": 0.3,
+       "dur": 1.0
+      },
+      {
+       "em": 7.47,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "poeira": 0.9
+    },
+    {
+     "id": "pr",
+     "tipo": "prato_salada",
+     "x": 0.45,
+     "y": 0.81,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.7299999999999995,
+       "faz": "move",
+       "para": [
+        0.84,
+        0.66
+       ],
+       "dur": 1.0
+      },
+      {
+       "em": 6.7299999999999995,
+       "faz": "escala",
+       "para": 0.3,
+       "dur": 1.0
+      },
+      {
+       "em": 7.569999999999999,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ]
+    },
+    {
+     "id": "li",
+     "tipo": "livro",
+     "x": 0.68,
+     "y": 0.8,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.83,
+       "faz": "move",
+       "para": [
+        0.9,
+        0.66
+       ],
+       "dur": 1.0
+      },
+      {
+       "em": 6.83,
+       "faz": "escala",
+       "para": 0.28,
+       "dur": 1.0
+      },
+      {
+       "em": 7.67,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ]
+    },
+    {
+     "id": "se",
+     "tipo": "seta",
+     "x": 0.36,
+     "y": 0.73,
+     "vetor": [
+      330,
+      -90
+     ],
+     "curva": 0.18,
+     "cor": "#FFD23F",
+     "camada": "topo",
+     "flutua": "seta explicativa",
+     "acoes": [
+      {
+       "em": 6.63,
+       "faz": "muda",
+       "prop": "progresso",
+       "para": 1.0,
+       "dur": 0.7
+      }
+     ],
+     "progresso": 0.0,
+     "pode_sobrepor": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.8528,
+     "escala": 0.52,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.63,
+       "faz": "move",
+       "para": [
+        0.72,
+        0.8528
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 6.68,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 7.12,
+       "faz": "pula",
+       "altura": 14
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.152,
+     "texto": "TUDO PRA JANEIRO",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.63,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 8.03,
+   "cenario": "escrivaninha",
+   "paleta": "ceu",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: caderno de promessas com os itens riscados",
+   "liga_com": "a fama é que promessa de ano novo ninguém cumpre",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "neutro",
+     "acoes": [
+      {
+       "em": 9.91,
+       "faz": "expressao",
+       "para": "triste"
+      }
+     ],
+     "olhar": "baixo"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.5,
+     "y": 0.8385,
+     "escala": 0.8462,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.97,
+       "faz": "muda",
+       "prop": "riscos",
+       "para": 4.0,
+       "dur": 2.1,
+       "curva": "linear"
+      }
+     ],
+     "modo": "lista",
+     "itens": [
+      "ACADEMIA",
+      "DIETA",
+      "CURSO",
+      "LER MAIS"
+     ],
+     "riscos": 0,
+     "titulo": "PROMESSAS 2026"
+    },
+    {
+     "id": "mao",
+     "tipo": "mao_escreve",
+     "x": 0.3192,
+     "y": 0.7808,
+     "escala": 0.7692,
+     "camada": "topo",
+     "manga": "#2F6FE4",
+     "ombro": [
+      -32,
+      -540
+     ],
+     "flutua": "mão que escreve (braço da moça)",
+     "acoes": [
+      {
+       "em": 8.97,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.2
+      },
+      {
+       "em": 8.97,
+       "faz": "move",
+       "para": [
+        0.3192,
+        0.7808
+       ],
+       "dur": 0.2
+      },
+      {
+       "em": 9.52,
+       "faz": "move",
+       "para": [
+        0.3285,
+        0.8042
+       ],
+       "dur": 0.2
+      },
+      {
+       "em": 10.07,
+       "faz": "move",
+       "para": [
+        0.3377,
+        0.8277
+       ],
+       "dur": 0.2
+      },
+      {
+       "em": 10.62,
+       "faz": "move",
+       "para": [
+        0.3469,
+        0.8512
+       ],
+       "dur": 0.2
+      },
+      {
+       "em": 11.219999999999999,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.2
+      }
+     ],
+     "_vis": 0,
+     "alpha": 0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2962,
+     "texto": "NINGUÉM CUMPRE?",
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.91,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E8352A",
+     "rot": -3
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.8077,
+     "y": 0.7808,
+     "escala": 0.6923,
+     "camada": "topo",
+     "acoes": []
+    }
+   ]
+  },
+  {
+   "em": 10.96,
+   "cenario": "escrivaninha",
+   "paleta": "menta",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: prancheta da pesquisa em cima da mesa",
+   "liga_com": "um estudo nos Estados Unidos acompanhou essa gente",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "neutro",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "pn",
+     "tipo": "prancheta",
+     "x": 0.6077,
+     "y": 0.5615,
+     "escala": 0.7308,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "slide"
+      },
+      {
+       "em": 12.89,
+       "faz": "muda",
+       "prop": "progresso",
+       "para": 1.0,
+       "dur": 1.1
+      }
+     ],
+     "progresso": 0.0
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.3462,
+     "y": 0.8846,
+     "escala": 0.5385,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "lista",
+     "itens": [
+      "ACADEMIA",
+      "DIETA",
+      "CURSO",
+      "LER MAIS"
+     ],
+     "riscos": 4
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.8077,
+     "y": 0.8462,
+     "escala": 0.6923,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5769,
+     "y": 0.8623,
+     "escala": 0.4615,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.96,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 11.57,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 12.5,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 12.89,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3323,
+     "texto": "ESTUDO NOS EUA",
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.0,
+   "cenario": "escrivaninha",
+   "paleta": "ceu",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: close no calendário de parede passando seis folhas",
+   "liga_com": "por seis meses",
+   "zoom": 1.45,
+   "cx": 0.72,
+   "cy": 0.43,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 2.0,
+     "riscado": 0,
+     "acoes": [
+      {
+       "em": 13.3,
+       "faz": "muda",
+       "prop": "mes",
+       "para": 8.0,
+       "dur": 1.8,
+       "curva": "linear"
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.72,
+     "y": 0.19,
+     "texto": "ESTUDO: 6 MESES",
+     "tam": 41,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.030000000000001,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E8352A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5269,
+     "y": 0.6768,
+     "escala": 0.4276,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.0,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 14.13,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 14.44,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.9407,
+     "y": 0.7059,
+     "escala": 0.6552,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "li",
+     "tipo": "livro",
+     "x": 0.7545,
+     "y": 0.7197,
+     "escala": 0.5517,
+     "camada": "topo",
+     "acoes": []
+    }
+   ]
+  },
+  {
+   "em": 15.21,
+   "cenario": "escrivaninha",
+   "paleta": "pessego",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: Pipo na mesa estoura e vira pipoca; 46% no mural",
+   "liga_com": "Quase metade de quem prometeu ainda tava firme",
+   "zoom": 1.25,
+   "cx": 0.62,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 1.0,
+     "riscado": 0,
+     "acoes": [
+      {
+       "em": 15.6,
+       "faz": "muda",
+       "prop": "marca",
+       "para": [
+        1,
+        1
+       ],
+       "dur": 0.01
+      }
+     ]
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "nervoso",
+     "acoes": [
+      {
+       "em": 15.6,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 16.2,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.436,
+     "y": 0.876,
+     "escala": 0.56,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "promessa",
+     "escrita": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.732,
+     "y": 0.8536,
+     "escala": 0.528,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.21,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 15.31,
+       "faz": "sobrancelha",
+       "para": 1.1
+      },
+      {
+       "em": 15.6,
+       "faz": "estoura"
+      },
+      {
+       "em": 16.05,
+       "faz": "pula",
+       "altura": 26
+      },
+      {
+       "em": 16.6,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "n46",
+     "tipo": "contador",
+     "x": 0.46,
+     "y": 0.34,
+     "valor": 0,
+     "sufixo": "%",
+     "tam": 136,
+     "casas": 0,
+     "acoes": [
+      {
+       "em": 15.7,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 15.719999999999999,
+       "faz": "conta",
+       "para": 46,
+       "dur": 1.0,
+       "som": "tique"
+      }
+     ],
+     "pode_sobrepor": true,
+     "flutua": "número flutuante de tela"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.58,
+     "texto": "FIRMES!",
+     "tam": 61,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.24,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "rot": -5
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.6,
+     "faz": "reacao",
+     "estilo": "ohh",
+     "alvo": "pipo",
+     "som": false,
+     "dur": 0.9,
+     "forca": 0.9
+    },
+    {
+     "em": 15.6,
+     "faz": "flash",
+     "dur": 0.16
+    }
+   ]
+  },
+  {
+   "em": 17.0,
+   "cenario": "rua",
+   "paleta": "ceu",
+   "luz": "dia",
+   "lugar": "rua de dia com calçada: ela corre de tênis e a Pipo pipoca torce na calçada",
+   "liga_com": "ainda tava firme",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "calcada_esq",
+     "pose": "correndo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "sapato": "#FFD21F",
+     "expressao": "esforco",
+     "acoes": [
+      {
+       "em": 17.0,
+       "faz": "move",
+       "para": "calcada",
+       "dur": 0.95,
+       "curva": "linear"
+      },
+      {
+       "em": 17.1,
+       "faz": "pula",
+       "altura": 12
+      },
+      {
+       "em": 17.35,
+       "faz": "pula",
+       "altura": 12
+      },
+      {
+       "em": 17.6,
+       "faz": "pula",
+       "altura": 12
+      },
+      {
+       "em": 17.85,
+       "faz": "pula",
+       "altura": 12
+      }
+     ],
+     "escala": 0.8
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "forma": "pipoca",
+     "olhar": "esq",
+     "x": 0.72,
+     "y": 0.6188,
+     "escala": 0.46,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.05,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 17.55,
+       "faz": "pula",
+       "altura": 22
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3585,
+     "texto": "46% FIRMES",
+     "tam": 54,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 17.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#16A57A"
+    }
+   ]
+  },
+  {
+   "em": 17.98,
+   "cenario": "sala",
+   "paleta": "rosa",
+   "luz": "dia",
+   "lugar": "sala com sofá de dia: o cara com o controle remoto",
+   "liga_com": "quem só queria mudar um dia",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cara",
+     "tipo": "humano",
+     "ancora": "sofa_assento",
+     "pose": "sentado",
+     "preset": "estagiario",
+     "fone": false,
+     "mochila": false,
+     "roupa": "#2A7DE1",
+     "expressao": "cansado",
+     "olhar": "dir",
+     "escala": 0.9,
+     "acoes": [
+      {
+       "em": 19.21,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ]
+    },
+    {
+     "id": "ctl",
+     "tipo": "controle",
+     "x": 0.52,
+     "y": 0.6,
+     "escala": 0.5,
+     "rot": -30,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.38,
+       "faz": "pula",
+       "altura": 8
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "forma": "pipoca",
+     "x": 0.2,
+     "y": 0.5104,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.98,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 18.36,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 18.53,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 19.21,
+       "faz": "pula",
+       "altura": 14
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "SÓ QUERIA MUDAR",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.245,
+     "texto": "UM DIA...",
+     "tam": 76,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 19.12,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.55,
+   "cenario": "escrivaninha",
+   "paleta": "cobalto",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: quadro na parede com as duas barras (46% e 4%)",
+   "liga_com": "quatro em cada cem",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "qb",
+     "tipo": "quadro_barras",
+     "x": 0.66,
+     "y": 0.3,
+     "escala": 0.95,
+     "camada": "meio",
+     "c1": 0.0,
+     "c2": 0.0,
+     "acoes": [
+      {
+       "em": 19.55,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 19.650000000000002,
+       "faz": "muda",
+       "prop": "c1",
+       "para": 1.0,
+       "dur": 0.8
+      },
+      {
+       "em": 19.62,
+       "faz": "muda",
+       "prop": "c2",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "feliz",
+     "acoes": [
+      {
+       "em": 19.62,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7,
+     "y": 0.8758,
+     "escala": 0.52,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.55,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 19.62,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 20.33,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.27,
+     "y": 0.86,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "modo": "promessa",
+     "escrita": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.33,
+     "y": 0.152,
+     "texto": "4 EM CADA 100",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 19.62,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.94,
+   "cenario": "escrivaninha",
+   "paleta": "pessego",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: ela escreve a promessa no caderno e o calendário marca hoje",
+   "liga_com": "Então pode prometer, sim",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 0.0,
+     "riscado": 29,
+     "acoes": [
+      {
+       "em": 21.64,
+       "faz": "muda",
+       "prop": "marca",
+       "para": [
+        0,
+        30
+       ],
+       "dur": 0.01
+      }
+     ]
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "feliz",
+     "acoes": [
+      {
+       "em": 21.37,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "olhar": "baixo"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.3692,
+     "y": 0.8385,
+     "escala": 0.7308,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.74,
+       "faz": "muda",
+       "prop": "escrita",
+       "para": 1.0,
+       "dur": 1.3,
+       "curva": "linear"
+      }
+     ],
+     "modo": "promessa",
+     "escrita": 0.0
+    },
+    {
+     "id": "mao",
+     "tipo": "mao_escreve",
+     "x": 0.3,
+     "y": 0.8077,
+     "escala": 0.7692,
+     "camada": "topo",
+     "manga": "#2F6FE4",
+     "ombro": [
+      -32,
+      -540
+     ],
+     "flutua": "mão que escreve (braço da moça)",
+     "acoes": [
+      {
+       "em": 21.74,
+       "faz": "move",
+       "para": [
+        0.4231,
+        0.8077
+       ],
+       "dur": 1.3,
+       "curva": "linear"
+      }
+     ],
+     "_vis": 1
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6846,
+     "y": 0.8096,
+     "escala": 0.4615,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.94,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 21.64,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 22.09,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 22.54,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 22.99,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.3769,
+     "y": 0.2923,
+     "texto": "PODE PROMETER!",
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 23.0,
+   "cenario": "escrivaninha",
+   "paleta": "ceu",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: close no calendário com o dia de hoje circulado",
+   "liga_com": "Só não deixa pra segunda",
+   "zoom": 1.45,
+   "cx": 0.72,
+   "cy": 0.43,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "calendario_parede",
+     "x": 0.74,
+     "y": 0.365,
+     "escala": 1.0,
+     "mes": 0.0,
+     "riscado": 29,
+     "acoes": [],
+     "marca": [
+      0,
+      30
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.72,
+     "y": 0.19,
+     "texto": "NÃO DEIXA PRA SEGUNDA",
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 22.95,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5269,
+     "y": 0.4438,
+     "texto": "HOJE!",
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 23.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E8352A",
+     "rot": -8
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5476,
+     "y": 0.6958,
+     "escala": 0.4276,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.0,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 23.0,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 23.59,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.9407,
+     "y": 0.7059,
+     "escala": 0.6552,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "cn",
+     "tipo": "caneta",
+     "x": 0.7614,
+     "y": 0.7266,
+     "escala": 0.7586,
+     "camada": "topo",
+     "acoes": [],
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "em": 24.42,
+   "cenario": "escrivaninha",
+   "paleta": "menta",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: celular com o grupo AMIGOS em cima da mesa",
+   "liga_com": "Manda pro amigo do segunda eu começo",
+   "zoom": 1.35,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "charmoso",
+     "acoes": [
+      {
+       "em": 24.99,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "olhar": "baixo"
+    },
+    {
+     "id": "ce",
+     "tipo": "celular_amigos",
+     "x": 0.5148,
+     "y": 0.8093,
+     "escala": 0.7778,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.99,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 25.42,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 2.0,
+       "dur": 0.25
+      },
+      {
+       "em": 25.94,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 3.0,
+       "dur": 0.25
+      },
+      {
+       "em": 24.99,
+       "faz": "soco",
+       "forca": 0.06
+      }
+     ],
+     "rot": -8,
+     "bolhas": 0,
+     "vibra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2926,
+     "y": 0.8148,
+     "escala": 0.4444,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.42,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 24.52,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 24.99,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 25.42,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "ca",
+     "tipo": "caneca",
+     "x": 0.7963,
+     "y": 0.8167,
+     "escala": 0.6667,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3019,
+     "texto": "MANDA PRO AMIGO",
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 24.52,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3537,
+     "texto": "DO SEGUNDA EU COMEÇO",
+     "tam": 36,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 25.37,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 26.6,
+   "cenario": "escrivaninha",
+   "paleta": "pessego",
+   "luz": "dia",
+   "lugar": "escrivaninha de primeiro plano com a moça sentada atrás, calendário de parede e janela de dia: final, caderno aberto MINHA PROMESSA e o celular AMIGOS",
+   "liga_com": "E conta aqui: qual vai ser a sua promessa?",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "escala": 1.2,
+     "pose": "sentado",
+     "assento": false,
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#2F6FE4",
+     "pele": "media",
+     "expressao": "feliz",
+     "acoes": [
+      {
+       "em": 27.56,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "olhar": "baixo"
+    },
+    {
+     "id": "cad",
+     "tipo": "caderno",
+     "x": 0.364,
+     "y": 0.848,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 28.31,
+       "faz": "muda",
+       "prop": "escrita",
+       "para": 0.45,
+       "dur": 0.5,
+       "curva": "linear"
+      }
+     ],
+     "modo": "promessa",
+     "escrita": 0.0
+    },
+    {
+     "id": "cn",
+     "tipo": "caneta",
+     "x": 0.388,
+     "y": 0.924,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "rot": -6
+    },
+    {
+     "id": "ce",
+     "tipo": "celular_amigos",
+     "x": 0.82,
+     "y": 0.832,
+     "escala": 0.68,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 26.81,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 4.0,
+       "dur": 0.25
+      },
+      {
+       "em": 26.81,
+       "faz": "soco",
+       "forca": 0.06
+      }
+     ],
+     "rot": 8,
+     "bolhas": 3,
+     "vibra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.628,
+     "y": 0.8397,
+     "escala": 0.464,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 26.6,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 26.81,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 27.56,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 27.72,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 28.31,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.292,
+     "texto": "QUAL VAI SER",
+     "tam": 53,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 27.56,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.352,
+     "texto": "A SUA PROMESSA?",
+     "tam": 56,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 28.1,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "silencios": [
+  [
+   15.27,
+   15.65
+  ]
+ ],
+ "sfx": [
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   0.05,
+   0.8
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   0.47,
+   0.8
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   4.48,
+   0.5
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   5.15,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_02.ogg",
+   5.67,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   7.27,
+   0.12
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.63,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   8.97,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   9.52,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   10.07,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   10.62,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   9.91,
+   0.25
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   11.47,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   13.3,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   13.6,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   13.9,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   14.2,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   14.5,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   14.8,
+   0.15
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   13.7,
+   0.15
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   15.4,
+   1.0
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   15.4,
+   2.0
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   15.4,
+   1.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   17.1,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   17.32,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   17.54,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   17.76,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   18.6,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   19.62,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   21.74,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   22.24,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   24.99,
+   0.5
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   25.42,
+   0.5
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   25.94,
+   0.5
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   26.81,
+   0.5
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   28.31,
+   0.2
+  ]
+ ]
+}
