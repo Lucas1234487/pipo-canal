@@ -57,7 +57,9 @@ def draw_caption(img, t, fr=None):
     toks = [clean(w["w"]) for w in c]
     active = max([i for i, w in enumerate(c) if w["s"] <= t] or [0])
     sp = 22
-    widths = [d.textlength(x, font=fcap) for x in toks]
+    TR = 4   # tracking (px a 84): o "I" fino colava no T e no V ("TIVESSE" saia "TVESSE", ep019)
+    tl = lambda x, f: sum(f.getlength(ch) + TR * f.size / 84 for ch in x) - TR * f.size / 84
+    widths = [tl(x, fcap) for x in toks]
     total = sum(widths) + sp * (len(toks) - 1)
     font = fcap
     if total > OW * 0.86:   # encolhe se nao couber na zona segura
@@ -66,7 +68,10 @@ def draw_caption(img, t, fr=None):
     x = OW / 2 - total / 2
     y = int(OH * 0.64)
     for i, tk in enumerate(toks):
-        d.text((x, y), tk, font=font, fill=YEL if i == active else (255, 255, 255), stroke_width=11, stroke_fill=DARK, anchor="lm")
+        xx = x
+        for ch in tk:
+            d.text((xx, y), ch, font=font, fill=YEL if i == active else (255, 255, 255), stroke_width=11, stroke_fill=DARK, anchor="lm")
+            xx += font.getlength(ch) + TR * font.size / 84
         x += widths[i] + sp
     if fr is not None:
         hh = font.size * 0.75 + 11

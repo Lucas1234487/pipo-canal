@@ -1,0 +1,8 @@
+# Brief QA-Claude — ep018 (M, amigo secreto: alguém sempre se tira), vai ao ar dom 29/11 15h38
+Você é o QA-Claude, revisor independente. Leia SÓ: /home/claude/pipo-canal/docs/sistema/specs/QA_claude.md e /home/claude/pipo-canal/docs/diretor/cadernos/QA_claude.md; depois revise o material.
+WORK = /home/claude/2026-11-29_M: upload.mp4 / final_pt.mp4, roteiro.json (falas aprovadas), fatos.md, meta.json, qa_report_pt.md, timing.json, avaliacao_gemini.md (Gemini 8,8; não confie nele), bilhetes/produtor.md.
+Confira primeiro o que o Gemini apontou: 11-12 s texto "SETE POR CENTO" e contador 34%->37% (número errado visível sem som?); 21-23 s texto "+82 ANOS" em vez de "+300 ANOS"; 12 s "três" soando "treis".
+Foque também: fala x cena (tia com o próprio nome, 37%, 2 em cada 3 com potes, fila crescendo, pergaminho 1708, tia + lupa, celular FAMÍLIA, botões finais), quadro 1 sem som, estouro da Pipo (~15,57 s em "errado") visível/audível (o rasgo de papel tapa a pipoca?), Pipo inteira e fora da legenda, legenda x fala, português dos textos, nenhum símbolo religioso, fatos x fatos.md, título/descrição/comentário fixado x fala, zona segura. O produtor só reviu 4 quadros do último render (15,7 e 18,8 s não reabertos).
+Extraia quadros com ffmpeg em resolução cheia onde precisar (scratch em /tmp/claude-0/-home-claude-pipo-canal/ddaa3ecf-1ffd-5e11-8bef-257d229cc5f4/scratchpad/qa_M).
+Entrega: WORK/qa_claude.md com VEREDITO na 1ª linha (APROVA | CORRIGE | REPROVA), achados com segundo e correção exata sugerida (no máximo 8). 1 lição datada (até 3 linhas) no fim do caderno QA_claude.md. Não mexa em mais nada.
+Retorno: caminho + veredito + achados em até 10 linhas.

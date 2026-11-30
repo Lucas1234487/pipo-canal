@@ -8,3 +8,14 @@ Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REP
 5. Conteúdo: o gancho prende em 1 s? a história tem sentimento? alguém mandaria para outra pessoa?
 6. Fotos: licença CC0/PD registrada em img/proveniencia.tsv e crédito na descrição.
 Escreve WORK/qa_claude.md (até 20 linhas). Não conserta nada.
+
+## Checklist obrigatório desde 30/11 (docs/sistema/08_HISTORIAS_E_VISUAL.md §1-§4)
+Olhe os quadros em resolução cheia e responda item por item, com o segundo:
+1. Alguém ou algo flutua sem motivo (sem chão, sem sombra de contato)?
+2. Cada fundo conversa com a fala daquele trecho (lugar e objeto certos)? Algum fundo liso/sem relação?
+3. Aparece personagem sem papel na fala naquele momento?
+4. Algum objeto é um bloco com a palavra escrita em vez de desenhado?
+5. Profundidade: há chão, camadas e sombra, ou tudo chapado?
+6. H: prende no 1º segundo? Tem plot twist que muda o sentido? A regra é escondida (não anunciada)?
+7. Direito autoral: nome, visual ou frase de obra protegida? (REGRA DURA)
+Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gosto não trava a publicação (o vídeo sai marcado "abaixo_do_qa"); se reprovar por tema proibido, fato falso, direito autoral ou defeito técnico, escreva "REGRA DURA:" e o motivo.

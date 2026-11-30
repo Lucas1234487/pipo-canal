@@ -1,0 +1,7 @@
+# Brief QA-Claude — ep017 (C, por que a areia queima e o mar não), vai ao ar dom 29/11 11h13
+Você é o QA-Claude, revisor independente. Leia SÓ: /home/claude/pipo-canal/docs/sistema/specs/QA_claude.md e /home/claude/pipo-canal/docs/diretor/cadernos/QA_claude.md; depois revise o material.
+WORK = /home/claude/2026-11-29_C: upload.mp4 / final_pt.mp4, roteiro.json (falas aprovadas), fatos.md, meta.json, qa_report_pt.md, timing.json, avaliacao_gemini.md (Gemini deu 9,2; não confie nele), bilhetes/produtor.md.
+Foque: fala x cena (cada objeto nomeado aparece? termômetros, barras 1x4, corrida areia x gota, areia molhada, chinelo, humano pulando + Pipo), quadro 1 sem som (conflito legível), estouro da Pipo (~17,05 s em "quatro") visível/audível, Pipo inteira e fora da legenda, legenda x fala, textos da tela (português, cortes, "GRAU" vs "1 grau"), fatos x fatos.md (exageros), título/descrição/comentário fixado x fala, os riscos que o produtor listou no bilhete (prancheta vazia ~0,4 s, cena 2,1-4,1 s parada, Pipo sobre as raias, termômetro sobre o poste), zona segura. Quadros já extraídos em WORK/qa_quadros/.
+Extraia quadros com ffmpeg em resolução cheia onde precisar (scratch em /tmp/claude-0/-home-claude-pipo-canal/ddaa3ecf-1ffd-5e11-8bef-257d229cc5f4/scratchpad/qa_C).
+Entrega: WORK/qa_claude.md com VEREDITO na 1ª linha (APROVA | CORRIGE | REPROVA), achados com segundo e correção exata sugerida (no máximo 8). 1 lição datada (até 3 linhas) no fim do caderno QA_claude.md. Não mexa em mais nada.
+Retorno: caminho + veredito + achados em até 10 linhas.

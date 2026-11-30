@@ -188,12 +188,38 @@ def checa(pasta, pilar=None):
     else:
         R.aviso("horario", "sem horário no meta.json (usar o próximo slot)")
 
+    # quadro 1 (achado do QA-Claude 2x: ep012 26/11 e ep015 28/11): texto do conflito tem que estar na tela no 1º meio segundo
+    cp = os.path.join(pasta, "cenas.json")
+    if os.path.exists(cp):
+        try:
+            c0 = json.load(open(cp))["cenas"][0]
+            ok1 = False
+            for e in c0.get("elementos", []):
+                if e.get("tipo") != "texto" or len(str(e.get("texto", "")).split()) < 3:
+                    continue
+                ents = [a.get("em", 0) for a in e.get("acoes", []) if a.get("faz") == "entra"]
+                if not ents or min(ents) <= 0.3:
+                    ok1 = True
+            (R.ok if ok1 else R.falha)("quadro1", "texto de conflito (3+ palavras) na tela até 0,3 s" if ok1 else "quadro 1 sem texto de conflito (3+ palavras) até 0,3 s: ver docs/diretor/cadernos/QA_claude.md")
+        except Exception as ex:
+            R.aviso("quadro1", f"não li o cenas.json: {ex}")
+    else:
+        R.aviso("quadro1", "sem cenas.json na pasta (copie para checar o quadro 1)")
+
     # fatos: pilar C e H precisam de 2 fontes por fato central (pelo menos 2 links)
     fp = os.path.join(pasta, "fatos.md")
     if os.path.exists(fp):
         n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp).read())))
         if pilar in ("C", "H", "M"):
             (R.ok if n >= 2 else R.falha)("fontes", f"{n} links em fatos.md (mín 2)")
+
+    # escada de melhoria (30/11): todo vídeo declara a melhoria sobre o anterior
+    try:
+        _m = json.load(open(os.path.join(pasta, "meta.json")))
+    except Exception:
+        _m = {}
+    (R.ok if str(_m.get("melhoria_aplicada", "")).strip() else R.falha)(
+        "melhoria_aplicada", "ok" if str(_m.get("melhoria_aplicada", "")).strip() else "meta.json sem 'melhoria_aplicada' (docs/diretor/ESCADA_DE_MELHORIA.md)")
 
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")
@@ -213,7 +239,11 @@ def checa(pasta, pilar=None):
         elif ver == "APROVA" or ("CORRIGE" in ver and re.search(r"Rodada de corre[cç][aã]o|corrigid|Liberado para a fila", q, re.I)):
             R.ok("qa_claude", ver)
         elif ver == "REPROVA":
-            R.falha("qa_claude", "REPROVA")
+            # 30/11 (Lucas): reprova de gosto não trava, publica marcada; regra dura trava
+            if re.search(r"REGRA DURA", q, re.I):
+                R.falha("qa_claude", "REPROVA por regra dura: " + (re.findall(r"REGRA DURA\s*:?\s*([^\n]{0,90})", q, re.I) or [""])[-1])
+            else:
+                R.aviso("abaixo_do_qa", "QA-Claude REPROVA (gosto): publica marcado abaixo_do_qa (08 §4)")
         else:
             R.falha("qa_claude", f"veredito não encontrado ou pendente ('{ver}')")
 
@@ -226,7 +256,7 @@ def checa(pasta, pilar=None):
             notas = [float(x.replace(",", ".")) for x in re.findall(r"Nota de 0 a 10\**\s*:\s*\**\s*(\d+(?:[.,]\d+)?)", g, re.I)]
         if notas:
             med = sum(notas) / len(notas)
-            (R.ok if med >= LIMITES["nota_gemini_min"] else R.falha)("nota_gemini", f"média {med:.1f} ({len(notas)} perfis, mín {LIMITES['nota_gemini_min']})")
+            (R.ok if med >= LIMITES["nota_gemini_min"] else R.aviso)("nota_gemini" if med >= LIMITES["nota_gemini_min"] else "abaixo_do_qa", f"média {med:.1f} ({len(notas)} perfis, mín {LIMITES['nota_gemini_min']})")
         else:
             R.aviso("nota_gemini", "não achei notas no formato 'Nota: X / 10'")
         if re.search(r"erro grave|fato errado|ofensiv", g, re.I) and not re.search(r"sem erro grave|nenhum erro grave|falso positivo", g, re.I):

@@ -67,6 +67,8 @@ def gerar(fila, agora=None):
             if c:
                 out += [f"**{s}:**", c]
         out += [""]
+    esc = [l for l in ler("docs/diretor/ESCADA_DE_MELHORIA.md").splitlines() if l.startswith("| ") and not l.startswith("| data") ]
+    out += ["## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)", "| data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |"] + esc[-4:] + [""]
     out += ["## Lições vivas do Diretor", re.sub(r"^#.*\n", "", ler("docs/diretor/cadernos/Diretor.md")).strip(), ""]
     out += ["## Sob demanda (não leia na posse)",
             "Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · "

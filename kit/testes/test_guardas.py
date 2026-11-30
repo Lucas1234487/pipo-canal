@@ -17,7 +17,7 @@ def pasta(qa, gem=GEM_OK, meta=None):
     os.rename(d, d2)
     open(os.path.join(d2, "qa_claude.md"), "w").write(qa)
     open(os.path.join(d2, "avaliacao_gemini.md"), "w").write(gem)
-    json.dump(meta or {"aposta": "seguro"}, open(os.path.join(d2, "meta.json"), "w"))
+    json.dump(meta or {"aposta": "seguro", "melhoria_aplicada": "x"}, open(os.path.join(d2, "meta.json"), "w"))
     return d2
 
 
@@ -94,7 +94,7 @@ def test_vigia_noite_sem_trabalho():
 
 def test_vigia_manha_produz_pilar_faltando():
     r = tem_trabalho.triagem(fila_fake({"2026-11-28_M": True}), datetime(2026, 11, 28, 9, 23))
-    assert r["produzir"] == ["2026-11-28_H", "2026-11-28_C"]
+    assert r["produzir"] == ["2026-11-28_H"], r  # C 10:41 sem folga de 2 h; M já existe; H 19:06
 
 
 def test_vigia_respeita_trava():
@@ -105,6 +105,82 @@ def test_vigia_respeita_trava():
 def test_vigia_acha_pasta_sem_agendar():
     r = tem_trabalho.triagem(fila_fake({"2026-11-29_M": False, "2026-11-29_H": True}), datetime(2026, 11, 28, 20, 23))
     assert r["agendar"] == ["2026-11-29_M"]
+
+
+def test_quadro1_sem_texto_falha():
+    d = pasta("VEREDITO: APROVA")
+    json.dump({"cenas": [{"em": 0, "elementos": [{"tipo": "texto", "texto": "OI", "acoes": []}]}]}, open(os.path.join(d, "cenas.json"), "w"))
+    assert item(d, "quadro1") == "FALHA"
+
+
+def test_quadro1_com_texto_passa():
+    d = pasta("VEREDITO: APROVA")
+    json.dump({"cenas": [{"em": 0, "elementos": [{"tipo": "texto", "texto": "OLHO NA FRENTE = ALMOÇO", "acoes": [{"em": -0.4, "faz": "entra"}]}]}]}, open(os.path.join(d, "cenas.json"), "w"))
+    assert item(d, "quadro1") == "OK"
+
+
+def _qa_fake(boxes, cap):
+    d = tempfile.mkdtemp(prefix="qa_")
+    json.dump({"motor": "kit2d", "issues": [], "boxes": boxes}, open(os.path.join(d, "qa_scene.json"), "w"))
+    json.dump({str(k): {"legenda": cap, "pilulas": []} for k in boxes}, open(os.path.join(d, "layout_pt.json"), "w"))
+    r = subprocess.run([sys.executable, os.path.join(KIT, "qa_check.py"), d, "pt"], capture_output=True, text=True)
+    return open(os.path.join(d, "qa_report_pt.md")).read()
+
+
+def test_qa_pipo_cortada_na_borda_reprova():
+    rep = _qa_fake({str(i): {"pipo": [-0.08, 0.40, 0.20, 0.55]} for i in range(5)}, [0.2, 0.62, 0.8, 0.68])
+    assert "Pipo cortada na borda" in rep and "REPROVADO" in rep
+
+
+def test_qa_legenda_no_corpo_da_pipo_reprova():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.56, 0.60, 0.70]} for i in range(5)}, [0.2, 0.60, 0.8, 0.68])
+    assert "corpo da Pipo" in rep and "REPROVADO" in rep
+
+
+def test_qa_pipo_ok_passa():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58]} for i in range(5)}, [0.2, 0.62, 0.8, 0.68])
+    assert "corpo da Pipo" not in rep and "borda" not in rep
+
+
+def test_qa_pipo_em_cima_do_botao_reprova():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58], "texto_b1": [0.30, 0.35, 0.70, 0.45]} for i in range(20)}, [0.2, 0.62, 0.8, 0.68])
+    assert "em cima de texto/botao" in rep
+
+
+def test_qa_pipo_roca_texto_so_alerta():
+    rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58], "texto_t": [0.30, 0.30, 0.70, 0.42]} for i in range(20)}, [0.2, 0.62, 0.8, 0.68])
+    assert "encostando em texto/botao" in rep and "em cima de texto" not in rep
+
+
+
+def test_reprova_de_gosto_nao_trava():
+    d = pasta("## VEREDITO: REPROVA\nfundo fraco")
+    R = guardrails.checa(d)
+    assert not [i for i in R.itens if i[1] == "qa_claude" and i[0] == "FALHA"]
+    assert [i for i in R.itens if i[1] == "abaixo_do_qa"]
+
+
+def test_reprova_regra_dura_trava():
+    assert item(pasta("## VEREDITO: REPROVA\nREGRA DURA: personagem com direito autoral"), "qa_claude") == "FALHA"
+
+
+def test_corrige_sem_correcao_trava():
+    assert item(pasta("## VEREDITO: CORRIGE\n1. fundo sem relação"), "qa_claude") == "FALHA"
+
+
+def test_gemini_baixo_nao_trava():
+    R = guardrails.checa(pasta("## VEREDITO: APROVA", gem=GEM_BAIXA.replace("7 / 10", "5 / 10")))
+    assert [i for i in R.itens if i[1] == "abaixo_do_qa" and i[0] == "AVISO"]
+
+
+def test_pontuacao_visual_nao_entra_na_media():
+    n, _ = guardrails.notas_gemini(pasta("x", gem="Nota: 8 / 10\nPontuação visual: 3 de 10\n"))
+    assert n == [8.0]
+
+
+
+def test_sem_melhoria_aplicada_trava():
+    assert item(pasta("## VEREDITO: APROVA", meta={"aposta": "seguro"}), "melhoria_aplicada") == "FALHA"
 
 
 if __name__ == "__main__":

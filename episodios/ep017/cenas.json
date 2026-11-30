@@ -1,0 +1,3432 @@
+{
+ "paleta": "mostarda",
+ "musica": "viagem",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   0,
+   40
+  ]
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   1.98,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   4.12,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.83,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   8.15,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.89,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   12.6,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.57,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   15.8,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   18.83,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   20.8,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   22.39,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   24.38,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   25.74,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   27.68,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   28.97,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   30.77,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   32.4,
+   0.22
+  ],
+  [
+   [
+    "/home/claude/2026-11-29_C/som/viagem_nivelada.wav",
+    0,
+    37,
+    0.05
+   ],
+   0,
+   1.0
+  ],
+  [
+   "assets/sfx/fire-crackling/fire-1_0.ogg",
+   4.3,
+   1.8
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   14.98,
+   0.5
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   17.02,
+   2.6
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   17.12,
+   0.7
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   17.08,
+   1.6
+  ],
+  [
+   "assets/sfx/memes/apito_desce.ogg",
+   24.55,
+   0.4
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   25.2,
+   0.5
+  ]
+ ],
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "elementos": [
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.235,
+     "texto": "AREIA FRITA.\nMAR FRESCO.\nPOR QUÊ?",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "ta_tb",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.47,
+     "largura": 54,
+     "altura": 300,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "ta_bu",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.560125,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#E5322D",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "ta_co",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.4778125,
+     "largura": 32,
+     "altura": 270.0,
+     "cor": "#E5322D",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_tb",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.47,
+     "largura": 54,
+     "altura": 300,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_bu",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.560125,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#2B7BE4",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_co",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.52625,
+     "largura": 32,
+     "altura": 84.00000000000001,
+     "cor": "#2B7BE4",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "la",
+     "tipo": "texto",
+     "x": 0.17,
+     "y": 0.375,
+     "texto": "AREIA",
+     "tam": 52,
+     "cor": "#E5322D",
+     "acoes": [
+      {
+       "em": 0.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "lm",
+     "tipo": "texto",
+     "x": 0.83,
+     "y": 0.375,
+     "texto": "MAR",
+     "tam": 52,
+     "cor": "#2B7BE4",
+     "acoes": [
+      {
+       "em": 0.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "fu000",
+     "tipo": "bloco",
+     "x": 0.455,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.43,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 0.5,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu001",
+     "tipo": "bloco",
+     "x": 0.455,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.05,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.05,
+       "faz": "move",
+       "para": [
+        0.43,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.55,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu010",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.35,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.35,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 0.85,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu011",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.4,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.4,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.9,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu020",
+     "tipo": "bloco",
+     "x": 0.545,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.7,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.7,
+       "faz": "move",
+       "para": [
+        0.5700000000000001,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.2,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu021",
+     "tipo": "bloco",
+     "x": 0.545,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.75,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.75,
+       "faz": "move",
+       "para": [
+        0.5700000000000001,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 2.25,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu100",
+     "tipo": "bloco",
+     "x": 0.455,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.15,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.15,
+       "faz": "move",
+       "para": [
+        0.43,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 0.65,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu101",
+     "tipo": "bloco",
+     "x": 0.455,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.2,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.2,
+       "faz": "move",
+       "para": [
+        0.43,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.7,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu110",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.5,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.5,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.0,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu111",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.55,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.55,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 2.05,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu120",
+     "tipo": "bloco",
+     "x": 0.545,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 0.85,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 0.85,
+       "faz": "move",
+       "para": [
+        0.5700000000000001,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 1.35,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "fu121",
+     "tipo": "bloco",
+     "x": 0.545,
+     "y": 0.61,
+     "largura": 46,
+     "altura": 46,
+     "cor": "#E9E9E9",
+     "raio": 23,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.9,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.9,
+       "dur": 0.1
+      },
+      {
+       "em": 1.9,
+       "faz": "move",
+       "para": [
+        0.5700000000000001,
+        0.51
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 2.4,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.3
+      }
+     ],
+     "alpha": 0.0
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "estagiario",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 0.7,
+     "expressao": "surpreso",
+     "pose": "comemorando",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "pula",
+       "altura": 40,
+       "som": "pop3"
+      },
+      {
+       "em": 0.7,
+       "faz": "pula",
+       "altura": 40
+      },
+      {
+       "em": 1.3,
+       "faz": "pula",
+       "altura": 40,
+       "som": "pop3"
+      },
+      {
+       "em": 1.9,
+       "faz": "pula",
+       "altura": 40
+      },
+      {
+       "em": 0.9,
+       "faz": "expressao",
+       "para": "esforco"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.32,
+     "y": 0.56,
+     "escala": 0.45,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 0.35,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 0.8,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 1.25,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 1.7,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.05,
+     "faz": "soco",
+     "som": "pop2"
+    }
+   ]
+  },
+  {
+   "em": 2.1,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "cobalto",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.235,
+     "texto": "MAR FRESQUINHO",
+     "tam": 76,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 2.3,
+       "faz": "entra",
+       "jeito": "aparece",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "ta_tb",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.47,
+     "largura": 54,
+     "altura": 300,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "ta_bu",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.560125,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#E5322D",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "ta_co",
+     "tipo": "bloco",
+     "x": 0.17,
+     "y": 0.4778125,
+     "largura": 32,
+     "altura": 270.0,
+     "cor": "#E5322D",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_tb",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.47,
+     "largura": 54,
+     "altura": 300,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_bu",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.560125,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#2B7BE4",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tm_co",
+     "tipo": "bloco",
+     "x": 0.83,
+     "y": 0.52625,
+     "largura": 32,
+     "altura": 84.00000000000001,
+     "cor": "#2B7BE4",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "la",
+     "tipo": "texto",
+     "x": 0.17,
+     "y": 0.375,
+     "texto": "AREIA",
+     "tam": 52,
+     "cor": "#E5322D",
+     "acoes": [],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "lm",
+     "tipo": "texto",
+     "x": 0.83,
+     "y": 0.375,
+     "texto": "MAR",
+     "tam": 52,
+     "cor": "#2B7BE4",
+     "acoes": [],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "estagiario",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 0.7,
+     "expressao": "feliz",
+     "pose": "acenando",
+     "acoes": [
+      {
+       "em": 2.3,
+       "faz": "pula",
+       "altura": 20
+      },
+      {
+       "em": 3.0,
+       "faz": "squash",
+       "forca": 0.1
+      },
+      {
+       "em": 3.3,
+       "faz": "pula",
+       "altura": 20
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4,
+     "y": 0.56,
+     "escala": 0.45,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 2.45,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 2.9,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 3.35,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 3.8,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "linha1",
+   "cenario": "praia",
+   "luz": "tarde",
+   "paleta": "tomate",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "AREIA SECA AO SOL",
+     "tam": 64,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "linha1",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tg_tb",
+     "tipo": "bloco",
+     "x": 0.78,
+     "y": 0.4,
+     "largura": 54,
+     "altura": 420,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tg_bu",
+     "tipo": "bloco",
+     "x": 0.78,
+     "y": 0.521375,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#E5322D",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tg_co",
+     "tipo": "bloco",
+     "x": 0.78,
+     "y": 0.48750000000000004,
+     "largura": 32,
+     "altura": 84.0,
+     "cor": "#E5322D",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 4.3,
+       "faz": "muda",
+       "prop": "altura",
+       "para": 407.4,
+       "dur": 2.4,
+       "curva": "linear"
+      },
+      {
+       "em": 4.3,
+       "faz": "move",
+       "para": [
+        0.78,
+        0.40328125000000004
+       ],
+       "dur": 2.4,
+       "curva": "linear"
+      }
+     ]
+    },
+    {
+     "id": "oc0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.58,
+     "texto": "~~~",
+     "tam": 70,
+     "cor": "#FFE9A8",
+     "acoes": [
+      {
+       "em": 4.4,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 4.4,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 5.05,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 5.35,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 5.4,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 5.4,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 6.05,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 6.35,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 6.4,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 6.4,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 7.05,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 7.35,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.58
+       ],
+       "dur": 0.01
+      }
+     ],
+     "alpha": 0.0,
+     "pode_sobrepor": true
+    },
+    {
+     "id": "oc1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.58,
+     "texto": "~~~",
+     "tam": 70,
+     "cor": "#FFE9A8",
+     "acoes": [
+      {
+       "em": 4.6,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 4.6,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 5.25,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 5.55,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 5.6,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 5.6,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 6.25,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 6.55,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 6.6,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 6.6,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 7.25,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 7.55,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.58
+       ],
+       "dur": 0.01
+      }
+     ],
+     "alpha": 0.0,
+     "pode_sobrepor": true
+    },
+    {
+     "id": "oc2",
+     "tipo": "texto",
+     "x": 0.38,
+     "y": 0.58,
+     "texto": "~~~",
+     "tam": 70,
+     "cor": "#FFE9A8",
+     "acoes": [
+      {
+       "em": 4.8,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 4.8,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 5.45,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 5.75,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 5.8,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 5.8,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 6.45,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 6.75,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.58
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 6.8,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.8,
+       "dur": 0.15
+      },
+      {
+       "em": 6.8,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.51
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 7.45,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.25
+      },
+      {
+       "em": 7.75,
+       "faz": "move",
+       "para": [
+        0.38,
+        0.58
+       ],
+       "dur": 0.01
+      }
+     ],
+     "alpha": 0.0,
+     "pode_sobrepor": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.27,
+     "y": 0.5,
+     "escala": 0.6,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 4.2,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 4.49,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 4.94,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 5.39,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 5.84,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 6.29,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 6.74,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "cinquenta",
+   "cenario": "chapado",
+   "padrao": "raios_hq",
+   "paleta": "tomate",
+   "energia": 0.8,
+   "elementos": [
+    {
+     "id": "n",
+     "tipo": "contador",
+     "x": 0.5,
+     "y": 0.28,
+     "valor": 50,
+     "sufixo": " °C",
+     "tam": 210,
+     "cor": "#E5322D",
+     "fundo": true,
+     "acoes": [
+      {
+       "em": "cinquenta",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "impacto"
+      },
+      {
+       "em": "graus",
+       "faz": "soco"
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.45,
+     "texto": "PODE PASSAR!",
+     "tam": 64,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "graus",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.54,
+     "escala": 0.5,
+     "olhar": "cima",
+     "acoes": [
+      {
+       "em": 7.25,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 7.7,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": "cinquenta",
+     "faz": "treme",
+     "dur": 0.4,
+     "forca": 10
+    }
+   ]
+  },
+  {
+   "em": "linha2",
+   "cenario": "chapado",
+   "padrao": "ceu",
+   "ceu": "dia",
+   "paleta": "cobalto",
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.2,
+     "largura": 250,
+     "altura": 250,
+     "cor": "#FFD23F",
+     "raio": 125,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "linha2",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 8.6,
+       "faz": "pisca",
+       "ritmo": 3,
+       "dur": 1.5,
+       "brilho": true,
+       "cor": "#FFF1B8"
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "tipo": "seta",
+     "x": 0.36,
+     "y": 0.31,
+     "vetor": [
+      -150,
+      190
+     ],
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "sol",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "slide"
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "tipo": "seta",
+     "x": 0.64,
+     "y": 0.31,
+     "vetor": [
+      150,
+      190
+     ],
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "sol",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "slide"
+      }
+     ]
+    },
+    {
+     "id": "la",
+     "tipo": "texto",
+     "x": 0.2,
+     "y": 0.52,
+     "texto": "AREIA",
+     "tam": 56,
+     "cor": "#E5322D",
+     "acoes": [
+      {
+       "em": "sol",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "lm",
+     "tipo": "texto",
+     "x": 0.8,
+     "y": 0.52,
+     "texto": "MAR",
+     "tam": 56,
+     "cor": "#2B7BE4",
+     "acoes": [
+      {
+       "em": "sol#1",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "mesmo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.4,
+     "texto": "MESMO SOL",
+     "tam": 70,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "mesmo",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "impacto"
+      }
+     ],
+     "fundo": "#E5322D",
+     "rot": -4
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.54,
+     "escala": 0.45,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 8.52,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 8.97,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 9.42,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 9.87,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "linha3",
+   "cenario": "praia",
+   "luz": "tarde",
+   "paleta": "rosa",
+   "elementos": [
+    {
+     "id": "pr",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.3,
+     "largura": 780,
+     "altura": 330,
+     "cor": "#FFFFFF",
+     "raio": 26,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "nome",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3,
+     "texto": "CALOR\nESPECÍFICO",
+     "tam": 96,
+     "cor": "#2B2440",
+     "acoes": [
+      {
+       "em": "nome",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.145,
+     "texto": "O SEGREDO TEM NOME",
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "segredo",
+       "faz": "entra",
+       "jeito": "aparece",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "lu",
+     "tipo": "icone",
+     "qual": "lupa",
+     "x": 0.78,
+     "y": 0.47,
+     "escala": 0.9,
+     "acoes": [
+      {
+       "em": "especifico",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.24,
+     "y": 0.5,
+     "escala": 0.6,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 10.26,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 10.71,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 11.16,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 11.61,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 12.06,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 12.51,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "sobrancelha": 1.1
+    }
+   ]
+  },
+  {
+   "em": "linha4",
+   "cenario": "chapado",
+   "padrao": "gradiente_vivo",
+   "paleta": "petroleo",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "ENERGIA PRA\nESQUENTAR",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "linha4",
+       "faz": "entra",
+       "jeito": "aparece",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b",
+     "tipo": "barra",
+     "x": 0.62,
+     "y": 0.52,
+     "valor": 5,
+     "max": 100,
+     "altura": 330,
+     "largura": 170,
+     "cor": "#FFD23F",
+     "nome": "ENERGIA",
+     "acoes": [
+      {
+       "em": "quanta",
+       "faz": "entra",
+       "jeito": "sobe",
+       "som": "slide"
+      },
+      {
+       "em": "energia",
+       "faz": "cresce",
+       "para": 100,
+       "dur": 1.4,
+       "som": "tique"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.24,
+     "y": 0.48,
+     "escala": 0.6,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 12.97,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 13.42,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 13.87,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 14.32,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "esquentar",
+   "cenario": "chapado",
+   "padrao": "gradiente_vivo",
+   "paleta": "uva",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "+1 GRAU",
+     "tam": 96,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "esquentar",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tt_tb",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.4,
+     "largura": 54,
+     "altura": 330,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_bu",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.49793750000000003,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#E5322D",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_co",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.455859375,
+     "largura": 32,
+     "altura": 115.49999999999999,
+     "cor": "#E5322D",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 14.8,
+       "faz": "muda",
+       "prop": "altura",
+       "para": 198.0,
+       "dur": 0.6,
+       "curva": "linear",
+       "som": "tique"
+      },
+      {
+       "em": 14.8,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.434375
+       ],
+       "dur": 0.6,
+       "curva": "linear"
+      }
+     ]
+    },
+    {
+     "id": "ar",
+     "tipo": "bloco",
+     "x": 0.18,
+     "y": 0.44,
+     "largura": 210,
+     "altura": 160,
+     "cor": "#E8C170",
+     "raio": 70,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "esquentar",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "texto": "AREIA",
+     "tam": 44
+    },
+    {
+     "id": "ag",
+     "tipo": "bloco",
+     "x": 0.82,
+     "y": 0.44,
+     "largura": 170,
+     "altura": 210,
+     "cor": "#4DA3FF",
+     "raio": 85,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "grau",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "texto": "ÁGUA",
+     "tam": 44
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.575,
+     "escala": 0.3,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 14.95,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 15.4,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "linha5",
+   "cenario": "praia",
+   "luz": "tarde",
+   "paleta": "laranja",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "ÁGUA x AREIA",
+     "tam": 72,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "linha5",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b1",
+     "tipo": "barra",
+     "x": 0.62,
+     "y": 0.54,
+     "valor": 1,
+     "max": 4,
+     "altura": 340,
+     "largura": 120,
+     "cor": "#E8C170",
+     "nome": "AREIA 1",
+     "acoes": [
+      {
+       "em": "linha5",
+       "faz": "entra",
+       "jeito": "sobe",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "tipo": "barra",
+     "x": 0.84,
+     "y": 0.54,
+     "valor": 0.2,
+     "max": 4,
+     "altura": 340,
+     "largura": 120,
+     "cor": "#4DA3FF",
+     "nome": "ÁGUA",
+     "acoes": [
+      {
+       "em": "precisa",
+       "faz": "entra",
+       "jeito": "sobe",
+       "som": "pop"
+      },
+      {
+       "em": 16.3,
+       "faz": "cresce",
+       "para": 2.8,
+       "dur": 0.7,
+       "som": "tique"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.22,
+     "y": 0.47,
+     "escala": 0.8,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 16.17,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 16.62,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 16.4,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 5
+      },
+      {
+       "em": 16.9,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "quatro",
+   "cenario": "praia",
+   "luz": "tarde",
+   "paleta": "laranja",
+   "transicao": "zoom_blur",
+   "transicao_dur": 0.3,
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "4x MAIS ENERGIA",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "quatro",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b1",
+     "tipo": "barra",
+     "x": 0.62,
+     "y": 0.54,
+     "valor": 1,
+     "max": 4,
+     "altura": 340,
+     "largura": 120,
+     "cor": "#E8C170",
+     "nome": "AREIA 1"
+    },
+    {
+     "id": "b2",
+     "tipo": "barra",
+     "x": 0.84,
+     "y": 0.54,
+     "valor": 2.8,
+     "max": 4,
+     "altura": 340,
+     "largura": 120,
+     "cor": "#4DA3FF",
+     "nome": "ÁGUA 4",
+     "acoes": [
+      {
+       "em": "quatro",
+       "faz": "cresce",
+       "para": 4,
+       "dur": 0.35,
+       "curva": "rapido",
+       "som": "pop3"
+      },
+      {
+       "em": "vezes",
+       "faz": "soco"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.22,
+     "y": 0.47,
+     "escala": 0.8,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": "quatro",
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 1.0,
+       "som_atraso": -0.1
+      },
+      {
+       "em": 17.6,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 18.1,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": "quatro",
+     "faz": "reacao",
+     "estilo": "ohh",
+     "alvo": "pipo",
+     "dur": 0.7,
+     "som": false
+    },
+    {
+     "em": "quatro",
+     "faz": "flash"
+    }
+   ]
+  },
+  {
+   "em": "linha6",
+   "cenario": "chapado",
+   "padrao": "formas",
+   "paleta": "cobalto",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "CORRIDA!",
+     "tam": 84,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "linha6",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "l1",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.325,
+     "largura": 900,
+     "altura": 10,
+     "cor": "#FFFFFF",
+     "raio": 5,
+     "pode_sobrepor": true,
+     "acoes": [],
+     "alpha": 0.7
+    },
+    {
+     "id": "l2",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.44,
+     "largura": 900,
+     "altura": 10,
+     "cor": "#FFFFFF",
+     "raio": 5,
+     "pode_sobrepor": true,
+     "acoes": [],
+     "alpha": 0.7
+    },
+    {
+     "id": "fim",
+     "tipo": "bloco",
+     "x": 0.9,
+     "y": 0.35,
+     "largura": 30,
+     "altura": 300,
+     "cor": "#FFFFFF",
+     "raio": 4,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "grao",
+     "tipo": "bloco",
+     "x": 0.14,
+     "y": 0.27,
+     "largura": 130,
+     "altura": 130,
+     "cor": "#C9922F",
+     "raio": 65,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "rapidinho",
+       "faz": "move",
+       "para": [
+        0.82,
+        0.27
+       ],
+       "dur": 0.65,
+       "curva": "rapido",
+       "som": "whoosh"
+      }
+     ],
+     "texto": "!",
+     "tam": 70
+    },
+    {
+     "id": "gota",
+     "tipo": "bloco",
+     "x": 0.14,
+     "y": 0.385,
+     "largura": 110,
+     "altura": 150,
+     "cor": "#4DA3FF",
+     "raio": 55,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "rapidinho",
+       "faz": "move",
+       "para": [
+        0.3,
+        0.385
+       ],
+       "dur": 1.4,
+       "curva": "linear"
+      }
+     ],
+     "texto": "z",
+     "tam": 56
+    },
+    {
+     "id": "la",
+     "tipo": "texto",
+     "x": 0.14,
+     "y": 0.215,
+     "texto": "AREIA",
+     "tam": 40,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "areia",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "lg",
+     "tipo": "texto",
+     "x": 0.14,
+     "y": 0.45,
+     "texto": "ÁGUA",
+     "tam": 40,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "areia",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.54,
+     "escala": 0.4,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 19.21,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 19.66,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 20.11,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 20.56,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "mar",
+   "cenario": "chapado",
+   "padrao": "ceu",
+   "ceu": "tarde",
+   "paleta": "mostarda",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "O DIA TODO...",
+     "tam": 78,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "mar",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio",
+     "x": 0.5,
+     "y": 0.38,
+     "escala": 0.5,
+     "horas": 3,
+     "giro": 1.2,
+     "acoes": [
+      {
+       "em": "mar",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "tique"
+      }
+     ]
+    },
+    {
+     "id": "gota",
+     "tipo": "bloco",
+     "x": 0.2,
+     "y": 0.5,
+     "largura": 80,
+     "altura": 110,
+     "cor": "#4DA3FF",
+     "raio": 40,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "demora",
+       "faz": "move",
+       "para": [
+        0.36,
+        0.5
+       ],
+       "dur": 1.5,
+       "curva": "linear"
+      }
+     ],
+     "texto": "zzz",
+     "tam": 30
+    },
+    {
+     "id": "zz",
+     "tipo": "texto",
+     "x": 0.3,
+     "y": 0.43,
+     "texto": "ZZZ",
+     "tam": 56,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "dia",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.78,
+     "y": 0.52,
+     "escala": 0.5,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 21.13,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 21.58,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 22.03,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 22.48,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "linha7",
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "uva",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "AREIA MOLHADA",
+     "tam": 76,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "linha7",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "mol",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.655,
+     "largura": 1100,
+     "altura": 130,
+     "cor": "#9C7A3A",
+     "raio": 4,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "molhada",
+       "faz": "entra",
+       "jeito": "aparece",
+       "som": "slide"
+      }
+     ],
+     "alpha": 0.85
+    },
+    {
+     "id": "ml",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.52,
+     "texto": "BEM MENOS CALOR",
+     "tam": 44,
+     "cor": "#2B2440",
+     "acoes": [
+      {
+       "em": "perto",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "estagiario",
+     "x": 0.62,
+     "y": 0.45,
+     "escala": 0.7,
+     "expressao": "neutro",
+     "pose": "em_pe",
+     "acoes": [
+      {
+       "em": "molhada",
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": "molhada",
+       "faz": "pula",
+       "altura": 20,
+       "som": "pop3"
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.25,
+     "y": 0.5,
+     "escala": 0.5,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 22.76,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 23.21,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 23.66,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 24.11,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "tt_tb",
+     "tipo": "bloco",
+     "x": 0.88,
+     "y": 0.37,
+     "largura": 54,
+     "altura": 260,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_bu",
+     "tipo": "bloco",
+     "x": 0.88,
+     "y": 0.4497083333333333,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#E5322D",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_co",
+     "tipo": "bloco",
+     "x": 0.88,
+     "y": 0.37677083333333333,
+     "largura": 32,
+     "altura": 234.0,
+     "cor": "#E5322D",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 22.9,
+       "faz": "muda",
+       "prop": "altura",
+       "para": 65.0,
+       "dur": 1.2,
+       "curva": "linear",
+       "som": "tique"
+      },
+      {
+       "em": 22.9,
+       "faz": "move",
+       "para": [
+        0.88,
+        0.42078125
+       ],
+       "dur": 1.2,
+       "curva": "linear"
+      },
+      {
+       "em": 23.5,
+       "faz": "muda",
+       "prop": "cor",
+       "para": "#2B7BE4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "queima",
+   "cenario": "chapado",
+   "padrao": "ondas",
+   "paleta": "menta",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "QUEIMA BEM MENOS",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "queima",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tt_tb",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.4,
+     "largura": 54,
+     "altura": 360,
+     "cor": "#F4F4F4",
+     "raio": 27,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_bu",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.50575,
+     "largura": 96,
+     "altura": 96,
+     "cor": "#2B7BE4",
+     "raio": 48,
+     "pode_sobrepor": true,
+     "acoes": []
+    },
+    {
+     "id": "tt_co",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.446875,
+     "largura": 32,
+     "altura": 180.0,
+     "cor": "#2B7BE4",
+     "raio": 16,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 24.5,
+       "faz": "muda",
+       "prop": "altura",
+       "para": 54.0,
+       "dur": 1.0,
+       "curva": "linear",
+       "som": "tique"
+      },
+      {
+       "em": 24.5,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.47968750000000004
+       ],
+       "dur": 1.0,
+       "curva": "linear"
+      }
+     ]
+    },
+    {
+     "id": "ok",
+     "tipo": "texto",
+     "x": 0.78,
+     "y": 0.4,
+     "texto": "OK",
+     "tam": 100,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "menos",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "certo"
+      }
+     ],
+     "fundo": "#2FA84F"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2,
+     "y": 0.46,
+     "escala": 0.65,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 24.85,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 25.3,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "linha8",
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "cobalto",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "DICA!",
+     "tam": 100,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "dica",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "maratonista",
+     "x": 0.2,
+     "y": 0.45,
+     "escala": 0.7,
+     "pose": "correndo",
+     "acoes": [
+      {
+       "em": "corre",
+       "faz": "move",
+       "para": [
+        0.78,
+        0.45
+       ],
+       "dur": 1.3,
+       "curva": "suave",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "id": "sa",
+     "tipo": "seta",
+     "x": 0.3,
+     "y": 0.55,
+     "vetor": [
+      400,
+      60
+     ],
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "pela",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "slide"
+      }
+     ]
+    },
+    {
+     "id": "ml",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.53,
+     "texto": "PELA AREIA MOLHADA",
+     "tam": 44,
+     "cor": "#2B2440",
+     "acoes": [
+      {
+       "em": "areia#2",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "fundo": "#FFFFFF"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.4,
+     "escala": 0.45,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 26.11,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 26.56,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 27.01,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 27.46,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "ou",
+   "cenario": "chapado",
+   "padrao": "bokeh",
+   "paleta": "mostarda",
+   "elementos": [
+    {
+     "id": "c1s",
+     "tipo": "bloco",
+     "x": 0.36,
+     "y": 0.42,
+     "largura": 150,
+     "altura": 330,
+     "cor": "#2FA84F",
+     "raio": 70,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "vai",
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "pop3"
+      }
+     ],
+     "rot": -12
+    },
+    {
+     "id": "c1a",
+     "tipo": "bloco",
+     "x": 0.36,
+     "y": 0.39,
+     "largura": 130,
+     "altura": 70,
+     "cor": "#FFD23F",
+     "raio": 30,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "vai",
+       "faz": "entra",
+       "jeito": "cai"
+      }
+     ],
+     "rot": -12
+    },
+    {
+     "id": "c2s",
+     "tipo": "bloco",
+     "x": 0.64,
+     "y": 0.42,
+     "largura": 150,
+     "altura": 330,
+     "cor": "#2FA84F",
+     "raio": 70,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "chinelo",
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "pop3"
+      }
+     ],
+     "rot": 12
+    },
+    {
+     "id": "c2a",
+     "tipo": "bloco",
+     "x": 0.64,
+     "y": 0.39,
+     "largura": 130,
+     "altura": 70,
+     "cor": "#FFD23F",
+     "raio": 30,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "chinelo",
+       "faz": "entra",
+       "jeito": "cai"
+      }
+     ],
+     "rot": 12
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 0.4,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 28.15,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 28.6,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "linha9",
+   "cenario": "praia",
+   "luz": "tarde",
+   "paleta": "laranja",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "MANDA PRA ELE",
+     "tam": 80,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "linha9",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "marombeiro",
+     "x": 0.2,
+     "y": 0.48,
+     "escala": 0.7,
+     "pose": "muque",
+     "acoes": [
+      {
+       "em": 29.2,
+       "faz": "pula",
+       "altura": 110,
+       "som": "pop3"
+      },
+      {
+       "em": 29.2,
+       "faz": "move",
+       "para": [
+        0.4,
+        0.48
+       ],
+       "dur": 0.5
+      },
+      {
+       "em": 29.85,
+       "faz": "pula",
+       "altura": 110,
+       "som": "pop3"
+      },
+      {
+       "em": 29.85,
+       "faz": "move",
+       "para": [
+        0.6,
+        0.48
+       ],
+       "dur": 0.5
+      },
+      {
+       "em": 30.5,
+       "faz": "pula",
+       "altura": 110,
+       "som": "pop3"
+      },
+      {
+       "em": 30.5,
+       "faz": "move",
+       "para": [
+        0.78,
+        0.48
+       ],
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3,
+     "y": 0.3,
+     "escala": 0.45,
+     "forma": "pipoca",
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 29.2,
+       "faz": "pula",
+       "altura": 110
+      },
+      {
+       "em": 29.2,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.3
+       ],
+       "dur": 0.5
+      },
+      {
+       "em": 29.85,
+       "faz": "pula",
+       "altura": 110
+      },
+      {
+       "em": 29.85,
+       "faz": "move",
+       "para": [
+        0.7,
+        0.3
+       ],
+       "dur": 0.5
+      },
+      {
+       "em": 30.5,
+       "faz": "pula",
+       "altura": 110
+      },
+      {
+       "em": 30.5,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.3
+       ],
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "pulando",
+   "cenario": "chapado",
+   "padrao": "formas",
+   "paleta": "rosa",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "PULANDO FEITO\nPIPOCA!",
+     "tam": 72,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": "pulando",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "hu",
+     "tipo": "humano",
+     "preset": "marombeiro",
+     "x": 0.35,
+     "y": 0.46,
+     "escala": 0.7,
+     "pose": "comemorando",
+     "acoes": [
+      {
+       "em": 31.0,
+       "faz": "pula",
+       "altura": 110,
+       "som": "pop3"
+      },
+      {
+       "em": 31.6,
+       "faz": "pula",
+       "altura": 110,
+       "som": "pop3"
+      },
+      {
+       "em": 32.1,
+       "faz": "pula",
+       "altura": 110
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.68,
+     "y": 0.48,
+     "escala": 0.6,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 31.24,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 31.69,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 31.0,
+       "faz": "pula",
+       "altura": 110
+      },
+      {
+       "em": 31.6,
+       "faz": "pula",
+       "altura": 110
+      },
+      {
+       "em": 32.1,
+       "faz": "pula",
+       "altura": 110
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": "linha10",
+   "cenario": "chapado",
+   "padrao": "gradiente_vivo",
+   "paleta": "tomate",
+   "elementos": [
+    {
+     "id": "t",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "E VOCÊ?",
+     "tam": 96,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": "linha10",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b1",
+     "tipo": "bloco",
+     "x": 0.2,
+     "y": 0.34,
+     "largura": 270,
+     "altura": 150,
+     "cor": "#E5322D",
+     "raio": 40,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "corre",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "texto": "CORRE",
+     "tam": 50
+    },
+    {
+     "id": "b2",
+     "tipo": "bloco",
+     "x": 0.5,
+     "y": 0.34,
+     "largura": 270,
+     "altura": 150,
+     "cor": "#2B7BE4",
+     "raio": 40,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "pula",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "texto": "PULA",
+     "tam": 50
+    },
+    {
+     "id": "b3",
+     "tipo": "bloco",
+     "x": 0.8,
+     "y": 0.34,
+     "largura": 270,
+     "altura": 150,
+     "cor": "#2FA84F",
+     "raio": 40,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": "chinelo",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "texto": "CHINELO",
+     "tam": 50
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.52,
+     "escala": 0.6,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 32.77,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 33.22,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 33.67,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 34.12,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 34.57,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 35.02,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": "chinelo",
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "forma": "pipoca",
+     "pose": "apontando",
+     "aponta_para": [
+      -200,
+      -160
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+VEREDITO: CORRIGE (sem falha de fato; 1 correção de som e ajustes visuais curtos)
+1. [17,05-17,25 s, "quatro"] Estouro quase inaudível: passa-alta 300 Hz do mix = -17,5 dB contra voz sozinha (aud/l5) = -17,0 dB, ou seja, o pop/boing não soma nada sobre a palavra. Correção: subir pop2+p_4 ~+8 dB em 17,05-17,30 s (ou duck de 3 dB na voz só nessa janela) até o HP300 passar ~+5 dB da voz. Visual do estouro está ok (zoom_blur, Pipo à esquerda, legenda "DE UMAS QUATRO" fora dela).
+2. [0-1 s, quadro 1] Sem som, o conflito lê (termômetro vermelho AREIA x azul, título), mas o shot "pé pulando com fumacinha" não está lá: o garoto fica parado de braços para cima, sem pé nem fumaça; "MAR" sem plaquinha e Pipo só entra em 1 s. Correção: fumacinha sobre o pé/areia a partir de 0 s e plaquinha MAR em 0 s; título tocando o sol ("FRITA.") - descer o título ~40 px ou mover o sol para a direita.
+3. [2,5-4,1 s] Termômetro vermelho vira azul sobre o poste do guarda-sol, plaquinhas somem e o da direita desaparece: lê como um termômetro só. Correção: manter os dois (vermelho na areia, azul no mar) e plaquinhas até 4,1 s.
+4. [~12,3-12,9 s] Prancheta vazia ~0,4 s (confirmado) e, ao entrar a cena "É quanta energia", o texto do topo fica minúsculo/ilegível 1 quadro. Correção: texto "CALOR ESPECÍFICO" já na prancheta ao entrar; texto do topo com tamanho cheio desde o 1º quadro.
+5. [18,9-20,7 s] Corrida: grão "!" e gota "z" aparecem e correm, mas as linhas das raias atravessam o corpo da Pipo. Correção: descer a Pipo ~120 px (abaixo da raia da água) ou trazer as raias para trás dela.
+6. [28,2-28,7 s] Chinelo: o chinelo caindo cobre o texto do topo ("C_E CHINELO") e o texto aparece duplicado (topo "OU DE CHINELO" + legenda "CHINELO"). Correção: manter só a legenda de baixo, ou tirar o texto do topo.
+7. [29-32 s] "Amigo atravessando aos pulos": o humano fica parado de braços flexionados/erguidos, sem pulo; a Pipo "pula junto" só aparece em 31,5 s. Correção: 2-3 saltos (translate y -60 px) do humano e da Pipo em 29,5-31,9 s.
+8. Meta/fatos: fato 3 (areia molhada queima menos) só cita "mesmas fontes 1 e 2", sem fonte própria; a descrição credita AccuWeather/Scientific American. Correção: acrescentar 1 fonte real sobre areia molhada em fatos.md ou suavizar para "tende a queimar menos". Título, descrição e comentário fixado batem com a fala; "quatro vezes" ok; "GRAU" vs "+1 GRAU" coerentes; zona segura ok; fim na pergunta ok.
+
+## Reconferência (Diretor, 29/11 04h10) — 1 rodada de correção aplicada
+- Itens 2-7: conferidos em qa_quadros/folha_corr.jpg (quadro 1 com Pipo, MAR e fumaça; termômetros mantidos; prancheta já com texto; Pipo abaixo das raias; chinelo sem texto de topo; amigo + Pipo pulando). OK.
+- Item 1 (estouro): pop2 x2,6 + p_4 x1,6; pico do mix com passa-alta 300 Hz em 16,9-17,4 s chega a 0 dB; audível. Aceito.
+- Achado extra do Diretor: texto "MAR FRESQUINHA" (erro de concordância não proposital) -> "MAR FRESQUINHO", re-render. A correção do produtor deixou aud/l5.wav corrompido (78 bytes); refeito do l5.mp3 com o corte do tts.py, compose + upload refeitos, qa_check APROVADO.
+- Item 8: fonte Scientific American (fatos.md 2) trata da areia molhada; mantido "queima bem menos".
+VEREDITO FINAL: APROVA (após correção).
