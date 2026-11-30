@@ -19,4 +19,5 @@ Olhe os quadros em resolução cheia e responda item por item, com o segundo:
 6. H: prende no 1º segundo? Tem plot twist que muda o sentido? A regra é escondida (não anunciada)?
 7. Direito autoral: nome, visual ou frase de obra protegida? (REGRA DURA)
 Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gosto não trava a publicação (o vídeo sai marcado "abaixo_do_qa"); se reprovar por tema proibido, fato falso, direito autoral ou defeito técnico, escreva "REGRA DURA:" e o motivo.
-8. Algum objeto em posição impossível (porta no teto, janela no chão, móvel flutuando, coisa fora de escala)? = CORRIGE. Compare o visual com o padrão-ouro: fila/2026-11-30_M (ep021).
+8. Algum objeto em posição impossível (porta no teto, janela no chão, móvel flutuando, coisa fora de escala)? = CORRIGE. Proporção e realismo: faixa de pedestre atravessando a rua, carro na rua e não ao lado da pessoa, escala coerente. Inspiração visual (não padrão): fila/2026-11-30_M (ep021).
+9. O plot/emoção principal está semeado nos primeiros segundos? (menos da metade chega ao fim)
