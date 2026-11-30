@@ -1,0 +1,35 @@
+# 08. Histórias inspiradas e qualidade visual (pedido do Lucas, 30/11/2026 02h25)
+
+Vale para roteiristas, produtores, QA-Gemini e QA-Claude. Onde divergir de specs mais antigas, vale este.
+
+## 1. Pilar H agora é "História inspirada" (substitui "história com regra inventada")
+- M (assunto do momento) e C (curiosidade) continuam iguais.
+- H = recontar no mundo da Pipo uma história JÁ CONSOLIDADA que funciona, com UMA regra escondida: a regra existe e move a história, mas o narrador nunca a anuncia ("nesse mundo, quem..."); o público descobre sozinho.
+- Fontes (variar, nunca a mesma 2 dias seguidos): mitologia grega e outras; creepypasta e analog horror; lendas urbanas; teorias da conspiração (como ficção, nunca afirmadas como fato); filmes e livros (estrutura e arquétipo, não a obra); super-heróis e monstros na cidade; histórias épicas; histórias de vida e superação; fatos reais marcantes; shorts que já viralizaram (a estrutura). Folclore só de vez em quando.
+- Estrutura obrigatória do H (Lucas, 30/11 02h29): (1) prende no PRIMEIRO segundo com a situação já em conflito ("Todo ano, essa cidade jogava uma criança pra fora dos muros"); (2) constrói a narrativa rápido; (3) PLOT TWIST no meio ou perto do fim, uma virada de chave que muda o sentido do que vimos (o cachorro que todos chamavam de inútil estava salvando a criança; a criança que ia ser sacrificada engana a fera e vence); (4) final que inspira, arrepia ou faz rir, e dá vontade de mandar para alguém. Relacionável: o público tem que se ver ali.
+- Releitura (paráfrase de verdade) de histórias que já viralizaram em shorts e de lendas antigas é bem-vinda: mesma emoção e mesma virada, contadas com outro mundo, outros personagens e outras palavras. Lendas antigas em domínio público (ex.: o cão Gelert, do País de Gales) podem ser recontadas abertamente.
+- Exemplos de molde: "um herói aparece na cidade, mas só salva quem não pediu ajuda"; "o monstro do prédio só sobe as escadas quando alguém mente no grupo"; "Prometeu, só que o fogo é o Wi-Fi do condomínio".
+- Direito autoral (piso, trava): nunca nome, visual, frase ou personagem protegido de obra recente (Marvel, DC, Disney, Junji Ito, Simpsons, creepypastas com dono como Jeff the Killer). Inspirar no ARQUÉTIPO e na ESTRUTURA. Mitologia, lendas e obras em domínio público podem usar nomes.
+- Teoria da conspiração e "fato real": a fala marca o que é lenda ("dizem que", "a lenda conta"); fato real com 2 fontes em fatos.md.
+- Terror: arrepio e tensão, nunca gore, violência explícita, suicídio ou criança em perigo realista.
+- Pesquisa da pauta: G1 pelo Gemini com busca + docs/pesquisa/referencias_shorts.md. Escolher a história pelo que já provou que prende (views/curtidas da referência).
+
+## 2. Regras visuais (parametrizadas: o QA reprova se faltar)
+1. Ninguém flutua: personagem e objeto ficam APOIADOS em chão, mesa, cadeira ou parede, com sombra de contato embaixo. Exceção só se a história pede (voo, queda, fantasma), escrita no cenas.json ("flutua": "motivo").
+2. Fundo conversa com a fala: cada cena do cenas.json declara "lugar" e "liga_com" (a frase ou o elemento da fala que esse fundo mostra). Se a fala diz "sorvete na praia" o fundo é a praia com o sorvete; se diz "açaí", aparece o açaí num lugar que faça sentido (lanchonete, tigela na mesa), nunca fundo liso colorido com personagem solto.
+3. Personagem só entra se está na história naquele momento (nada de vovó Turbo aparecendo sem papel na fala).
+4. Objeto é desenhado, nunca um retângulo com a palavra escrita ("PANETONE" num bloco é proibido): caixa de panetone tem forma, cor, laço e desenho; se faltar o objeto na biblioteca, cria-se no kit2d (forma + 2 tons + brilho), registrado em kit2d/CENAS.md.
+5. Profundidade "2D com cara de 3D" sem render 3D: chão com perspectiva, 3 camadas (fundo, personagem, objeto de primeiro plano que pode tapar parte do personagem, como a mesa na frente da vovó), sombreamento em 2 tons + luz de borda, sombra de contato, leve desfoque no fundo.
+6. Câmera na altura dos olhos do personagem; enquadramento de plano médio ou close; cenário do adulto (cozinha, escritório, rua, prédio).
+7. Final: a tela final tem que fazer sentido com a última fala (o dilema aparece com os dois lados DESENHADOS no lugar certo).
+
+## 3. Referências (sempre consultar antes de roteirizar H e antes do QA visual)
+docs/pesquisa/referencias_shorts.md: links de shorts de sucesso por tipo, com o que observar. O Gemini assiste por link (kit/gemini.py video com a URL do YouTube) e grava a ficha; se falhar, Chrome sem som.
+
+## 4. Publicar mesmo abaixo do QA (Lucas, 30/11)
+- Nota baixa do Gemini ou REPROVA de gosto do QA-Claude NÃO travam: publica marcado "abaixo_do_qa" no meta.json, para comparar depois com os números.
+- CORRIGE do QA-Claude TEM que ser corrigido antes de postar (1 rodada; reconferência registrada).
+- Travam sempre (regras duras): tema proibido, fato falso, nome/personagem com direito autoral, defeito técnico (tamanho, resolução, áudio estourado, legenda faltando) e veto do Lucas. O QA-Claude escreve "REGRA DURA:" quando reprova por um desses.
+
+## 5. Melhora contínua visível
+Todo handover de produção traz a linha "MUDOU HOJE:" com 1 melhoria concreta aplicada (motor, roteiro, QA ou guarda) e a métrica que vai dizer se funcionou. Sem essa linha, o dia está incompleto.

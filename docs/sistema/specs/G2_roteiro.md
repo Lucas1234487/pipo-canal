@@ -21,7 +21,7 @@ roteiro.json (formato do kit/tts.py, "trim": true, voz: Thalita para A, masculin
 - Pergunta final respondível em até 3 palavras.
 
 ## Formato HISTÓRIA COM REGRA INVENTADA (pedido do Lucas, 24/11; vale para todos os vídeos desse tipo)
-Inspiração: os vídeos de IA que viralizam. Um mundo quase real, com UMA regra inventada (ex.: dá para trocar partes do corpo; quem passa um dia sem sorrir envelhece um ano). Não copie regras de vídeos que já existem: o Lucas reconhece (a do "nome que dá tempo de vida" já existe, proibida).
+DESDE 30/11 O PILAR H É "HISTÓRIA INSPIRADA": siga docs/sistema/08_HISTORIAS_E_VISUAL.md §1 (história consolidada + regra escondida + plot twist + prende no 1º segundo); o texto abaixo vale só no que não conflitar. Inspiração antiga: os vídeos de IA que viralizam. Um mundo quase real, com UMA regra inventada (ex.: dá para trocar partes do corpo; quem passa um dia sem sorrir envelhece um ano). Não copie regras de vídeos que já existem: o Lucas reconhece (a do "nome que dá tempo de vida" já existe, proibida).
 1. Abre com algo verdadeiro para aprender (1 frase, fato com 2 fontes em fatos.md) ligado à regra.
 2. "Agora imagina um mundo com uma regra:" + a regra (carimbo/texto grande).
 3. Um personagem comum (Pedro, Ana...) sofre a regra no dia a dia; um contador visível mostra o custo.

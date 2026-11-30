@@ -17,7 +17,7 @@ def pasta(qa, gem=GEM_OK, meta=None):
     os.rename(d, d2)
     open(os.path.join(d2, "qa_claude.md"), "w").write(qa)
     open(os.path.join(d2, "avaliacao_gemini.md"), "w").write(gem)
-    json.dump(meta or {"aposta": "seguro"}, open(os.path.join(d2, "meta.json"), "w"))
+    json.dump(meta or {"aposta": "seguro", "melhoria_aplicada": "x"}, open(os.path.join(d2, "meta.json"), "w"))
     return d2
 
 
@@ -150,6 +150,37 @@ def test_qa_pipo_em_cima_do_botao_reprova():
 def test_qa_pipo_roca_texto_so_alerta():
     rep = _qa_fake({str(i): {"pipo": [0.40, 0.40, 0.60, 0.58], "texto_t": [0.30, 0.30, 0.70, 0.42]} for i in range(20)}, [0.2, 0.62, 0.8, 0.68])
     assert "encostando em texto/botao" in rep and "em cima de texto" not in rep
+
+
+
+def test_reprova_de_gosto_nao_trava():
+    d = pasta("## VEREDITO: REPROVA\nfundo fraco")
+    R = guardrails.checa(d)
+    assert not [i for i in R.itens if i[1] == "qa_claude" and i[0] == "FALHA"]
+    assert [i for i in R.itens if i[1] == "abaixo_do_qa"]
+
+
+def test_reprova_regra_dura_trava():
+    assert item(pasta("## VEREDITO: REPROVA\nREGRA DURA: personagem com direito autoral"), "qa_claude") == "FALHA"
+
+
+def test_corrige_sem_correcao_trava():
+    assert item(pasta("## VEREDITO: CORRIGE\n1. fundo sem relação"), "qa_claude") == "FALHA"
+
+
+def test_gemini_baixo_nao_trava():
+    R = guardrails.checa(pasta("## VEREDITO: APROVA", gem=GEM_BAIXA.replace("7 / 10", "5 / 10")))
+    assert [i for i in R.itens if i[1] == "abaixo_do_qa" and i[0] == "AVISO"]
+
+
+def test_pontuacao_visual_nao_entra_na_media():
+    n, _ = guardrails.notas_gemini(pasta("x", gem="Nota: 8 / 10\nPontuação visual: 3 de 10\n"))
+    assert n == [8.0]
+
+
+
+def test_sem_melhoria_aplicada_trava():
+    assert item(pasta("## VEREDITO: APROVA", meta={"aposta": "seguro"}), "melhoria_aplicada") == "FALHA"
 
 
 if __name__ == "__main__":
