@@ -1,3 +1,5 @@
+> 30/11: leia também docs/sistema/08_HISTORIAS_E_VISUAL.md (H história inspirada, visual, 36 decisões do Lucas) e docs/diretor/ESCADA_DE_MELHORIA.md. O Diretor define aqui a meta que diz "está dando certo" e mostra ao Lucas na semanal.
+
 # 06. Crescimento: furar a bolha e chegar no dinheiro (Lucas, 26/11; texto original em docs/diretor/pedidos_lucas/2026-11-26_furar_a_bolha.md)
 
 Objetivo número 1 do Diretor: CRESCER (seguidores acima de tudo, depois views, retenção, compartilhamentos, comentários, curtidas) até monetizar nas 3 redes. Toda sessão (produção, vigia, semanal) pergunta: "o que eu faço hoje que aumenta a chance de um vídeo estourar?". Os exemplos do Lucas são o mínimo, não o teto.
