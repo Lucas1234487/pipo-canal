@@ -95,7 +95,7 @@ def _fcab(P, a):
 
 
 # ======================================================================== poses
-POSES = ("em_pe", "sentado", "mao_na_cintura", "bracos_cruzados", "maos_na_cabeca", "acenando", "apontando", "comemorando", "muque", "correndo", "caido")
+POSES = ("em_pe", "sentado", "mao_na_cintura", "bracos_cruzados", "maos_na_cabeca", "acenando", "apontando", "comemorando", "muque", "correndo", "caido", "deitado")
 
 
 def _ik(S, T, a, b, dobra):
@@ -1680,15 +1680,19 @@ def desenha_humano2(ctx, st, t, seed):
         ox += math.sin(t * 60) * 1.8
 
     # "caido": o corpo todo deita no chão (cabeça para a esquerda) e rola de um lado para o outro (o cai-cai)
-    kc = 1.0 if pose == "caido" else 0.0
+    kc = 1.0 if pose in ("caido", "deitado") else 0.0
     if prev:
-        k0 = 1.0 if prev == "caido" else 0.0
+        k0 = 1.0 if prev in ("caido", "deitado") else 0.0
         kc = k0 + (kc - k0) * k
     ctx.save()
     if kc > 0:
         dy = (P["chao"] - P["ow"] * 0.75 - P["hy"]) * kc
-        ctx.translate((70 + 14 * math.sin(t * 7)) * kc, dy)
-        ctx.translate(0, P["hy"]); ctx.rotate(-math.pi / 2 * kc + 0.09 * math.sin(t * 7) * kc); ctx.translate(0, -P["hy"])
+        if pose == "deitado":   # deitado de costas na cama: sem rolar, só respira (a cabeça sobe e desce de leve); `inclina` (rad) ajusta o ângulo
+            ctx.translate(70 * kc, dy + math.sin(t * 2.2) * 2.5 * kc)
+            ctx.translate(0, P["hy"]); ctx.rotate(-math.pi / 2 * kc * (1 - 0.06) + st.get("inclina", 0.0) * kc); ctx.translate(0, -P["hy"])
+        else:
+            ctx.translate((70 + 14 * math.sin(t * 7)) * kc, dy)
+            ctx.translate(0, P["hy"]); ctx.rotate(-math.pi / 2 * kc + 0.09 * math.sin(t * 7) * kc); ctx.translate(0, -P["hy"])
     # 1. atrás de tudo: banco, cabelo de trás, mochila
     if st.get("assento", True):
         _banco(ctx, P, ks, seed + 200)
@@ -1837,5 +1841,5 @@ def desenha_humano2(ctx, st, t, seed):
         yb = P["hy"] + (P["chao"] - P["ow"] * 0.75 - P["hy"])
         cab_x = -(P["hy"] - hc) + 70
         return {"corpo": (cab_x - ry * vol - 20, yb - P["ow"] - 40, P["chao"] - P["hy"] + 40, P["chao"] + 22),
-                "rosto": (cab_x - ry, yb - rx, cab_x + ry, yb + rx)}
+                "rosto": (cab_x - ry, yb - rx, cab_x + ry, yb - rx + 1.1 * rx)}   # altura ~0,55 do rosto real: o QA estica a caixa de rosto por 1/0,55
     return {"corpo": (-larg, topo, larg, P["chao"] + 22), "rosto": rosto}

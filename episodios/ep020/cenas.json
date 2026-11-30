@@ -1,0 +1,2076 @@
+{
+ "paleta": "noite",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   15.9,
+   16.67
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): plano aberto",
+   "liga_com": "Esse zumbido no seu ouvido não é ataque",
+   "deriva": 0.0,
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "surpreso",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.01,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ]
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5002,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 0.54,
+       "faz": "sobrancelha",
+       "para": 1.1
+      },
+      {
+       "em": 1.97,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 2.4699999999999998,
+       "faz": "squash",
+       "forca": 0.1
+      }
+     ]
+    },
+    {
+     "id": "mq",
+     "tipo": "pernilongo",
+     "x": 0.45,
+     "y": 0.45,
+     "escala": 0.95,
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.3,
+        0.46
+       ],
+       "dur": 1.3,
+       "curva": "suave"
+      }
+     ],
+     "ondas": true,
+     "expressao": "decidida",
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.165,
+     "texto": "ZZZZ = CANTADA?",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.5,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): close na orelha",
+   "liga_com": "É uma cantada",
+   "deriva": 0.0,
+   "zoom": 1.5,
+   "cx": 0.36,
+   "cy": 0.55,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "surpreso",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.56,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ]
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "mq",
+     "tipo": "pernilongo",
+     "x": 0.3,
+     "y": 0.46,
+     "escala": 0.95,
+     "acoes": [
+      {
+       "em": 3.46,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 3.56,
+       "faz": "soco",
+       "forca": 0.12
+      }
+     ],
+     "ondas": true,
+     "expressao": "decidida",
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "cor",
+     "tipo": "coracao",
+     "flutua": "ícone explicativo",
+     "x": 0.36,
+     "y": 0.4,
+     "escala": 0.5,
+     "acoes": [
+      {
+       "em": 3.61,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "fofo"
+      },
+      {
+       "em": 3.61,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.36,
+     "y": 0.3267,
+     "texto": "É UMA CANTADA",
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.24,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 4.41,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): close na cabeceira",
+   "liga_com": "O som é a asa dele batendo centenas de vezes por segundo",
+   "deriva": 0.0,
+   "zoom": 1.35,
+   "cx": 0.57,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "surpreso",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5002,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 4.51,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 5.1,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 6.05,
+       "faz": "sobrancelha",
+       "para": 1.15
+      },
+      {
+       "em": 7.19,
+       "faz": "pula",
+       "altura": 24
+      }
+     ]
+    },
+    {
+     "id": "mq",
+     "tipo": "pernilongo",
+     "x": 0.52,
+     "y": 0.3954,
+     "escala": 0.85,
+     "acoes": [
+      {
+       "em": 4.41,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.2
+      },
+      {
+       "em": 5.69,
+       "faz": "muda",
+       "prop": "batida",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 5.69,
+       "faz": "muda",
+       "prop": "ondas",
+       "para": 1,
+       "dur": 0.01
+      }
+     ],
+     "pousado": true,
+     "batida": 0.2,
+     "expressao": "neutro"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.57,
+     "y": 0.2519,
+     "texto": "ASA BATENDO...",
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.5600000000000005,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 5.9,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.57,
+     "y": 0.2667,
+     "valor": 0,
+     "sufixo": " x",
+     "tam": 89,
+     "casas": 0,
+     "acoes": [
+      {
+       "em": 6.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 6.08,
+       "faz": "conta",
+       "para": 500,
+       "dur": 1.1,
+       "som": "tique"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.57,
+     "y": 0.3296,
+     "texto": "POR SEGUNDO",
+     "tam": 41,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 7.96,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): plano da janela, macho e fêmea no parapeito",
+   "liga_com": "Macho e fêmea mudam o tom do zumbido até afinar",
+   "deriva": 0.0,
+   "zoom": 1.2,
+   "cx": 0.62,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5002,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 7.96,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 8.06,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 8.87,
+       "faz": "sobrancelha",
+       "para": 1.1
+      },
+      {
+       "em": 10.19,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 11.27,
+       "faz": "pula",
+       "altura": 24
+      }
+     ]
+    },
+    {
+     "id": "macho",
+     "tipo": "pernilongo",
+     "x": 0.72,
+     "y": 0.2875,
+     "escala": 0.5,
+     "acoes": [
+      {
+       "em": 8.06,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ],
+     "pousado": true,
+     "sexo": "macho",
+     "batida": 0.8,
+     "expressao": "feliz",
+     "ondas": true
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.88,
+     "y": 0.2875,
+     "escala": 0.5,
+     "acoes": [
+      {
+       "em": 8.52,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ],
+     "pousado": true,
+     "lacinho": true,
+     "batida": 0.8,
+     "expressao": "feliz",
+     "espelha": true,
+     "ondas": true
+    },
+    {
+     "id": "notas",
+     "tipo": "notas",
+     "flutua": "notas musicais do dueto",
+     "x": 0.8,
+     "y": 0.255,
+     "escala": 0.5,
+     "u": 0.0,
+     "acoes": [
+      {
+       "em": 8.87,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 8.969999999999999,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.870000000000001,
+       "curva": "suave"
+      },
+      {
+       "em": 10.79,
+       "faz": "soco",
+       "forca": 0.2,
+       "som": "certo",
+       "volume": 0.6
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.2208,
+     "texto": "AFINAM O TOM",
+     "tam": 57,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.77,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): enxame do lado de fora da janela",
+   "liga_com": "É assim que o casal se acha no meio do enxame",
+   "deriva": 0.0,
+   "zoom": 1.6,
+   "cx": 0.68,
+   "cy": 0.31,
+   "elementos": [
+    {
+     "id": "macho",
+     "tipo": "pernilongo",
+     "x": 0.72,
+     "y": 0.2875,
+     "escala": 0.5,
+     "acoes": [],
+     "pousado": true,
+     "sexo": "macho",
+     "batida": 0.8,
+     "expressao": "feliz"
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.88,
+     "y": 0.2875,
+     "escala": 0.5,
+     "acoes": [],
+     "pousado": true,
+     "lacinho": true,
+     "batida": 0.8,
+     "expressao": "feliz",
+     "espelha": true
+    },
+    {
+     "id": "en0",
+     "tipo": "pernilongo",
+     "x": 0.8511279352349042,
+     "y": 0.2323504988432043,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.1,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.8233018512725289,
+        0.25855394853759284
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": false,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en1",
+     "tipo": "pernilongo",
+     "x": 0.7219654894977954,
+     "y": 0.2262871043527187,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.15,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.8509891389332958,
+        0.2546556448883653
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": true,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en2",
+     "tipo": "pernilongo",
+     "x": 0.7845881338498444,
+     "y": 0.17032537045506838,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.2,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.7523046124081914,
+        0.26926056153327954
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": false,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en3",
+     "tipo": "pernilongo",
+     "x": 0.690649559982236,
+     "y": 0.18829669786191477,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.25,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.8600078215907001,
+        0.20392809070227905
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": true,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en4",
+     "tipo": "pernilongo",
+     "x": 0.7117305144664886,
+     "y": 0.18802847798947114,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.299999999999999,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.8517271689792226,
+        0.19026825725621685
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": false,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en5",
+     "tipo": "pernilongo",
+     "x": 0.7554743586372201,
+     "y": 0.22532206045196912,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.35,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.831117014052933,
+        0.20905363029682605
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": true,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en6",
+     "tipo": "pernilongo",
+     "x": 0.6862931966876139,
+     "y": 0.21878519318340034,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.4,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.6770194306996705,
+        0.16134299673177432
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": false,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en7",
+     "tipo": "pernilongo",
+     "x": 0.708067508121465,
+     "y": 0.23321258672871908,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.45,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.726694484211599,
+        0.23282997720549958
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": true,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "en8",
+     "tipo": "pernilongo",
+     "x": 0.7026698893665627,
+     "y": 0.164123626565058,
+     "escala": 0.12,
+     "acoes": [
+      {
+       "em": 12.5,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.3,
+       "faz": "move",
+       "para": [
+        0.674668945472767,
+        0.234694045395219
+       ],
+       "dur": 2.4,
+       "curva": "suave"
+      }
+     ],
+     "expressao": "neutro",
+     "espelha": false,
+     "batida": 1.0,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "cor",
+     "tipo": "coracao",
+     "flutua": "ícone explicativo",
+     "x": 0.8,
+     "y": 0.255,
+     "escala": 0.5,
+     "acoes": [
+      {
+       "em": 12.7,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "fofo"
+      },
+      {
+       "em": 12.75,
+       "faz": "pula",
+       "altura": 12
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.68,
+     "y": 0.1006,
+     "texto": "NO MEIO DO ENXAME",
+     "tam": 41,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.56,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 14.86,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): plano aberto, macho na flor do vaso da janela",
+   "liga_com": "Mas quem pica é só a fêmea",
+   "deriva": 0.0,
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "cansado",
+     "camada": "meio",
+     "acoes": [],
+     "palpebra": 1.0
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5002,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 14.86,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 15.54,
+       "faz": "sobrancelha",
+       "para": 1.2
+      },
+      {
+       "em": 15.87,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 5
+      },
+      {
+       "em": 16.22,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 1.0
+      },
+      {
+       "em": 16.22,
+       "faz": "move",
+       "para": [
+        0.75,
+        0.5188
+       ],
+       "dur": 0.05
+      },
+      {
+       "em": 16.72,
+       "faz": "pula",
+       "altura": 26
+      }
+     ]
+    },
+    {
+     "id": "macho",
+     "tipo": "pernilongo",
+     "x": 0.65,
+     "y": 0.215,
+     "escala": 0.3,
+     "acoes": [],
+     "pousado": true,
+     "sexo": "macho",
+     "bebe": true,
+     "tromba": 60,
+     "batida": 0.3,
+     "expressao": "feliz"
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.45,
+     "y": 0.4,
+     "escala": 0.75,
+     "acoes": [
+      {
+       "em": 16.22,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 16.22,
+       "faz": "move",
+       "para": [
+        0.4,
+        0.44
+       ],
+       "dur": 1.2
+      }
+     ],
+     "lacinho": true,
+     "expressao": "decidida",
+     "ondas": true,
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.165,
+     "texto": "SÓ A FÊMEA PICA",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 15.54,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.22,
+     "faz": "flash",
+     "dur": 0.22
+    },
+    {
+     "em": 16.22,
+     "faz": "soco",
+     "forca": 0.1
+    },
+    {
+     "em": 16.22,
+     "faz": "treme",
+     "dur": 0.3,
+     "forca": 14
+    }
+   ]
+  },
+  {
+   "em": 17.46,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): close na fêmea sobre a cama",
+   "liga_com": "Ela precisa de sangue pra fazer os ovos",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.45,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5188,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 17.46,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 18.23,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 19.12,
+       "faz": "pula",
+       "altura": 26
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.42,
+     "y": 0.34,
+     "escala": 1.0,
+     "acoes": [
+      {
+       "em": 17.46,
+       "faz": "move",
+       "para": [
+        0.4,
+        0.36
+       ],
+       "dur": 2.0,
+       "curva": "suave"
+      },
+      {
+       "em": 18.23,
+       "faz": "soco",
+       "forca": 0.1
+      }
+     ],
+     "lacinho": true,
+     "expressao": "decidida",
+     "espelha": true,
+     "ondas": false,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "gota",
+     "tipo": "gota",
+     "flutua": "ícone explicativo",
+     "x": 0.205,
+     "y": 0.425,
+     "escala": 0.75,
+     "acoes": [
+      {
+       "em": 18.23,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      },
+      {
+       "em": 18.330000000000002,
+       "faz": "pula",
+       "altura": 10
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "seta",
+     "tipo": "seta",
+     "flutua": "ícone explicativo",
+     "x": 0.27,
+     "y": 0.445,
+     "vetor": [
+      150,
+      -20
+     ],
+     "progresso": 0.0,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.57,
+       "faz": "muda",
+       "prop": "progresso",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "ovos",
+     "tipo": "ovos",
+     "x": 0.5,
+     "y": 0.4174,
+     "escala": 0.75,
+     "acoes": [
+      {
+       "em": 19.12,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 19.17,
+       "faz": "squash",
+       "forca": 0.15
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.1923,
+     "texto": "SANGUE = OVOS",
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.13,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.93,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): pessoa dormindo de boca aberta, nuvem de ar até a orelha",
+   "liga_com": "E ela te acha pelo gás carbônico da sua respiração",
+   "deriva": 0.0,
+   "zoom": 1.45,
+   "cx": 0.36,
+   "cy": 0.56,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "cansado",
+     "camada": "meio",
+     "acoes": [],
+     "palpebra": 1.0
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ar",
+     "tipo": "nuvem_ar",
+     "flutua": "ar da respiração",
+     "x": 0.27,
+     "y": 0.575,
+     "escala": 0.55,
+     "vetor": [
+      -10,
+      -150
+     ],
+     "rotulo": "CO2",
+     "ritmo": 1.4,
+     "vida": 1.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.889999999999997,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.25,
+       "som": "whoosh",
+       "volume": 0.25
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.62,
+     "y": 0.34,
+     "escala": 0.6,
+     "acoes": [
+      {
+       "em": 20.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      },
+      {
+       "em": 20.33,
+       "faz": "move",
+       "para": [
+        0.35,
+        0.43
+       ],
+       "dur": 2.5199999999999996,
+       "curva": "suave"
+      }
+     ],
+     "lacinho": true,
+     "expressao": "decidida",
+     "ondas": true,
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.36,
+     "y": 0.329,
+     "texto": "CO2 DA SUA RESPIRAÇÃO",
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.99,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 22.95,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): close na orelha, a fêmea chega",
+   "liga_com": "bem do lado da orelha",
+   "deriva": 0.0,
+   "zoom": 1.9,
+   "cx": 0.3,
+   "cy": 0.52,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.466,
+     "escala": 0.75,
+     "pose": "deitado",
+     "expressao": "cansado",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 23.97,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.0,
+       "dur": 0.1
+      },
+      {
+       "em": 23.97,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "palpebra": 1.0
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.53,
+     "y": 0.7031,
+     "largura": 440,
+     "altura": 290,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ar",
+     "tipo": "nuvem_ar",
+     "flutua": "ar da respiração",
+     "x": 0.27,
+     "y": 0.575,
+     "escala": 0.55,
+     "vetor": [
+      -10,
+      -150
+     ],
+     "rotulo": "CO2",
+     "ritmo": 1.4,
+     "vida": 1.7,
+     "camada": "topo",
+     "pode_sobrepor": true
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.36,
+     "y": 0.45,
+     "escala": 0.8,
+     "acoes": [
+      {
+       "em": 22.95,
+       "faz": "move",
+       "para": [
+        0.3,
+        0.485
+       ],
+       "dur": 1.5,
+       "curva": "suave"
+      },
+      {
+       "em": 23.97,
+       "faz": "soco",
+       "forca": 0.12
+      }
+     ],
+     "lacinho": true,
+     "expressao": "decidida",
+     "ondas": true,
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.3,
+     "y": 0.3437,
+     "texto": "BEM NA ORELHA",
+     "tam": 36,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.19,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 24.67,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "3:00",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): close no criado-mudo, despertador marcando 3:00",
+   "liga_com": "o que zumbe no seu ouvido de madrugada",
+   "deriva": 0.0,
+   "zoom": 1.8,
+   "cx": 0.72,
+   "cy": 0.58,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5188,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 24.67,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 25.87,
+       "faz": "sobrancelha",
+       "para": 1.1
+      },
+      {
+       "em": 26.99,
+       "faz": "pula",
+       "altura": 26
+      },
+      {
+       "em": 27.49,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6144,
+     "y": 0.4133,
+     "texto": "3:00 DA MANHÃ",
+     "tam": 34,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 26.889999999999997,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 26.99,
+     "faz": "soco",
+     "forca": 0.07
+    }
+   ]
+  },
+  {
+   "em": 27.54,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "3:00",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): pessoa puxa o lençol até o nariz, a fêmea com guardanapo e garfo",
+   "liga_com": "é ela. Com fome",
+   "deriva": 0.0,
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "ancora": "cama",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "nervoso",
+     "acoes": [
+      {
+       "em": 28.72,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ]
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.37,
+     "y": 0.6927,
+     "largura": 520,
+     "altura": 240,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.79,
+       "faz": "muda",
+       "prop": "altura",
+       "para": 400,
+       "dur": 0.9,
+       "curva": "suave",
+       "som": "slide",
+       "volume": 0.4
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5188,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 27.59,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 28.72,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 28.94,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.66,
+     "y": 0.35,
+     "escala": 0.85,
+     "acoes": [
+      {
+       "em": 27.54,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      },
+      {
+       "em": 27.59,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.38
+       ],
+       "dur": 2.0
+      }
+     ],
+     "lacinho": true,
+     "guardanapo": true,
+     "garfo": true,
+     "expressao": "decidida",
+     "ondas": true,
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.165,
+     "texto": "COM FOME!",
+     "tam": 84,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 28.72,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 29.68,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): pessoa sentada na cama dá tapa na própria orelha",
+   "liga_com": "Manda pra quem passa a noite dando tapa na própria orelha",
+   "deriva": 0.0,
+   "zoom": 1.2,
+   "cx": 0.55,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "ancora": "cama",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "cansado",
+     "acoes": [
+      {
+       "em": 31.19,
+       "faz": "pose",
+       "para": "acenando"
+      },
+      {
+       "em": 31.44,
+       "faz": "expressao",
+       "para": "bravo"
+      }
+     ]
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.37,
+     "y": 0.6927,
+     "largura": 520,
+     "altura": 150,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5188,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 29.68,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 30.83,
+       "faz": "squash",
+       "forca": 0.1
+      },
+      {
+       "em": 31.44,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 32.21,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "femea",
+     "tipo": "pernilongo",
+     "x": 0.62,
+     "y": 0.35,
+     "escala": 0.6,
+     "acoes": [
+      {
+       "em": 31.490000000000002,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "assustado"
+      },
+      {
+       "em": 31.560000000000002,
+       "faz": "move",
+       "para": [
+        1.2,
+        0.18
+       ],
+       "dur": 0.9,
+       "curva": "rapido"
+      }
+     ],
+     "lacinho": true,
+     "expressao": "decidida",
+     "ondas": true,
+     "espelha": true,
+     "flutua": "voo do pernilongo"
+    },
+    {
+     "id": "est",
+     "tipo": "estrelas",
+     "flutua": "estrelinhas do tapa",
+     "x": 0.475,
+     "y": 0.42,
+     "escala": 0.85,
+     "acoes": [
+      {
+       "em": 31.44,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 32.19,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.2208,
+     "texto": "MARCA QUEM FAZ ISSO",
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 29.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 31.39,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.2208,
+     "texto": "TAPA!",
+     "tam": 93,
+     "cor": "#FF5A3C",
+     "acoes": [
+      {
+       "em": 31.44,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 31.44,
+     "faz": "soco",
+     "forca": 0.1
+    },
+    {
+     "em": 31.44,
+     "faz": "treme",
+     "dur": 0.3,
+     "forca": 16
+    }
+   ]
+  },
+  {
+   "em": 32.87,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "quarto_v2": true,
+   "hora_despertador": "3:00",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito): final, ventilador de chão à esquerda e mão com chinelo à direita",
+   "liga_com": "E aí: ventilador ou chinelo?",
+   "deriva": 0.0,
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "eu",
+     "tipo": "humano",
+     "ancora": "cama",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "nervoso",
+     "acoes": [
+      {
+       "em": 34.42,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ]
+    },
+    {
+     "id": "lenc",
+     "tipo": "lencol",
+     "x": 0.37,
+     "y": 0.6927,
+     "largura": 520,
+     "altura": 210,
+     "cor": "#8FA8F2",
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.5188,
+     "escala": 0.42,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 32.87,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 33.69,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 34.42,
+       "faz": "pula",
+       "altura": 28
+      },
+      {
+       "em": 34.92,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "vent",
+     "tipo": "ventilador_chao",
+     "x": 0.2,
+     "y": 0.6106,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 32.919999999999995,
+       "faz": "entra",
+       "jeito": "desliza_esq",
+       "dur": 0.45,
+       "som": "whoosh",
+       "volume": 0.3
+      }
+     ]
+    },
+    {
+     "id": "chi",
+     "tipo": "chinelo",
+     "x": 0.5,
+     "y": 0.3,
+     "escala": 0.8,
+     "rot": -60,
+     "alcance": 1.6,
+     "bate": true,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 34.34,
+       "faz": "entra",
+       "jeito": "desliza_dir",
+       "dur": 0.4,
+       "som": "whoosh",
+       "volume": 0.3
+      },
+      {
+       "em": 34.42,
+       "faz": "gira",
+       "para": -75,
+       "dur": 0.2
+      },
+      {
+       "em": 34.67,
+       "faz": "gira",
+       "para": -60,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "tipo": "botao",
+     "icone": "ventilador",
+     "rotulo": "VENTILADOR",
+     "tam": 36,
+     "x": 0.27,
+     "y": 0.165,
+     "largura": 470,
+     "altura": 150,
+     "cor": "#2B7BE4",
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 33.69,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "tipo": "botao",
+     "icone": "chinelo",
+     "rotulo": "CHINELO",
+     "tam": 40,
+     "x": 0.76,
+     "y": 0.165,
+     "largura": 420,
+     "altura": 150,
+     "cor": "#2FA84F",
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 34.42,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ]
+    },
+    {
+     "id": "vs",
+     "tipo": "texto",
+     "x": 0.515,
+     "y": 0.165,
+     "texto": "x",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 34.34,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/pernilongo-cc0/zumbido_chega.wav",
+   0.0,
+   0.22
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/zumbido.wav",
+   2.45,
+   0.14
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/zumbido.wav",
+   5.0,
+   0.16
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/zumbido_duo.wav",
+   9.5,
+   0.2
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   14.32,
+   0.6
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   16.15,
+   1.1
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   16.15,
+   2.0
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/zumbido_chega.wav",
+   20.9,
+   0.15
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/zumbido.wav",
+   23.1,
+   0.22
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   26.7,
+   0.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   27.15,
+   0.5
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/eat_04.ogg",
+   28.95,
+   0.3
+  ],
+  [
+   "assets/sfx/pernilongo-cc0/tapa.wav",
+   31.44,
+   0.9
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/ooh.ogg",
+   31.490000000000002,
+   0.25
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   34.42,
+   0.5
+  ]
+ ]
+}

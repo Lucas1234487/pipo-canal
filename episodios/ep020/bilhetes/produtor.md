@@ -1,0 +1,4 @@
+# Bilhete do produtor ep020 (C, pernilongo)
+MUDOU HOJE: motor kit2d com sombra de contato automática (elipse alpha 0,35 na base de humano/pipo/bicho/objetos apoiados; desliga com flutua/sombra_contato:false) e objeto novo `pernilongo` (+ ventilador_chao, chinelo, flor_vaso, ovos, nuvem_ar, despertador, notas, coracao, gota, estrelas, lencol, pose deitado, quarto_v2 com chão em perspectiva, câmera cx/cy). Teste: kit2d/testes/sombra_contato/teste_sombra.py (6 conferências por pixel, PASSOU). Métrica: retenção 3 s e QA visual sem 'flutua'.
+Vídeo: 35,4 s, um quarto só (13 cenas, cada uma com lugar/liga_com), estouro em 16,22 s (flash+soco+riser+silêncio 0,3 s, sem zoom_blur), música misterio, 22 dB voz x música. Sons novos gerados por nós: assets/sfx/pernilongo-cc0 (kit/sfx_procedural.py --pernilongo).
+Riscos: chinelo cobre parte da Pipo no final; chão em perspectiva é leve; pessoa deitada é a pose caido girada (rosto de lado).

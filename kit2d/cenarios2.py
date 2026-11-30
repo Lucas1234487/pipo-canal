@@ -576,12 +576,48 @@ def frente_escritorio(ctx, S):
 
 
 # ---------- QUARTO
+def _chao_perspectiva(ctx, S, y0, cor):
+    """Chão de tábuas em perspectiva: as juntas convergem para um ponto de fuga no meio da parede e o espaçamento cresce para perto da câmera."""
+    forma(ctx, [(-20, y0), (W + 20, y0), (W + 20, H + 20), (-20, H + 20)], cor, sombra=False, seed=S.seed + 3)
+    fx, fy = W / 2, y0 - 760
+    for k in range(-9, 10):                      # juntas longas (tábuas) saindo do fundo
+        xb = W / 2 + k * 190
+        traco(ctx, [(fx + (xb - fx) * (y0 - fy) / (H - fy) * 0.0 + (xb - fx) * (y0 - fy) / (H - fy), y0), (xb, H + 20)], lw=4, alpha=0.32, seed=S.seed + 20 + k, amp=0.4)
+    yy, passo = y0, 46.0
+    while yy < H:                                # emendas transversais cada vez mais espaçadas
+        traco(ctx, [(-10, yy), (W + 10, yy)], lw=3 + (yy - y0) / 160, alpha=0.2 + 0.1 * (yy - y0) / (H - y0), seed=S.seed + 4 + int(yy), amp=0.5)
+        yy += passo; passo *= 1.22
+    g = cairo.LinearGradient(0, y0, 0, H)        # mais escuro longe, mais claro perto da câmera (luz do abajur)
+    g.add_color_stop_rgba(0, 0, 0, 0.1, 0.35); g.add_color_stop_rgba(1, 0, 0, 0.1, 0.0)
+    ctx.rectangle(0, y0, W, H - y0); ctx.set_source(g); ctx.fill()
+
+
+def _vaso_flor_janela(ctx, S, x, y):
+    """Vaso com flor apoiado no parapeito (y = base). Entra depois do vidro da janela (S.apos), com a mesma luz de noite aplicada por máscara."""
+    import objetos_quarto as OQ
+
+    def desenha(ctx):
+        ctx.save(); ctx.translate(x, y - OQ.BASE_VASO * 0.7); ctx.scale(0.7, 0.7)
+        ctx.push_group()
+        OQ.desenha_flor_vaso(ctx, {"brilha": True}, S.tv, S.pal, S.seed + 90)
+        pat = ctx.pop_group()
+        ctx.set_source(pat); ctx.paint()
+        if S.T:
+            ctx.set_operator(cairo.OPERATOR_MULTIPLY); ctx.set_source_rgb(*mix(S.T, (1, 1, 1), 0.25)); ctx.mask(pat)
+        ctx.restore()
+    S.apos.append(desenha)
+
+
 def fundo_quarto(ctx, S):
     bg, bg2, a1, a2, a3 = S.pal
+    v2 = bool(S.opts.get("quarto_v2"))
     ctx.set_source_rgb(*bg); ctx.paint()
     _papel_parede(ctx, S, bg2, passo=110, tipo="bolinhas")
     _rodape(ctx, S, 1380, bg)
-    _chao_tacos(ctx, S, 1380, MADEIRA_ESC)
+    if v2:
+        _chao_perspectiva(ctx, S, 1380, MADEIRA_ESC)
+    else:
+        _chao_tacos(ctx, S, 1380, MADEIRA_ESC)
     forma(ctx, pts_elipse(560, 1560, 420, 80, 24), a1, sombra=False, seed=S.seed + 5)
     _janela(ctx, S, 640, 250, 320, 360, cortina=True)
     forma(ctx, pts_ret(90, 300, 280, 360, 10), a1, seed=S.seed + 4)                          # pôster
@@ -593,11 +629,19 @@ def fundo_quarto(ctx, S):
     forma(ctx, pts_ret(70, 990, 280, 140, 60), BRANCO, seed=S.seed + 8)                      # travesseiro
     _coberta(ctx, S, lambda c: c)
     # criado-mudo + abajur + despertador
-    forma(ctx, pts_ret(800, 1080, 220, 300, 14), MADEIRA, seed=S.seed + 9)
-    traco(ctx, [(860, 1230), (960, 1230)], lw=8, seed=S.seed + 10)
+    nx, nw = (780, 260) if v2 else (800, 220)          # v2: criado-mudo mais largo (cabe a Pipo e o despertador)
+    forma(ctx, pts_ret(nx, 1080, nw, 300, 14), MADEIRA, seed=S.seed + 9)
+    traco(ctx, [(nx + 60 + (20 if v2 else 0), 1230), (nx + 160 + (30 if v2 else 0), 1230)], lw=8, seed=S.seed + 10)
     _abajur(ctx, S, 870, 1080, a3, s=0.8)
-    forma(ctx, pts_ret(940, 1020, 70, 60, 14), a1, seed=S.seed + 11, sombra_off=(5, 5))
-    _ventilador(ctx, S, 540, 110, 0.85)
+    if v2:   # despertador digital desenhado no criado-mudo (hora em "hora_despertador") e vaso com flor no parapeito; sem ventilador de teto
+        import objetos_quarto as OQ
+        ctx.save(); ctx.translate(972, 1080 - OQ.BASE_DESP * 0.5); ctx.scale(0.5, 0.5)
+        OQ.desenha_despertador(ctx, {"hora": S.opts.get("hora_despertador", "2:47")}, S.tv, S.pal, S.seed + 91)
+        ctx.restore()
+        _vaso_flor_janela(ctx, S, 700, 616)
+    else:
+        forma(ctx, pts_ret(940, 1020, 70, 60, 14), a1, seed=S.seed + 11, sombra_off=(5, 5))
+        _ventilador(ctx, S, 540, 110, 0.85)
 
 
 def _coberta(ctx, S, tc):

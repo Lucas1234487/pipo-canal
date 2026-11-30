@@ -183,6 +183,28 @@ def test_sem_melhoria_aplicada_trava():
     assert item(pasta("## VEREDITO: APROVA", meta={"aposta": "seguro"}), "melhoria_aplicada") == "FALHA"
 
 
+def _pasta_cenas(nome, cenas):
+    d = os.path.join(tempfile.mkdtemp(), nome)
+    os.makedirs(d)
+    open(os.path.join(d, "qa_claude.md"), "w").write("VEREDITO: APROVA\n")
+    open(os.path.join(d, "avaliacao_gemini.md"), "w").write(GEM_OK)
+    json.dump({"aposta": "seguro", "melhoria_aplicada": "x"}, open(os.path.join(d, "meta.json"), "w"))
+    json.dump({"cenas": cenas}, open(os.path.join(d, "cenas.json"), "w"))
+    return d
+
+
+def test_cena_sem_lugar_falha_a_partir_de_dezembro():
+    d = _pasta_cenas("2026-12-01_C", [{"lugar": "quarto", "liga_com": "zumbido"}, {"lugar": "quarto"}])
+    assert item(d, "lugar_liga_com") != "OK"
+    R = guardrails.checa(d)
+    assert any(i[1] == "lugar_liga_com" for i in R.itens)
+
+
+def test_cena_com_lugar_passa():
+    d = _pasta_cenas("2026-12-01_M", [{"lugar": "quarto", "liga_com": "zumbido"}])
+    assert item(d, "lugar_liga_com") == item(d, "melhoria_aplicada")
+
+
 if __name__ == "__main__":
     fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for f in fs:

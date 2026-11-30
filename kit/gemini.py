@@ -140,7 +140,8 @@ def main():
     lista = [a.modelo] if a.modelo else candidatos(a.tipo or ("pro" if a.modo == "video" else "flash"))
     partes = [{"text": prompt}]
     if a.modo == "video":
-        f = sobe(a.arquivo)
+        # link do YouTube (shorts/watch): o Gemini assiste direto, sem upload
+        f = {"uri": a.arquivo.replace("/shorts/", "/watch?v="), "mimeType": "video/*"} if a.arquivo.startswith("http") else sobe(a.arquivo)
         partes = [{"file_data": {"mime_type": f.get("mimeType", "video/mp4"), "file_uri": f["uri"]}}, {"text": prompt}]
     for modelo in lista:
         try:

@@ -49,6 +49,8 @@ PALETAS = {
     "noite":    ["#1D1B3A", "#252248", "#FFC21A", "#38D1C6", "#E8E6FF"],
     "rosa":     ["#E83E7C", "#D2306C", "#FFD21F", "#1F5FD1", "#FFF0F6"],
     "laranja":  ["#F57C1F", "#E06A10", "#2A3FD1", "#FFE14D", "#FFF4E6"],
+    "pessego":  ["#FFB48A", "#FFA070", "#2A7DE1", "#16A57A", "#FFF3E0"],
+    "ceu":      ["#4DB4F5", "#3AA2E4", "#FFD21F", "#E8452C", "#F0FAFF"],
 }
 AMARELO = hexc("#FFC21A")
 BRANCO = hexc("#FFF8EC")

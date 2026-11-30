@@ -128,6 +128,14 @@ class Trilha:
 
 CURVAS = {"suave": ease_in_out, "rapido": ease_out, "elastico": lambda x: ease_out_back(x, 1.6), "linear": lambda x: x}
 PERSONAGENS = ("pipo", "humano", "bicho")
+# Sombra de contato automática (ep020): elipse escura suave na base de quem está apoiado, desenhada ANTES do personagem.
+# Desliga no cenas.json com "sombra_contato": false (global) ou "flutua": "motivo" (no elemento); constante abaixo = padrão global.
+SOMBRA_CONTATO = True
+SOMBRA_ALPHA = 0.55
+BASE_SOMBRA = {"humano": (352, 175), "pipo": (290, 130), "bicho": (208, 150),            # tipo: (y local dos pés/base, meia-largura em px)
+               "ventilador_chao": (372, 180), "flor_vaso": (86, 100), "despertador": (96, 150), "pernilongo": (128, 150), "ovos": (78, 125)}
+import escrivaninha as _ESC
+BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)
 ATRAS_DA_FRENTE = PERSONAGENS + ("porta", "arvore_natal", "casa")   # desenhados antes da camada da frente do cenário (o resto fica por cima)
 NUMERICAS = ("x", "y", "escala", "rot", "alpha")
 
@@ -239,7 +247,7 @@ class Cena:
         self.d = d; self.idx = idx
         self.t0 = rel.t(d.get("em", 0), desde)
         self.pal = E.paleta(d.get("paleta"))
-        self.cam = {k: Trilha(v) for k, v in (("zoom", d.get("zoom", 1.0)), ("cx", 0.5), ("cy", 0.5), ("rot", 0.0), ("brilho", d.get("brilho", 1.0)))}
+        self.cam = {k: Trilha(v) for k, v in (("zoom", d.get("zoom", 1.0)), ("cx", d.get("cx", 0.5)), ("cy", d.get("cy", 0.5)), ("rot", 0.0), ("brilho", d.get("brilho", 1.0)))}
         self.efeitos = []; self.congela = []; self.sons = []; self.reacoes = []
         ocup = set()
         for e in d.get("elementos", []):   # âncoras: "ancora": "sofa_assento" no lugar de x, y
@@ -580,6 +588,7 @@ class Filme:
             a = st.get("alpha", 1) * alpha
             if a <= 0.01:
                 return
+            self.sombra_contato(ctx, el, st, a, dx, dy)
             ctx.save()
             ctx.translate(st["x"] * W + st["_dx"] + dx, st["y"] * H + st["_dy"] + dy)
             ctx.rotate(math.radians(st.get("rot", 0)))
@@ -614,6 +623,36 @@ class Filme:
                 if b:
                     caixas[(el.id, k, el.tipo, entrou, bool(el.d.get("pode_sobrepor")))] = dev_box(ctx, b)
             ctx.restore()
+
+    def sombra_contato(self, ctx, el, st, a, dx, dy):
+        """Elipse escura suave (alpha ~0,35, borda desfocada) na base de personagem/objeto apoiado. Fica no chão quando ele pula (dy < 0)."""
+        if not SOMBRA_CONTATO or self.cfg.get("sombra_contato", True) is False or el.d.get("flutua") or el.d.get("sombra") is False:
+            return
+        spec = BASE_SOMBRA.get(el.tipo)
+        if not spec or (el.tipo == "pernilongo" and not st.get("pousado")):
+            return
+        by, hw = spec
+        if el.tipo == "pipo" and st.get("forma") == "pipoca":   # pipoca: pés em ~+200 e corpo mais largo
+            by, hw = 205, 190
+        k = 1.0; ang = math.radians(st.get("rot", 0))
+        if el.tipo == "humano" and st.get("pose") in ("deitado", "caido"):   # corpo deitado: elipse comprida sob o corpo
+            by, hw = 262, 380
+            k = 1.0
+        s = st.get("escala", 1) * st["_pop"]
+        alt = max(0.0, -dy)                       # quanto pulou: a sombra encolhe e clareia
+        enc = 1.0 / (1.0 + alt / 160.0)
+        ctx.save()
+        ctx.translate(st["x"] * W + st["_dx"] + dx, st["y"] * H + st["_dy"])
+        ctx.rotate(ang)
+        ctx.scale(abs(s), abs(s))
+        ctx.translate(hw * 0 + (st.get("_sombra_dx", 0)), by + el.d.get("sombra_dy", 0))
+        rx = hw * (el.d.get("sombra_larg", 1.0)) * enc; ry = max(6.0, rx * (0.26 if el.tipo == "humano" else 0.2))
+        ctx.scale(rx, ry)
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, 1)
+        al = SOMBRA_ALPHA * min(1.0, a) * enc
+        g.add_color_stop_rgba(0, 0.03, 0.0, 0.08, al); g.add_color_stop_rgba(0.55, 0.03, 0.0, 0.08, al * 0.75); g.add_color_stop_rgba(1, 0.03, 0.0, 0.08, 0)
+        ctx.set_source(g); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.fill()
+        ctx.restore()
 
     def fluxo(self, ctx, el, st, t, c):
         """Folhinhas/objetos voando de um elemento para outro (o celular comendo o calendário)."""

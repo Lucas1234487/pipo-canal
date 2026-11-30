@@ -66,3 +66,5 @@ Pedido do dono: o efeito dos memes sonoros virais sem usar o original (Bob Espon
 Recusados na conferência da página (o Openverse dizia CC0, a página não): "Boing Spring Mouth harp downward 1" (pan14, está CC-BY 4.0) e "Cash register" (MaoDin204, página sem licença CC0 legível). Sempre confira a página: o índice do Openverse pode estar velho.
 
 Páginas recusadas por não serem CC0 (não usar sem crédito): bubble-pop, cork, cracking-sounds, long-deep-impact, big-low-frequency-explosion-boom, robot-scanning-area, breeze, 6-monstrous-growls, cinematic-ending-music, cinematic-intro-soundtrack, cinematic-strings-trailer, cinematic-trailer-music, mystery, high-tension, distant-horizon.
+| sfx/pernilongo-cc0 | zumbido, zumbido_chega, zumbido_duo, tapa: sintetizados por nós com `python3 kit/sfx_procedural.py --pernilongo assets/sfx/pernilongo-cc0` (numpy, sem material de terceiros; ep020 C, O3) | nosso |
+| sfx/escritorio-cc0 | folha, riscar, tum, msg: sintetizados por nós com `python3 kit/sfx_procedural.py --escritorio assets/sfx/escritorio-cc0` (numpy, sem material de terceiros; ep021 M) | nosso |

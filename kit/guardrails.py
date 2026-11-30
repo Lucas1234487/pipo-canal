@@ -221,6 +221,20 @@ def checa(pasta, pilar=None):
     (R.ok if str(_m.get("melhoria_aplicada", "")).strip() else R.falha)(
         "melhoria_aplicada", "ok" if str(_m.get("melhoria_aplicada", "")).strip() else "meta.json sem 'melhoria_aplicada' (docs/diretor/ESCADA_DE_MELHORIA.md)")
 
+    # 08 §2.2 (30/11, achado repetido do QA em ep020 e ep021): toda cena declara "lugar" e "liga_com"
+    try:
+        _c = json.load(open(os.path.join(pasta, "cenas.json")))
+        _sem = [i for i, sc in enumerate(_c.get("cenas", [])) if not (sc.get("lugar") and sc.get("liga_com"))]
+        if _sem:
+            _dura = os.path.basename(pasta.rstrip("/"))[:10] >= "2026-12-01"
+            (R.falha if _dura else R.aviso)("lugar_liga_com", f"cenas sem 'lugar'/'liga_com': {_sem[:8]} (08 §2.2)")
+        else:
+            R.ok("lugar_liga_com", "todas as cenas ligadas à fala")
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        R.aviso("lugar_liga_com", f"cenas.json ilegível: {e}")
+
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")
     if os.path.exists(qp):

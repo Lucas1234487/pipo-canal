@@ -748,6 +748,31 @@ def _icone(ctx, st, t, pal, seed):   # ícones soltos (joinha, churrasqueira, ma
 DESENHOS["icone"] = _icone
 
 
+def _pernilongo(ctx, st, t, pal, seed):   # pernilongo desenhado (ep020): kit2d/pernilongo.py
+    import pernilongo
+    return pernilongo.desenha_pernilongo(ctx, st, t, pal, seed)
+
+
+DESENHOS["pernilongo"] = _pernilongo
+
+
+def _registra_objetos_quarto():   # ventilador_chao, chinelo, flor_vaso, ovos, nuvem_ar, despertador, notas, coracao, lencol: kit2d/objetos_quarto.py
+    import objetos_quarto
+    DESENHOS.update(objetos_quarto.DESENHOS_QUARTO)
+
+
+_registra_objetos_quarto()
+
+
+def _registra_escrivaninha():   # cenário `escrivaninha` + calendario_parede, tenis, prato_salada, livro, caneca, caderno, mao_escreve, celular_amigos, prancheta, controle (kit2d/escrivaninha.py)
+    import escrivaninha
+    DESENHOS.update(escrivaninha.DESENHOS_ESCRIVANINHA)
+    escrivaninha.registra(C2)
+
+
+_registra_escrivaninha()
+
+
 # ============================ CENÁRIOS ============================
 def cenario(ctx, nome, pal, t, opts, seed=1):
     if C2.tem(nome):   # cenários em camadas (kit2d/cenarios2.py)
