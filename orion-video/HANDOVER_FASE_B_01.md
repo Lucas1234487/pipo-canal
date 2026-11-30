@@ -23,3 +23,7 @@
 - main = orion-video mesclada (13f7ce7). Prompts novos: produção (posse via estado.py, QA-Claude sonnet sempre, buffer --pasta), vigia (tem_trabalho.py primeiro), semanal (pesquisa e pautas no Gemini, custo no boletim).
 - Produção disparada às 15:17: 2026-11-28_C às 19:06 e 2026-11-28_H (série olhos, parte 2) às 21:13.
 - Pendente: Lucas apagar pipo-pesquisa e pipo-revisao e salvar os cartões; prints de uso hoje à noite e 29/11 08:00.
+
+## 30/11 02h45 (pedidos do Lucas na madrugada)
+- H = história inspirada (releitura, regra escondida, plot twist, prende no 1º s); regras visuais parametrizadas; QAs com checklist visual; publicar abaixo do QA (regra dura trava; CORRIGE corrige); escada de melhoria por vídeo (guarda: meta.json sem melhoria_aplicada trava). Tudo em docs/sistema/08_HISTORIAS_E_VISUAL.md, docs/diretor/ESCADA_DE_MELHORIA.md, docs/pesquisa/referencias_shorts.md. 26 testes. Prompt da produção reescrito. Chrome do Lucas testado: funciona (busca no YouTube por JS, 2 capturas).
+- Próximo: motor "2D com cara de 3D" (sombra de contato, chão, camadas) avança 1 passo por dia pelo produtor; medir custo com os prints; semanal julga a escada pelos números.
