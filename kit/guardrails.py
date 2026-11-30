@@ -17,7 +17,7 @@ from datetime import datetime
 LIMITES = {
     "tamanho_max_mb": 3.8,
     "largura": 720, "altura": 1280,
-    "duracao": {"M": (20, 45), "H": (40, 70), "C": (20, 45), "_": (15, 95)},
+    "duracao": {"M": (20, 45), "H": (45, 75), "C": (20, 45), "_": (15, 95)},
     "titulo_max": 60,          # YouTube corta perto de 50 no celular; >60 é falha
     "titulo_ideal": 50,
     "hashtags": (3, 5),

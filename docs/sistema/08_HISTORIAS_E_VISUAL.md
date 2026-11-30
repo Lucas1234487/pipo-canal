@@ -33,3 +33,10 @@ docs/pesquisa/referencias_shorts.md: links de shorts de sucesso por tipo, com o 
 
 ## 5. Melhora contínua visível
 Todo handover de produção traz a linha "MUDOU HOJE:" com 1 melhoria concreta aplicada (motor, roteiro, QA ou guarda) e a métrica que vai dizer se funcionou. Sem essa linha, o dia está incompleto.
+
+## 6. Respostas do Lucas (30/11, 02h40), valem como decisão
+1. H dura 45 a 75 s. 2. H pode virar série de até 3 partes quando a história pedir; cada parte termina num gancho e prende sozinha. 3. Terror = arrepio leve (tensão e susto, sem sangue nem violência). 4. A Pipo no H é testemunha que reage e estoura na virada; a história é dos personagens.
+5. Visual: a Pipo evolui aos poucos (volume, sombra, luz), mas com um salto de melhora JÁ nesta semana. 6. Manter 3 vídeos/dia e medir; só reduzir com prova nos prints. 7. Testar voz emotiva do Gemini no H, alternando com a atual por 1 semana; os números decidem. 8. Trilha de cinema no H (tensão, virada, final), só música livre de direitos.
+9. Se o limite semanal apertar: perguntar ao Lucas; sem resposta, segue produzindo. 10. Avisos no celular só quando for pertinente. 11. Chrome pessoal ligado das 7:40 às 16:00: comentários e tarefas de Chrome nessa janela (a vigia roda às 10:17). 12. Publicação: chave grátis da API do YouTube e da Meta (o Diretor guia o Lucas no Chrome quando ele puder) + Buffer/Chrome quando o Metricool acabar; o Starter pago só com prova de melhora.
+13. O Diretor define a meta que diz "está dando certo", escreve em 06_CRESCIMENTO e mostra ao Lucas na semanal. 14. Mesmo vídeo nas 3 redes; adaptar por rede só com dados. 15. Mudança grande de identidade: avisa com números e espera 24 h; sem resposta, segue. 16. ep019 (H parte 3 da série dos olhos) sai, marcado abaixo_do_qa (CORRIGE pendente é corrigido antes).
+17. O Diretor é DONO do negócio e QUER crescer e monetizar: ele propõe as melhorias de fluxo, de crescimento e de venda (patrocínio, publicidade, produtos), sem esperar o Lucas pedir, e aplica o que estiver no poder dele. Todo handover traz "PROPOSTA DO DIRETOR:".
