@@ -773,6 +773,15 @@ def _registra_escrivaninha():   # cenário `escrivaninha` + calendario_parede, t
 _registra_escrivaninha()
 
 
+def _registra_sala_vo():   # cenário `sala_vo` + poltrona, trico, novelo, bolo, estante, armario, relogio_parede, fitas_cheiro, medidor_nariz... (kit2d/sala_vo.py)
+    import sala_vo
+    DESENHOS.update(sala_vo.DESENHOS_SALA_VO)
+    sala_vo.registra(C2)
+
+
+_registra_sala_vo()
+
+
 # ============================ CENÁRIOS ============================
 def cenario(ctx, nome, pal, t, opts, seed=1):
     if C2.tem(nome):   # cenários em camadas (kit2d/cenarios2.py)

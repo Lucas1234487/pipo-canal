@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 30/11 05:18; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 01/12 03:38; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 41
+- produzir: ['2026-12-01_C', '2026-12-01_M', '2026-12-01_H'] · agendar: - · trava ativa: False · comentários pendentes: 41
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
@@ -52,9 +52,10 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
-| 30/11 | (base) | todos | regras do 08_HISTORIAS_E_VISUAL | - | personagens flutuando, fundo sem relação com a fala, objeto como bloco com nome escrito (panetone), cena final sorvete x açaí sem sentido |
 | 30/11 | 2026-11-30_C (ep020) | C | um lugar só ligado à fala (quarto à noite), pessoa deitada com sombra de contato, pernilongo desenhado; motor: sombra de contato automática + objeto pernilongo | SIM (Gemini: fundo ligado à fala, profundidade e objetos desenhados melhores que a praia; piorou: Pipo pipoca solta no ar, corrigido antes de postar). Gemini 8,2, visual 7,5; QA-Claude CORRIGE -> APROVA | terço de baixo da tela vazio (chão + tapete sem ação) e fala "os ovos" sem ovos na tela |
 | 30/11 | 2026-11-30_M (ep021) | M | 3 camadas de verdade: escrivaninha em primeiro plano (objeto novo do kit2d), moça sentada com sombra, calendário de parede desenhado virando nov->dez, objetos desenhados na mesa | SIM (Gemini: objetos mais integrados, fundo ligado à fala, personagens ancorados; piorou: poluição gráfica rua->gráfico, corrigida). Gemini 8,0, visual 7; QA-Claude CORRIGE (som: SFX sobre a voz, trilha inaudível) -> APROVA | gráfico 46 x 4 pequeno no quadro da parede (sem rótulo 46%); moça pequena atrás da mesa grande; som: master -15 LUFS |
+| 30/11 | AVALIAÇÃO DO LUCAS | todos | ver docs/diretor/avaliacoes_lucas/2026-11-30.md | M: melhor gráfico até agora (INSPIRAÇÃO, não padrão; tudo que o Lucas elogia é ponto de partida); H: melhor história, gráfico péssimo; C: mediano | proporção/realismo (faixa de pedestre de lado, carro ao lado da pessoa, porta no teto); semear o plot no começo; quadro inicial do C; tema do M; tema "olho do lado" saturado |
+| 30/11 | AVALIAÇÃO DO LUCAS (ep019) | H | - | da frase "quem caça olha pra frente, quem cuida olha pros lados" até o fim: história, efeitos e áudio maravilhosos (inspiração); Gemini deu 6,3: QA subavalia emoção e som | levar a virada emocional e o som desse trecho para o começo dos próximos H |
 
 ## Lições vivas do Diretor
 Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim.

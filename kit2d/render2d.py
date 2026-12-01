@@ -135,6 +135,8 @@ SOMBRA_ALPHA = 0.55
 BASE_SOMBRA = {"humano": (352, 175), "pipo": (290, 130), "bicho": (208, 150),            # tipo: (y local dos pés/base, meia-largura em px)
                "ventilador_chao": (372, 180), "flor_vaso": (86, 100), "despertador": (96, 150), "pernilongo": (128, 150), "ovos": (78, 125)}
 import escrivaninha as _ESC
+import sala_vo as _SV
+BASE_SOMBRA.update(_SV.BASE_SOMBRA)   # objetos da sala de vó (poltrona, estante, armário, novelo, bolo...)
 BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)
 ATRAS_DA_FRENTE = PERSONAGENS + ("porta", "arvore_natal", "casa")   # desenhados antes da camada da frente do cenário (o resto fica por cima)
 NUMERICAS = ("x", "y", "escala", "rot", "alpha")
