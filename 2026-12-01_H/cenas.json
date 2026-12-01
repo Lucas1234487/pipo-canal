@@ -1,0 +1,3912 @@
+{
+ "paleta": "mostarda",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.0,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   33.88,
+   39.62
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Ele bateu em todas as portas do prédio com uma panela vazia e uma pedra (porta 702 fechada com placa, panfletos, luz por baixo; homem batendo na 701 com a pedra, panela na outra mão)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5417,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 0.0,
+     "olho": 1.0,
+     "luz": true
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pan",
+     "tipo": "panfletos",
+     "x": 0.7778,
+     "y": 0.6718,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "porta701",
+     "tipo": "porta_apto",
+     "x": 0.3056,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      },
+      {
+       "em": 0.6,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      },
+      {
+       "em": 1.0,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      }
+     ],
+     "num": "701",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.0926,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.5852,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "pula",
+       "altura": 7
+      },
+      {
+       "em": 0.6,
+       "faz": "pula",
+       "altura": 7
+      },
+      {
+       "em": 1.0,
+       "faz": "pula",
+       "altura": 7
+      }
+     ],
+     "expressao": "neutro",
+     "pose": "apontando",
+     "aponta_para": [
+      -1,
+      -0.12
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8401,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 1.0,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "pan1",
+     "tipo": "panela",
+     "x": 0.7315,
+     "y": 0.599,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregada na mão"
+    },
+    {
+     "id": "ped",
+     "tipo": "pedra",
+     "x": 0.2833,
+     "y": 0.4521,
+     "escala": 2.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.04000000000000001,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 0.2,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 0.30000000000000004,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      },
+      {
+       "em": 0.43999999999999995,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 0.6,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 0.7,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      },
+      {
+       "em": 0.84,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 1.0,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 1.1,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      }
+     ],
+     "flutua": "segurada na mão (punho)"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1567,
+     "texto": "NINGUÉM ABRE A 702",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.3,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "panela vazia e uma pedra (close: ele continua batendo com a pedra na 701)",
+   "zoom": 1.3,
+   "cx": 0.4352,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 0.0,
+     "olho": 1.0,
+     "luz": true
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pan",
+     "tipo": "panfletos",
+     "x": 0.7778,
+     "y": 0.6718,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "porta701",
+     "tipo": "porta_apto",
+     "x": 0.3056,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.6,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      },
+      {
+       "em": 3.0,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      },
+      {
+       "em": 3.4,
+       "faz": "treme",
+       "forca": 5,
+       "dur": 0.25
+      }
+     ],
+     "num": "701",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.0926,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.5852,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.6,
+       "faz": "pula",
+       "altura": 7
+      },
+      {
+       "em": 3.0,
+       "faz": "pula",
+       "altura": 7
+      },
+      {
+       "em": 3.4,
+       "faz": "pula",
+       "altura": 7
+      }
+     ],
+     "expressao": "neutro",
+     "pose": "apontando",
+     "aponta_para": [
+      -1,
+      -0.12
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7275,
+     "y": 0.7503,
+     "escala": 0.4231,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "pan1",
+     "tipo": "panela",
+     "x": 0.7315,
+     "y": 0.599,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregada na mão"
+    },
+    {
+     "id": "ped",
+     "tipo": "pedra",
+     "x": 0.2833,
+     "y": 0.4521,
+     "escala": 2.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.44,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 2.6,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 2.7,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      },
+      {
+       "em": 2.84,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 3.0,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 3.1,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      },
+      {
+       "em": 3.2399999999999998,
+       "faz": "move",
+       "para": [
+        0.3111,
+        0.4521
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 3.4,
+       "faz": "move",
+       "para": [
+        0.2759,
+        0.4521
+       ],
+       "dur": 0.08
+      },
+      {
+       "em": 3.5,
+       "faz": "move",
+       "para": [
+        0.2833,
+        0.4521
+       ],
+       "dur": 0.15
+      }
+     ],
+     "flutua": "segurada na mão (punho)"
+    }
+   ]
+  },
+  {
+   "em": 4.22,
+   "cenario": "elevador",
+   "luz": "dia",
+   "paleta": "petroleo",
+   "lugar": "elevador por dentro (paredes de aço, corrimão, painel de andares)",
+   "liga_com": "Ninguém ali sabia o nome de ninguém (4 moradores no elevador, cada um no celular)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "painel",
+     "tipo": "painel_elevador",
+     "x": 0.8796,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "m0",
+     "tipo": "humano",
+     "x": 0.2037,
+     "y": 0.5375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#3E9E9E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.548,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "roupa": "#F2C14E",
+     "calca": "#2B2440"
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.5926,
+     "y": 0.5375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "oculos": true,
+     "roupa": "#8E4FD6",
+     "calca": "#5E4630"
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.787,
+     "y": 0.548,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#58B368",
+     "pele": "media"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.8392,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "NINGUÉM SE OLHA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.22,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 5.24,
+   "cenario": "hall",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "hall do prédio (escaninhos de correio numerados, elevador, prateleira de mármore em primeiro plano)",
+   "liga_com": "escaninhos de correio só com número (101 a 704, nenhum nome)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "esc",
+     "tipo": "escaninhos",
+     "x": 0.3889,
+     "y": 0.3958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "m",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5323,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.5,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "SÓ NÚMERO",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.5,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "E a porta do setecentos e dois nunca abria (porta 702 fechada, capacho, panfletos, luz por baixo; Pipo triste)",
+   "zoom": 1.0,
+   "cx": 0.7037,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 0.0,
+     "olho": 1.0,
+     "luz": true
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pan",
+     "tipo": "panfletos",
+     "x": 0.7778,
+     "y": 0.6718,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 1.0637,
+     "y": 0.7984,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.5,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2,
+     "boca": "triste"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7037,
+     "y": 0.115,
+     "texto": "NUNCA ABRIA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.5,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.38,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "No salão de festas, ele põe a pedra pra ferver (fogão aceso AO LADO dele; a mão sobre a panela solta a pedra na água)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.38,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 0.9,
+     "fervendo": 0.2,
+     "pedra": false,
+     "vapor": true
+    },
+    {
+     "id": "ped",
+     "tipo": "pedra",
+     "x": 0.6759,
+     "y": 0.4844,
+     "escala": 2.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.38,
+       "faz": "move",
+       "para": [
+        0.6759,
+        0.5219
+       ],
+       "dur": 0.3
+      },
+      {
+       "em": 10.680000000000001,
+       "faz": "sai",
+       "jeito": "alpha",
+       "dur": 0.05
+      }
+     ],
+     "flutua": "segurada na mão sobre a panela"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "PEDRA NA PANELA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.38,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 11.57,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "...pra ferver (close da panela fervendo com a pedra no fundo; ele mexe com a concha)",
+   "zoom": 1.7,
+   "cx": 0.5926,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7926,
+     "y": 0.6963,
+     "escala": 0.3235,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 12.07,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    }
+   ]
+  },
+  {
+   "em": 12.46,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Sopa de pedra, ele diz (ele mexe a panela e olha pra câmera)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.46,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.46,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 12.96,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 13.46,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 13.96,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 14.46,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 14.96,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "SOPA DE PEDRA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.46,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 15.1,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "O trezentos e um desce pra ver o golpe (301 na porta do salão, desconfiado, crachá 301)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "v301",
+     "tipo": "humano",
+     "x": 0.1759,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.2,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "expressao": "bravo",
+     "pose": "bracos_cruzados",
+     "cracha": "301",
+     "idade": "idoso",
+     "corpo": "forte",
+     "pele": "clara",
+     "roupa": "#C9C27A",
+     "calca": "#7B8A9E",
+     "sapato": "#5E4630",
+     "cabelo_cor": "grisalho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.1,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.2,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 15.7,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 16.2,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 16.7,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 17.2,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "301 DESCONFIA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 15.2,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 17.47,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Tá quase boa. Só falta um pouquinho de sal (close nele mexendo a sopa e provando)",
+   "zoom": 1.35,
+   "cx": 0.5556,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.31,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "expressao": "charmoso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8075,
+     "y": 0.747,
+     "escala": 0.4074,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.47,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.47,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 17.97,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 18.47,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 18.97,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 19.47,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 19.97,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 20.47,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5556,
+     "y": 0.2408,
+     "texto": "FALTA SAL",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.31,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.9,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "O trezentos e um traz o sal. Prazer, Jorge (saleiro de tampa vermelha; o crachá 301 vira JORGE)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "viz",
+     "tipo": "humano",
+     "x": 0.1389,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 23.07,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "JORGE"
+      }
+     ],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "cracha": "301",
+     "idade": "idoso",
+     "corpo": "forte",
+     "pele": "clara",
+     "roupa": "#C9C27A",
+     "calca": "#7B8A9E",
+     "sapato": "#5E4630",
+     "cabelo_cor": "grisalho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.9,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.9,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 21.4,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 21.9,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 22.4,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 22.9,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 23.4,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "item",
+     "tipo": "saleiro",
+     "x": 0.423,
+     "y": 0.5243,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "TRAZ O SAL",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.9,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 23.82,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "A quinhentos e quatro traz cenoura. Bia (saquinho com 3 cenouras; o crachá 504 vira BIA)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "viz",
+     "tipo": "humano",
+     "x": 0.1389,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 26.46,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "BIA"
+      }
+     ],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "cracha": "504",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#6B6F7A",
+     "pele": "media"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8192,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.82,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 1.0,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.82,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 24.32,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 24.82,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 25.32,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 25.82,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 26.32,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "item",
+     "tipo": "saquinho_cenoura",
+     "x": 0.3856,
+     "y": 0.5243,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "TRAZ CENOURA",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.82,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 27.16,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Batata, cebola, couve (moradores diferentes trazendo legumes; crachás de número viram nomes)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "g0",
+     "tipo": "humano",
+     "x": 0.3287,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "JORGE",
+     "idade": "idoso",
+     "corpo": "forte",
+     "pele": "clara",
+     "roupa": "#C9C27A",
+     "calca": "#7B8A9E",
+     "sapato": "#5E4630",
+     "cabelo_cor": "grisalho"
+    },
+    {
+     "id": "g1",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.810000000000002,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "MARA"
+      }
+     ],
+     "expressao": "feliz",
+     "cracha": "MARA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "roupa": "#58B368",
+     "calca": "#2B2440"
+    },
+    {
+     "id": "g2",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "BIA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#6B6F7A",
+     "pele": "media"
+    },
+    {
+     "id": "g3",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "504",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#E88A3E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "g4",
+     "tipo": "humano",
+     "x": 0.8426,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "605",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "oculos": true,
+     "roupa": "#E85A5A",
+     "calca": "#5E4630"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8392,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 27.16,
+       "faz": "pula",
+       "altura": 10
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "lg0",
+     "tipo": "legumes",
+     "x": 0.2778,
+     "y": 0.8739,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "batata"
+    },
+    {
+     "id": "lg1",
+     "tipo": "legumes",
+     "x": 0.4444,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "cebola"
+    },
+    {
+     "id": "lg2",
+     "tipo": "legumes",
+     "x": 0.6019,
+     "y": 0.8739,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "couve"
+    },
+    {
+     "id": "lg3",
+     "tipo": "legumes",
+     "x": 0.7593,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "linguica"
+    },
+    {
+     "id": "tg0",
+     "tipo": "tigela",
+     "x": 0.1296,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#6FA8DC"
+    },
+    {
+     "id": "tg1",
+     "tipo": "tigela",
+     "x": 0.5185,
+     "y": 0.8895,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#E88A3E",
+     "sopa": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "VIRA NOME",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 27.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 29.96,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Gente que dividia elevador há dez anos, se apresentando de concha na mão (5 moradores em duas fileiras, nomes legíveis)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "g0",
+     "tipo": "humano",
+     "x": 0.3287,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "JORGE",
+     "idade": "idoso",
+     "corpo": "forte",
+     "pele": "clara",
+     "roupa": "#C9C27A",
+     "calca": "#7B8A9E",
+     "sapato": "#5E4630",
+     "cabelo_cor": "grisalho"
+    },
+    {
+     "id": "g1",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 30.610000000000003,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "MARA"
+      }
+     ],
+     "expressao": "feliz",
+     "cracha": "MARA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "roupa": "#58B368",
+     "calca": "#2B2440"
+    },
+    {
+     "id": "g2",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "BIA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#6B6F7A",
+     "pele": "media"
+    },
+    {
+     "id": "g3",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.310000000000002,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "TIAGO"
+      }
+     ],
+     "expressao": "feliz",
+     "cracha": "TIAGO",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#E88A3E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "g4",
+     "tipo": "humano",
+     "x": 0.8426,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.66,
+       "faz": "muda",
+       "prop": "cracha",
+       "para": "CLEO"
+      }
+     ],
+     "expressao": "feliz",
+     "cracha": "CLEO",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "oculos": true,
+     "roupa": "#E85A5A",
+     "calca": "#5E4630"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8392,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 29.96,
+       "faz": "pula",
+       "altura": 10
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "lg0",
+     "tipo": "legumes",
+     "x": 0.2778,
+     "y": 0.8739,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "batata"
+    },
+    {
+     "id": "lg1",
+     "tipo": "legumes",
+     "x": 0.4444,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "cebola"
+    },
+    {
+     "id": "lg2",
+     "tipo": "legumes",
+     "x": 0.6019,
+     "y": 0.8739,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "couve"
+    },
+    {
+     "id": "lg3",
+     "tipo": "legumes",
+     "x": 0.7593,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "qual": "linguica"
+    },
+    {
+     "id": "tg0",
+     "tipo": "tigela",
+     "x": 0.1296,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#6FA8DC"
+    },
+    {
+     "id": "tg1",
+     "tipo": "tigela",
+     "x": 0.5185,
+     "y": 0.8895,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#E88A3E",
+     "sopa": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "10 ANOS NO ELEVADOR",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 29.96,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 33.98,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Mas ele não toma uma colher (ele enche um prato fundo no fogão; Pipo arregala os olhos)",
+   "zoom": 1.5,
+   "cx": 0.5185,
+   "cy": 0.5417,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fogao",
+     "tipo": "fogao",
+     "x": 0.7407,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chama": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.387,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.05
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7585,
+     "y": 0.754,
+     "escala": 0.3667,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 33.98,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 34.18,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "sombra_larg": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "panela",
+     "tipo": "panela",
+     "x": 0.6759,
+     "y": 0.5198,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "agua": 1.0,
+     "fervendo": 0.3,
+     "pedra": true,
+     "vapor": true
+    },
+    {
+     "id": "concha",
+     "tipo": "concha",
+     "x": 0.6241,
+     "y": 0.5078,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 33.98,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 34.48,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      },
+      {
+       "em": 34.98,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.45
+      },
+      {
+       "em": 35.48,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "na mão, mexendo a sopa"
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.8056,
+     "y": 0.5375,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.285,
+     "texto": "NÃO TOMA NADA",
+     "tam": 51,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 33.98,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 35.96,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Enche o primeiro prato e sobe pro setecentos e dois (o homem anda no corredor do 7º com o prato na mão estendida; porta 702 e panfletos)",
+   "zoom": 1.0,
+   "cx": 0.5926,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 0.0,
+     "olho": 1.0,
+     "luz": true
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pan",
+     "tipo": "panfletos",
+     "x": 0.7778,
+     "y": 0.6718,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.1296,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 36.160000000000004,
+       "faz": "move",
+       "para": [
+        0.537,
+        0.5219
+       ],
+       "dur": 2.4
+      }
+     ],
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9526,
+     "y": 0.7984,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.3981,
+     "y": 0.5191,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 36.160000000000004,
+       "faz": "move",
+       "para": [
+        0.8056,
+        0.5191
+       ],
+       "dur": 2.4
+      }
+     ],
+     "flutua": "carregado na palma da mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5926,
+     "y": 0.115,
+     "texto": "O PRIMEIRO PRATO",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 35.96,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 39.15,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "A porta abre (porta 702 abre, Dona Lurdes de bengala aparece; o homem estende o prato; Pipo estoura)",
+   "zoom": 1.2,
+   "cx": 0.7037,
+   "cy": 0.5104,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 39.72,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "num": "702",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": true
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "lurdes",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5011,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 39.72,
+       "faz": "entra",
+       "jeito": "aparece"
+      }
+     ],
+     "expressao": "surpreso",
+     "idade": "idoso",
+     "corpo": "magro",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "roupa": "#8E4FD6",
+     "pele": "clara",
+     "oculos": false
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.4444,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9537,
+     "y": 0.7757,
+     "escala": 0.4583,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 39.67,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.6
+      },
+      {
+       "em": 40.12,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bengala",
+     "tipo": "bengala",
+     "x": 0.8611,
+     "y": 0.5906,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.713,
+     "y": 0.5191,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregado na palma da mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7037,
+     "y": 0.1896,
+     "texto": "A PORTA ABRE",
+     "tam": 77,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 39.72,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 39.67,
+     "faz": "flash",
+     "dur": 0.25
+    },
+    {
+     "em": 39.67,
+     "faz": "soco",
+     "forca": 0.07
+    }
+   ]
+  },
+  {
+   "em": 40.269999999999996,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "CLOSE de Dona Lurdes vendo UM prato na porta: os olhos brilham, a emoção sobe, vira sorriso (Pipo pipoca)",
+   "zoom": 2.0,
+   "cx": 0.7407,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "lurdes",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5011,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 40.519999999999996,
+       "faz": "expressao",
+       "para": "triste"
+      },
+      {
+       "em": 41.12,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "expressao": "surpreso",
+     "idade": "idoso",
+     "corpo": "magro",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "roupa": "#8E4FD6",
+     "pele": "clara",
+     "oculos": false
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.4444,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8907,
+     "y": 0.6714,
+     "escala": 0.275,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bengala",
+     "tipo": "bengala",
+     "x": 0.8611,
+     "y": 0.5906,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.713,
+     "y": 0.5191,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregado na palma da mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7407,
+     "y": 0.3075,
+     "texto": "UM PRATO SÓ",
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 40.269999999999996,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 41.66,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Dona Lurdes, oitenta anos (close nela com o homem e o prato)",
+   "zoom": 1.5,
+   "cx": 0.7593,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "lurdes",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5011,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "idoso",
+     "corpo": "magro",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "roupa": "#8E4FD6",
+     "pele": "clara",
+     "oculos": false
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.4444,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9593,
+     "y": 0.7493,
+     "escala": 0.3667,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bengala",
+     "tipo": "bengala",
+     "x": 0.8611,
+     "y": 0.5906,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.713,
+     "y": 0.5191,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregado na palma da mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7593,
+     "y": 0.2641,
+     "texto": "DONA LURDES, 80",
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 41.66,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 44.12,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "morava sozinha ali desde que o prédio nasceu (plano aberto: ela na porta aberta, o homem com o prato)",
+   "zoom": 1.0,
+   "cx": 0.7037,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta702",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "702",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "capacho",
+     "tipo": "capacho",
+     "x": 0.7778,
+     "y": 0.6802,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "lurdes",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5011,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 45.26,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "expressao": "triste",
+     "idade": "idoso",
+     "corpo": "magro",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "roupa": "#8E4FD6",
+     "pele": "clara",
+     "oculos": false
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.4444,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.5
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 1.0037,
+     "y": 0.8635,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bengala",
+     "tipo": "bengala",
+     "x": 0.8611,
+     "y": 0.5906,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.713,
+     "y": 0.5191,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carregado na palma da mão estendida"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7037,
+     "y": 0.1358,
+     "texto": "SOZINHA",
+     "tam": 72,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 44.12,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 46.36,
+   "cenario": "hall",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "hall do prédio (escaninhos de correio numerados, elevador, prateleira de mármore em primeiro plano)",
+   "liga_com": "Naquela noite, o escaninho 702 agora com um papelzinho 'Lurdes' (hall; o protagonista olha; Pipo pipoca na prateleira)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "esc",
+     "tipo": "escaninhos",
+     "x": 0.3889,
+     "y": 0.3958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede",
+     "lurdes": 1.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.787,
+     "y": 0.5323,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3,
+     "y": 0.8435,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "702 = LURDES",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 46.36,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 48.129999999999995,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "o prédio inteiro aprendeu o nome dela (Dona Lurdes na cabeceira da festa com crachá LURDES, Jorge, Bia, Mara e o homem em volta)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "lurdes",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "LURDES",
+     "idade": "idoso",
+     "corpo": "magro",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "roupa": "#8E4FD6",
+     "pele": "clara",
+     "oculos": false
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "mara",
+     "tipo": "humano",
+     "x": 0.8426,
+     "y": 0.574,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "MARA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "roupa": "#58B368",
+     "calca": "#2B2440"
+    },
+    {
+     "id": "jorge",
+     "tipo": "humano",
+     "x": 0.3287,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "JORGE",
+     "idade": "idoso",
+     "corpo": "forte",
+     "pele": "clara",
+     "roupa": "#C9C27A",
+     "calca": "#7B8A9E",
+     "sapato": "#5E4630",
+     "cabelo_cor": "grisalho"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "cracha": "BIA",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#6B6F7A",
+     "pele": "media"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8,
+     "y": 0.8635,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_sopa",
+     "x": 0.5,
+     "y": 0.8833,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "tg",
+     "tipo": "tigela",
+     "x": 0.2778,
+     "y": 0.8791,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#E88A3E",
+     "sopa": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "O NOME DELA",
+     "tam": 76,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 48.129999999999995,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 49.64,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Ele lavou a pedra e guardou no bolso (pia do salão, pedra molhada na mão; a pedra vai pro bolso desenhado da camisa)",
+   "zoom": 1.3,
+   "cx": 0.7593,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "torn",
+     "tipo": "pia",
+     "x": 0.8148,
+     "y": 0.4583,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "presa na bancada"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.5833,
+     "y": 0.4907,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.1
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9901,
+     "y": 0.4559,
+     "escala": 0.4231,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "pedra",
+     "tipo": "pedra",
+     "x": 0.872,
+     "y": 0.4591,
+     "escala": 2.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 50.72,
+       "faz": "move",
+       "para": [
+        0.5389,
+        0.4708
+       ],
+       "dur": 0.6
+      },
+      {
+       "em": 51.32,
+       "faz": "sai",
+       "jeito": "alpha",
+       "dur": 0.05
+      }
+     ],
+     "flutua": "na mão debaixo da torneira",
+     "molhada": 1.0
+    },
+    {
+     "id": "bolso",
+     "tipo": "bolso",
+     "x": 0.5389,
+     "y": 0.4844,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 51.32,
+       "faz": "muda",
+       "prop": "pedra",
+       "para": 1.0,
+       "dur": 0.3
+      }
+     ],
+     "flutua": "remendo costurado na camisa",
+     "pedra": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7593,
+     "y": 0.2246,
+     "texto": "LAVOU A PEDRA",
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 49.64,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 52.42,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "Nunca foi a pedra que deu o gosto (close nele com a ponta da pedra no bolso)",
+   "zoom": 1.8,
+   "cx": 0.7037,
+   "cy": 0.4583,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "torn",
+     "tipo": "pia",
+     "x": 0.8148,
+     "y": 0.4583,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "presa na bancada"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.5833,
+     "y": 0.4907,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.1
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8704,
+     "y": 0.4682,
+     "escala": 0.3056,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bolso",
+     "tipo": "bolso",
+     "x": 0.5389,
+     "y": 0.4844,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "remendo costurado na camisa",
+     "pedra": 1.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7037,
+     "y": 0.2444,
+     "texto": "NÃO FOI A PEDRA",
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 52.42,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 54.59,
+   "cenario": "portaria",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)",
+   "liga_com": "Dizem que um frade português fez igual (o homem sai pela portaria à noite; carro estacionado na rua; lenda da sopa de pedra)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carro",
+     "tipo": "carro_rua",
+     "x": 0.7407,
+     "y": 0.8875,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.548,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2,
+     "y": 0.8635,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "lenda da sopa de pedra",
+     "tam": 64,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 54.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 57.480000000000004,
+   "cenario": "portaria",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)",
+   "liga_com": "Manda pro grupo do seu prédio (celular com o grupo CONDOMÍNIO e a seta de enviar)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.548,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 57.730000000000004,
+       "faz": "muda",
+       "prop": "envio",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear"
+      }
+     ],
+     "expressao": "feliz",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "grupo",
+     "titulo": "CONDOMÍNIO",
+     "envio": 0.0,
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#3E7CB1",
+     "calca": "#2B2440",
+     "mochila": true,
+     "barba": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.78,
+     "y": 0.8635,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "MANDA NO GRUPO DO PRÉDIO",
+     "tam": 64,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 57.53,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/memes/riser.ogg",
+   0,
+   0.0
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_01.ogg",
+   0.2,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_02.ogg",
+   0.6,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_01.ogg",
+   1.0,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_02.ogg",
+   2.6,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_01.ogg",
+   3.0,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_02.ogg",
+   3.4,
+   0.7
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   4.72,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_03.ogg",
+   6.7,
+   0.3
+  ],
+  [
+   "assets/sfx/fire-crackling/fire-1_0.ogg",
+   9.48,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   9.38,
+   0.6
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   23.07,
+   0.5
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   26.46,
+   0.5
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop1.ogg",
+   27.16,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   29.96,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   31.16,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_01.ogg",
+   36.46,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_02.ogg",
+   36.96,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_01.ogg",
+   37.46,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_02.ogg",
+   37.96,
+   0.35
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   37.92,
+   0.55
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_02.ogg",
+   39.72,
+   0.7
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   39.67,
+   0.8
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   39.67,
+   1.0
+  ],
+  [
+   [
+    "assets/musica/adventure-intro-title-cinematic-epic/Adventure%20Theme%20Intro.wav",
+    13.0,
+    20.0,
+    0.8
+   ],
+   39.67,
+   0.16
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_loop_water_01.ogg",
+   49.64,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop1.ogg",
+   54.59,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   10.680000000000001,
+   0.55
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   51.32,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   57.730000000000004,
+   0.45
+  ]
+ ],
+ "musica_ganho": 1.6
+}
