@@ -137,7 +137,9 @@ BASE_SOMBRA = {"humano": (352, 175), "pipo": (290, 130), "bicho": (208, 150),   
 import escrivaninha as _ESC
 import sala_vo as _SV
 import cozinha_m as _CM
+import predio_h as _PH
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
+BASE_SOMBRA.update(_PH.BASE_SOMBRA)
 BASE_SOMBRA.update(_SV.BASE_SOMBRA)   # objetos da sala de vó (poltrona, estante, armário, novelo, bolo...)
 BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)
 ATRAS_DA_FRENTE = PERSONAGENS + ("porta", "arvore_natal", "casa")   # desenhados antes da camada da frente do cenário (o resto fica por cima)

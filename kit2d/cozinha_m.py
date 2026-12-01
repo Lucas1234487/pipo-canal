@@ -120,7 +120,7 @@ def tela(ctx, st, t, w, h, seed):
         ctx.rectangle(sx0, sy0, sw, 24); ctx.set_source_rgb(*hexc("#1F8A5B")); ctx.fill()
         for k in range(3):
             _rosto(ctx, sx0 + 12 + k * 13, sy0 + 12, 7, PELE_F, ("#4A2C1A", "#888888", "#C9763A")[k], True, seed + k, lw=1.5)
-        texto(ctx, "FAMÍLIA", sx0 + 52, sy0 + 12, 11, cor=BRANCO, contorno=None, sombra=False, ancora="l", max_w=40)
+        texto(ctx, st.get("titulo", "FAMÍLIA"), sx0 + 52, sy0 + 12, 11, cor=BRANCO, contorno=None, sombra=False, ancora="l", max_w=40)
         _caixa(ctx, -sw / 2 + 8, -12, sw - 12, 62, "#DCF8C6", 8, 2, seed + 4)
         _caixa(ctx, -sw / 2 + 12, -8, sw - 20, 38, "#2A2342", 5, 2, seed + 5)
         forma(ctx, [(-8, 2), (8, 11), (-8, 20)], BRANCO, sombra=False, lw=2, seed=seed + 6, amp=0.1)

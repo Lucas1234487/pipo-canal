@@ -890,3 +890,12 @@ def cenario(ctx, nome, pal, t, opts, seed=1):
         path_suave(ctx, pts_ret(840, 146, 62, 30, 9)); ctx.set_source_rgb(*BRANCO); ctx.set_line_width(4); ctx.stroke()   # bateria
         ctx.rectangle(846, 152, 38, 18); ctx.fill(); ctx.rectangle(904, 154, 6, 14); ctx.fill()
         path_suave(ctx, pts_ret(W / 2 - 150, H - 128, 300, 14, 7)); ctx.set_source_rgba(1, 1, 1, 0.9); ctx.fill()   # barrinha
+
+
+def _registra_predio_h():   # cenários corredor/hall/elevador/salao/portaria + objetos do prédio do pilar H (kit2d/predio_h.py)
+    import predio_h
+    DESENHOS.update(predio_h.DESENHOS_PREDIO_H)
+    predio_h.registra(C2)
+
+
+_registra_predio_h()

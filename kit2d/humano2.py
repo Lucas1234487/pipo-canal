@@ -1315,6 +1315,22 @@ def _numero(ctx, P, txt, seed):
             ctx.arc(sx * 50, y + sy_ * 34, 3.5, 0, 2 * math.pi); ctx.set_source_rgb(*hexc("#B8BDD0")); ctx.fill()
 
 
+def _cracha(ctx, P, txt, t, st, seed):
+    """Crachá DESENHADO preso na camiseta (clipe + cartão com o número ou o nome). A troca de texto (`muda` cracha) faz um pop com flash."""
+    from estilo import texto
+    sy, hy = P["sy"], P["hy"]
+    x, y = -P["cw"] * 0.42, sy + (hy - sy) * 0.30
+    prev, k = _troca(st, "cracha", t, 0.35)
+    s = 1.0 + (0.55 * math.sin(math.pi * k) if prev else 0.0)
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    w = 108 if len(str(txt)) <= 4 else 132
+    forma(ctx, pts_ret(-w / 2, -26, w, 54, 8), hexc("#FFF6C8") if not prev else hexc("#FFE066"), sombra=False, lw=4, seed=seed, amp=0.3)
+    ctx.rectangle(-w / 2 + 3, -23, w - 6, 9); ctx.set_source_rgb(*hexc("#3E9E9E")); ctx.fill()
+    forma(ctx, pts_ret(-9, -34, 18, 12, 3), hexc("#8D93A3"), sombra=False, lw=3, seed=seed + 1, amp=0.1)
+    texto(ctx, str(txt), 0, 20, 30 if len(str(txt)) <= 4 else 27, cor=INK, contorno=None, sombra=False, lw=0, max_w=w - 12)
+    ctx.restore()
+
+
 def _faixa(ctx, P, cor):
     pts = [_hp(P, u, v) for u, v in ((-1.04, -0.5), (-0.5, -0.62), (0.0, -0.64), (0.5, -0.62), (1.04, -0.5))]
     _linha(ctx, pts, 28, INK); _linha(ctx, pts, 18, cor)
@@ -1752,6 +1768,8 @@ def desenha_humano2(ctx, st, t, seed):
         _colar(ctx, P, _cor(st.get("colar"), "#F2C14E"), seed + 166)
     if st.get("numero"):
         _numero(ctx, P, st.get("numero") if st.get("numero") is not True else "42", seed + 167)
+    if st.get("cracha"):
+        _cracha(ctx, P, st["cracha"], t, st, seed + 169)
     if P["muque"] and manga == "regata":   # peitoral marcado
         for sx in (-1, 1):
             traco(ctx, [(sx * P["cw"] * 0.8, P["sy"] + 70), (sx * P["cw"] * 0.4, P["sy"] + 96), (sx * 6, P["sy"] + 88)], lw=4, alpha=0.45, seed=seed + 168 + sx, amp=0.3)
