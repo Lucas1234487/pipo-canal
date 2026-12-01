@@ -1,0 +1,3589 @@
+{
+ "paleta": "mostarda",
+ "musica": "viagem",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   16.95,
+   17.72
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "Sua vó é a única que não sente o cheiro da casa dela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "ancora": "porta",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.01,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 1.86,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "escala": 0.8,
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "surpreso",
+     "rot": -7
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.87,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.1574,
+     "y": 0.7851,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "neutro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 0.87,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 1.47,
+       "faz": "sobrancelha",
+       "para": 1.1
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.5926,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "vetor": [
+      -470,
+      0
+     ],
+     "icones": [
+      "livro",
+      "naftalina",
+      "bolo"
+     ],
+     "n": 4,
+     "flutua": "onda de cheiro (desenho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_nariz",
+     "x": 0.7778,
+     "y": 0.3958,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0,
+     "rabo_ang": -25,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.46,
+     "y": 0.135,
+     "texto": "SÓ ELA NÃO SENTE",
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.4,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "o cérebro dela parou de avisar o cheiro (nariz em 0%)",
+   "zoom": 1.4,
+   "cx": 0.6,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.6,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 3.31,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_nariz",
+     "x": 0.6019,
+     "y": 0.4896,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0,
+     "rabo_ang": -60,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_cerebro",
+     "x": 0.4352,
+     "y": 0.3333,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.2600000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "largura": 520,
+     "altura": 430,
+     "sino": 1,
+     "mute": 0,
+     "flutua": "balão de pensamento (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.3629,
+     "texto": "NARIZ: 0%",
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 2.45,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 4.8,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "o cérebro desliga o sininho do cheiro (mute) e ela segue tricotando",
+   "zoom": 1.45,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.9,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 5.24,
+       "faz": "sobrancelha",
+       "para": 1.2
+      },
+      {
+       "em": 5.5,
+       "faz": "squash",
+       "forca": 0.1
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_cerebro",
+     "x": 0.4074,
+     "y": 0.401,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.140000000000001,
+       "faz": "muda",
+       "prop": "mute",
+       "para": 1.0,
+       "dur": 0.7,
+       "som": "apito_desce",
+       "volume": 0.35
+      }
+     ],
+     "largura": 520,
+     "altura": 430,
+     "sino": 1,
+     "mute": 0,
+     "flutua": "balão de pensamento (ícone)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_nariz",
+     "x": 0.6019,
+     "y": 0.4896,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0,
+     "rabo_ang": -60,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3333,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.8,
+       "faz": "muda",
+       "prop": "rola",
+       "para": 360,
+       "dur": 1.4,
+       "curva": "linear"
+      },
+      {
+       "em": 4.8,
+       "faz": "move",
+       "para": [
+        0.4352,
+        0.8751
+       ],
+       "dur": 1.4
+      }
+     ],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3317,
+     "texto": "PAROU DE AVISAR",
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.140000000000001,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.19,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "Você entra e leva tudo na cara (nariz em 100%)",
+   "zoom": 1.15,
+   "cx": 0.45,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.03,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 7.31,
+       "faz": "soco",
+       "forca": 0.08
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "neutro"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.1389,
+     "y": 0.832,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.31,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "parado"
+      },
+      {
+       "em": 7.31,
+       "faz": "expressao",
+       "para": "assustado"
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "neutro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.19,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 7.7,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.5926,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "vetor": [
+      -300,
+      -10
+     ],
+     "icones": [
+      "livro",
+      "bolo",
+      "naftalina"
+     ],
+     "n": 4,
+     "flutua": "onda de cheiro (desenho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_nariz",
+     "x": 0.3056,
+     "y": 0.3333,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.31,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 100,
+       "dur": 0.35
+      },
+      {
+       "em": 7.31,
+       "faz": "soco",
+       "forca": 0.1,
+       "som": "pop2"
+      }
+     ],
+     "valor": 0,
+     "rabo_ang": 0,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.267,
+     "texto": "100%",
+     "tam": 83,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.31,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 8.31,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "Os livros velhos da estante",
+   "zoom": 1.5,
+   "cx": 0.36,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.41,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 8.58,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 9.38,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.36,
+     "y": 0.36,
+     "texto": "LIVROS VELHOS",
+     "tam": 45,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.53,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 10.2,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "um livro velho solta fitinha de cheiro com fava de baunilha",
+   "zoom": 1.7,
+   "cx": 0.4,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.19,
+       "faz": "muda",
+       "prop": "solta",
+       "para": 1.0,
+       "dur": 0.7,
+       "som": "slide",
+       "volume": 0.35
+      }
+     ],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.3,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 11.07,
+       "faz": "pula",
+       "altura": 20
+      },
+      {
+       "em": 11.84,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.3889,
+     "y": 0.526,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.07,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.8,
+       "curva": "suave"
+      }
+     ],
+     "vetor": [
+      150,
+      -300
+     ],
+     "icones": [
+      "baunilha"
+     ],
+     "n": 3,
+     "u": 0.0,
+     "largura": 18,
+     "flutua": "fitinha de cheiro (desenho)"
+    },
+    {
+     "id": "fav",
+     "tipo": "fava_baunilha",
+     "x": 0.5926,
+     "y": 0.2917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.84,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      },
+      {
+       "em": 11.84,
+       "faz": "pula",
+       "altura": 12
+      }
+     ],
+     "flutua": "fava de baunilha (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.3482,
+     "texto": "PAPEL VELHO = BAUNILHA",
+     "tam": 33,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.97,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.62,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "a naftalina do armário",
+   "zoom": 1.45,
+   "cx": 0.78,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.86,
+       "faz": "muda",
+       "prop": "naftalina",
+       "para": 0.7,
+       "dur": 0.24
+      }
+     ],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.937,
+     "y": 0.5592,
+     "escala": 0.38,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.62,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 12.82,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 13.48,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ]
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.78,
+     "y": 0.3517,
+     "texto": "NAFTALINA NO ARMÁRIO",
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.82,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 14.1,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "bolinhas encolhem e viram fumaça direto, sem poça",
+   "zoom": 2.3,
+   "cx": 0.84,
+   "cy": 0.54,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.1,
+       "faz": "muda",
+       "prop": "naftalina",
+       "para": 0.0,
+       "dur": 1.3,
+       "curva": "linear"
+      }
+     ],
+     "naftalina": 0.7
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.937,
+     "y": 0.5592,
+     "escala": 0.38,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.1,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 14.12,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 4
+      },
+      {
+       "em": 14.76,
+       "faz": "pula",
+       "altura": 14
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.84,
+     "y": 0.3835,
+     "texto": "SÓLIDO > GÁS",
+     "tam": 30,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.02,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 15.53,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "o cheiro é o único sentido que vai direto pro cérebro (a onda chega no neto)",
+   "zoom": 1.25,
+   "cx": 0.42,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.28,
+       "faz": "expressao",
+       "para": "apaixonado"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "surpreso"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.1389,
+     "y": 0.832,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "parado",
+     "expressao": "neutro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.53,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 16.72,
+       "faz": "treme",
+       "dur": 0.55,
+       "forca": 5
+      },
+      {
+       "em": 17.27,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 1.0
+      },
+      {
+       "em": 17.77,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.5926,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "vetor": [
+      -300,
+      -10
+     ],
+     "icones": [
+      "livro",
+      "bolo",
+      "naftalina"
+     ],
+     "n": 4,
+     "flutua": "onda de cheiro (desenho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_nariz",
+     "x": 0.3056,
+     "y": 0.3333,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 100,
+     "rabo_ang": 0,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.34,
+     "y": 0.292,
+     "texto": "O ÚNICO SENTIDO",
+     "tam": 45,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.18,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 17.169999999999998,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.42,
+     "y": 0.292,
+     "texto": "ATALHO DIRETO!",
+     "tam": 67,
+     "cor": "#FF5A3C",
+     "acoes": [
+      {
+       "em": 17.27,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.27,
+     "faz": "flash",
+     "dur": 0.22
+    },
+    {
+     "em": 17.27,
+     "faz": "soco",
+     "forca": 0.1
+    },
+    {
+     "em": 17.27,
+     "faz": "treme",
+     "dur": 0.3,
+     "forca": 14
+    }
+   ]
+  },
+  {
+   "em": 17.55,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "dentro do cérebro: sentidos na fila da RECEPÇÃO e o cheiro entrando direto na porta EMOÇÃO E MEMÓRIA",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6421,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.79,
+       "faz": "expressao",
+       "para": "apaixonado"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "surpreso"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5625,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.6,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 17.79,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 18.71,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_cerebro",
+     "x": 0.3704,
+     "y": 0.2917,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "largura": 860,
+     "altura": 640,
+     "fundo_balao": true,
+     "flutua": "balão de pensamento (ícone)"
+    },
+    {
+     "id": "gui",
+     "tipo": "guiche",
+     "x": 0.4815,
+     "y": 0.3542,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.66,
+       "faz": "muda",
+       "prop": "porta",
+       "para": 1.0,
+       "dur": 0.4,
+       "som": "tique",
+       "volume": 0.5
+      }
+     ],
+     "porta": 0.0
+    },
+    {
+     "id": "s0",
+     "tipo": "sentido",
+     "x": 0.2523,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.7,
+       "faz": "pula",
+       "altura": 8
+      }
+     ],
+     "qual": "olho",
+     "senha": true
+    },
+    {
+     "id": "s1",
+     "tipo": "sentido",
+     "x": 0.1783,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.8,
+       "faz": "pula",
+       "altura": 8
+      }
+     ],
+     "qual": "ouvido",
+     "senha": true
+    },
+    {
+     "id": "s2",
+     "tipo": "sentido",
+     "x": 0.1042,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.9,
+       "faz": "pula",
+       "altura": 8
+      }
+     ],
+     "qual": "mao",
+     "senha": true
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.1134,
+     "y": 0.3646,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.29,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0,
+       "curva": "suave"
+      }
+     ],
+     "vetor": [
+      560,
+      -10
+     ],
+     "icones": [
+      "livro",
+      "bolo",
+      "naftalina"
+     ],
+     "n": 3,
+     "u": 0.0,
+     "largura": 16,
+     "flutua": "fita de cheiro furando a fila (desenho)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.38,
+     "y": 0.105,
+     "texto": "A FILA DOS SENTIDOS",
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      },
+      {
+       "em": 18.61,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.38,
+     "y": 0.105,
+     "texto": "DIRETO PRA EMOÇÃO",
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.66,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.98,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "olho, ouvido e mão segurando a senha, indignados; a fita de cheiro passa assobiando",
+   "zoom": 1.4,
+   "cx": 0.42,
+   "cy": 0.3,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6421,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "apaixonado"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "tri",
+     "tipo": "trico",
+     "x": 0.6667,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "agulhas nas mãos da vó"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5625,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.98,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 20.67,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_cerebro",
+     "x": 0.3704,
+     "y": 0.2917,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "largura": 860,
+     "altura": 640,
+     "fundo_balao": true,
+     "flutua": "balão de pensamento (ícone)"
+    },
+    {
+     "id": "gui",
+     "tipo": "guiche",
+     "x": 0.4815,
+     "y": 0.3542,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [],
+     "porta": 1.0
+    },
+    {
+     "id": "s0",
+     "tipo": "sentido",
+     "x": 0.2523,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.67,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 4
+      },
+      {
+       "em": 20.67,
+       "faz": "pula",
+       "altura": 8,
+       "som": "tique",
+       "volume": 0.3
+      }
+     ],
+     "qual": "olho",
+     "senha": true
+    },
+    {
+     "id": "s1",
+     "tipo": "sentido",
+     "x": 0.1783,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.75,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 4
+      },
+      {
+       "em": 20.75,
+       "faz": "pula",
+       "altura": 8,
+       "som": "tique",
+       "volume": 0.3
+      }
+     ],
+     "qual": "ouvido",
+     "senha": true
+    },
+    {
+     "id": "s2",
+     "tipo": "sentido",
+     "x": 0.1042,
+     "y": 0.3587,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.830000000000002,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 4
+      },
+      {
+       "em": 20.830000000000002,
+       "faz": "pula",
+       "altura": 8,
+       "som": "tique",
+       "volume": 0.3
+      }
+     ],
+     "qual": "mao",
+     "senha": true
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.1134,
+     "y": 0.3646,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.08,
+       "faz": "entra",
+       "jeito": "desliza_esq",
+       "dur": 0.3,
+       "som": "whoosh",
+       "volume": 0.3
+      }
+     ],
+     "vetor": [
+      560,
+      -10
+     ],
+     "icones": [
+      "livro",
+      "bolo"
+     ],
+     "n": 3,
+     "u": 1.0,
+     "largura": 16,
+     "flutua": "fita de cheiro furando a fila (desenho)"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.42,
+     "y": 0.0179,
+     "texto": "SEM SENHA",
+     "tam": 60,
+     "cor": "#FF5A3C",
+     "acoes": [
+      {
+       "em": 20.38,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 21.35,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "volta à sala de vó em sépia: o neto e ele pequeno no colo da vó, relógio girando para trás",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": -0.7,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "feliz"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "peq",
+     "tipo": "humano",
+     "x": 0.6806,
+     "y": 0.6208,
+     "escala": 0.5,
+     "pose": "sentado",
+     "assento": false,
+     "camada": "topo",
+     "acoes": [],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#FFC21A",
+     "expressao": "feliz",
+     "alpha": 0.62,
+     "flutua": "lembrança transparente sobre o colo da vó"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5481,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.35,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 23.15,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.205,
+     "texto": "LÁ DA INFÂNCIA",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.099999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "sepia": 1.0
+  },
+  {
+   "em": 24.03,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "neto em pé no tapete ao lado da poltrona da vó; medidores 0% e 100%",
+   "zoom": 1.15,
+   "cx": 0.58,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "rel",
+     "tipo": "relogio_parede",
+     "x": 0.8704,
+     "y": 0.176,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": -60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "apaixonado"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.2685,
+     "y": 0.832,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "feliz"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "med1",
+     "tipo": "medidor_nariz",
+     "x": 0.5926,
+     "y": 0.3958,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0,
+     "rabo_ang": -40,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "med2",
+     "tipo": "medidor_nariz",
+     "x": 0.8889,
+     "y": 0.4583,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 100,
+     "rabo_ang": 40,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.58,
+     "y": 0.267,
+     "texto": "CASA DE VÓ",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 24.91,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 26.0,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "fitas de cheiro em volta formando um coração: cheiro de você pequeno",
+   "zoom": 1.45,
+   "cx": 0.66,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "feliz"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "feliz"
+    },
+    {
+     "id": "gato2",
+     "tipo": "bicho",
+     "x": 0.6898,
+     "y": 0.621,
+     "escala": 0.34,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "feliz"
+    },
+    {
+     "id": "cor",
+     "tipo": "coracao",
+     "x": 0.7639,
+     "y": 0.3646,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 26.13,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "fofo"
+      },
+      {
+       "em": 26.41,
+       "faz": "pula",
+       "altura": 12
+      }
+     ],
+     "flutua": "coração de fitas (ícone)"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitas_cheiro",
+     "x": 0.4537,
+     "y": 0.4271,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "vetor": [
+      260,
+      -110
+     ],
+     "icones": [
+      "bolo",
+      "livro"
+     ],
+     "n": 3,
+     "largura": 14,
+     "flutua": "fita de cheiro (desenho)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.3117,
+     "texto": "CHEIRO DE VOCÊ PEQUENO",
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 26.08,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 27.62,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "a vó sorri sem entender; o medidor dela segue 0% e o dele 100%",
+   "zoom": 1.6,
+   "cx": 0.62,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 28.2,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "charmoso"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "neto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6316,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "mochila": "#E8452C",
+     "expressao": "apaixonado"
+    },
+    {
+     "id": "med1",
+     "tipo": "medidor_nariz",
+     "x": 0.5926,
+     "y": 0.4375,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0,
+     "rabo_ang": -40,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "med2",
+     "tipo": "medidor_nariz",
+     "x": 0.8981,
+     "y": 0.4688,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 100,
+     "rabo_ang": 40,
+     "flutua": "medidor desenhado (ícone)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.375,
+     "texto": "E ELA NEM SABE",
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 27.7,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 28.88,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "vó segurando o celular com o vídeo e um ? sobre a cabeça",
+   "zoom": 1.35,
+   "cx": 0.62,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 29.56,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5625,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 28.88,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 28.98,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 29.56,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "bolo",
+     "tipo": "bolo",
+     "x": 0.5926,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "nov",
+     "tipo": "novelo",
+     "x": 0.3056,
+     "y": 0.8751,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "rola": 0,
+     "fio": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.3333,
+     "texto": "MANDA PRA ELA",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 28.98,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.7237,
+     "y": 0.4519,
+     "texto": "?",
+     "tam": 96,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 29.56,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "flutua": "ponto de interrogação sobre a vó"
+    }
+   ]
+  },
+  {
+   "em": 30.66,
+   "cenario": "sala_vo",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
+   "liga_com": "final na mesma sala: vó com o celular e, na mesa de centro, bolo, café e naftalina com plaquinhas",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "solta": 0.0
+    },
+    {
+     "id": "arm",
+     "tipo": "armario",
+     "x": 0.8333,
+     "y": 0.5052,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "naftalina": 1.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "ancora": "poltrona",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.39,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "escala": 0.8,
+     "pose": "sentado",
+     "assento": false,
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "roupa": "#8E4FD6",
+     "expressao": "charmoso",
+     "segura": "celular",
+     "olhar": "celular"
+    },
+    {
+     "id": "pol_t",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4769,
+     "y": 0.5625,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 30.7,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 31.39,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "p1",
+     "tipo": "plaquinha",
+     "x": 0.3241,
+     "y": 0.8346,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "texto": "BOLO?",
+     "tam": 46
+    },
+    {
+     "id": "p2",
+     "tipo": "plaquinha",
+     "x": 0.5463,
+     "y": 0.8346,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.740000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "texto": "CAFÉ?",
+     "tam": 46
+    },
+    {
+     "id": "p3",
+     "tipo": "plaquinha",
+     "x": 0.7778,
+     "y": 0.8346,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 32.09,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "texto": "NAFTALINA?",
+     "tam": 30
+    },
+    {
+     "id": "o1",
+     "tipo": "bolo",
+     "x": 0.3241,
+     "y": 0.9068,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "vapor": false
+    },
+    {
+     "id": "o2",
+     "tipo": "caneca",
+     "x": 0.5463,
+     "y": 0.8709,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#E8452C"
+    },
+    {
+     "id": "o3",
+     "tipo": "bolinha_naftalina",
+     "x": 0.7778,
+     "y": 0.8844,
+     "escala": 1.6,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.105,
+     "texto": "QUAL O CHEIRO DA",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 31.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.165,
+     "texto": "CASA DA SUA VÓ?",
+     "tam": 66,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 32.11,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_02.ogg",
+   0.02,
+   0.5
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.05,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   0.9,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/breath.ogg",
+   3.0,
+   0.25
+  ],
+  [
+   "assets/sfx/memes/apito_desce.ogg",
+   5.140000000000001,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   5.2,
+   0.15
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   7.03,
+   0.35
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   7.31,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   10.19,
+   0.35
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   11.07,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_03.ogg",
+   12.62,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   13.86,
+   0.2
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   15.37,
+   0.3
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   17.2,
+   1.0
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   17.2,
+   2.0
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   17.2,
+   1.4
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   20.67,
+   0.5
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   21.4,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   23.3,
+   0.2
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_02.ogg",
+   26.41,
+   0.35
+  ],
+  [
+   "assets/sfx/memes/ohh.ogg",
+   28.2,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   28.98,
+   0.5
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   31.39,
+   0.3
+  ]
+ ]
+}
