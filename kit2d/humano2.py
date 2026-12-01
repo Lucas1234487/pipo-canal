@@ -1802,6 +1802,10 @@ def desenha_humano2(ctx, st, t, seed):
         cw_, ch_ = (100, 160) if idade != "crianca" else (80, 128)
         forma(ctx, pts_ret(-cw_ / 2, -ch_ / 2, cw_, ch_, 16), hexc("#3A2E52"), sombra=True, lw=5, seed=seed + 33, sombra_off=(6, 8))
         ctx.arc(-cw_ * 0.28, -ch_ * 0.36, 8, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
+        if st.get("tela"):   # conteúdo da tela do celular na mão (cozinha_m: chamada, story, msgs, agenda, filha, grupo)
+            import cozinha_m
+            ctx.rectangle(-cw_ / 2 + 6, -ch_ / 2 + 9, cw_ - 12, ch_ - 18); ctx.set_source_rgb(0.05, 0.07, 0.19); ctx.fill()
+            cozinha_m.tela(ctx, st, t, cw_, ch_, seed)
         ctx.restore()
     # 4. braços por cima (com troca suave de pose)
     bracos = []

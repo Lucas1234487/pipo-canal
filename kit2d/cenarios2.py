@@ -676,11 +676,14 @@ def fundo_cozinha(ctx, S):
         for sx in (-1, 1):
             traco(ctx, [(x0 + w / 2 + sx * 18, 420), (x0 + w / 2 + sx * 18, 460)], lw=8, seed=S.seed + 5 + x0 + sx)
     _janela(ctx, S, 580, 250, 230, 280, cortina=False, seed=2)
-    # cortininha de café
+    # cortininha de café: duas cortinas lisas em cima da janela, bainha curva suave (sem degraus), balançando de leve
     def cortininha(ctx):
-        bal = math.sin(S.tv * 1.8) * 6
-        pts = [(570, 400), (820, 400), (820 + bal, 470), (760 + bal, 480), (695 + bal, 470), (630 + bal, 480), (570 + bal, 470)]
-        forma(ctx, pts, S.tc(a1), seed=S.seed + 20, sombra_off=(6, 6))
+        bal = math.sin(S.tv * 1.8) * 4
+        for x0, x1, sg in ((572, 668, -1), (722, 818, 1)):
+            n = 14
+            topo = [(x0 + (x1 - x0) * k / n, 404) for k in range(n + 1)]
+            bai = [(x1 - (x1 - x0) * k / n, 452 + 22 * math.sin(math.pi * k / n) + bal * (k / n if sg > 0 else 1 - k / n)) for k in range(n + 1)]
+            forma(ctx, topo + bai, S.tc(a1), seed=S.seed + 20 + sg, sombra_off=(5, 5))
         traco(ctx, [(550, 400), (840, 400)], lw=10, seed=S.seed + 21)
     S.apos.append(cortininha)
     _relogio(ctx, S, 960, 600, 48, cor=a1)
@@ -713,7 +716,7 @@ def _chao_xadrez(ctx, S, y0):
         for i, xx in enumerate(range(-60, W, passo)):
             if (i + j) % 2:
                 ctx.rectangle(xx, yy, passo, passo)
-    ctx.set_source_rgb(*escurece(S.pal[0], 0.55)); ctx.fill()
+    ctx.set_source_rgb(*escurece(S.pal[0], 0.30)); ctx.fill()   # quadrado escuro menos preto: a sombra de contato precisa de contraste
     traco(ctx, [(-10, y0), (W + 10, y0)], lw=6, seed=S.seed + 41)
 
 

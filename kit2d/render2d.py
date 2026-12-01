@@ -136,6 +136,8 @@ BASE_SOMBRA = {"humano": (352, 175), "pipo": (290, 130), "bicho": (208, 150),   
                "ventilador_chao": (372, 180), "flor_vaso": (86, 100), "despertador": (96, 150), "pernilongo": (128, 150), "ovos": (78, 125)}
 import escrivaninha as _ESC
 import sala_vo as _SV
+import cozinha_m as _CM
+BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 BASE_SOMBRA.update(_SV.BASE_SOMBRA)   # objetos da sala de vó (poltrona, estante, armário, novelo, bolo...)
 BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)
 ATRAS_DA_FRENTE = PERSONAGENS + ("porta", "arvore_natal", "casa")   # desenhados antes da camada da frente do cenário (o resto fica por cima)
@@ -636,6 +638,8 @@ class Filme:
         by, hw = spec
         if el.tipo == "pipo" and st.get("forma") == "pipoca":   # pipoca: pés em ~+200 e corpo mais largo
             by, hw = 205, 190
+        elif el.tipo == "pipo" and st.get("_estouro") is not None and st["_t"] >= st["_estouro"]:   # estourou na cena: desenhada +88 (mesmos pés da espiga), corpo mais largo
+            by, hw = 290, 190
         k = 1.0; ang = math.radians(st.get("rot", 0))
         if el.tipo == "humano" and st.get("pose") in ("deitado", "caido"):   # corpo deitado: elipse comprida sob o corpo
             by, hw = 262, 380
@@ -852,6 +856,8 @@ def eventos(filme):
     ev["shot_whoosh_gain"] = filme.cfg.get("volume_whoosh", 0.22)
     if filme.cfg.get("silencios"):
         ev["music_gaps"] = filme.cfg["silencios"]
+    if filme.cfg.get("musica_ganho"):   # ganho da trilha (1,0 = padrão; ep023 usa 1,6: trilha audível e baixa sob a voz)
+        ev["music_gain"] = filme.cfg["musica_ganho"]
     return ev
 
 

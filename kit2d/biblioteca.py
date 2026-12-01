@@ -287,7 +287,7 @@ def desenha_pipo(ctx, st, t, seed):
     if te is not None and t >= te:
         dt = t - te
         k = ease_out_back(clamp(dt / 0.35), 2.6) if dt < 0.35 else 1.0
-        ctx.save(); ctx.scale(max(0.05, k), max(0.05, k)); b = desenha_pipoca(ctx, st, t, seed); ctx.restore()
+        ctx.save(); ctx.translate(0, 88); ctx.scale(max(0.05, k), max(0.05, k)); b = desenha_pipoca(ctx, st, t, seed); ctx.restore()   # +88: a pipoca é mais baixa que a espiga; os pés ficam no mesmo apoio (sombra)
         particulas_estouro(ctx, dt, seed)
         return b
     if te is not None and te - 0.35 < t < te:   # antecipação: incha e treme
@@ -780,6 +780,15 @@ def _registra_sala_vo():   # cenário `sala_vo` + poltrona, trico, novelo, bolo,
 
 
 _registra_sala_vo()
+
+
+def _registra_cozinha_m():   # objetos da cozinha de adulto do pilar M: celular_pe, onda_rosto, faixa_audio, contador, relogio_cozinha, balao_msg, ima_palavra (kit2d/cozinha_m.py)
+    import cozinha_m
+    DESENHOS.update(cozinha_m.DESENHOS_COZINHA_M)
+    cozinha_m.registra(C2)
+
+
+_registra_cozinha_m()
 
 
 # ============================ CENÁRIOS ============================

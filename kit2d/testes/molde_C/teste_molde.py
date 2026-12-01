@@ -41,6 +41,14 @@ for lugar in LUGARES:
     confere(f"{lugar}: validador PEGA objeto flutuando", any("flutua" in e for e in m2.valida(aviso=True)))
     m3, _ = monta(lugar, texto_y=0.66)
     confere(f"{lugar}: validador PEGA texto na faixa da legenda", any("legenda" in e for e in m3.valida(aviso=True)))
+    # achado repetido (ep023 M e C): Pipo sem apoio ou sem sombra de contato tem que ser acusada; "flutua" declarado passa
+    def pipo_caso(**kw):
+        mm = Molde(lugar, TM); cc = mm.cam(1.0, 0.5, 0.5)
+        mm.cena(0, cc, "frase", personagem=[mm.pipo(cc, 0.7, kw.pop("sy", 0.75), 0.5, **kw)], textos=[mm.texto(cc, "t", "TESTE", 0.5, 0.14, 0.0)])
+        return mm.valida(aviso=True)
+    confere(f"{lugar}: validador PEGA Pipo sem sombra de contato", any("Pipo sem sombra" in e for e in pipo_caso(sombra=False)))
+    confere(f"{lugar}: validador PEGA Pipo sem apoio (pairando)", any("Pipo sem apoio" in e for e in pipo_caso(sy=0.5)))
+    confere(f"{lugar}: validador aceita Pipo com 'flutua' declarado", not any("Pipo" in e for e in pipo_caso(sy=0.5, sombra=False, flutua="paira de propósito")))
     # render de 1 quadro com e sem sombra de contato
     px = {}
     for com in (True, False):

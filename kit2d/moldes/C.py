@@ -65,7 +65,7 @@ class Molde:
             raise SystemExit(f"lugar '{lugar}' não existe no molde C. Lugares: {', '.join(LUGARES)}")
         self.lugar = lugar; self.L = LUGARES[lugar]; self.TM = timing
         self.cenas = []; self.meta = []; self.BASE = _bases()
-        self._cena = None
+        self._cena = None; self._sombra_global = True
 
     # ---------------- tempo (palavras do timing.json)
     def tw(self, linha, palavra, n=1):
@@ -163,6 +163,7 @@ class Molde:
         cfg = dict(paleta=self.L["paleta"], musica=musica, musica_inicio=musica_inicio, whoosh_nos_cortes=whoosh_nos_cortes, volume_whoosh=volume_whoosh,
                    cauda=cauda, silencios=[list(s) for s in silencios], sombra_contato=True, cenas=self.cenas, sfx=[list(s) for s in sfx])
         cfg.update(kw)
+        self._sombra_global = cfg.get("sombra_contato", True) is not False
         return cfg
 
     def salva(self, cfg, work):
@@ -210,6 +211,16 @@ class Molde:
                     base = m["sy"] * H; f0 = base - (338 + 334) * s_; f1 = base - (338 + 138) * s_
                     if not (f1 < FAIXA_LEGENDA[0] * H or f0 > FAIXA_LEGENDA[1] * H):
                         erros.append(f"{tag}: rosto na faixa da legenda")
+        # achado REPETIDO do QA (ep023 M e C de 01/12): Pipo pairando, sem apoio nem sombra de contato. Vale para C e M.
+        for i, c in enumerate(self.cenas):
+            for el in c["elementos"]:
+                if el.get("tipo") != "pipo" or el.get("flutua"):
+                    continue          # "flutua": "motivo" declara que ela paira de propósito
+                mp = next((m for m in por_cena.get(i, []) if m["id"] == el["id"] and m["tipo"] == "pipo"), None)
+                if mp is None or not mp.get("base") or not (mp.get("sobre") or mp["wy"] >= chao - 6):
+                    erros.append(f"cena {i}: Pipo sem apoio (sobre=<superfície> ou pés no chão {chao}) nem 'flutua' declarado: parece pairar")
+                elif el.get("sombra") is False or not self._sombra_global:
+                    erros.append(f"cena {i}: Pipo sem sombra de contato (sombra=False / sombra_contato=False) e sem 'flutua' declarado: parece pairar")
         # achados repetidos do QA (ep022): texto por cima de objeto de parede (relógio) e bicho/objeto cortado na borda da tela
         for i, ms in por_cena.items():
             for r_ in [m for m in ms if m["tipo"] == "relogio_parede" and m.get("sx") is not None]:

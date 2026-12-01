@@ -155,6 +155,7 @@ mus = rd_cut(E.get("music", "trilha_leve_96bpm.wav"))
 if E.get("music_offset"):
     mus = mus[int(E["music_offset"] * SR):]
 bed = np.tile(mus, int(np.ceil(len(out) / len(mus))))[:len(out)]
+bed = bed * float(E.get("music_gain", 1.0))   # events["music_gain"] (cenas.json "musica_ganho"): trilha mais presente sem tocar no ducking
 k = int(0.25 * SR)
 env = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
 duck = np.convolve(np.where(env > 0.01, 0.10, 0.20), np.ones(k) / k, mode="same")
