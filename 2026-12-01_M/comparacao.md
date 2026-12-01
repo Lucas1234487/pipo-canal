@@ -1,0 +1,3 @@
+1. **O Vídeo B é melhor** pelo alto valor prático do tema (alerta de golpe), ritmo mais dinâmico com tensão e solução acionável que estimula o compartilhamento.
+2. **Melhorias:** O roteiro e o ritmo ganharam urgência (excelente recurso do cronômetro) e o fundo da cozinha à noite conecta perfeitamente com a narrativa. **Piorou:** A profundidade e o apoio dos personagens — no Vídeo A a mesa dava base sólida aos objetos, enquanto no B a mascote e elementos parecem flutuar sem peso ou sombra no chão da cozinha.
+3. **Ponto mais fraco do B:** A mascote de pipoca está visualmente solta no cenário, sem sombras ou apoio claro no chão que deem sensação de profundidade 3D.

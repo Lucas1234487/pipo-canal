@@ -1,0 +1,2190 @@
+{
+ "paleta": "noite",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   6.07,
+   6.59
+  ],
+  [
+   13.61,
+   60
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Essa é a voz da sua filha pedindo Pix (celular tocando FILHA; da onda sonora sai o rosto de um estranho)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.01,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 1.95,
+       "faz": "expressao",
+       "para": "assustado"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.6956,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 1.95,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 4
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.6875,
+     "y": 0.3667,
+     "escala": 0.8125,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.02,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2448,
+     "texto": "NÃO É ELA",
+     "tam": 62,
+     "cor": "#FF5A6E",
+     "acoes": [
+      {
+       "em": 0.02,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.55,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Só que não é ela (o rosto do estranho na onda sorri)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.31,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "assustado",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.6956,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.6,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 2.99,
+       "faz": "pula",
+       "altura": 10
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.7,
+     "y": 0.3604,
+     "escala": 0.75,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2448,
+     "texto": "VOZ FALSA",
+     "tam": 62,
+     "cor": "#FF5A6E",
+     "acoes": [
+      {
+       "em": 2.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.92,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Pesquisadores clonaram uma voz (a onda copia o rosto)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.78,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.6956,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.92,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 5.6899999999999995,
+       "faz": "treme",
+       "dur": 0.7,
+       "forca": 6
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.6875,
+     "y": 0.3667,
+     "escala": 0.8125,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2448,
+     "texto": "VOZ CLONADA",
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.78,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.319999999999999,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "três segundos de áudio (dado grande: 3 SEGUNDOS pra clonar uma voz, fonte McAfee)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.489999999999999,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.6956,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.319999999999999,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.6
+      },
+      {
+       "em": 6.89,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "aud",
+     "tipo": "faixa_audio",
+     "x": 0.6875,
+     "y": 0.4229,
+     "escala": 0.3125,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.54,
+       "faz": "muda",
+       "prop": "ate",
+       "para": 1.0,
+       "dur": 1.1,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "barras de áudio desenhadas",
+     "ate": 0.0,
+     "vetor": [
+      0,
+      -200
+     ]
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "dn",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2448,
+     "texto": "3 SEGUNDOS",
+     "tam": 86,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.34,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "dr",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2979,
+     "texto": "pra clonar uma voz",
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 6.46,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "df",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3323,
+     "texto": "fonte: McAfee Labs, 2023 (85%)",
+     "tam": 26,
+     "cor": "#C9D2FF",
+     "acoes": [
+      {
+       "em": 6.64,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.319999999999999,
+     "faz": "flash",
+     "dur": 0.22
+    },
+    {
+     "em": 6.319999999999999,
+     "faz": "soco",
+     "forca": 0.08
+    }
+   ]
+  },
+  {
+   "em": 7.92,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Um vídeo curto no story (a filha cantando parabéns na tela do celular da mãe)",
+   "zoom": 2.2,
+   "cx": 0.38,
+   "cy": 0.4184,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.96,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "story"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.38,
+     "y": 0.2434,
+     "texto": "VÍDEO CURTO NO STORY",
+     "tam": 32,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.22,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.3,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "já pode bastar (a tesoura recorta 3 s do áudio do story e o trecho voa pro estranho)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.77,
+       "faz": "expressao",
+       "para": "assustado"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "nervoso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "story"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.4,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 9.77,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.6875,
+     "y": 0.3354,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "aud",
+     "tipo": "faixa_audio",
+     "x": 0.6875,
+     "y": 0.4479,
+     "escala": 0.3125,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.35,
+       "faz": "muda",
+       "prop": "tesoura",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "linear"
+      },
+      {
+       "em": 9.57,
+       "faz": "muda",
+       "prop": "voa",
+       "para": 1.0,
+       "dur": 0.6,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "barras de áudio desenhadas",
+     "ate": 1.0,
+     "tesoura": 0.0,
+     "voa": 0.0,
+     "vetor": [
+      170,
+      -250
+     ]
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2448,
+     "texto": "JÁ PODE BASTAR",
+     "tam": 52,
+     "cor": "#FF5A6E",
+     "acoes": [
+      {
+       "em": 9.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 10.49,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "E vem sempre com pressa (mensagens empilhando no celular; relógio de parede da cozinha acelerando)",
+   "zoom": 1.6,
+   "cx": 0.66,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.7,
+     "hora0": 60,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.6602,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.59,
+       "faz": "muda",
+       "prop": "n",
+       "para": 3.0,
+       "dur": 1.3,
+       "curva": "linear"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "nervoso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "n": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.825,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.49,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 11.38,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 5
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6288,
+     "y": 0.2448,
+     "texto": "PRESSA = GOLPE",
+     "tam": 55,
+     "cor": "#FF5A6E",
+     "acoes": [
+      {
+       "em": 11.38,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 11.95,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "mãe, é urgente, não liga (balões URGENTE, NÃO LIGA, manda o Pix; relógio acelerando)",
+   "zoom": 1.6,
+   "cx": 0.66,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 1.4,
+     "hora0": 120,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.6602,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.06,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "assustado",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "n": 3.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.825,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.0,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 12.42,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "b1",
+     "tipo": "balao_msg",
+     "x": 0.8662,
+     "y": 0.3916,
+     "escala": 0.5937,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.32,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "balão de mensagem desenhado",
+     "texto": "URGENTE!",
+     "tam": 56,
+     "cor_texto": "#E5392E",
+     "lado": "d"
+    },
+    {
+     "id": "b2",
+     "tipo": "balao_msg",
+     "x": 0.8662,
+     "y": 0.4416,
+     "escala": 0.5937,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.819999999999999,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "balão de mensagem desenhado",
+     "texto": "NÃO LIGA",
+     "tam": 56,
+     "cor_texto": "#E5392E",
+     "lado": "d"
+    },
+    {
+     "id": "b3",
+     "tipo": "balao_msg",
+     "x": 0.8662,
+     "y": 0.4917,
+     "escala": 0.5937,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "balão de mensagem desenhado",
+     "texto": "manda o Pix",
+     "tam": 50,
+     "cor": "#FFE0E0",
+     "cor_texto": "#C2185B",
+     "lado": "d"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6288,
+     "y": 0.2448,
+     "texto": "PRESSA = GOLPE",
+     "tam": 55,
+     "cor": "#FF5A6E",
+     "acoes": [
+      {
+       "em": 11.95,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.71,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Então, nos próximos dez segundos (a mãe respira fundo, celular ainda tocando)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.42,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "nervoso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.71,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 14.42,
+       "faz": "squash",
+       "forca": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    }
+   ]
+  },
+  {
+   "em": 14.85,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "nos próximos dez segundos, faz isso (contador 10 grande; celular apoiado no balcão)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.9,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "neutro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.9,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 15.65,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.7094,
+     "y": 0.251,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.85,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      },
+      {
+       "em": 14.9,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 8.04,
+       "dur": 1.5699999999999985,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "contador desenhado preso à tela (ícone)",
+     "valor": 10
+    },
+    {
+     "id": "cel",
+     "tipo": "celular_pe",
+     "x": 0.5185,
+     "y": 0.5347,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "tela": "chamada"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    }
+   ]
+  },
+  {
+   "em": 16.47,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Desliga (a mãe aperta o botão vermelho do celular)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.759999999999998,
+       "faz": "muda",
+       "prop": "toque",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 16.56,
+       "faz": "expressao",
+       "para": "bravo"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada",
+     "toque": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.47,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 16.759999999999998,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.7094,
+     "y": 0.251,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.47,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 6.76,
+       "dur": 1.0199999999999996,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "contador desenhado preso à tela (ícone)",
+     "valor": 8.04
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2448,
+     "texto": "1. DESLIGA",
+     "tam": 44,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.56,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 17.45,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Liga você, pro número salvo na agenda (abre a agenda e toca em FILHA, número salvo com foto)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.16,
+       "faz": "muda",
+       "prop": "toque",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 18.39,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "agenda",
+     "toque": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.49,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 18.39,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.7094,
+     "y": 0.251,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.49,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 3.72,
+       "dur": 2.4300000000000033,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "contador desenhado preso à tela (ícone)",
+     "valor": 6.76
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2448,
+     "texto": "1. DESLIGA",
+     "tam": 44,
+     "cor": "#9AA4D6",
+     "acoes": [
+      {
+       "em": 17.45,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.4375,
+     "y": 0.2917,
+     "texto": "2. LIGA PRO SALVO",
+     "tam": 39,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.49,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.92,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "E pergunta a palavra da família (balão QUAL É A PALAVRA? e o rosto do estranho na onda sonora)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.61,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "charmoso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.92,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 20.61,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.675,
+     "y": 0.3291,
+     "escala": 0.6562,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "perg",
+     "tipo": "balao_msg",
+     "x": 0.6625,
+     "y": 0.4541,
+     "escala": 0.5937,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.509999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "balão de pergunta desenhado",
+     "texto": "QUAL É A PALAVRA?",
+     "tam": 40,
+     "cor": "#FFF3C4",
+     "cor_texto": "#2A2342",
+     "lado": "e"
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.7094,
+     "y": 0.251,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.92,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 1.33,
+       "dur": 1.9199999999999982,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "contador desenhado preso à tela (ícone)",
+     "valor": 3.72
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    }
+   ]
+  },
+  {
+   "em": 21.8,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Quem não sabe, não é ela (o rosto do estranho vira fumaça; a filha verdadeira, em casa, na tela)",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.4854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rel",
+     "tipo": "relogio_cozinha",
+     "x": 0.8889,
+     "y": 0.3125,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "giro": 0.0,
+     "hora0": 200,
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.79,
+       "faz": "muda",
+       "prop": "tela",
+       "para": "filha"
+      },
+      {
+       "em": 22.84,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "chamada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.7177,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.84,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 22.84,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "sorriso"
+    },
+    {
+     "id": "face",
+     "tipo": "onda_rosto",
+     "x": 0.675,
+     "y": 0.3417,
+     "escala": 0.6562,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 22.419999999999998,
+       "faz": "muda",
+       "prop": "fumaca",
+       "para": 1.0,
+       "dur": 0.7,
+       "curva": "suave",
+       "som": "apito_desce",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "onda sonora desenhada que sai do celular",
+     "u": 1.0,
+     "fumaca": 0.0
+    },
+    {
+     "id": "cont",
+     "tipo": "contador",
+     "x": 0.7094,
+     "y": 0.251,
+     "escala": 0.625,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.84,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 0,
+       "dur": 1.064,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "contador desenhado preso à tela (ícone)",
+     "valor": 1.33
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3704,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2448,
+     "texto": "QUEM NÃO SABE,",
+     "tam": 40,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 21.84,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.2854,
+     "texto": "ELA ESTÁ EM CASA",
+     "tam": 39,
+     "cor": "#52E0A1",
+     "acoes": [
+      {
+       "em": 22.419999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 23.47,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Sua família já tem uma? (ímã na geladeira: PALAVRA DA FAMÍLIA com as letras escondidas)",
+   "zoom": 1.55,
+   "cx": 0.4,
+   "cy": 0.4826,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ima",
+     "tipo": "ima_palavra",
+     "x": 0.1806,
+     "y": 0.3047,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 23.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "preso na geladeira por ímã"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.4778,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.39,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "expressao": "charmoso"
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3519,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2342,
+     "texto": "SUA FAMÍLIA JÁ TEM?",
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.83,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 25.099999999999998,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Manda esse vídeo no grupo e combina hoje (celular apoiado no balcão com o grupo FAMÍLIA e o vídeo sendo enviado; ímã PALAVRA DA FAMÍLIA)",
+   "zoom": 1.55,
+   "cx": 0.4,
+   "cy": 0.4826,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ima",
+     "tipo": "ima_palavra",
+     "x": 0.1806,
+     "y": 0.3047,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "preso na geladeira por ímã"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.588,
+     "y": 0.7125,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.15,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 27.0,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.0,
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "cel",
+     "tipo": "celular_pe",
+     "x": 0.4352,
+     "y": 0.5164,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.349999999999998,
+       "faz": "muda",
+       "prop": "envio",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear"
+      }
+     ],
+     "tela": "grupo",
+     "envio": 0.0
+    },
+    {
+     "id": "bule",
+     "tipo": "bule",
+     "x": 0.3333,
+     "y": 0.5504,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4323,
+     "y": 0.2342,
+     "texto": "MANDA NO GRUPO",
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 25.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.4323,
+     "y": 0.2826,
+     "texto": "DA FAMÍLIA",
+     "tam": 54,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 26.06,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/memes/toque.wav",
+   0.0,
+   0.22
+  ],
+  [
+   "assets/sfx/memes/glitch.ogg",
+   2.99,
+   0.6
+  ],
+  [
+   "assets/sfx/memes/glitch.ogg",
+   4.78,
+   0.5
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   4.79,
+   0.7
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   6.32,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   6.32,
+   0.6
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.35,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",
+   9.45,
+   0.9
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.57,
+   0.25
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   10.64,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   11.040000000000001,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   11.44,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   12.42,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   12.87,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   13.16,
+   0.4
+  ],
+  [
+   "assets/sfx/memes/dundun.ogg",
+   13.66,
+   0.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   16.759999999999998,
+   1.0
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   19.16,
+   0.25
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   22.84,
+   0.35
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_02.ogg",
+   22.89,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   25.349999999999998,
+   0.45
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   26.349999999999998,
+   0.25
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   27.0,
+   0.35
+  ],
+  [
+   [
+    "assets/musica/cinematic-percussion-loop/Cinematic%20percussion%20loop%202.wav",
+    0,
+    12.0,
+    0.4
+   ],
+   13.6,
+   0.05
+  ],
+  [
+   [
+    "assets/musica/cinematic-percussion-loop/Cinematic%20percussion%20loop%202.wav",
+    0,
+    2.4,
+    0.6
+   ],
+   25.6,
+   0.05
+  ]
+ ],
+ "musica_ganho": 1.8
+}
