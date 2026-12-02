@@ -1,0 +1,84 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "pilar": "H",
+ "formato": "serie_e_se",
+ "serie": "O mundo dos 5 segundos",
+ "parte": 1,
+ "tema": "E se, todo dia às 15h, por 5 segundos, todo mundo ouvisse o que você pensa? Regra inventada, ficção.",
+ "regra": "Às 15h00, por 5 s, os pensamentos de todos ficam audíveis para quem está perto. Desde sempre. Por isso todo mundo aprende a pensar em pão às 14h59.",
+ "emocao": "estranheza no quadro 0 -> riso de reconhecimento (reunião que atrasa, pensar em pão) -> gelo na virada (o chefe) -> curiosidade que pede a parte 2",
+ "interacao": "fim_comentario 'parte dois' (E6: inscritos por 1.000 views e comentários 'parte 2')",
+ "elenco_fixo": {
+  "eu": "narrador, rapaz de ~28 anos, camisa social azul-clara de manga dobrada, crachá, cabelo curto encaracolado",
+  "chefe": "homem de ~50, careca, óculos de aro grosso, camisa branca, gravata vinho, caneca 'MELHOR CHEFE'",
+  "colegas": "3 colegas na mesa de reunião, sempre os mesmos"
+ },
+ "pipo": "espiga em pé ao lado da garrafa térmica de café na mesa de reunião (apoiada, sombra); estoura em 'eu sei quem foi'",
+ "lines": [
+  {
+   "text": "Às três da tarde, seus pensamentos não são mais só seus.",
+   "pause": 0.25,
+   "shot": "QUADRO 0 (conflito sem som): escritório, sala de reunião envidraçada; o narrador em plano médio grande (cintura pra cima, ~60% da tela), olhos arregalados olhando o relógio de parede que marca 14:59; em volta da cabeça dele, balões de pensamento VAZANDO pela parede de vidro para a sala ao lado, onde 2 pessoas viram a cabeça; texto topo 'ÀS 15H, TODO MUNDO OUVE'. Pipo na mesa, ao lado da garrafa térmica"
+  },
+  {
+   "text": "Por cinco segundos, todo mundo em volta ouve o que você pensa.",
+   "pause": 0.2,
+   "shot": "rua movimentada às 15h00: um relógio grande de praça; das cabeças das pessoas saem balões de pensamento com ícones (coração, raiva, dinheiro); um casal na calçada se encara chocado"
+  },
+  {
+   "text": "Todo dia. Desde sempre.",
+   "pause": 0.2,
+   "shot": "montagem rápida de 3 quadros do mesmo relógio às 15h00: cozinha de casa, sala de aula, ônibus; em cada um, balões de pensamento saindo das cabeças"
+  },
+  {
+   "text": "Então todo mundo aprende cedo: às duas e cinquenta e nove, pensa em pão.",
+   "pause": 0.2,
+   "shot": "sala de aula infantil: professora aponta um cartaz desenhado 'ÀS 14:59 PENSE EM PÃO' com um pão francês grande; crianças de olhos fechados, balõezinhos de pão saindo das cabeças"
+  },
+  {
+   "text": "Só pão. Pão francês, quentinho.",
+   "pause": 0.2,
+   "shot": "close do pão francês desenhado, fumacinha subindo; balão de pensamento em volta do pão"
+  },
+  {
+   "text": "Hoje eu tô numa reunião que atrasou.",
+   "pause": 0.2,
+   "shot": "volta à sala de reunião: narrador sentado, 3 colegas e o CHEFE de pé no quadro branco falando (balões 'blá blá'); relógio de parede 14:57"
+  },
+  {
+   "text": "Duas e cinquenta e nove. Pão. Pão. Pão.",
+   "pause": 0.2,
+   "shot": "close no rosto do narrador suando, olhos fechados com força; balões de pão empilhando sobre a cabeça dele; ponteiro dos segundos andando; tique-taque alto"
+  },
+  {
+   "text": "Três horas. A sala inteira ouve: pão. Ufa.",
+   "pause": 0.25,
+   "shot": "plano geral da mesa: das cabeças de todos sobe o mesmo balão de pão; colegas soltam o ar aliviados; relógio 15:00"
+  },
+  {
+   "text": "Aí eu ouço o pensamento do meu chefe.",
+   "pause": 0.2,
+   "shot": "câmera vai devagar para o chefe de costas no quadro branco; de cima da cabeça dele sai um balão de pensamento ESCURO, diferente dos outros"
+  },
+  {
+   "text": "E ele não tá pensando em pão.",
+   "pause": 0.25,
+   "shot": "balão escuro abre: dentro, nada de pão; colegas congelam; a caneca 'MELHOR CHEFE' para no ar"
+  },
+  {
+   "text": "Ele tá pensando: eu sei quem foi.",
+   "pause": 0.3,
+   "shot": "PIPO ESTOURA (pop + flash); o chefe vira devagar e olha direto pro narrador por cima dos óculos; balão escuro com as letras 'EU SEI QUEM FOI'; música corta seca"
+  },
+  {
+   "text": "Quem foi o quê? Comenta parte dois que amanhã eu conto.",
+   "pause": 0.0,
+   "shot": "close no narrador engolindo seco; texto na tela 'PARTE 2 AMANHÃ' e o selo da série 'O MUNDO DOS 5 SEGUNDOS'; relógio marca 15:00:05"
+  }
+ ]
+}
