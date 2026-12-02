@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 02/12 10:57; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 02/12 12:03; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 53
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 0
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
@@ -54,7 +54,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0018_2026-12-02_ciclo01.md)
+## Último handover (0019_2026-12-02_ciclo03.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -76,6 +76,7 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (Lucas): aprovei H com "resíduos de gosto" e o Lucas achou o gráfico péssimo (cachorro, patas, bebê). Bicho/personagem novo sem teste de poses não vai ao ar: peça a folha de poses antes do render e aborte o abaixo_do_qa quando o defeito é de desenho, não de gosto.
 - 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
+- 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

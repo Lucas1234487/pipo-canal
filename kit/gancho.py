@@ -13,6 +13,8 @@ Saída 0 = passa; 1 = tem FALHA (o Diretor reescreve a 1ª fala ou o quadro 0 AN
 Rode duas vezes: com só o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render)."""
 import json, os, re, sys
 
+MAX_PALAVRAS_CM = 62        # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
+FECHO_MORTO = ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo")
 MAX_PALAVRAS = 12            # 1ª fala; a do H da 702 (15 palavras) ficou em 52,7%
 PROIBIDO_INICIO = ("você sabia", "parte ", "oi", "olá", "ola", "hoje eu", "hoje vamos", "neste vídeo", "nesse vídeo", "fala galera", "e aí")
 SEGUNDA = re.compile(r"\b(você|voce|seu|sua|seus|suas|te|teu|tua)\b", re.I)
@@ -71,6 +73,18 @@ def checa(pasta, pilar=None):
         "contradição na abertura" if VIRADA.search(abertura) else "abertura sem contradição ('não é X, é Y', 'só que não é ela'): os 2 melhores tinham")
     if ABSTRATO.search(f0):
         avisos.append("1ª fala abre com número/data/dinheiro: os 3 piores abriam assim; ponha a pessoa antes do número")
+    # E4 (ciclo 03, 02/12): C e M curtos e em loop
+    if pilar in ("C", "M"):
+        tot = sum(len(x.split()) for x in falas)
+        (falhas if tot > MAX_PALAVRAS_CM + 8 else avisos if tot > MAX_PALAVRAS_CM else oks).append(
+            f"E4: {tot} palavras na fala (alvo <= {MAX_PALAVRAS_CM}, ~18-26 s)")
+        ult = falas[-1].strip().lower()
+        if ult.endswith("?"):
+            avisos.append("E4: a última fala é pergunta; no loop a pergunta vai só na tela e na legenda, a fala termina emendando na 1ª frase")
+        if any(m in ult for m in FECHO_MORTO):
+            falhas.append("E4: fecho morto na última fala (inscreve/tchau): corta, o vídeo acaba na resposta e emenda no começo")
+        if not r.get("loop"):
+            avisos.append("E4: roteiro.json sem \"loop\" (a frase da última fala que emenda na 1ª); escreva-a antes do produtor")
     # quadro 0
     cp = os.path.join(pasta, "cenas.json")
     if os.path.exists(cp):

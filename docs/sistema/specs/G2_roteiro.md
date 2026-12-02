@@ -66,6 +66,15 @@ Duração 45 a 65 s (Lucas, 24/11: aprofundar a história e o sentimento). Trans
 - CTA de envio com destinatário concreto ("manda pro vizinho que já montou a árvore").
 - Banco de regras inventadas e pautas na pesquisa; a regra "as pipocas só estouram quando alguém ri" está reservada para a Pipo protagonista.
 
+## CURTO EM LOOP (C e M, desde 03/12, experimento E4 do ciclo 03)
+Base: 23 shorts no Studio (dados/yt_studio_28d_2026-12-02.csv). Todos param em ~1,1 mil views no 1º dia e não ganham mais nada depois. Nenhuma métrica nossa separa quem fura (views x % visto 0,25; x stayed 0,08), então estamos longe da régua do YouTube em tudo. A mais distante é o % visto (mediana 57% nos C/M, 39-47% nos H), e ela cai com a duração (-0,69): o único C/M de 22 s teve 76,8%.
+- Duração 18 a 26 s; até 62 palavras de fala (~2,7 palavras/s). O guardrails recusa C/M fora de 15-30 s.
+- Uma ideia só: premissa no 1º segundo, uma virada, a resposta. Sem epílogo, sem "e tem mais".
+- LOOP: a última fala termina emendando na 1ª (ex.: fim "...e é por isso que" + começo "sua vó não sente o cheiro da casa dela"). Grave no roteiro.json o campo "loop" com as duas frases. O último quadro tem o mesmo cenário e enquadramento do quadro 0, sem cartão final, sem fade e sem silêncio no fim (a música não fecha, só corta).
+- A pergunta de interação no C/M sai da fala final: vai escrita na tela no último 1,5 s e na 2ª linha da legenda (E2). O gatilho falado, se houver, fica no começo ou no meio.
+- O H não muda (45 a 65 s, decisão do Lucas de 24/11).
+- `kit/gancho.py` cobra: palavras (FALHA acima de 70), fecho morto, falta do campo "loop".
+
 ## Interação: todo vídeo pede uma ação (Lucas, 24/11 15h29: "fazer as pessoas interagirem")
 Todo vídeo tem pelo menos 1 gatilho, no máximo 2, escolhidos deste cardápio e VARIADOS entre vídeos (registre qual usou no meta.json, campo "interacao", para o G6 comparar):
 - Começo (até 3 s): impacto + pergunta que a pessoa responde na cabeça ("Você ia aguentar?").

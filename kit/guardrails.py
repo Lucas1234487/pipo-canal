@@ -17,7 +17,9 @@ from datetime import datetime
 LIMITES = {
     "tamanho_max_mb": 3.8,
     "largura": 720, "altura": 1280,
-    "duracao": {"M": (20, 45), "H": (45, 75), "C": (20, 45), "_": (15, 95)},
+    # 02/12 (ciclo 03, E4): C e M curtos em loop. No Studio, duração x % visto = -0,69 (n=23);
+    # o único C/M de 22 s teve 76,8% visto contra mediana de 57% dos de 28-43 s. H segue 45-75.
+    "duracao": {"M": (15, 30), "H": (45, 75), "C": (15, 30), "_": (15, 95)},
     "titulo_max": 60,          # YouTube corta perto de 50 no celular; >60 é falha
     "titulo_ideal": 50,
     "hashtags": (3, 5),

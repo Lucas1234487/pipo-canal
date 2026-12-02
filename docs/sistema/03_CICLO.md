@@ -12,13 +12,14 @@ Redes sociais (Instagram, Facebook, perfis, stories, memes, interação): o Dire
 - Guardas de falha fechada: `kit/buffer.py agendar --video` exige `--pasta` e guardrails.py = 0; "QA-Claude dispensado: motivo" só passa sem gatilho.
 - Vigia: `python3 kit/tem_trabalho.py fila` primeiro; saída 0 = só métricas e encerra.
 - Abertura A2 (desde 03/12, E3): a 1ª fala e o quadro 0 seguem specs/G2 "ABERTURA A2"; `python3 kit/gancho.py <WORK>` antes do produtor e antes do render, sem FALHA.
+- C e M curtos em loop (desde 03/12, E4): até 62 palavras de fala, a última frase emenda na primeira; o `kit/gancho.py` cobra.
 - Testes: `python3 kit/testes/test_guardas.py`.
 
 ## 1. Produção diária (tarefa agendada na nuvem, de madrugada, sem o Lucas)
 Uma sessão do Diretor produz os 3 vídeos do dia seguinte, um por pilar (decisão do Lucas, 24/11):
-- M = assunto do momento (data, tendência, notícia leve da semana: Black Friday, Natal, volta às aulas), 25 a 40 s;
+- M = assunto do momento (data, tendência, notícia leve da semana: Black Friday, Natal, volta às aulas), 18 a 26 s em loop desde 03/12 (E4, specs/G2 "CURTO EM LOOP");
 - H = história com regra inventada (specs/G2, formato HISTÓRIA), 45 a 65 s;
-- C = conhecimento/curiosidade (como o do ossinho de dinossauro), 25 a 40 s, acaba logo depois da resposta.
+- C = conhecimento/curiosidade (como o do ossinho de dinossauro), 18 a 26 s em loop desde 03/12 (E4), acaba na resposta e emenda no começo.
 A Pipo faz pontas e estoura em todos. Um 4º vídeo (Pipo protagonista) só depois de 5 dias seguidos em que os 3 passaram no piso sem correção manual (ver BASE 24/11).
 HIERARQUIA (obrigatória, BRIEFING_v3): Diretor -> 1 Gerente de Produção por vídeo -> O1 Roteiro e Fala, O2 Cenário, O3 Sonoplastia, O4 Montagem -> QA-Claude (agente novo) + QA-Gemini -> agendamento automático (o Lucas só veta: pasta com segurar.json não é agendada).
 1. Posse rápida: 00_LEIA_PRIMEIRO, GUARDRAILS, último handover, PAUTAS.md.
