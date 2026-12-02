@@ -1,0 +1,13 @@
+# Handover 0020 — banco de pautas fortes (02/12, tarde)
+
+FEITO: pedido do Lucas de 02/12 (temas que chamam atenção: creepypasta e terror, lendas, mitologia, filmes e livros, mundos com regras). Achado: o pedido já estava em 08_HISTORIAS §1 desde 30/11, mas o G1 diário só buscava cotidiano, a posse das 3h37 não via o 08 antes de escolher a pauta, o "seguro" virou lenda desconhecida, e o "e se" ficou sem pilar.
+MUDOU:
+- docs/sistema/09_BANCO_DE_PAUTAS.md (novo): duas trilhas (M = atualidade diária; H e C = banco), 14 famílias, filtro "chama atenção" (5 notas 0-2, passa com 7 sem zero em aposta/provado; sopa de pedra = 2, Gelert = 4), rotação, direitos (Lucas 02/12: citar nomes pode; copiar texto, trecho, música, logo ou desenho igual, não).
+- dados/banco_pautas.jsonl: 52 pautas (31 H, 21 C) com premissa, gancho, virada, prova e o que checar (2 fontes no roteiro).
+- kit/pauta.py (proximas, livres, usar, add, checa) + kit/testes/test_pauta.py; kit/gancho.py cobra o bloco "pauta" no H e no C; kit/estado.py põe a seção "Pauta" com H e C de hoje e amanhã no ESTADO.
+- G1 (duas trilhas, dev-banco no domingo), G2 (seção PAUTA DO BANCO), 03_CICLO, 08 (direitos), PAUTAS.md, 00_LEIA_PRIMEIRO, EXPERIMENTOS (E5, julgar 13/12).
+NÃO MUDOU: abertura A2 (E3 até 09/12), duração e loop do C/M (E4 até 11/12), duração do H, trilha de atualidade do M.
+PRÓXIMAS (rotação): 03/12 H regras do porteiro da noite, C e se o oxigênio sumisse 5 s; 04/12 H Midas abraça a filha, C o raptor de Jurassic Park era um peru; 05/12 H Mary Celeste, C o gato e a corrente do Fenrir.
+ATENÇÃO: este trabalho e os ciclos 02 e 03 (E3, E4) estão na branch claude/project-thread-ytwt18, NÃO na main que a produção clona. Valer amanhã depende de ir para a main (pedido ao Lucas em 02/12).
+AO USAR: `kit/pauta.py usar <id> <data>` quando o vídeo entra na fila; commit do banco.
+CUSTO: 1 agente de leitura web (web-fetch); resto direto.

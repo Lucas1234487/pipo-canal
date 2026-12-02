@@ -1,6 +1,6 @@
 # Pautas: fila e usadas
 
-O G1 reabastece a fila todo domingo. O Diretor marca a pauta como usada no dia em que o vídeo entra na fila de publicação. Não repetir tema dos últimos 20 vídeos.
+Desde 03/12 (pedido do Lucas, 02/12): H e C saem do banco de temas fortes (docs/sistema/09_BANCO_DE_PAUTAS.md, dados/banco_pautas.jsonl); esta fila serve ao M (atualidade) e ao C-COTIDIANO. O G1 reabastece a fila todo domingo. O Diretor marca a pauta como usada no dia em que o vídeo entra na fila de publicação. Não repetir tema dos últimos 20 vídeos.
 
 ## Pedidos do Lucas (prioridade sobre a fila)
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.

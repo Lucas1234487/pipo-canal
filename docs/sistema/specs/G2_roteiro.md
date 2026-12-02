@@ -35,6 +35,9 @@ roteiro.json (formato do kit/tts.py, "trim": true, voz: Thalita para A, masculin
 - A Pipo aparece de propósito e ESTOURA em todo vídeo (pedido do Lucas, 24/11): de espiga vira pipoca no pico da revelação, com som de estouro, e as cenas seguintes usam `"forma": "pipoca"`. O que varia é o momento e o motivo do estouro, nunca a ausência dele. Nunca parada enquanto a voz fala.
 - Pergunta final respondível em até 3 palavras.
 
+## PAUTA DO BANCO (H e C, desde 03/12, pedido do Lucas 02/12)
+O tema do H e do C sai de dados/banco_pautas.jsonl (rotação no ESTADO ou `python3 kit/pauta.py proximas`), regras em docs/sistema/09_BANCO_DE_PAUTAS.md. O roteiro.json traz o bloco "pauta" (id, familia, atencao com 5 notas); `kit/gancho.py` dá FALHA sem ele ou com atenção abaixo de 7. O banco dá premissa, gancho e virada: o roteirista EXPANDE (cruza com o mundo do público, acha uma virada melhor), não copia. Muda o tema, não o formato: abertura A2, duração e loop seguem as seções acima. Nomes conhecidos podem ser citados; desenho igual ao original, texto, trecho e música de obra protegida não (09 §5).
+
 ## Formato HISTÓRIA COM REGRA INVENTADA (pedido do Lucas, 24/11; vale para todos os vídeos desse tipo)
 DESDE 30/11 O PILAR H É "HISTÓRIA INSPIRADA": siga docs/sistema/08_HISTORIAS_E_VISUAL.md §1 (história consolidada + regra escondida + plot twist + prende no 1º segundo); o texto abaixo vale só no que não conflitar. Inspiração antiga: os vídeos de IA que viralizam. Um mundo quase real, com UMA regra inventada (ex.: dá para trocar partes do corpo; quem passa um dia sem sorrir envelhece um ano). Não copie regras de vídeos que já existem: o Lucas reconhece (a do "nome que dá tempo de vida" já existe, proibida).
 1. Abre com algo verdadeiro para aprender (1 frase, fato com 2 fontes em fatos.md) ligado à regra.
