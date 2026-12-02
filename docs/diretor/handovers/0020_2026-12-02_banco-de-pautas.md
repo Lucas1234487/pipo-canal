@@ -8,6 +8,6 @@ MUDOU:
 - G1 (duas trilhas, dev-banco no domingo), G2 (seção PAUTA DO BANCO), 03_CICLO, 08 (direitos), PAUTAS.md, 00_LEIA_PRIMEIRO, EXPERIMENTOS (E6, julgar 13/12; ler no YouTube porque o E5 mexe no IG).
 NÃO MUDOU: abertura A2 (E3 até 09/12), duração e loop do C/M (E4 até 11/12), duração do H, trilha de atualidade do M.
 PRÓXIMAS (rotação): 03/12 H regras do porteiro da noite, C e se o oxigênio sumisse 5 s; 04/12 H Midas abraça a filha, C o raptor de Jurassic Park era um peru; 05/12 H Mary Celeste, C o gato e a corrente do Fenrir.
-VALER: o banco está na branch claude/project-thread-ytwt18; a produção clona a main. Vai para a main com o OK do Lucas (pedido em 02/12).
+VALER: na main desde 02/12 (commit e5bc673), com o "faz todos os ciclos sem depender de mim" do Lucas (15:10). Vale a partir da produção das 3h37 de 03/12: o ESTADO mostra a seção Pauta e o kit/gancho.py cobra o bloco "pauta" no H e no C.
 AO USAR: `kit/pauta.py usar <id> <data>` quando o vídeo entra na fila; commit do banco.
 CUSTO: 1 agente de leitura web (web-fetch); resto direto.
