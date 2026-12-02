@@ -34,10 +34,13 @@ Das 8 ideias do capítulo 03 (parte 4b), estas 4 combinam com o que só o PipoPo
 - Séries são bem-vindas, mas cada episódio tem história própria.
 
 ## 5. Ordem dos testes (respeitando os que estão rodando)
-- Até 11/12: não mexer em horário, legenda, abertura nem duração (E1 e E2 julgam 06/12, E3 09/12, E4 11/12).
-- Ciclo seguinte ao E4 (proposta): teste de formato, 3 formatos por cerca de 6 vídeos cada, medindo VVSA, % visto e envios: "e se com regra" no C, "O Prédio" no H, "sou eu" no M. Critério escrito antes de rodar, como manda EXPERIMENTOS.md.
-- Depois: H em dois tamanhos (isca de 20 s e versão completa), se o H continuar abaixo de 50% de % visto.
-- Instagram: testar 2 ganchos do mesmo roteiro com Trial Reels, quando o Chrome pessoal estiver de pé (é post público: entra no lote para o Lucas aprovar).
+Já está no forno, não duplicar: E1 e E2 (julgam 06/12), E3 (09/12), E4 e E5 (11/12), E6 de pauta forte do banco no H e no C (03/12 a 12/12, docs/sistema/09_BANCO_DE_PAUTAS.md, que já cobre terror de regras, mitologia, "e se" e filme x verdade), E6 de série "O mundo dos 5 segundos" e E7 de remake em loop (a partir de 12/12).
+O que esta pesquisa acrescenta, para depois desses julgamentos:
+- Se a série do E6 trouxer inscritos, o próximo universo fixo é "O Prédio" (seção 3), com os comentários escolhendo a regra.
+- Teste de envio: o M "sou eu" (momento que a pessoa manda para alguém), medido por envios no Instagram e compartilhamentos no YouTube. É o sinal que nenhum teste atual mede.
+- Instagram: 2 ganchos do mesmo roteiro em Trial Reels, quando o Chrome pessoal estiver de pé (post público: entra no lote para o Lucas aprovar).
+- H em dois tamanhos (isca de 20 s e versão completa), se o H seguir abaixo de 50% de % visto depois do E4.
+- Cuidado com o E7: o YouTube desencoraja apagar e repostar o mesmo vídeo (01, achado 12) e não paga conteúdo repetitivo (achado 28). O remake precisa ser um vídeo novo de verdade (roteiro, corte e voz refeitos) e o original fica no ar.
 
 ## 6. Métricas que faltam na base
 - engaged views (YouTube), porque o loop infla a view bruta e só a engajada vale para monetizar;

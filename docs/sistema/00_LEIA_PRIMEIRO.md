@@ -19,6 +19,7 @@ Os gerentes leem só a própria spec em docs/sistema/specs/ e os arquivos que el
 3. Decisões do Lucas datadas (este sistema, de 24/11/2026; depois a Bíblia seção 0.1; depois a BASE seções 10 a 18).
 4. As specs em docs/sistema/specs/.
 5. docs/biblia_do_canal.md e docs/pesquisa/ (fundamentos; o que contradiz os itens acima está superado).
+6. docs/biblia/00_INDICE.md: a biblioteca de CRESCIMENTO (algoritmos de Shorts e Reels, formatos de IA que funcionam, Peter Jordan, Gemini), com as 12 leis e as fontes. Leia as leis antes de mexer em pauta, roteiro ou postagem.
 
 ## Mudanças de 24/11/2026 (decisões do Lucas, valem sobre o que estiver escrito antes)
 - Formato padrão: 2D animado por código (docs/sistema/04_FORMATO_2D.md). O 3D só volta como especial raro com motivo escrito.
