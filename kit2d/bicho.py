@@ -23,6 +23,7 @@ ESPECIES = {
     "vaca":    dict(cor="#FBF7F0", cor2="#F5A8B8", mancha="#2B2233", chifre="#EEDFBF", casco="#3A2E3A", campo=330),
     "cavalo":  dict(cor="#9C5B33", cor2="#C9905F", crina="#3A2418", casco="#2E2530", campo=350),
     "coelho":  dict(cor="#C8BFC9", cor2="#F7F1F3", nariz="#F07B9C", interno="#F5B2C4", campo=360),
+    "cachorro": dict(cor="#DC9A44", cor2="#F6D79B", campo=250),   # vira-lata caramelo (kit2d/cachorro.py)
 }
 AVES = ("pombo", "galinha")
 LID = {"neutro": 0.1, "desconfiado": 0.5, "julgando": 0.46, "assustado": 0.0, "feliz": 0.0}
@@ -155,7 +156,7 @@ def _anim(st, t, seed):
     anda = bool(st.get("anda")) or abs(vel) > 25
     ph = seed * 0.37
     P = dict(t=t, seed=seed, expr=expr, pose=pose, anda=anda,
-             olhos="frente" if esp in ("gato", "tiranossauro", "macaco") else st.get("olhos", "lado"),
+             olhos="frente" if esp in ("gato", "tiranossauro", "macaco", "cachorro") else st.get("olhos", "lado"),
              look=LOOK.get(st.get("olhar", "camera"), (0, 0)), olhar=st.get("olhar", "camera"))
     base = LID[expr]
     P["lid"] = _piscada(t, seed, base) if expr != "feliz" else 0.0
@@ -863,6 +864,9 @@ def desenha_bicho(ctx, st, t, pal, seed):
         bx = _mac_frente(ctx, S, P, st)
     elif S["nome"] in DINOS:
         bx = _dino(ctx, S, P, st, vista)
+    elif S["nome"] == "cachorro":
+        import cachorro
+        bx = cachorro.desenha(ctx, S, P, st, vista)
     elif vista == "cima":
         bx = _cima(ctx, S, P, st)
     elif vista == "perfil":

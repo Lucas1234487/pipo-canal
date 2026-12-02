@@ -25,6 +25,9 @@ def monta(lugar, flutua=False, texto_y=0.14, sombra=True):
     if lugar == "sala_vo":
         fundo = [m.obj(c, "est", "estante", 0.42, 0.715 if not flutua else 0.55, 1.0)]
         frente = [m.obj(c, "bolo", "bolo", 0.55, 0.9, 1.0, plano="frente", sobre="mesa")]
+    elif lugar == "festa_firma":
+        fundo = [m.obj(c, "cx", "caixa_som", 0.16, 0.78 if not flutua else 0.5, 0.8)]
+        frente = [m.obj(c, "trav", "travessa", 0.5, 0.89, 1.0, plano="frente", sobre="mesa")]
     else:
         fundo = [m.obj(c, "vent", "ventilador_chao", 0.2, 0.78 if not flutua else 0.5, 0.8)]
         frente = [m.obj(c, "des", "despertador", 0.8, 0.58, 0.8, plano="frente", sobre="criado")]

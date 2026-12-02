@@ -11,9 +11,9 @@ import cairo
 from estilo import (W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp)
 from escrivaninha import _brilho, _poly
 
-CHAO = {"corredor": 1280, "hall": 1300, "elevador": 1330, "salao": 1290, "portaria": 1330}
+CHAO = {"corredor": 1280, "hall": 1300, "elevador": 1330, "salao": 1290, "portaria": 1330, "quarto_bebe": 1300}
 PX_CM = 672 / 175.0
-REAL_CM = {"panela": (120, 31), "pedra": (40, 10), "concha": (135, 35), "saleiro": (46, 12), "prato_sopa": (92, 24), "tigela": (58, 15),
+REAL_CM = {"carrinho": (310, 80), "panela": (120, 31), "pedra": (40, 10), "concha": (135, 35), "saleiro": (46, 12), "prato_sopa": (92, 24), "tigela": (58, 15),
            "saquinho_cenoura": (96, 25), "porta_apto": (760, 198), "bengala": (330, 86)}      # tipo: (px local da maior medida, cm reais)
 BASE_SOMBRA = {"porta_apto": (380, 2), "capacho": (14, 120), "panfletos": (8, 80), "sapateira": (110, 130), "panela": (44, 70), "pedra": (14, 22), 
                "saleiro": (24, 22), "saquinho_cenoura": (30, 46), "legumes": (22, 50), "tigela": (22, 30), "prato_sopa": (10, 50), "fogao": (230, 170),
@@ -185,7 +185,13 @@ def desenha_porta_apto(ctx, st, t, pal, seed):
     """Porta de apartamento (270 x 760 = 70 cm x 2 m): `num`, `abre` 0 a 1 (dobradiça à esquerda), `olho` 0 a 1 (olho mágico escurece), `luz` (faixa de luz embaixo). Base em y +380."""
     num = str(st.get("num", "702")); ab = clamp(st.get("abre", 0.0))
     _poly(ctx, [(-158, -404), (158, -404), (158, 380), (-158, 380)], hexc("#7C5A3A"), 6)            # batente
-    if ab > 0.02:                                                                                    # dentro: sala pequena e quente
+    if ab > 0.02 and st.get("interior") == "escuro":                                                 # dentro: apartamento às escuras, só a luz do abajur de lua
+        R(ctx, -135, -380, 270, 760, hexc("#1B2238"), lw=0, seed=seed + 2, r=2)
+        R(ctx, -135, 200, 270, 180, hexc("#3A2E3A"), lw=0, seed=seed + 3, r=2)
+        g = cairo.RadialGradient(70, 40, 6, 70, 40, 280); g.add_color_stop_rgba(0, 1, 0.85, 0.45, 0.75); g.add_color_stop_rgba(1, 1, 0.85, 0.45, 0)
+        ctx.set_source(g); ctx.rectangle(-135, -380, 270, 760); ctx.fill()
+        E(ctx, 80, 30, 26, 26, hexc("#FFE9A8"), lw=4, seed=seed + 4)
+    elif ab > 0.02:                                                                                  # dentro: sala pequena e quente
         R(ctx, -135, -380, 270, 760, hexc("#F4C97A"), lw=0, seed=seed + 2, r=2)
         R(ctx, -135, 200, 270, 180, hexc("#B07C4A"), lw=0, seed=seed + 3, r=2)
         g = cairo.RadialGradient(10, -200, 10, 10, -200, 360); g.add_color_stop_rgba(0, 1, 0.95, 0.7, 0.55); g.add_color_stop_rgba(1, 1, 0.95, 0.7, 0)
@@ -471,3 +477,10 @@ def registra(C2):
         C2.CENARIOS[nome] = d
         C2.ASSENTOS[nome] = set()
         C2.HALOS[nome] = []
+
+
+def registra_quarto(C2):
+    """Quarto do bebê (ep027): cenário `quarto_bebe` + carrinho, forro_cai, bebe_colo... (kit2d/quarto_bebe.py)."""
+    import quarto_bebe
+    DESENHOS_PREDIO_H.update(quarto_bebe.DESENHOS_QUARTO_BEBE)
+    quarto_bebe.registra(C2)

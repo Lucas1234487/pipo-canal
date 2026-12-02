@@ -138,8 +138,14 @@ import escrivaninha as _ESC
 import sala_vo as _SV
 import cozinha_m as _CM
 import predio_h as _PH
+import festa_firma as _FF
+import sala_sofa as _SS
+import quarto_bebe as _QB
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
+BASE_SOMBRA.update(_QB.BASE_SOMBRA)   # carrinho de bebê (ep027)
+BASE_SOMBRA.update(_SS.BASE_SOMBRA)   # objetos da sala de sofá (almofada, fone, caixinha, lp, notebook, brinquedos)
+BASE_SOMBRA.update(_FF.BASE_SOMBRA)   # objetos da festa de firma (travessa, refri, copo, presente, caixa de som, capa)
 BASE_SOMBRA.update(_SV.BASE_SOMBRA)   # objetos da sala de vó (poltrona, estante, armário, novelo, bolo...)
 BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)
 ATRAS_DA_FRENTE = PERSONAGENS + ("porta", "arvore_natal", "casa")   # desenhados antes da camada da frente do cenário (o resto fica por cima)

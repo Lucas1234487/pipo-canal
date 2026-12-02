@@ -19,6 +19,7 @@ LUG = {
     "elevador": dict(cenario="elevador", luz="dia", paleta="petroleo", descricao="elevador por dentro (paredes de aço, corrimão, painel de andares)", sup={"piso": 0}),
     "salao": dict(cenario="salao", luz="dia", paleta="mostarda", descricao="salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
                   sup={"piso": 0, "fogao": 1090, "mesa": 1700, "bancada": 960}),
+    "quarto_bebe": dict(cenario="quarto_bebe", luz="dia", paleta="noite", descricao="quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)", sup={"piso": 0, "comoda": 1010}),
     "portaria": dict(cenario="portaria", luz="noite", paleta="noite", descricao="portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)", sup={"piso": 0, "rua": 0, "guarita": 1230}),
 }
 for k, v in LUG.items():
@@ -31,6 +32,7 @@ class MoldeH(Molde):
         super().__init__("pred_corredor", timing)
         self.cena_lugar = []
         self.cena_cam = []
+        self.excecoes = {}
 
     def texto(self, cam, *a, volume=0.3, **kw):
         el = super().texto(cam, *a, **kw)
@@ -76,7 +78,22 @@ class MoldeH(Molde):
         sx, sy = self.at(c, wx, wy)
         return self.pipo(c, sx, sy, s * c.z, acoes=acoes, forma=forma, olhar=olhar, sobre=sobre, sombra_larg=1.2, **kw)
 
-    def cena(self, em, lugar, cam, liga, fundo=(), personagem=(), frente=(), textos=(), **kw):
+    def cao(self, c, id, wx, lugar="corredor", s=1.0, dy=60, acoes=None, **kw):
+        """Cachorro (bicho `cachorro`, vira-lata caramelo ~50 cm) com os pés no chão do lugar (dy = à frente da parede) e sombra de contato."""
+        sx, sy = self.at(c, wx, PH.CHAO[lugar] + dy)
+        return self.obj(c, id, "bicho", sx, sy, s * c.z, acoes=acoes or [], plano="frente", especie="cachorro", **kw)
+
+    def forro(self, c, id, wx=540, **kw):
+        """Forro de gesso do quarto (rachadura, pó, queda das placas): é o teto do lugar, único objeto permitido no alto."""
+        sx, sy = self.at(c, wx, 60)
+        el = self.obj(c, id, "forro_cai", sx, sy, c.z, parede=True, plano="fundo", **kw)
+        self.meta[-1].update(ancorado=True, parede=False, base=False)
+        return el
+
+    def cena(self, em, lugar, cam, liga, fundo=(), personagem=(), frente=(), textos=(), excecao=None, **kw):
+        """excecao = motivo escrito (ex.: 'quarto VAZIO de propósito'): dispensa a regra de ter personagem humano na cena."""
+        if excecao:
+            self.excecoes[len(self.cenas)] = excecao
         d = super().cena(em, cam, liga, fundo, personagem, frente, textos, **kw)
         d.update(cenario=LUG[lugar]["cenario"], luz=LUG[lugar]["luz"], paleta=kw.get("paleta") or LUG[lugar]["paleta"], lugar=LUG[lugar]["descricao"])
         self.cena_lugar.append(lugar)
@@ -94,7 +111,7 @@ class MoldeH(Molde):
                 erros.append(f"cena {i}: falta lugar/liga_com")
             tag0 = f"cena {i} ({c.get('liga_com', '')[:28]})"
             hum = [m for m in ms if m["tipo"] == "humano" and m.get("rosto")]
-            if not hum:
+            if not hum and i not in self.excecoes:
                 erros.append(f"{tag0}: sem personagem (humano)")
             if not [m for m in ms if m.get("plano") != "texto" and not m.get("parede") and m.get("sy") is not None and m["sy"] >= 0.60]:
                 erros.append(f"{tag0}: nada ocupa o terço de baixo (apoio abaixo de y 0,60)")

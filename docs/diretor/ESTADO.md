@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 01/12 06:46; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 02/12 05:57; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 47
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 53
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
@@ -23,6 +23,9 @@
 | 2026-12-01_C | por que a vó é a única que não sente o cheiro da casa dela ( | seguro | 8.5 | CORRIGE | sim |
 | 2026-12-01_H | Sopa de pedra no prédio (lenda, ATU 1548): porta 702 que nun | seguro | 5.8 | APROVA | sim |
 | 2026-12-01_M | golpe da voz clonada: 3 segundos de áudio bastam (McAfee) e  | ousado | 8.6 | CORRIGE | sim |
+| 2026-12-02_C | efeito festa de coquetel (próprio nome no canal ignorado) +  | ousado | 7.4 | APROVA | sim |
+| 2026-12-02_H | cachorro acusado pelo prédio inteiro que estava salvando o b | seguro | 6.8 | APROVA | sim |
+| 2026-12-02_M | retrospectiva musical do ano (semana de lançamento das retro | seguro | - | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
@@ -51,14 +54,14 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0015_2026-12-01_producao.md)
+## Último handover (0017_2026-12-02_producao.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
-| 30/11 | AVALIAÇÃO DO LUCAS (ep019) | H | - | da frase "quem caça olha pra frente, quem cuida olha pros lados" até o fim: história, efeitos e áudio maravilhosos (inspiração); Gemini deu 6,3: QA subavalia emoção e som | levar a virada emocional e o som desse trecho para o começo dos próximos H |
-| 01/12 | 2026-12-01_C | C | MOLDE do pilar C (kit2d/moldes/C.py com validador: flutuação, teto, legenda, texto sobre objeto, bicho cortado) + sala de vó com 17 objetos desenhados + quadro 0 com conflito sem som (neto atingido pela onda de cheiro, vó com medidor 0%) + terço de baixo ocupado | SIM (Gemini: profundidade, personagens apoiados e ritmo melhores; piorou: encerramento mais apressado). Gemini ~8,3, visual 7,5; QA-Claude CORRIGE (7 achados) -> corrigido 1 rodada | cena final de CTA poluída (vó com tablet, mascote flutuando, botões) |
-| 01/12 | 2026-12-01_M | M | MOLDE do pilar M (kit2d/moldes/M.py: cozinha de adulto, mãe grande em pé, balcão em 1º plano) + dado "3 SEGUNDOS" gigante com fonte + quadro 0 mudo (celular tocando, onda com rosto estranho) + tema de utilidade (10 s ao receber áudio) + áudio -14 LUFS com trilha audível; validador agora pega Pipo sem sombra | SIM (Gemini: tema prático, ritmo e tensão melhores; piorou: mascote solta/sem sombra no chão, mesmo após correção). Gemini 8,6, visual 7; QA-Claude CORRIGE (4 achados) -> corrigido 1 rodada | Pipo (pipoca) ainda parece solta no chão da cozinha: próximo M precisa de apoio real (Pipo sentada no balcão/cadeira ou pés com sombra maior) |
 | 01/12 | 2026-12-01_H | H | 1º H "história inspirada": lenda da sopa de pedra no prédio (regra escondida número→nome, plot 702 semeado no quadro 0, virada Dona Lurdes, fala "nunca foi a pedra que deu o gosto"); molde H (kit2d/moldes/H.py, escala real de porta/pessoa, validador de borda/legenda/portas) | NÃO segundo o Gemini (compara com ep019 de outro tema: A tinha pergunta "e se" mais forte e mais profundidade; B ganhou em narrativa coesa, diversidade de personagens e fundos ligados à fala). Gemini 5,8 (plateia: jovem 2, motoboy 3, mãe 9, analista 8; visual 5, parte do visual era falso positivo: QA-Claude derrubou), QA-Claude CORRIGE -> APROVA após 2 rodadas; abaixo_do_qa | gancho lento para público jovem/curiosidade forte; profundidade e dinamismo dos cenários; próximo H: mudança maior (história com perigo/mistério já nos 3 primeiros segundos e câmera mais viva) |
+| 02/12 | 2026-12-02_C | C | 2º lugar no MOLDE C (festa_firma, 13 objetos desenhados, desfoque no final) + final LIMPO (1 imagem, sem botões) + quadro 0 mudo (nome cochichado atravessa o barulho) + ângulo novo (65% x 20%, memória de trabalho) | NÃO (Gemini: A, sala da vó, vence pela emoção afetiva; B melhorou fundo ligado à fala e metáfora do porteiro; piorou ancoragem no chão e dado científico abstrato). Gemini plateia 7,4 (visual 6; várias queixas eram falsos positivos, QA-Claude confirmou); QA-Claude CORRIGE -> APROVA (1 rodada) | dado 65%/20% abstrato e sem emoção; pés atrás do bufê no final; tema frio: próximo C precisa de emoção universal antes do dado |
+| 02/12 | 2026-12-02_M | M | 2º lugar do MOLDE M (sala_sofa) + Pipo sempre apoiada no braço do sofá com sombra grande (ponto fraco do M anterior) + emoção/espelho antes do dado ("30 ANOS E MEIO") + LP/fonte em escala; fala marca que é "uma pesquisa" (Deezer 2018, 1.000 britânicos) | SIM (Gemini: fundo ligado à fala, profundidade e curiosidade melhores; piorou: ritmo final sem a tensão da contagem do A e mascote ainda passiva). Gemini plateia 6,4 (visual 6,5; "Pipo flutuando" foi falso positivo, QA-Claude confirmou); QA-Claude CORRIGE -> APROVA (1 rodada) | mascote passiva (apoiada mas sem ação na cena); ritmo do final; fato de pesquisa de 2018 fraco como notícia: próximo M com gancho de data/utilidade |
+| 02/12 | 2026-12-02_H | H | MUDANÇA MAIOR: perigo no quadro 0 (cão arrastando o carrinho às 3 da manhã), plot semeado em 8 s (cachorro latindo pro teto), virada "o teto cai" + lenda de Gelert com final leve, 37 cenas com cortes de 1-3 s, lugar novo quarto_bebe no molde H, bicho cachorro caramelo; segurança: bebê sempre seguro | SIM (Gemini: roteiro com mais tensão, ritmo ágil, reviravolta impactante; piorou: profundidade e pés/patas sem apoio em algumas cenas, queda do teto plana). Gemini plateia 6,8 (visual 5); QA-Claude CORRIGE -> APROVA (1 rodada); publicado abaixo_do_qa | pés/patas sem apoio sólido; rosto do cão na faixa da legenda; queda do teto sem impacto: próximo H precisa de efeito de virada mais forte e profundidade |
 
 ## Lições vivas do Diretor
 Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim.
@@ -69,6 +72,7 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 29/11 (ep019 H parte 3, reincidiu "parte 2/3 derruba"): Gemini 6,6 e 6,0 < 7 bloqueou o H. Falar "Parte três" no 4º segundo e repetir gag (café, agulha) derruba quem chega novo; série em Shorts: cada parte tem que se sustentar sozinha, "parte N" só pequeno na tela, nunca na fala do início.
 - 30/11: produtor Sonnet gasta ~300k tokens reescrevendo gen_cenas.py do zero; o Gemini pro está sem cota (use --modelo gemini-3.6-flash ou 2.5-flash) e erra leitura de legenda; o QA-Claude derrubou 3 falsos positivos dele e achou o som ruim do M que o Gemini não viu.
 - 01/12: o produtor reencoda o upload.mp4 sozinho e esquece o 720x1280/3,8 MB (correção C saiu 1080p 80 MB): todo brief de produtor/correção exige "ffprobe + guardrails de dentro de fila/" no fim. Roteirista Opus custou só ~85k por vídeo e entregou H forte; o gasto está nos produtores (200-400k por vídeo com correção).
+- 02/12: nunca `git add -A` na fila: o produtor deixou frames/ (3 GB) na pasta e o push travou; mande gerar pesados em /tmp/claude-0/heavy e só adicione a pasta do vídeo. SendMessage ao produtor que já tem o contexto é mais barato que produtor novo para 1 ajuste (quadro 1, guardrails).
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

@@ -1,5 +1,5 @@
 """MOLDE do pilar C (conhecimento) do PipoPop: um LUGAR só do começo ao fim, câmera por cena, 3 PLANOS, chão em perspectiva e sombra de contato prontos.
-Extraído do gen_cenas.py do ep020 (2026-11-30_C, quarto à noite) e usado no ep022 (2026-12-01_C, sala de vó). Troca de lugar = trocar o nome em LUGARES.
+Extraído do gen_cenas.py do ep020 (2026-11-30_C, quarto à noite) usado no ep022 (2026-12-01_C, sala de vó) e no ep025 (2026-12-02_C, festa de firma: 3º lugar, `festa_firma`). Troca de lugar = trocar o nome em LUGARES.
 
 Os 3 planos de cada cena (a ordem de desenho do motor é fundo -> personagem -> frente do cenário -> primeiro plano):
   fundo        coisas da parede/chão do lugar (estante, armário, relógio, cama...): camada "meio", atrás de quem atua.
@@ -34,6 +34,10 @@ LUGARES = {
         cenario="sala_vo", luz="dia", paleta="mostarda", extras={}, chao_y=1330,
         descricao="sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
         superficies={"mesa": 1706, "colo": 1260, "poltrona": 1172, "armario": 0, "balao": 0, "tapete": 1560}),
+    "festa_firma": dict(
+        cenario="festa_firma", luz="noite", paleta="uva", extras={}, chao_y=1420,
+        descricao="confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+        superficies={"mesa": 1706, "balcao": 1706, "balao": 0, "caixa": 0}),
 }
 
 

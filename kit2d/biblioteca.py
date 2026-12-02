@@ -896,6 +896,26 @@ def _registra_predio_h():   # cenários corredor/hall/elevador/salao/portaria + 
     import predio_h
     DESENHOS.update(predio_h.DESENHOS_PREDIO_H)
     predio_h.registra(C2)
+    predio_h.registra_quarto(C2)
+    DESENHOS.update(predio_h.DESENHOS_PREDIO_H)
 
 
 _registra_predio_h()
+
+
+def _registra_festa_firma():   # cenário `festa_firma` + travessa, refri, copo, presente, caixa_som, baloes_fala, medidor_decibel, fitinha_nome, portaria_cerebro... (kit2d/festa_firma.py)
+    import festa_firma
+    DESENHOS.update(festa_firma.DESENHOS_FESTA_FIRMA)
+    festa_firma.registra(C2)
+
+
+_registra_festa_firma()
+
+
+def _registra_sala_sofa():   # cenário `sala_sofa` + almofada, fone, caixinha, lp, notebook, brinquedos, tv_sala, vizinhos, grade_gente, lembranca + telas retro/regua/amigo (kit2d/sala_sofa.py)
+    import sala_sofa
+    DESENHOS.update(sala_sofa.DESENHOS_SALA_SOFA)
+    sala_sofa.registra(C2)
+
+
+_registra_sala_sofa()
