@@ -29,11 +29,12 @@ Nenhum vídeo da fila esquecido; nenhum vídeo sem "não é para crianças"; nad
 Os 3 posts de YouTube de 02/12 saíram no Metricool com isAiGeneratedContent: true e firstCommentText vazio, contra esta spec e o GUARDRAILS §2. Depois de cada createScheduledPost, ler o post com getScheduledPosts e conferir:
 - youtubeData.isAiGeneratedContent == false (2D assumido = "Não"); se vier true, corrigir com updateScheduledPost antes de seguir;
 - firstCommentText == comentario_fixado do meta.json (não pode ficar vazio);
+- logo depois de agendar: `python3 kit/guardrails.py --marca <pasta>` (grava o sha256 do upload.mp4; se o arquivo mudar depois, o guardrails dá FALHA e o vídeo tem que ser reagendado nas 3 redes, nunca trocado por baixo; foi assim que o FB recusou o C da vó em 01/12);
 - a pergunta do comentario_fixado também está na 2ª linha do texto (descrição do YouTube e legenda do Instagram/Facebook), logo abaixo do título. O Instagram corta a legenda depois de ~1 linha e o Buffer grátis não posta 1º comentário: em 18 reels com a pergunta só no fim, saiu 1 comentário no total. O kit/buffer.py já faz isso sozinho; no Metricool, montar o text assim.
 
 ## Instagram @pipo.pop88 e página do Facebook "PipoPop" pelo Metricool (conectados em 26/11)
 - Metricool brand 8272438 tem youtubeData, instagramData (pipo.pop88) e facebookData (página PipoPop 1491381724050961).
-- Cada vídeo agendado no YouTube ganha um 2º post no Metricool, no MESMO horário, com providers [{"network":"instagram"},{"network":"facebook"}]: instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}, facebookData {"type":"REEL","title": título do meta.json}, media = mesma URL raw do upload.mp4, text = título + descrição do meta.json (hashtags no fim, até 5), firstCommentText = comentario_fixado.
+- Cada vídeo agendado no YouTube ganha um 2º post no Metricool, no MESMO horário, com providers [{"network":"instagram"},{"network":"facebook"}]: instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false} (true só para posts de até 05/12, para não contaminar o E1; de 06/12 em diante false, experimento E5), facebookData {"type":"REEL","title": título do meta.json}, media = mesma URL raw do upload.mp4, text = título + descrição do meta.json (hashtags no fim, até 5), firstCommentText = comentario_fixado.
 - Gravar o id em agendado.json (campo "meta_ig_fb"). Se o vídeo já estava agendado só no YouTube, agendar o post do Instagram/Facebook também (se o horário passou, o próximo slot livre do dia).
 - Se getBrandSettings não tiver instagramData ou facebookData, a conexão caiu: seguir com o que estiver conectado e anotar no handover para o Lucas reconectar.
 - Só @pipo.pop88 e a página PipoPop. Nunca a conta pessoal do Lucas.
