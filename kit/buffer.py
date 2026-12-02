@@ -47,11 +47,15 @@ def gql(query, variables=None):
 
 def agendar(rede, quando, texto, video=None, imagem=None, titulo=None, comentario=None, tipo=None):
     cid = CANAIS[rede]
-    # plano grátis não tem "primeiro comentário": a pergunta vai no fim da legenda
+    # plano grátis não tem "primeiro comentário". 02/12 (ciclo 01): a pergunta vai na 2ª linha
+    # da legenda, logo abaixo do título, porque o Instagram corta a legenda depois de ~1 linha
+    # e 18 reels seguidos tiveram 1 comentário no total com a pergunta lá no fim.
     if comentario:
         _pendente(rede, quando, comentario)
     if comentario and comentario not in texto:
-        texto = texto.rstrip() + "\n\n" + comentario if "#" not in texto else texto.replace("\n\n#", "\n\n" + comentario + "\n\n#", 1)
+        partes = texto.split("\n", 1)
+        resto = partes[1].lstrip("\n") if len(partes) > 1 else ""
+        texto = partes[0].rstrip() + "\n" + comentario + ("\n\n" + resto if resto else "")
     if video:
         assets = [{"video": {"url": video}}]
     elif imagem:

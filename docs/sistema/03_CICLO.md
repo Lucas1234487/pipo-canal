@@ -42,10 +42,11 @@ Uma tarefa agendada que exige o PC pessoal do Lucas (Claude in Chrome no Chrome 
 Horários (Brasília, minuto quebrado, a partir do relatório 08):
 | Dia | 1º | 2º | 3º |
 |---|---|---|---|
-| Seg a qui | 12h07 | 18h33 | 21h17 |
-| Sexta | 11h37 | 17h04 | 20h43 |
-| Sábado | 10h41 | 15h52 | 19h06 |
-| Domingo | 11h13 | 15h38 | 19h09 |
+| Seg a qui | 18h47 | 20h13 | 21h17 |
+| Sexta | 18h17 | 19h43 | 20h43 |
+| Sábado | 17h52 | 19h06 | 20h37 |
+| Domingo | 17h38 | 19h09 | 20h41 |
+(02/12, experimento E1: grade toda à noite; a antiga era 12h07/18h33/21h17. Julgar em 06/12 pela mediana de views no Instagram. Se não subir, volta.)
 Ordem: C no 1º horário, M no 2º, H no 3º (história à noite, quando a pessoa tem tempo e manda para alguém). Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.
 Instagram (@pipo.pop88): mesmo vídeo, 15 a 45 min depois, quando o login no Chrome pessoal estiver ativo. Se não estiver, deixa a aba de login aberta e segue.
 
