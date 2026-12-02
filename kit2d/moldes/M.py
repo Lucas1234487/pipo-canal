@@ -9,7 +9,7 @@ Uso:
     from moldes.M import MoldeM
     m = MoldeM(TM); c = m.cam_balcao(1.7, 0.5)
     m.cena(0, c, "frase da fala", fundo=[...], personagem=[m.mae(c, 470, 1.2, "surpreso", segura=True)], frente=[m.O(c, "cel", "celular_pe", 800, 1100, 1.4, sobre="balcao")], textos=[...])
-    m.valida()   # SystemExit com: mãe pequena, dado pequeno, flutuando, texto na legenda, celular fora de escala, terço de baixo vazio, lugar/liga_com
+    m.valida()   # SystemExit com: elemento cobrindo o rosto (>25%; permite_sobre_rosto=True se for abraço), mãe pequena, dado pequeno, flutuando, texto na legenda, celular fora de escala, terço de baixo vazio, lugar/liga_com
 Teste: python3 kit2d/testes/molde_M/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -104,7 +104,7 @@ class MoldeM(Molde):
         feet = SOFA_ASSENTO + 198 * s_mundo
         sx, sy = self.at(c, wx, feet)
         el = self.humano(c, id, sx, sy, s_mundo * c.z, acoes=acoes or [], sobre="piso", pose="sentado", assento=False, **d)
-        self.meta[-1].update(rosto=None, quem="adulto", s_mundo=s_mundo, face_wy=feet - 338 * s_mundo - 170 * s_mundo)
+        self.meta[-1].update(rosto=None, quem="adulto", s_mundo=s_mundo, face_wy=feet - 338 * s_mundo - 170 * s_mundo, caixa_rosto=_C.caixa_rosto(sx, self.at(c, 0, feet - 338 * s_mundo - 170 * s_mundo)[1], s_mundo * c.z))
         return el
 
     def crianca(self, c, wx, wy=1500, s_mundo=0.6, expr="feliz", acoes=None, id="crianca", sentada=False, **kw):
@@ -115,11 +115,11 @@ class MoldeM(Molde):
             feet = SOFA_ASSENTO + 198 * s_mundo
             sx, sy = self.at(c, wx, feet)
             el = self.humano(c, id, sx, sy, s_mundo * c.z, acoes=acoes or [], sobre="piso", pose="sentado", assento=False, **d)
-            self.meta[-1].update(rosto=None, quem="crianca", s_mundo=s_mundo, face_wy=feet - 338 * s_mundo - 170 * s_mundo)
+            self.meta[-1].update(rosto=None, quem="crianca", s_mundo=s_mundo, face_wy=feet - 338 * s_mundo - 170 * s_mundo, caixa_rosto=_C.caixa_rosto(sx, self.at(c, 0, feet - 338 * s_mundo - 170 * s_mundo)[1], s_mundo * c.z))
             return el
         sx, sy = self.at(c, wx, wy)
         el = self.humano(c, id, sx, sy, s_mundo * c.z, acoes=acoes or [], sobre="tapete", **d)
-        self.meta[-1].update(rosto=None, quem="crianca", s_mundo=s_mundo, face_wy=wy - 338 * s_mundo - 130 * s_mundo)
+        self.meta[-1].update(rosto=None, quem="crianca", s_mundo=s_mundo, face_wy=wy - 338 * s_mundo - 130 * s_mundo, caixa_rosto=_C.caixa_rosto(sx, self.at(c, 0, wy - 338 * s_mundo - 130 * s_mundo)[1], s_mundo * c.z))
         return el
 
     def pipo_sofa(self, c, wx, wy=SOFA_BRACO - 8, s=0.5, sobre="braco_dir", acoes=None, forma=None, olhar="esq", sombra_larg=1.9, **kw):

@@ -63,6 +63,60 @@ class Cam:
         return dict(zoom=self.z, cx=self.cx, cy=self.cy, deriva=0.0)
 
 
+
+# ---------------- SOBREPOSIÇÃO (H de 02/12: o bebê saiu grudado na cara da mãe e ninguém viu antes de ir ao ar)
+SOBRE_ROSTO_MAX = 0.25     # fração da área do rosto que outro elemento em primeiro plano pode cobrir antes de virar erro
+
+
+def caixa_rosto(sx, cy, s):
+    """Caixa do rosto (x0, y0, x1, y1) em fração da tela: centro (sx, cy), escala de tela s. Medida no humano2: ~190 px de largura e ~196 de altura com escala 1."""
+    return (sx - 95 * s / W, cy - 98 * s / H, sx + 95 * s / W, cy + 98 * s / H)
+
+
+def caixa_corpo(m):
+    """Caixa aproximada (fração da tela) de quem pode cobrir um rosto: humano, Pipo e bicho. Outros objetos: None (tamanho desconhecido)."""
+    if m.get("sx") is None or not m.get("ss"):
+        return None
+    sx, sy, s = m["sx"], m["sy"], m["ss"]
+    if m["tipo"] == "humano":
+        return (sx - 100 * s / W, sy - 672 * s / H, sx + 100 * s / W, sy)
+    if m["tipo"] == "pipo":
+        hw = (0.27 if m.get("larga") else 0.16) * s * 1.15
+        return (sx - hw, sy - 0.34 * s, sx + hw, sy)
+    if m["tipo"] == "bicho":
+        return (sx - 245 * s / W, sy - 358 * s / H, sx + 245 * s / W, sy)
+    return None
+
+
+def _inter(a, b):
+    w = min(a[2], b[2]) - max(a[0], b[0]); h = min(a[3], b[3]) - max(a[1], b[1])
+    return max(0.0, w) * max(0.0, h)
+
+
+def erros_sobreposicao(i, ms, elementos):
+    """Em cada cena: o elemento desenhado POR CIMA que cobre mais de SOBRE_ROSTO_MAX do rosto de um humano é erro.
+    Quem fica por cima: camada 'topo' depois de 'meio'; na mesma camada, o que vem depois na lista da cena. Exceção declarada: permite_sobre_rosto=True."""
+    ordem = {}
+    for k, e in enumerate(elementos):
+        ordem[e.get("id")] = (1 if e.get("camada", "meio" if e.get("tipo") in ("pipo", "humano", "bicho", "porta") else "topo") == "topo" else 0, k)
+    erros = []
+    for b in ms:
+        cb = b.get("caixa_rosto")
+        if b["tipo"] != "humano" or not cb:
+            continue
+        area = (cb[2] - cb[0]) * (cb[3] - cb[1])
+        for a in ms:
+            if a is b or a.get("permite_sobre_rosto") or a.get("plano") == "texto" or a["id"] == b["id"]:
+                continue
+            ca = caixa_corpo(a)
+            if ca is None or ordem.get(a["id"], (0, 0)) < ordem.get(b["id"], (0, 0)):
+                continue                  # fica atrás de quem tem o rosto: não cobre
+            frac = _inter(ca, cb) / area
+            if frac > SOBRE_ROSTO_MAX:
+                erros.append(f"cena {i} '{a['id']}' cobre o rosto de '{b['id']}' ({frac:.0%} do rosto; limite {SOBRE_ROSTO_MAX:.0%}): afaste os dois ou declare permite_sobre_rosto=True se for abraço de propósito")
+    return erros
+
+
 class Molde:
     def __init__(self, lugar, timing):
         if lugar not in LUGARES:
@@ -112,6 +166,7 @@ class Molde:
     def obj(self, cam, id, tipo, sx, sy, s, acoes=None, plano="fundo", sobre=None, parede=False, **kw):
         """Objeto desenhado. (sx, sy) = onde o APOIO (base) toca: chão, `sobre` uma superfície do lugar (mesa, cama...) ou, com `parede=True`, o CENTRO de algo pendurado
         na parede (relógio, quadro). plano: fundo (atrás de quem atua) ou frente (primeiro plano, por cima da frente do cenário)."""
+        perm = kw.pop("permite_sobre_rosto", False)
         x, yb = cam.mundo(sx, sy)
         e = round(s / cam.z, 4)
         if parede:
@@ -122,10 +177,11 @@ class Molde:
             y = round(yb - self.BASE[tipo] * e / H, 4)
         d = dict(id=id, tipo=tipo, x=x, y=y, escala=e, camada="meio" if plano == "fundo" else "topo", acoes=acoes or [])
         d.update(kw)
-        return self._reg(d, plano=plano, sx=sx, sy=sy, ss=s, sobre=sobre, parede=parede, wy=yb * H, base=not parede)
+        return self._reg(d, plano=plano, sx=sx, sy=sy, ss=s, sobre=sobre, parede=parede, wy=yb * H, base=not parede, permite_sobre_rosto=perm)
 
     def pipo(self, cam, sx, sy_pes, s, acoes=None, forma=None, olhar="esq", sobre=None, camada="topo", **kw):
         """Pipo com os PÉS em (sx, sy_pes) da tela. `forma: "pipoca"` depois do estouro."""
+        perm = kw.pop("permite_sobre_rosto", False)
         x, yb = cam.mundo(sx, sy_pes)
         e = round(s / cam.z, 4)
         y = round(yb - (200 if forma else 285) * e / H, 4)
@@ -133,15 +189,19 @@ class Molde:
         if forma:
             d["forma"] = forma
         d.update(kw)
-        return self._reg(d, plano="personagem", sy=sy_pes, sobre=sobre, wy=yb * H, base=True)
+        return self._reg(d, plano="personagem", sx=sx, sy=sy_pes, ss=s, sobre=sobre, wy=yb * H, base=True, permite_sobre_rosto=perm)
 
     def humano(self, cam, id, sx, sy_pes, s, acoes=None, sobre=None, **kw):
-        """Humano de pé com os pés em (sx, sy_pes). Para sentado numa âncora do lugar use `ancorado`."""
+        """Humano de pé com os pés em (sx, sy_pes). Para sentado numa âncora do lugar use `ancorado`.
+        `permite_sobre_rosto=True` declara que este personagem cobre o rosto de outro DE PROPÓSITO (abraço, beijo): dispensa a checagem de sobreposição do valida()."""
+        perm = kw.pop("permite_sobre_rosto", False)
         x, yb = cam.mundo(sx, sy_pes)
         e = round(s / cam.z, 4)
         d = dict(id=id, tipo="humano", x=x, y=round(yb - 338 * e / H, 4), escala=e, camada="meio", acoes=acoes or [])
         d.update(kw)
-        return self._reg(d, plano="personagem", sy=sy_pes, sobre=sobre, wy=yb * H, base=True, rosto=(sy_pes, s))
+        de_pe = d.get("pose", "em_pe") in ("em_pe", "mao_na_cintura", "bracos_cruzados", "acenando", "apontando", "comemorando", "muque", "maos_na_cabeca")
+        return self._reg(d, plano="personagem", sx=sx, sy=sy_pes, ss=s, sobre=sobre, wy=yb * H, base=True, rosto=(sy_pes, s), permite_sobre_rosto=perm,
+                         caixa_rosto=caixa_rosto(sx, sy_pes - 574 * s / H, s) if de_pe else None)
 
     def ancorado(self, cam, id, tipo, ancora, s=None, acoes=None, **kw):
         """Personagem sentado/apoiado numa âncora do cenário (poltrona, porta, cadeira...): o motor resolve x, y; `s` = escala NA TELA."""
@@ -218,6 +278,8 @@ class Molde:
                     base = m["sy"] * H; f0 = base - (338 + 334) * s_; f1 = base - (338 + 138) * s_
                     if not (f1 < FAIXA_LEGENDA[0] * H or f0 > FAIXA_LEGENDA[1] * H):
                         erros.append(f"{tag}: rosto na faixa da legenda")
+        for i, c in enumerate(self.cenas):
+            erros += erros_sobreposicao(i, por_cena.get(i, []), c["elementos"])
         # achado REPETIDO do QA (ep023 M e C de 01/12): Pipo pairando, sem apoio nem sombra de contato. Vale para C e M.
         for i, c in enumerate(self.cenas):
             for el in c["elementos"]:

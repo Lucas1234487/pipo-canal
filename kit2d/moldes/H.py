@@ -5,12 +5,12 @@ Uso:
     from moldes.H import MoldeH
     m = MoldeH(TM); c = m.cam(1.3, 0.5, 0.62)
     m.cena(0, "corredor", c, "frase da fala", fundo=[m.porta(c, "702", 800)], personagem=[m.pessoa(c, "homem", 400, idade="adulto"), m.pipo_em(c, 120, "sapateira", ...)], frente=[...], textos=[...])
-    m.valida()   # SystemExit: porta flutuando/na altura errada, objeto fora de escala real, pessoa/Pipo sem apoio, texto na legenda, nada no terço de baixo, lugar/liga_com vazios
+    m.valida()   # SystemExit: elemento cobrindo o rosto de um humano (>25%; permite_sobre_rosto=True num abraço de propósito), porta flutuando/na altura errada, objeto fora de escala real, pessoa/Pipo sem apoio, texto na legenda, nada no terço de baixo, lugar/liga_com vazios
 Teste: python3 kit2d/testes/molde_H/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from moldes import C as _C
-from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO
+from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO, erros_sobreposicao
 import predio_h as PH
 
 LUG = {
@@ -116,6 +116,7 @@ class MoldeH(Molde):
             if not [m for m in ms if m.get("plano") != "texto" and not m.get("parede") and m.get("sy") is not None and m["sy"] >= 0.60]:
                 erros.append(f"{tag0}: nada ocupa o terço de baixo (apoio abaixo de y 0,60)")
             sh = hum[0]["rosto"][1] if hum else None
+            erros += erros_sobreposicao(i, ms, c["elementos"])        # bebê/bicho/objeto em cima do rosto de um humano (H de 02/12)
             for m in ms:
                 tag = f"cena {i} '{m['id']}'"
                 if m.get("plano") == "texto":

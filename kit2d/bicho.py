@@ -475,7 +475,7 @@ def _perfil(ctx, S, P):
             traco(ctx, [(bx - 60 + i * 40, by - bry + 6), (bx - 50 + i * 40, by - bry + 36)], lw=10, cor=S["listra"], seed=sd + 142 + i)
     if esp == "coelho":
         F(ctx, EL(bx - 60 + _passo(P, 1, 10), 190 + ag * 4, 76, 22, 18), S["cor2"], sd + 143)
-        F(ctx, EL(bx + 112 + _passo(P, 2, 10), 194, 32, 16, 12), S["cor2"], sd + 148)
+        F(ctx, EL(bx + 108 + _passo(P, 2, 8), 190, 32, 16, 12), S["cor2"], sd + 148)   # pata da frente: encosta no peito em todas as fases do passo (antes soltava em y 194)
         F(ctx, EL(bx - brx + 12, by - 10, 30, 28, 14), BRANCO, sd + 144)
     if ave:
         F(ctx, EL(bx + 60, by + 20, 60, 50, 16), S["cor2"], sd + 145, lw=0)

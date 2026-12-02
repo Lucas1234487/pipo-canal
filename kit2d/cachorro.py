@@ -48,6 +48,10 @@ def perfil(ctx, S, P, st):
         ang_corpo = inc; pivo = (-92, 205)
     # ---------- pernas do lado de lá, depois pernas de cá (não giram com o corpo quando sentado)
     def perna(x, y0, comp, sw, c, tras=False, dobra=0.0):
+        if not sent and abs(ang_corpo) > 1e-6:       # corpo inclinado: o topo da perna sobe/desce com ele (senão a pata fica solta); o pé continua no chão
+            dx, dy = x - pivo[0], 100 - pivo[1]; ca, sa = math.cos(ang_corpo), math.sin(ang_corpo)
+            x, ytop = pivo[0] + dx * ca - dy * sa, pivo[1] + dx * sa + dy * ca + 25
+            comp += y0 - ytop; y0 = ytop
         ctx.save(); ctx.translate(x, y0); ctx.rotate(sw)
         B.tubo(ctx, [(0, 0), (0, comp - 8)], c, 34 if tras else 30, sd + int(x))
         B.F(ctx, B.EL(10, comp, 27, 12, 12), c if c != cor else cor2, sd + int(x) + 3, lw=4.5)
@@ -106,8 +110,8 @@ def perfil(ctx, S, P, st):
     ctx.restore()                                                                                         # fim corpo
     # ---------- pernas de cá
     if sent:
-        for x in (96, 66):
-            B.tubo(ctx, [(x, 120), (x, 196)], cor if x == 96 else esc, 30, sd + 190 + x)
+        for x in (-40, -56):                                                                                # peito do corpo girado (ang -0,95): as patas saem de DENTRO dele (antes ficavam soltas em x 96 e 66)
+            B.tubo(ctx, [(x, 30), (x, 196)], cor if x == -40 else esc, 30, sd + 190 + x)
             B.F(ctx, B.EL(x + 10, 203, 26, 11, 12), cor2, sd + 192 + x, lw=4.5)
         B.F(ctx, B.EL(-70, 188, 50, 20, 14, 0.0), cor, sd + 195, lw=4.5)                                   # pata de trás deitada
     else:
