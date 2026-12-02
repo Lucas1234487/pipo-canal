@@ -131,8 +131,9 @@ def checa_roteiro(r, pilar, pautas=None):
     else:
         falhas.append(f"id de pauta '{pid}' não existe no banco (use o id do banco ou 'nova:<slug>')")
     hist = historico(pautas, pilar)
-    if fam and fam in hist[-JANELA[pilar]:] and not b.get("pedido_lucas") and not (ids.get(pid, {}).get("usada")):
-        falhas.append(f"família {fam} repetida (não repetir nos últimos {JANELA[pilar]} {pilar}); exceção só com \"pedido_lucas\": true")
+    serie = r.get("serie")   # série com parte 2 (E6, ciclo 07): as partes repetem a família de propósito
+    if fam and fam in hist[-JANELA[pilar]:] and not b.get("pedido_lucas") and not serie and not (ids.get(pid, {}).get("usada")):
+        falhas.append(f"família {fam} repetida (não repetir nos últimos {JANELA[pilar]} {pilar}); exceção só com \"pedido_lucas\": true ou roteiro de série (\"serie\")")
     return falhas, avisos, oks
 
 

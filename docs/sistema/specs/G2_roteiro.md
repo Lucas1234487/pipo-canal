@@ -21,7 +21,7 @@ Exemplos bons: "Esse barulho no seu ouvido não é ataque. É uma cantada." / "S
 docs/sistema/02_GUARDRAILS.md, docs/biblia_do_canal.md seções 5 e 6 (só elas), kit2d/CENAS.md, docs/sistema/04_FORMATO_2D.md, e o formato de roteiro no topo de kit/tts.py.
 
 ## Desenvolvedores
-1. dev-fatos (Gemini, `texto --busca`): confere cada fato central em 2 fontes, devolve frase segura + URLs. O gerente abre a URL mais duvidosa. Grava WORK/fatos.md. Fato sem 2 fontes sai do roteiro ou vira hipótese.
+1. dev-fatos (Gemini, `texto --busca`): confere cada fato central em 2 fontes, devolve frase segura + URLs. O gerente abre a URL mais duvidosa. Grava WORK/fatos.md. Fato sem 2 fontes sai do roteiro ou vira hipótese. Se o script sair com código 3 ("BUSCA SEM COTA", comum no grátis), conferir com WebSearch/WebFetch e abrir as páginas (docs/biblia/05_gemini.md).
 2. dev-escritor (Gemini, `texto --tipo pro`): 3 versões do roteiro, cada uma com: frases curtas faladas, gancho em até 11 palavras, uma revelação a cada 8 a 12 s, final na pergunta com lado. O prompt inclui a Bíblia 5 e a GUARDRAILS 4 coladas. O gerente escolhe a melhor, corta o que sobra e reescreve o que soa IA.
 3. dev-marcação (Gemini, `texto --json`): com o roteiro final e o CENAS.md, escreve o cenas.json (cenário, personagens, ações amarradas às palavras, textos na tela, efeitos de assets/sfx, trilha de assets/musica, cards e memes redesenhados). O gerente valida o JSON e confere: quadro 1 com conflito; algo muda a cada 1,5 a 3 s; nada na faixa da legenda.
 Sem Gemini: o gerente escreve sozinho, um roteiro por vez, sem subagentes.
@@ -34,6 +34,7 @@ roteiro.json (formato do kit/tts.py, "trim": true, voz: Thalita para A, masculin
 - Nada de "você sabia", fato batido, gíria forçada ou frase de IA.
 - A Pipo aparece de propósito e ESTOURA em todo vídeo (pedido do Lucas, 24/11): de espiga vira pipoca no pico da revelação, com som de estouro, e as cenas seguintes usam `"forma": "pipoca"`. O que varia é o momento e o motivo do estouro, nunca a ausência dele. Nunca parada enquanto a voz fala.
 - Pergunta final respondível em até 3 palavras.
+- Ângulo único (desde 02/12, docs/biblia/04 §4, defesa contra "conteúdo inautêntico" do YouTube): o roteiro.json traz "angulo", 1 frase com o que este vídeo tem que nenhum dos nossos últimos 14 teve. Mesmo esqueleto de cena em 2 vídeos seguidos do mesmo pilar não passa. Série pode, mas cada episódio tem história própria.
 
 ## PAUTA DO BANCO (H e C, desde 03/12, pedido do Lucas 02/12)
 O tema do H e do C sai de dados/banco_pautas.jsonl (rotação no ESTADO ou `python3 kit/pauta.py proximas`), regras em docs/sistema/09_BANCO_DE_PAUTAS.md. O roteiro.json traz o bloco "pauta" (id, familia, atencao com 5 notas); `kit/gancho.py` dá FALHA sem ele ou com atenção abaixo de 7. O banco dá premissa, gancho e virada: o roteirista EXPANDE (cruza com o mundo do público, acha uma virada melhor), não copia. Muda o tema, não o formato: abertura A2, duração e loop seguem as seções acima. Nomes conhecidos podem ser citados; desenho igual ao original, texto, trecho e música de obra protegida não (09 §5).

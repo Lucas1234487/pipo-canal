@@ -4,7 +4,8 @@ Uso:
   python3 kit/gemini.py modelos
   python3 kit/gemini.py texto --prompt p.txt [--busca] [--json] [--modelo NOME] [--tipo pro|flash]
   python3 kit/gemini.py video --arquivo final.mp4 --prompt p.txt [--modelo NOME] [--tipo pro|flash]
-A resposta vai para a saída padrão. Erros vão para a saída de erro com código 1 (2 = sem chave)."""
+A resposta vai para a saída padrão. Erros vão para a saída de erro com código 1 (2 = sem chave,
+3 = busca sem cota: seguir com WebSearch/WebFetch do Claude, ver docs/biblia/05_gemini.md)."""
 import argparse, json, os, re, ssl, sys, time, urllib.error, urllib.request
 
 BASE = "https://generativelanguage.googleapis.com"
@@ -65,8 +66,17 @@ PREF = {"pro": ["gemini-4-argon", "gemini-4-carbon", "gemini-4-neon", "gemini-pr
         "flash": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"]}
 
 
-def candidatos(tipo):
+# Busca (grounding com Google Search): no nível grátis os modelos Gemini 3.x e mais novos têm cota ZERO de busca
+# (resposta do Google no fórum, out/2026). Só a família 2.x tem busca grátis, e ela pode estar esgotada no dia.
+PREF_BUSCA = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+
+
+def candidatos(tipo, busca=False):
     nomes = {m["name"].split("/")[-1] for m in modelos() if "generateContent" in m.get("supportedGenerationMethods", [])}
+    if busca:
+        lst = [n for n in PREF_BUSCA if n in nomes]
+        resto = [n for n in PREF["flash"] if n in nomes and n not in lst]
+        return lst + resto
     ordem = PREF["pro"] + PREF["flash"] if tipo == "pro" else PREF["flash"]
     lst = [n for n in ordem if n in nomes]
     return lst or [escolhe_regex(tipo)]
@@ -137,18 +147,25 @@ def main():
     prompt = open(a.prompt).read() if a.prompt and os.path.exists(a.prompt) else (a.prompt or "")
     if not prompt:
         sys.stderr.write("faltou --prompt (arquivo ou texto)\n"); sys.exit(1)
-    lista = [a.modelo] if a.modelo else candidatos(a.tipo or ("pro" if a.modo == "video" else "flash"))
+    lista = [a.modelo] if a.modelo else candidatos(a.tipo or ("pro" if a.modo == "video" else "flash"), a.busca)
     partes = [{"text": prompt}]
     if a.modo == "video":
         # link do YouTube (shorts/watch): o Gemini assiste direto, sem upload
         f = {"uri": a.arquivo.replace("/shorts/", "/watch?v="), "mimeType": "video/*"} if a.arquivo.startswith("http") else sobe(a.arquivo)
         partes = [{"file_data": {"mime_type": f.get("mimeType", "video/mp4"), "file_uri": f["uri"]}}, {"text": prompt}]
+    codigos = []
     for modelo in lista:
         try:
             txt = gerar(modelo, partes, a.busca, a.json)
             sys.stderr.write(f"modelo: {modelo}\n"); print(txt); return
         except ErroAPI as e:
+            codigos.append(e.code)
             sys.stderr.write(f"{modelo} indisponível ({e.code}), tentando o próximo\n")
+    if a.busca and codigos and all(c == 429 for c in codigos):
+        # Nunca cair para "sem busca" sozinho: fato sem fonte é pior que nenhum fato.
+        sys.stderr.write("BUSCA SEM COTA (429 em todos): use WebSearch/WebFetch do Claude para fatos e fontes; "
+                         "o Gemini sem --busca continua valendo para rascunho, plateia e som.\n")
+        sys.exit(3)
     sys.stderr.write("ERRO: nenhum modelo respondeu\n"); sys.exit(1)
 
 

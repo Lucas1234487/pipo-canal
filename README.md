@@ -12,6 +12,9 @@ Canal de vídeos curtos (YouTube Shorts @pipopo.88, Instagram Reels @pipo.pop88,
 ## O que o Lucas pediu (as palavras dele, para entender o sentimento)
 `docs/diretor/pedidos_lucas/`: melhora contínua, furar a bolha, transcender. O objetivo nº 1 é crescer e chegar na monetização nas 3 redes (`docs/sistema/06_CRESCIMENTO.md`).
 
+## Bíblia de crescimento
+`docs/biblia/00_INDICE.md`: como Shorts e Reels crescem, com fonte, e o que o PipoPop faz com isso.
+
 ## Documentos do sistema
 | Arquivo | Para quê |
 |---|---|
