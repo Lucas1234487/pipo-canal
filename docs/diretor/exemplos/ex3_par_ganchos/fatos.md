@@ -1,0 +1,5 @@
+# Fatos: dedo enrugado na água (exemplo 3, par de ganchos)
+1. O enrugamento é controlado pelo sistema nervoso (contração dos vasos sob a pele); dedos com o nervo cortado não enrugam, e isso é usado como teste clínico de nervo. Fontes: Universidade de Newcastle, 2013 (https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html); NPR 2011 (https://www.npr.org/sections/thetwo-way/2011/06/29/137506950/why-do-fingers-wrinkle-when-they-get-wet); PBS (https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive).
+2. Estudo de 2013 (Kareklas, Nettle e Smulders, Newcastle, Biology Letters): dedos enrugados manipularam objetos molhados mais rápido. Fonte: Newcastle 2013 e Nature News (https://www.nature.com/articles/nature.2013.12175).
+3. Outro estudo (Haseleu e outros, PLOS ONE, 2014) não achou esse efeito: "Outros estudos não confirmaram". Fonte: https://pubmed.ncbi.nlm.nih.gov/24416318/
+Fala segura: não dizemos que "é para isso"; dizemos que um estudo viu e outros não confirmaram.
