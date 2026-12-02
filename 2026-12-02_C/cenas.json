@@ -1,0 +1,3530 @@
+{
+ "paleta": "uva",
+ "musica": "viagem",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   20.91,
+   21.68
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Cochicharam seu nome do outro lado da festa (a fitinha MARCOS atravessa o barulho)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0741,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "b1",
+     "tipo": "baloes_fala",
+     "x": 0.1481,
+     "y": 0.3958,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "n": 5,
+     "u": 1.0,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "b2",
+     "tipo": "baloes_fala",
+     "x": 0.5185,
+     "y": 0.3646,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "n": 5,
+     "u": 1.0,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "b3",
+     "tipo": "baloes_fala",
+     "x": 0.3333,
+     "y": 0.2708,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "n": 4,
+     "u": 1.0,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_decibel",
+     "x": 0.8704,
+     "y": 0.2448,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0.65,
+     "flutua": "medidor de decibel pendurado na parede"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.01,
+       "faz": "expressao",
+       "para": "neutro"
+      },
+      {
+       "em": 1.9,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 1.9,
+       "faz": "soco",
+       "forca": 0.06
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "cb",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#2A7DE1",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "olhar": "esq"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "charmoso",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "cd",
+     "tipo": "humano",
+     "x": 0.6759,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#8E4FD6",
+     "calca": "#2B3A67",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 3.88,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6667,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4815,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "mb",
+     "tipo": "mao_boca",
+     "x": 0.8074,
+     "y": 0.5771,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "lado": -1,
+     "flutua": "mão em concha na boca (cochicho)"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.7917,
+     "y": 0.5729,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.8,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "suave",
+       "som": "whoosh",
+       "volume": 0.25
+      }
+     ],
+     "vetor": [
+      -740,
+      -50
+     ],
+     "u": 0.0,
+     "ondas": true,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "COMO ELE OUVIU ISSO?",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.48,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "e você virou: a fitinha entra na orelha dele e a cabeça vira",
+   "zoom": 1.35,
+   "cx": 0.42,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0556,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "b1",
+     "tipo": "baloes_fala",
+     "x": 0.1852,
+     "y": 0.3958,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "n": 5,
+     "u": 1.0,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_decibel",
+     "x": 0.7778,
+     "y": 0.2448,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "valor": 0.7,
+     "flutua": "medidor de decibel pendurado na parede"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.48,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir"
+      },
+      {
+       "em": 3.48,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 3.48,
+       "faz": "soco",
+       "forca": 0.08
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cb",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#2A7DE1",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "olhar": "esq"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "charmoso",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5648,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.48,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 3.88,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6667,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4815,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "vel",
+     "tipo": "onda_vento",
+     "x": 0.213,
+     "y": 0.526,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "comp": 120,
+     "n": 3,
+     "cor": "#FFFFFF",
+     "flutua": "linhas de movimento da cabeça virando"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.838,
+     "y": 0.5708,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "vetor": [
+      -560,
+      -40
+     ],
+     "u": 1.0,
+     "ondas": false,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.42,
+     "y": 0.2822,
+     "texto": "COMO ELE OUVIU ISSO?",
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 4.52,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "No meio do barulhão: balões de fala empilhados, caixa de som, brinde e medidor de decibel subindo",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0787,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "b1",
+     "tipo": "baloes_fala",
+     "x": 0.1389,
+     "y": 0.4167,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.78,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0
+      }
+     ],
+     "n": 9,
+     "u": 0.3,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "b2",
+     "tipo": "baloes_fala",
+     "x": 0.5185,
+     "y": 0.375,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.98,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0
+      }
+     ],
+     "n": 9,
+     "u": 0.3,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "b3",
+     "tipo": "baloes_fala",
+     "x": 0.8333,
+     "y": 0.4167,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.180000000000001,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0
+      }
+     ],
+     "n": 7,
+     "u": 0.3,
+     "flutua": "balões de fala desenhados (o barulho)"
+    },
+    {
+     "id": "med",
+     "tipo": "medidor_decibel",
+     "x": 0.3056,
+     "y": 0.1719,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.52,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 0.97,
+       "dur": 1.1
+      }
+     ],
+     "valor": 0.15,
+     "flutua": "medidor de decibel pendurado na parede"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.6409,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6268,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.787,
+     "y": 0.6268,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "cd",
+     "tipo": "humano",
+     "x": 0.6481,
+     "y": 0.6268,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#8E4FD6",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1111,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.26,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 3
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.5741,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 1.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.2407,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 1.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.3981,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8333,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.7222,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "BARULHÃO!",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.26,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.02,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "É que o cérebro deixa um porteiro na orelha (balão: cabeça de lado, portinha na orelha, porteiro de guarda)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0741,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "bal",
+     "tipo": "portaria_cerebro",
+     "x": 0.4352,
+     "y": 0.2448,
+     "escala": 0.68,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.29,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.14,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.39,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 7.14,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 7.74,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.7407,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4352,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8704,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.7593,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3873,
+     "texto": "PORTEIRO DO CÉREBRO",
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.04,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 8.37,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Ele barra quase tudo: balão de fala, nota e brinde levam carimbo X do porteiro",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0741,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "bal",
+     "tipo": "portaria_cerebro",
+     "x": 0.4352,
+     "y": 0.2448,
+     "escala": 0.68,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.56,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.7,
+       "curva": "linear",
+       "som": "carimbo",
+       "volume": 0.3
+      }
+     ],
+     "u": 0.0,
+     "entra": 0.0,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.37,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 8.66,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 9.35,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.7407,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.2778,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8704,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.7593,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3873,
+     "texto": "BARRA QUASE TUDO",
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.61,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 10.73,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Seu nome, ele deixa entrar: a cordinha cai e a fitinha MARCOS passa pela portinha da orelha",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0741,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "bal",
+     "tipo": "portaria_cerebro",
+     "x": 0.4352,
+     "y": 0.2448,
+     "escala": 0.68,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.370000000000001,
+       "faz": "muda",
+       "prop": "entra",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "suave",
+       "som": "tique",
+       "volume": 0.35
+      }
+     ],
+     "u": 1.0,
+     "entra": 0.0,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.73,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.73,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 11.73,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.7407,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.2778,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8704,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.7593,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3873,
+     "texto": "O NOME ENTRA",
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.35,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Num teste, as pessoas tinham que ignorar uma voz no fone: Marcos com fone grande, conchas PRESTA ATENÇÃO / IGNORA",
+   "zoom": 1.15,
+   "cx": 0.45,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0648,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6349,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "fone": "#E8352A"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6613,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6613,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7037,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.68,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 15.14,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.5926,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1574,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.8333,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.9259,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.8148,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.4426,
+     "y": 0.525,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.21,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0,
+       "curva": "suave",
+       "som": "whoosh",
+       "volume": 0.25
+      }
+     ],
+     "vetor": [
+      160,
+      -20
+     ],
+     "u": 0.0,
+     "ondas": false,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.1978,
+     "y": 0.5165,
+     "texto": "PRESTA ATENÇÃO",
+     "tam": 30,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.68,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.6761,
+     "y": 0.5165,
+     "texto": "IGNORA",
+     "tam": 35,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.010000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t3",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.2339,
+     "texto": "TESTE COM FONE",
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.68,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 14.3,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Num teste, as pessoas tinham que ignorar uma voz no fone: Marcos com fone grande, conchas PRESTA ATENÇÃO / IGNORA",
+   "zoom": 1.4,
+   "cx": 0.4,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0648,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6349,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "fone": "#E8352A"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6613,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6613,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6389,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.68,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 15.14,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.5926,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1574,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.8333,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.9259,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.8148,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.4426,
+     "y": 0.525,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "vetor": [
+      160,
+      -20
+     ],
+     "u": 1.0,
+     "ondas": false,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.1929,
+     "y": 0.5843,
+     "texto": "PRESTA ATENÇÃO",
+     "tam": 24,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5857,
+     "y": 0.5843,
+     "texto": "IGNORA",
+     "tam": 29,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t3",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.3521,
+     "texto": "TESTE COM FONE",
+     "tam": 41,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 16.29,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Um terço escutou o próprio nome: 3 bonequinhos de pé na mesa do bufê entre os salgados, 1 levanta a mão com !",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.64,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bn0",
+     "tipo": "humano",
+     "x": 0.25,
+     "y": 0.7638,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#2A7DE1",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "sombra_larg": 1.0,
+     "olhar": "camera"
+    },
+    {
+     "id": "bn1",
+     "tipo": "humano",
+     "x": 0.4537,
+     "y": 0.7638,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.560000000000002,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 16.560000000000002,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#E83E7C",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "sombra_larg": 1.0,
+     "olhar": "camera"
+    },
+    {
+     "id": "bn2",
+     "tipo": "humano",
+     "x": 0.6574,
+     "y": 0.7638,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "roupa": "#FFC21A",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "sombra_larg": 1.0,
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8056,
+     "y": 0.8342,
+     "escala": 0.38,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.29,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.1481,
+     "y": 0.8906,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.8704,
+     "y": 0.8648,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.5741,
+     "y": 0.8953,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "ex",
+     "tipo": "plaquinha",
+     "x": 0.4537,
+     "y": 0.5969,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.560000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "flutua": "'!' acima do bonequinho que ouviu",
+     "texto": "!",
+     "tam": 70,
+     "cor": "#FFD23F"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.34,
+     "texto": "1/3 OUVIU O NOME",
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.29,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.48,
+     "texto": "1 EM CADA 3",
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.51,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 18.55,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "O detalhe: duas pessoas lado a lado, cada uma com a mesinha de trabalho no balão (a pequena lotada, a grande arrumada)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0556,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "balA",
+     "tipo": "balao_pens",
+     "x": 0.2963,
+     "y": 0.2708,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.04,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "balB",
+     "tipo": "balao_pens",
+     "x": 0.7037,
+     "y": 0.2708,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.29,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "mesA",
+     "tipo": "mesinha_trabalho",
+     "x": 0.287,
+     "y": 0.2812,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.04,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "tam": "p",
+     "caos": 1.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "mesB",
+     "tipo": "mesinha_trabalho",
+     "x": 0.6944,
+     "y": 0.2812,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.29,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "tam": "g",
+     "caos": 0.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "pa",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E83E7C",
+     "calca": "#2B3A67",
+     "expressao": "nervoso",
+     "corpo": "curvilineo",
+     "olhar": "camera"
+    },
+    {
+     "id": "pb",
+     "tipo": "humano",
+     "x": 0.6852,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#2A7DE1",
+     "calca": "#2B3A67",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.8283,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.04,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 20.0,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 4
+      }
+     ],
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6667,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4352,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "MEMÓRIA DE TRABALHO",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.5,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 21.23,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "rosa",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "a Pipo ESTOURA em 'menos': confete e a paleta da festa esquenta; ela vira pipoca sentada na borda da travessa",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0556,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "balA",
+     "tipo": "balao_pens",
+     "x": 0.2963,
+     "y": 0.2708,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "balB",
+     "tipo": "balao_pens",
+     "x": 0.7037,
+     "y": 0.2708,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "mesA",
+     "tipo": "mesinha_trabalho",
+     "x": 0.287,
+     "y": 0.2812,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "tam": "p",
+     "caos": 1.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "mesB",
+     "tipo": "mesinha_trabalho",
+     "x": 0.6944,
+     "y": 0.2812,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "tam": "g",
+     "caos": 0.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "pa",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E83E7C",
+     "calca": "#2B3A67",
+     "expressao": "nervoso",
+     "corpo": "curvilineo",
+     "olhar": "camera"
+    },
+    {
+     "id": "pb",
+     "tipo": "humano",
+     "x": 0.6852,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#2A7DE1",
+     "calca": "#2B3A67",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4444,
+     "y": 0.8427,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.23,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 1.0
+      },
+      {
+       "em": 21.73,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6667,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4352,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "MEMÓRIA DE TRABALHO",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 21.23,
+     "faz": "flash",
+     "dur": 0.22
+    },
+    {
+     "em": 21.23,
+     "faz": "soco",
+     "forca": 0.1
+    },
+    {
+     "em": 21.23,
+     "faz": "treme",
+     "dur": 0.3,
+     "forca": 14
+    }
+   ]
+  },
+  {
+   "em": 23.14,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Sessenta e cinco por cento, contra vinte: a fitinha chega nas duas; a da mesinha pequena vira (65%), a da grande segue conversando (20%)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0556,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "balA",
+     "tipo": "balao_pens",
+     "x": 0.2963,
+     "y": 0.2708,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "balB",
+     "tipo": "balao_pens",
+     "x": 0.7037,
+     "y": 0.2708,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "mesA",
+     "tipo": "mesinha_trabalho",
+     "x": 0.287,
+     "y": 0.2786,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "tam": "p",
+     "caos": 1.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "mesB",
+     "tipo": "mesinha_trabalho",
+     "x": 0.6944,
+     "y": 0.2786,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "tam": "g",
+     "caos": 0.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "pa",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 23.23,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq"
+      },
+      {
+       "em": 23.23,
+       "faz": "soco",
+       "forca": 0.08
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E83E7C",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "pb",
+     "tipo": "humano",
+     "x": 0.6852,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#2A7DE1",
+     "calca": "#2B3A67",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4907,
+     "y": 0.8489,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.23,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 25.13,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6667,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.4352,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "pl1",
+     "tipo": "plaquinha",
+     "x": 0.1944,
+     "y": 0.8313,
+     "escala": 1.25,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.23,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "texto": "65%",
+     "tam": 64,
+     "cor": "#FFD23F"
+    },
+    {
+     "id": "pl2",
+     "tipo": "plaquinha",
+     "x": 0.7685,
+     "y": 0.8313,
+     "escala": 1.25,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.029999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "texto": "20%",
+     "tam": 64,
+     "cor": "#CFEFFF"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.838,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.93,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.9,
+       "curva": "suave",
+       "som": "whoosh",
+       "volume": 0.25
+      }
+     ],
+     "vetor": [
+      -520,
+      -45
+     ],
+     "u": 0.0,
+     "ondas": true,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "65% x 20%",
+     "tam": 78,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.23,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.195,
+     "texto": "Conway, Cowan e Bunting, 2001",
+     "tam": 30,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 23.43,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 25.78,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "Virar pro seu nome não é superpoder: a capa de herói nas costas dele cai murcha no chão",
+   "zoom": 1.2,
+   "cx": 0.4,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0556,
+     "y": 0.7453,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "capa",
+     "tipo": "capa_heroi",
+     "x": 0.2778,
+     "y": 0.8003,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.799999999999997,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.9,
+       "curva": "suave",
+       "som": "queda",
+       "volume": 0.3
+      }
+     ],
+     "u": 0.0,
+     "flutua": "capa de herói no ar que cai murcha (queda)"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6472,
+     "escala": 0.88,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.9,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6481,
+     "y": 0.8427,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 26.05,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 27.9,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.5926,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1111,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.3056,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.9167,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.8056,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2375,
+     "texto": "NÃO É SUPERPODER",
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 26.66,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 29.32,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "É o foco vazando: o balão-pensamento com a mesinha dele pingando papéis pela orelha que virou",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cx",
+     "tipo": "caixa_som",
+     "x": 0.0741,
+     "y": 0.7454,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_pens",
+     "x": 0.4167,
+     "y": 0.2448,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 29.43,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "largura": 700,
+     "altura": 520,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "mes",
+     "tipo": "mesinha_trabalho",
+     "x": 0.4167,
+     "y": 0.2578,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 29.53,
+       "faz": "muda",
+       "prop": "escorre",
+       "para": 1.0,
+       "dur": 1.0,
+       "curva": "suave",
+       "som": "slide",
+       "volume": 0.3
+      }
+     ],
+     "tam": "p",
+     "caos": 1.0,
+     "escorre": 0.0,
+     "flutua": "mesinha de trabalho desenhada no balão"
+    },
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3102,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "assustado",
+     "olhar": "dir"
+    },
+    {
+     "id": "ca",
+     "tipo": "humano",
+     "x": 0.1111,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#E83E7C",
+     "calca": "#3A3F55",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "dir"
+    },
+    {
+     "id": "cc",
+     "tipo": "humano",
+     "x": 0.838,
+     "y": 0.6525,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "ruivo",
+     "pele": "escura",
+     "roupa": "#FFC21A",
+     "calca": "#2B2840",
+     "expressao": "feliz",
+     "corpo": "curvilineo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.8427,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 29.53,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 29.91,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.7407,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1389,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.5926,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8704,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.7593,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3873,
+     "texto": "FOCO VAZANDO",
+     "tam": 55,
+     "cor": "#FF5A3C",
+     "acoes": [
+      {
+       "em": 29.48,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 30.71,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "FINAL LIMPO: Marcos de cabeça virada com a fitinha MARCOS entrando na orelha, a festa desfocada atrás e o bufê na frente; a Pipo parada na mesa",
+   "zoom": 1.25,
+   "cx": 0.36,
+   "cy": 0.6,
+   "deriva": 0.05,
+   "elementos": [
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6437,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 30.71,
+       "faz": "treme",
+       "dur": 2.0,
+       "forca": 2
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "rot": -7
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.8552,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 34.75,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6481,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1204,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.463,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.5926,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "vetor": [
+      -400,
+      30
+     ],
+     "u": 1.0,
+     "ondas": false,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.36,
+     "y": 0.3,
+     "texto": "VOCÊ VIRA NA HORA?",
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 31.01,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "desfoque": 0.3,
+   "escuro": 0.25
+  },
+  {
+   "em": 33.0,
+   "cenario": "festa_firma",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
+   "liga_com": "FINAL LIMPO: Marcos de cabeça virada com a fitinha MARCOS entrando na orelha, a festa desfocada atrás e o bufê na frente; a Pipo parada na mesa",
+   "zoom": 1.3,
+   "cx": 0.34,
+   "cy": 0.64,
+   "deriva": 0.05,
+   "elementos": [
+    {
+     "id": "marcos",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6437,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 33.0,
+       "faz": "treme",
+       "dur": 2.0,
+       "forca": 2
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "rot": -7
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.8552,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 34.75,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.5
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa",
+     "x": 0.6481,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "refri",
+     "tipo": "refri",
+     "x": 0.1204,
+     "y": 0.8569,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "treme": 0.0
+    },
+    {
+     "id": "copo",
+     "tipo": "copo",
+     "x": 0.463,
+     "y": 0.8917,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.8611,
+     "y": 0.8902,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#2A7DE1"
+    },
+    {
+     "id": "pres2",
+     "tipo": "presente",
+     "x": 0.75,
+     "y": 0.8977,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#16A57A",
+     "fita": "#FFFFFF"
+    },
+    {
+     "id": "fit",
+     "tipo": "fitinha_nome",
+     "x": 0.5926,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "vetor": [
+      -400,
+      30
+     ],
+     "u": 1.0,
+     "ondas": false,
+     "flutua": "fitinha de som desenhada"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.34,
+     "y": 0.3515,
+     "texto": "VOCÊ VIRA NA HORA?",
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "desfoque": 0.3,
+   "escuro": 0.25
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.38,
+   0.35
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   3.48,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/ohh.ogg",
+   4.78,
+   0.12
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_02.ogg",
+   7.14,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   8.97,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   11.47,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/3pops.ogg",
+   16.29,
+   0.35
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   16.51,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   19.33,
+   0.3
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   21.16,
+   1.0
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   21.16,
+   2.0
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   21.16,
+   1.4
+  ],
+  [
+   "assets/sfx/memes/dundun.ogg",
+   24.81,
+   0.25
+  ],
+  [
+   "assets/sfx/memes/apito_desce.ogg",
+   27.9,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   30.8,
+   0.4
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_02.ogg",
+   34.75,
+   0.3
+  ]
+ ]
+}

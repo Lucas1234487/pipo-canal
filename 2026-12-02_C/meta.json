@@ -1,0 +1,47 @@
+{
+ "titulo": "Por que você escuta seu nome na barulheira? 🍿",
+ "descricao": "Ninguém tá falando com você, mas seu nome você escuta do outro lado da festa. É o efeito festa de coquetel: o cérebro barra quase tudo e deixa seu nome passar. E o detalhe que ninguém conta: quem mais escuta é quem tem menos memória de trabalho (Conway, Cowan e Bunting, 2001; Moray, 1959; Wood e Cowan, 1995). #PipoPop #curiosidades #confraternização #cérebro #psicologia",
+ "hashtags": [
+  "#PipoPop",
+  "#curiosidades",
+  "#confraternização",
+  "#cérebro",
+  "#psicologia"
+ ],
+ "comentario_fixado": "Aqui a Pipo vira até pra 'pipoca' falado baixinho 🍿 E você, vira na hora ou só se for fofoca? Marca o colega que só escuta o próprio nome!",
+ "horario_sugerido": "2026-12-02 12:07",
+ "interacao": "fim_compartilhamento (manda pro colega que só escuta o próprio nome, destinatário concreto) + fim_comentario (\"vira na hora?\", resposta em 1-3 palavras: viro / nunca / só se for fofoca)",
+ "humor": "nenhum",
+ "experimentos": [],
+ "aposta": "ousado",
+ "tema": "efeito festa de coquetel (próprio nome no canal ignorado) + virada: quem mais escuta tem menor memória de trabalho",
+ "emocao": "identificação + riso seco (\"então eu sou distraído?\") + vontade de marcar o colega",
+ "reconhecivel": "confraternização de firma: bufê com coxinha, refri, amigo secreto, caixa de som, balões, colegas cochichando",
+ "estilo_animacao": "2D kit2d com o MOLDE do pilar C: UMA festa de firma (lugar festa_firma) do começo ao fim, 3 planos, bufê com toalha em primeiro plano, sombra de contato, câmera por cena, objetos todos desenhados; final limpo com desfoque do fundo",
+ "versao_pipo": "espiga/pipoca 2D v1",
+ "musica": "viagem baixa; silêncio de 0,3 s antes do estouro em 'menos'; riser antes do estouro",
+ "meme": "nenhum",
+ "erro_proposital": "nenhum",
+ "foto_real": false,
+ "voz": "pt-BR-AntonioNeural",
+ "duracao": 35.9,
+ "titulo_en": "Why do you hear your own name in the middle of all the noise? 🍿",
+ "descricao_en": "Nobody is talking to you, but you catch your name from across the party. It's the cocktail party effect: the brain blocks almost everything and lets your name through. And the twist: the people who hear it most have the lowest working memory (Conway, Cowan and Bunting, 2001; Moray, 1959; Wood and Cowan, 1995). #PipoPop #curiosidades #confraternização #cérebro #psicologia",
+ "melhoria_aplicada": "Ataca o ponto fraco do 2026-12-01_C (cena final de CTA poluída: vó com tablet, mascote flutuando, botões): FINAL LIMPO com UM elemento só, a resposta da história DESENHADA no mesmo lugar do quadro 0 (Marcos virando com a fitinha do nome entrando na orelha, festa desfocada ao fundo), 1 pergunta falada e 1 texto curto no topo, sem celular/tablet/botões/setas, Pipo apoiada e parada no canto. Mantém o que funcionou: quadro 0 com conflito sem som (fitinha 'MARCOS' cortando o barulho desenhado e a cabeça virando), terço de baixo ocupado pela mesa do bufê em 1º plano o vídeo todo, 'fala cita, tela mostra' (porteiro, fone, 1 em cada 3, 65%/20%, capa de superpoder, foco vazando, todos desenhados no lugar). Lugar novo do molde C: festa de firma (cenário festa do cenarios2).",
+ "vs_anterior": "2026-12-01_C",
+ "abaixo_do_qa": false,
+ "melhoria_motor": "kit2d/moldes/C.py ganhou o 3º lugar reutilizável `festa_firma` (cenário kit2d/festa_firma.py baseado no `festa` do cenarios2, bufê com toalha em primeiro plano, superfícies mesa/balcão, opção desfoque/escuro para final limpo, 13 objetos novos); teste kit2d/testes/molde_C/teste_molde.py passa nos 3 lugares",
+ "correcao_rodada1": {
+  "base": "qa_claude.md",
+  "mudou": [
+   "S6 (23,1-25,8 s): fonte 'Conway, Cowan e Bunting, 2001' subiu para o topo (y 0,195), Pipo menor; placas 65%/20% saíram de trás da menina e ficaram em primeiro plano sobre a mesa do bufê, ampliadas",
+   "Continuidade do Marcos: a fitinha MARCOS e o susto agora são do Marcos de camiseta verde/cabelo castanho desde 0 s (a colega azul/loira não leva mais o susto)",
+   "Final 30,7-35,9 s: 2 planos (corte aos 33,0 s), zoom lento (deriva 0,05) e tremor; texto de topo 'VOCÊ VIRA NA HORA?' aos 31,0 s; bufê de volta no primeiro plano; desfoque/escuro reduzidos para aparecer o chão sob o Marcos",
+   "12,35-16,3 s: corte aos 14,3 s (close no Marcos com fone); 16,3-18,5 s: 3 bonequinhos ampliados (0,40 para 0,72), câmera mais perto, objeto '!' subiu",
+   "Áudio: ganho +1,35 dB com limitador: -14,2 LUFS no upload.mp4, true peak -1,2 dBTP",
+   "fatos.md F2: 2ª fonte trocada do agregador por 2 capítulos do laboratório Engle (Georgia Tech) que citam Conway et al. 2001 (65% vs 20% conferido no texto)",
+   "meta: título 53->45 caracteres; hashtags no fim da descrição"
+  ],
+  "duracao": 35.9
+ }
+}
