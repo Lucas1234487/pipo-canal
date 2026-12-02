@@ -180,6 +180,9 @@ class Molde:
         por_cena = {}
         for m in self.meta:
             por_cena.setdefault(m["cena"], []).append(m)
+        # ABERTURA A2 (02/12, E3): o quadro 0 tem uma pessoa com rosto (os shorts que mais seguraram abriam assim). Ver kit/gancho.py.
+        if self.cenas and not [m for m in por_cena.get(0, []) if m["tipo"] == "humano" or (m.get("ancorado") and m["tipo"] not in ("pipo", "texto"))]:
+            erros.append("cena 0: sem pessoa (ABERTURA A2: humano com rosto e emoção no 1º quadro; ver kit/gancho.py)")
         for i, c in enumerate(self.cenas):
             if not c.get("lugar") or not c.get("liga_com"):
                 erros.append(f"cena {i}: falta lugar/liga_com")

@@ -11,6 +11,7 @@ Redes sociais (Instagram, Facebook, perfis, stories, memes, interação): o Dire
 - Por vídeo: o Diretor escreve o roteiro; 1 produtor (Sonnet) faz cenas, som, render, montagem; QA-Gemini sempre; QA-Claude (Sonnet, agente novo) sempre por enquanto: em 26 e 27/11 ele pegou problema real em 3 dos últimos 5 vídeos (25/11 H, 26/11 M, 27/11 C), com o Gemini dando 7,4 a 8,8. Todo achado do QA-Claude que repetir 2x vira checagem em script (qa_check/guardrails) e, quando as classes de erro estiverem cobertas, ele passa a rodar só por gatilho (`guardrails.gatilhos_qa`).
 - Guardas de falha fechada: `kit/buffer.py agendar --video` exige `--pasta` e guardrails.py = 0; "QA-Claude dispensado: motivo" só passa sem gatilho.
 - Vigia: `python3 kit/tem_trabalho.py fila` primeiro; saída 0 = só métricas e encerra.
+- Abertura A2 (desde 03/12, E3): a 1ª fala e o quadro 0 seguem specs/G2 "ABERTURA A2"; `python3 kit/gancho.py <WORK>` antes do produtor e antes do render, sem FALHA.
 - Testes: `python3 kit/testes/test_guardas.py`.
 
 ## 1. Produção diária (tarefa agendada na nuvem, de madrugada, sem o Lucas)

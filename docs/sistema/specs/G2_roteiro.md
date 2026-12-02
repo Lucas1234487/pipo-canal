@@ -2,6 +2,21 @@
 
 Missão: transformar as 2 pautas aprovadas em roteiros que prendem no segundo 1 e terminam numa pergunta que a pessoa quer responder, com cada efeito, card e corte já marcado.
 
+## ABERTURA A2 (desde 03/12, experimento E3; vale sobre "gancho" em todo o resto deste arquivo)
+Base: 24 shorts lidos no YouTube Studio em 02/12 (dados/yt_retencao_2026-12-02.csv). Os que mais ficaram (60 a 68% "stayed to watch") abriam com fala em 2ª pessoa sobre algo que quem assiste vive, uma contradição curta e um rosto com emoção na tela no quadro 0. Os que menos ficaram (28 a 45%) abriam com número, dinheiro, data, ordem ("Tira print"), desconhecido em 3ª pessoa ("A tia comprou") ou infográfico sem rosto.
+Fala (1ª linha):
+- até 12 palavras na 1ª frase;
+- 2ª pessoa + coisa vivida por quem assiste: "seu ouvido", "sua vó", "sua mãe" (H pode abrir na 3ª pessoa se o quadro 0 já mostra a pessoa em perigo);
+- contradição curta: "não é X, é Y", "só que não é ela";
+- nunca abre com número/data/R$, ordem, "você sabia", saudação ou "parte N" (a pessoa vem antes do número).
+Quadro 0 (cenas.json, cena 0):
+- lugar de verdade em tela cheia (nunca fundo chapado, tela de celular, moldura ou painel);
+- uma pessoa com rosto e emoção (surpreso, assustado, nervoso) na tela desde 0 s, ocupando uns 40% da altura;
+- texto de 2 a 4 palavras com a contradição até 0,3 s; voz até 0,3 s (lead <= 0,3);
+- corte seco: nada de fade/flash no 1º meio segundo.
+Checagem: o Diretor roda `python3 kit/gancho.py <WORK>` com o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render). FALHA = reescrever a 1ª fala ou o quadro 0. O molde C/M recusa cena 0 sem pessoa. Marcar `"abertura": "A2"` no meta.json.
+Exemplos bons: "Esse barulho no seu ouvido não é ataque. É uma cantada." / "Sua vó jura que viu. Só que não é ela."
+
 ## Leia
 docs/sistema/02_GUARDRAILS.md, docs/biblia_do_canal.md seções 5 e 6 (só elas), kit2d/CENAS.md, docs/sistema/04_FORMATO_2D.md, e o formato de roteiro no topo de kit/tts.py.
 
