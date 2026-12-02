@@ -10,8 +10,11 @@ Uso:
   python3 kit/gancho.py <pasta>             # pasta com roteiro.json (e cenas.json, se já existir) e meta.json (pilar)
   python3 kit/gancho.py <pasta> --pilar C   # sem meta.json
 Saída 0 = passa; 1 = tem FALHA (o Diretor reescreve a 1ª fala ou o quadro 0 ANTES de mandar ao produtor/render).
+Para H e C também cobra o bloco "pauta" do banco (kit/pauta.py, docs/sistema/09_BANCO_DE_PAUTAS.md).
 Rode duas vezes: com só o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render)."""
 import json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 MAX_PALAVRAS_CM = 62        # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
 FECHO_MORTO = ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo")
@@ -85,6 +88,11 @@ def checa(pasta, pilar=None):
             falhas.append("E4: fecho morto na última fala (inscreve/tchau): corta, o vídeo acaba na resposta e emenda no começo")
         if not r.get("loop"):
             avisos.append("E4: roteiro.json sem \"loop\" (a frase da última fala que emenda na 1ª); escreva-a antes do produtor")
+    # pauta forte do banco (H e C, pedido do Lucas 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
+    if pilar in ("H", "C"):
+        import pauta as _pauta
+        pf, pw, po = _pauta.checa_roteiro(r, pilar)
+        falhas += pf; avisos += pw; oks += po
     # quadro 0
     cp = os.path.join(pasta, "cenas.json")
     if os.path.exists(cp):

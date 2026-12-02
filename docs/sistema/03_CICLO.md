@@ -18,13 +18,13 @@ Redes sociais (Instagram, Facebook, perfis, stories, memes, interação): o Dire
 ## 1. Produção diária (tarefa agendada na nuvem, de madrugada, sem o Lucas)
 Uma sessão do Diretor produz os 3 vídeos do dia seguinte, um por pilar (decisão do Lucas, 24/11):
 - M = assunto do momento (data, tendência, notícia leve da semana: Black Friday, Natal, volta às aulas), 18 a 26 s em loop desde 03/12 (E4, specs/G2 "CURTO EM LOOP");
-- H = história com regra inventada (specs/G2, formato HISTÓRIA), 45 a 65 s;
-- C = conhecimento/curiosidade (como o do ossinho de dinossauro), 18 a 26 s em loop desde 03/12 (E4), acaba na resposta e emenda no começo.
+- H = história que já funciona (terror de regras, lenda, clássico, mitologia, mistério real, mundo com regra, releitura), tirada do banco (docs/sistema/09_BANCO_DE_PAUTAS.md), 45 a 65 s;
+- C = conhecimento do banco ("e se", filme x verdade, mito no dia a dia, corpo no limite, mistério resolvido, paradoxo; cotidiano no máximo 1 a cada 3), 18 a 26 s em loop desde 03/12 (E4), acaba na resposta e emenda no começo.
 A Pipo faz pontas e estoura em todos. Um 4º vídeo (Pipo protagonista) só depois de 5 dias seguidos em que os 3 passaram no piso sem correção manual (ver BASE 24/11).
 HIERARQUIA (obrigatória, BRIEFING_v3): Diretor -> 1 Gerente de Produção por vídeo -> O1 Roteiro e Fala, O2 Cenário, O3 Sonoplastia, O4 Montagem -> QA-Claude (agente novo) + QA-Gemini -> agendamento automático (o Lucas só veta: pasta com segurar.json não é agendada).
 1. Posse rápida: 00_LEIA_PRIMEIRO, GUARDRAILS, último handover, PAUTAS.md.
 2. G1 Pesquisa (modo diário, de preferência só Gemini): 5 pautas pontuadas para o dia, cada uma com destinatário ("manda pro grupo da firma"), gancho de quadro 1 e pergunta final com lado. Respeita a fila de PAUTAS.md e o calendário (datas dos próximos 7 dias).
-3. Diretor escolhe 3 pautas (M, H, C), em até 5 linhas de justificativa. Antes, olha a branch `fila`: se o pilar do dia já tem pasta pronta (ex.: produzida numa sessão com o Lucas), não produz esse pilar de novo; usa o tempo para melhorar o motor ou a reserva.
+3. Diretor escolhe 3 pautas: M da trilha de atualidade (G1); H e C do banco (seção "Pauta" do ESTADO, filtro de atenção >= 7/10, 09_BANCO_DE_PAUTAS.md), em até 5 linhas de justificativa. Antes, olha a branch `fila`: se o pilar do dia já tem pasta pronta (ex.: produzida numa sessão com o Lucas), não produz esse pilar de novo; usa o tempo para melhorar o motor ou a reserva.
 4. G2 Roteiro: roteiro.json + cenas.json + fatos.md de cada vídeo. Diretor lê os 3 roteiros (texto puro) e aprova ou manda 1 correção.
 5. G3 Produção: narração, render 2D, compose, qa_check, versão de upload (720p, até 3,8 MB), metadados (título até 50 caracteres com palavra-chave no começo, descrição de 2 a 4 frases, 3 a 5 hashtags com #PipoPop, comentário fixado).
 6. G4 Avaliação (PORTÃO OBRIGATÓRIO, pedido do Lucas): Gemini assiste a cada MP4 com som (5 perfis, fatos, continuidade, som) e faz uma 2ª passada só de pronúncia. Relatório em WORK/avaliacao_gemini.md. Sem relatório do Gemini o vídeo NÃO vai para a fila agendável: vai para fila/pendente_gemini/ e a sessão de publicação roda o G4 antes de agendar. kit/gemini.py já tenta de novo em queda de rede e troca de modelo em 429.

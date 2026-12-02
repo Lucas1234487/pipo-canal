@@ -1,0 +1,86 @@
+{
+ "voice": "pt-BR-FranciscaNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "aposta": "ousado",
+ "angulo_escolhido": "c) o que fazer em 10 segundos ao receber o áudio (Gemini: gancho 9, mandar pro grupo 10, utilidade 10, originalidade 8), fechando na palavra da família (a) como ação de compartilhamento; b) pressa entra como 1 frase de sinal. Notas a/b/c: 8-9-8-7 / 7-7-7-6 / 9-10-10-8",
+ "ancoras": [
+  "filha",
+  "três",
+  "story",
+  "pressa",
+  "dez",
+  "desliga",
+  "agenda",
+  "palavra",
+  "grupo"
+ ],
+ "hashtags": [
+  "#PipoPop",
+  "#golpe",
+  "#golpedofalsoparente",
+  "#inteligenciaartificial",
+  "#fimdeano"
+ ],
+ "interacao": "fim_compartilhamento (grupo da família, para combinar a palavra hoje) + fim_comentario sim/não ('sua família já tem uma?', sem escrever a palavra)",
+ "humor": "nenhum",
+ "comentario_fixado": "Sua família já tem palavra-código? Responde SIM ou AINDA NÃO 👇 (e não escreve a palavra aqui, hein 🤫)",
+ "melhoria_aplicada": "Ataca os 3 pontos fracos do ep021: (1) DADO GRANDE COM RÓTULO: '3 SEGUNDOS' ocupa o terço de cima em letra enorme com rótulo 'pra clonar uma voz' e fonte 'McAfee' pequena embaixo, no lugar do gráfico miúdo no quadro da parede; (2) PERSONAGEM GRANDE: mãe EM PÉ no balcão da cozinha em plano médio (cintura pra cima, ~60% da altura da tela), balcão em primeiro plano só até o quadril, nada de figura pequena atrás de móvel grande; (3) SOM: quadro 0 com conflito que funciona MUDO (celular tocando 'FILHA' com a onda sonora mostrando o rosto de um estranho) + toque de celular e um 'glitch' de voz como SFX abaixo da voz (ducking), trilha audível em tensão até o estouro e virando para tom firme; master -14 LUFS. UMA cena/lugar só (cozinha de adulto à noite) ligada à fala do começo ao fim, com contador 10->0 visível nos passos.",
+ "vs_anterior": "2026-11-30_M",
+ "pergunta_de_todo_video": {
+  "1_mais_do_mesmo": "Golpe do falso parente é conhecido, mas quase ninguém sabe que bastam 3 segundos de áudio para clonar a voz, nem tem um plano de 10 segundos. O NOSSO: a onda sonora com o rosto de outra pessoa saindo do celular da mãe, o contador de 10 s e a Pipo estourando no '3 segundos'.",
+  "2_sentimento": "2 primeiros segundos: susto ('é a voz da minha filha e não é ela'). Fim: alívio com controle ('agora eu sei o que fazer') e urgência boa de mandar pro grupo da família.",
+  "3_reconhecivel": "Mãe na cozinha, celular tocando com 'FILHA', áudio pedindo Pix, story de parabéns, grupo da família no WhatsApp.",
+  "4_precisa_quer_nem_sabe": "Precisa (fim de ano, 13º na conta, golpe com voz clonada) e nem sabe que precisa: a maioria acha que reconheceria a voz do próprio filho.",
+  "5_por_que_mandaria": "Para o grupo da família, para combinar a palavra-código hoje; especialmente para mãe, pai e avós."
+ },
+ "lines": [
+  {
+   "text": "Essa é a voz da sua filha pedindo Pix. Só que não é ela.",
+   "pause": 0.2,
+   "shot": "QUADRO 0 (conflito sem som): cozinha de adulto à noite, mãe (40 e poucos) EM PÉ no balcão, plano médio grande, celular na mão tocando com 'FILHA' + coração na tela; do alto-falante sai uma onda sonora desenhada que forma o ROSTO de um homem estranho de boné; texto topo 'NÃO É ELA'; Pipo espiga apoiada no balcão, olhos arregalados. SFX toque de celular baixo sob a voz"
+  },
+  {
+   "text": "Pesquisadores clonaram uma voz usando só três segundos de áudio.",
+   "pause": 0.25,
+   "shot": "PIPO ESTOURA em 'três segundos' (pop + flash); terço de cima: '3 SEGUNDOS' ENORME com rótulo 'pra clonar uma voz' e fonte pequena 'McAfee'; barrinha de áudio de 3 s enchendo; mãe ao fundo com o celular, expressão de choque; daqui em diante Pipo pipoca"
+  },
+  {
+   "text": "Um vídeo curto no story já pode bastar.",
+   "pause": 0.2,
+   "shot": "na tela do celular da mãe (close na mão, balcão embaixo): story da filha cantando parabéns; uma tesoura desenhada recorta 3 s do áudio e a onda voa pro rosto do estranho"
+  },
+  {
+   "text": "E vem sempre com pressa: mãe, é urgente, não liga.",
+   "pause": 0.2,
+   "shot": "balões de mensagem empilhando rápido no celular ('URGENTE', 'NÃO LIGA', 'manda o Pix'); relógio de parede da cozinha com ponteiro acelerando; carimbo 'PRESSA = GOLPE'"
+  },
+  {
+   "text": "Desliga. Liga você, pro número salvo na agenda.",
+   "pause": 0.2,
+   "shot": "contador 7->5; mãe aperta o botão vermelho, abre a agenda e toca em 'FILHA' (número salvo com foto); selo '1. DESLIGA  2. LIGA PRO SALVO'"
+  },
+  {
+   "text": "E pergunta a palavra da família. Quem não sabe, não é ela.",
+   "pause": 0.2,
+   "shot": "contador 3->0; balão de pergunta 'QUAL É A PALAVRA?' e o rosto do estranho na onda sonora se desfaz em fumaça; a filha verdadeira aparece na tela do celular, tranquila, em casa; mãe sorri aliviada"
+  }
+ ],
+ "loop": "'...Quem não sabe, não é ela.' emenda em 'Essa é a voz da sua filha pedindo Pix. Só que não é ela.' (o 'não é ela' do fim vira o do começo); último quadro = quadro 0",
+ "abertura": "A2 (mantida: 67,6% stayed, a melhor do canal)",
+ "remake_de": "2026-12-01_M",
+ "reuso_audio": {
+  "de": "2026-12-01_M/aud",
+  "linhas_originais": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ }
+}
