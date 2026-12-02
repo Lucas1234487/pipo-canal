@@ -46,3 +46,14 @@ def test_filtro_reprova_morna_e_sem_bloco():
 
 def test_m_nao_passa_pelo_banco():
     assert pauta.checa_roteiro({}, "M", []) == ([], [], [])
+
+
+def test_serie_pode_repetir_familia():
+    pautas = [{"id": "h-mundo-a", "familia": "H-MUNDO", "pilar": "H", "usada": "2026-12-12"},
+              {"id": "h-mundo-b", "familia": "H-MUNDO", "pilar": "H", "usada": None}]
+    bloco = {"id": "h-mundo-b", "familia": "H-MUNDO",
+             "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2}}
+    f, _, _ = pauta.checa_roteiro({"pauta": bloco}, "H", pautas)
+    assert any("repetida" in x for x in f)
+    f, _, _ = pauta.checa_roteiro({"pauta": bloco, "serie": "O mundo dos 5 segundos", "parte": 2}, "H", pautas)
+    assert not f

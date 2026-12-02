@@ -54,6 +54,7 @@ Bloco no roteiro.json (o `kit/gancho.py` cobra para H e C; falta ou nota baixa =
           "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2}}
 ```
 Pauta fora do banco: `"id": "nova:<slug>"` e `python3 kit/pauta.py add '<json>'` no mesmo dia. Pedido do Lucas que repete família: `"pedido_lucas": true`.
+Série com parte 2 (E6 do ciclo 07, "O mundo dos 5 segundos", a partir de 12/12): também leva o bloco "pauta" (família H-MUNDO, id `nova:<slug>` na 1ª parte); o campo "serie" do roteiro libera a repetição de família entre as partes.
 
 ## 4. Rotação
 - H: família diferente dos 3 últimos H. C: diferente dos 2 últimos C, e o C-ESE volta sempre que não apareceu nos 2 últimos C (mundos com regra toda semana).
