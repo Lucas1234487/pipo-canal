@@ -28,6 +28,7 @@ O Gemini é a mão de obra barata do canal. O Claude decide, confere e programa;
 - O kit/gemini.py tenta os modelos em ordem e cai para o próximo sozinho. Na prática, hoje todo pedido roda num Flash.
 - Revisão de vídeo com som no Flash: ~1,5 min por vídeo de 34 s, de graça.
 - Para usar o Argon na revisão, é preciso ligar o faturamento no AI Studio (decisão de dinheiro do Lucas). Estimativa: centavos de dólar por vídeo revisado.
+- BUSCA (--busca): no grátis, os 3.x e mais novos têm cota zero de busca; só o 2.x tem, e esgota. Desde 02/12 o script tenta o 2.5 primeiro e sai com código 3 ("BUSCA SEM COTA") se todos derem 429: aí os fatos vêm do WebSearch/WebFetch do Claude. Detalhes e passo a passo em docs/biblia/05_gemini.md.
 
 ## 5. Limites conhecidos (teste de 24/11/2026, app web, modelo 4 Hydrogen)
 - Pela API, o Gemini 3.6 Flash deu média 9,0 ao ep004 publicado (Lucas: 7). O Flash é BRANDO: não usar a nota dele como régua.
