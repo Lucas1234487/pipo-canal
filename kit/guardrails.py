@@ -108,6 +108,24 @@ def gatilhos_qa(pasta):
     return g
 
 
+def sha256(caminho):
+    import hashlib
+    h = hashlib.sha256()
+    with open(caminho, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def marca(pasta):
+    """Grava o sha256 do upload.mp4 em agendado.json (rodar logo depois de agendar)."""
+    ag = os.path.join(pasta, "agendado.json")
+    d = json.load(open(ag)) if os.path.exists(ag) else {}
+    d["upload_sha256"] = sha256(os.path.join(pasta, "upload.mp4"))
+    json.dump(d, open(ag, "w"), ensure_ascii=False, indent=1)
+    print("upload_sha256 gravado em", ag)
+
+
 def checa(pasta, pilar=None):
     R = Res()
     nome = os.path.basename(os.path.normpath(pasta))
@@ -135,6 +153,20 @@ def checa(pasta, pilar=None):
         dur = float(info.get("format", {}).get("duration", 0))
         lo, hi = LIMITES["duracao"].get(pilar, LIMITES["duracao"]["_"])
         (R.ok if lo <= dur <= hi else R.falha)("duracao", f"{dur:.1f}s (pilar {pilar}: {lo}-{hi}s)")
+        # Ciclo 04 (02/12): o FB recusou o C da vó em 01/12 ("unable to process the media") porque o upload.mp4
+        # foi regravado depois de agendado. Quem agenda grava o sha256 em agendado.json ("upload_sha256",
+        # `python3 kit/guardrails.py --marca <pasta>`); se o arquivo mudar depois, é FALHA: reagendar, nunca trocar por baixo.
+        _ag = os.path.join(pasta, "agendado.json"); _up = os.path.join(pasta, "upload.mp4")
+        if os.path.exists(_ag) and os.path.exists(_up):
+            try:
+                _h0 = json.load(open(_ag)).get("upload_sha256")
+            except Exception:
+                _h0 = None
+            if _h0:
+                (R.ok if _h0 == sha256(_up) else R.falha)("upload_inalterado",
+                    "igual ao agendado" if _h0 == sha256(_up) else "upload.mp4 mudou depois de agendado: reagende as 3 redes com o arquivo novo (falha do FB de 01/12)")
+            else:
+                R.aviso("upload_inalterado", "agendado.json sem upload_sha256: rode `python3 kit/guardrails.py --marca <pasta>` logo depois de agendar")
         if a:
             lufs, pk = loudness(up)
             if lufs is not None:
@@ -306,6 +338,8 @@ if __name__ == "__main__":
     if "--pilar" in sys.argv:
         pil = sys.argv[sys.argv.index("--pilar") + 1]
         a = [x for x in a if x != pil]
+    if "--marca" in sys.argv:
+        marca(a[0]); sys.exit(0)
     if "--todas" in sys.argv:
         raiz = a[0]
         ruim = 0

@@ -19,7 +19,7 @@ As 3 redes andam no mesmo passo: Instagram e Facebook usam SÓ os horários do Y
 
 ## 3. Posts de imagem e carrossel (memes)
 - 2 a 4 por semana no Instagram e no Facebook (type POST). Fontes: memes da Pipo de kit2d/memes.py, quadro mais forte de um vídeo com frase nova, curiosidade em carrossel (3 a 5 lâminas, 1080x1350).
-- Renderizar em PNG, subir na branch `fila` em social/AAAA-MM-DD_<slug>/ e usar a URL raw no Metricool. isAiGenerated true.
+- Renderizar em PNG, subir na branch `fila` em social/AAAA-MM-DD_<slug>/ e usar a URL raw no Metricool. isAiGenerated false (2D assumido, GUARDRAILS §2; ciclo 04).
 - Meme segue GUARDRAILS (só estrutura redesenhada, nada de imagem original de terceiro). Legenda curta com pergunta.
 
 ## 4. Stories (todo dia que tiver vídeo novo)

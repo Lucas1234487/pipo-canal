@@ -64,7 +64,10 @@ def agendar(rede, quando, texto, video=None, imagem=None, titulo=None, comentari
         assets = []
     meta = {}
     if rede == "instagram":
-        meta["instagram"] = {"type": tipo or "reel", "shouldShareToFeed": True, "isAiGenerated": True}
+        # Ciclo 04 (02/12): GUARDRAILS §2 manda declarar IA só quando o critério da plataforma pede (2D assumido = Não).
+        # Para não contaminar o E1 (views do IG de 03 a 05/12), a troca vale para posts de 06/12 em diante (E5).
+        ia = (quando or "") < "2026-12-06"
+        meta["instagram"] = {"type": tipo or "reel", "shouldShareToFeed": True, "isAiGenerated": ia}
     elif rede == "facebook":
         meta["facebook"] = {"type": tipo or "reel"}
     elif rede == "youtube":
@@ -118,4 +121,7 @@ if __name__ == "__main__":
     elif a.acao == "fila":
         print(json.dumps(fila(), indent=1, ensure_ascii=False))
     else:
-        print(json.dumps(agendar(a.rede, a.quando, a.texto, a.video, a.imagem, a.titulo, a.comentario, a.tipo), ensure_ascii=False))
+        r = agendar(a.rede, a.quando, a.texto, a.video, a.imagem, a.titulo, a.comentario, a.tipo)
+        print(json.dumps(r, ensure_ascii=False))
+        if a.pasta and a.video and "post" in json.dumps(r):
+            guardrails.marca(a.pasta)   # ciclo 04: trava o upload.mp4 agendado (ver guardrails upload_inalterado)
