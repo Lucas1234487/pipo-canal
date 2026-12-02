@@ -23,3 +23,10 @@ Fonte: Metricool (marca 8272438), lido em 02/12 ~10h. Dados por vídeo em dados/
 - E1: grade de horários toda à noite (kit/guardrails.py SLOTS e 03_CICLO). Julgar em 06/12.
 - E2: kit/buffer.py põe a pergunta na 2ª linha da legenda. G5 ganhou a checagem pós-agendamento (IA = Não, 1º comentário preenchido, pergunta na 2ª linha).
 - Lição no caderno do Diretor.
+
+## YouTube (lido no YouTube Studio, 02/12 10h40, Chrome pessoal)
+- 28 dias (04/11 a 01/12): 27,8 mil views, 13,4 mil engajadas, 452 curtidas (1,6%), +43 inscritos (43 no total), 91,8 h assistidas.
+- 50% ficam e 50% deslizam para o próximo. 97% das views vêm do feed de Shorts.
+- Cada short fica entre 964 e 1.383 views (mediana ~1.200), sem diferença por horário ou pilar; só o ossinho do Natal fez 1.810.
+- Leitura: o YouTube entrega o lote de teste (~1,1 mil) e para. O gargalo é o deslize nos primeiros segundos, não o horário. O E1 (grade da noite) é pelo Instagram; no YouTube, o que move é o gancho.
+- Comentários: ~1 por vídeo, quase todos devem ser o comentário fixado da própria Pipo.
