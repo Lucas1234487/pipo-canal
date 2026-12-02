@@ -128,6 +128,7 @@ class Trilha:
 
 CURVAS = {"suave": ease_in_out, "rapido": ease_out, "elastico": lambda x: ease_out_back(x, 1.6), "linear": lambda x: x}
 PERSONAGENS = ("pipo", "humano", "bicho")
+LIMITE_ROSTO = 0.15     # fração do rosto (elipse da cabeça) que algo desenhado depois pode cobrir antes de virar erro (Filme.rosto_coberto)
 # Sombra de contato automática (ep020): elipse escura suave na base de quem está apoiado, desenhada ANTES do personagem.
 # Desliga no cenas.json com "sombra_contato": false (global) ou "flutua": "motivo" (no elemento); constante abaixo = padrão global.
 SOMBRA_CONTATO = True
@@ -433,10 +434,11 @@ def camera(c, t, tr=None):
 
 # ======================= roteiro inteiro =======================
 class Filme:
-    def __init__(self, work):
+    def __init__(self, work, cfg=None, timing=None):
+        """`cfg`/`timing` opcionais: os moldes validam a cena na memória (sem arquivos), ver rosto_coberto()."""
         self.work = work
-        self.cfg = json.load(open(os.path.join(work, "cenas.json")))
-        timing = json.load(open(os.path.join(work, "timing.json")))
+        self.cfg = cfg if cfg is not None else json.load(open(os.path.join(work, "cenas.json")))
+        timing = timing if timing is not None else json.load(open(os.path.join(work, "timing.json")))
         self.rel = Relogio(timing)
         total = timing.get("total", self.rel.fim)
         self.N = int(math.ceil((max(total, self.rel.fim) + self.cfg.get("cauda", CAUDA)) * FPS))
@@ -452,6 +454,112 @@ class Filme:
         for i, c in enumerate(self.cenas):   # início/fim de cada cena (Ken Burns do fundo_foto)
             c.d["_t0"] = c.t0; c.d["_t1"] = self.cenas[i + 1].t0 if i + 1 < len(self.cenas) else self.N / FPS
         self.congela = [z for c in self.cenas for z in c.congela]
+
+    # ---------------- ROSTO COBERTO (02/12: uma carteira/cadeira ficou na frente do rosto de uma criança e passou em todas as checagens por caixa)
+    def rosto_coberto(self, limite=LIMITE_ROSTO, amostras=3):
+        """Checagem por PIXEL: para cada personagem com rosto, desenha SÓ o que vem depois dele na ordem de desenho (elementos de trás, depois o primeiro plano do
+        cenário, depois os elementos do topo) numa camada transparente e mede que fração da elipse do rosto fica coberta (alfa >= 50%).
+        Amostra `amostras` quadros por cena (início, meio, fim). Exceção declarada: `permite_sobre_rosto: true` no elemento que cobre, no personagem coberto
+        ou na cena (true, ou lista de ids de personagens cobertos). Devolve [{"cena", "t", "cobre", "rosto", "frac"}] com frac > limite (o pior de cada par)."""
+        achados = {}
+        for c in self.cenas:
+            t1 = c.d.get("_t1", c.t0 + 1.0); dur = max(0.2, t1 - c.t0)
+            tempos = [c.t0 + min(0.7, 0.3 * dur), c.t0 + dur / 2, t1 - min(0.15, 0.1 * dur)][:max(1, amostras)]
+            permite = c.d.get("permite_sobre_rosto", False)
+            if permite is True:
+                continue
+            for t in tempos:
+                for r in self._rosto_cena(c, t, limite):
+                    if isinstance(permite, (list, tuple)) and r["rosto"] in permite:
+                        continue
+                    k = (r["cena"], r["cobre"], r["rosto"])
+                    if k not in achados or r["frac"] > achados[k]["frac"]:
+                        achados[k] = r
+        return sorted(achados.values(), key=lambda r: (r["cena"], -r["frac"]))
+
+    def _cam_ctx(self, ctx, c, t, ox=0, oy=0):
+        z, cx, cy, rot, sdx, sdy, _ = camera(c, t, t)
+        ctx.identity_matrix(); ctx.translate(-ox, -oy)
+        ctx.translate(W / 2 + sdx, H / 2 + sdy); ctx.scale(z, z); ctx.rotate(math.radians(rot)); ctx.translate(-cx * W, -cy * H)
+
+    def _rosto_cena(self, c, t, limite):
+        E.set_boil(int(t * FPS))
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+        self._cam_ctx(ctx, c, t)
+        self._rea = reacao_ativa(c, t)
+        caixas = {}
+        for el in c.els:                      # só para obter as caixas na tela (sem o cenário, que é a parte cara)
+            self.elemento(ctx, el, t, c, caixas)
+        atras = [el for el in c.els if el.d.get("camada", "meio" if el.tipo in ATRAS_DA_FRENTE else "topo") == "meio"]
+        ordem = atras + ["__frente__"] + [el for el in c.els if el not in atras]
+        boxes = {}
+        for (eid, parte, tipo, entrou, pode), b in caixas.items():
+            boxes.setdefault(eid, {})[parte] = b
+        nome_cen = c.d.get("cenario", "chapado"); seed = c.idx * 13 + 1
+        out = []
+        for B in c.els:
+            if B.tipo not in PERSONAGENS or "/" in B.id:
+                continue
+            fb = boxes.get(B.id, {}).get("rosto")
+            if not fb:
+                continue
+            x0, y0, x1, y1 = fb[0] * W, fb[1] * H, fb[2] * W, fb[3] * H
+            ix0, iy0, ix1, iy1 = max(0, int(x0)), max(0, int(y0)), min(W, int(x1) + 1), min(H, int(y1) + 1)
+            if ix1 - ix0 < 4 or iy1 - iy0 < 4:
+                continue
+            gx, gy = np.meshgrid(np.arange(ix0, ix1) + 0.5, np.arange(iy0, iy1) + 0.5)
+            ex, ey, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, max(1.0, (x1 - x0) / 2), max(1.0, (y1 - y0) / 2)
+            mask = ((gx - ex) / rx) ** 2 + ((gy - ey) / ry) ** 2 <= 1.0
+            area = int(mask.sum())
+            if area < 0.3 * math.pi * rx * ry or B.d.get("permite_sobre_rosto"):
+                continue                       # rosto quase todo fora do quadro (ou exceção declarada)
+            depois = ordem[ordem.index(B) + 1:]
+            layer = cairo.ImageSurface(cairo.FORMAT_ARGB32, ix1 - ix0, iy1 - iy0); lc = cairo.Context(layer)
+            lc.set_line_cap(cairo.LINE_CAP_ROUND); lc.set_line_join(cairo.LINE_JOIN_ROUND)
+            cobertos = []
+            for L in depois:
+                if L == "__frente__":
+                    if c.d.get("fundo_foto"):
+                        continue
+                    nome = f"cenário (primeiro plano de '{nome_cen}')"
+                else:
+                    nome = L.id
+                    if L.d.get("permite_sobre_rosto"):
+                        continue
+                    bb = boxes.get(L.id)
+                    if bb:                     # filtro barato: a caixa do elemento nem encosta no rosto
+                        if not any(v and v[0] * W < x1 and v[2] * W > x0 and v[1] * H < y1 and v[3] * H > y0 for v in bb.values()):
+                            continue
+                lc.save(); lc.set_operator(cairo.OPERATOR_CLEAR); lc.paint(); lc.restore()
+                self._cam_ctx(lc, c, t, ix0, iy0)
+                if L == "__frente__":
+                    # só os OBJETOS da frente do cenário: cenario_frente() também pinta tinta de luz (MULTIPLY) e halos na tela toda, que não escondem rosto
+                    if nome_cen in C2.CENARIOS and C2.CENARIOS[nome_cen].get("frente") and c.d.get("frente", True) is not False:
+                        lc.save(); C2.CENARIOS[nome_cen]["frente"](lc, C2.Estado(nome_cen, c.pal, t, c.d, seed)); lc.restore()
+                else:
+                    self.elemento(lc, L, t, c, {})
+                layer.flush()
+                al = np.ndarray((iy1 - iy0, ix1 - ix0, 4), np.uint8, layer.get_data())[..., 3] >= 128
+                cov = al & mask
+                n = int(cov.sum())
+                if n:
+                    cobertos.append((nome, n / area, cov))
+            if not cobertos:
+                continue
+            uniao = np.zeros_like(mask)
+            for _, _, cv in cobertos:
+                uniao |= cv
+            fu = int(uniao.sum()) / area
+            top = max(cobertos, key=lambda x: x[1])
+            if top[1] > limite:
+                for nome, f, _ in cobertos:
+                    if f > limite:
+                        out.append(dict(cena=c.idx, t=round(t, 2), cobre=nome, rosto=B.id, frac=round(f, 3)))
+            elif fu > limite:
+                nome = top[0] + (f" (+{len(cobertos) - 1} elemento(s))" if len(cobertos) > 1 else "")
+                out.append(dict(cena=c.idx, t=round(t, 2), cobre=nome, rosto=B.id, frac=round(fu, 3)))
+        return out
 
     def tempo(self, fr):
         t = (fr - 1) / FPS
@@ -907,6 +1015,15 @@ def main():
             boxes[fr] = bx
     json.dump(eventos(filme), open(f"{work}/events.json", "w"), indent=1, ensure_ascii=False)
     qa = qa_cena(filme, dict(sorted(boxes.items())))
+    t_r = time.time()
+    try:   # rosto coberto por pixel (02/12): o qa_check reprova (kit/qa_check.py)
+        qa["rosto_pixel"] = filme.rosto_coberto()
+        for r in qa["rosto_pixel"]:
+            qa["issues"].append({"tipo": "rosto_coberto", "alvo": f"{r['cobre']}>{r['rosto']}", "frame": int(round(r["t"] * FPS)) + 1,
+                                 "msg": f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}'"})
+    except Exception as e:
+        qa["issues"].append({"tipo": "checagem_rosto_falhou", "alvo": f"{type(e).__name__}: {e}"[:120], "frame": 1})
+    print(f"rosto coberto por pixel: {len(qa.get('rosto_pixel', []))} achado(s) em {time.time() - t_r:.1f} s ({len(filme.cenas)} cenas)")
     json.dump(qa, open(f"{work}/qa_scene.json", "w"))
     c_fim = os.times()
     cpu = (c_fim.children_user + c_fim.children_system + c_fim.user + c_fim.system) - (c_ini.children_user + c_ini.children_system + c_ini.user + c_ini.system)

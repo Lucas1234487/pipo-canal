@@ -117,6 +117,28 @@ def erros_sobreposicao(i, ms, elementos):
     return erros
 
 
+def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=()):
+    """Checagem por PIXEL (render2d.Filme.rosto_coberto): qualquer coisa desenhada depois de um personagem (objeto, móvel, balão, texto, outro personagem ou o
+    primeiro plano do cenário) que cubra mais de 15% da elipse do rosto dele, em 3 quadros por cena. Não depende de caixa declarada nem de tipo conhecido.
+    Exceção: permite_sobre_rosto=True no que cobre ou em quem é coberto. `ja_acusados`: erros que já saíram da checagem por caixa (não repete o par)."""
+    try:
+        import copy, render2d
+    except Exception as e:                       # sem cairo/numpy: avisa alto, não passa em silêncio
+        return [f"checagem de rosto coberto por pixel NÃO rodou ({type(e).__name__}: {e}); rode onde o render2d funciona"]
+    cfg = dict(paleta=paleta, cenas=copy.deepcopy(cenas), sombra_contato=sombra)
+    for c in cfg["cenas"]:
+        c.setdefault("paleta", paleta)
+    filme = render2d.Filme(None, cfg=cfg, timing=TM)
+    erros = []
+    for r in filme.rosto_coberto():
+        if any(f"'{r['cobre']}' cobre o rosto de '{r['rosto']}'" in e for e in ja_acusados):
+            continue
+        erros.append(f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}' (t={r['t']}s; limite {render2d.LIMITE_ROSTO:.0%}): afaste, ponha atrás "
+                     + (f"ou declare permite_sobre_rosto=True se for abraço de propósito" if not r["cobre"].startswith("cenário") else
+                      f"ou, se for de propósito, ponha 'permite_sobre_rosto': ['{r['rosto']}'] na cena; senão tire o personagem de trás do primeiro plano do cenário"))
+    return erros
+
+
 class Molde:
     def __init__(self, lugar, timing):
         if lugar not in LUGARES:
@@ -177,6 +199,8 @@ class Molde:
             y = round(yb - self.BASE[tipo] * e / H, 4)
         d = dict(id=id, tipo=tipo, x=x, y=y, escala=e, camada="meio" if plano == "fundo" else "topo", acoes=acoes or [])
         d.update(kw)
+        if perm:
+            d["permite_sobre_rosto"] = True
         return self._reg(d, plano=plano, sx=sx, sy=sy, ss=s, sobre=sobre, parede=parede, wy=yb * H, base=not parede, permite_sobre_rosto=perm)
 
     def pipo(self, cam, sx, sy_pes, s, acoes=None, forma=None, olhar="esq", sobre=None, camada="topo", **kw):
@@ -189,6 +213,8 @@ class Molde:
         if forma:
             d["forma"] = forma
         d.update(kw)
+        if perm:
+            d["permite_sobre_rosto"] = True
         return self._reg(d, plano="personagem", sx=sx, sy=sy_pes, ss=s, sobre=sobre, wy=yb * H, base=True, permite_sobre_rosto=perm)
 
     def humano(self, cam, id, sx, sy_pes, s, acoes=None, sobre=None, **kw):
@@ -199,6 +225,8 @@ class Molde:
         e = round(s / cam.z, 4)
         d = dict(id=id, tipo="humano", x=x, y=round(yb - 338 * e / H, 4), escala=e, camada="meio", acoes=acoes or [])
         d.update(kw)
+        if perm:
+            d["permite_sobre_rosto"] = True
         de_pe = d.get("pose", "em_pe") in ("em_pe", "mao_na_cintura", "bracos_cruzados", "acenando", "apontando", "comemorando", "muque", "maos_na_cabeca")
         return self._reg(d, plano="personagem", sx=sx, sy=sy_pes, ss=s, sobre=sobre, wy=yb * H, base=True, rosto=(sy_pes, s), permite_sobre_rosto=perm,
                          caixa_rosto=caixa_rosto(sx, sy_pes - 574 * s / H, s) if de_pe else None)
@@ -280,6 +308,7 @@ class Molde:
                         erros.append(f"{tag}: rosto na faixa da legenda")
         for i, c in enumerate(self.cenas):
             erros += erros_sobreposicao(i, por_cena.get(i, []), c["elementos"])
+        erros += erros_rosto_pixel(self.cenas, self.TM, self.L["paleta"], self._sombra_global, erros)     # por pixel (02/12): cadeira/carteira na frente do rosto
         # achado REPETIDO do QA (ep023 M e C de 01/12): Pipo pairando, sem apoio nem sombra de contato. Vale para C e M.
         for i, c in enumerate(self.cenas):
             for el in c["elementos"]:

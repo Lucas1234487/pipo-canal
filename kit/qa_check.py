@@ -35,7 +35,14 @@ scene = json.load(open(f"{WORK}/qa_scene.json")) if os.path.exists(f"{WORK}/qa_s
 if scene is None:
     FAIL.append("qa_scene.json ausente: rode `ep.py qa` (3D) ou `kit2d/render2d.py WORK` (2D) antes")
 else:
+    if scene.get("motor") == "kit2d" and "rosto_pixel" not in scene:
+        WARN.append("checagem de rosto coberto por pixel ausente no qa_scene.json (render antigo): rode kit2d/render2d.py de novo")
+    for it in scene["issues"] if isinstance(scene["issues"], list) else []:   # rosto coberto (02/12): uma amostra ja reprova; mensagem pronta
+        if it["tipo"] == "rosto_coberto":
+            FAIL.append(it.get("msg") or f"rosto_coberto: {it['alvo']}")
     for tp, al, a, b, n in runs(scene["issues"]):
+        if tp == "rosto_coberto":
+            continue
         msg = f"{tp}: {al} (quadros {a}-{b}, {n} amostras)"
         if tp in ("objetos_atravessando",) or (tp == "imagens_sobrepostas" and n >= 3) or tp.startswith("texto3d_na_faixa") and n >= 2 \
                 or (tp == "texto_na_faixa_legenda" and n >= 2) or (tp == "fora_zona_segura" and n >= 3):   # 2D (kit2d)

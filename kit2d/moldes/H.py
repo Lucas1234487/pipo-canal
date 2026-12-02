@@ -10,7 +10,7 @@ Teste: python3 kit2d/testes/molde_H/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from moldes import C as _C
-from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO, erros_sobreposicao
+from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO, erros_sobreposicao, erros_rosto_pixel
 import predio_h as PH
 
 LUG = {
@@ -176,6 +176,7 @@ class MoldeH(Molde):
                         erros.append(f"cena {i}: Pipo sem apoio")
                     elif el.get("sombra") is False or not self._sombra_global:
                         erros.append(f"cena {i}: Pipo sem sombra de contato")
+        erros += erros_rosto_pixel(self.cenas, self.TM, None, self._sombra_global, erros)       # por pixel (02/12): qualquer coisa na frente do rosto, não só humano/Pipo/bicho
         if erros and not aviso:
             raise SystemExit("MOLDE H reprovou:\n - " + "\n - ".join(erros))
         return erros

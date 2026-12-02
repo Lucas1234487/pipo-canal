@@ -31,7 +31,7 @@ def monta(lugar, flutua=False, texto_y=0.14, sombra=True):
     else:
         fundo = [m.obj(c, "vent", "ventilador_chao", 0.2, 0.78 if not flutua else 0.5, 0.8)]
         frente = [m.obj(c, "des", "despertador", 0.8, 0.58, 0.8, plano="frente", sobre="criado")]
-    m.cena(0, c, "frase de teste", fundo=fundo, personagem=[m.pipo(c, 0.7, 0.75, 0.5)], frente=frente, textos=[m.texto(c, "t", "TESTE", 0.5, texto_y, 0.0)])
+    m.cena(0, c, "frase de teste", fundo=fundo, personagem=[m.humano(c, "ele", 0.4, m.L["chao_y"] / 1920, 0.8), m.pipo(c, 0.7, 0.75, 0.5)], frente=frente, textos=[m.texto(c, "t", "TESTE", 0.5, texto_y, 0.0)])
     return m, m.monta(sombra_contato=sombra)
 
 
