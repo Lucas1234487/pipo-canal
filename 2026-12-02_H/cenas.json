@@ -1,0 +1,3611 @@
+{
+ "paleta": "mostarda",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.0,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   33.14,
+   36.72
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Três da manhã, o caramelo arrasta o carrinho do bebê (porta 303 escancarada, escuro, abajur de lua; carrinho com touca amarela; relógio 3:00)",
+   "zoom": 1.15,
+   "cx": 0.5185,
+   "cy": 0.5677,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.2778,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.3704,
+        0.625
+       ],
+       "dur": 2.0,
+       "curva": "linear"
+      }
+     ],
+     "dir": 1,
+     "alca": 0
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.6296,
+     "y": 0.5911,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.7222,
+        0.625
+       ],
+       "dur": 2.0,
+       "curva": "linear"
+      }
+     ],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "puxa": true,
+     "alca": 66,
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.5393,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "squash",
+       "forca": 0.1
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2329,
+     "texto": "3:00 DA MANHÃ",
+     "tam": 61,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.2,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.585
+     ],
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "em": 2.0,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "close da pata do caramelo derrapando no granito enquanto puxa a alça preta do carrinho",
+   "zoom": 1.9,
+   "cx": 0.6481,
+   "cy": 0.6562,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.3704,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.0,
+       "faz": "move",
+       "para": [
+        0.4352,
+        0.625
+       ],
+       "dur": 1.4,
+       "curva": "linear"
+      }
+     ],
+     "dir": 1,
+     "alca": 0
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.7222,
+     "y": 0.5911,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.0,
+       "faz": "move",
+       "para": [
+        0.787,
+        0.625
+       ],
+       "dur": 1.4,
+       "curva": "linear"
+      }
+     ],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "puxa": true,
+     "alca": 66,
+     "olhar": "esq"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.0,
+     "faz": "treme",
+     "forca": 3,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "em": 3.35,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "o caramelo do trezentos e três arrasta o carrinho pro corredor (pan acompanha)",
+   "zoom": 1.3,
+   "cx": 0.5556,
+   "cy": 0.6406,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.4352,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.35,
+       "faz": "move",
+       "para": [
+        0.5185,
+        0.625
+       ],
+       "dur": 1.8,
+       "curva": "linear"
+      }
+     ],
+     "dir": 1,
+     "alca": 0
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.787,
+     "y": 0.5911,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.35,
+       "faz": "move",
+       "para": [
+        0.8704,
+        0.625
+       ],
+       "dur": 1.8,
+       "curva": "linear"
+      }
+     ],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "puxa": true,
+     "alca": 66,
+     "olhar": "esq"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.35,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.64
+     ],
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "em": 5.52,
+   "cenario": "portaria",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)",
+   "liga_com": "Fazia uma semana que ele latia toda noite (janelas do prédio acendendo uma a uma, noite)",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2143,
+     "y": 0.8482,
+     "escala": 0.5238,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1593,
+     "texto": "TODA NOITE",
+     "tam": 72,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.52,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t1b",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2403,
+     "texto": "SEG · QUA · SEX",
+     "tam": 53,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.22,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 7.12,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "grupo CONDOMÍNIO pipocando: 'ESSE CACHORRO DE NOVO', 'ninguém dorme' (rapaz de moletom com o celular iluminando o rosto)",
+   "zoom": 1.5,
+   "cx": 0.5185,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rapaz",
+     "tipo": "humano",
+     "x": 0.4074,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "grupo",
+     "titulo": "CONDOMÍNIO",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7052,
+     "y": 0.7464,
+     "escala": 0.3667,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2641,
+     "texto": "NINGUÉM DORME",
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.4,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 8.15,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "Sempre pro mesmo canto do teto (quarto: Paçoca sentado no tapete late com a cabeça erguida; a câmera sobe até o forro com a rachadura fina e o fiapo de pó; carrinho ao lado do berço)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "rach": 0.45,
+     "fio": 1.0
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.5,
+     "y": 0.6406,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "dir": 1
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.6481,
+     "y": 0.6015,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "pose": "sentado",
+     "alta": 1.0,
+     "late": true,
+     "espelha": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.25,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.3
+     ],
+     "dur": 1.35
+    },
+    {
+     "em": 8.25,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 1.35
+    }
+   ]
+  },
+  {
+   "em": 9.41,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "close da rachadura fina no forro, com um fiapo de pó (o 'crec' que ninguém nota)",
+   "zoom": 2.4,
+   "cx": 0.5,
+   "cy": 0.2083,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "rach": 0.6,
+     "fio": 1.0
+    },
+    {
+     "id": "t3",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.0479,
+     "texto": "A RACHADURA",
+     "tam": 35,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.510000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.71,
+     "faz": "treme",
+     "forca": 2,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "em": 10.41,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "O grupo do prédio já tinha decidido: esse cachorro vai embora (síndico de roupão xadrez ao lado do quadro de cortiça com o abaixo-assinado 'FORA CÃO DO 303', 9 assinaturas; vizinhos no celular)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "quadro",
+     "tipo": "abaixo_assinado",
+     "x": 0.7963,
+     "y": 0.4271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "quadro de cortiça pendurado na parede"
+    },
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "grupo",
+     "titulo": "CONDOMÍNIO",
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.1389,
+     "y": 0.5428,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#E88A3E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.78,
+     "y": 0.8592,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "pasta",
+     "tipo": "tigela",
+     "x": 0.3056,
+     "y": 0.877,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#E88A3E"
+    },
+    {
+     "id": "t4",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "9 ASSINATURAS",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.71,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.58,
+   "cenario": "salao",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "salão de festas do condomínio (porta, azulejo, fogão de duas bocas, bancada com pia, mesa comprida com toalha em primeiro plano)",
+   "liga_com": "close do dedo do síndico apertando 'enviar' no grupo: esse cachorro vai embora",
+   "zoom": 2.0,
+   "cx": 0.5185,
+   "cy": 0.4583,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "quadro",
+     "tipo": "abaixo_assinado",
+     "x": 0.7963,
+     "y": 0.4271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "quadro de cortiça pendurado na parede"
+    },
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.38,
+       "faz": "muda",
+       "prop": "envio",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "linear"
+      }
+     ],
+     "expressao": "bravo",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "grupo",
+     "titulo": "CONDOMÍNIO",
+     "envio": 0.0,
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6585,
+     "y": 0.6325,
+     "escala": 0.275,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t5",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2658,
+     "texto": "ELE VAI EMBORA",
+     "tam": 38,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.78,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 14.08,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Agora as portas abrem, travelling mostrando 4 vizinhos de pijama (301 a 305) com o rosto azulado pela tela; Paçoca no meio late para a porta 303",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta301",
+     "tipo": "porta_apto",
+     "x": 0.1111,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.97,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "num": "301",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "porta302",
+     "tipo": "porta_apto",
+     "x": 0.3704,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.32,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "num": "302",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "porta304",
+     "tipo": "porta_apto",
+     "x": 0.6296,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.67,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "num": "304",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "porta305",
+     "tipo": "porta_apto",
+     "x": 0.8889,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.02,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "num": "305",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.0833,
+     "y": 0.5355,
+     "escala": 0.952,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.97,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.4074,
+     "y": 0.5535,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.32,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "v2",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5535,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.67,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#E88A3E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "v3",
+     "tipo": "humano",
+     "x": 0.9259,
+     "y": 0.5535,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.02,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "rabo_de_cavalo",
+     "cabelo_cor": "ruivo",
+     "roupa": "#58B368",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5185,
+     "y": 0.5785,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "frente",
+     "late": true,
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2,
+     "y": 0.8592,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t6",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "4 PORTAS ABREM",
+     "tam": 64,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.97,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.08,
+     "faz": "pan",
+     "para": [
+      0.58,
+      0.52
+     ],
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "em": 16.4,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Todo mundo de celular na mão (close: rosto azulado pela tela, ninguém olha para o teto)",
+   "zoom": 1.7,
+   "cx": 0.5185,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta304",
+     "tipo": "porta_apto",
+     "x": 0.2778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "304",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "v",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.7037,
+     "y": 0.638,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "frente",
+     "late": true
+    },
+    {
+     "id": "t7",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2943,
+     "texto": "TODO MUNDO FILMA",
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.4,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 18.31,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "POV da tela do celular da vizinha: moldura REC, tremido, enquadrando Paçoca e o carrinho do bebê no corredor (bebê dormindo)",
+   "zoom": 1.2,
+   "cx": 0.5185,
+   "cy": 0.5625,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.3889,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "dir": 1,
+     "alca": 40
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.7037,
+     "y": 0.5911,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "puxa": true,
+     "olhar": "esq",
+     "late": true
+    },
+    {
+     "id": "sen",
+     "tipo": "humano",
+     "x": 0.8519,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "rec",
+     "tipo": "moldura_rec",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "moldura da tela de gravação do celular"
+    },
+    {
+     "id": "t8",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2417,
+     "texto": "ELE ROUBOU O BEBÊ?!",
+     "tam": 63,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.54,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 18.31,
+     "faz": "treme",
+     "forca": 4,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "em": 20.169999999999998,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "A senhora de bobes rosa grita 'filma, filma!' (plano médio dela; Pipo se encolhe na sapateira)",
+   "zoom": 1.6,
+   "cx": 0.7407,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "sen",
+     "tipo": "humano",
+     "x": 0.6481,
+     "y": 0.5219,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "pose": "apontando",
+     "aponta_para": [
+      -1,
+      -0.3
+     ],
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.5393,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.27,
+       "faz": "squash",
+       "forca": 0.2
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t9",
+     "tipo": "texto",
+     "x": 0.7407,
+     "y": 0.2854,
+     "texto": "FILMA, FILMA!",
+     "tam": 55,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.27,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 21.59,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "A Carla chega correndo e segura a coleira (pijama azul-claro, coque bagunçado, chinelo branco; sai pela porta 303; carrinho com o bebê dormindo)",
+   "zoom": 1.1,
+   "cx": 0.4815,
+   "cy": 0.5312,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.4815,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "dir": 1,
+     "alca": 40
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.59,
+       "faz": "entra",
+       "jeito": "aparece"
+      }
+     ],
+     "expressao": "nervoso",
+     "pose": "correndo",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.5911,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "olhar": "esq",
+     "late": true,
+     "alca": 0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.736,
+     "y": 0.8388,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t10",
+     "tipo": "texto",
+     "x": 0.4815,
+     "y": 0.1812,
+     "texto": "A CARLA CORRE",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 22.73,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "close: a mão da Carla na coleira vermelha, a plaquinha dourada balançando (Paçoca sentado na sapateira, de frente)",
+   "zoom": 2.0,
+   "cx": 0.6019,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sap2",
+     "tipo": "sapateira",
+     "x": 0.7222,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.463,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.56
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.7222,
+     "y": 0.5026,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "frente",
+     "olhar": "esq",
+     "late": true
+    },
+    {
+     "id": "t11",
+     "tipo": "texto",
+     "x": 0.6019,
+     "y": 0.3335,
+     "texto": "SEGURA A COLEIRA",
+     "tam": 38,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 22.93,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 24.03,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Amanhã você sai daqui, Paçoca (close no rosto da Carla, olhos marejados, brava)",
+   "zoom": 2.4,
+   "cx": 0.5185,
+   "cy": 0.4844,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "chorando",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "t12",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.324,
+     "texto": "AMANHÃ VOCÊ SAI",
+     "tam": 33,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 24.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 25.279999999999998,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "contraplano: Paçoca de orelha dobrada NÃO olha pra Carla, olha por cima do ombro dela, pra dentro do apartamento (porta 303 aberta)",
+   "zoom": 1.9,
+   "cx": 0.3889,
+   "cy": 0.5417,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.7037,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "triste",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.4352,
+     "y": 0.612,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "alta": 0.3,
+     "olhar": "esq"
+    }
+   ]
+  },
+  {
+   "em": 26.47,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "O síndico marca a votação no grupo (o de roupão xadrez, na porta do apto dele do outro lado do corredor, digitando)",
+   "zoom": 1.3,
+   "cx": 0.5185,
+   "cy": 0.5312,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta301",
+     "tipo": "porta_apto",
+     "x": 0.7778,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "301",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.5556,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "grupo",
+     "titulo": "CONDOMÍNIO",
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2877,
+     "y": 0.7915,
+     "escala": 0.4231,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t13",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.235,
+     "texto": "VOTAÇÃO MARCADA",
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 26.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 27.43,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "celular com a enquete 'EXPULSAR O CÃO? SIM / NÃO' e o SIM enchendo com barrinhas",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.2037,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "charmoso",
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "enq",
+     "tipo": "tela_enquete",
+     "x": 0.6481,
+     "y": 0.5729,
+     "escala": 1.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 27.630000000000003,
+       "faz": "muda",
+       "prop": "sim",
+       "para": 0.92,
+       "dur": 1.3,
+       "curva": "linear"
+      },
+      {
+       "em": 27.830000000000002,
+       "faz": "muda",
+       "prop": "nao",
+       "para": 0.08,
+       "dur": 1.0,
+       "curva": "linear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 28.65,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "E o Paçoca? (plano geral do corredor: todos os rostos pra baixo nos celulares, só o Paçoca de cabeça erguida)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta301",
+     "tipo": "porta_apto",
+     "x": 0.1111,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "num": "301",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "porta302",
+     "tipo": "porta_apto",
+     "x": 0.3704,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "num": "302",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.6296,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "porta305",
+     "tipo": "porta_apto",
+     "x": 0.8889,
+     "y": 0.4985,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "num": "305",
+     "abre": 0.0,
+     "olho": 0.0,
+     "luz": false
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.0833,
+     "y": 0.5587,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5587,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "v2",
+     "tipo": "humano",
+     "x": 0.713,
+     "y": 0.5587,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "morena",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#E88A3E",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "v3",
+     "tipo": "humano",
+     "x": 0.9167,
+     "y": 0.5587,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "msgs",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "clara",
+     "cabelo": "rabo_de_cavalo",
+     "cabelo_cor": "ruivo",
+     "roupa": "#58B368",
+     "calca": "#3A3F55"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5185,
+     "y": 0.6487,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "alta": 0.9,
+     "late": false,
+     "espelha": false,
+     "olhar": "cima"
+    },
+    {
+     "id": "t14",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "PRA BAIXO",
+     "tam": 70,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 28.65,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 30.18,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Não olha pra ninguém (close do Paçoca rosnando baixinho, olhos na porta 303)",
+   "zoom": 2.0,
+   "cx": 0.5741,
+   "cy": 0.6719,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5741,
+     "y": 0.6224,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "alta": 0.5,
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7141,
+     "y": 0.8461,
+     "escala": 0.275,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.2
+    }
+   ]
+  },
+  {
+   "em": 30.39,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Olha pra porta aberta (zoom lento passando pelo Paçoca até a porta 303 escura e, no fundo, o abajur de lua)",
+   "zoom": 1.5,
+   "cx": 0.3148,
+   "cy": 0.6146,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5185,
+     "y": 0.6224,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "alta": 0.2,
+     "olhar": "esq"
+    },
+    {
+     "id": "t15",
+     "tipo": "texto",
+     "x": 0.3148,
+     "y": 0.3579,
+     "texto": "OLHA!",
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 30.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 33.74,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "Lá dentro, um estalo (quarto vazio, o carrinho já fora; a rachadura corre em zigue-zague e o pó cai em fio sobre as marquinhas das rodas no tapete)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "rach": 0.45,
+     "fio": 1.0,
+     "marcas": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 33.74,
+     "faz": "zoom",
+     "para": 1.7,
+     "dur": 1.8
+    },
+    {
+     "em": 33.74,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.42
+     ],
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "em": 34.81,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "o estalo seco: a rachadura corre pelo forro do mesmo canto (câmera parada, depois push-in curto)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 34.81,
+       "faz": "muda",
+       "prop": "rach",
+       "para": 1.0,
+       "dur": 0.6,
+       "curva": "linear"
+      }
+     ],
+     "rach": 1.0,
+     "fio": 1.0,
+     "marcas": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 35.76,
+     "faz": "zoom",
+     "para": 1.25,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "em": 35.99,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "O teto do quarto cai inteiro (placas de gesso e nuvem de pó sobre o tapete e a lateral do berço VAZIO; ninguém embaixo, sem sangue)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 36.72,
+       "faz": "muda",
+       "prop": "queda",
+       "para": 1.0,
+       "dur": 1.4,
+       "curva": "linear"
+      },
+      {
+       "em": 36.87,
+       "faz": "muda",
+       "prop": "po",
+       "para": 1.0,
+       "dur": 1.6,
+       "curva": "suave"
+      }
+     ],
+     "rach": 1.0,
+     "marcas": 1.0
+    },
+    {
+     "id": "t16",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "O TETO CAI",
+     "tam": 76,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 36.77,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 36.72,
+     "faz": "flash",
+     "dur": 0.25
+    },
+    {
+     "em": 36.72,
+     "faz": "soco",
+     "forca": 0.09
+    },
+    {
+     "em": 37.27,
+     "faz": "treme",
+     "forca": 6,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "em": 37.47,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "corredor: todos baixam os celulares ao mesmo tempo e olham pra porta 303, a nuvem de pó saindo devagar; Pipo estoura",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.3519,
+     "y": 0.5499,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5499,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5,
+     "y": 0.638,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "po": 1.0,
+     "alta": 0.2,
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.5393,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 37.47,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.7
+      },
+      {
+       "em": 37.97,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t17",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "TODOS BAIXAM O CELULAR",
+     "tam": 66,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 37.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 37.47,
+     "faz": "flash",
+     "dur": 0.2
+    },
+    {
+     "em": 37.47,
+     "faz": "soco",
+     "forca": 0.06
+    }
+   ]
+  },
+  {
+   "em": 38.26,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "Em cima do lugar onde o carrinho ficava (quarto: o monte de gesso sobre o tapete vazio, marquinhas das rodas, poeira assentando)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "rach": 1.0,
+     "queda": 1.0,
+     "po": 0.5,
+     "marcas": 1.0
+    },
+    {
+     "id": "t18",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "LUGAR VAZIO",
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 38.46,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 39.82,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "close da Carla soltando a coleira e levando a mão à boca; depois ela abraça o Paçoca, com pó branco no lombo",
+   "zoom": 2.0,
+   "cx": 0.7778,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "chorando",
+     "pose": "mao_na_cintura",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.5741,
+     "y": 0.638,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "frente",
+     "po": 1.0,
+     "olhar": "dir"
+    }
+   ]
+  },
+  {
+   "em": 42.11,
+   "cenario": "quarto_bebe",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)",
+   "liga_com": "Uma semana latindo pro teto (o buraco do forro aberto, o quarto vazio; Paçoca sentado latindo pra cima, como toda noite)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "forro",
+     "tipo": "forro_cai",
+     "x": 0.5,
+     "y": 0.0312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "rach": 1.0,
+     "queda": 1.0,
+     "po": 0.25,
+     "marcas": 1.0
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.6667,
+     "y": 0.6015,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "pose": "sentado",
+     "alta": 1.0,
+     "late": true,
+     "po": 1.0
+    },
+    {
+     "id": "t19",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "UMA SEMANA",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 42.11,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 44.47,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Ninguém olhou pra cima (contra-plongée: os vizinhos olhando PELA PRIMEIRA VEZ pro alto, sem a luz do celular no rosto; Pipo pipoca no braço do carrinho)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "car",
+     "tipo": "carrinho",
+     "x": 0.3056,
+     "y": 0.625,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "dir": 1,
+     "alca": 0
+    },
+    {
+     "id": "sap",
+     "tipo": "sapateira",
+     "x": 0.8148,
+     "y": 0.6667,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.5271,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2692,
+     "y": 0.8636,
+     "escala": 0.3846,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t20",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2767,
+     "texto": "NINGUÉM OLHOU PRA CIMA",
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 44.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 46.29,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Tem barulho que é bagunça, e tem barulho que é aviso (Carla sentada no corredor com o bebê dormindo no colo, Paçoca ao lado com pó no lombo; vizinhos de celular abaixado)",
+   "zoom": 1.2,
+   "cx": 0.4815,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.8148,
+     "y": 0.4886,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.4352,
+     "y": 0.5375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "triste",
+     "pose": "sentado",
+     "assento": true,
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.1389,
+     "y": 0.5447,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.5447,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.6481,
+     "y": 0.638,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "pose": "sentado",
+     "po": 1.0,
+     "rabo_vel": 3.0,
+     "olhar": "esq"
+    },
+    {
+     "id": "bebe",
+     "tipo": "bebe_colo",
+     "x": 0.4444,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "bebê dormindo no colo da Carla (segura, no corredor)",
+     "acordado": 0.0
+    },
+    {
+     "id": "t21",
+     "tipo": "texto",
+     "x": 0.4815,
+     "y": 0.2052,
+     "texto": "BAGUNÇA OU AVISO?",
+     "tam": 63,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 47.11,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 46.29,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.53
+     ],
+     "dur": 3.5
+    }
+   ]
+  },
+  {
+   "em": 50.36,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "A lenda conta que, no País de Gales (gravura de livro antigo: castelo galês e o príncipe de capa, de costas; a gravura se aproxima)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grav",
+     "tipo": "gravura_gelert",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 50.36,
+       "faz": "escala",
+       "para": 1.25,
+       "dur": 2.4
+      }
+     ],
+     "flutua": "gravura de livro: ilustração em pergaminho"
+    },
+    {
+     "id": "t22",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "lenda de Gelert",
+     "tam": 64,
+     "cor": "#4A3524",
+     "acoes": [
+      {
+       "em": 50.36,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 52.78,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "um príncipe não esperou o cachorro explicar (corte: o cão deitado ao lado do berço de madeira e a lápide GELERT, em close, com movimento lento)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grav",
+     "tipo": "gravura_gelert",
+     "x": 0.6056,
+     "y": 0.0646,
+     "escala": 1.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 52.78,
+       "faz": "escala",
+       "para": 2.3,
+       "dur": 2.0
+      },
+      {
+       "em": 52.78,
+       "faz": "move",
+       "para": [
+        0.6481,
+        0.0312
+       ],
+       "dur": 2.0
+      }
+     ],
+     "flutua": "gravura de livro: ilustração em pergaminho"
+    },
+    {
+     "id": "t22b",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "o cão ficou calado",
+     "tam": 60,
+     "cor": "#4A3524",
+     "acoes": [
+      {
+       "em": 52.78,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 55.03,
+   "cenario": "corredor",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "corredor de prédio residencial à noite (portas numeradas de madeira, rodapé, granito em perspectiva, arandelas)",
+   "liga_com": "Aqui, deu tempo (close do Paçoca abanando o rabo, Carla beijando a cabeça dele; o bebê acorda e segura a orelha dobrada)",
+   "zoom": 1.6,
+   "cx": 0.5556,
+   "cy": 0.5521,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta303",
+     "tipo": "porta_apto",
+     "x": 0.8148,
+     "y": 0.4886,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "num": "303",
+     "abre": 1.0,
+     "olho": 0.0,
+     "luz": false,
+     "interior": "escuro"
+    },
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.4352,
+     "y": 0.5375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "pose": "sentado",
+     "assento": true,
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "v0",
+     "tipo": "humano",
+     "x": 0.1389,
+     "y": 0.5447,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "idade": "idoso",
+     "corpo": "magro",
+     "pele": "clara",
+     "cabelo": "cacheado",
+     "cabelo_cor": "rosa",
+     "roupa": "#F2A0C0",
+     "calca": "#F2A0C0",
+     "oculos": false
+    },
+    {
+     "id": "v1",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.5447,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "neutro",
+     "idade": "adulto",
+     "corpo": "magro",
+     "pele": "escura",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "roupa": "#8D93A3",
+     "calca": "#8D93A3",
+     "manga": "longa"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.6481,
+     "y": 0.638,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "espelha": true,
+     "pose": "sentado",
+     "po": 1.0,
+     "rabo_vel": 9,
+     "olhar": "esq"
+    },
+    {
+     "id": "bebe",
+     "tipo": "bebe_colo",
+     "x": 0.4444,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "bebê dormindo no colo da Carla (segura, no corredor)",
+     "acordado": 1.0
+    },
+    {
+     "id": "t23",
+     "tipo": "texto",
+     "x": 0.5556,
+     "y": 0.3115,
+     "texto": "AQUI, DEU TEMPO",
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 55.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 55.03,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.55
+     ],
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "em": 56.81,
+   "cenario": "hall",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "hall do prédio (escaninhos de correio numerados, elevador, prateleira de mármore em primeiro plano)",
+   "liga_com": "Na votação do dia seguinte, o Paçoca virou síndico (hall de dia: Paçoca sentado no balcão de mármore com o crachá 'SÍNDICO' na coleira; o síndico de roupão xadrez de braços cruzados, emburrado; escaninhos ao fundo)",
+   "zoom": 1.2,
+   "cx": 0.5185,
+   "cy": 0.5312,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "esc",
+     "tipo": "escaninhos",
+     "x": 0.3889,
+     "y": 0.3958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede"
+    },
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.2037,
+     "y": 0.5323,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "pose": "bracos_cruzados",
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7352,
+     "y": 0.8418,
+     "escala": 0.4583,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.3333,
+     "y": 0.7164,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "frente",
+     "po": 0.0,
+     "late": false,
+     "olhar": "camera"
+    },
+    {
+     "id": "crach",
+     "tipo": "cracha_sindico",
+     "x": 0.3333,
+     "y": 0.7812,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "pendurado na coleira"
+    },
+    {
+     "id": "t24",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2104,
+     "texto": "PAÇOCA: SÍNDICO",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 58.71,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 59.32,
+   "cenario": "hall",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "hall do prédio (escaninhos de correio numerados, elevador, prateleira de mármore em primeiro plano)",
+   "liga_com": "enquete do grupo: 'SÍNDICO: PAÇOCA 100%' (a tela do celular com a barra cheia)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sind",
+     "tipo": "humano",
+     "x": 0.2037,
+     "y": 0.5323,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "pose": "bracos_cruzados",
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "clara",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "barba": "bigode",
+     "roupa": "#8A5A33",
+     "estampa": "xadrez",
+     "calca": "#8A5A33",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.76,
+     "y": 0.8935,
+     "escala": 0.55,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "enq",
+     "tipo": "tela_enquete",
+     "x": 0.6481,
+     "y": 0.6875,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 59.42,
+       "faz": "muda",
+       "prop": "nao",
+       "para": 1.0,
+       "dur": 0.9,
+       "curva": "linear"
+      }
+     ],
+     "titulo": "SÍNDICO: PAÇOCA?",
+     "sim": 0.0,
+     "nao": 0.0
+    }
+   ]
+  },
+  {
+   "em": 60.32,
+   "cenario": "portaria",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)",
+   "liga_com": "Manda pra quem tem um caramelo que late demais (portaria ao amanhecer: Paçoca na calçada em frente à porta de vidro, de cabeça erguida olhando pro alto do prédio; Carla de pijama atrás)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.7222,
+     "y": 0.5532,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "cao",
+     "tipo": "bicho",
+     "x": 0.3704,
+     "y": 0.6484,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "cachorro",
+     "vista": "perfil",
+     "pose": "sentado",
+     "alta": 0.9,
+     "po": 1.0,
+     "rabo_vel": 8.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.24,
+     "y": 0.8935,
+     "escala": 0.55,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t25",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1358,
+     "texto": "manda pra quem tem um caramelo",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 60.32,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 61.29,
+   "cenario": "portaria",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)",
+   "liga_com": "celular com o contato 'DONO DO CARAMELO' e a seta de enviar (fecho limpo)",
+   "zoom": 1.6,
+   "cx": 0.5185,
+   "cy": 0.5208,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carla",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.5532,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 61.69,
+       "faz": "muda",
+       "prop": "envio",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear"
+      }
+     ],
+     "expressao": "feliz",
+     "segura": "celular",
+     "olhar": "celular",
+     "tela": "amigo",
+     "envio": 0.0,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "roupa": "#9CC9F0",
+     "calca": "#9CC9F0",
+     "manga": "longa",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.681,
+     "y": 0.7537,
+     "escala": 0.3438,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "t26",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.2802,
+     "texto": "DONO DO CARAMELO",
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 61.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/heartbeat-sounds/heartbeat_slow_0.wav",
+   0.0,
+   0.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   0.4,
+   0.45
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_01.ogg",
+   0.9,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   1.5,
+   0.45
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/breath.ogg",
+   2.1,
+   0.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_03.ogg",
+   2.6,
+   0.45
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_02.ogg",
+   3.1,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_04.ogg",
+   3.7,
+   0.45
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/barking_01.ogg",
+   5.819999999999999,
+   0.35
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   6.72,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   7.119999999999999,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/barking_02.ogg",
+   8.25,
+   0.45
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_wood_breaking_01.ogg",
+   9.71,
+   0.18
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_01.ogg",
+   10.91,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   13.38,
+   0.45
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_03.ogg",
+   14.97,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_02.ogg",
+   15.32,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_03.ogg",
+   15.67,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_02.ogg",
+   16.02,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_misc_05.ogg",
+   16.5,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   18.41,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/barking_01.ogg",
+   18.64,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/grilo.ogg",
+   19.37,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   21.69,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   21.99,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   22.29,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   22.59,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   26.97,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop1.ogg",
+   27.73,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   28.130000000000003,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   28.53,
+   0.35
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/breath.ogg",
+   30.28,
+   0.6
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/grunt_02.ogg",
+   30.880000000000003,
+   0.35
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_wood_breaking_02.ogg",
+   34.81,
+   0.9
+  ],
+  [
+   "assets/sfx/deep-bone-crackbreak-sfx/Deep Break 3.wav",
+   34.86,
+   0.55
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   35.57,
+   0.35
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_03.ogg",
+   36.72,
+   1.0
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   36.77,
+   0.9
+  ],
+  [
+   "assets/sfx/deep-bone-crackbreak-sfx/Deep Break 7.wav",
+   36.77,
+   0.8
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_06.ogg",
+   37.22,
+   0.6
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   37.47,
+   1.0
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/barking_02.ogg",
+   42.31,
+   0.4
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   55.63,
+   0.4
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/barking_01.ogg",
+   60.02,
+   0.5
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   59.42,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop1.ogg",
+   61.69,
+   0.4
+  ],
+  [
+   "assets/sfx/escritorio-cc0/msg.wav",
+   62.69,
+   0.4
+  ]
+ ],
+ "musica_ganho": 1.4
+}
