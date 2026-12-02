@@ -34,7 +34,7 @@ Das 8 ideias do capítulo 03 (parte 4b), estas 4 combinam com o que só o PipoPo
 - Séries são bem-vindas, mas cada episódio tem história própria.
 
 ## 5. Ordem dos testes (respeitando os que estão rodando)
-Já está no forno, não duplicar: E1 e E2 (julgam 06/12), E3 (09/12), E4 e E5 (11/12), E6 de pauta forte do banco no H e no C (03/12 a 12/12, docs/sistema/09_BANCO_DE_PAUTAS.md, que já cobre terror de regras, mitologia, "e se" e filme x verdade), E6 de série "O mundo dos 5 segundos" e E7 de remake em loop (a partir de 12/12).
+Já está no forno, não duplicar: E1 e E2 (julgam 06/12), E3 (09/12), E4 e E5 (11/12), E8 de pauta forte do banco no H e no C (03/12 a 12/12, docs/sistema/09_BANCO_DE_PAUTAS.md, que já cobre terror de regras, mitologia, "e se" e filme x verdade), E6 de série "O mundo dos 5 segundos" e E7 de remake em loop (a partir de 12/12).
 O que esta pesquisa acrescenta, para depois desses julgamentos:
 - Se a série do E6 trouxer inscritos, o próximo universo fixo é "O Prédio" (seção 3), com os comentários escolhendo a regra.
 - Teste de envio: o M "sou eu" (momento que a pessoa manda para alguém), medido por envios no Instagram e compartilhamentos no YouTube. É o sinal que nenhum teste atual mede.

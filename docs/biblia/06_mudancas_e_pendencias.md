@@ -17,7 +17,6 @@
 
 ## Alertas para as outras frentes
 - E7 (remake em loop): não apagar o original e não subir o mesmo vídeo de novo. O remake precisa ser vídeo novo de verdade, senão cai em "repostar para ganhar tração" e em conteúdo repetitivo (01, achados 12 e 28).
-- EXPERIMENTOS.md tem dois experimentos chamados E6 (pauta forte e série). Renomear um deles evita erro no kit/julgar.py.
 - Paráfrase de filme e livro: preferir obra em domínio público ou "inspirado em" com estrutura própria; resumo detalhado de obra protegida já gerou processo contra canais de recap (03, formato 8).
 
 ## Pendente do Lucas (também em docs/diretor/PENDENTE_LUCAS.md)
