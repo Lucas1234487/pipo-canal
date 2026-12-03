@@ -1,0 +1,92 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.1,
+ "trim": true,
+ "trim_tail": 0.0,
+ "aposta": "ousado",
+ "pilar": "H",
+ "formato": "historia_inspirada_capitulos_loop",
+ "pedido_lucas": "midas_capitulos",
+ "tema": "Rei Midas e o toque de ouro, em 2 capítulos, sem conclusão, com loop no abraço",
+ "emocao": "fascínio rápido no quadro 0 (mão dourada a um palmo da filha) -> encanto e riso (tudo vira ouro) -> fome e silêncio (o pão e a água viram metal) -> aperto no peito (ela corre de braços abertos) -> o loop devolve o quadro 0 e o público entende sozinho",
+ "titulo": "Tudo que ele tocava virava ouro. Tudo. 👑",
+ "descricao": "O rei que pediu para tudo virar ouro.\nVocê abriria os braços? Conta aqui 👇\nMito grego do rei Midas (Ovídio, Metamorfoses XI), com a filha da versão de Nathaniel Hawthorne (1852). #PipoPop #mitologia #historias #reimidas",
+ "hashtags": [
+  "#PipoPop",
+  "#mitologia",
+  "#historias",
+  "#reimidas"
+ ],
+ "comentario_fixado": "Você abriria os braços? 👑🍿 Marca quem pediria ouro sem pensar duas vezes!",
+ "interacao": "pergunta na 2ª linha da legenda (E2) + comentário fixado; sem CTA na fala para não quebrar o loop",
+ "historia_base": "Mito de Midas, rei da Frígia: ajuda Sileno, ganha de Dioniso um desejo, pede o toque de ouro e não consegue comer nem beber (Ovídio, Metamorfoses XI, 85-145). A filha que vira ouro no abraço vem de Nathaniel Hawthorne, 'The Golden Touch', em A Wonder-Book (1852), domínio público. Aqui a filha NUNCA aparece virando ouro: o vídeo corta antes do toque e o loop deixa a dedução para quem assiste.",
+ "regra_escondida": "Tudo que ele toca fica dourado e para de se mexer. A cada cena há menos coisas se mexendo no palácio (pássaro, cortina, fogo da tocha), e o único movimento que resta no fim é a filha correndo.",
+ "plot_twist": "Não há conclusão. O último quadro é a mão dele a um palmo da filha, igual ao quadro 0; o público entende o que acontece quando o vídeo recomeça.",
+ "pipo": "testemunha: espiga escondida atrás de um vaso; no capítulo 2 ela recua quando ele passa perto (ela também viraria ouro)",
+ "melhoria_aplicada": "Pedido do Lucas de 03/12: gancho rápido + progressão mais lenta em 2 capítulos com cartela, fim sem conclusão e loop impactante no quadro 0. Primeiro H no estilo misto.",
+ "estrutura": "gancho 0-3 s | cartela CAPÍTULO 1: O PEDIDO (0,8 s, sem fala) | L1-L6 | cartela CAPÍTULO 2: O JANTAR (0,8 s, sem fala) | L7-L11 | corte seco para o quadro 0",
+ "lines": [
+  {
+   "text": "Tudo que ele toca vira ouro. Tudo.",
+   "pause": 0.1,
+   "shot": "QUADRO 0 = ÚLTIMO QUADRO (loop): close da mão do rei, dourado subindo pelos dedos, a um palmo do ombro de uma menina de vestido lilás vista de costas, braços abertos; fundo do salão dourado. Zoom-in lento. SOM: tilintar metálico + pulso grave"
+  },
+  {
+   "text": "Midas era o rei mais rico da Frígia. E achava pouco.",
+   "pause": 0.35,
+   "shot": "CARTELA 'CAPÍTULO 1: O PEDIDO' por 0,8 s antes da fala. Salão do palácio colorido (colunas teal, tapete coral), rei de coroa e manto contando moedas num baú, cara de tédio. Pássaro na janela, cortina mexendo."
+  },
+  {
+   "text": "Um dia, ajudou um velho perdido no jardim. O velho era amigo de um deus.",
+   "pause": 0.2,
+   "shot": "jardim do palácio: velho de barba branca sentado na grama, rei estende a mão e ajuda a levantar; um brilho roxo surge atrás de uma árvore"
+  },
+  {
+   "text": "E o deus ofereceu um presente: qualquer desejo.",
+   "pause": 0.2,
+   "shot": "figura alta de manto roxo e coroa de folhas, só silhueta e brilho, estende a mão aberta; rei de olhos arregalados"
+  },
+  {
+   "text": "Midas nem pensou. Quero que tudo que eu tocar vire ouro.",
+   "pause": 0.3,
+   "shot": "close do rosto do rei, sorriso enorme; brilho dourado sobe pelas mãos dele"
+  },
+  {
+   "text": "Tocou uma rosa. Ouro. Uma maçã. Ouro. A coluna do palácio. Ouro.",
+   "pause": 0.2,
+   "shot": "3 cortes no ritmo da fala: rosa vermelha fica dourada; maçã fica dourada; coluna teal fica dourada de baixo para cima. Pipo atrás do vaso, encantada. SOM: 'tlim' a cada toque"
+  },
+  {
+   "text": "Ele riu a tarde inteira.",
+   "pause": 0.5,
+   "shot": "rei rindo no salão já meio dourado; o pássaro da janela agora parado e dourado (regra escondida)"
+  },
+  {
+   "text": "À noite, pegou o pão. O pão endureceu na boca.",
+   "pause": 0.25,
+   "shot": "CARTELA 'CAPÍTULO 2: O JANTAR' por 0,8 s antes da fala. Mesa de jantar à luz de tocha; rei morde um pão que vira ouro: 'clank'. Mais lento."
+  },
+  {
+   "text": "Bebeu água. Desceu metal.",
+   "pause": 0.35,
+   "shot": "taça na mão do rei vira ouro, a água fica sólida e brilhante; ele tosse, assustado"
+  },
+  {
+   "text": "O palácio inteiro brilhava. E ninguém mais se mexia.",
+   "pause": 0.4,
+   "shot": "plano aberto lento do salão todo dourado e parado: cortina, pássaro, fogo da tocha dourados; silêncio, só um zumbido grave. Pipo recua quando ele passa"
+  },
+  {
+   "text": "Aí a porta abriu. Era a filha dele, correndo, de braços abertos.",
+   "pause": 0.15,
+   "shot": "porta grande abre; menina de vestido lilás (a única coisa colorida e em movimento) corre em direção à câmera, sorriso enorme, braços abertos"
+  },
+  {
+   "text": "E ele, sem pensar, abriu os braços também.",
+   "pause": 0.0,
+   "shot": "contraplano: rei de joelhos abrindo os braços, mãos douradas; corte seco no meio do movimento para o QUADRO 0 (mesma composição, mesmo zoom), sem fade, áudio do pulso emenda"
+  }
+ ]
+}

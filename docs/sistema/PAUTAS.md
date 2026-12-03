@@ -3,7 +3,9 @@
 Desde 03/12 (pedido do Lucas, 02/12): H e C saem do banco de temas fortes (docs/sistema/09_BANCO_DE_PAUTAS.md, dados/banco_pautas.jsonl); esta fila serve ao M (atualidade) e ao C-COTIDIANO. O G1 reabastece a fila todo domingo. O Diretor marca a pauta como usada no dia em que o vídeo entra na fila de publicação. Não repetir tema dos últimos 20 vídeos.
 
 ## Pedidos do Lucas (prioridade sobre a fila)
-- 03/12: H do próximo dia de produção (04/12, 21h17) = Midas em capítulos com loop, estilo misto. Brief em docs/diretor/series/midas_capitulos.md.
+- 03/12 (tarde, vale para a vigia que o Lucas vai rodar à mão hoje): H de HOJE 03/12, 21h17 = Midas em capítulos com loop, estilo misto, voz de sempre (Antonio). Roteiro pronto: docs/diretor/series/midas_roteiro.json (copiar para fila/2026-12-03_H/roteiro.json) e fatos em midas_fatos.md; brief em midas_capitulos.md. Pedido do Lucas: gancho rápido, Capítulo 1 e Capítulo 2 mais lentos, fim sem conclusão que emenda no começo num loop forte (último quadro = quadro 0). Se não der hoje, vira o H de 04/12.
+- 03/12 (tarde): M de HOJE 03/12, 20h13 = refazer a uva-passa no arroz (a da vigia da manhã se perdeu quando a sessão caiu, nada foi salvo). Molde M, uma cozinha à noite em loop, estilo misto. Objetos novos (ex.: kit2d/ceia_m.py) vão para o main no mesmo dia.
+- 03/12: estilo misto já vale HOJE para tudo que a vigia produzir (não forçar PIPO_ESTILO=classico).
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
