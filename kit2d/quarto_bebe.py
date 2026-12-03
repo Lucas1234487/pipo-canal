@@ -8,7 +8,7 @@ Objetos (BASE_SOMBRA = y local do apoio):
   tela_enquete (celular em pé com enquete: `titulo`, `sim` 0-1, `nao`), gravura_gelert (gravura de livro antigo: castelo, cão deitado ao lado de um berço de madeira, homem de capa de costas, lápide GELERT), cracha_sindico (crachá desenhado)."""
 import math
 import cairo
-from estilo import (W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp)
+from estilo import (MISTO, W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp)
 from escrivaninha import _brilho, _poly
 
 CHAO_Q = 1300
@@ -248,29 +248,32 @@ def desenha_tela_enquete(ctx, st, t, pal, seed):
 
 def desenha_gravura_gelert(ctx, st, t, pal, seed):
     """Gravura de livro antigo em pergaminho (~900 x 1100 centrada na origem): castelo galês ao fundo, cão grande deitado ao lado de um berço de madeira, homem de capa de costas e lápide 'GELERT'. Sem violência."""
-    PERG, TINTA = hexc("#E9D8A8"), hexc("#4A3524")
+    # misto: gravura em creme e marinho, chapada (sem a vinheta em gradiente)
+    _G = {"P1": hexc("#F4EBDC" if MISTO else "#E9D8A8"), "TI": hexc("#1E2A4A" if MISTO else "#4A3524"), "P2": hexc("#F4EBDC" if MISTO else "#F2E4BA"), "CO": hexc("#E3D6C0" if MISTO else "#C9B27A"), "CA": hexc("#D2C3A8" if MISTO else "#B9A06A"), "CH": hexc("#E3D6C0" if MISTO else "#D8C58F"), "BE": hexc("#D2C3A8" if MISTO else "#8A6B3A"), "CAO": hexc("#31426F" if MISTO else "#7A6A4A"), "HO": hexc("#26355C" if MISTO else "#6B5B3A"), "CB": hexc("#3B4D80" if MISTO else "#8A7A5A"), "LA": hexc("#D2C3A8" if MISTO else "#9A9486")}
+    PERG, TINTA = _G["P1"], _G["TI"]
     R(ctx, -450, -560, 900, 1120, PERG, seed=seed + 1, r=14)
-    R(ctx, -420, -530, 840, 1060, hexc("#F2E4BA"), lw=3, seed=seed + 2, r=10)
-    g = cairo.RadialGradient(0, 0, 200, 0, 0, 640); g.add_color_stop_rgba(0, 0.6, 0.45, 0.2, 0.0); g.add_color_stop_rgba(1, 0.45, 0.3, 0.1, 0.35)
-    ctx.rectangle(-450, -560, 900, 1120); ctx.set_source(g); ctx.fill()
+    R(ctx, -420, -530, 840, 1060, _G["P2"], lw=3, seed=seed + 2, r=10)
+    if not MISTO:
+        g = cairo.RadialGradient(0, 0, 200, 0, 0, 640); g.add_color_stop_rgba(0, 0.6, 0.45, 0.2, 0.0); g.add_color_stop_rgba(1, 0.45, 0.3, 0.1, 0.35)
+        ctx.rectangle(-450, -560, 900, 1120); ctx.set_source(g); ctx.fill()
     # castelo (silhueta de gravura) e colina
-    forma(ctx, [(-420, 80), (-250, -60), (-60, -20), (160, -100), (420, 40), (420, 120), (-420, 120)], hexc("#C9B27A"), sombra=False, lw=4, seed=seed + 3, amp=1.0, contorno=TINTA)
+    forma(ctx, [(-420, 80), (-250, -60), (-60, -20), (160, -100), (420, 40), (420, 120), (-420, 120)], _G["CO"], sombra=False, lw=4, seed=seed + 3, amp=1.0, contorno=TINTA)
     for x, h_ in ((-210, 250), (-90, 330), (30, 280), (120, 220)):
-        R(ctx, x - 40, -200 - h_ + 200, 80, h_, hexc("#B9A06A"), lw=4, seed=seed + int(x), r=2)
+        R(ctx, x - 40, -200 - h_ + 200, 80, h_, _G["CA"], lw=4, seed=seed + int(x), r=2)
         for k in range(4):
-            R(ctx, x - 36 + k * 20, -200 - h_ + 188, 14, 20, hexc("#B9A06A"), lw=3, seed=seed + 60 + k + int(x), r=1)
+            R(ctx, x - 36 + k * 20, -200 - h_ + 188, 14, 20, _G["CA"], lw=3, seed=seed + 60 + k + int(x), r=1)
         R(ctx, x - 9, -120 - h_ + 330, 18, 36, TINTA, lw=2, seed=seed + 70 + int(x), r=8)
     for k in range(22):                                                                              # hachuras de gravura
         traco(ctx, [(-400 + k * 38, 140), (-380 + k * 38, 170)], lw=2.5, cor=TINTA, alpha=0.5, seed=seed + 90 + k, amp=0.4)
     # chão e figuras: berço de madeira, cão deitado (silhueta), homem de capa de costas, lápide
-    forma(ctx, [(-420, 260), (420, 250), (420, 520), (-420, 520)], hexc("#D8C58F"), sombra=False, lw=0, seed=seed + 100, amp=0.8)
-    forma(ctx, [(-260, 430), (-60, 400), (-30, 470), (-250, 490)], hexc("#8A6B3A"), sombra=False, lw=5, seed=seed + 101, amp=0.5, contorno=TINTA)                 # berço
+    forma(ctx, [(-420, 260), (420, 250), (420, 520), (-420, 520)], _G["CH"], sombra=False, lw=0, seed=seed + 100, amp=0.8)
+    forma(ctx, [(-260, 430), (-60, 400), (-30, 470), (-250, 490)], _G["BE"], sombra=False, lw=5, seed=seed + 101, amp=0.5, contorno=TINTA)                 # berço
     traco(ctx, [(-250, 400), (-250, 360), (-40, 350), (-30, 400)], lw=5, cor=TINTA, seed=seed + 102, amp=0.5)
-    forma(ctx, [(-10, 450), (40, 380), (120, 360), (200, 380), (260, 440), (230, 480), (40, 490)], hexc("#7A6A4A"), sombra=False, lw=5, seed=seed + 103, amp=0.8, contorno=TINTA)   # cão deitado
-    forma(ctx, [(200, 380), (260, 360), (300, 400), (270, 440)], hexc("#7A6A4A"), sombra=False, lw=5, seed=seed + 104, amp=0.5, contorno=TINTA)
-    forma(ctx, [(300, 100), (360, 80), (400, 120), (410, 300), (310, 310)], hexc("#6B5B3A"), sombra=False, lw=5, seed=seed + 105, amp=0.8, contorno=TINTA)        # homem de capa de costas
-    E(ctx, 350, 60, 28, 30, hexc("#8A7A5A"), lw=5, seed=seed + 106, contorno=TINTA)
-    forma(ctx, [(-380, 560), (-380, 470), (-340, 440), (-300, 470), (-300, 560)], hexc("#9A9486"), sombra=False, lw=5, seed=seed + 107, amp=0.4, contorno=TINTA)  # lápide
+    forma(ctx, [(-10, 450), (40, 380), (120, 360), (200, 380), (260, 440), (230, 480), (40, 490)], _G["CAO"], sombra=False, lw=5, seed=seed + 103, amp=0.8, contorno=TINTA)   # cão deitado
+    forma(ctx, [(200, 380), (260, 360), (300, 400), (270, 440)], _G["CAO"], sombra=False, lw=5, seed=seed + 104, amp=0.5, contorno=TINTA)
+    forma(ctx, [(300, 100), (360, 80), (400, 120), (410, 300), (310, 310)], _G["HO"], sombra=False, lw=5, seed=seed + 105, amp=0.8, contorno=TINTA)        # homem de capa de costas
+    E(ctx, 350, 60, 28, 30, _G["CB"], lw=5, seed=seed + 106, contorno=TINTA)
+    forma(ctx, [(-380, 560), (-380, 470), (-340, 440), (-300, 470), (-300, 560)], _G["LA"], sombra=False, lw=5, seed=seed + 107, amp=0.4, contorno=TINTA)  # lápide
     texto(ctx, "GELERT", -340, 546, 34, cor=TINTA, contorno=None, sombra=False, max_w=84)
     return {"corpo": (-450, -560, 450, 560)}
 

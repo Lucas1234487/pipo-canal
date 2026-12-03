@@ -19,6 +19,10 @@ MAD, MAD_E, MAD_C = hexc("#B8743F"), hexc("#8A4B2A"), hexc("#D9A066")
 if MISTO:   # misto: móveis em teal chapado (estante, armário, relógio), fundo da estante marinho, livros nas cores da paleta
     MAD, MAD_E, MAD_C = hexc("#2A9D8F"), hexc("#238579"), hexc("#9ED8CE")
 FUNDO_ESTANTE = hexc("#26355C") if MISTO else hexc("#5A3320")
+# misto: poltrona coral, armário marinho (interior mais escuro, porta em marinho claro)
+POLTRONA_COR = "#F05D4E" if MISTO else "#B5523B"
+ARM, ARM_DENTRO, ARM_PORTA, ARM_PAINEL = ((hexc("#26355C"), hexc("#1E2A4A"), hexc("#31426F"), hexc("#3B4D80")) if MISTO
+                                         else (hexc("#8A4B2A"), hexc("#2C1B16"), hexc("#A8693B"), hexc("#B97C42")))
 CRU = hexc("#FFF3DC")    # crochê
 
 
@@ -132,12 +136,13 @@ ANCORAS_SALA_VO = {
 # ============================================================ poltrona
 def desenha_poltrona(ctx, st, t, pal, seed):
     """Poltrona de vó (terracota, pés de madeira). `parte`: tudo, fundo (encosto, atrás da vó) ou frente (assento e braços, na frente das pernas). Base em y +232."""
-    cor = hexc(st.get("cor", "#B5523B")); parte = st.get("parte", "tudo")
+    cor = hexc(st.get("cor", POLTRONA_COR)); parte = st.get("parte", "tudo")
     esc, cl = escurece(cor, 0.22), clareia(cor, 0.22)
     if parte in ("tudo", "fundo"):
         forma(ctx, pts_ret(-176, -300, 352, 340, 80), esc, seed=seed + 1, sombreado=0.06)               # encosto
         forma(ctx, pts_ret(-148, -268, 296, 290, 66), cor, sombra=False, lw=5, seed=seed + 2, sombreado=0.1)
-        _brilho(ctx, -96, -200, 14, 70, 0.3, 0.1)
+        if not MISTO:
+            _brilho(ctx, -96, -200, 14, 70, 0.3, 0.1)
         _crochet(ctx, 0, -190, 70, 46, seed=seed + 3)                                                    # paninho de crochê no encosto
     if parte in ("tudo", "frente"):
         for sx in (-1, 1):                                                                               # pés
@@ -147,7 +152,8 @@ def desenha_poltrona(ctx, st, t, pal, seed):
         for sx in (-1, 1):                                                                               # braços
             forma(ctx, pts_ret(sx * 205 - 44, -96, 88, 250, 40), esc, seed=seed + 8 + sx, sombreado=0.06)
             forma(ctx, pts_ret(sx * 205 - 30, -88, 60, 60, 26), cl, sombra=False, lw=0, seed=seed + 10 + sx, amp=0.3)
-        _brilho(ctx, -205, -70, 12, 6, 0.5, 0.0)
+        if not MISTO:
+            _brilho(ctx, -205, -70, 12, 6, 0.5, 0.0)
     return {"corpo": (-250, -300, 250, 232)}
 
 
@@ -270,8 +276,8 @@ def desenha_armario(ctx, st, t, pal, seed):
     """Guarda-roupa de madeira com a porta ABERTA: roupas penduradas e bolinhas de naftalina na prateleira. `naftalina` 1 a 0 (encolhem virando fumaça direto). Base em y +402."""
     w, h = 360, 800
     nf = clamp(st.get("naftalina", 1.0))
-    forma(ctx, pts_ret(-w / 2, -h / 2, w, h, 14), hexc("#8A4B2A"), seed=seed + 1)
-    forma(ctx, pts_ret(-w / 2 + 22, -h / 2 + 22, w - 44, h - 44, 8), hexc("#2C1B16"), sombra=False, lw=5, seed=seed + 2, amp=0.3)   # interior escuro
+    forma(ctx, pts_ret(-w / 2, -h / 2, w, h, 14), ARM, seed=seed + 1)
+    forma(ctx, pts_ret(-w / 2 + 22, -h / 2 + 22, w - 44, h - 44, 8), ARM_DENTRO, sombra=False, lw=5, seed=seed + 2, amp=0.3)   # interior escuro
     sh = -h / 2 + 22 + 190
     forma(ctx, pts_ret(-w / 2 + 22, sh, w - 44, 16, 4), MAD, sombra=False, lw=5, seed=seed + 3, amp=0.3)                               # prateleira
     traco(ctx, [(-w / 2 + 26, sh + 150), (w / 2 - 26, sh + 150)], lw=7, cor=hexc("#C8CDD8"), seed=seed + 4, amp=0.2)                    # cabideiro
@@ -323,8 +329,8 @@ def desenha_armario(ctx, st, t, pal, seed):
                 ctx.set_source_rgba(0.93, 0.95, 1.0, 0.5 * (1 - u) * (1 - nf)); ctx.fill()
     # porta aberta (painel em perspectiva, dobradiça à esquerda)
     pts = [(-w / 2 - 6, -h / 2 + 4), (-w / 2 - 128, -h / 2 + 52), (-w / 2 - 128, h / 2 - 40), (-w / 2 - 6, h / 2 - 4)]
-    _poly(ctx, pts, hexc("#A8693B"), 7, (10, 8))
-    _poly(ctx, [(-w / 2 - 28, -h / 2 + 100), (-w / 2 - 104, -h / 2 + 130), (-w / 2 - 104, -h / 2 + 330), (-w / 2 - 28, -h / 2 + 330)], hexc("#B97C42"), 4)
+    _poly(ctx, pts, ARM_PORTA, 7, (10, 8))
+    _poly(ctx, [(-w / 2 - 28, -h / 2 + 100), (-w / 2 - 104, -h / 2 + 130), (-w / 2 - 104, -h / 2 + 330), (-w / 2 - 28, -h / 2 + 330)], ARM_PAINEL, 4)
     ctx.arc(-w / 2 - 112, 0, 9, 0, 2 * math.pi); ctx.set_source_rgb(*AMARELO); ctx.fill_preserve(); ctx.set_line_width(4); ctx.set_source_rgb(*INK); ctx.stroke()
     forma(ctx, pts_ret(-w / 2 - 12, h / 2 - 8, w + 24, 14, 4), MAD_E, sombra=False, lw=5, seed=seed + 80, amp=0.3)
     return {"corpo": (-w / 2 - 130, -h / 2, w / 2, h / 2)}
@@ -340,7 +346,7 @@ def desenha_relogio_parede(ctx, st, t, pal, seed):
     traco(ctx, [(0, 0), (0, 70)], lw=5, cor=hexc("#C8CDD8"), amp=0.1)
     forma(ctx, pts_elipse(0, 76, 20, 20, 12), AMARELO, sombra=False, lw=5, seed=seed + 2, amp=0.3)
     ctx.restore()
-    for sx_, sy_, al in ((14, 12, 0.16), (9, 8, 0.12)):                                                                                       # sombra leve na parede
+    for sx_, sy_, al in (() if MISTO else ((14, 12, 0.16), (9, 8, 0.12))):                                                                   # sombra leve na parede
         ctx.move_to(-96 + sx_, -70 + sy_); ctx.line_to(sx_, -150 + sy_); ctx.line_to(96 + sx_, -70 + sy_); ctx.line_to(96 + sx_, 200 + sy_); ctx.line_to(-96 + sx_, 200 + sy_); ctx.close_path()
         ctx.set_source_rgba(0.2, 0.08, 0.0, al); ctx.fill()
     forma(ctx, [(-96, -70), (0, -150), (96, -70), (96, 100), (-96, 100)], MAD, seed=seed + 3, sombreado=0.08)                              # casinha

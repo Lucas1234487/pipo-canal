@@ -382,13 +382,15 @@ def desenha_fogao(ctx, st, t, pal, seed):
 
 def desenha_escaninhos(ctx, st, t, pal, seed):
     """Parede de escaninhos de correio: 4 colunas x 7 andares (101 a 704), cada caixinha só com o número. `lurdes` 0-1: papelzinho 'Lurdes' à mão no 702. Centro na origem; ~560 x 700 px."""
-    R(ctx, -290, -360, 580, 720, hexc("#6E7380"), seed=seed + 1, r=8)
+    placa, caixa, fenda = ((hexc("#26355C"), hexc("#F4EBDC"), hexc("#9ED8CE")) if MISTO          # misto: placa marinho, caixinhas creme, fenda teal clara
+                           else (hexc("#6E7380"), hexc("#B9BFCB"), hexc("#8D93A3")))
+    R(ctx, -290, -360, 580, 720, placa, seed=seed + 1, r=8)
     for r_ in range(7):
         for c_ in range(4):
             x = -272 + c_ * 140; y = 330 - (r_ + 1) * 96
             n = f"{r_ + 1}0{c_ + 1}"
-            R(ctx, x, y, 128, 84, hexc("#B9BFCB"), lw=3, seed=seed + 10 + r_ * 4 + c_, r=4)
-            R(ctx, x + 6, y + 6, 116, 42, hexc("#8D93A3"), lw=2, seed=seed + 50 + r_ * 4 + c_, r=3)
+            R(ctx, x, y, 128, 84, caixa, lw=3, seed=seed + 10 + r_ * 4 + c_, r=4)
+            R(ctx, x + 6, y + 6, 116, 42, fenda, lw=2, seed=seed + 50 + r_ * 4 + c_, r=3)
             texto(ctx, n, x + 64, y + 72, 22, cor=INK, contorno=None, sombra=False, max_w=70)
             if n == "702" and st.get("lurdes", 0) > 0.05:
                 ctx.save(); ctx.translate(x + 64, y + 28); ctx.rotate(-0.06)
@@ -400,12 +402,12 @@ def desenha_escaninhos(ctx, st, t, pal, seed):
 
 def desenha_painel_elevador(ctx, st, t, pal, seed):
     """Painel de botões do elevador (andares 1 a 7) numa placa de aço. `andar` aceso. Centro na origem; ~120 x 360 px."""
-    R(ctx, -60, -180, 120, 360, hexc("#8D93A3"), seed=seed + 1, r=10)
+    R(ctx, -60, -180, 120, 360, hexc("#26355C") if MISTO else hexc("#8D93A3"), seed=seed + 1, r=10)
     R(ctx, -40, -164, 80, 40, INK, lw=3, seed=seed + 2, r=6)
     texto(ctx, str(st.get("andar", 3)), 0, -134, 30, cor=hexc("#FF6B5B"), contorno=None, sombra=False)
     for i in range(7):
         x = -22 + (i % 2) * 44; y = -92 + (i // 2) * 62
-        E(ctx, x, y, 17, 17, hexc("#FFD23F") if (i + 1) == st.get("andar", 3) else hexc("#E8EAF0"), lw=3, seed=seed + 5 + i)
+        E(ctx, x, y, 17, 17, hexc("#FFD23F") if (i + 1) == st.get("andar", 3) else hexc("#F4EBDC" if MISTO else "#E8EAF0"), lw=3, seed=seed + 5 + i)
         texto(ctx, str(7 - i if False else i + 1), x, y + 8, 20, cor=INK, contorno=None, sombra=False)
     return {"corpo": (-60, -180, 60, 180)}
 

@@ -7,7 +7,7 @@ Cada desenho recebe (ctx, st, t, pal, seed) no centro do elemento e devolve {"co
 import math
 import calendar as _cal
 import cairo
-from estilo import (W, H, INK, BRANCO, AMARELO, VERDE, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret,
+from estilo import (MISTO, W, H, INK, BRANCO, AMARELO, VERDE, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret,
                     clamp, ease_in_out)
 
 # base (y local dos pés/apoio) e meia-largura da sombra de contato automática: registrado em render2d.BASE_SOMBRA
@@ -17,6 +17,8 @@ PELE = "#F6C9A0"
 
 
 def _brilho(ctx, cx, cy, rx, ry, a=0.5, rot=-0.5):
+    if MISTO:   # misto: chapado, sem reflexo
+        return
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(rx, ry); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
     ctx.set_source_rgba(1, 1, 1, a); ctx.fill()
 
@@ -404,8 +406,8 @@ MADEIRA_ST = hexc("#B8743F")
 
 
 def _poly(ctx, pts, cor, lw=7, sombra=None):
-    """Polígono de quinas vivas (a mesa não pode virar elipse como o `forma` suavizado)."""
-    if sombra:
+    """Polígono de quinas vivas (a mesa não pode virar elipse como o `forma` suavizado). Misto: sem sombra deslocada."""
+    if sombra and not MISTO:
         ctx.save(); ctx.translate(*sombra); ctx.move_to(*pts[0])
         for q in pts[1:]:
             ctx.line_to(*q)
