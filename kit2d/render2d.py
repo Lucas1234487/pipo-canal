@@ -145,6 +145,8 @@ import festa_firma as _FF
 import sala_sofa as _SS
 import quarto_bebe as _QB
 import oxigenio as _OX
+import midas as _MI
+_MI.registra(B, C2, BASE_SOMBRA)   # Rei Midas (H 03/12): cenários midas_* e elementos mi_*
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 import ceia_m as _CE
 BASE_SOMBRA.update(_CE.BASE_SOMBRA)

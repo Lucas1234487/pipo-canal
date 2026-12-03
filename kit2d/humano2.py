@@ -135,7 +135,7 @@ def _bracos_pose(pose, P, st, t, sx, seed):
         osc = math.sin(t * vai[2] * 2 * math.pi)
         T_ = (alvo[0] + vai[0] * osc, alvo[1] + vai[1] * osc)
         a1, a2 = max((_ik(S, T_, a, b, d_) for d_ in (-1, 1)), key=lambda r_: math.sin(r_[0]))   # cotovelo para BAIXO
-        return a1, a2, "segura"
+        return a1, a2, st.get("mao_tipo") or "segura"
     if st.get("segura") == "celular" and pose in ("em_pe", "sentado"):
         a1, a2 = _ik(S, (sx * 44, P["sy"] + 0.95 * a), a, b, -sx)
         return a1, a2, "segura"
@@ -1123,7 +1123,7 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
     r = random.Random(seed)
     tt = r.uniform(0.4, 1.8)
     while tt < t + 1:   # piscar: a cada 2,2 a 3,6 s
-        if tt <= t < tt + 0.13:
+        if tt <= t < tt + 0.13 and not st.get("sem_piscar"):
             lid = 1.0
         tt += r.uniform(2.2, 3.6)
     cor_lid = escurece(pele, 0.07 if MISTO else 0.2)
@@ -1584,7 +1584,7 @@ def _calca_alta(ctx, P, calca, sapato, cinto, seed):
         traco(ctx, [(xs - sx * 12, chao - 4), (xs + sx * 10, chao - 6)], lw=3.5, cor=clareia(sapato, 0.45), seed=seed + 18 + sx, amp=0.2)
 
 
-def _pernas(ctx, P, ks, calca, sapato, seed, canela=None):
+def _pernas(ctx, P, ks, calca, sapato, seed, canela=None, passo=None):
     """Em pé: pernas retas com vão no meio. Sentado: coxas em 3/4 para a direita da tela (joelhos de lado), canelas descendo."""
     hy, hw, pw, chao, dq = P["hy"], P["hw"], P["pw"], P["chao"], P["queda"] * ks
     coxa = (chao - hy) * 0.42
@@ -1596,7 +1596,11 @@ def _pernas(ctx, P, ks, calca, sapato, seed, canela=None):
         Hd = (sx * hw * 0.42, hy + P["queda"]); Kd = (hw * 0.5 + coxa + (14 if perto else -10), hy + P["queda"] + (14 if perto else -2))
         Ad = (Kd[0] + 8, chao - 10)
         L = lambda a, b: (a[0] + (b[0] - a[0]) * ks, a[1] + (b[1] - a[1]) * ks)
-        out.append((sx, L(Hs, Hd), L(Ks, Kd), L(As, Ad)))
+        K_, A_ = L(Ks, Kd), L(As, Ad)
+        if passo is not None:   # correndo na direção da câmera: um pé sobe de cada vez
+            u_ = max(0.0, math.sin(passo * 11 + (0 if sx > 0 else math.pi)))
+            K_, A_ = (K_[0] + sx * 8 * u_, K_[1] - 12 * u_), (A_[0] + sx * 16 * u_, A_[1] - 52 * u_)
+        out.append((sx, L(Hs, Hd), K_, A_))
     if ks < 0.25 and P.get("curvas"):   # em pé, curvilíneo: coxa grossa afinando até o tornozelo
         for k_, (sx, Hh, Kk, Aa) in enumerate(out):
             y0 = hy - 34
@@ -1634,8 +1638,9 @@ def _pernas(ctx, P, ks, calca, sapato, seed, canela=None):
                   sapato, sombra=True, sombra_off=(6, 6), lw=5, seed=seed + 5 + sx, amp=0.3)
             traco(ctx, [(xs - sx * 12, chao - 4), (xs + sx * 10, chao - 6)], lw=3.5, cor=clareia(sapato, 0.45), seed=seed + 8 + sx, amp=0.2)
             continue
-        forma(ctx, pts_elipse(Aa[0] + sx * 10, chao + 4, pw + 16, 18, 14), sapato, sombra=True, sombra_off=(6, 6), lw=5, seed=seed + 5 + sx, amp=0.6)
-        traco(ctx, [(Aa[0] + sx * 10 - pw * 0.5, chao - 6), (Aa[0] + sx * 10 + pw * 0.3, chao - 9)], lw=4, cor=clareia(sapato, 0.4), seed=seed + 8 + sx, amp=0.3)
+        chao_s = chao if passo is None else Aa[1] + 10
+        forma(ctx, pts_elipse(Aa[0] + sx * 10, chao_s + 4, pw + 16, 18, 14), sapato, sombra=True, sombra_off=(6, 6), lw=5, seed=seed + 5 + sx, amp=0.6)
+        traco(ctx, [(Aa[0] + sx * 10 - pw * 0.5, chao_s - 6), (Aa[0] + sx * 10 + pw * 0.3, chao_s - 9)], lw=4, cor=clareia(sapato, 0.4), seed=seed + 8 + sx, amp=0.3)
 
 
 def _banco(ctx, P, ks, seed):
@@ -1816,6 +1821,8 @@ def desenha_humano2(ctx, st, t, seed):
     elif nome_expr == "nervoso":
         ox += math.sin(t * 60) * 1.8
 
+    ajoelhado = clamp(float(st.get("ajoelhado", 0)))   # 0 em pé, 1 no chão (de joelhos / sentado na grama, túnica espalhada)
+    oy += 120 * ajoelhado
     # "caido": o corpo todo deita no chão (cabeça para a esquerda) e rola de um lado para o outro (o cai-cai)
     kc = 1.0 if pose in ("caido", "deitado") else 0.0
     if prev:
@@ -1855,6 +1862,9 @@ def desenha_humano2(ctx, st, t, seed):
     else:
         _cabelo_tras(ctx, P, estilo, cab, t, seed + 100, luzes)
     ctx.restore()
+    if st.get("manto"):
+        import midas
+        midas.manto_tras(ctx, dict(P, chao=P["chao"] - 120 * ajoelhado), _cor(st.get("manto"), "#B23A48"), t)
     if st.get("mochila"):
         _mochila_tras(ctx, P, _cor(st.get("mochila"), "#E8452C"), seed + 150)
     ctx.restore()
@@ -1865,8 +1875,12 @@ def desenha_humano2(ctx, st, t, seed):
     if vestido:
         roupa = vestido
     ctx.save(); ctx.translate(ox, min(0.0, oy - P["queda"] * ks))
-    if vestido:   # em pé: pernas de fora abaixo da barra; sentado: a saia cobre as coxas
-        _pernas(ctx, P, ks, vestido if ks >= 0.25 else pele, sapato, seed + 60, canela=pele)
+    if st.get("tunica"):
+        roupa = _cor(st.get("tunica"), "#1F7A70"); manga = "longa"
+    if ajoelhado > 0.5:
+        pass
+    elif vestido:   # em pé: pernas de fora abaixo da barra; sentado: a saia cobre as coxas
+        _pernas(ctx, P, ks, vestido if ks >= 0.25 else pele, sapato, seed + 60, canela=pele, passo=t if st.get("passo") else None)
     elif not jeans_alto:
         _pernas(ctx, P, ks, calca, sapato, seed + 60)
     ctx.restore()
@@ -1888,11 +1902,20 @@ def desenha_humano2(ctx, st, t, seed):
         ctx.save(); ctx.set_matrix(sup); ctx.translate(pernas_tf[0] - ox, pernas_tf[1] - oy)
         _calca_alta(ctx, P, calca, sapato, cinto, seed + 60)
         ctx.restore()
-    if vestido and ks < 0.5:
+    if vestido and ks < 0.5 and st.get("saia_simples"):
+        import midas
+        midas.saia_menina(ctx, P, vestido, t)
+    elif vestido and ks < 0.5:
         _saia(ctx, P, vestido, t, seed + 25, cinto)
     elif vestido and cinto:
         meio = (P["sy"] + P["hy"]) / 2 + 14
         forma(ctx, pts_ret(-P["cw"] * 1.04, meio - 9, P["cw"] * 2.08, 18, 8), cinto, sombra=False, lw=3.5, seed=seed + 34, amp=0.2)
+    if st.get("tunica"):
+        import midas
+        midas.tunica(ctx, P, roupa, P["chao"] - 16 - 104 * ajoelhado, ajoelhado)
+    if st.get("manto"):
+        import midas
+        midas.gola_manto(ctx, P)
     if st.get("jaqueta"):
         _jaqueta(ctx, P, _cor(st.get("jaqueta"), "#2B2440"), seed + 165)
     if st.get("colar"):
@@ -1937,6 +1960,9 @@ def desenha_humano2(ctx, st, t, seed):
             _brilho_misto(ctx, P, estilo, cab)
         if estilo == "trancas":
             _trancas(ctx, P, cab, t, seed + 120)
+    if st.get("coroa"):
+        import midas
+        midas.coroa(ctx, P)
     if st.get("faixa"):
         _faixa(ctx, P, _cor(st.get("faixa"), "#E8452C"))
     if oculos:
@@ -1985,9 +2011,15 @@ def desenha_humano2(ctx, st, t, seed):
         bracos.sort(key=lambda b: b[0])   # o braço da esquerda por baixo
     cor_manga = _cor(st.get("jaqueta"), "#2B2440") if st.get("jaqueta") else roupa
     for sx, a1, a2, mao in bracos:
-        Wr = _braco(ctx, (sx * P["ow"] * 0.88, P["sy"] + 24), a1, a2, mao, P, cor_manga, pele, manga, seed + 70 + sx)
+        if st.get("sem_braco") == sx:   # o braço desse lado é desenhado por um elemento próprio (mi_braco)
+            continue
+        pm_ = mix(pele, hexc("#F5C033"), clamp(st.get("mao_ouro", 0.0))) if st.get("mao_ouro") else pele
+        Wr = _braco(ctx, (sx * P["ow"] * 0.88, P["sy"] + 24), a1, a2, mao, P, cor_manga, pm_, manga, seed + 70 + sx)
         it_ = st.get("item_d" if sx > 0 else "item_e")
-        if it_:
+        if it_ and it_ in ("moeda", "pao", "taca"):
+            import midas
+            midas.item(ctx, it_, Wr[0], Wr[1], st, pele, P["mao"], seed + 130 + sx)
+        elif it_:
             import ceia_m
             ceia_m.item(ctx, it_, Wr[0], Wr[1], st, t, pele, P["mao"], seed + 130 + sx)
         if st.get("relogio") and sx < 0:

@@ -1,14 +1,14 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 14:42; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 15:24; não editar)
 
 ## Agora
-- produzir: - · agendar: ['2026-12-03_M'] · trava ativa: True · comentários pendentes: 2
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 6
 
 ## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
 - M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
 - H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
 - 2026-12-03 H: [H-REGRAS] h-regras-porteiro: Porteiro novo do turno da noite recebe uma folha com regras estranhas do condomínio. Gancho: "Regra três: se o interfone tocar do 13º andar, não atende. O prédio tem doze." Virada: A folha está escrita com a letra dele, datada de amanhã.
 - 2026-12-03 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
-- 2026-12-04 H: [H-MITO] h-mito-midas: Rei Midas pede que tudo que toque vire ouro. Gancho: "Ele pediu pra tudo que tocasse virar ouro. E abraçou a filha." Virada: Ele troca todo o ouro do mundo para ter a filha de volta (versão de Hawthorne, 1852).
+- 2026-12-04 H: [H-MISTERIO] h-misterio-celeste: O navio Mary Celeste (1872), achado intacto e sem ninguém. Gancho: "O navio estava perfeito. Faltavam só as dez pessoas." Virada: Metade do mistério foi inventada: o 'café ainda quente' saiu de um conto do criador do Sherlock Holmes (1884).
 - 2026-12-04 C: [C-MITO] c-mito-gato: Por que o gato anda sem barulho: os nórdicos diziam que o som foi usado na corrente do lobo Fenrir. Gancho: "Seu gato anda sem barulho. Os vikings tinham uma explicação." Virada: O som dos passos do gato foi um dos ingredientes da corrente; por isso ele não existe mais.
 
 ## Fila, últimos 7 dias (evite repetir tema)
@@ -32,7 +32,8 @@
 | 2026-12-02_H | cachorro acusado pelo prédio inteiro que estava salvando o b | seguro | 6.8 | APROVA | sim |
 | 2026-12-02_M | retrospectiva musical do ano (semana de lançamento das retro | seguro | - | APROVA | sim |
 | 2026-12-03_C | e se o oxigênio sumisse por 5 segundos: o ouvido reclama (ta | ousado | 6.2 | APROVA | sim |
-| 2026-12-03_M | uva-passa no arroz da ceia: recado de fartura (Roma antiga:  | seguro | 6.2 | - | NÃO |
+| 2026-12-03_H | Rei Midas e o toque de ouro, em 2 capítulos, sem conclusão,  | ousado | 8.4 | APROVA | sim |
+| 2026-12-03_M | uva-passa no arroz da ceia: recado de fartura (Roma antiga:  | seguro | - | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 03/12 (tarde, vale para a vigia que o Lucas vai rodar à mão hoje): H de HOJE 03/12 = Midas, produzir DEPOIS da uva-passa e agendar às 20h13 (ordem do Lucas, 14h39: oxigênio 16h, uva-passa ~18h, Midas 20h13; o 21h17 fica vazio hoje), estilo misto, voz de sempre (Antonio). Roteiro pronto: docs/diretor/series/midas_roteiro.json (copiar para fila/2026-12-03_H/roteiro.json) e fatos em midas_fatos.md; brief em midas_capitulos.md. Pedido do Lucas: gancho rápido, Capítulo 1 e Capítulo 2 mais lentos, fim sem conclusão que emenda no começo num loop forte (último quadro = quadro 0). Se não ficar pronto até 20h13, vai às 21h17; se nem isso, vira o H de 04/12.
@@ -65,7 +66,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0023_2026-12-03_estilo-misto.md)
+## Último handover (0024_2026-12-03_vigia.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -87,6 +88,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (Lucas): aprovei H com "resíduos de gosto" e o Lucas achou o gráfico péssimo (cachorro, patas, bebê). Bicho/personagem novo sem teste de poses não vai ao ar: peça a folha de poses antes do render e aborte o abaixo_do_qa quando o defeito é de desenho, não de gosto.
 - 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
-- 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos
+-
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
