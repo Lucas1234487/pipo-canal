@@ -1,0 +1,2752 @@
+{
+ "paleta": "noite",
+ "musica": "/tmp/claude-0/heavy/midas_mudo.wav",
+ "whoosh_nos_cortes": false,
+ "cauda": 0.0,
+ "sfx": [
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   0.02,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_02.ogg",
+   0.05,
+   0.2
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   2.43,
+   0.4
+  ],
+  [
+   "assets/sfx/pop-sounds/pop1.ogg",
+   2.78,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_01.ogg",
+   4.84,
+   0.22
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_03.ogg",
+   7.02,
+   0.18
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   7.88,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   8.28,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   11.58,
+   0.15
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   12.72,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   15.09,
+   0.22
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   19.04,
+   0.4
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   19.33,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   21.64,
+   0.5
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   24.23,
+   0.5
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   27.29,
+   0.55
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   27.39,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop1.ogg",
+   33.56,
+   0.4
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_clank.wav",
+   32.63,
+   0.55
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_clank.wav",
+   36.19,
+   0.45
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_zumbido.wav",
+   37.36,
+   0.28
+  ],
+  [
+   "assets/sfx/pop-sounds/pop7.ogg",
+   40.07,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_door_01.ogg",
+   41.93,
+   0.55
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   43.31,
+   0.28
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   43.59,
+   0.30000000000000004
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_03.ogg",
+   43.87,
+   0.32
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_04.ogg",
+   44.15,
+   0.34
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   44.43,
+   0.36000000000000004
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   44.71,
+   0.38
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_03.ogg",
+   44.99,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_04.ogg",
+   45.27,
+   0.42000000000000004
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+   45.55,
+   0.44000000000000006
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+   45.83,
+   0.46
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_tlim.wav",
+   48.5,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/midas_cama.wav",
+   0.0,
+   0.13
+  ]
+ ],
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete), todo dourado",
+   "liga_com": "Tudo que ele toca vira ouro: a mão do rei, dourado subindo pelos dedos, a um palmo da filha",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.7,
+     "acoes": [],
+     "x": 0.7685,
+     "y": 0.5005,
+     "expressao": "surpreso",
+     "sem_piscar": true,
+     "sem_braco": -1,
+     "mao_d": [
+      150,
+      55
+     ],
+     "mao_tipo": "aberta",
+     "mao_ouro": 1.0,
+     "respira": false,
+     "sombra": false
+    },
+    {
+     "id": "braco",
+     "tipo": "mi_braco",
+     "x": 0.5,
+     "y": 0.5,
+     "pts": [
+      [
+       634,
+       819
+      ],
+      [
+       600,
+       905
+      ],
+      [
+       552,
+       968
+      ]
+     ],
+     "ang": 163,
+     "r": 92,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.25,
+       "faz": "muda",
+       "prop": "ouro",
+       "para": 0.92,
+       "dur": 2.2,
+       "curva": "linear"
+      }
+     ],
+     "manga": "#1F7A70",
+     "ouro": 0.45,
+     "de": [
+      612,
+      935
+     ],
+     "u": 1.0
+    },
+    {
+     "id": "filha",
+     "tipo": "mi_menina_costas",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.1667,
+     "y": 0.4417
+    },
+    {
+     "id": "faisca",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.3565,
+     "y": 0.5312,
+     "raio": 140,
+     "qtd": 9,
+     "per": 49.333333333333336,
+     "semente": 11
+    },
+    {
+     "id": "gancho",
+     "tipo": "texto",
+     "x": 0.3273,
+     "y": 0.2,
+     "texto": "NÃO TOCA\nNELA, REI!",
+     "tam": 56,
+     "cor": "#FFF8EC",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.22,
+     "dur": 2.8,
+     "curva": "linear"
+    },
+    {
+     "em": 2.43,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "vida": false,
+   "janela": true,
+   "jx": 250,
+   "tocha": false,
+   "ouro": 1.0,
+   "passaro": false,
+   "colunas": [
+    40,
+    1040
+   ],
+   "permite_sobre_rosto": false
+  },
+  {
+   "em": 2.77,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Midas era o rei mais rico da Frígia: rei contando moedas ao lado do baú cheio",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.45,
+     "acoes": [],
+     "x": 0.3704,
+     "y": 0.526,
+     "expressao": "cansado",
+     "mao_d": [
+      185,
+      -105
+     ],
+     "item_d": "moeda",
+     "vai_d": [
+      0,
+      16,
+      1.1
+     ]
+    },
+    {
+     "id": "bau",
+     "tipo": "mi_bau",
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.7315,
+     "y": 0.7552
+    },
+    {
+     "id": "cap1",
+     "tipo": "mi_cartela",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.77,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.2
+      },
+      {
+       "em": 3.6500000000000004,
+       "faz": "sai",
+       "jeito": "some",
+       "dur": 0.2
+      }
+     ],
+     "x": 0.5,
+     "y": 0.1562,
+     "cap": "CAPÍTULO 1",
+     "sub": "O PEDIDO"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.77,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 1.8,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 4.54,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "o rei mais rico: close no baú transbordando de moedas e na mão com a moeda",
+   "zoom": 1.38,
+   "cx": 0.5926,
+   "cy": 0.5156,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.45,
+     "acoes": [],
+     "x": 0.3704,
+     "y": 0.526,
+     "expressao": "cansado",
+     "mao_d": [
+      185,
+      -105
+     ],
+     "item_d": "moeda",
+     "vai_d": [
+      0,
+      16,
+      1.1
+     ]
+    },
+    {
+     "id": "bau",
+     "tipo": "mi_bau",
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.84,
+       "faz": "squash",
+       "forca": 0.08
+      }
+     ],
+     "x": 0.7315,
+     "y": 0.7552
+    },
+    {
+     "id": "br",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.7315,
+     "y": 0.6146,
+     "raio": 190,
+     "qtd": 10
+    }
+   ],
+   "acoes": [
+    {
+     "em": 4.59,
+     "faz": "zoom",
+     "para": 1.45,
+     "dur": 1.6,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 6.34,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "E achava pouco: rosto entediado do rei, moeda na mão",
+   "zoom": 1.85,
+   "cx": 0.4444,
+   "cy": 0.4115,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.45,
+     "acoes": [],
+     "x": 0.3704,
+     "y": 0.526,
+     "expressao": "cansado",
+     "mao_d": [
+      185,
+      -105
+     ],
+     "item_d": "moeda"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.44,
+     "faz": "zoom",
+     "para": 2.0,
+     "dur": 1.2,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 7.65,
+   "cenario": "midas_jardim",
+   "paleta": "noite",
+   "lugar": "jardim do palácio (sebe, árvore, palácio ao fundo, grama com flores)",
+   "liga_com": "Um dia, ajudou um velho perdido no jardim: o velho sentado na grama, o rei chegando",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "idoso",
+     "corpo": "medio",
+     "pele": "clara",
+     "cabelo": "calvicie",
+     "cabelo_cor": "branco",
+     "barba": true,
+     "tunica": "#A9825A",
+     "roupa": "#A9825A",
+     "calca": "#6B4128",
+     "sapato": "#6B4128",
+     "oculos": false,
+     "manga": "longa",
+     "id": "velho",
+     "tipo": "humano",
+     "escala": 1.25,
+     "acoes": [],
+     "x": 0.25,
+     "y": 0.5599,
+     "ajoelhado": 1.0,
+     "expressao": "triste"
+    },
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.25,
+     "acoes": [
+      {
+       "em": 7.73,
+       "faz": "move",
+       "para": [
+        0.7315,
+        0.5599
+       ],
+       "dur": 0.9,
+       "curva": "linear"
+      }
+     ],
+     "x": 0.8519,
+     "y": 0.5599,
+     "expressao": "surpreso",
+     "passo": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 7.73,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 1.4,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 8.95,
+   "cenario": "midas_jardim",
+   "paleta": "noite",
+   "lugar": "jardim do palácio (sebe, árvore, palácio ao fundo, grama com flores)",
+   "liga_com": "o rei estende a mão e ajuda o velho a levantar",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.4896,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "idoso",
+     "corpo": "medio",
+     "pele": "clara",
+     "cabelo": "calvicie",
+     "cabelo_cor": "branco",
+     "barba": true,
+     "tunica": "#A9825A",
+     "roupa": "#A9825A",
+     "calca": "#6B4128",
+     "sapato": "#6B4128",
+     "oculos": false,
+     "manga": "longa",
+     "id": "velho",
+     "tipo": "humano",
+     "escala": 1.25,
+     "acoes": [
+      {
+       "em": 9.31,
+       "faz": "muda",
+       "prop": "ajoelhado",
+       "para": 0.0,
+       "dur": 0.4
+      },
+      {
+       "em": 9.31,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.4
+      },
+      {
+       "em": 9.81,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "x": 0.25,
+     "y": 0.5599,
+     "ajoelhado": 1.0,
+     "expressao": "neutro",
+     "mao_d": [
+      [
+       212,
+       -108
+      ],
+      [
+       212,
+       -36
+      ]
+     ],
+     "k_d": 0.0
+    },
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.25,
+     "acoes": [
+      {
+       "em": 9.31,
+       "faz": "muda",
+       "prop": "k_e",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "x": 0.7315,
+     "y": 0.5599,
+     "expressao": "feliz",
+     "mao_e": [
+      [
+       -204,
+       12
+      ],
+      [
+       -204,
+       -36
+      ]
+     ],
+     "k_e": 0.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.95,
+     "faz": "zoom",
+     "para": 1.18,
+     "dur": 2.0,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 10.86,
+   "cenario": "midas_jardim",
+   "paleta": "noite",
+   "lugar": "jardim do palácio (sebe, árvore, palácio ao fundo, grama com flores)",
+   "liga_com": "O velho era amigo de um deus: brilho roxo acende atrás da árvore",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arv",
+     "tipo": "mi_arvore",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.58,
+       "faz": "muda",
+       "prop": "roxo",
+       "para": 1.0,
+       "dur": 0.8
+      }
+     ],
+     "x": 0.838,
+     "y": 0.7135,
+     "roxo": 0.0
+    },
+    {
+     "idade": "idoso",
+     "corpo": "medio",
+     "pele": "clara",
+     "cabelo": "calvicie",
+     "cabelo_cor": "branco",
+     "barba": true,
+     "tunica": "#A9825A",
+     "roupa": "#A9825A",
+     "calca": "#6B4128",
+     "sapato": "#6B4128",
+     "oculos": false,
+     "manga": "longa",
+     "id": "velho",
+     "tipo": "humano",
+     "escala": 1.15,
+     "acoes": [],
+     "x": 0.1759,
+     "y": 0.5677,
+     "expressao": "feliz"
+    },
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.1,
+     "acoes": [
+      {
+       "em": 12.08,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "x": 0.5046,
+     "y": 0.5677,
+     "expressao": "neutro"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 10.860000000000001,
+     "faz": "zoom",
+     "para": 1.12,
+     "dur": 1.6,
+     "curva": "suave"
+    },
+    {
+     "em": 10.860000000000001,
+     "faz": "pan",
+     "para": [
+      0.537,
+      0.4844
+     ],
+     "dur": 1.6,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 12.74,
+   "cenario": "midas_jardim",
+   "paleta": "noite",
+   "lugar": "jardim do palácio (sebe, árvore, palácio ao fundo, grama com flores)",
+   "liga_com": "E o deus ofereceu um presente: figura alta de manto roxo e coroa de folhas estende a mão",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "deus",
+     "tipo": "mi_deus",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.74,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.4
+      }
+     ],
+     "x": 0.7407,
+     "y": 0.7656
+    },
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.3,
+     "acoes": [],
+     "x": 0.2315,
+     "y": 0.5625,
+     "expressao": "surpreso",
+     "mao_d": [
+      150,
+      0
+     ],
+     "mao_tipo": "aberta"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 12.82,
+     "faz": "zoom",
+     "para": 1.08,
+     "dur": 1.8,
+     "curva": "suave"
+    }
+   ],
+   "brilho": 0.88
+  },
+  {
+   "em": 14.6,
+   "cenario": "midas_jardim",
+   "paleta": "noite",
+   "lugar": "jardim do palácio (sebe, árvore, palácio ao fundo, grama com flores)",
+   "liga_com": "qualquer desejo: close dos olhos arregalados do rei, faíscas roxas",
+   "zoom": 1.45,
+   "cx": 0.463,
+   "cy": 0.3854,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.6,
+     "acoes": [],
+     "x": 0.4352,
+     "y": 0.5208,
+     "expressao": "surpreso"
+    },
+    {
+     "id": "br",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.4815,
+     "y": 0.2917,
+     "raio": 360,
+     "qtd": 12,
+     "semente": 5
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.6,
+     "faz": "zoom",
+     "para": 1.65,
+     "dur": 1.0,
+     "curva": "suave"
+    }
+   ],
+   "brilho": 0.88
+  },
+  {
+   "em": 15.69,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Midas nem pensou: sorriso enorme",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.4271,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.8,
+     "acoes": [
+      {
+       "em": 16.3,
+       "faz": "expressao",
+       "para": "gargalhada"
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5,
+     "expressao": "surpreso"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.77,
+     "faz": "zoom",
+     "para": 1.38,
+     "dur": 1.8,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 17.64,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Quero que tudo que eu tocar vire ouro: as mãos sobem e o dourado toma conta delas",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.8,
+     "acoes": [
+      {
+       "em": 17.69,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.4
+      },
+      {
+       "em": 17.69,
+       "faz": "muda",
+       "prop": "k_e",
+       "para": 1.0,
+       "dur": 0.4
+      },
+      {
+       "em": 18.66,
+       "faz": "muda",
+       "prop": "mao_ouro",
+       "para": 1.0,
+       "dur": 0.8
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5,
+     "expressao": "feliz",
+     "mao_d": [
+      [
+       165,
+       105
+      ],
+      [
+       185,
+       -45
+      ]
+     ],
+     "mao_e": [
+      [
+       -165,
+       105
+      ],
+      [
+       -185,
+       -45
+      ]
+     ],
+     "k_d": 0.0,
+     "k_e": 0.0,
+     "mao_tipo": "aberta",
+     "mao_ouro": 0.0
+    },
+    {
+     "id": "br1",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.66,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "x": 0.1917,
+     "y": 0.4583,
+     "raio": 110,
+     "qtd": 7,
+     "k": 0.0,
+     "semente": 2
+    },
+    {
+     "id": "br2",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.66,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "x": 0.8083,
+     "y": 0.4583,
+     "raio": 110,
+     "qtd": 7,
+     "k": 0.0,
+     "semente": 3
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.64,
+     "faz": "zoom",
+     "para": 1.16,
+     "dur": 1.8,
+     "curva": "suave"
+    },
+    {
+     "em": 19.04,
+     "faz": "flash",
+     "dur": 0.2
+    }
+   ]
+  },
+  {
+   "em": 19.81,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Tocou uma rosa. Ouro: o dedo encosta e a rosa vira ouro",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ped",
+     "tipo": "mi_pedestal",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.6111,
+     "y": 0.625
+    },
+    {
+     "id": "rosa",
+     "tipo": "mi_rosa",
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.64,
+       "faz": "muda",
+       "prop": "ouro",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "suave"
+      }
+     ],
+     "x": 0.6111,
+     "y": 0.6229,
+     "ouro": 0.0
+    },
+    {
+     "id": "braco",
+     "tipo": "mi_braco",
+     "x": 0.5,
+     "y": 0.5,
+     "pts": [
+      [
+       -260,
+       1130
+      ],
+      [
+       60,
+       900
+      ],
+      [
+       350,
+       668
+      ]
+     ],
+     "ang": -10,
+     "r": 96,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.81,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.65
+      }
+     ],
+     "manga": "#1F7A70",
+     "tipo_mao": "aponta",
+     "ouro": 0.7,
+     "de": [
+      190,
+      780
+     ],
+     "u": 0.0
+    },
+    {
+     "id": "br",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.64,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 0.3
+      }
+     ],
+     "x": 0.6111,
+     "y": 0.3333,
+     "raio": 230,
+     "qtd": 10,
+     "k": 0.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 19.81,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 2.83,
+     "curva": "suave"
+    },
+    {
+     "em": 21.64,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "passaro": false,
+   "ouro": 0.0,
+   "colunas": [
+    -300,
+    1380
+   ]
+  },
+  {
+   "em": 22.59,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Uma maçã. Ouro: o dedo encosta e a maçã vira ouro",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ped",
+     "tipo": "mi_pedestal",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.6019,
+     "y": 0.599
+    },
+    {
+     "id": "maca",
+     "tipo": "mi_maca",
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.23,
+       "faz": "muda",
+       "prop": "ouro",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "suave"
+      }
+     ],
+     "x": 0.6019,
+     "y": 0.5979,
+     "ouro": 0.0
+    },
+    {
+     "id": "braco",
+     "tipo": "mi_braco",
+     "x": 0.5,
+     "y": 0.5,
+     "pts": [
+      [
+       -260,
+       1100
+      ],
+      [
+       40,
+       950
+      ],
+      [
+       270,
+       850
+      ]
+     ],
+     "ang": 8,
+     "r": 96,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.59,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55
+      }
+     ],
+     "manga": "#1F7A70",
+     "tipo_mao": "aponta",
+     "ouro": 0.7,
+     "de": [
+      120,
+      780
+     ],
+     "u": 0.0
+    },
+    {
+     "id": "br",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.23,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 0.3
+      }
+     ],
+     "x": 0.6019,
+     "y": 0.4896,
+     "raio": 260,
+     "qtd": 10,
+     "k": 0.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 22.59,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 2.64,
+     "curva": "suave"
+    },
+    {
+     "em": 24.23,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "passaro": false,
+   "ouro": 0.0,
+   "colunas": [
+    -300,
+    1380
+   ]
+  },
+  {
+   "em": 25.22,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "A coluna do palácio. Ouro: a mão encosta e a coluna doura de baixo para cima; a Pipo espia atrás do vaso, encantada",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "col",
+     "tipo": "mi_coluna",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.99,
+       "faz": "muda",
+       "prop": "ouro",
+       "para": 1.0,
+       "dur": 1.55,
+       "curva": "suave"
+      }
+     ],
+     "x": 0.3981,
+     "y": 0.75,
+     "ouro": 0.0
+    },
+    {
+     "id": "braco",
+     "tipo": "mi_braco",
+     "x": 0.5,
+     "y": 0.5,
+     "pts": [
+      [
+       1320,
+       1060
+      ],
+      [
+       1000,
+       960
+      ],
+      [
+       722,
+       830
+      ]
+     ],
+     "ang": 182,
+     "r": 96,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.22,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.44
+      }
+     ],
+     "manga": "#1F7A70",
+     "ouro": 0.7,
+     "de": [
+      920,
+      860
+     ],
+     "u": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "escala": 0.62,
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 27.29,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "x": 0.8148,
+     "y": 0.8048,
+     "palpebra": 0.0,
+     "boca": "o"
+    },
+    {
+     "id": "vaso",
+     "tipo": "mi_vaso",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.8333,
+     "y": 0.9531
+    }
+   ],
+   "acoes": [
+    {
+     "em": 25.22,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 2.0,
+     "curva": "suave"
+    },
+    {
+     "em": 27.29,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "passaro": false,
+   "colunas": [
+    -300,
+    1380
+   ]
+  },
+  {
+   "em": 27.74,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "Ele riu a tarde inteira: rei gargalhando no salão meio dourado, o passarinho já é de ouro e parado",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.5,
+     "acoes": [],
+     "x": 0.5926,
+     "y": 0.4896,
+     "expressao": "gargalhada",
+     "pose": "comemorando",
+     "mao_ouro": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 27.82,
+     "faz": "zoom",
+     "para": 1.08,
+     "dur": 0.7,
+     "curva": "suave"
+    }
+   ],
+   "ouro": 0.55,
+   "passaro": "ouro"
+  },
+  {
+   "em": 28.44,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "close na regra escondida: o passarinho da janela parado, todo de ouro",
+   "zoom": 2.0,
+   "cx": 0.3056,
+   "cy": 0.3177,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "br",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.3056,
+     "y": 0.2969,
+     "raio": 140,
+     "qtd": 6,
+     "semente": 8
+    }
+   ],
+   "acoes": [
+    {
+     "em": 28.49,
+     "faz": "zoom",
+     "para": 2.35,
+     "dur": 1.1,
+     "curva": "suave"
+    }
+   ],
+   "ouro": 0.55,
+   "passaro": "ouro"
+  },
+  {
+   "em": 29.4,
+   "cenario": "midas_jantar",
+   "paleta": "noite",
+   "lugar": "sala de jantar à noite (janela com lua, duas tochas, mesa com toalha coral)",
+   "liga_com": "À noite: rei sentado à mesa com a comida, tochas acesas",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.62,
+     "acoes": [],
+     "x": 0.5,
+     "y": 0.5573,
+     "expressao": "feliz",
+     "mao_d": [
+      62,
+      62
+     ],
+     "mao_ouro": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pao",
+     "tipo": "mi_pao",
+     "escala": 1.15,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.5185,
+     "y": 0.6135
+    }
+   ],
+   "acoes": [
+    {
+     "em": 29.400000000000002,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 1.6,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 30.56,
+   "cenario": "midas_jantar",
+   "paleta": "noite",
+   "lugar": "sala de jantar à noite (janela com lua, duas tochas, mesa com toalha coral)",
+   "liga_com": "pegou o pão: o pão sai do prato na mão dele até a boca",
+   "zoom": 1.18,
+   "cx": 0.5,
+   "cy": 0.4635,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.62,
+     "acoes": [
+      {
+       "em": 30.76,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.9
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5573,
+     "expressao": "feliz",
+     "mao_d": [
+      [
+       62,
+       62
+      ],
+      [
+       34,
+       -106
+      ]
+     ],
+     "k_d": 0.0,
+     "item_d": "pao",
+     "mao_ouro": 1.0,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 30.560000000000002,
+     "faz": "zoom",
+     "para": 1.28,
+     "dur": 1.4,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 32.05,
+   "cenario": "midas_jantar",
+   "paleta": "noite",
+   "lugar": "sala de jantar à noite (janela com lua, duas tochas, mesa com toalha coral)",
+   "liga_com": "O pão endureceu na boca: o pão vira ouro, clank, susto",
+   "zoom": 1.55,
+   "cx": 0.5093,
+   "cy": 0.4323,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.62,
+     "acoes": [
+      {
+       "em": 32.53,
+       "faz": "muda",
+       "prop": "item_ouro",
+       "para": 1.0,
+       "dur": 0.45
+      },
+      {
+       "em": 32.730000000000004,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 32.980000000000004,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 8
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5573,
+     "expressao": "feliz",
+     "mao_d": [
+      34,
+      -106
+     ],
+     "item_d": "pao",
+     "item_ouro": 0.0,
+     "mao_ouro": 1.0,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 32.050000000000004,
+     "faz": "zoom",
+     "para": 1.7,
+     "dur": 1.6,
+     "curva": "suave"
+    },
+    {
+     "em": 32.88,
+     "faz": "soco",
+     "forca": 0.06
+    }
+   ]
+  },
+  {
+   "em": 33.56,
+   "cenario": "midas_jantar",
+   "paleta": "noite",
+   "lugar": "sala de jantar à noite (janela com lua, duas tochas, mesa com toalha coral)",
+   "liga_com": "Bebeu água: a taça na mão dele, água azul chegando à boca",
+   "zoom": 1.3,
+   "cx": 0.5278,
+   "cy": 0.4531,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.62,
+     "acoes": [
+      {
+       "em": 34.53,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.7
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5573,
+     "expressao": "neutro",
+     "mao_d": [
+      [
+       150,
+       40
+      ],
+      [
+       112,
+       -86
+      ]
+     ],
+     "k_d": 0.0,
+     "item_d": "taca",
+     "item_ouro": 0.0,
+     "mao_ouro": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "cap2",
+     "tipo": "mi_cartela",
+     "escala": 0.74,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 33.559999999999995,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.2
+      },
+      {
+       "em": 34.51,
+       "faz": "sai",
+       "jeito": "some",
+       "dur": 0.2
+      }
+     ],
+     "x": 0.5278,
+     "y": 0.1797,
+     "cap": "CAPÍTULO 2",
+     "sub": "A FOME"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 33.559999999999995,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 1.5,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 35.94,
+   "cenario": "midas_jantar",
+   "paleta": "noite",
+   "lugar": "sala de jantar à noite (janela com lua, duas tochas, mesa com toalha coral)",
+   "liga_com": "Desceu metal: a taça e a água viram ouro sólido; ele engasga, assustado",
+   "zoom": 1.65,
+   "cx": 0.5556,
+   "cy": 0.4219,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.62,
+     "acoes": [
+      {
+       "em": 36.04,
+       "faz": "muda",
+       "prop": "item_ouro",
+       "para": 1.0,
+       "dur": 0.45
+      },
+      {
+       "em": 36.49,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 36.54,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 10
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5573,
+     "expressao": "neutro",
+     "mao_d": [
+      112,
+      -86
+     ],
+     "item_d": "taca",
+     "item_ouro": 0.0,
+     "mao_ouro": 1.0,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 35.94,
+     "faz": "zoom",
+     "para": 1.8,
+     "dur": 1.2,
+     "curva": "suave"
+    }
+   ]
+  },
+  {
+   "em": 37.28,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "O palácio inteiro brilhava: salão todo dourado e parado (cortina, passarinho, fogo); o rei anda sozinho e a Pipo olha",
+   "zoom": 1.04,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.05,
+     "acoes": [
+      {
+       "em": 37.28,
+       "faz": "move",
+       "para": [
+        0.5556,
+        0.5208
+       ],
+       "dur": 2.3200000000000003,
+       "curva": "linear"
+      }
+     ],
+     "x": 0.7037,
+     "y": 0.5208,
+     "expressao": "triste",
+     "mao_ouro": 1.0,
+     "passo": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "escala": 0.62,
+     "olhar": "dir",
+     "acoes": [],
+     "x": 0.1991,
+     "y": 0.8048
+    },
+    {
+     "id": "vaso",
+     "tipo": "mi_vaso",
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.1296,
+     "y": 0.9557,
+     "cor": "#F5C033"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 37.28,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 2.32,
+     "curva": "linear"
+    }
+   ],
+   "vida": false,
+   "ouro": 1.0,
+   "passaro": "ouro"
+  },
+  {
+   "em": 39.52,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete)",
+   "liga_com": "E ninguém mais se mexia: ele chega perto e a Pipo recua",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.15,
+     "acoes": [
+      {
+       "em": 39.52,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.5208
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      }
+     ],
+     "x": 0.5926,
+     "y": 0.5208,
+     "expressao": "triste",
+     "mao_ouro": 1.0,
+     "mao_e": [
+      -190,
+      40
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "escala": 0.66,
+     "olhar": "dir",
+     "acoes": [
+      {
+       "em": 40.07,
+       "faz": "move",
+       "para": [
+        0.1991,
+        0.8057
+       ],
+       "dur": 0.35,
+       "curva": "suave"
+      },
+      {
+       "em": 40.07,
+       "faz": "pula",
+       "altura": 26
+      }
+     ],
+     "x": 0.3148,
+     "y": 0.8057,
+     "palpebra": 0.0,
+     "boca": "o",
+     "sobrancelha": 1.1
+    },
+    {
+     "id": "vaso",
+     "tipo": "mi_vaso",
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.0926,
+     "y": 0.9635,
+     "cor": "#F5C033"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 39.52,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 1.7,
+     "curva": "suave"
+    }
+   ],
+   "vida": false,
+   "ouro": 1.0,
+   "passaro": "ouro"
+  },
+  {
+   "em": 41.32,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete) com a porta grande",
+   "liga_com": "Aí a porta abriu: a porta grande se abre e entra luz",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.5729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "mi_porta",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 41.93,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.7
+      }
+     ],
+     "x": 0.5,
+     "y": 0.7188,
+     "abre": 0.0
+    },
+    {
+     "idade": "crianca",
+     "pele": "media",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "vestido": "#B58CE8",
+     "saia_simples": true,
+     "sapato": "#7A4A9E",
+     "id": "filha",
+     "tipo": "humano",
+     "escala": 0.85,
+     "acoes": [
+      {
+       "em": 42.38,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.3
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5677,
+     "mao_d": [
+      185,
+      62
+     ],
+     "mao_e": [
+      -185,
+      62
+     ],
+     "mao_tipo": "aberta",
+     "vai_d": [
+      0,
+      14,
+      2.4
+     ],
+     "vai_e": [
+      0,
+      14,
+      2.4
+     ],
+     "passo": true,
+     "expressao": "gargalhada"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 41.32,
+     "faz": "zoom",
+     "para": 1.18,
+     "dur": 1.9,
+     "curva": "suave"
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "vida": false,
+   "passaro": false,
+   "ouro": 1.0,
+   "colunas": [
+    40,
+    1040
+   ]
+  },
+  {
+   "em": 43.23,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete) com a porta grande",
+   "liga_com": "Era a filha dele, correndo: a única coisa colorida e em movimento vem na direção da câmera",
+   "zoom": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "mi_porta",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.5,
+     "y": 0.7188,
+     "abre": 1.0
+    },
+    {
+     "idade": "crianca",
+     "pele": "media",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "vestido": "#B58CE8",
+     "saia_simples": true,
+     "sapato": "#7A4A9E",
+     "id": "filha",
+     "tipo": "humano",
+     "escala": 1.25,
+     "acoes": [
+      {
+       "em": 43.230000000000004,
+       "faz": "escala",
+       "para": 2.0,
+       "dur": 1.7,
+       "curva": "linear"
+      },
+      {
+       "em": 43.230000000000004,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.4688
+       ],
+       "dur": 1.7,
+       "curva": "linear"
+      }
+     ],
+     "x": 0.5,
+     "y": 0.5208,
+     "mao_d": [
+      185,
+      62
+     ],
+     "mao_e": [
+      -185,
+      62
+     ],
+     "mao_tipo": "aberta",
+     "vai_d": [
+      0,
+      14,
+      2.4
+     ],
+     "vai_e": [
+      0,
+      14,
+      2.4
+     ],
+     "passo": true,
+     "expressao": "gargalhada"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 43.230000000000004,
+     "faz": "zoom",
+     "para": 1.14,
+     "dur": 1.7,
+     "curva": "suave"
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "vida": false,
+   "passaro": false,
+   "ouro": 1.0,
+   "colunas": [
+    40,
+    1040
+   ]
+  },
+  {
+   "em": 45.02,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete) com a porta grande",
+   "liga_com": "de braços abertos: close do sorriso dela, braços abertos",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "mi_porta",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.5,
+     "y": 0.7188,
+     "abre": 1.0
+    },
+    {
+     "idade": "crianca",
+     "pele": "media",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "vestido": "#B58CE8",
+     "saia_simples": true,
+     "sapato": "#7A4A9E",
+     "id": "filha",
+     "tipo": "humano",
+     "escala": 2.1,
+     "acoes": [
+      {
+       "em": 45.02,
+       "faz": "escala",
+       "para": 2.45,
+       "dur": 1.3,
+       "curva": "linear"
+      },
+      {
+       "em": 45.02,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.4479
+       ],
+       "dur": 1.3,
+       "curva": "linear"
+      }
+     ],
+     "x": 0.5,
+     "y": 0.4583,
+     "mao_d": [
+      185,
+      62
+     ],
+     "mao_e": [
+      -185,
+      62
+     ],
+     "mao_tipo": "aberta",
+     "vai_d": [
+      0,
+      14,
+      2.4
+     ],
+     "vai_e": [
+      0,
+      14,
+      2.4
+     ],
+     "passo": true,
+     "expressao": "gargalhada"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 45.02,
+     "faz": "zoom",
+     "para": 1.08,
+     "dur": 1.3,
+     "curva": "suave"
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "vida": false,
+   "passaro": false,
+   "ouro": 1.0,
+   "colunas": [
+    40,
+    1040
+   ]
+  },
+  {
+   "em": 46.3,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete), todo dourado",
+   "liga_com": "E ele, sem pensar: de joelhos, olhos abertos e aflitos, as mãos douradas baixas e separadas",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.4167,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.55,
+     "acoes": [],
+     "x": 0.5,
+     "y": 0.4427,
+     "ajoelhado": 1.0,
+     "expressao": "nervoso",
+     "mao_d": [
+      [
+       125,
+       108
+      ],
+      [
+       235,
+       55
+      ],
+      [
+       300,
+       -66
+      ]
+     ],
+     "mao_e": [
+      [
+       -125,
+       108
+      ],
+      [
+       -235,
+       55
+      ],
+      [
+       -300,
+       -66
+      ]
+     ],
+     "k_d": 0.0,
+     "k_e": 0.0,
+     "mao_tipo": "aberta",
+     "mao_ouro": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 46.3,
+     "faz": "zoom",
+     "para": 1.42,
+     "dur": 1.73,
+     "curva": "suave"
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "vida": false,
+   "passaro": false,
+   "ouro": 1.0,
+   "colunas": [
+    40,
+    1040
+   ]
+  },
+  {
+   "em": 47.97,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete), todo dourado",
+   "liga_com": "abriu os braços: os braços de ouro se abrem (corte no meio do movimento)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.4167,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.55,
+     "acoes": [
+      {
+       "em": 48.25,
+       "faz": "expressao",
+       "para": "charmoso"
+      },
+      {
+       "em": 47.99,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 2.0,
+       "dur": 0.56,
+       "curva": "linear"
+      },
+      {
+       "em": 47.99,
+       "faz": "muda",
+       "prop": "k_e",
+       "para": 2.0,
+       "dur": 0.56,
+       "curva": "linear"
+      }
+     ],
+     "x": 0.5,
+     "y": 0.4427,
+     "ajoelhado": 1.0,
+     "expressao": "nervoso",
+     "mao_d": [
+      [
+       125,
+       108
+      ],
+      [
+       235,
+       55
+      ],
+      [
+       300,
+       -66
+      ]
+     ],
+     "mao_e": [
+      [
+       -125,
+       108
+      ],
+      [
+       -235,
+       55
+      ],
+      [
+       -300,
+       -66
+      ]
+     ],
+     "k_d": 0.0,
+     "k_e": 0.0,
+     "mao_tipo": "aberta",
+     "mao_ouro": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 48.03,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 0.47,
+     "curva": "linear"
+    }
+   ],
+   "janela": false,
+   "tocha": false,
+   "vida": false,
+   "passaro": false,
+   "ouro": 1.0,
+   "colunas": [
+    40,
+    1040
+   ]
+  },
+  {
+   "em": 48.5,
+   "cenario": "midas_salao",
+   "paleta": "noite",
+   "lugar": "salão do palácio (colunas, janela com passarinho e cortina, tocha, tapete), todo dourado",
+   "liga_com": "E ele abriu os braços também: corta no meio e volta à mão dourada a um palmo da filha",
+   "zoom": 1.062,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "idade": "adulto",
+     "corpo": "forte",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "barba": true,
+     "tunica": "#1F7A70",
+     "roupa": "#1F7A70",
+     "calca": "#26355C",
+     "sapato": "#6B4128",
+     "manto": "#B23A48",
+     "coroa": true,
+     "manga": "longa",
+     "id": "rei",
+     "tipo": "humano",
+     "escala": 1.7,
+     "acoes": [],
+     "x": 0.7685,
+     "y": 0.5005,
+     "expressao": "surpreso",
+     "sem_piscar": true,
+     "sem_braco": -1,
+     "mao_d": [
+      150,
+      55
+     ],
+     "mao_tipo": "aberta",
+     "mao_ouro": 1.0,
+     "respira": false,
+     "sombra": false
+    },
+    {
+     "id": "braco",
+     "tipo": "mi_braco",
+     "x": 0.5,
+     "y": 0.5,
+     "pts": [
+      [
+       634,
+       819
+      ],
+      [
+       600,
+       905
+      ],
+      [
+       552,
+       968
+      ]
+     ],
+     "ang": 163,
+     "r": 92,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.5,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.8
+      }
+     ],
+     "manga": "#1F7A70",
+     "ouro": 0.45,
+     "de": [
+      612,
+      935
+     ],
+     "u": 0.0
+    },
+    {
+     "id": "filha",
+     "tipo": "mi_menina_costas",
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "x": 0.1667,
+     "y": 0.4417
+    },
+    {
+     "id": "faisca",
+     "tipo": "mi_brilhos",
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "x": 0.3565,
+     "y": 0.5312,
+     "raio": 140,
+     "qtd": 9,
+     "per": 49.333333333333336,
+     "semente": 11
+    },
+    {
+     "id": "gancho",
+     "tipo": "texto",
+     "x": 0.3273,
+     "y": 0.2,
+     "texto": "NÃO TOCA\nNELA, REI!",
+     "tam": 56,
+     "cor": "#FFF8EC",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 48.5,
+     "faz": "zoom",
+     "para": 1.1,
+     "dur": 0.8,
+     "curva": "linear"
+    }
+   ],
+   "vida": false,
+   "janela": true,
+   "jx": 250,
+   "tocha": false,
+   "ouro": 1.0,
+   "passaro": false,
+   "colunas": [
+    40,
+    1040
+   ],
+   "permite_sobre_rosto": false
+  }
+ ]
+}
