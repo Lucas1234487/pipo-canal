@@ -4,7 +4,7 @@ Os pés ficam sempre em y = +338 (mesmo chão para adulto, criança e idoso); a 
 Propriedades em kit2d/CENAS.md (tipo humano)."""
 import math, random
 import cairo
-from estilo import (INK, LW, BRANCO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, path_suave, jitter,
+from estilo import (MISTO, INK, LW, BRANCO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, path_suave, jitter,
                     pts_elipse, pts_ret, ease_in_out, ease_out_back, clamp)
 
 PELES = {"clara": "#F6C9A0", "media": "#D9935F", "morena": "#A8683D", "escura": "#6E4227"}
@@ -15,6 +15,13 @@ CABELO_COR = {"preto": "#231A2B", "castanho": "#5A3420", "loiro": "#E8B84A", "ru
 BOCA_ESCURA = hexc("#6E1A2A")
 LINGUA = hexc("#F0687A")
 AGUA = hexc("#7FD3FF")
+if MISTO:   # estilo misto (03/12): tons de pele e cabelo da mãe do estilo4, mesmas chaves
+    PELES = {"clara": "#F7B6A2", "media": "#E09E7C", "morena": "#B67650", "escura": "#7A4A33"}
+    CABELO_COR.update({"castanho": "#4A2E2A", "castanho_escuro": "#35201D", "preto": "#22203A"})
+    BOCA_ESCURA, LINGUA = hexc("#5B1E33"), hexc("#E8667E")
+M_ROSA = hexc("#FF72A6")
+M_IRIS, M_PUPILA = hexc("#2C3C6E"), hexc("#0E1528")
+M_CELULAR = hexc("#26355C")
 ROSADO = (1.0, 0.36, 0.42)
 T_POSE = 0.38   # segundos da troca suave de pose
 
@@ -36,14 +43,14 @@ def _proporcoes(st):
     P = dict(idade=idade, chao=338.0, lean=0.0, joelho=0.0)
     if idade == "crianca":
         k = 0.70
-        P.update(rx=96, ry=102, hy=228, sy=92, ua=66, fa=60, olho=(38, 23, 27), mao=22, queda=40)
+        P.update(rx=96, ry=102, hy=228, sy=92, ua=66, fa=60, olho=(40, 27, 32) if MISTO else (38, 23, 27), mao=22, queda=40)
         ow, cw, hw, aw, pw, nw = ow * k, cw * k * 1.05, hw * k, aw * 0.85, pw * 0.85, nw * 0.8
         P["hc"] = P["sy"] - 12 - P["ry"]
     else:
-        P.update(rx=88, ry=98, hy=118, sy=-112, ua=112, fa=104, olho=(34, 18, 22), mao=27, queda=66)
+        P.update(rx=88, ry=98, hy=118, sy=-112, ua=112, fa=104, olho=(37, 23, 28) if MISTO else (34, 18, 22), mao=27, queda=66)
         P["hc"] = P["sy"] - 26 - P["ry"]
         if idade == "idoso":
-            P["hc"] += 20; P["lean"] = 0.09; P["joelho"] = 10; P["olho"] = (34, 16, 19)
+            P["hc"] += 20; P["lean"] = 0.09; P["joelho"] = 10; P["olho"] = (37, 21, 25) if MISTO else (34, 16, 19)
     pesc = st.get("pescoco", "normal")
     pesc = {"longo": 40, "curto": -12, "normal": 0}.get(pesc, pesc if isinstance(pesc, (int, float)) else 0)
     P["hc"] -= pesc * (0.6 if idade == "crianca" else 1.0)
@@ -187,7 +194,7 @@ def _linha(ctx, pts, lw, cor, alpha=1.0):
 
 
 def _tubo(ctx, pts, w, cor, sombra=True):
-    if sombra:
+    if sombra and not MISTO:
         ctx.save(); ctx.translate(9, 11); _linha(ctx, pts, w + 10, INK, 0.28); ctx.restore()
     _linha(ctx, pts, w + 10, INK)
     _linha(ctx, pts, w, cor)
@@ -233,11 +240,38 @@ def _mao(ctx, x, y, ang, tipo, pele, r, seed):
         forma(ctx, pts_elipse(r * 0.35, 0, r * 0.8, r * 0.78, 12), pele, sombra=False, lw=4.5, seed=seed + 1, amp=0.5)
         ctx.save(); ctx.translate(r * 0.35, 0); ctx.scale(r * 0.66, r * 0.62); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
         ctx.set_source_rgb(*pele); ctx.fill()
+    elif MISTO:   # relaxada / segura: mão de 4 dedos do estilo4 (dedos na direção do antebraço)
+        _luva4(ctx, r * 0.45, 0, r * 0.86, math.pi / 2, pele)
     else:   # relaxada / segura: luva simples com polegar
         ctx.save(); ctx.rotate(-1.0)
         forma(ctx, pts_ret(r * 0.2, -r * 0.24, r * 0.95, r * 0.48, r * 0.24, 2), pele, sombra=False, lw=4, seed=seed + 9, amp=0.4)
         ctx.restore()
         forma(ctx, pts_elipse(r * 0.45, 0, r * 1.0, r * 0.82, 12), pele, sombra=False, lw=4.5, seed=seed + 1, amp=0.6)
+    ctx.restore()
+
+
+def _shp(ctx, path, fill, shade=None, sh=(-16, -8), lw=4.5):
+    """Forma chapada com meia-lua de sombra interna e contorno marinho (primitiva do estilo4)."""
+    ctx.new_path(); path(ctx); ctx.set_source_rgb(*fill); ctx.fill()
+    if shade:
+        ctx.save(); ctx.new_path(); path(ctx); ctx.clip(); ctx.new_path(); ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        path(ctx); ctx.save(); ctx.translate(*sh); path(ctx); ctx.restore()
+        ctx.set_source_rgb(*shade); ctx.fill(); ctx.restore()
+    ctx.new_path(); path(ctx); ctx.set_line_width(lw); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_source_rgb(*INK); ctx.stroke()
+
+
+def _ell(ctx, x, y, rx, ry):
+    ctx.save(); ctx.translate(x, y); ctx.scale(rx, ry); ctx.new_sub_path(); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.close_path()
+
+
+def _luva4(ctx, x, y, r, rot, pele):
+    """Mão de 4 dedos do estilo4 (dedos para 'cima' no sistema girado por rot)."""
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot)
+    for k in range(4):
+        a = -math.pi * (0.2 + 0.2 * k)
+        fx, fy = math.cos(a) * r * 0.78, math.sin(a) * r * 0.78
+        _shp(ctx, lambda c, fx=fx, fy=fy: _ell(c, fx, fy, r * 0.3, r * 0.42), pele, lw=3.5)
+    _shp(ctx, lambda c: _ell(c, 0, 0, r, r * 0.9), pele, escurece(pele, 0.12), (-r * .3, -r * .2), lw=4)
     ctx.restore()
 
 
@@ -324,7 +358,7 @@ def _cachos(P, r, n, raio, a0=150, a1=390):
 
 
 def _bolhas(ctx, lobos, cor, seed, sombra=True):
-    if sombra:
+    if sombra and not MISTO:
         for x, y, r in lobos:
             ctx.new_sub_path(); ctx.arc(x + 9, y + 11, r, 0, 2 * math.pi)
         ctx.set_source_rgba(*INK, 0.28); ctx.fill()
@@ -665,15 +699,23 @@ def _olho(ctx, cx, cy, rx, ry, lado, look, e, lid, cor_lid, seed, iris=None):
     if e.get("coracao"):
         _coracao(ctx, px, py + 2, pr * 1.05, hexc("#FF3D6E"), lw=3)
     else:
-        if iris:   # íris colorida com pupila menor (olhar de personagem bonito)
+        if MISTO:   # estilo4: íris (azul-marinho ou a cor pedida), pupila, brilho grande e brilho pequeno
+            pr = rx * 0.6 * e.get("pup", 1.0)
+            px, py = cx + look[0] * (rx - pr) * 0.9, cy + look[1] * (ry - pr) * 0.9
+            ctx.arc(px, py, pr, 0, 2 * math.pi); ctx.set_source_rgb(*(iris or M_IRIS)); ctx.fill()
+            ctx.arc(px, py, pr * 0.58, 0, 2 * math.pi); ctx.set_source_rgb(*M_PUPILA); ctx.fill()
+            ctx.arc(px - pr * 0.32, py - pr * 0.38, pr * 0.36, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.fill()
+            ctx.arc(px + pr * 0.35, py + pr * 0.3, pr * 0.17, 0, 2 * math.pi); ctx.fill()
+        elif iris:   # íris colorida com pupila menor (olhar de personagem bonito)
             ctx.arc(px, py, pr * 1.05, 0, 2 * math.pi); ctx.set_source_rgb(*iris); ctx.fill_preserve()
             ctx.set_source_rgb(*INK); ctx.set_line_width(3); ctx.stroke()
             ctx.arc(px, py + pr * 0.15, pr * 0.7, 0, math.pi); ctx.set_source_rgba(*clareia(iris, 0.35), 0.6); ctx.fill()
             ctx.arc(px, py, pr * 0.52, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
         else:
             ctx.arc(px, py, pr, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
-        ctx.arc(px - pr * 0.35, py - pr * 0.4, pr * (0.42 if e.get("brilho") else 0.3), 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.fill()
-        if e.get("brilho"):
+        if not MISTO:
+            ctx.arc(px - pr * 0.35, py - pr * 0.4, pr * (0.42 if e.get("brilho") else 0.3), 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.fill()
+        if e.get("brilho") and not MISTO:
             ctx.arc(px + pr * 0.35, py + pr * 0.35, pr * 0.16, 0, 2 * math.pi); ctx.fill()
     xi, xo = cx - lado * (rx + 3), cx + lado * (rx + 3)
     tilt = e.get("tilt", 0.0)
@@ -725,7 +767,7 @@ def _olho_bonito(ctx, cx, cy, rx, ry, lado, look, e, lid, cor_lid, seed, iris, s
         return cima, baixo
 
     cima, baixo = contorno()
-    if sombra_olho:   # sombra suave na pálpebra
+    if sombra_olho and not MISTO:   # sombra suave na pálpebra
         gr = cairo.RadialGradient(cx + lado * rx * 0.2, cy - ry * 0.5, 2, cx + lado * rx * 0.2, cy - ry * 0.5, rx * 1.25)
         gr.add_color_stop_rgba(0, *sombra_olho, 0.5); gr.add_color_stop_rgba(1, *sombra_olho, 0)
         ctx.set_source(gr); ctx.arc(cx + lado * rx * 0.2, cy - ry * 0.5, rx * 1.25, 0, 2 * math.pi); ctx.fill()
@@ -747,16 +789,21 @@ def _olho_bonito(ctx, cx, cy, rx, ry, lado, look, e, lid, cor_lid, seed, iris, s
     if e.get("coracao"):
         _coracao(ctx, px, py + 2, ir * 0.8, hexc("#FF3D6E"), lw=3)
     else:
-        gi = cairo.RadialGradient(px, py + ir * 0.35, ir * 0.1, px, py, ir)
-        gi.add_color_stop_rgb(0, *clareia(iris, 0.55)); gi.add_color_stop_rgb(0.55, *iris); gi.add_color_stop_rgb(1, *escurece(iris, 0.45))
-        ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.set_source(gi); ctx.fill()
-        for k in range(10):   # raios finos da íris
+        if MISTO:   # chapado: íris de cor única com um anel mais claro embaixo
+            ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.set_source_rgb(*iris); ctx.fill()
+            ctx.arc(px, py + ir * 0.2, ir * 0.72, 0.15, math.pi - 0.15); ctx.set_source_rgb(*clareia(iris, 0.3)); ctx.fill()
+        else:
+            gi = cairo.RadialGradient(px, py + ir * 0.35, ir * 0.1, px, py, ir)
+            gi.add_color_stop_rgb(0, *clareia(iris, 0.55)); gi.add_color_stop_rgb(0.55, *iris); gi.add_color_stop_rgb(1, *escurece(iris, 0.45))
+            ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.set_source(gi); ctx.fill()
+        for k in range(0 if MISTO else 10):   # raios finos da íris
             a = 2 * math.pi * k / 10 + 0.2
             _linha(ctx, [(px + math.cos(a) * ir * 0.5, py + math.sin(a) * ir * 0.5), (px + math.cos(a) * ir * 0.85, py + math.sin(a) * ir * 0.85)], 1.6, clareia(iris, 0.35), 0.5)
-        ctx.save(); ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.clip()
-        gs = cairo.LinearGradient(0, py - ir, 0, py)
-        gs.add_color_stop_rgba(0, *escurece(iris, 0.7), 0.75); gs.add_color_stop_rgba(1, *escurece(iris, 0.7), 0)
-        ctx.set_source(gs); ctx.paint(); ctx.restore()
+        if not MISTO:
+            ctx.save(); ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.clip()
+            gs = cairo.LinearGradient(0, py - ir, 0, py)
+            gs.add_color_stop_rgba(0, *escurece(iris, 0.7), 0.75); gs.add_color_stop_rgba(1, *escurece(iris, 0.7), 0)
+            ctx.set_source(gs); ctx.paint(); ctx.restore()
         ctx.arc(px, py, ir, 0, 2 * math.pi); ctx.set_source_rgb(*escurece(iris, 0.6)); ctx.set_line_width(3); ctx.stroke()
         ctx.arc(px, py + ir * 0.05, ir * 0.42, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
         ctx.save(); ctx.translate(px - ir * 0.36, py - ir * 0.38); ctx.rotate(-0.5); ctx.scale(ir * 0.3, ir * 0.22)
@@ -764,9 +811,10 @@ def _olho_bonito(ctx, cx, cy, rx, ry, lado, look, e, lid, cor_lid, seed, iris, s
         ctx.arc(px + ir * 0.38, py + ir * 0.36, ir * 0.12, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.9); ctx.fill()
         if e.get("brilho"):
             ctx.arc(px - ir * 0.05, py + ir * 0.5, ir * 0.07, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.8); ctx.fill()
-    gsh = cairo.LinearGradient(0, cy - ry * 1.1, 0, cy - ry * 0.2)   # sombra da pálpebra no branco do olho
-    gsh.add_color_stop_rgba(0, *INK, 0.22); gsh.add_color_stop_rgba(1, *INK, 0)
-    ctx.set_source(gsh); ctx.paint()
+    if not MISTO:
+        gsh = cairo.LinearGradient(0, cy - ry * 1.1, 0, cy - ry * 0.2)   # sombra da pálpebra no branco do olho
+        gsh.add_color_stop_rgba(0, *INK, 0.22); gsh.add_color_stop_rgba(1, *INK, 0)
+        ctx.set_source(gsh); ctx.paint()
     desce = 2 * ry * max(0.0, lid - 0.08) * 0.9
     tampa, _ = contorno(desce)
     if desce > 1:
@@ -1014,14 +1062,14 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
     if nome == "nervoso":
         look = (look[0] + 0.5 * math.sin(t * 7.0), look[1])
     lid = st.get("palpebra")
-    lid = e.get("lid", 0.1) if not isinstance(lid, (int, float)) else lid
+    lid = e.get("lid", 0.1) * (0.45 if MISTO else 1.0) if not isinstance(lid, (int, float)) else lid   # misto: olho mais aberto, como no estilo4
     r = random.Random(seed)
     tt = r.uniform(0.4, 1.8)
     while tt < t + 1:   # piscar: a cada 2,2 a 3,6 s
         if tt <= t < tt + 0.13:
             lid = 1.0
         tt += r.uniform(2.2, 3.6)
-    cor_lid = escurece(pele, 0.2)
+    cor_lid = escurece(pele, 0.07 if MISTO else 0.2)
     my = hc + ry * (0.52 if crianca else 0.56)
     # ASSINATURA: bochecha-grão (grãozinho de milho rosado em cada bochecha, sempre)
     corado = e.get("corado", 0.0) + (0.15 if crianca else 0.0) + (0.25 if st.get("blush") else 0.0)
@@ -1031,7 +1079,11 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
             ctx.save(); ctx.translate(cx, cy); ctx.scale(30, 17); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
             ctx.set_source_rgba(*ROSADO, min(0.55, corado * 0.6)); ctx.fill()
         gw = 18 if st.get("olhos") == "marcantes" else 24
-        _grao(ctx, cx, cy, gw, gw * 0.75, ROSADO, giro=-sx * 0.3, alpha=0.5 + min(0.35, corado * 0.4), contorno=0.2)
+        if MISTO:   # estilo4: bochecha rosa chapada (elipse), mais forte quando corado
+            ctx.save(); ctx.translate(cx, cy); ctx.scale(20, 12); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
+            ctx.set_source_rgba(*M_ROSA, 0.42 + min(0.3, corado * 0.35)); ctx.fill()
+        else:
+            _grao(ctx, cx, cy, gw, gw * 0.75, ROSADO, giro=-sx * 0.3, alpha=0.5 + min(0.35, corado * 0.4), contorno=0.2)
         if nome == "envergonhado":
             for i in (-1, 0, 1):
                 x0 = cx + i * 13
@@ -1193,6 +1245,8 @@ def _oculos(ctx, P, cor, tipo="redondo"):
         return
     grosso = tipo == "fundo_de_garrafa"
     r = ery + (12 if grosso else 9)
+    if MISTO:
+        r = min(r, ex - 3)
     for sx in (-1, 1):
         ctx.arc(sx * ex, ey, r, 0, 2 * math.pi); ctx.set_source_rgba(0.85, 0.95, 1, 0.22); ctx.fill_preserve()
         ctx.set_line_width(10 if grosso else 5.5); ctx.set_source_rgb(*cor); ctx.stroke()
@@ -1452,7 +1506,8 @@ def _calca_alta(ctx, P, calca, sapato, cinto, seed):
             (kx + pw * 1.0, hy + L * 0.5), (ax + pw * 0.62, chao - 4), (ax - pw * 0.6, chao - 4), (kx - pw * 0.8, hy + L * 0.5 - 6),
             (5, hy + L * 0.28), (0, hy + 48)]
     pts = lado + [(-x, y) for x, y in reversed(lado[:-1])]
-    ctx.save(); ctx.translate(9, 11); path_suave(ctx, pts); ctx.set_source_rgba(*INK, 0.28); ctx.fill(); ctx.restore()
+    if not MISTO:
+        ctx.save(); ctx.translate(9, 11); path_suave(ctx, pts); ctx.set_source_rgba(*INK, 0.28); ctx.fill(); ctx.restore()
     forma(ctx, pts, calca, sombra=False, sombreado=0.08, seed=seed, amp=0.3)
     claro, esc = clareia(calca, 0.32), escurece(calca, 0.3)
     for sx in (-1, 1):
@@ -1497,7 +1552,7 @@ def _pernas(ctx, P, ks, calca, sapato, seed, canela=None):
                 traco(ctx, [(sx * hw * 0.97, hy + 30), (sx * (hw * 0.4 + pw * 0.95), hy + (chao - hy) * 0.5), (sx * (hw * 0.4 + pw * 0.6), chao - 20)],
                       lw=3, cor=clareia(calca, 0.3), seed=seed + 4 + sx, amp=0.3, alpha=0.8)
     elif ks < 0.25:   # em pé: as duas pernas num traço só cada
-        for (_, Hh, Kk, Aa) in out:
+        for (_, Hh, Kk, Aa) in ([] if MISTO else out):
             ctx.save(); ctx.translate(9, 11); _linha(ctx, [Hh, Kk, Aa], pw * 2 + 10, INK, 0.28); ctx.restore()
         for (_, Hh, Kk, Aa) in out:
             _linha(ctx, [Hh, Kk, Aa], pw * 2 + 10, INK)
@@ -1580,6 +1635,12 @@ def _tronco(ctx, P, roupa, pele, seed, estampa=None, cintura=None, cinto=None, g
         forma(ctx, [(-nw - 2, sy - 6), (0, sy + 20), (nw + 2, sy - 6)], pele, sombra=False, lw=4.5, seed=seed + 1, amp=0.4)
     if not cintura:
         traco(ctx, [(-hw * 0.9, hy + 18), (0, hy + 24), (hw * 0.9, hy + 18)], lw=3, alpha=0.35, seed=seed + 2, amp=0.4)
+    if MISTO:   # estilo4: duas dobras do tecido, chapadas, na cor da roupa escurecida
+        dob = escurece(roupa, 0.2)
+        for sx, y0, d in ((-1, meio - 6, 1), (1, meio + 10, -1)):
+            x0 = sx * cw * 0.62
+            ctx.move_to(x0, y0); ctx.curve_to(x0 + d * 10, y0 + 18, x0 + d * 10, y0 + 18, x0 + d * 4, y0 + 40)
+            ctx.set_line_width(5); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_source_rgb(*dob); ctx.stroke()
 
 
 def _saia(ctx, P, cor, t, seed, cinto=None):
@@ -1812,13 +1873,13 @@ def desenha_humano2(ctx, st, t, seed):
     _extras(ctx, P, st, t)
     ctx.restore()
     if st.get("segura") == "celular" and pose in ("em_pe", "sentado"):
-        if st.get("olhar") == "celular":   # brilho da tela no rosto
+        if st.get("olhar") == "celular" and not MISTO:   # brilho da tela no rosto
             g = cairo.RadialGradient(0, P["hc"] + 30, 10, 0, P["hc"] + 30, P["rx"] * 1.3)
             g.add_color_stop_rgba(0, 0.6, 0.95, 1, 0.16); g.add_color_stop_rgba(1, 0.6, 0.95, 1, 0)
             ctx.set_source(g); ctx.arc(0, P["hc"], P["rx"] * 1.05, 0, 2 * math.pi); ctx.fill()
         ctx.save(); ctx.translate(0, P["sy"] + 0.95 * P["ua"] - 20); ctx.rotate(-0.05)
         cw_, ch_ = (100, 160) if idade != "crianca" else (80, 128)
-        forma(ctx, pts_ret(-cw_ / 2, -ch_ / 2, cw_, ch_, 16), hexc("#3A2E52"), sombra=True, lw=5, seed=seed + 33, sombra_off=(6, 8))
+        forma(ctx, pts_ret(-cw_ / 2, -ch_ / 2, cw_, ch_, 16), M_CELULAR if MISTO else hexc("#3A2E52"), sombra=True, lw=5, seed=seed + 33, sombra_off=(6, 8))
         ctx.arc(-cw_ * 0.28, -ch_ * 0.36, 8, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
         if st.get("tela"):   # conteúdo da tela do celular na mão (cozinha_m: chamada, story, msgs, agenda, filha, grupo)
             import cozinha_m
