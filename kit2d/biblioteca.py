@@ -160,6 +160,8 @@ def _bracos(ctx, st, seed, cor, ombro=(106, -10), dy=0):
 
 
 def desenha_pipo_espiga(ctx, st, t, seed):
+    if MISTO:
+        return _m_pipo_espiga(ctx, st, t, seed)
     corpo = _corpo_espiga()
     # sombra chapada
     if not MISTO:
@@ -222,6 +224,8 @@ def _pipoca_lobos():
 
 
 def desenha_pipoca(ctx, st, t, seed):
+    if MISTO:
+        return _m_pipoca(ctx, st, t, seed)
     lob = _pipoca_lobos()
     tran = [(-170, -230, 52), (-205, -175, 42), (-205, -270, 40), (170, -230, 52), (205, -175, 42), (205, -270, 40)]
     todos = lob + tran
@@ -256,6 +260,243 @@ def desenha_pipoca(ctx, st, t, seed):
     traco(ctx, [(22, -174 - up * 0.5), (54, -184 - up), (84, -174 - up * 0.6)], lw=7, seed=seed + 31)
     boca(ctx, st.get("boca", "o"), 4, -30, 1.0, seed + 32)
     _bracos(ctx, st, seed, PIPOCA, ombro=(176, 10), dy=60)   # braços da pipoca: segura e aponta como a espiga
+    return {"corpo": (-250, -320, 250, 200), "rosto": (-100, -210, 100, -10)}
+
+
+# ============================ PIPO NO ESTILO MISTO (03/12) ============================
+# Desenho da Pipo do estilo4_misto aprovado: espiga com grãos em dois tons, palha, laço rosa, olhos grandes com íris
+# e dois brilhos, bochechas, luvas de 4 dedos e pezinhos laranja. Corpo em coordenadas da referência (escala 1,55),
+# rosto em coordenadas locais, mais alto que na referência para caber o celular. Mesmo apoio (pés em y ~ +284).
+M_ESC, M_BASE = 1.55, 272.0
+M_YEL, M_YEL_D, M_YEL_L = hexc("#F5C033"), hexc("#DDA21F"), hexc("#FFD663")
+M_VERDE, M_VERDE_D = hexc("#5BB86A"), hexc("#3F9A55")
+M_ROSA, M_ROSA_D = hexc("#FF72A6"), hexc("#E2508A")
+M_LUVA, M_LUVA_D = hexc("#FFF8EE"), hexc("#E3D6C0")
+M_PE, M_PE_D = hexc("#F28A3A"), hexc("#D06E22")
+M_BOCA, M_LINGUA = hexc("#5B1E33"), hexc("#E8667E")
+M_SEDA = hexc("#FCE7A6")
+M_IRIS, M_PUPILA = hexc("#2C3C6E"), hexc("#0E1528")
+M_CELULAR = hexc("#26355C")
+M_PIPOCA, M_PIPOCA_D = hexc("#FFF6E4"), hexc("#EAD7B4")
+
+
+def _m_ell(c, x, y, rx, ry):
+    c.save(); c.translate(x, y); c.scale(rx, ry); c.new_sub_path(); c.arc(0, 0, 1, 0, 2 * math.pi); c.restore(); c.close_path()
+
+
+def _m_rr(c, x, y, w, h, r):
+    r = min(r, w / 2, h / 2)
+    c.new_sub_path(); c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()
+
+
+def _m_shp(c, path, fill, shade=None, sh=(-16, -8), lw=5.0, stroke=True):
+    """Forma chapada com sombra interna (meia-lua) e contorno fino azul-marinho, como no estilo4."""
+    c.new_path(); path(c); c.set_source_rgb(*fill); c.fill()
+    if shade:
+        c.save(); c.new_path(); path(c); c.clip(); c.new_path(); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        path(c); c.save(); c.translate(*sh); path(c); c.restore()
+        c.set_source_rgb(*shade); c.fill(); c.restore()
+    if stroke:
+        c.new_path(); path(c); c.set_line_width(lw); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_source_rgb(*INK); c.stroke()
+
+
+def _m_tubo(c, pts, w, fill, lw=5.0):
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    for ww, cc in ((w + 2 * lw, INK), (w, fill)):
+        c.new_path(); c.move_to(*pts[0])
+        if len(pts) == 3:
+            c.curve_to(*pts[1], *pts[1], *pts[2])
+        else:
+            [c.line_to(*p) for p in pts[1:]]
+        c.set_line_width(ww); c.set_source_rgb(*cc); c.stroke()
+
+
+def _m_luva(c, x, y, r, rot=0.0, fill=M_LUVA, shade=M_LUVA_D, aponta=False):
+    """Luva de 4 dedos (dedos para 'cima' no sistema girado por rot). aponta: um dedo comprido esticado."""
+    c.save(); c.translate(x, y); c.rotate(rot)
+    if aponta:
+        _m_shp(c, lambda c: _m_rr(c, -r * 0.24, -r * 2.05, r * 0.48, r * 1.4, r * 0.24), fill, lw=4)
+    else:
+        for k in range(4):
+            a = -math.pi * (0.2 + 0.2 * k) - 0.0
+            fx, fy = math.cos(a) * r * 0.78, math.sin(a) * r * 0.78
+            _m_shp(c, lambda c, fx=fx, fy=fy: _m_ell(c, fx, fy, r * 0.3, r * 0.42), fill, lw=4)
+    _m_shp(c, lambda c: _m_ell(c, 0, 0, r, r * 0.9), fill, shade, (-r * .3, -r * .2), lw=4.5)
+    c.restore()
+
+
+def _m_olho(c, x, y, rx, ry, look, lid, cor_lid, pr):
+    """Olho do estilo4: branco, íris azul-marinho, pupila, brilho grande e brilho pequeno; pálpebra da cor do corpo."""
+    if lid >= 0.97:   # fechado (piscada): a pálpebra cobre tudo e fica um risco curvo
+        _m_shp(c, lambda c: _m_ell(c, x, y, rx, ry), cor_lid, lw=4.5)
+        c.new_path(); c.move_to(x - rx * 0.85, y + ry * 0.05); c.curve_to(x - rx * 0.3, y + ry * 0.4, x + rx * 0.3, y + ry * 0.4, x + rx * 0.85, y + ry * 0.05)
+        c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgb(*INK); c.stroke()
+        return
+    _m_shp(c, lambda c: _m_ell(c, x, y, rx, ry), (1, 0.995, 0.975), lw=4.5)
+    c.save(); c.new_path(); _m_ell(c, x, y, rx, ry); c.clip()
+    px, py = x + look[0] * (rx - pr), y + look[1] * (ry - pr)
+    c.new_path(); _m_ell(c, px, py, pr, pr); c.set_source_rgb(*M_IRIS); c.fill()
+    c.new_path(); _m_ell(c, px, py, pr * .58, pr * .58); c.set_source_rgb(*M_PUPILA); c.fill()
+    c.new_path(); _m_ell(c, px - pr * .32, py - pr * .38, pr * .36, pr * .36); c.set_source_rgb(1, 1, 1); c.fill()
+    c.new_path(); _m_ell(c, px + pr * .35, py + pr * .3, pr * .17, pr * .17); c.set_source_rgb(1, 1, 1); c.fill()
+    if lid > 0.02:
+        yl = y - ry + 2 * ry * lid
+        c.new_path(); c.rectangle(x - rx - 5, y - ry - 5, 2 * rx + 10, yl - (y - ry) + 5); c.set_source_rgb(*cor_lid); c.fill()
+        c.new_path(); c.move_to(x - rx, yl); c.line_to(x + rx, yl); c.set_line_width(4.5); c.set_source_rgb(*INK); c.stroke()
+    c.restore()
+    c.new_path(); _m_ell(c, x, y, rx, ry); c.set_line_width(4.5); c.set_source_rgb(*INK); c.stroke()
+
+
+def _m_boca(c, tipo, x, y, k=1.0):
+    """Bocas do estilo4 (escala k): o (boca aberta com língua), sorriso (aberto), sorriso_torto, triste, reta."""
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    if tipo == "o":
+        _m_shp(c, lambda c: _m_ell(c, x, y, 18 * k, 26 * k), M_BOCA, lw=4.5)
+        c.save(); c.new_path(); _m_ell(c, x, y, 18 * k, 26 * k); c.clip()
+        c.new_path(); _m_ell(c, x, y + 17 * k, 11 * k, 7 * k); c.set_source_rgb(*M_LINGUA); c.fill(); c.restore()
+    elif tipo == "sorriso":
+        p = lambda c: (c.move_to(x - 36 * k, y - 8 * k), c.curve_to(x - 18 * k, y + 32 * k, x + 18 * k, y + 32 * k, x + 36 * k, y - 8 * k), c.close_path())
+        _m_shp(c, p, M_BOCA, lw=4.5)
+        c.save(); c.new_path(); p(c); c.clip()
+        c.new_path(); _m_ell(c, x, y + 20 * k, 14 * k, 8 * k); c.set_source_rgb(*M_LINGUA); c.fill(); c.restore()
+    else:
+        pts = {"sorriso_torto": ((-26, 2), (2, 10), (28, -12)), "triste": ((-24, 10), (0, -6), (24, 10))}.get(tipo, ((-20, 2), (0, 4), (20, 0)))
+        (a, b), (m0, m1), (e, f) = pts
+        c.new_path(); c.move_to(x + a * k, y + b * k); c.curve_to(x + m0 * k, y + m1 * k, x + m0 * k, y + m1 * k, x + e * k, y + f * k)
+        c.set_line_width(6.5); c.set_source_rgb(*INK); c.stroke()
+
+
+def _m_bochechas(c, xs, y, rx=26, ry=15):
+    for x in xs:
+        c.new_path(); _m_ell(c, x, y, rx, ry); c.set_source_rgba(*M_ROSA, 0.5); c.fill()
+
+
+def _m_laco(c, x, y, esc, giro):
+    c.save(); c.translate(x, y); c.rotate(giro); c.scale(esc, esc)
+    for sx in (-1, 1):
+        _m_shp(c, lambda c, sx=sx: (c.move_to(0, 0), c.curve_to(sx * 20, -34, sx * 56, -30, sx * 52, 0), c.curve_to(sx * 56, 30, sx * 20, 34, 0, 0), c.close_path()),
+               M_ROSA, M_ROSA_D, (0, 8), lw=4.5 / esc)
+    _m_shp(c, lambda c: _m_ell(c, 0, 0, 12, 12), M_ROSA, lw=4.5 / esc)
+    c.restore()
+
+
+def _m_sobrancelhas(c, st, xs, y, rx):
+    """Só quando o roteiro pede (chave 'sobrancelha'): a da direita sobe com o valor (desconfiada)."""
+    if "sobrancelha" not in st:
+        return
+    sob = st.get("sobrancelha") or 0.0
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for sx, up in ((-1, 0.0), (1, 14 + 22 * sob)):
+        x = sx * xs
+        c.new_path(); c.move_to(x - rx * 0.7, y + 2 - up * 0.4); c.curve_to(x - rx * 0.25, y - 12 - up, x + rx * 0.25, y - 12 - up, x + rx * 0.7, y - up * 0.6)
+        c.set_line_width(7); c.set_source_rgb(*INK); c.stroke()
+
+
+def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
+    """Braços em tubo com luva (espiga e pipoca). Mesmas chaves de _bracos: segura celular, aponta_para, pose apontando."""
+    ox, oy = ombro
+    segura = st.get("segura")
+    if segura == "celular":
+        cy = 120 + dy
+        for sx in (-1, 1):
+            _m_tubo(c, [(sx * ox, oy), (sx * (ox - 10), cy + 10), (sx * 56, cy + 40)], 28, cor)
+        c.save(); c.translate(0, cy); c.rotate(-0.06)
+        _m_shp(c, lambda c: _m_rr(c, -64, -100, 128, 200, 22), M_CELULAR, lw=5)
+        c.new_path(); _m_ell(c, -32, -74, 8, 8); c.set_source_rgb(*INK); c.fill()
+        c.restore()
+        for sx in (-1, 1):
+            _m_luva(c, sx * 56, cy + 40, mao_r * 0.85, sx * 0.5)
+        return
+    ap = st.get("aponta_para") or ([1, -0.35] if st.get("pose") == "apontando" else None)
+    lado = (1 if ap[0] >= 0 else -1) if ap else 0
+    bal = math.sin(st.get("_t", 0.0) * 2.4) * 6
+    for sx in (-1, 1):
+        if sx == lado:
+            n = math.hypot(*ap) or 1; ux, uy = ap[0] / n, ap[1] / n
+            sxp, syp = sx * ox, oy
+            hx, hy = sxp + ux * 150, syp + uy * 150
+            _m_tubo(c, [(sxp, syp), (sxp + ux * 75 - uy * 12 * sx, syp + uy * 75 + ux * 12 * sx), (hx, hy)], 28, cor)
+            _m_luva(c, hx + ux * 8, hy + uy * 8, mao_r, math.atan2(uy, ux) + math.pi / 2, aponta=True)
+        else:
+            ex, ey = sx * (ox + 46), oy + 64 + bal * 0.5
+            hx, hy = sx * (ox + 40), oy + 132 + bal
+            _m_tubo(c, [(sx * ox, oy), (ex, ey), (hx, hy)], 28, cor)
+            _m_luva(c, hx, hy + 8, mao_r, math.pi + sx * 0.25)
+
+
+def _m_pipo_espiga(ctx, st, t, seed):
+    c = ctx
+    look = LOOK.get(st.get("olhar", "camera"), (0, 0)); look = (look[0] * 0.6, look[1] * 0.6)
+    lid = max(piscada(t, seed, st.get("palpebra", 0.0)), st.get("_pisca", 0))
+    c.save(); c.translate(0, M_BASE); c.scale(M_ESC, M_ESC)
+    for sx in (-1, 1):   # pezinhos
+        _m_shp(c, lambda c, sx=sx: _m_ell(c, sx * 36, -8, 32, 15), M_PE, M_PE_D, (-8, -5), lw=4.5 / M_ESC)
+    for i, a in enumerate((-1.0, -0.5, 0.0, 0.5, 1.0)):   # seda do milho
+        sw = math.sin(t * 2.2 + i + seed) * 6
+        p0, p1, p2 = (a * 20, -340), (a * 60 + sw, -392 - (i % 2) * 14), (a * 95 + sw, -392 - (i % 3) * 8)
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        for ww, cc in ((14, INK), (7, M_SEDA)):
+            c.new_path(); c.move_to(*p0); c.curve_to(p0[0], p1[1], p1[0], p1[1] - 8, p2[0], p2[1])
+            c.set_line_width(ww); c.set_source_rgb(*cc); c.stroke()
+    body = lambda c: _m_ell(c, 0, -180, 88, 172)
+    _m_shp(c, body, M_YEL, M_YEL_D, (-26, -6), stroke=False)
+    c.save(); c.new_path(); body(c); c.clip()   # grãos (da boca para baixo)
+    for r_i, yy in enumerate(range(-118, 0, 30)):
+        for k in range(-3, 4):
+            xx = k * 30 + (15 if r_i % 2 else 0)
+            c.new_path(); _m_rr(c, xx - 12, yy - 12, 24, 24, 8); c.set_source_rgb(*M_YEL_D); c.fill()
+            c.new_path(); _m_rr(c, xx - 10, yy - 11, 20, 20, 7); c.set_source_rgb(*M_YEL_L); c.fill()
+    c.restore()
+    c.new_path(); body(c); c.set_line_width(5.5 / M_ESC); c.set_source_rgb(*INK); c.stroke()
+    for sx in (-1, 1):   # palha
+        def leaf(c, sx=sx):
+            c.move_to(sx * 6, -12); c.curve_to(sx * 140, -20, sx * 150, -130, sx * 104, -214)
+            c.curve_to(sx * 84, -140, sx * 50, -80, sx * 6, -12); c.close_path()
+        _m_shp(c, leaf, M_VERDE, M_VERDE_D, (-sx * 20, 0), lw=5.0 / M_ESC)
+        c.new_path(); c.move_to(sx * 22, -30); c.curve_to(sx * 80, -50, sx * 100, -110, sx * 100, -160)
+        c.set_line_width(4 / M_ESC + 1.2); c.set_source_rgb(*M_VERDE_D); c.stroke()
+    c.restore()
+    _m_laco(c, -80, -248, 1.3, -0.4)
+    # rosto (coordenadas locais): olhos grandes quase encostados, bochechas e boca
+    ex, ey, erx, ery = 54, -128, 50, 62
+    pr = 20
+    for sx in (-1, 1):
+        _m_olho(c, sx * ex, ey, erx, ery, look, lid, M_YEL, pr)
+    _m_sobrancelhas(c, st, ex, ey - ery - 14, erx)
+    _m_bochechas(c, (-100, 100), ey + 82, 26, 15)
+    _m_boca(c, st.get("boca", "reta"), 0, ey + 98, 1.15)
+    _m_bracos(c, st, M_YEL, (118, 52), 30)
+    return {"corpo": (-170, -360, 170, 290), "rosto": (-112, -200, 112, ey + 132)}
+
+
+def _m_pipoca(ctx, st, t, seed):
+    c = ctx
+    lob = _pipoca_lobos()
+    tran = [(-170, -230, 52), (-205, -175, 42), (-205, -270, 40), (170, -230, 52), (205, -175, 42), (205, -270, 40)]
+    todos = lob + tran
+    for x, y, rr in todos:   # contorno da união
+        c.new_sub_path(); c.arc(x, y, rr + 2.75, 0, 2 * math.pi)
+    c.set_source_rgb(*INK); c.fill()
+    for x, y, rr in todos:
+        c.new_sub_path(); c.arc(x, y, rr - 2.75, 0, 2 * math.pi)
+    c.set_source_rgb(*M_PIPOCA); c.fill()
+    for i, (x, y, rr) in enumerate(todos):   # dobrinhas
+        a = 0.6 + i
+        c.new_path(); c.arc(x, y, rr * 0.62, a, a + 0.7)
+        c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgb(*M_PIPOCA_D); c.stroke()
+    for sx in (-1, 1):   # laços da maria-chiquinha
+        _m_laco(c, sx * 128, -215, 0.85, sx * 0.3)
+    _m_shp(c, lambda c: (c.move_to(-50, 168), c.line_to(0, 150), c.line_to(50, 168), c.line_to(30, 196), c.line_to(-30, 196), c.close_path()),
+           M_PE, M_PE_D, (-8, -4), lw=4.5)
+    look = LOOK.get(st.get("olhar", "camera"), (0, 0)); look = (look[0] * 0.6, look[1] * 0.6)
+    lid = max(piscada(t, seed, st.get("palpebra", 0.0)), st.get("_pisca", 0))
+    for sx in (-1, 1):
+        _m_olho(c, sx * 46, -112, 42, 52, look, lid, M_PIPOCA, 17)
+    _m_sobrancelhas(c, st, 46, -112 - 52 - 12, 42)
+    _m_bochechas(c, (-92, 92), -40, 24, 14)
+    _m_boca(c, st.get("boca", "o"), 0, -26, 1.0)
+    _m_bracos(c, st, M_PIPOCA, (176, 10), 28, dy=-20)
     return {"corpo": (-250, -320, 250, 200), "rosto": (-100, -210, 100, -10)}
 
 
