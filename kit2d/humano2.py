@@ -163,8 +163,8 @@ def _bracos_pose(pose, P, st, t, sx, seed):
     bal = math.sin(t * 2.2 + sx + seed) * 0.05
     xm = max(P["ow"] + 6, P["hw"] + P["aw"] * 0.5 + 10) if P.get("curvas") else P["ow"] + 6   # curvilineo: a mão passa por fora do quadril
     if MISTO:   # estilo4: cotovelo levemente dobrado para fora, mão afastada do quadril
-        abre = 0.26 + (0.1 if P.get("curvas") else 0.0)   # cotovelo para fora, mão voltando um pouco para o quadril
-        return math.pi / 2 - sx * abre + bal, math.pi / 2 + sx * 0.1 + bal * 1.6, "relaxada"
+        abre = 0.34 + (0.08 if P.get("curvas") else 0.0)   # cotovelo para fora, mão voltando um pouco para o quadril
+        return math.pi / 2 - sx * abre + bal, math.pi / 2 + sx * 0.05 + bal * 1.6, "relaxada"
     a1, a2 = _ik(S, (sx * xm, P["sy"] + 24 + (a + b) * 0.97), a, b, -sx)
     return a1 + bal, a2 + bal * 1.6, "relaxada"
 
@@ -280,8 +280,8 @@ def _luva4(ctx, x, y, r, rot, pele):
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot)
     for k in range(4):
         a = -math.pi * (0.22 + 0.19 * k)
-        fx, fy = math.cos(a) * r * 0.86, math.sin(a) * r * 0.86
-        _shp(ctx, lambda c, fx=fx, fy=fy: _ell(c, fx, fy, r * 0.31, r * 0.46), pele, lw=3.5)
+        fx, fy = math.cos(a) * r * 0.9, math.sin(a) * r * 0.9
+        _shp(ctx, lambda c, fx=fx, fy=fy: _ell(c, fx, fy, r * 0.33, r * 0.5), pele, lw=3.5)
     _shp(ctx, lambda c: _ell(c, 0, 0, r * 0.88, r * 0.82), pele, escurece(pele, 0.12), (-r * .26, -r * .18), lw=4)
     ctx.restore()
 
