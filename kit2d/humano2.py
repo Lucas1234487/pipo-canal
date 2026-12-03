@@ -61,6 +61,8 @@ def _proporcoes(st):
         P["mao"] = 23
     if P["muque"]:
         P["mao"] = 33
+    if MISTO:   # estilo4: mãos maiores (a mão da mãe tem ~1/4 da largura da cabeça)
+        P["mao"] = round(P["mao"] * 1.25)
     P["oleo"] = bool(st.get("bronzeado"))
     P["chuteira"] = bool(st.get("chuteira"))
     if st.get("olhos") == "grandes":   # olhos de personagem bonito: maiores e mais altos
@@ -160,6 +162,9 @@ def _bracos_pose(pose, P, st, t, sx, seed):
         return a1, a2, "punho"
     bal = math.sin(t * 2.2 + sx + seed) * 0.05
     xm = max(P["ow"] + 6, P["hw"] + P["aw"] * 0.5 + 10) if P.get("curvas") else P["ow"] + 6   # curvilineo: a mão passa por fora do quadril
+    if MISTO:   # estilo4: cotovelo levemente dobrado para fora, mão afastada do quadril
+        abre = 0.26 + (0.1 if P.get("curvas") else 0.0)   # cotovelo para fora, mão voltando um pouco para o quadril
+        return math.pi / 2 - sx * abre + bal, math.pi / 2 + sx * 0.1 + bal * 1.6, "relaxada"
     a1, a2 = _ik(S, (sx * xm, P["sy"] + 24 + (a + b) * 0.97), a, b, -sx)
     return a1 + bal, a2 + bal * 1.6, "relaxada"
 
@@ -241,7 +246,7 @@ def _mao(ctx, x, y, ang, tipo, pele, r, seed):
         ctx.save(); ctx.translate(r * 0.35, 0); ctx.scale(r * 0.66, r * 0.62); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
         ctx.set_source_rgb(*pele); ctx.fill()
     elif MISTO:   # relaxada / segura: mão de 4 dedos do estilo4 (dedos na direção do antebraço)
-        _luva4(ctx, r * 0.45, 0, r * 0.86, math.pi / 2, pele)
+        _luva4(ctx, r * 0.5, 0, r * 0.95, math.pi / 2, pele)
     else:   # relaxada / segura: luva simples com polegar
         ctx.save(); ctx.rotate(-1.0)
         forma(ctx, pts_ret(r * 0.2, -r * 0.24, r * 0.95, r * 0.48, r * 0.24, 2), pele, sombra=False, lw=4, seed=seed + 9, amp=0.4)
@@ -264,14 +269,20 @@ def _ell(ctx, x, y, rx, ry):
     ctx.save(); ctx.translate(x, y); ctx.scale(rx, ry); ctx.new_sub_path(); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.close_path()
 
 
+def _rrect(c, x, y, w, h, r):
+    r = min(r, w / 2, h / 2)
+    c.new_sub_path(); c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()
+
+
 def _luva4(ctx, x, y, r, rot, pele):
     """Mão de 4 dedos do estilo4 (dedos para 'cima' no sistema girado por rot)."""
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot)
     for k in range(4):
-        a = -math.pi * (0.2 + 0.2 * k)
-        fx, fy = math.cos(a) * r * 0.78, math.sin(a) * r * 0.78
-        _shp(ctx, lambda c, fx=fx, fy=fy: _ell(c, fx, fy, r * 0.3, r * 0.42), pele, lw=3.5)
-    _shp(ctx, lambda c: _ell(c, 0, 0, r, r * 0.9), pele, escurece(pele, 0.12), (-r * .3, -r * .2), lw=4)
+        a = -math.pi * (0.22 + 0.19 * k)
+        fx, fy = math.cos(a) * r * 0.86, math.sin(a) * r * 0.86
+        _shp(ctx, lambda c, fx=fx, fy=fy: _ell(c, fx, fy, r * 0.31, r * 0.46), pele, lw=3.5)
+    _shp(ctx, lambda c: _ell(c, 0, 0, r * 0.88, r * 0.82), pele, escurece(pele, 0.12), (-r * .26, -r * .18), lw=4)
     ctx.restore()
 
 
@@ -335,7 +346,37 @@ def _grao(ctx, x, y, w, h, cor, giro=0.0, alpha=1.0, contorno=0.3):
 
 
 def _brilho(ctx, P, cor, a0=215, a1=250, r=0.9):
+    if MISTO:   # no misto a mecha de brilho é uma só, igual para todos (_brilho_misto)
+        return
     traco(ctx, _arco(P, a0, a1, r, 4), lw=9, cor=clareia(cor, 0.35), seed=7, amp=0.4, alpha=0.85)
+
+
+HAIR_VOL = 1.07   # misto: o cabelo cresce 7% em volta do rosto (volume da mãe do estilo4)
+SEM_BRILHO = ("careca", "raspado", "calvicie", "sereia")
+
+
+def _cabelo_tf(ctx, P):
+    """Misto: escala o cabelo em volta do centro do rosto para dar volume (frente e trás juntos)."""
+    cy = P["hc"] + 0.15 * P["ry"]
+    ctx.translate(0, cy); ctx.scale(HAIR_VOL, HAIR_VOL); ctx.translate(0, -cy)
+
+
+def _brilho_misto(ctx, P, estilo, cor):
+    """Mecha de brilho do estilo4: um traço grosso e chapado, mais claro, no alto da cabeça (lado esquerdo)."""
+    if estilo in SEM_BRILHO:
+        return
+    lum = 0.3 * cor[0] + 0.59 * cor[1] + 0.11 * cor[2]
+    cl = clareia(cor, 0.22 if lum < 0.25 else 0.4)
+    if estilo in ("cacheado", "black_power"):   # nos cachos: dois arquinhos curtos de brilho nos cachos de cima
+        r = 1.12 if estilo == "cacheado" else 1.36
+        for a0 in (222, 250):
+            pts = _arco(P, a0, a0 + 16, r, 4)
+            _linha(ctx, pts, 9, cl)
+        return
+    a0, a1, r = (228, 262, 0.97)
+    if estilo in ("topete", "moicano", "arrepiado"):
+        r = 1.02
+    _linha(ctx, _arco(P, a0, a1, r, 8), 10, cl)
 
 
 def _fio(cor):
@@ -1600,6 +1641,9 @@ def _lado_tronco(P):
     if P.get("curvas"):   # ampulheta de cartoon: ombro delicado, costela, cintura fina, quadril redondo
         return [(nw + 6, sy - 4), (ow * 0.68, sy - 1), (ow * 0.93, sy + 14), (ow * 0.95, sy + 40), (ow * 0.84, sy + 74),
                 (cw * 1.08, meio - 14), (cw, meio + 6), (hw * 0.72, meio + 40), (hw * 0.95, hy - 30), (hw, hy + 4), (hw * 0.9, hy + 28)]
+    if MISTO:   # estilo4: ombro redondo e caído, sem quina
+        return [(nw + 4, sy - 10), (ow * 0.58, sy - 8), (ow * 0.86, sy + 4), (ow * 0.98, sy + 30), (ow * 0.97, sy + 70), (ow * 0.9, sy + 104),
+                (cw, meio + 22), (hw, hy + 6), (hw * 0.96, hy + 26)]
     return [(nw + 6, sy - 6), (ow * 0.72, sy - 2), (ow * 0.97, sy + 16), (ow, sy + 44), (ow * 0.9, sy + 96), (cw, meio + 22), (hw, hy + 6), (hw * 0.96, hy + 26)]
 
 
@@ -1790,7 +1834,10 @@ def desenha_humano2(ctx, st, t, seed):
         g = cairo.RadialGradient(0, P["hc"], P["rx"] * 0.4, 0, P["hc"], P["rx"] * 2.1)
         g.add_color_stop_rgba(0, *ac, 0.75); g.add_color_stop_rgba(0.55, *ac, 0.35); g.add_color_stop_rgba(1, *ac, 0)
         ctx.set_source(g); ctx.arc(0, P["hc"], P["rx"] * 2.1, 0, 2 * math.pi); ctx.fill()
-    _cabelo_tras(ctx, P, estilo, cab, t, seed + 100, luzes)
+    if MISTO and not bone:
+        ctx.save(); _cabelo_tf(ctx, P); _cabelo_tras(ctx, P, estilo, cab, t, seed + 100, luzes); ctx.restore()
+    else:
+        _cabelo_tras(ctx, P, estilo, cab, t, seed + 100, luzes)
     ctx.restore()
     if st.get("mochila"):
         _mochila_tras(ctx, P, _cor(st.get("mochila"), "#E8452C"), seed + 150)
@@ -1810,7 +1857,14 @@ def desenha_humano2(ctx, st, t, seed):
     # 3. tronco, cabeça e rosto
     ctx.save(); ctx.set_matrix(sup)
     pescoco = escurece(pele, 0.14)
-    forma(ctx, pts_ret(-P["nw"], P["hc"] + P["ry"] - 30, 2 * P["nw"], P["sy"] - (P["hc"] + P["ry"]) + 40, 10), pescoco, sombra=False, lw=5, seed=seed + 6, amp=0.5)
+    if MISTO:   # estilo4: pescoço na cor da pele, cantos redondos, sombra chapada do queixo embaixo da cabeça
+        y0 = P["hc"] + P["ry"] - 30
+        hn = P["sy"] - y0 + 40
+        _shp(ctx, lambda c: _rrect(c, -P["nw"], y0, 2 * P["nw"], hn, P["nw"] * 0.6), pele, lw=4.5)
+        ctx.save(); ctx.new_path(); _rrect(ctx, -P["nw"], y0, 2 * P["nw"], hn, P["nw"] * 0.6); ctx.clip()
+        ctx.new_path(); _ell(ctx, 0, y0 + 26, P["nw"] * 1.6, 26); ctx.set_source_rgb(*escurece(pele, 0.16)); ctx.fill(); ctx.restore()
+    else:
+        forma(ctx, pts_ret(-P["nw"], P["hc"] + P["ry"] - 30, 2 * P["nw"], P["sy"] - (P["hc"] + P["ry"]) + 40, 10), pescoco, sombra=False, lw=5, seed=seed + 6, amp=0.5)
     cinto = _cor(st.get("cinto"), "#7A4A2A") if st.get("cinto") else None
     _tronco(ctx, P, roupa, pele, seed + 20, st.get("estampa"), cintura=calca if (st.get("cintura_alta") and not vestido and not jeans_alto) else None,
             cinto=cinto if not vestido else None, gola=st.get("gola"))
@@ -1854,9 +1908,19 @@ def desenha_humano2(ctx, st, t, seed):
     ctx.save(); cabeca_tf()
     _cabeca(ctx, P, pele, seed, st.get("orelhas", "normal"))
     my, wb, boca = _rosto(ctx, P, st, t, seed, pele, cab)
-    _cabelo_frente(ctx, P, estilo, cab, idade, seed + 110, bone, t, luzes)
-    if estilo == "trancas":
-        _trancas(ctx, P, cab, t, seed + 120)
+    if MISTO and not bone:
+        ctx.save(); _cabelo_tf(ctx, P)
+        _cabelo_frente(ctx, P, estilo, cab, idade, seed + 110, bone, t, luzes)
+        _brilho_misto(ctx, P, estilo, cab)
+        if estilo == "trancas":
+            _trancas(ctx, P, cab, t, seed + 120)
+        ctx.restore()
+    else:
+        _cabelo_frente(ctx, P, estilo, cab, idade, seed + 110, bone, t, luzes)
+        if MISTO:
+            _brilho_misto(ctx, P, estilo, cab)
+        if estilo == "trancas":
+            _trancas(ctx, P, cab, t, seed + 120)
     if st.get("faixa"):
         _faixa(ctx, P, _cor(st.get("faixa"), "#E8452C"))
     if oculos:
@@ -1909,6 +1973,8 @@ def desenha_humano2(ctx, st, t, seed):
 
     rx, ry, hc = P["rx"], P["ry"], P["hc"]
     vol = {"black_power": 1.45, "cacheado": 1.25, "topete": 1.6, "moicano": 1.66, "arrepiado": 1.38, "ondulado": 1.36, "volumoso": 1.2, "sereia": 1.28}.get(estilo, 1.12)
+    if MISTO and not bone:
+        vol *= HAIR_VOL
     topo = hc - ry * vol + oy - (30 if estilo == "coque" else 0)
     rosto = (-rx + ox, hc - ry + oy, rx + ox, hc + ry + oy)
     if P["lean"]:
