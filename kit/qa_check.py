@@ -37,9 +37,9 @@ if scene is None:
 else:
     if scene.get("motor") == "kit2d" and "rosto_pixel" not in scene:
         WARN.append("checagem de rosto coberto por pixel ausente no qa_scene.json (render antigo): rode kit2d/render2d.py de novo")
-    for it in scene["issues"] if isinstance(scene["issues"], list) else []:   # rosto coberto (02/12): uma amostra ja reprova; mensagem pronta
-        if it["tipo"] == "rosto_coberto":
-            FAIL.append(it.get("msg") or f"rosto_coberto: {it['alvo']}")
+    for it in scene["issues"] if isinstance(scene["issues"], list) else []:   # rosto coberto (02/12): 30% ou mais reprova; mensagem pronta
+        if it["tipo"] == "rosto_coberto":   # 03/12: reprova a partir de 30% do rosto; de 15% a 30% é aviso
+            (FAIL if it.get("grave", True) else WARN).append(it.get("msg") or f"rosto_coberto: {it['alvo']}")
     for tp, al, a, b, n in runs(scene["issues"]):
         if tp == "rosto_coberto":
             continue

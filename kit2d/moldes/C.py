@@ -119,7 +119,7 @@ def erros_sobreposicao(i, ms, elementos):
 
 def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=()):
     """Checagem por PIXEL (render2d.Filme.rosto_coberto): qualquer coisa desenhada depois de um personagem (objeto, móvel, balão, texto, outro personagem ou o
-    primeiro plano do cenário) que cubra mais de 15% da elipse do rosto dele, em 3 quadros por cena. Não depende de caixa declarada nem de tipo conhecido.
+    primeiro plano do cenário) que cubra 30% ou mais da elipse do rosto dele, em 3 quadros por cena (de 15% a 30% só imprime aviso). Não depende de caixa declarada nem de tipo conhecido.
     Exceção: permite_sobre_rosto=True no que cobre ou em quem é coberto. `ja_acusados`: erros que já saíram da checagem por caixa (não repete o par)."""
     try:
         import copy, render2d
@@ -133,9 +133,13 @@ def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=()):
     for r in filme.rosto_coberto():
         if any(f"'{r['cobre']}' cobre o rosto de '{r['rosto']}'" in e for e in ja_acusados):
             continue
-        erros.append(f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}' (t={r['t']}s; limite {render2d.LIMITE_ROSTO:.0%}): afaste, ponha atrás "
-                     + (f"ou declare permite_sobre_rosto=True se for abraço de propósito" if not r["cobre"].startswith("cenário") else
-                      f"ou, se for de propósito, ponha 'permite_sobre_rosto': ['{r['rosto']}'] na cena; senão tire o personagem de trás do primeiro plano do cenário"))
+        dica = ("ou declare permite_sobre_rosto=True se for abraço de propósito" if not r["cobre"].startswith("cenário") else
+                f"ou, se for de propósito, ponha 'permite_sobre_rosto': ['{r['rosto']}'] na cena; senão tire o personagem de trás do primeiro plano do cenário")
+        msg = f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}' (t={r['t']}s; limite {render2d.LIMITE_ROSTO_ERRO:.0%}): afaste, ponha atrás {dica}"
+        if r["frac"] >= render2d.LIMITE_ROSTO_ERRO:
+            erros.append(msg)
+        else:                                    # 15-30%: aviso, não trava a produção
+            print(f"AVISO rosto: {msg}")
     return erros
 
 

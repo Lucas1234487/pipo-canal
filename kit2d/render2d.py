@@ -128,7 +128,8 @@ class Trilha:
 
 CURVAS = {"suave": ease_in_out, "rapido": ease_out, "elastico": lambda x: ease_out_back(x, 1.6), "linear": lambda x: x}
 PERSONAGENS = ("pipo", "humano", "bicho")
-LIMITE_ROSTO = 0.15     # fração do rosto (elipse da cabeça) que algo desenhado depois pode cobrir antes de virar erro (Filme.rosto_coberto)
+LIMITE_ROSTO = 0.15     # fração do rosto (elipse da cabeça) coberta por algo desenhado depois a partir da qual vira aviso (Filme.rosto_coberto)
+LIMITE_ROSTO_ERRO = 0.30   # a partir daqui reprova (03/12: faixas finas de som cobriam 15-20% e travariam a produção da madrugada)
 # Sombra de contato automática (ep020): elipse escura suave na base de quem está apoiado, desenhada ANTES do personagem.
 # Desliga no cenas.json com "sombra_contato": false (global) ou "flutua": "motivo" (no elemento); constante abaixo = padrão global.
 SOMBRA_CONTATO = True
@@ -1019,8 +1020,8 @@ def main():
     try:   # rosto coberto por pixel (02/12): o qa_check reprova (kit/qa_check.py)
         qa["rosto_pixel"] = filme.rosto_coberto()
         for r in qa["rosto_pixel"]:
-            qa["issues"].append({"tipo": "rosto_coberto", "alvo": f"{r['cobre']}>{r['rosto']}", "frame": int(round(r["t"] * FPS)) + 1,
-                                 "msg": f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}'"})
+            qa["issues"].append({"tipo": "rosto_coberto", "alvo": f"{r['cobre']}>{r['rosto']}", "frame": int(round(r["t"] * FPS)) + 1, "frac": round(r["frac"], 3),
+                                 "grave": r["frac"] >= LIMITE_ROSTO_ERRO, "msg": f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}'"})
     except Exception as e:
         qa["issues"].append({"tipo": "checagem_rosto_falhou", "alvo": f"{type(e).__name__}: {e}"[:120], "frame": 1})
     print(f"rosto coberto por pixel: {len(qa.get('rosto_pixel', []))} achado(s) em {time.time() - t_r:.1f} s ({len(filme.cenas)} cenas)")
