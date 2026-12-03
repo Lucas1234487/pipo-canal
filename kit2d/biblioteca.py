@@ -442,19 +442,19 @@ def _m_pipo_espiga(ctx, st, t, seed):
     body = lambda c: _m_ell(c, 0, -180, 88, 172)
     _m_shp(c, body, M_YEL, M_YEL_D, (-26, -6), stroke=False)
     c.save(); c.new_path(); body(c); c.clip()   # grãos (da boca para baixo)
-    for r_i, yy in enumerate(range(-118, 0, 30)):
+    for r_i, yy in enumerate(range(-150, 0, 30)):
         for k in range(-3, 4):
             xx = k * 30 + (15 if r_i % 2 else 0)
             c.new_path(); _m_rr(c, xx - 12, yy - 12, 24, 24, 8); c.set_source_rgb(*M_YEL_D); c.fill()
             c.new_path(); _m_rr(c, xx - 10, yy - 11, 20, 20, 7); c.set_source_rgb(*M_YEL_L); c.fill()
     c.restore()
     c.new_path(); body(c); c.set_line_width(5.5 / M_ESC); c.set_source_rgb(*INK); c.stroke()
-    for sx in (-1, 1):   # palha
+    for sx in (-1, 1):   # palha: baixa e estreita, abraçando a base (os grãos aparecem até a cintura)
         def leaf(c, sx=sx):
-            c.move_to(sx * 6, -12); c.curve_to(sx * 140, -20, sx * 150, -130, sx * 104, -214)
-            c.curve_to(sx * 84, -140, sx * 50, -80, sx * 6, -12); c.close_path()
-        _m_shp(c, leaf, M_VERDE, M_VERDE_D, (-sx * 20, 0), lw=5.0 / M_ESC)
-        c.new_path(); c.move_to(sx * 22, -30); c.curve_to(sx * 80, -50, sx * 100, -110, sx * 100, -160)
+            c.move_to(sx * 26, -10); c.curve_to(sx * 128, -14, sx * 140, -96, sx * 112, -168)
+            c.curve_to(sx * 92, -110, sx * 66, -56, sx * 26, -10); c.close_path()
+        _m_shp(c, leaf, M_VERDE, M_VERDE_D, (-sx * 16, 0), lw=5.0 / M_ESC)
+        c.new_path(); c.move_to(sx * 42, -22); c.curve_to(sx * 86, -36, sx * 102, -80, sx * 102, -116)
         c.set_line_width(4 / M_ESC + 1.2); c.set_source_rgb(*M_VERDE_D); c.stroke()
     c.restore()
     _m_laco(c, -80, -248, 1.3, -0.4)
@@ -475,20 +475,32 @@ def _m_pipoca(ctx, st, t, seed):
     lob = _pipoca_lobos()
     tran = [(-170, -230, 52), (-205, -175, 42), (-205, -270, 40), (170, -230, 52), (205, -175, 42), (205, -270, 40)]
     todos = lob + tran
-    for x, y, rr in todos:   # contorno da união
-        c.new_sub_path(); c.arc(x, y, rr + 2.75, 0, 2 * math.pi)
-    c.set_source_rgb(*INK); c.fill()
-    for x, y, rr in todos:
-        c.new_sub_path(); c.arc(x, y, rr - 2.75, 0, 2 * math.pi)
-    c.set_source_rgb(*M_PIPOCA); c.fill()
-    for i, (x, y, rr) in enumerate(todos):   # dobrinhas
+    for sx in (-1, 1):   # pezinhos laranja (os mesmos da espiga), atrás da casquinha
+        _m_shp(c, lambda c, sx=sx: _m_ell(c, sx * 58, 184, 48, 22), M_PE, M_PE_D, (-12, -8), lw=4.5)
+
+    def uniao(c, enc=0.0):
+        for x, y, rr in todos:
+            c.new_sub_path(); c.arc(x, y, rr - enc, 0, 2 * math.pi)
+    c.new_path(); uniao(c, -2.75); c.set_source_rgb(*INK); c.fill()   # contorno da união
+    c.save(); c.new_path(); uniao(c, 2.75); c.clip()
+    c.set_source_rgb(*M_PIPOCA_D); c.paint()   # meia-lua de sombra embaixo e à direita de cada lóbulo
+    c.translate(-22, -16); c.new_path(); uniao(c, 2.75); c.set_source_rgb(*M_PIPOCA); c.fill()
+    c.restore()
+    for i, (x, y, rr) in enumerate(todos):   # dobrinhas entre os lóbulos
         a = 0.6 + i
         c.new_path(); c.arc(x, y, rr * 0.62, a, a + 0.7)
         c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgb(*M_PIPOCA_D); c.stroke()
+    for x, y, rr in todos:   # brilho chapado no alto de cada lóbulo grande
+        if rr >= 60:
+            c.new_path(); c.save(); c.translate(x - rr * 0.38, y - rr * 0.5); c.rotate(-0.6); _m_ell(c, 0, 0, rr * 0.2, rr * 0.1); c.restore()
+            c.set_source_rgb(1, 1, 1); c.fill()
     for sx in (-1, 1):   # laços da maria-chiquinha
         _m_laco(c, sx * 128, -215, 0.85, sx * 0.3)
-    _m_shp(c, lambda c: (c.move_to(-50, 168), c.line_to(0, 150), c.line_to(50, 168), c.line_to(30, 196), c.line_to(-30, 196), c.close_path()),
-           M_PE, M_PE_D, (-8, -4), lw=4.5)
+    casca = lambda c: (c.move_to(-54, 160), c.curve_to(-20, 146, 20, 146, 54, 160), c.curve_to(48, 186, 30, 200, 0, 202),
+                       c.curve_to(-30, 200, -48, 186, -54, 160), c.close_path())
+    _m_shp(c, casca, M_YEL, M_YEL_D, (-12, -6), lw=4.5)   # casquinha do grão (o que sobrou do milho)
+    for gx in (-26, 0, 26):
+        c.new_path(); _m_rr(c, gx - 9, 166, 18, 16, 6); c.set_source_rgb(*M_YEL_L); c.fill()
     look = LOOK.get(st.get("olhar", "camera"), (0, 0)); look = (look[0] * 0.6, look[1] * 0.6)
     lid = max(piscada(t, seed, st.get("palpebra", 0.0)), st.get("_pisca", 0))
     for sx in (-1, 1):
