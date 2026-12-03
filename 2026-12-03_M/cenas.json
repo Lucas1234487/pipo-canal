@@ -1,0 +1,1399 @@
+{
+ "paleta": "noite",
+ "musica": "percussao",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.0,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Sua vó não pôs passa no arroz pra te irritar (adulto indignado com a passa no garfo; a vó com a colher na travessa)",
+   "zoom": 1.55,
+   "cx": 0.5648148148148148,
+   "cy": 0.5097,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "adulto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 1.09,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 2.12,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 2.12,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 5
+      }
+     ],
+     "expressao": "bravo",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "mao_d": [
+      [
+       104,
+       -53
+      ],
+      [
+       104,
+       -53
+      ]
+     ],
+     "k_d": 0.0,
+     "item_d": "garfo",
+     "olhar": "camera",
+     "mao_e": [
+      -77,
+      60
+     ]
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "avental": true,
+     "mao_e": [
+      -87,
+      -32
+     ],
+     "item_e": "colher",
+     "vai_e": [
+      7,
+      0,
+      0.9
+     ],
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7185,
+     "escala": 0.5,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.71,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 2.12,
+       "faz": "squash",
+       "forca": 0.14
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "segura": "passa",
+     "boca": "o"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_monte",
+     "x": 0.4556,
+     "y": 0.5675,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "n": 0
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5648,
+     "y": 0.2613,
+     "texto": "NÃO É PIRRAÇA",
+     "tam": 65,
+     "cor": "#FF5A6E",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 1.09,
+     "faz": "soco",
+     "forca": 0.02
+    }
+   ]
+  },
+  {
+   "em": 2.66,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Ela pôs fartura (a vó vira uma tigela cheia de passas na travessa)",
+   "zoom": 1.9,
+   "cx": 0.6388888888888888,
+   "cy": 0.4887,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.7083,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.32,
+       "faz": "expressao",
+       "para": "apaixonado"
+      }
+     ],
+     "expressao": "feliz",
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "avental": true,
+     "mao_e": [
+      -84,
+      -75
+     ],
+     "item_e": "tigela",
+     "vai_e": [
+      0,
+      5,
+      2.2
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.6793,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.32,
+       "faz": "pula",
+       "altura": 14
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "sorriso",
+     "segura": "passa"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.32,
+       "faz": "muda",
+       "prop": "brilho_f",
+       "para": 1.0,
+       "dur": 0.1,
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "chuva": 1,
+     "brilho_f": 0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6389,
+     "y": 0.2845,
+     "texto": "É FARTURA",
+     "tam": 53,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.07,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 4.16,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Na Roma antiga, secavam uva no verão (balão: cachos secando ao sol, coluna romana; Pipo carrega um cacho)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.4729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3333,
+     "y": 0.7111,
+     "escala": 0.55,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.24,
+       "faz": "move",
+       "para": [
+        0.4351851851851852,
+        0.7111
+       ],
+       "dur": 1.8
+      },
+      {
+       "em": 6.31,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "segura": "cacho",
+     "boca": "sorriso"
+    },
+    {
+     "id": "balao",
+     "tipo": "balao_roma",
+     "x": 0.5,
+     "y": 0.3479,
+     "escala": 0.6643,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.45,
+       "faz": "muda",
+       "prop": "seca",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "balão de lembrança saindo da travessa",
+     "fase": "verao",
+     "seca": 0.0
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1979,
+     "texto": "ROMA ANTIGA",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.24,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.505,
+     "texto": "VERÃO: SECA A UVA",
+     "tam": 44,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 5.45,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.54,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "pra ter o que comer no inverno (balão: neve na janela e potes de passas guardados)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.4729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4352,
+     "y": 0.7111,
+     "escala": 0.55,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.12,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 7.53,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 7
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "segura": "cacho",
+     "boca": "o"
+    },
+    {
+     "id": "balao",
+     "tipo": "balao_roma",
+     "x": 0.5,
+     "y": 0.3479,
+     "escala": 0.6643,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "balão de lembrança saindo da travessa",
+     "fase": "inverno"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1979,
+     "texto": "ROMA ANTIGA",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.505,
+     "texto": "INVERNO: TEM COMIDA",
+     "tam": 44,
+     "cor": "#BFE3FF",
+     "acoes": [
+      {
+       "em": 7.12,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 8.15,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Passa na mesa queria dizer: aqui não falta (balão: mesa romana cheia com pote de passas; Pipo estoura)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.4729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.7111,
+     "escala": 0.55,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.73,
+       "faz": "pula",
+       "altura": 16
+      },
+      {
+       "em": 10.18,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.5
+      },
+      {
+       "em": 10.66,
+       "faz": "pula",
+       "altura": 26
+      }
+     ],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "sorriso"
+    },
+    {
+     "id": "balao",
+     "tipo": "balao_roma",
+     "x": 0.5,
+     "y": 0.3479,
+     "escala": 0.6643,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "balão de lembrança saindo da travessa",
+     "fase": "mesa"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1979,
+     "texto": "PASSA NA MESA =",
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.505,
+     "texto": "AQUI NÃO FALTA",
+     "tam": 57,
+     "cor": "#52E0A1",
+     "acoes": [
+      {
+       "em": 9.95,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 10.18,
+     "faz": "soco",
+     "forca": 0.07
+    }
+   ]
+  },
+  {
+   "em": 10.92,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "O inverno ficou lá (o inverno de Roma encolhe e fica para trás; na cozinha, ventilador, calor e DEZEMBRO)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.4786,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "folha",
+     "tipo": "folhinha",
+     "x": 0.7176,
+     "y": 0.3646,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurada na parede"
+    },
+    {
+     "id": "adulto",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "nervoso",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "mao_d": [
+      126,
+      -66
+     ],
+     "item_d": "abanador",
+     "suor": true,
+     "mao_e": [
+      -77,
+      60
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7037,
+     "y": 0.7406,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.02,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "sorriso"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "vent",
+     "tipo": "ventilador_mesa",
+     "x": 0.7731,
+     "y": 0.5197,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "balao",
+     "tipo": "balao_roma",
+     "x": 0.2714,
+     "y": 0.1893,
+     "escala": 0.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.6,
+       "faz": "escala",
+       "para": 0.0007,
+       "dur": 0.9
+      },
+      {
+       "em": 11.6,
+       "faz": "move",
+       "para": [
+        0.1857,
+        0.1572
+       ],
+       "dur": 0.9,
+       "som": "apito_desce",
+       "volume": 0.25
+      }
+     ],
+     "flutua": "lembrança de Roma indo embora",
+     "fase": "inverno"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2572,
+     "texto": "O INVERNO FICOU LÁ",
+     "tam": 50,
+     "cor": "#BFE3FF",
+     "acoes": [
+      {
+       "em": 11.02,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.99,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "A passa veio parar no seu calor de dezembro (a passa cai na travessa; calendário DEZEMBRO, ventilador ligado, adulto suando)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.4786,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "folha",
+     "tipo": "folhinha",
+     "x": 0.7176,
+     "y": 0.3646,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurada na parede"
+    },
+    {
+     "id": "adulto",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.4,
+       "faz": "expressao",
+       "para": "assustado"
+      }
+     ],
+     "expressao": "nervoso",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "mao_d": [
+      126,
+      -66
+     ],
+     "item_d": "abanador",
+     "suor": true,
+     "mao_e": [
+      -77,
+      60
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7037,
+     "y": 0.7406,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.84,
+       "faz": "pula",
+       "altura": 20
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "vent",
+     "tipo": "ventilador_mesa",
+     "x": 0.7731,
+     "y": 0.5197,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "voa",
+     "tipo": "passa_solta",
+     "x": 0.2143,
+     "y": 0.2357,
+     "escala": 1.0714,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.370000000000001,
+       "faz": "move",
+       "para": [
+        0.5143,
+        0.2643
+       ],
+       "dur": 0.55
+      },
+      {
+       "em": 13.93,
+       "faz": "move",
+       "para": [
+        0.6157,
+        0.5365
+       ],
+       "dur": 0.6,
+       "som": "pop",
+       "volume": 0.3
+      },
+      {
+       "em": 14.4,
+       "faz": "muda",
+       "prop": "rastro",
+       "para": 0.0,
+       "dur": 0.05
+      }
+     ],
+     "flutua": "a passa viajando do passado até a travessa",
+     "rastro": 1
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2393,
+     "texto": "NO CALOR DE DEZEMBRO",
+     "tam": 50,
+     "cor": "#FF8A5E",
+     "acoes": [
+      {
+       "em": 14.4,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "fonte",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1965,
+     "texto": "Fontes: TudoGostoso e Diário do Pará",
+     "tam": 24,
+     "cor": "#C9D2FF",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.84,
+     "faz": "soco",
+     "forca": 0.02
+    }
+   ]
+  },
+  {
+   "em": 15.49,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Então, antes de catar uma por uma, lembra (o adulto faz montinho de passas no canto do prato e para a mão no ar; a vó olha)",
+   "zoom": 1.55,
+   "cx": 0.5648148148148148,
+   "cy": 0.5097,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "adulto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.74,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.18
+      },
+      {
+       "em": 16.44,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 0.0,
+       "dur": 0.15
+      },
+      {
+       "em": 16.67,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.18
+      },
+      {
+       "em": 16.84,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 0.0,
+       "dur": 0.15
+      },
+      {
+       "em": 17.04,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.18
+      },
+      {
+       "em": 17.16,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 0.0,
+       "dur": 0.15
+      },
+      {
+       "em": 17.31,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.18
+      },
+      {
+       "em": 17.330000000000002,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 0.0,
+       "dur": 0.15
+      },
+      {
+       "em": 17.48,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 1.0,
+       "dur": 0.18
+      },
+      {
+       "em": 17.5,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 0.0,
+       "dur": 0.15
+      },
+      {
+       "em": 17.69,
+       "faz": "muda",
+       "prop": "k_d",
+       "para": 2.0,
+       "dur": 0.3
+      },
+      {
+       "em": 17.89,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "expressao": "nervoso",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "mao_d": [
+      [
+       113,
+       -34
+      ],
+      [
+       61,
+       -23
+      ],
+      [
+       100,
+       -53
+      ]
+     ],
+     "k_d": 0.0,
+     "item_d": "passa",
+     "olhar": "esq",
+     "mao_e": [
+      -77,
+      60
+     ]
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.89,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "expressao": "neutro",
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "avental": true,
+     "mao_e": [
+      -87,
+      -32
+     ],
+     "item_e": "colher",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7406,
+     "escala": 0.5,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.45,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_monte",
+     "x": 0.4556,
+     "y": 0.5675,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.92,
+       "faz": "muda",
+       "prop": "n",
+       "para": 2.0,
+       "dur": 0.02,
+       "som": "pop",
+       "volume": 0.2
+      },
+      {
+       "em": 16.85,
+       "faz": "muda",
+       "prop": "n",
+       "para": 3.0,
+       "dur": 0.02,
+       "som": "pop",
+       "volume": 0.2
+      },
+      {
+       "em": 17.22,
+       "faz": "muda",
+       "prop": "n",
+       "para": 4.0,
+       "dur": 0.02,
+       "som": "pop",
+       "volume": 0.2
+      },
+      {
+       "em": 17.49,
+       "faz": "muda",
+       "prop": "n",
+       "para": 5.0,
+       "dur": 0.02,
+       "som": "pop",
+       "volume": 0.2
+      },
+      {
+       "em": 17.66,
+       "faz": "muda",
+       "prop": "n",
+       "para": 6.0,
+       "dur": 0.02,
+       "som": "pop",
+       "volume": 0.2
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5648,
+     "y": 0.2594,
+     "texto": "CATANDO UMA POR UMA",
+     "tam": 41,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.79,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5648,
+     "y": 0.3065,
+     "texto": "TIME PASSA OU SEM?",
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.8,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 18.235,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "emenda no quadro 0: Sua vó não pôs passa no arroz pra te irritar",
+   "zoom": 1.55,
+   "cx": 0.5648148148148148,
+   "cy": 0.5097,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pisca",
+     "tipo": "pisca_fio",
+     "x": 0.5648,
+     "y": 0.2708,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "fio pendurado na parede"
+    },
+    {
+     "id": "adulto",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "bravo",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "mao_d": [
+      [
+       104,
+       -53
+      ],
+      [
+       104,
+       -53
+      ]
+     ],
+     "k_d": 0.0,
+     "item_d": "garfo",
+     "olhar": "camera",
+     "mao_e": [
+      -77,
+      60
+     ]
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.5216,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "roupa": "#8E4FD6",
+     "avental": true,
+     "mao_e": [
+      -87,
+      -32
+     ],
+     "item_e": "colher",
+     "vai_e": [
+      7,
+      0,
+      0.9
+     ],
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7185,
+     "escala": 0.5,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.4,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "segura": "passa",
+     "boca": "o"
+    },
+    {
+     "id": "trav",
+     "tipo": "travessa_arroz",
+     "x": 0.6157,
+     "y": 0.5507,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_monte",
+     "x": 0.4556,
+     "y": 0.5675,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "n": 0
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5648,
+     "y": 0.2613,
+     "texto": "NÃO É PIRRAÇA",
+     "tam": 65,
+     "cor": "#FF5A6E",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   1.09,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   4.09,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.49,
+   0.2
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   10.51,
+   0.25
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   14.53,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   12.99,
+   0.5
+  ]
+ ],
+ "musica_ganho": 1.2
+}
