@@ -1,0 +1,49 @@
+{
+ "pilar": "C",
+ "abertura": "A2",
+ "titulo": "Oxigênio sumindo por 5 segundos: e o chão? 🍿",
+ "descricao": "Oxigênio sumindo por 5 segundos: o primeiro a reclamar não é o pulmão, é o ouvido.\nVocê acreditou no vídeo que diz que o ouvido explode? Conta aqui 👇\nSem os cerca de 21% de oxigênio, o ar perde um quinto da pressão, parecido com a cabine de um avião (cerca de 790 hPa): o esperado é tampar. E oxigênio é cerca de 46% da massa da crosta, então sumir o das pedras é outra história (cenário hipotético). Fontes: Britannica (oxygen); Wikipedia (cabin pressure). #PipoPop #curiosidades #oxigênio #ciência",
+ "hashtags": [
+  "#PipoPop",
+  "#curiosidades",
+  "#oxigênio",
+  "#ciência"
+ ],
+ "comentario_fixado": "Time ouvido ou time chão: o que mais te assustou? 🍿 Marca quem acredita que o ouvido explode!",
+ "horario_sugerido": "2026-12-03 18:47",
+ "interacao": "fim_comentario (\"ACREDITOU NO VÍDEO?\" na tela no último 1,5 s e na 2ª linha da legenda); comentário fixado com lado e marcação",
+ "humor": "nenhum",
+ "experimentos": [
+  "E3",
+  "E4"
+ ],
+ "aposta": "ousado",
+ "tema": "e se o oxigênio sumisse por 5 segundos: o ouvido reclama (tampa, não explode); se for o das pedras, o chão vai junto",
+ "emocao": "susto no ouvido, alívio, e de novo susto com o chão",
+ "reconhecivel": "o próprio quarto à noite, ouvido tampado de avião, bochecha prendendo o ar",
+ "estilo_animacao": "2D kit2d clássico (PIPO_ESTILO=classico, E4) com o MOLDE do pilar C: UM quarto à noite do começo ao fim, câmera por cena, objetos desenhados (kit2d/oxigenio.py), estouro com flash e troca de paleta em 'chão', loop com o último quadro igual ao quadro 0",
+ "versao_pipo": "espiga/pipoca 2D v1",
+ "musica": "misterio (cc0-mystery) baixa; silêncio de 0,3 s antes do estouro em 'chão'; riser antes do estouro; sem fade no fim",
+ "meme": "nenhum",
+ "erro_proposital": "nenhum",
+ "foto_real": false,
+ "voz": "pt-BR-AntonioNeural",
+ "duracao": 22.37,
+ "titulo_en": "Oxygen gone for 5 seconds: what about the floor? 🍿",
+ "descricao_en": "Oxygen gone for 5 seconds: the first to complain isn't your lungs, it's your ears.\nDid you believe the video that says your eardrums would burst? Tell us 👇\nWithout the roughly 21% of oxygen, air loses about a fifth of its pressure, similar to an airplane cabin (about 790 hPa): expect blocked ears. And oxygen is about 46% of the crust's mass, so losing the oxygen in rocks is another story (hypothetical scenario). Sources: Britannica (oxygen); Wikipedia (cabin pressure). #PipoPop #curiosidades #oxigênio #ciência",
+ "melhoria_aplicada": "Ponto fraco do 02/12 C (dado frio e abstrato): emoção no corpo de quem assiste antes de qualquer dado; nenhum percentual na tela sem desenho que o mostre.",
+ "vs_anterior": "2026-12-02_C",
+ "abaixo_do_qa": true,
+ "melhoria_motor": "kit2d/oxigenio.py (objetos desenhados + homem_agarrado), pose maos_nas_orelhas e bochecha_cheia no humano2, cama_inclina/sem_cama no cenário quarto",
+ "correcao_rodada1": {
+  "base": "qa_claude.md",
+  "mudou": [
+   "16,3-17,45 s: homem de bruços na cama tombada, duas mãos fechadas na borda, pernas penduradas sobre o buraco",
+   "17,5-19,95 s: corte aberto abaixo do piso, rocha irregular sem grade/moldura, 12 de 26 grãos (46%) com a letra O; mesmo O em 14,9-16,2 s",
+   "9,5-10,9 s: avião recortado nos vidros, atrás das travessas e do vaso",
+   "~11 s: orelha dentro de balão de pensamento",
+   "fatos.md: F1 com NOAA e F3 com worldatlas, abertas no WebFetch"
+  ],
+  "duracao": 22.37
+ }
+}

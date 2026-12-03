@@ -1,0 +1,1473 @@
+{
+ "paleta": "noite",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   16.19,
+   16.51
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Se o oxigênio sumir: homem no quarto à noite, assustado, mãos nas orelhas; a Pipo no criado olha",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.52,
+       "faz": "soco",
+       "forca": 0.07
+      },
+      {
+       "em": 1.15,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 6
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "pose": "maos_nas_orelhas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7731,
+     "y": 0.5091,
+     "escala": 0.36,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.5,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 1.15,
+       "faz": "pula",
+       "altura": 22
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "NÃO É O PULMÃO",
+     "tam": 74,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 1.72,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "seu problema não é o pulmão: pulmões desenhados na parede levam um X",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.2,
+   "cx": 0.48,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pul",
+     "tipo": "pulmoes",
+     "x": 0.7176,
+     "y": 0.3594,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 1.89,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 2.78,
+       "faz": "muda",
+       "prop": "xis",
+       "para": 1.0,
+       "dur": 0.35,
+       "som": "carimbo",
+       "volume": 0.35
+      }
+     ],
+     "flutua": "desenho de pulmões imaginado, na parede",
+     "xis": 0.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3426,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.78,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "pose": "maos_nas_orelhas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.5091,
+     "escala": 0.36,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.78,
+       "faz": "pula",
+       "altura": 20
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.48,
+     "y": 0.1875,
+     "texto": "NÃO É O PULMÃO",
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.44,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Cinco segundos sem ar: ele de bochecha cheia, cronômetro 5-4-3 na parede",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.4,
+   "cx": 0.43,
+   "cy": 0.48,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cro",
+     "tipo": "cronometro",
+     "x": 0.6157,
+     "y": 0.3438,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.4899999999999998,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 4.0,
+       "dur": 1.45,
+       "curva": "linear"
+      },
+      {
+       "em": 3.4899999999999998,
+       "faz": "squash"
+      },
+      {
+       "em": 4.215,
+       "faz": "pula",
+       "altura": 20,
+       "som": "tique",
+       "volume": 0.35
+      }
+     ],
+     "valor": 5.0,
+     "flutua": "cronômetro grande pendurado na parede"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.04,
+       "faz": "soco",
+       "forca": 0.05
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "bochecha_cheia": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6019,
+     "y": 0.5266,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.95,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.43,
+     "y": 0.2121,
+     "texto": "5 SEGUNDOS SEM AR",
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.4899999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 5.01,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "tranquilo: ele calmo, prendendo o ar",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.6,
+   "cx": 0.43,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cro",
+     "tipo": "cronometro",
+     "x": 0.5833,
+     "y": 0.3438,
+     "escala": 0.68,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.01,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 2.6,
+       "dur": 1.2,
+       "curva": "linear"
+      },
+      {
+       "em": 5.01,
+       "faz": "squash"
+      },
+      {
+       "em": 5.609999999999999,
+       "faz": "pula",
+       "altura": 20,
+       "som": "tique",
+       "volume": 0.35
+      }
+     ],
+     "valor": 4.0,
+     "flutua": "cronômetro grande pendurado na parede"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.56,
+       "faz": "soco",
+       "forca": 0.05
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "bochecha_cheia": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6019,
+     "y": 0.5266,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.21,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 5
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.43,
+     "y": 0.2656,
+     "texto": "TRANQUILO",
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.01,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.33,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Quem reclama é o ouvido: close, mãos nas orelhas, ondas apertando; a Pipo imita",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.8,
+   "cx": 0.4,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.15,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 7.15,
+       "faz": "soco",
+       "forca": 0.07
+      },
+      {
+       "em": 7.15,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 5
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "maos_nas_orelhas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.537,
+     "escala": 0.27,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.15,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 5
+      }
+     ]
+    },
+    {
+     "id": "ond",
+     "tipo": "ondas_ouvido",
+     "x": 0.3889,
+     "y": 0.4583,
+     "escala": 0.82,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.54,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3,
+       "som": "slide",
+       "volume": 0.25
+      }
+     ],
+     "vao": 330,
+     "u": 0.0,
+     "flutua": "ondas de pressão nas orelhas",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "ond2",
+     "tipo": "ondas_ouvido",
+     "x": 0.5926,
+     "y": 0.5182,
+     "escala": 0.4,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.15,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3
+      }
+     ],
+     "vao": 150,
+     "u": 0.0,
+     "flutua": "ondas de pressão nos lados da Pipo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.2917,
+     "texto": "É O OUVIDO!",
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.050000000000001,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 7.84,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "o ar perde um quinto da pressão: manômetro desenhado perde 1 de 5 gomos; a garrafa fechada no criado estufa",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "man",
+     "tipo": "manometro_5",
+     "x": 0.6667,
+     "y": 0.3177,
+     "escala": 0.82,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.84,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 8.72,
+       "faz": "muda",
+       "prop": "cai",
+       "para": 1.0,
+       "dur": 0.7,
+       "som": "queda",
+       "volume": 0.3
+      }
+     ],
+     "cai": 0.0,
+     "flutua": "manômetro pendurado na parede"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5964,
+     "escala": 1.05,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.82,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 9.11,
+       "faz": "pose",
+       "para": "maos_nas_orelhas"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8843,
+     "y": 0.518,
+     "escala": 0.3,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.72,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "gar",
+     "tipo": "garrafa_pet",
+     "x": 0.7454,
+     "y": 0.5126,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.72,
+       "faz": "muda",
+       "prop": "estufa",
+       "para": 1.0,
+       "dur": 0.9
+      },
+      {
+       "em": 9.11,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 5
+      }
+     ],
+     "estufa": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1429,
+     "texto": "-1/5 DE PRESSÃO",
+     "tam": 67,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.72,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.73,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "tipo avião de repente: um avião sobe do lado de fora da janela e ele olha, mãos nas orelhas",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.2,
+   "cx": 0.54,
+   "cy": 0.43,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "av",
+     "tipo": "aviao_janela",
+     "x": 0.7407,
+     "y": 0.224,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.73,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.4,
+       "curva": "linear",
+       "som": "whoosh",
+       "volume": 0.35
+      }
+     ],
+     "larg": 292,
+     "alt": 332,
+     "u": 0.05,
+     "vaso": [
+      -100,
+      186
+     ],
+     "flutua": "avião voando, visto pela janela"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3426,
+     "y": 0.5671,
+     "escala": 0.98,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.42,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 6
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "maos_nas_orelhas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7963,
+     "y": 0.515,
+     "escala": 0.32,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.99,
+       "faz": "pula",
+       "altura": 18
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.54,
+     "y": 0.0992,
+     "texto": "-1/5 DE PRESSÃO",
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 11.15,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Deve tampar, não explodir: orelha desenhada grande, EXPLODE? riscado com X",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balore",
+     "tipo": "balao_pens",
+     "x": 0.6898,
+     "y": 0.3594,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.15,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "largura": 700,
+     "altura": 640,
+     "flutua": "balão de pensamento desenhado"
+    },
+    {
+     "id": "ore",
+     "tipo": "orelha_grande",
+     "x": 0.6898,
+     "y": 0.3594,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 11.54,
+       "faz": "squash"
+      },
+      {
+       "em": 12.0,
+       "faz": "muda",
+       "prop": "xis",
+       "para": 1.0,
+       "dur": 0.2,
+       "som": "carimbo",
+       "volume": 0.35
+      }
+     ],
+     "xis": 0.0,
+     "flutua": "desenho de orelha em destaque na parede"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5964,
+     "escala": 1.05,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.219999999999999,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "nervoso",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8056,
+     "y": 0.5091,
+     "escala": 0.36,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.54,
+       "faz": "pula",
+       "altura": 14
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1591,
+     "texto": "EXPLODE?",
+     "tam": 73,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.200000000000001,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.41,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "ele boceja e destampa: PLOC (a Pipo ainda não estoura)",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.6,
+   "cx": 0.42,
+   "cy": 0.51,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "palpebra",
+       "para": 0.3
+      },
+      {
+       "em": 12.96,
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 12.96,
+       "faz": "soco",
+       "forca": 0.07
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "palpebra": 0.9
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6157,
+     "y": 0.5355,
+     "escala": 0.28,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "pula",
+       "altura": 20
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.42,
+     "y": 0.2756,
+     "texto": "NÃO EXPLODE",
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.41,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5825,
+     "y": 0.385,
+     "texto": "PLOC!",
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.38,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "até o oxigênio das pedras: uma pedra no chão do quarto solta bolinhas de O que vão embora",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5964,
+     "escala": 1.05,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.29,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 15.61,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7731,
+     "y": 0.5091,
+     "escala": 0.36,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.29,
+       "faz": "pula",
+       "altura": 14
+      },
+      {
+       "em": 15.61,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 4
+      }
+     ]
+    },
+    {
+     "id": "ped",
+     "tipo": "pedra_o",
+     "x": 0.7037,
+     "y": 0.7422,
+     "escala": 1.25,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.19,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 14.87,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2,
+       "som": "slide",
+       "volume": 0.25
+      }
+     ],
+     "u": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "E NAS PEDRAS?",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.29,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 16.490000000000002,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "tomate",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "aí o chão vai junto: o piso racha, a cama tomba, ele fica agarrado na borda com as pernas penduradas e a Pipo estoura",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rac",
+     "tipo": "chao_racha",
+     "x": 0.5926,
+     "y": 0.7188,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.53,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.7,
+       "curva": "rapido"
+      }
+     ],
+     "u": 0.15,
+     "flutua": "o piso do quarto se desfazendo"
+    },
+    {
+     "id": "agar",
+     "tipo": "homem_agarrado",
+     "x": 0.4815,
+     "y": 0.5677,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.53,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 7
+      }
+     ],
+     "flutua": "o chão cede: ele se segura na borda da cama tombada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8102,
+     "y": 0.5208,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.53,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 1.0
+      },
+      {
+       "em": 16.98,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "E O CHÃO?",
+     "tam": 96,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.53,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.53,
+     "faz": "flash",
+     "dur": 0.22
+    },
+    {
+     "em": 16.53,
+     "faz": "soco",
+     "forca": 0.07
+    },
+    {
+     "em": 16.53,
+     "faz": "treme",
+     "dur": 0.7,
+     "forca": 14
+    }
+   ],
+   "sem_cama": true
+  },
+  {
+   "em": 17.51,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Quase metade dele é oxigênio: corte aberto abaixo do piso, rocha irregular com ~46% dos grãos marcados O",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cor",
+     "tipo": "corte_chao",
+     "x": 0.5,
+     "y": 0.4375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.95,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear",
+       "som": "tique",
+       "volume": 0.35
+      }
+     ],
+     "u": 0.0,
+     "flutua": "corte do chão (diagrama), ocupa a parte de baixo do quadro"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.25,
+     "y": 0.3231,
+     "escala": 0.65,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.71,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 18.71,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "surpreso",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7315,
+     "y": 0.4062,
+     "escala": 0.3,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.95,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 18.71,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 5
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.105,
+     "texto": "O CHÃO POR DENTRO",
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.51,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.165,
+     "texto": "QUASE METADE É OXIGÊNIO",
+     "tam": 56,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 17.95,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.13,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto à noite (cama, abajur, janela com lua, criado-mudo com despertador, vaso com flor no parapeito)",
+   "liga_com": "Torça pra ser só o do ar, porque: o quarto volta inteiro e ele leva as mãos às orelhas (emenda no quadro 0)",
+   "quarto_v2": true,
+   "hora_despertador": "2:47",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.86,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 21.330000000000002,
+       "faz": "pose",
+       "para": "maos_nas_orelhas"
+      },
+      {
+       "em": 21.48,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F8F5B",
+     "calca": "#5B6AA8",
+     "sapato": "#E8E0D0",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "em_pe"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7731,
+     "y": 0.5091,
+     "escala": 0.36,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.67,
+       "faz": "pula",
+       "altura": 22
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.125,
+     "texto": "NÃO É O PULMÃO",
+     "tam": 74,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.215,
+     "texto": "ACREDITOU NO VÍDEO?",
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.18,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 22.0,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   1.62,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   12.96,
+   0.8
+  ],
+  [
+   "assets/sfx/memes/riser.ogg",
+   14.63,
+   0.25
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+   16.49,
+   0.9
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   16.49,
+   1.2
+  ],
+  [
+   "assets/sfx/memes/dundun.ogg",
+   18.71,
+   0.18
+  ]
+ ]
+}

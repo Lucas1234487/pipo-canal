@@ -1,0 +1,66 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "E se o oxigênio sumisse por 5 segundos?",
+ "angulo": "'E se' físico corrigindo o vídeo viral: o ouvido reclama antes do pulmão e, se for TODO o oxigênio, o chão do quarto vai junto.",
+ "pauta": {
+  "id": "c-ese-oxigenio",
+  "familia": "C-ESE",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  }
+ },
+ "aposta": "ousado",
+ "loop": [
+  "Torça pra ser só o do ar, porque",
+  "Se o oxigênio sumir, seu problema não é o pulmão."
+ ],
+ "pergunta_de_todo_video": {
+  "1_mais_do_mesmo": "O vídeo viral do oxigênio assusta; o nosso corrige e acha a virada do chão.",
+  "2_sentimento": "susto no ouvido, alívio, e de novo susto com o chão",
+  "3_reconhecivel": "ouvido tampado de avião e serra, o próprio quarto",
+  "4_precisa_quer_nem_sabe": "não sabe que o chão é quase metade oxigênio",
+  "5_por_que_mandaria": "para quem acredita no vídeo de que o ouvido explode"
+ },
+ "melhoria_aplicada": "Ponto fraco do 02/12 C (dado frio e abstrato): emoção no corpo de quem assiste antes de qualquer dado; nenhum percentual na tela sem desenho que o mostre.",
+ "lines": [
+  {
+   "text": "Se o oxigênio sumir, seu problema não é o pulmão.",
+   "pause": 0.15,
+   "shot": "QUADRO 0: quarto à noite; homem sentado/de pé ao lado da cama, assustado, grande (~40% da altura), mãos nas orelhas desde 0 s. Texto topo 'NÃO É O PULMÃO'. Pipo apoiada no criado-mudo, olhando pra ele. Corte seco."
+  },
+  {
+   "text": "Cinco segundos sem ar, tranquilo. Quem reclama é o ouvido:",
+   "pause": 0.15,
+   "shot": "close no homem: cronômetro grande desenhado 5-4-3 na parede, ele calmo de bochecha cheia; em 'ouvido' zoom na orelha tampando (ondas apertando). Pipo imita, tapando os lados."
+  },
+  {
+   "text": "o ar perde um quinto da pressão, tipo avião de repente.",
+   "pause": 0.15,
+   "shot": "balão desenhado: barra/manômetro caindo um de cinco pedaços; pela janela passa um avião subindo; copo/garrafa no criado reagindo. Texto '-1/5 DE PRESSÃO'."
+  },
+  {
+   "text": "Deve tampar, não explodir.",
+   "pause": 0.4,
+   "shot": "orelha desenhada com 'EXPLODE?' riscado com X; homem boceja e destampa (ploc). Pipo ainda NÃO estoura aqui."
+  },
+  {
+   "text": "Agora, se sumir até o oxigênio das pedras, aí o chão vai junto.",
+   "pause": 0.15,
+   "shot": "silêncio curto antes e PIPO ESTOURA em 'chão': paleta muda, piso do quarto racha e vira pó, cama inclina, homem se agarra na cama (nada de queda gráfica; 'flutua' anotado como motivo). Pipo vira pipoca. Texto 'E O CHÃO?'."
+  },
+  {
+   "text": "Quase metade dele é oxigênio. Torça pra ser só o do ar, porque",
+   "pause": 0.0,
+   "shot": "corte do chão mostrando a rocha em desenho, quase metade das bolinhas marcadas 'O'; depois ÚLTIMO QUADRO igual ao quadro 0 (mesmo enquadramento, chão inteiro, homem levando as mãos às orelhas) para o loop; no último 1,5 s texto 'VOCÊ SABIA DO CHÃO?' é proibido; use 'ACREDITOU NO VÍDEO?'."
+  }
+ ]
+}
