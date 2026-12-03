@@ -17,6 +17,7 @@ from estilo import W, H, FPS, clamp, ease_out_back, ease_in_back, ease_out, ease
 import biblioteca as B
 import cenarios2 as C2
 import fundos as F
+import misto_cen as MC
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAUDA = 0.6   # segundos depois da última palavra
@@ -536,8 +537,9 @@ class Filme:
                 self._cam_ctx(lc, c, t, ix0, iy0)
                 if L == "__frente__":
                     # só os OBJETOS da frente do cenário: cenario_frente() também pinta tinta de luz (MULTIPLY) e halos na tela toda, que não escondem rosto
-                    if nome_cen in C2.CENARIOS and C2.CENARIOS[nome_cen].get("frente") and c.d.get("frente", True) is not False:
-                        lc.save(); C2.CENARIOS[nome_cen]["frente"](lc, C2.Estado(nome_cen, c.pal, t, c.d, seed)); lc.restore()
+                    fr = C2.frente_de(nome_cen) if nome_cen in C2.CENARIOS else None
+                    if fr and c.d.get("frente", True) is not False:
+                        lc.save(); fr(lc, C2.Estado(nome_cen, c.pal, t, c.d, seed)); lc.restore()
                 else:
                     self.elemento(lc, L, t, c, {})
                 layer.flush()
@@ -632,6 +634,8 @@ class Filme:
         seed = c.idx * 13 + 1
         if c.d.get("fundo_foto"):     # foto real em tela cheia (Ken Burns, estilo, parallax): kit2d/fundos.py
             F.foto(ctx, c.pal, t, c.d, seed=seed)
+        elif E.MISTO and nome_cen in ("chapado", "celular"):   # misto: cor sólida + círculo grande, sem padrão animado
+            MC.chapado(ctx, c.pal, t, c.d, seed=seed)
         else:
             B.cenario(ctx, nome_cen, c.pal, t, c.d, seed=seed)
         ch = c.d.get("chuva")

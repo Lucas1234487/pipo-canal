@@ -12,6 +12,7 @@ import cairo
 from estilo import (W, H, INK, LW, BRANCO, AMARELO, VERMELHO, VERDE, hexc, mix, escurece, clareia, traco, texto,
                     pts_elipse, pts_ret, clamp)
 from estilo import forma as _forma
+from estilo import MISTO
 
 
 def _poli(pts, passo=70):
@@ -2704,8 +2705,28 @@ def tem(nome):
     return nome in CENARIOS
 
 
+def _misto(nome):
+    """Estilo misto: versão chapada do lugar (kit2d/misto_cen.py), ou None se o lugar não tem uma."""
+    if not MISTO:
+        return None
+    import misto_cen
+    return misto_cen.CENAS.get(nome)
+
+
+def frente_de(nome):
+    """Função que desenha a camada da frente do lugar (a do estilo misto quando houver), ou None."""
+    m = _misto(nome)
+    if m:
+        return m[1]
+    return CENARIOS.get(nome, {}).get("frente")
+
+
 def fundo(ctx, nome, pal, t, opts, seed=1):
     S = Estado(nome, pal, t, opts, seed)
+    m = _misto(nome)
+    if m:   # misto: chapado, sem tinta de luz, sem brilho de lâmpada nem raio de sol
+        ctx.save(); m[0](ctx, S); ctx.restore()
+        return
     ctx.save()
     CENARIOS[nome]["fundo"](ctx, S)
     _tinta(ctx, S.T)
@@ -2728,6 +2749,11 @@ def cenario_frente(ctx, nome, pal, t, opts, seed=1):
     if nome not in CENARIOS:
         return
     S = Estado(nome, pal, t, opts, seed)
+    m = _misto(nome)
+    if m:
+        if m[1] and opts.get("frente", True) is not False:
+            ctx.save(); m[1](ctx, S); ctx.restore()
+        return
     if S.T:
         _tinta(ctx, S.T, 0.32)        # personagens pegam um pouco da luz (sem perder o contraste)
     if opts.get("frente", True) is not False and CENARIOS[nome].get("frente"):
