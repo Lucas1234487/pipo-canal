@@ -130,6 +130,18 @@ def _bracos(ctx, st, seed, cor, ombro=(106, -10), dy=0):
     segura: "celular" (duas mãos no celular) · aponta_para [dx, dy] ou pose "apontando": um braço aponta, o outro balança."""
     ox, oy = ombro
     segura = st.get("segura")
+    if segura in ("passa", "cacho"):   # as DUAS mãos no objeto (ceia_m)
+        import ceia_m
+        my = 78 + dy + math.sin(st["_t"] * 3) * 5
+        if segura == "cacho":
+            ceia_m.cacho(ctx, 0, my - 50, 1.25, 0.0, seed + 5)
+        else:
+            ceia_m.passa(ctx, 0, my, 46, 0.2, seed + 5)
+        meia = 44 if segura == "passa" else 62
+        for sx in (-1, 1):
+            traco(ctx, [(sx * ox, oy), (sx * (ox + 6), my - 16), (sx * meia, my)], lw=13, seed=seed + sx)
+            forma(ctx, pts_elipse(sx * meia, my, 24, 22, 12), cor, sombra=False, lw=5, seed=seed + 7 + sx)
+        return
     if segura == "celular":
         for sx in (-1, 1):
             traco(ctx, [(sx * ox, oy), (sx * (ox - 14), (oy + 74 + dy) / 2 + 18), (sx * 44, 74 + dy)], lw=13, seed=seed + sx)
@@ -1042,6 +1054,8 @@ _registra_sala_vo()
 def _registra_cozinha_m():   # objetos da cozinha de adulto do pilar M: celular_pe, onda_rosto, faixa_audio, contador, relogio_cozinha, balao_msg, ima_palavra (kit2d/cozinha_m.py)
     import cozinha_m
     DESENHOS.update(cozinha_m.DESENHOS_COZINHA_M)
+    import ceia_m   # ceia de dezembro (uva-passa, 2026-12-03_M)
+    DESENHOS.update(ceia_m.DESENHOS_CEIA)
     cozinha_m.registra(C2)
 
 
@@ -1176,3 +1190,12 @@ def _registra_sala_sofa():   # cenário `sala_sofa` + almofada, fone, caixinha, 
 
 
 _registra_sala_sofa()
+
+
+def _registra_oxigenio():   # pulmoes, cronometro, ondas_ouvido, manometro_5, garrafa_pet, aviao_janela, orelha_grande, pedra_o, chao_racha, corte_chao (kit2d/oxigenio.py)
+    import oxigenio
+    DESENHOS.update(oxigenio.DESENHOS_OXIGENIO)
+
+
+_registra_oxigenio()
+

@@ -626,9 +626,10 @@ def fundo_quarto(ctx, S):
     forma(ctx, [(170, 560), (230, 400), (290, 560)], AMARELO, sombra=False, lw=4, seed=S.seed + 6)
     _livros(ctx, S, 400, 760, 200, seed=5)
     # cama
-    forma(ctx, pts_ret(30, 860, 720, 240, 50), escurece(a2, 0.2), seed=S.seed + 7)         # cabeceira
-    forma(ctx, pts_ret(70, 990, 280, 140, 60), BRANCO, seed=S.seed + 8)                      # travesseiro
-    _coberta(ctx, S, lambda c: c)
+    if not S.opts.get("sem_cama"):                                                        # ep028: a cena desenha a própria cama tombada
+        forma(ctx, pts_ret(30, 860, 720, 240, 50), escurece(a2, 0.2), seed=S.seed + 7)         # cabeceira
+        forma(ctx, pts_ret(70, 990, 280, 140, 60), BRANCO, seed=S.seed + 8)                      # travesseiro
+        _coberta(ctx, S, lambda c: c)
     # criado-mudo + abajur + despertador
     nx, nw = (780, 260) if v2 else (800, 220)          # v2: criado-mudo mais largo (cabe a Pipo e o despertador)
     forma(ctx, pts_ret(nx, 1080, nw, 300, 14), MADEIRA, seed=S.seed + 9)

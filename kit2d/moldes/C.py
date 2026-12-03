@@ -231,7 +231,7 @@ class Molde:
         d.update(kw)
         if perm:
             d["permite_sobre_rosto"] = True
-        de_pe = d.get("pose", "em_pe") in ("em_pe", "mao_na_cintura", "bracos_cruzados", "acenando", "apontando", "comemorando", "muque", "maos_na_cabeca")
+        de_pe = d.get("pose", "em_pe") in ("em_pe", "mao_na_cintura", "bracos_cruzados", "acenando", "apontando", "comemorando", "muque", "maos_na_cabeca", "maos_nas_orelhas")
         return self._reg(d, plano="personagem", sx=sx, sy=sy_pes, ss=s, sobre=sobre, wy=yb * H, base=True, rosto=(sy_pes, s), permite_sobre_rosto=perm,
                          caixa_rosto=caixa_rosto(sx, sy_pes - 574 * s / H, s) if de_pe else None)
 

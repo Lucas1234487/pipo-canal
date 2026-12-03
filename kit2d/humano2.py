@@ -104,7 +104,7 @@ def _fcab(P, a):
 
 
 # ======================================================================== poses
-POSES = ("em_pe", "sentado", "mao_na_cintura", "bracos_cruzados", "maos_na_cabeca", "acenando", "apontando", "comemorando", "muque", "correndo", "caido", "deitado")
+POSES = ("em_pe", "sentado", "mao_na_cintura", "bracos_cruzados", "maos_na_cabeca", "acenando", "apontando", "comemorando", "muque", "correndo", "caido", "deitado", "maos_nas_orelhas")
 
 
 def _ik(S, T, a, b, dobra):
@@ -123,6 +123,19 @@ def _bracos_pose(pose, P, st, t, sx, seed):
     S = (sx * P["ow"] * 0.88, P["sy"] + 24)
     a, b = P["ua"], P["fa"]
     hc, rx, ry = P["hc"], P["rx"], P["ry"]
+    lado_ = "d" if sx > 0 else "e"
+    alvo = st.get("mao_" + lado_)
+    if alvo:   # mão num ponto (coordenadas locais); lista de pontos + k_d/k_e percorre o caminho (ceia_m)
+        if isinstance(alvo[0], (list, tuple)):
+            k_ = clamp(st.get("k_" + lado_, 0.0), 0, len(alvo) - 1)
+            i_ = min(int(k_), len(alvo) - 2)
+            f_ = k_ - i_
+            alvo = [alvo[i_][j] + (alvo[i_ + 1][j] - alvo[i_][j]) * f_ for j in (0, 1)]
+        vai = st.get("vai_" + lado_) or [0, 0, 0]
+        osc = math.sin(t * vai[2] * 2 * math.pi)
+        T_ = (alvo[0] + vai[0] * osc, alvo[1] + vai[1] * osc)
+        a1, a2 = max((_ik(S, T_, a, b, d_) for d_ in (-1, 1)), key=lambda r_: math.sin(r_[0]))   # cotovelo para BAIXO
+        return a1, a2, "segura"
     if st.get("segura") == "celular" and pose in ("em_pe", "sentado"):
         a1, a2 = _ik(S, (sx * 44, P["sy"] + 0.95 * a), a, b, -sx)
         return a1, a2, "segura"
@@ -151,6 +164,9 @@ def _bracos_pose(pose, P, st, t, sx, seed):
         sw = 0.55 * math.sin(t * 9 + (0 if sx > 0 else math.pi))
         a1 = math.pi / 2 - sx * 0.42 + sw * 0.6
         return a1, -math.pi / 2 + sx * 0.12 + sw * 0.7, "punho"
+    elif pose == "maos_nas_orelhas":   # as duas mãos tapando as orelhas (ep028)
+        a1, a2 = _ik(S, (sx * rx * 1.30, hc + ry * 0.22), a, b, sx)
+        return a1, a2, "aberta"
     elif pose in ("maos_na_cabeca", "caido"):
         a1, a2 = _ik(S, (sx * rx * 0.86, hc - ry * 0.40), a, b, sx)
         return a1, a2, "aberta"
@@ -1935,6 +1951,12 @@ def desenha_humano2(ctx, st, t, seed):
     if st.get("brilho"):
         _brilho_gala(ctx, P, st.get("brilho"), t, my, wb, boca, seed + 210)
     _extras(ctx, P, st, t)
+    if st.get("bochecha_cheia"):   # prendendo o ar: bochechas estufadas e boca em biquinho (ep028)
+        hc_, rx_, ry_ = P["hc"], P["rx"], P["ry"]
+        forma(ctx, pts_ret(-rx_ * 0.4, hc_ + ry_ * 0.38, rx_ * 0.8, ry_ * 0.36, 16), pele, sombra=False, lw=0, seed=seed + 220, amp=0.1)
+        for sx_ in (-1, 1):
+            forma(ctx, pts_elipse(sx_ * rx_ * 0.56, hc_ + ry_ * 0.46, rx_ * 0.4, ry_ * 0.3, 18), mix(pele, hexc("#FF7A7A"), 0.22), sombra=False, lw=5, seed=seed + 221 + sx_, amp=0.3)
+        forma(ctx, pts_elipse(0, hc_ + ry_ * 0.56, 14, 11, 12), hexc("#C4585E"), sombra=False, lw=5, seed=seed + 224, amp=0.2)
     ctx.restore()
     if st.get("segura") == "celular" and pose in ("em_pe", "sentado"):
         if st.get("olhar") == "celular" and not MISTO:   # brilho da tela no rosto
@@ -1964,6 +1986,10 @@ def desenha_humano2(ctx, st, t, seed):
     cor_manga = _cor(st.get("jaqueta"), "#2B2440") if st.get("jaqueta") else roupa
     for sx, a1, a2, mao in bracos:
         Wr = _braco(ctx, (sx * P["ow"] * 0.88, P["sy"] + 24), a1, a2, mao, P, cor_manga, pele, manga, seed + 70 + sx)
+        it_ = st.get("item_d" if sx > 0 else "item_e")
+        if it_:
+            import ceia_m
+            ceia_m.item(ctx, it_, Wr[0], Wr[1], st, t, pele, P["mao"], seed + 130 + sx)
         if st.get("relogio") and sx < 0:
             _relogio(ctx, Wr[0], Wr[1], a2, _cor(st.get("relogio"), "#FF3DA8"))
         if st.get("segura") == "garrafa" and sx > 0:

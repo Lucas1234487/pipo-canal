@@ -439,3 +439,12 @@ Regra de dose: no máximo 2 reações por vídeo, nunca duas seguidas da mesma; 
 - Lugar `quarto_bebe` (interior do 303 à noite): forro de gesso em perspectiva, berço, cômoda com abajur de lua, janela, tapete. `m.forro(c, id, wx, rach=, fio=, queda=, po=, marcas=)` (rachadura que cresce, pó, placas caindo no quarto VAZIO). Objetos: `carrinho` (moisés, capota verde-oliva, `alca`, `dir`), `bebe_colo` (`acordado`), `abaixo_assinado`, `moldura_rec`, `tela_enquete` (`sim`/`nao`), `gravura_gelert`, `cracha_sindico`; porta_apto com `interior: "escuro"`.
 - Bicho `cachorro` (caramelo, orelha esquerda dobrada, coleira vermelha com plaquinha): `m.cao(c, id, wx, lugar, s, dy, vista="perfil"|"frente", pose="sentado", alta, late, puxa, espelha, po, rabo_vel)`.
 - `m.cena(..., excecao="motivo")` dispensa a regra de ter humano (quarto vazio, close do cachorro, gravura). Texto em cena com zoom/pan deriva da zona segura: evite zoom em cena com texto.
+
+### 4.15 Quarto do "e se o oxigênio sumisse" (ep028, 03/12/2026; kit2d/oxigenio.py; molde C, `quarto_noite`)
+- Objetos: `pulmoes` (`xis` 0..1), `cronometro` (`valor`), `ondas_ouvido` (`vao`, `u`), `manometro_5` (`cai`), `garrafa_pet` (`estufa`), `aviao_janela` (`u`, `larg`, `alt`), `orelha_grande` (`xis`), `pedra_o` (`u`), `chao_racha` (`u`), `corte_chao` (corte aberto abaixo da linha do piso; `u`: 12 de 26 grãos com a letra O), `homem_agarrado`; `aviao_janela` aceita `vaso` [dx, dy]; cenário `quarto`: `sem_cama`.
+- `humano`: pose `maos_nas_orelhas` e `bochecha_cheia: true` (prendendo o ar). Cenário `quarto`: `cama_inclina` (graus).
+
+
+## Ceia (kit2d/ceia_m.py, 2026-12-03_M)
+Objetos: `travessa_arroz` (`chuva`, `brilho_f`), `prato_monte` (`n` 0 a 9), `passa_solta` (`rastro`), `pisca_fio`, `ventilador_mesa`, `folhinha`, `balao_roma` (`fase` verao/inverno/mesa, `seca` 0 a 1).
+Humano com objeto na mão: `mao_d`/`mao_e` = [x, y] locais (ou lista de pontos + `k_d`/`k_e`), `vai_d`/`vai_e` = [dx, dy, hz], `item_d`/`item_e` = garfo, colher, tigela, passa, abanador. Pipo: `segura` "passa" ou "cacho" (duas mãos no objeto).

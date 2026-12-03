@@ -144,7 +144,11 @@ import predio_h as _PH
 import festa_firma as _FF
 import sala_sofa as _SS
 import quarto_bebe as _QB
+import oxigenio as _OX
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
+import ceia_m as _CE
+BASE_SOMBRA.update(_CE.BASE_SOMBRA)
+BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
 BASE_SOMBRA.update(_QB.BASE_SOMBRA)   # carrinho de bebê (ep027)
 BASE_SOMBRA.update(_SS.BASE_SOMBRA)   # objetos da sala de sofá (almofada, fone, caixinha, lp, notebook, brinquedos)
