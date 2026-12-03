@@ -8,7 +8,7 @@ Cenários: corredor (parede com rodapé, granito em perspectiva, arandelas), hal
 salao (azulejo, mesa comprida com toalha na FRENTE, bancada com pia), portaria (fachada, guarita, calçada, meio-fio, rua)."""
 import math
 import cairo
-from estilo import (W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp)
+from estilo import (MISTO, W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp)
 from escrivaninha import _brilho, _poly
 
 CHAO = {"corredor": 1280, "hall": 1300, "elevador": 1330, "salao": 1290, "portaria": 1330, "quarto_bebe": 1300}
@@ -184,18 +184,21 @@ CENARIOS_H = dict(corredor=(fundo_corredor, None), hall=(fundo_hall, frente_hall
 def desenha_porta_apto(ctx, st, t, pal, seed):
     """Porta de apartamento (270 x 760 = 70 cm x 2 m): `num`, `abre` 0 a 1 (dobradiça à esquerda), `olho` 0 a 1 (olho mágico escurece), `luz` (faixa de luz embaixo). Base em y +380."""
     num = str(st.get("num", "702")); ab = clamp(st.get("abre", 0.0))
-    _poly(ctx, [(-158, -404), (158, -404), (158, 380), (-158, 380)], hexc("#7C5A3A"), 6)            # batente
+    MAD = hexc("#F05D4E") if MISTO else globals()["MAD"]                                             # misto: porta coral chapada, batente marinho, sem brilho
+    _poly(ctx, [(-158, -404), (158, -404), (158, 380), (-158, 380)], hexc("#26355C") if MISTO else hexc("#7C5A3A"), 6)            # batente
     if ab > 0.02 and st.get("interior") == "escuro":                                                 # dentro: apartamento às escuras, só a luz do abajur de lua
         R(ctx, -135, -380, 270, 760, hexc("#1B2238"), lw=0, seed=seed + 2, r=2)
         R(ctx, -135, 200, 270, 180, hexc("#3A2E3A"), lw=0, seed=seed + 3, r=2)
-        g = cairo.RadialGradient(70, 40, 6, 70, 40, 280); g.add_color_stop_rgba(0, 1, 0.85, 0.45, 0.75); g.add_color_stop_rgba(1, 1, 0.85, 0.45, 0)
-        ctx.set_source(g); ctx.rectangle(-135, -380, 270, 760); ctx.fill()
+        if not MISTO:
+            g = cairo.RadialGradient(70, 40, 6, 70, 40, 280); g.add_color_stop_rgba(0, 1, 0.85, 0.45, 0.75); g.add_color_stop_rgba(1, 1, 0.85, 0.45, 0)
+            ctx.set_source(g); ctx.rectangle(-135, -380, 270, 760); ctx.fill()
         E(ctx, 80, 30, 26, 26, hexc("#FFE9A8"), lw=4, seed=seed + 4)
     elif ab > 0.02:                                                                                  # dentro: sala pequena e quente
         R(ctx, -135, -380, 270, 760, hexc("#F4C97A"), lw=0, seed=seed + 2, r=2)
         R(ctx, -135, 200, 270, 180, hexc("#B07C4A"), lw=0, seed=seed + 3, r=2)
-        g = cairo.RadialGradient(10, -200, 10, 10, -200, 360); g.add_color_stop_rgba(0, 1, 0.95, 0.7, 0.55); g.add_color_stop_rgba(1, 1, 0.95, 0.7, 0)
-        ctx.set_source(g); ctx.rectangle(-135, -380, 270, 760); ctx.fill()
+        if not MISTO:
+            g = cairo.RadialGradient(10, -200, 10, 10, -200, 360); g.add_color_stop_rgba(0, 1, 0.95, 0.7, 0.55); g.add_color_stop_rgba(1, 1, 0.95, 0.7, 0)
+            ctx.set_source(g); ctx.rectangle(-135, -380, 270, 760); ctx.fill()
         R(ctx, -50, 150, 150, 14, hexc("#7A4A2A"), lw=4, seed=seed + 4, r=3)                         # mesa de dois lugares com UM prato
         for x in (-34, 84):
             R(ctx, x - 5, 164, 10, 216, hexc("#7A4A2A"), lw=3, seed=seed + 5, r=2)
@@ -217,8 +220,11 @@ def desenha_porta_apto(ctx, st, t, pal, seed):
             ctx.arc(0, -216, 15, 0, 2 * math.pi); ctx.set_source_rgb(*hexc("#B9C0CF")); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
             ctx.arc(0, -216, 8, 0, 2 * math.pi); ctx.set_source_rgba(0.1, 0.12, 0.2, 0.25 + 0.7 * clamp(st.get("olho", 0.0))); ctx.fill()
             E(ctx, 96, 20, 14, 14, hexc("#E8C46A"), lw=4, seed=seed + 15); R(ctx, 70, 14, 30, 12, hexc("#E8C46A"), lw=3, seed=seed + 16, r=5)
-            _brilho(ctx, -96, -100, 6, 120, 0.25, 0.1)
-    if st.get("luz") and ab < 0.1:                                                                    # luz amarela por baixo da porta
+            if not MISTO:
+                _brilho(ctx, -96, -100, 6, 120, 0.25, 0.1)
+    if st.get("luz") and ab < 0.1 and MISTO:                                                          # misto: faixa de luz chapada
+        ctx.rectangle(-132, 356, 264, 24); ctx.set_source_rgb(*hexc("#F5C033")); ctx.fill()
+    elif st.get("luz") and ab < 0.1:                                                                    # luz amarela por baixo da porta
         g = cairo.LinearGradient(0, 380, 0, 330); g.add_color_stop_rgba(0, 1, 0.85, 0.35, 0.95); g.add_color_stop_rgba(1, 1, 0.85, 0.35, 0)
         ctx.set_source(g); ctx.rectangle(-132, 330, 264, 50); ctx.fill()
     return {"corpo": (-158, -404, 158, 380)}

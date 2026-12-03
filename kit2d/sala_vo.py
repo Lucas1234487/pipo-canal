@@ -8,7 +8,7 @@ sentido (olho/ouvido/mao, `senha`), fava_baunilha, bolinha_naftalina, pantufa, p
 Cada desenho recebe (ctx, st, t, pal, seed) e devolve {"corpo": caixa}."""
 import math
 import cairo
-from estilo import (W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp, ease_in_out)
+from estilo import (MISTO, W, H, INK, BRANCO, AMARELO, VERMELHO, hexc, mix, escurece, clareia, forma, traco, texto, pts_elipse, pts_ret, clamp, ease_in_out)
 from escrivaninha import _poly, _brilho
 
 # y local do apoio no chão e meia-largura da sombra de contato (registrado em render2d.BASE_SOMBRA)
@@ -16,6 +16,9 @@ BASE_SOMBRA = {"poltrona": (232, 250), "estante": (392, 190), "armario": (402, 2
                "plaquinha": (96, 50), "sentido": (126, 80), "guiche": (150, 300), "bolinha_naftalina": (30, 36)}
 CHAO_Y = 1330            # onde a parede encontra o chão
 MAD, MAD_E, MAD_C = hexc("#B8743F"), hexc("#8A4B2A"), hexc("#D9A066")
+if MISTO:   # misto: móveis em teal chapado (estante, armário, relógio), fundo da estante marinho, livros nas cores da paleta
+    MAD, MAD_E, MAD_C = hexc("#2A9D8F"), hexc("#238579"), hexc("#9ED8CE")
+FUNDO_ESTANTE = hexc("#26355C") if MISTO else hexc("#5A3320")
 CRU = hexc("#FFF3DC")    # crochê
 
 
@@ -208,13 +211,15 @@ def desenha_bolo(ctx, st, t, pal, seed):
 
 # ============================================================ estante de livros velhos
 LIVROS = ["#C9A66B", "#A8693B", "#D8BE8A", "#8C5A3C", "#BFA15F", "#9A7B4F", "#CDB07A", "#B07D4A"]
+if MISTO:
+    LIVROS = ["#F5C033", "#F4EBDC", "#F05D4E", "#E3D6C0", "#DDA21F", "#F4EBDC", "#CF4638", "#FFD663"]
 
 
 def desenha_estante(ctx, st, t, pal, seed):
     """Estante de madeira com livros velhos amarelados (lombada gasta). `solta` 0 a 1: um livro desliza para fora e abre. Base em y +392."""
     w, h = 320, 780
     forma(ctx, pts_ret(-w / 2, -h / 2, w, h, 12), MAD_E, seed=seed + 1)
-    forma(ctx, pts_ret(-w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 6), hexc("#5A3320"), sombra=False, lw=5, seed=seed + 2, amp=0.3)
+    forma(ctx, pts_ret(-w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 6), FUNDO_ESTANTE, sombra=False, lw=5, seed=seed + 2, amp=0.3)
     for k in range(5):
         y0 = -h / 2 + 16 + k * (h - 32) / 5
         if k:

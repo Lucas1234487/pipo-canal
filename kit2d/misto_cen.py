@@ -92,9 +92,10 @@ def chapado(ctx, pal, t, opts, seed=1):
 
 
 # ------------------------------------------------------------------ festa da firma (C): marinho, bandeirinhas, mesa do bufê chapada
-def _bandeirinhas(ctx, S, y=300, n=7, cai=60, x0=-20, x1=W + 20, tam=54):
-    cores = (YEL, CORAL, TEAL, CREAM)
-    ctx.new_path(); ctx.set_line_width(4); ctx.set_source_rgba(*CREAM, 0.55)
+def _bandeirinhas(ctx, S, y=300, n=7, cai=60, x0=-20, x1=W + 20, tam=54, claro=False):
+    """Um só cordão de bandeirinhas triangulares (claro=True: parede clara, cordão e cores que aparecem no creme)."""
+    cores = (YEL, CORAL, TEAL, NAVY2) if claro else (YEL, CORAL, TEAL, CREAM)
+    ctx.new_path(); ctx.set_line_width(4); ctx.set_source_rgba(*(NAVY if claro else CREAM), 0.45 if claro else 0.55)
     pts = [(x0 + (x1 - x0) * k / 40, y + cai * math.sin(math.pi * k / 40)) for k in range(41)]
     ctx.move_to(*pts[0])
     for p in pts[1:]:
@@ -134,13 +135,6 @@ def fundo_sala_sofa(ctx, S):
     parede(ctx, CREAM)
     circ(ctx, 520, 900, 430, CREAM_D)                       # círculo grande atrás de quem senta
     chao(ctx, y0, CREAM_DD)
-    # luminária de pé (direita): haste e cúpula amarela
-    ret(ctx, 966, 700, 10, y0 + 120 - 700, NAVY)
-    ret(ctx, 930, y0 + 110, 82, 16, NAVY, r=8)
-    poli(ctx, [(918, 700), (1024, 700), (1000, 600), (942, 600)], YEL)
-    # quadro (esquerda, alto): um retângulo teal com um círculo amarelo
-    ret(ctx, 70, 330, 220, 170, TEAL, r=14)
-    circ(ctx, 180, 415, 44, YEL)
     # sofá: encosto, assento, braços e pés
     ret(ctx, SX0 + 40, ENC, SX1 - SX0 - 80, ASS - ENC + 40, TEAL, r=48)
     ret(ctx, SX0 + 60, ASS - 20, SX1 - SX0 - 120, BASE - ASS - 40, TEAL_D, r=26)
@@ -151,7 +145,7 @@ def fundo_sala_sofa(ctx, S):
         ret(ctx, xa, BRACO, 120, 56, TEAL, r=28)
     for xa in (SX0 + 20, SX1 - 50):
         ret(ctx, xa, BASE - 34, 30, 40, NAVY, r=6)
-    elip(ctx, 520, 1640, 470, 150, TEAL_L, 0.55)                                   # tapete chapado
+    elip(ctx, 520, 1640, 470, 150, CREAM_D)                                         # tapete chapado
 
 
 def frente_sala_sofa(ctx, S):
@@ -214,7 +208,7 @@ def fundo_salao(ctx, S):
     y0 = 1290
     parede(ctx, CREAM)
     circ(ctx, 540, 820, 420, CREAM_D)
-    _bandeirinhas(ctx, S, y=150, n=6, cai=40, tam=46)
+    _bandeirinhas(ctx, S, y=150, n=6, cai=40, tam=46, claro=True)
     chao(ctx, y0, TEAL, friso=TEAL_D, friso_h=16)
     # porta do salão (esquerda)
     ret(ctx, 40, y0 - 760, 270, 760, CORAL, r=10)
@@ -284,6 +278,89 @@ def frente_cozinha(ctx, S):
         ret(ctx, x0 + 60, 1170, 40, 8, NAVY, r=4, a=0.3)
 
 
+# ------------------------------------------------------------------ sala da vó: parede coral clara, porta à esquerda, mesa de centro baixa
+def fundo_sala_vo(ctx, S):
+    y0 = 1330
+    parede(ctx, CREAM)
+    circ(ctx, 640, 880, 400, CREAM_D)
+    chao(ctx, y0, CREAM_DD)
+    # porta aberta à esquerda (luz do corredor), base no chão
+    ret(ctx, 0, y0 - 780, 300, 780, NAVY2, r=8)
+    ret(ctx, 22, y0 - 758, 256, 758, YEL_L)
+    poli(ctx, [(22, y0 - 758), (90, y0 - 730), (90, y0 - 20), (22, y0)], CORAL)
+    # um quadro de família
+    ret(ctx, 430, 330, 150, 180, CORAL, r=12)
+    ret(ctx, 448, 348, 114, 144, CREAM, r=8)
+    circ(ctx, 505, 400, 24, CORAL_D)
+    elip(ctx, 500, 1560, 460, 110, CREAM_D)                  # tapete
+
+
+def frente_sala_vo(ctx, S):
+    x0b, x1b, yb = 300, 900, 1625
+    x0f, x1f, yf = 190, 1010, 1790
+    for xa in (x0f + 40, x1f - 40):
+        ret(ctx, xa - 18, yf + 40, 36, H - yf, TEAL_D)
+    ret(ctx, x0f, yf, x1f - x0f, 48, TEAL_D)
+    poli(ctx, [(x0b, yb), (x1b, yb), (x1f, yf), (x0f, yf)], TEAL)
+    elip(ctx, (x0b + x1b) / 2, (yb + yf) / 2 + 6, 190, 44, CREAM)   # toalhinha de crochê
+
+
+# ------------------------------------------------------------------ escrivaninha: parede sólida, encosto da cadeira, mesa grande na frente
+def fundo_escrivaninha(ctx, S):
+    parede(ctx, TEAL)
+    circ(ctx, 760, 470, 330, TEAL_D)
+    chao(ctx, 1150, CREAM_DD)
+    ret(ctx, 90, 190, 300, 380, CREAM, r=14)                 # janela
+    ret(ctx, 110, 210, 260, 340, hexc("#BFE3F0"), r=8)
+    circ(ctx, 300, 290, 34, YEL)
+    x = S.opts.get("cadeira_x", 400)                         # encosto da cadeira atrás de quem senta
+    ret(ctx, x - 175, 590, 350, 560, NAVY2, r=100)
+    ret(ctx, x - 145, 622, 290, 490, NAVY3, r=80)
+
+
+def frente_escrivaninha(ctx, S):
+    """Tampo grande em perspectiva (1170 a 1790), como no original, chapado em creme com a borda amarela."""
+    x0b, x1b, yb = 24, W - 24, 1170
+    x0f, x1f, yf = -60, W + 60, 1790
+    esp = 56
+    ret(ctx, x0f, yf, x1f - x0f, H - yf + 40, YEL_D)
+    ret(ctx, x0f, yf, x1f - x0f, esp, YEL)
+    ret(ctx, W / 2 - 70, yf + esp + 50, 140, 26, NAVY, r=13, a=0.35)
+    poli(ctx, [(x0b, yb), (x1b, yb), (x1f, yf), (x0f, yf)], CREAM)
+
+
+# ------------------------------------------------------------------ quarto: parede marinho (noite) ou creme, cama simples, janela
+def _coberta_misto(ctx, S):
+    ret(ctx, 10, 1090, 760, 260, CORAL, r=50)
+    ret(ctx, 10, 1090, 760, 60, hexc("#F58A7E"), r=30)
+
+
+def fundo_quarto(ctx, S):
+    noite = S.ceu == "noite" or S.luz == "noite"
+    parede(ctx, NAVY if noite else CREAM)
+    circ(ctx, 400, 860, 420, NAVY2 if noite else CREAM_D)
+    chao(ctx, 1380, NAVY3 if noite else CREAM_DD)
+    ret(ctx, 660, 260, 290, 340, CREAM, r=14)                # janela
+    ret(ctx, 678, 278, 254, 304, NAVY2 if noite else hexc("#BFE3F0"), r=8)
+    if noite:
+        circ(ctx, 860, 350, 32, YEL_L); circ(ctx, 876, 340, 28, NAVY2)
+    ret(ctx, 30, 860, 720, 240, TEAL, r=50)                  # cabeceira
+    ret(ctx, 70, 990, 280, 140, CREAM, r=60)                 # travesseiro
+    _coberta_misto(ctx, S)
+    nx, nw = (780, 260) if S.opts.get("quarto_v2") else (800, 220)
+    ret(ctx, nx, 1080, nw, 300, TEAL_D, r=14)                 # criado-mudo
+    if S.opts.get("quarto_v2"):
+        import objetos_quarto as OQ
+        ctx.save(); ctx.translate(972, 1080 - OQ.BASE_DESP * 0.5); ctx.scale(0.5, 0.5)
+        OQ.desenha_despertador(ctx, {"hora": S.opts.get("hora_despertador", "2:47")}, S.tv, S.pal, S.seed + 91)
+        ctx.restore()
+
+
+def frente_quarto(ctx, S):
+    if "cama" in S.ocup:
+        _coberta_misto(ctx, S)
+
+
 # ------------------------------------------------------------------ registro
 CENAS = {
     "festa_firma": (fundo_festa, frente_festa),
@@ -296,6 +373,9 @@ CENAS = {
     "portaria": (fundo_portaria, None),
     "quarto_bebe": (fundo_quarto_bebe, None),
     "cozinha": (fundo_cozinha, frente_cozinha),
+    "sala_vo": (fundo_sala_vo, frente_sala_vo),
+    "escrivaninha": (fundo_escrivaninha, frente_escrivaninha),
+    "quarto": (fundo_quarto, frente_quarto),
 }
 
 
