@@ -1,4 +1,4 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 14:38; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 14:39; não editar)
 
 ## Agora
 - produzir: ['2026-12-03_M', '2026-12-03_H'] · agendar: - · trava ativa: False · comentários pendentes: 0
@@ -34,8 +34,8 @@
 | 2026-12-03_C | e se o oxigênio sumisse por 5 segundos: o ouvido reclama (ta | ousado | 6.2 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
-- 03/12 (tarde, vale para a vigia que o Lucas vai rodar à mão hoje): H de HOJE 03/12 = Midas, PRODUZIR PRIMEIRO (antes da uva-passa) e agendar às 16h00 (pedido do Lucas: 16h, 18h47, 20h13); se passar no portão depois das 15h45, agendar 15 min depois de pronto, sempre antes das 18h47 (aviso de horário fora da tabela é esperado). Midas em capítulos com loop, estilo misto, voz de sempre (Antonio). Roteiro pronto: docs/diretor/series/midas_roteiro.json (copiar para fila/2026-12-03_H/roteiro.json) e fatos em midas_fatos.md; brief em midas_capitulos.md. Pedido do Lucas: gancho rápido, Capítulo 1 e Capítulo 2 mais lentos, fim sem conclusão que emenda no começo num loop forte (último quadro = quadro 0). Se não ficar pronto até 18h30, vai às 21h17 de hoje; se nem isso, vira o H de 04/12.
-- 03/12 (tarde): M de HOJE 03/12, 20h13 = refazer a uva-passa no arroz (a da vigia da manhã se perdeu quando a sessão caiu, nada foi salvo). Molde M, uma cozinha à noite em loop, estilo misto. Objetos novos (ex.: kit2d/ceia_m.py) vão para o main no mesmo dia.
+- 03/12 (tarde, vale para a vigia que o Lucas vai rodar à mão hoje): H de HOJE 03/12 = Midas, produzir DEPOIS da uva-passa e agendar às 20h13 (pedido do Lucas: uva-passa 16h, oxigênio 18h47, Midas 20h13; o 21h17 fica vazio hoje), estilo misto, voz de sempre (Antonio). Roteiro pronto: docs/diretor/series/midas_roteiro.json (copiar para fila/2026-12-03_H/roteiro.json) e fatos em midas_fatos.md; brief em midas_capitulos.md. Pedido do Lucas: gancho rápido, Capítulo 1 e Capítulo 2 mais lentos, fim sem conclusão que emenda no começo num loop forte (último quadro = quadro 0). Se não ficar pronto até 20h13, vai às 21h17; se nem isso, vira o H de 04/12.
+- 03/12 (tarde): M de HOJE 03/12 = refazer a uva-passa no arroz, PRODUZIR PRIMEIRO e agendar às 16h00; se passar no portão depois das 15h45, agendar 15 min depois de pronto, sempre antes das 18h47 (aviso de horário fora da tabela é esperado). A da vigia da manhã se perdeu quando a sessão caiu, nada foi salvo. Molde M, uma cozinha à noite em loop, estilo misto. Objetos novos (ex.: kit2d/ceia_m.py) vão para o main no mesmo dia.
 - 03/12: estilo misto já vale HOJE para tudo que a vigia produzir (não forçar PIPO_ESTILO=classico).
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
@@ -86,6 +86,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
-- 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com at
+- 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sist
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
