@@ -1,14 +1,19 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 02/12 12:03; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 14:31; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 0
+- produzir: - · agendar: ['2026-12-03_C'] · trava ativa: True · comentários pendentes: 0
+
+## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
+- M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
+- H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
+- 2026-12-03 H: [H-REGRAS] h-regras-porteiro: Porteiro novo do turno da noite recebe uma folha com regras estranhas do condomínio. Gancho: "Regra três: se o interfone tocar do 13º andar, não atende. O prédio tem doze." Virada: A folha está escrita com a letra dele, datada de amanhã.
+- 2026-12-03 C: [C-ESE] c-ese-oxigenio: E se o oxigênio sumisse por 5 segundos (e o vídeo famoso sobre isso exagera). Gancho: "Se o oxigênio sumisse cinco segundos, seu ouvido estoura. O pulmão nem nota." Virada: Depende de qual oxigênio: só o do ar, a pressão cai uns 21% (ouvido de avião); se for todo, inclusive o das pedras e da água, o chão some.
+- 2026-12-04 H: [H-MITO] h-mito-midas: Rei Midas pede que tudo que toque vire ouro. Gancho: "Ele pediu pra tudo que tocasse virar ouro. E abraçou a filha." Virada: Ele troca todo o ouro do mundo para ter a filha de volta (versão de Hawthorne, 1852).
+- 2026-12-04 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-11-25_C | Dá pra ver o Natal do espaço 🛰️ | - | 7.5 | APROVA | NÃO |
-| 2026-11-25_H | A casa dela foi a única da rua que apagou 💡 | - | 7.4 | CORRIGE | NÃO |
-| 2026-11-25_M | 13º cai até segunda. A promoção, na sexta 💸 | - | 8.4 | - | NÃO |
 | 2026-11-26_C | Por que o sorvete dói na testa? 🍦 | - | 8.6 | APROVA | NÃO |
 | 2026-11-26_H | animais com olhos pra frente: o cotidiano | ousado | 9.0 | APROVA | sim |
 | 2026-11-26_M | black_friday_preco_antes | seguro | 8.8 | APROVA | sim |
@@ -26,8 +31,10 @@
 | 2026-12-02_C | efeito festa de coquetel (próprio nome no canal ignorado) +  | ousado | 7.4 | APROVA | sim |
 | 2026-12-02_H | cachorro acusado pelo prédio inteiro que estava salvando o b | seguro | 6.8 | APROVA | sim |
 | 2026-12-02_M | retrospectiva musical do ano (semana de lançamento das retro | seguro | - | APROVA | sim |
+| 2026-12-03_C | e se o oxigênio sumisse por 5 segundos: o ouvido reclama (ta | ousado | 6.2 | APROVA | NÃO |
 
 ## Pedidos do Lucas (prioridade)
+- 03/12: H do próximo dia de produção (04/12, 21h17) = Midas em capítulos com loop, estilo misto. Brief em docs/diretor/series/midas_capitulos.md.
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
@@ -54,7 +61,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0019_2026-12-02_ciclo03.md)
+## Último handover (0023_2026-12-03_estilo-misto.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -77,7 +84,8 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
-- 03/12 (ciclo 08/09, Lucas): estilo misto vale desde a produção de 04/12 (kit2d/estilo.py, `PIPO_ESTILO=classico` volta ao antigo). Lugar novo ou fora dos moldes C/M/H ainda sai no visual antigo (lista no handover 0023): passe para misto_cen.py antes de usar. Rosto coberto: erro a partir de 30%, aviso de 15% a 30%.
+- 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
+- 03/12 (Lucas): estilo misto vale desde a produção de 04/12 (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): passe para misto_cen.py antes de usar. Objeto novo de vídeo (ex.: kit2d/oxigenio.py) vai para o main no mesmo dia, senão o próximo não consegue refazer.
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

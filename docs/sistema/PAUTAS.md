@@ -3,6 +3,7 @@
 Desde 03/12 (pedido do Lucas, 02/12): H e C saem do banco de temas fortes (docs/sistema/09_BANCO_DE_PAUTAS.md, dados/banco_pautas.jsonl); esta fila serve ao M (atualidade) e ao C-COTIDIANO. O G1 reabastece a fila todo domingo. O Diretor marca a pauta como usada no dia em que o vídeo entra na fila de publicação. Não repetir tema dos últimos 20 vídeos.
 
 ## Pedidos do Lucas (prioridade sobre a fila)
+- 03/12: H do próximo dia de produção (04/12, 21h17) = Midas em capítulos com loop, estilo misto. Brief em docs/diretor/series/midas_capitulos.md.
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
