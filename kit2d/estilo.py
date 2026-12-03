@@ -5,8 +5,13 @@ import cairo
 import numpy as np
 
 W, H, FPS = 1080, 1920, 30
-INK = (0.102, 0.059, 0.141)          # contorno escuro (mesmo tom da legenda do compose)
-LW = 6.0                              # contorno principal (spec: 3 a 6 px)
+# Estilo visual (03/12, escolha do Lucas): "misto" = estética chapada do flat (paleta creme/marinho/teal/amarelo/coral, sem tremido,
+# sem sombra chapada deslocada, sem textura de papel, contorno fino azul-marinho) com a Pipo e os detalhes do polido.
+# "classico" = o traço tremido com contorno preto de antes. Troca sem mexer no código: PIPO_ESTILO=classico no ambiente.
+ESTILO = os.environ.get("PIPO_ESTILO", "misto")
+MISTO = ESTILO == "misto"
+INK = (0.118, 0.165, 0.290) if MISTO else (0.102, 0.059, 0.141)   # misto: #1E2A4A; clássico: contorno escuro (mesmo tom da legenda do compose)
+LW = 5.0 if MISTO else 6.0            # contorno principal (spec: 3 a 6 px)
 FONT = "Fredoka Light"                # Fredoka-700 do kit (família registrada assim no fontconfig)
 
 
@@ -52,6 +57,20 @@ PALETAS = {
     "pessego":  ["#FFB48A", "#FFA070", "#2A7DE1", "#16A57A", "#FFF3E0"],
     "ceu":      ["#4DB4F5", "#3AA2E4", "#FFD21F", "#E8452C", "#F0FAFF"],
 }
+if MISTO:   # mesmas chaves, cores da paleta chapada (fundo, fundo2, destaque1, destaque2, destaque3)
+    PALETAS = {
+        "tomate":   ["#F05D4E", "#E0503F", "#F5C033", "#1E2A4A", "#F4EBDC"],
+        "mostarda": ["#F5C033", "#E8B02A", "#F05D4E", "#1E2A4A", "#F4EBDC"],
+        "petroleo": ["#2A9D8F", "#238579", "#F5C033", "#F05D4E", "#F4EBDC"],
+        "uva":      ["#3B2F6B", "#33285E", "#F5C033", "#FF72A6", "#F4EBDC"],
+        "menta":    ["#2A9D8F", "#238579", "#F5C033", "#F05D4E", "#F4EBDC"],
+        "cobalto":  ["#26355C", "#1E2A4A", "#F5C033", "#F05D4E", "#F4EBDC"],
+        "noite":    ["#1E2A4A", "#26355C", "#F5C033", "#2A9D8F", "#F4EBDC"],
+        "rosa":     ["#F07A9A", "#E2688A", "#F5C033", "#1E2A4A", "#F4EBDC"],
+        "laranja":  ["#F28A3A", "#E07A2C", "#1E2A4A", "#F5C033", "#F4EBDC"],
+        "pessego":  ["#F4EBDC", "#E3D6C0", "#2A9D8F", "#F05D4E", "#1E2A4A"],
+        "ceu":      ["#6FC3D9", "#5DB3CA", "#F5C033", "#F05D4E", "#F4EBDC"],
+    }
 AMARELO = hexc("#FFC21A")
 BRANCO = hexc("#FFF8EC")
 VERMELHO = hexc("#E8352A")
@@ -73,7 +92,7 @@ def set_boil(frame):
 
 
 def jitter(pts, amp, seed):
-    if amp <= 0:
+    if amp <= 0 or MISTO:                 # misto: traço limpo, sem ferver
         return pts
     r = random.Random(seed * 7919 + _boil["q"] * 104729)
     return [(x + r.uniform(-amp, amp), y + r.uniform(-amp, amp)) for x, y in pts]
@@ -124,7 +143,7 @@ def pts_ret(x, y, w, h, r=14, por_canto=4):
 def forma(ctx, pts, cor, sombra=True, sombreado=0.0, lw=LW, seed=1, amp=1.6, sombra_off=(10, 12), cor_sombreado=None, contorno=INK):
     """Desenha a forma no estilo da casa: sombra chapada, preenchimento, meia-lua de sombreado e contorno grosso."""
     p = jitter(pts, amp, seed)
-    if sombra:
+    if sombra and not MISTO:              # misto: chapado, sem sombra deslocada
         ctx.save(); ctx.translate(*sombra_off)
         path_suave(ctx, p); ctx.set_source_rgba(*INK, 0.30); ctx.fill(); ctx.restore()
     path_suave(ctx, p)
@@ -211,6 +230,8 @@ def textura(seed=5):
 
 
 def aplica_textura(ctx, tex, frame):
+    if MISTO:                             # misto: fundo chapado limpo, sem papel nem grão
+        return
     r = random.Random(frame // 2)
     ctx.save(); ctx.identity_matrix()
     ctx.set_source_surface(tex, -r.randint(0, 63), -r.randint(0, 63)); ctx.paint(); ctx.restore()

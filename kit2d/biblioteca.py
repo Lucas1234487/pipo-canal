@@ -4,7 +4,7 @@ locais {"corpo": (x0,y0,x1,y1), "rosto"/"texto": ...} usado pela revisão autom�
 import math, os, random
 import cairo
 import cenarios2 as C2
-from estilo import (W, H, INK, LW, AMARELO, BRANCO, VERMELHO, VERDE, hexc, mix, escurece, clareia, forma, traco, texto, medir,
+from estilo import (MISTO, W, H, INK, LW, AMARELO, BRANCO, VERMELHO, VERDE, hexc, mix, escurece, clareia, forma, traco, texto, medir,
                     pts_elipse, pts_ret, path_suave, jitter, ease_out_back, ease_out, clamp)
 
 PELES = {"clara": "#F6C9A0", "media": "#D9935F", "morena": "#A8683D", "escura": "#6E4227"}
@@ -75,9 +75,12 @@ PALHA = hexc("#46B04A")
 CABELO_MILHO = hexc("#C9792B")
 PIPOCA = hexc("#FFF3D2")
 PIPOCA_SOMBRA = hexc("#EBCB8B")
+if MISTO:   # estilo misto (03/12): Pipo do polido nas cores da paleta chapada
+    MILHO, MILHO_GRAO, MILHO_SOMBRA = hexc("#F5C033"), hexc("#FFD663"), hexc("#DDA21F")
+    PALHA, CABELO_MILHO = hexc("#5BB86A"), hexc("#E0B65A")
 
 
-ROSA = hexc("#FF5FA2")
+ROSA = hexc("#FF72A6") if MISTO else hexc("#FF5FA2")
 ROSA_BOCHECHA = (1.0, 0.45, 0.6)
 
 
@@ -159,7 +162,8 @@ def _bracos(ctx, st, seed, cor, ombro=(106, -10), dy=0):
 def desenha_pipo_espiga(ctx, st, t, seed):
     corpo = _corpo_espiga()
     # sombra chapada
-    ctx.save(); ctx.translate(12, 14); path_suave(ctx, corpo); ctx.set_source_rgba(*INK, 0.3); ctx.fill(); ctx.restore()
+    if not MISTO:
+        ctx.save(); ctx.translate(12, 14); path_suave(ctx, corpo); ctx.set_source_rgba(*INK, 0.3); ctx.fill(); ctx.restore()
     # cabelo de milho (atrás)
     for i, a in enumerate((-0.9, -0.45, 0, 0.4, 0.85)):
         p = [(a * 30, -270), (a * 70, -330 - (i % 2) * 18), (a * 120 + 10 * math.sin(t * 3 + i), -350 - (i % 3) * 10)]
