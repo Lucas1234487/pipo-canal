@@ -1,4 +1,4 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 04/12 19:59; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 04/12 20:03; não editar)
 
 ## Agora
 - produzir: - · agendar: - · trava ativa: False · comentários pendentes: 12
@@ -39,7 +39,7 @@
 - 04/12 (Lucas), PAUTAS DE SÁBADO 05/12, prioridade sobre o banco e a pesquisa G1 (produzir exatamente estas 3, estilo misto, slots padrão 17h52 C, 19h06 M, 20h37 H):
   - C 05/12: o gato de Schrödinger (o experimento mental de 1935, o que ele quer mostrar e o que é mito). Fatos checados em 2 fontes.
   - M 05/12: GTA VI, curiosidades. Só fatos confirmados pela Rockstar ou em 2 fontes confiáveis; boato marcado como boato; nada de data ou preço sem fonte. Sem imagem ou personagem do jogo desenhado igual (só referência e texto).
-  - H 05/12: história inspirada em Your Name (Kimi no Na wa), paráfrase com personagens e lugares próprios, sem nomes nem visual do filme. Primeira fala exata: "Ele não lembrava o nome dela". No lugar da fita, um par de pulseiras, uma para cada um. Capricho na animação das pulseiras (brilho, cor, o momento em que as duas se encontram). Loop no fim, como no Midas.
+  - H 05/12: história inspirada em Your Name (Kimi no Na wa), paráfrase com personagens e lugares próprios, sem nomes nem visual do filme. Primeira fala exata: "Ele não lembrava o nome dela". No lugar da fita, um par de pulseiras, uma para cada um. Capricho na animação das pulseiras (brilho, cor, o momento em que as duas se encontram). Última fala exata: "Qual o seu nome?", que fecha o loop emendando na primeira ("Ele não lembrava o nome dela"), como no Midas.
 - 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS (seg-qui 18h47, 20h13, 21h17; sex 18h17, 19h43, 20h43; sáb 17h52, 19h06, 20h37; dom 17h38, 19h09, 20h41).
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
@@ -92,6 +92,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 - 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
 - 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): passe para misto_cen.py antes de usar. Objeto novo de vídeo (ex.: kit2d/oxigenio.py) vai para o main no mesmo dia, senão o próximo não consegue refazer.
-- 04/12: os 3 produtores passaram de 150 mil e o dia fez ~1,6 mi em agentes; o gasto é redesenhar gente e apoio. Antes de elenco/lugar novo, pôr personagem pronto no molde; 
+- 04/12: os 3 produtores passaram de 150 mil e o dia fez ~1,6 mi em agente
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
