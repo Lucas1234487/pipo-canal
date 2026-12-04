@@ -54,6 +54,8 @@ def _proporcoes(st):
     pesc = st.get("pescoco", "normal")
     pesc = {"longo": 40, "curto": -12, "normal": 0}.get(pesc, pesc if isinstance(pesc, (int, float)) else 0)
     P["hc"] -= pesc * (0.6 if idade == "crianca" else 1.0)
+    if st.get("tronco_reto"):   # tronco masculino reto (sem cintura nem quadril)
+        cw, hw = ow * 0.93, ow * 0.84
     P.update(ow=ow, cw=cw, hw=hw, aw=aw, pw=pw, nw=nw, cabeca=st.get("cabeca", "oval"), queixo=st.get("queixo", "normal"))
     P["muque"] = corpo == "maromba"
     P["curvas"] = corpo == "curvilineo"
@@ -1030,6 +1032,8 @@ def _barba(ctx, P, tipo, cor, my, w, seed):
             pts = [(0, my - 16), (sx * w * 0.7, my - 22), (sx * w * 1.6, my - 10), (sx * w * 2.0, my - 26), (sx * w * 2.15, my - 8), (sx * w * 1.6, my + 4), (sx * w * 0.6, my - 2), (0, my - 6)]
             forma(ctx, pts, cor, sombra=True, sombra_off=(4, 6), lw=5, seed=seed + 5 + sx, amp=0.6)
         return
+    elif tipo == "bigode":   # só o bigode (o desenho comum no fim da função)
+        pass
     elif tipo == "cavanhaque":
         forma(ctx, [(-w * 0.9, my + 14), (w * 0.9, my + 14), (w * 0.5, hc + ry * 1.04), (-w * 0.5, hc + ry * 1.04)], cor, sombra=False, lw=5, seed=seed, amp=0.8)
     forma(ctx, [(-w * 1.25, my + 2), (-w * 0.5, my - 18), (0, my - 13), (w * 0.5, my - 18), (w * 1.25, my + 2), (w * 0.6, my - 6), (0, my - 6), (-w * 0.6, my - 6)],
@@ -1130,7 +1134,7 @@ def _rosto(ctx, P, st, t, seed, pele, cab):
     my = hc + ry * (0.52 if crianca else 0.56)
     # ASSINATURA: bochecha-grão (grãozinho de milho rosado em cada bochecha, sempre)
     corado = e.get("corado", 0.0) + (0.15 if crianca else 0.0) + (0.25 if st.get("blush") else 0.0)
-    for sx in (-1, 1):
+    for sx in (() if st.get("sem_blush") else (-1, 1)):
         cx, cy = (sx * (ex0 + 4), ey + ery + 20) if st.get("olhos") == "marcantes" else (sx * (ex0 + 20), ey + ery + 16)
         if corado > 0.3:
             ctx.save(); ctx.translate(cx, cy); ctx.scale(30, 17); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
@@ -1271,7 +1275,7 @@ def _extras(ctx, P, st, t):
         for a in range(4):
             ang = a * math.pi / 2 + 0.78
             _linha(ctx, [(x + math.cos(ang) * 5, y + math.sin(ang) * 5), (x + math.cos(ang) * 17, y + math.sin(ang) * 17)], 6, VERMELHO)
-    elif nome == "surpreso":
+    elif nome == "surpreso" and not st.get("sem_riscos"):
         for i, a in enumerate((-0.45, 0, 0.45)):
             ang = -math.pi / 2 + a
             r0 = ry * 1.25

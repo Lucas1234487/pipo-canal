@@ -148,6 +148,8 @@ import oxigenio as _OX
 import cozinha_c as _CC
 import midas as _MI
 _MI.registra(B, C2, BASE_SOMBRA)   # Rei Midas (H 03/12): cenários midas_* e elementos mi_*
+import navio as _NV
+_NV.registra(B, C2, BASE_SOMBRA)   # Mary Celeste (H 04/12): cenários e elementos nv_*
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 import ceia_m as _CE
 BASE_SOMBRA.update(_CE.BASE_SOMBRA)

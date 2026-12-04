@@ -1,22 +1,19 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 03/12 15:24; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 04/12 03:38; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 6
+- produzir: ['2026-12-04_C', '2026-12-04_M', '2026-12-04_H'] · agendar: - · trava ativa: False · comentários pendentes: 6
 
 ## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
 - M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
 - H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
-- 2026-12-03 H: [H-REGRAS] h-regras-porteiro: Porteiro novo do turno da noite recebe uma folha com regras estranhas do condomínio. Gancho: "Regra três: se o interfone tocar do 13º andar, não atende. O prédio tem doze." Virada: A folha está escrita com a letra dele, datada de amanhã.
-- 2026-12-03 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
-- 2026-12-04 H: [H-MISTERIO] h-misterio-celeste: O navio Mary Celeste (1872), achado intacto e sem ninguém. Gancho: "O navio estava perfeito. Faltavam só as dez pessoas." Virada: Metade do mistério foi inventada: o 'café ainda quente' saiu de um conto do criador do Sherlock Holmes (1884).
-- 2026-12-04 C: [C-MITO] c-mito-gato: Por que o gato anda sem barulho: os nórdicos diziam que o som foi usado na corrente do lobo Fenrir. Gancho: "Seu gato anda sem barulho. Os vikings tinham uma explicação." Virada: O som dos passos do gato foi um dos ingredientes da corrente; por isso ele não existe mais.
+- 2026-12-04 H: [H-REGRAS] h-regras-porteiro: Porteiro novo do turno da noite recebe uma folha com regras estranhas do condomínio. Gancho: "Regra três: se o interfone tocar do 13º andar, não atende. O prédio tem doze." Virada: A folha está escrita com a letra dele, datada de amanhã.
+- 2026-12-04 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
+- 2026-12-05 H: [H-MISTERIO] h-misterio-celeste: O navio Mary Celeste (1872), achado intacto e sem ninguém. Gancho: "O navio estava perfeito. Faltavam só as dez pessoas." Virada: Metade do mistério foi inventada: o 'café ainda quente' saiu de um conto do criador do Sherlock Holmes (1884).
+- 2026-12-05 C: [C-MITO] c-mito-gato: Por que o gato anda sem barulho: os nórdicos diziam que o som foi usado na corrente do lobo Fenrir. Gancho: "Seu gato anda sem barulho. Os vikings tinham uma explicação." Virada: O som dos passos do gato foi um dos ingredientes da corrente; por isso ele não existe mais.
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-11-26_C | Por que o sorvete dói na testa? 🍦 | - | 8.6 | APROVA | NÃO |
-| 2026-11-26_H | animais com olhos pra frente: o cotidiano | ousado | 9.0 | APROVA | sim |
-| 2026-11-26_M | black_friday_preco_antes | seguro | 8.8 | APROVA | sim |
 | 2026-11-27_C | comida de fim de ano / ciência do panetone | evolucao | 8.0 | APROVA | sim |
 | 2026-11-28_C | de onde vem a poeira de casa | seguro | 8.6 | APROVA | sim |
 | 2026-11-28_H | olhos pra frente parte 2: dinossauros | evolucao | 8.4 | APROVA | sim |
@@ -88,6 +85,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (Lucas): aprovei H com "resíduos de gosto" e o Lucas achou o gráfico péssimo (cachorro, patas, bebê). Bicho/personagem novo sem teste de poses não vai ao ar: peça a folha de poses antes do render e aborte o abaixo_do_qa quando o defeito é de desenho, não de gosto.
 - 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
--
+- 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]

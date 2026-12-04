@@ -22,6 +22,15 @@ LUG = {
     "quarto_bebe": dict(cenario="quarto_bebe", luz="dia", paleta="noite", descricao="quarto do bebê no apto 303 à noite (berço branco, cômoda com abajur de lua, janela, tapete, forro de gesso com rachadura)", sup={"piso": 0, "comoda": 1010}),
     "portaria": dict(cenario="portaria", luz="noite", paleta="noite", descricao="portaria do prédio à noite (fachada, porta de vidro, guarita, calçada, meio-fio, rua com carro estacionado)", sup={"piso": 0, "rua": 0, "guarita": 1230}),
 }
+# 3 lugares do H 04/12 (Mary Celeste, kit2d/navio.py): chão = linha dos pés
+NAVIO = {
+    "conves": dict(cenario="nv_conves", luz="dia", paleta="noite", chao=1135, descricao="convés do veleiro (mar desfocado ao fundo; 1º plano de barril, rolo de corda ou escotilha)", sup={"piso": 0, "barril": 0}),
+    "cabine": dict(cenario="nv_cabine", luz="dia", paleta="noite", chao=1225, descricao="cabine do capitão (vigia redonda, porta, prateleira de mapas, mesa)", sup={"piso": 0, "prateleira": 1008, "mesa": 1450}),
+    "escritorio_1884": dict(cenario="nv_escritorio", luz="noite", paleta="noite", chao=1150, descricao="escritório de 1884 (janela com chuva, estante, lampião, escrivaninha alta)", sup={"piso": 0, "mesa": 0}),
+}
+for k, v in NAVIO.items():
+    LUG[k] = v
+    PH.CHAO[k] = v["chao"]
 for k, v in LUG.items():
     _C.LUGARES["pred_" + k] = dict(cenario=v["cenario"], luz=v["luz"], paleta=v["paleta"], extras={}, chao_y=PH.CHAO[k], descricao=v["descricao"], superficies=v["sup"])
 HUMANO_MIN, HUMANO_MAX = 0.62, 1.7     # escala de tela da pessoa (zoom x escala): pequena demais = figura de longe

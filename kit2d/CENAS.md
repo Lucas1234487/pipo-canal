@@ -462,3 +462,6 @@ Humano: `coroa`, `manto`, `tunica`, `ajoelhado` 0..1, `sem_braco` -1/1, `mao_our
 ## Natal / pisca-pisca (kit2d/natal_m.py, 2026-12-04_M)
 Objetos: `fio_luz` (`pts` relativos, `cada`, `bolos` [[x,y,r]]), `bolo_luz` (`raio`, nó no meio), `arvore_pelada` (base), `caixa_enfeites` (base), `folha_mes` (`mes`).
 Pipo com as mãos em objeto: `maos` [[x,y],[x,y]] locais, `vai_maos` [dx,dy,hz], `na_mao`: fio (`rabo`, `nos`), barbante (`cai`), caixa (`giro` em voltas), caixa_no (`seg`), papelao (`enrolado` 0..1). Anime com `muda`.
+
+## Mary Celeste (kit2d/navio.py, 2026-12-04_H)
+Cenários: `nv_conves` (`ouro` = versão "mito" dourada, `azul`, `rasgada`, `botes`), `nv_cabine` (`ouro`: botes na vigia), `nv_porao` (`agua`, `nivel`), `nv_escritorio` (`janela` "rua", `noite`), `nv_mesa` (mesa vista de cima). Elementos: `nv_primeiro`, `nv_barril` (`toca`), `nv_escotilha`, `nv_corrimao`, `nv_caderno`, `nv_suporte`, `nv_caixote`, `nv_mesa_cabine` (`posta`), `nv_armario`, `nv_tabua`, `nv_folha`, `nv_tinteiro`, `nv_lampiao` (`aceso`), `nv_mao`, `nv_papel` (`img` PNG de uma cena, `u` 0..1 = zoom-out "era papel", `bote`), `nv_revistas`, `nv_foto`, `nv_chapeu`, `nv_cachimbo`, `nv_costas` (adulto de costas), `nv_descendo`, `nv_flash`. Humano: `barba="bigode"`. Lugares no MOLDE H: `conves`, `cabine`, `escritorio_1884`.

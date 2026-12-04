@@ -6,3 +6,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 28/11 (ep015 H): no modo enxuto, brief do produtor em arquivo + correções por SendMessage ao MESMO agente (contexto preservado) custaram 1 produtor para 3 rodadas; dê no brief o que exige motor novo (dinossauros) e um prazo duro.
 - 29/11: na correção do ep017 o produtor quebrou aud/l5.wav (78 bytes) tentando "duck" à mão; o Diretor refez do mp3 com o corte do tts.py. Brief de correção agora proíbe mexer em aud/*.wav.
 - 01/12: use o molde (kit2d/moldes/C|M|H.py) e rode m.valida() ANTES do render; Pipo sem sombra, texto fora da zona segura e Pipo na borda foram achados repetidos e agora o validador pega.
+- 04/12: humano sempre de corpo inteiro e apoiado (em pé é mais seguro que sentado no sofá); chame o valida() do molde; nó/objeto orgânico não pode virar símbolo geométrico.

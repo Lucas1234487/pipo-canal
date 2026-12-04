@@ -26,6 +26,14 @@ def item(d, chave):
     return [i for i in R.itens if i[1] == chave][0][0]
 
 
+def test_aviso_molde_sem_valida():
+    d = pasta("VEREDITO: APROVA")
+    open(os.path.join(d, "gen_cenas.py"), "w").write("m.salva(cfg, W)\n")
+    assert item(d, "molde_valida") == "AVISO"
+    open(os.path.join(d, "gen_cenas.py"), "w").write("m.valida()\n")
+    assert item(d, "molde_valida") == "OK"
+
+
 def test_dispensa_sem_gatilho_passa():
     assert item(pasta("QA-Claude dispensado: formato recorrente, nota 8,2"), "qa_claude") == "OK"
 

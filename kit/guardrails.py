@@ -138,6 +138,10 @@ def checa(pasta, pilar=None):
     # arquivos obrigatórios
     for f in ["upload.mp4", "meta.json", "fatos.md", "avaliacao_gemini.md", "qa_claude.md"]:
         (R.ok if os.path.exists(os.path.join(pasta, f)) else R.falha)(f"arquivo:{f}", "" if os.path.exists(os.path.join(pasta, f)) else "faltando")
+    # 04/12: personagem flutuando/sem pernas repetiu no QA (M e H); o produtor do H não chamou o valida() do molde
+    gen = os.path.join(pasta, "gen_cenas.py")
+    if os.path.exists(gen):
+        (R.ok if "valida(" in open(gen).read() else R.aviso)("molde_valida", "gen_cenas.py sem valida() do molde (flutuando/rosto/legenda não checados)" if "valida(" not in open(gen).read() else "")
     up = os.path.join(pasta, "upload.mp4")
     if os.path.exists(up):
         mb = os.path.getsize(up) / 1e6
