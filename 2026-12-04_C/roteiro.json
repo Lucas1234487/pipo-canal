@@ -1,0 +1,76 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "Por que seu gato não faz barulho?",
+ "angulo": "Mito nórdico contado a partir do susto que todo dono de gato já levou: o barulho do gato foi gasto na corrente do Fênrir, e a Pipo, que estoura alto, é o contrário dele.",
+ "pauta": {
+  "id": "c-mito-gato",
+  "familia": "C-MITO",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "aposta": "ousado",
+ "abertura": "A2",
+ "hashtags": ["#PipoPop", "#gatos", "#shorts", "#mitologianordica", "#curiosidades"],
+ "loop": [
+  "Gastaram tudo. Ninguém devolveu. Então não,",
+  "Seu gato não é ninja. Roubaram o barulho dele."
+ ],
+ "pergunta_tela": "SEU GATO JÁ TE ASSUSTOU?",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "O mito do Gleipnir circula em inglês como lista fria de ingredientes; o nosso parte do susto na cozinha e transforma o mito no 'roubo' do barulho do seu gato. Nosso: a Pipo, que estoura alto, tentando ser silenciosa ao lado de um gato que nem faz som.",
+  "2_sentimento": "Nos 2 s: susto e riso de reconhecimento (o gato que brota do nada). No fim: 'ah, então foi isso' + a vontade de rever, porque a última fala volta na primeira.",
+  "3_reconhecivel": "Cozinha à noite, caneca na mão, gato aparecendo do lado sem som: todo dono de gato já pulou assim.",
+  "4_precisa_quer_nem_sabe": "Não precisa; quer entender o próprio gato; nem sabe que os vikings tinham uma explicação mítica para isso.",
+  "5_quem_manda_para_quem": "Dono de gato manda para o amigo ou parente que tem gato e vive levando susto (ou para quem chama o gato de ninja)."
+ },
+ "pergunta_de_todo_video": {
+  "1_mais_do_mesmo": "Mito frio vira susto de cozinha; nosso é o 'roubo' do barulho e a Pipo barulhenta contra o gato mudo.",
+  "2_sentimento": "susto com riso no começo; 'ah, foi isso' e loop no fim",
+  "3_reconhecivel": "gato que brota do seu lado na cozinha",
+  "4_precisa_quer_nem_sabe": "nem sabe que os vikings explicavam isso",
+  "5_por_que_mandaria": "para o amigo que tem gato e vive levando susto"
+ },
+ "melhoria_aplicada": "Ponto fraco da escada (dado frio, Pipo parada, fim sem ação): o susto vivido vem antes do mito; os ingredientes viram objetos desenhados que a Pipo joga num caldeirão/panela; a Pipo AGE (anda na ponta dos pés, joga os ingredientes, estoura); o loop fecha com AÇÃO (o gato pula na bancada de novo e a mulher dá o mesmo pulo do quadro 0); pergunta só escrita no último 1,5 s.",
+ "lines": [
+  {
+   "text": "Seu gato não é ninja. Roubaram o barulho dele.",
+   "pause": 0.15,
+   "shot": "QUADRO 0: cozinha de apartamento à noite, luz da geladeira aberta. Mulher (~40% da altura) de caneca na mão, ASSUSTADA, dando um pulo: o gato acabou de aparecer na bancada do lado dela, sem som. Texto topo até 0,3 s: 'NÃO É NINJA'. Pipo (espiga) apoiada na bancada, também de olhos arregalados. Corte seco, sem fade."
+  },
+  {
+   "text": "Por isso ele brota do seu lado e você pula.",
+   "pause": 0.15,
+   "shot": "close: o gato anda na bancada, patas sem nenhuma onda de som (desenhar 'ondinhas' que somem). A Pipo AGE: tenta andar na ponta dos pés atrás dele imitando e esbarra numa colher (CLANG, onda de som grande). Mulher ri de nervoso, mão no peito."
+  },
+  {
+   "text": "Os vikings contavam: pra prender o lobo Fênrir, anões fizeram uma fita mágica",
+   "pause": 0.1,
+   "shot": "mesma cozinha, luz vira paleta fria/petróleo: na parede, sombra enorme de lobo (desenho próprio, nada de versão de filme/jogo). Na bancada, a Pipo puxa de dentro da gaveta uma fita fina brilhante. Texto 'OS VIKINGS CONTAVAM' (marca de mito)."
+  },
+  {
+   "text": "com raiz de montanha, barba de mulher, bafo de peixe",
+   "pause": 0.05,
+   "shot": "Pipo joga, um por palavra, objetos DESENHADOS numa panela no fogão: raizinha com pedra, tufo de barba, peixe soltando bolha de bafo (pop/whoosh em cada um). Corte a cada ~1,2 s."
+  },
+  {
+   "text": "e o som dos passos do gato.",
+   "pause": 0.15,
+   "shot": "PICO: a Pipo segura o gato no colo e 'pesca' das patas uma ondinha de som que cai na panela; silêncio de 0,2 s e a PIPO ESTOURA (som de estouro alto, o oposto do gato), vira pipoca; paleta quente; a fita sai da panela brilhando. Daqui em diante 'forma': 'pipoca'."
+  },
+  {
+   "text": "Gastaram tudo. Ninguém devolveu. Então não,",
+   "pause": 0.0,
+   "shot": "a fita voa pela janela rumo à sombra do lobo (texto 'NUNCA DEVOLVERAM'); corte para o ÚLTIMO QUADRO igual ao quadro 0: mesma cozinha e enquadramento, mulher volta à caneca, o gato salta de novo na bancada sem som e ela dá o mesmo pulo (ação que emenda no começo). Pipo-pipoca de olhos arregalados. Último 1,5 s: texto 'SEU GATO JÁ TE ASSUSTOU?' (sem fala). Sem cartão final, sem fade, música só corta."
+  }
+ ]
+}

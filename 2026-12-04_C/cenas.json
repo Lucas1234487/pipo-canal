@@ -1,0 +1,2561 @@
+{
+ "paleta": "noite",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   15.91,
+   16.16
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Seu gato não é ninja: o gato brota na bancada sem som e ela pula com a caneca na mão, luz da geladeira aberta",
+   "zoom": 1.2,
+   "cx": 0.52,
+   "cy": 0.5104,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.4426,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "pula",
+       "altura": 55
+      },
+      {
+       "em": 0.05,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 6
+      },
+      {
+       "em": 1.12,
+       "faz": "soco",
+       "forca": 0.06
+      },
+      {
+       "em": 1.57,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca",
+     "mao_e": [
+      -18,
+      -62
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8657,
+     "y": 0.5203,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.02,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 1.12,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "palpebra": 0.0,
+     "boca": "o"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.6944,
+     "y": 0.4993,
+     "escala": 0.68,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.05,
+       "faz": "squash",
+       "forca": 0.22
+      },
+      {
+       "em": 1.12,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.1979,
+     "texto": "NÃO É NINJA",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.19,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Roubaram o barulho dele: close no gato, as ondinhas de som em volta somem",
+   "zoom": 1.5,
+   "cx": 0.64,
+   "cy": 0.5162,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.4444,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.87,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.713,
+     "y": 0.4886,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.27,
+       "faz": "squash",
+       "forca": 0.15
+      },
+      {
+       "em": 3.27,
+       "faz": "olha",
+       "para": "esq"
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro"
+    },
+    {
+     "id": "ond",
+     "tipo": "ondinhas",
+     "x": 0.713,
+     "y": 0.4167,
+     "escala": 1.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.87,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.8,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "ondas de som imaginadas em volta do gato",
+     "u": 0.0,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.5381,
+     "escala": 0.22,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.87,
+       "faz": "pula",
+       "altura": 20
+      }
+     ],
+     "palpebra": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.64,
+     "y": 0.2662,
+     "texto": "ROUBARAM!",
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 2.27,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.73,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Por isso ele brota do seu lado: o gato anda na bancada e o som das patas some",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.5191,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.52,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.4815,
+     "y": 0.4972,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.73,
+       "faz": "move",
+       "para": [
+        0.7315,
+        0.4972
+       ],
+       "dur": 1.45,
+       "curva": "linear"
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro",
+     "vista": "perfil",
+     "anda": true
+    },
+    {
+     "id": "om0",
+     "tipo": "ondinhas",
+     "x": 0.4722,
+     "y": 0.5708,
+     "escala": 0.62,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.88,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.98,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "som das patas que some",
+     "u": 0.0
+    },
+    {
+     "id": "om1",
+     "tipo": "ondinhas",
+     "x": 0.5741,
+     "y": 0.5708,
+     "escala": 0.62,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.33,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.43,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "som das patas que some",
+     "u": 0.0
+    },
+    {
+     "id": "om2",
+     "tipo": "ondinhas",
+     "x": 0.6759,
+     "y": 0.5708,
+     "escala": 0.62,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.78,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.88,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "som das patas que some",
+     "u": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.2306,
+     "texto": "ZERO BARULHO",
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.52,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 5.4399999999999995,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "e você pula: a Pipo vai na ponta dos pés atrás do gato e derruba a colher, CLANG; a mulher ri de nervoso, mão no peito",
+   "zoom": 1.3,
+   "cx": 0.63,
+   "cy": 0.5191,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.14,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 6.359999999999999,
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 6.14,
+       "faz": "pula",
+       "altura": 40
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca",
+     "mao_e": [
+      -18,
+      -62
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.8963,
+     "y": 0.5185,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.14,
+       "faz": "pula",
+       "altura": 50
+      },
+      {
+       "em": 6.14,
+       "faz": "expressao",
+       "para": "assustado"
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro",
+     "vista": "perfil"
+    },
+    {
+     "id": "cl",
+     "tipo": "clang",
+     "x": 0.6898,
+     "y": 0.5078,
+     "escala": 0.62,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.14,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.25
+      }
+     ],
+     "flutua": "explosão de som da colher",
+     "u": 0.0
+    },
+    {
+     "id": "col",
+     "tipo": "colher",
+     "x": 0.6898,
+     "y": 0.5583,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.14,
+       "faz": "move",
+       "para": [
+        0.6898,
+        0.5078
+       ],
+       "dur": 0.18
+      },
+      {
+       "em": 6.14,
+       "faz": "gira",
+       "para": 150,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4444,
+     "y": 0.5233,
+     "escala": 0.32,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.4399999999999995,
+       "faz": "move",
+       "para": [
+        0.5463,
+        0.5139
+       ],
+       "dur": 0.7000000000000002,
+       "curva": "linear"
+      },
+      {
+       "em": 5.4399999999999995,
+       "faz": "pula",
+       "altura": 26
+      },
+      {
+       "em": 5.84,
+       "faz": "pula",
+       "altura": 26
+      },
+      {
+       "em": 6.14,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 8
+      },
+      {
+       "em": 5.739999999999999,
+       "faz": "gira",
+       "para": 13,
+       "dur": 0.35
+      },
+      {
+       "em": 5.739999999999999,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": 20,
+       "dur": 0.35
+      },
+      {
+       "em": 6.14,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": -20,
+       "dur": 0.12
+      },
+      {
+       "em": 6.14,
+       "faz": "gira",
+       "para": -8,
+       "dur": 0.14
+      }
+     ],
+     "palpebra": 0.1,
+     "braco_ang": 55
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7377,
+     "y": 0.2653,
+     "texto": "CLANG!",
+     "tam": 85,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.14,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.56,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Os vikings contavam: a cozinha esfria e a sombra de um lobo enorme cresce na parede",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#0E6B73",
+     "a": 0.55
+    },
+    {
+     "id": "lobo",
+     "tipo": "sombra_lobo",
+     "x": 0.7407,
+     "y": 0.3125,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.56,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 7.01,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "sombra do lobo projetada na parede",
+     "u": 0.2,
+     "a": 0.9
+    },
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.01,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 7.01,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8333,
+     "y": 0.5203,
+     "escala": 0.34,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.68,
+       "faz": "pula",
+       "altura": 22
+      }
+     ]
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": "OS VIKINGS CONTAVAM",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.68,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 7.67,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "pra prender o lobo Fênrir: close na sombra do lobo, olhos acesos; ela se encolhe",
+   "zoom": 1.3,
+   "cx": 0.62,
+   "cy": 0.5152,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#0E6B73",
+     "a": 0.7
+    },
+    {
+     "id": "lobo",
+     "tipo": "sombra_lobo",
+     "x": 0.7083,
+     "y": 0.3333,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.3,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 8.53,
+       "faz": "soco",
+       "forca": 0.12
+      },
+      {
+       "em": 8.629999999999999,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 9
+      }
+     ],
+     "flutua": "sombra do lobo projetada na parede",
+     "u": 0.3,
+     "a": 0.9
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.53,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 8.53,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca",
+     "mao_e": [
+      -18,
+      -62
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5352,
+     "escala": 0.24,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.53,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 6
+      }
+     ]
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.2152,
+     "texto": "O LOBO FÊNRIR",
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.3,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.05,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "anões fizeram uma fita mágica: a Pipo puxa da gaveta uma fita fina e brilhante",
+   "zoom": 1.5,
+   "cx": 0.64,
+   "cy": 0.5996,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#0E6B73",
+     "a": 0.55
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5463,
+     "y": 0.5085,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.5,
+       "faz": "gira",
+       "para": -14,
+       "dur": 0.5
+      },
+      {
+       "em": 9.5,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": -35,
+       "dur": 0.5
+      },
+      {
+       "em": 9.5,
+       "faz": "squash",
+       "forca": 0.14
+      },
+      {
+       "em": 10.4,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 5
+      }
+     ],
+     "braco_ang": 35,
+     "mao_fechada": true,
+     "rot": 10
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gav",
+     "tipo": "gaveta",
+     "x": 0.7407,
+     "y": 0.6276,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.05,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.5,
+       "faz": "squash",
+       "forca": 0.18
+      }
+     ],
+     "flutua": "gaveta puxada do armário do balcão"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_puxada",
+     "x": 0.7407,
+     "y": 0.6094,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.200000000000001,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3,
+       "curva": "linear"
+      },
+      {
+       "em": 9.5,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "flutua": "fita mágica puxada da gaveta pela Pipo",
+     "u": 0.0,
+     "k": 0.0,
+     "p0": [
+      -118,
+      -117
+     ],
+     "p1": [
+      -113,
+      -235
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.64,
+     "y": 0.3429,
+     "texto": "FITA MÁGICA",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.05,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 10.870000000000001,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "com raiz de montanha: a Pipo joga uma pedra com raízes na panela",
+   "zoom": 1.45,
+   "cx": 0.62,
+   "cy": 0.5212,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#0E6B73",
+     "a": 0.55
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4074,
+     "y": 0.5144,
+     "escala": 0.38,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.05,
+       "faz": "gira",
+       "para": 15,
+       "dur": 0.16
+      },
+      {
+       "em": 11.05,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": -20,
+       "dur": 0.16
+      },
+      {
+       "em": 11.05,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 11.95,
+       "faz": "squash",
+       "forca": 0.2
+      }
+     ],
+     "braco_ang": -80,
+     "mao_fechada": true,
+     "rot": -13
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "pan",
+     "tipo": "panelao",
+     "x": 0.75,
+     "y": 0.5058,
+     "escala": 1.15,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.2,
+       "faz": "muda",
+       "prop": "splash",
+       "para": 1.0,
+       "dur": 0.4,
+       "curva": "linear"
+      },
+      {
+       "em": 12.2,
+       "faz": "squash",
+       "forca": 0.15
+      }
+     ],
+     "splash": 0.0
+    },
+    {
+     "id": "ing",
+     "tipo": "raiz_pedra",
+     "x": 0.5,
+     "y": 0.4818,
+     "escala": 0.456,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.05,
+       "faz": "move",
+       "para": [
+        0.6574,
+        0.401
+       ],
+       "dur": 0.24
+      },
+      {
+       "em": 11.05,
+       "faz": "escala",
+       "para": 1.2,
+       "dur": 0.24
+      },
+      {
+       "em": 11.350000000000001,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 4
+      },
+      {
+       "em": 12.0,
+       "faz": "move",
+       "para": [
+        0.75,
+        0.5
+       ],
+       "dur": 0.22,
+       "curva": "linear"
+      },
+      {
+       "em": 12.0,
+       "faz": "escala",
+       "para": 0.54,
+       "dur": 0.22
+      },
+      {
+       "em": 12.219999999999999,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "ingrediente jogado pela Pipo no ar"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.2557,
+     "texto": "RAIZ DE MONTANHA",
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.27,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.26,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "barba de mulher: um tufo de barba vai para a panela",
+   "zoom": 1.65,
+   "cx": 0.62,
+   "cy": 0.5275,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#3B2F6B",
+     "a": 0.55
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4074,
+     "y": 0.5144,
+     "escala": 0.38,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.44,
+       "faz": "gira",
+       "para": 15,
+       "dur": 0.16
+      },
+      {
+       "em": 12.44,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": -20,
+       "dur": 0.16
+      },
+      {
+       "em": 12.44,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 12.98,
+       "faz": "squash",
+       "forca": 0.2
+      }
+     ],
+     "braco_ang": -80,
+     "mao_fechada": true,
+     "rot": -13
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "pan",
+     "tipo": "panelao",
+     "x": 0.75,
+     "y": 0.5058,
+     "escala": 1.15,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.23,
+       "faz": "muda",
+       "prop": "splash",
+       "para": 1.0,
+       "dur": 0.4,
+       "curva": "linear"
+      },
+      {
+       "em": 13.23,
+       "faz": "squash",
+       "forca": 0.15
+      }
+     ],
+     "splash": 0.0
+    },
+    {
+     "id": "ing",
+     "tipo": "barba_tufo",
+     "x": 0.5,
+     "y": 0.4818,
+     "escala": 0.437,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.44,
+       "faz": "move",
+       "para": [
+        0.6574,
+        0.401
+       ],
+       "dur": 0.24
+      },
+      {
+       "em": 12.44,
+       "faz": "escala",
+       "para": 1.15,
+       "dur": 0.24
+      },
+      {
+       "em": 12.74,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 4
+      },
+      {
+       "em": 13.030000000000001,
+       "faz": "move",
+       "para": [
+        0.75,
+        0.5
+       ],
+       "dur": 0.22,
+       "curva": "linear"
+      },
+      {
+       "em": 13.030000000000001,
+       "faz": "escala",
+       "para": 0.5175,
+       "dur": 0.22
+      },
+      {
+       "em": 13.25,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "ingrediente jogado pela Pipo no ar"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.62,
+     "y": 0.2942,
+     "texto": "BARBA DE MULHER",
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.4,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.31,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "bafo de peixe: um peixe soltando uma bolha de bafo vai para a panela",
+   "zoom": 1.5,
+   "cx": 0.6,
+   "cy": 0.5229,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#2A9D8F",
+     "a": 0.55
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4074,
+     "y": 0.5144,
+     "escala": 0.38,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.49,
+       "faz": "gira",
+       "para": 15,
+       "dur": 0.16
+      },
+      {
+       "em": 13.49,
+       "faz": "muda",
+       "prop": "braco_ang",
+       "para": -20,
+       "dur": 0.16
+      },
+      {
+       "em": 13.49,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 14.05,
+       "faz": "squash",
+       "forca": 0.2
+      }
+     ],
+     "braco_ang": -80,
+     "mao_fechada": true,
+     "rot": -13
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "pan",
+     "tipo": "panelao",
+     "x": 0.75,
+     "y": 0.5058,
+     "escala": 1.15,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.3,
+       "faz": "muda",
+       "prop": "splash",
+       "para": 1.0,
+       "dur": 0.4,
+       "curva": "linear"
+      },
+      {
+       "em": 14.3,
+       "faz": "squash",
+       "forca": 0.15
+      }
+     ],
+     "splash": 0.0
+    },
+    {
+     "id": "ing",
+     "tipo": "peixe_bafo",
+     "x": 0.5,
+     "y": 0.4818,
+     "escala": 0.418,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.49,
+       "faz": "move",
+       "para": [
+        0.6574,
+        0.401
+       ],
+       "dur": 0.24
+      },
+      {
+       "em": 13.49,
+       "faz": "escala",
+       "para": 1.1,
+       "dur": 0.24
+      },
+      {
+       "em": 13.790000000000001,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 4
+      },
+      {
+       "em": 14.100000000000001,
+       "faz": "move",
+       "para": [
+        0.75,
+        0.5
+       ],
+       "dur": 0.22,
+       "curva": "linear"
+      },
+      {
+       "em": 14.100000000000001,
+       "faz": "escala",
+       "para": 0.49500000000000005,
+       "dur": 0.22
+      },
+      {
+       "em": 14.32,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "ingrediente jogado pela Pipo no ar"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2662,
+     "texto": "BAFO DE PEIXE",
+     "tam": 51,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.43,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 14.35,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "tomate",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "e o som dos passos do gato: a Pipo segura o gato, pesca a ondinha de som das patas, ela cai na panela e a Pipo estoura",
+   "zoom": 1.4,
+   "cx": 0.6,
+   "cy": 0.5193,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#0E6B73",
+     "a": 0.55
+    },
+    {
+     "id": "quente",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.16,
+       "faz": "muda",
+       "prop": "a",
+       "para": 0.8,
+       "dur": 0.12
+      }
+     ],
+     "flutua": "luz quente do estouro",
+     "cor": "#F05D4E",
+     "a": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.4936,
+     "escala": 0.52,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.23,
+       "faz": "pula",
+       "altura": 22
+      },
+      {
+       "em": 16.16,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.9
+      },
+      {
+       "em": 16.61,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.5463,
+     "y": 0.5206,
+     "escala": 0.48,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.35,
+       "faz": "squash",
+       "forca": 0.15
+      },
+      {
+       "em": 16.16,
+       "faz": "expressao",
+       "para": "assustado"
+      },
+      {
+       "em": 16.16,
+       "faz": "pula",
+       "altura": 60
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pan",
+     "tipo": "panelao",
+     "x": 0.7917,
+     "y": 0.5146,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.950000000000001,
+       "faz": "muda",
+       "prop": "splash",
+       "para": 1.0,
+       "dur": 0.35,
+       "curva": "linear"
+      },
+      {
+       "em": 16.16,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 0.2
+      }
+     ],
+     "splash": 0.0,
+     "brilho": 0.0
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_magica",
+     "x": 0.7917,
+     "y": 0.5417,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.36,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "fita saindo da panela",
+     "u": 0.0,
+     "alt": 360,
+     "dx": 10
+    },
+    {
+     "id": "onda",
+     "tipo": "onda_passos",
+     "x": 0.5926,
+     "y": 0.5417,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.72,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 15.23,
+       "faz": "move",
+       "para": [
+        0.6019,
+        0.3854
+       ],
+       "dur": 0.3
+      },
+      {
+       "em": 15.68,
+       "faz": "move",
+       "para": [
+        0.7917,
+        0.5
+       ],
+       "dur": 0.3,
+       "curva": "linear"
+      },
+      {
+       "em": 15.93,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "o som dos passos pescado das patas",
+     "u": 0.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2443,
+     "texto": "OS PASSOS DO GATO",
+     "tam": 51,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.72,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.16,
+     "faz": "flash",
+     "dur": 0.2
+    },
+    {
+     "em": 16.16,
+     "faz": "soco",
+     "forca": 0.07
+    },
+    {
+     "em": 16.16,
+     "faz": "treme",
+     "dur": 0.45,
+     "forca": 12
+    }
+   ]
+  },
+  {
+   "em": 16.849999999999998,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "tomate",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Gastaram tudo: a fita pronta sai brilhando da panela; a Pipo-pipoca e o gato olham",
+   "zoom": 1.6,
+   "cx": 0.66,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "clima",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz colorida na parede",
+     "cor": "#F05D4E",
+     "a": 0.8
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.5333,
+     "escala": 0.36,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.849999999999998,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "pan",
+     "tipo": "panelao",
+     "x": 0.7731,
+     "y": 0.5116,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 1.0
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_magica",
+     "x": 0.7731,
+     "y": 0.5365,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.849999999999998,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.4
+      },
+      {
+       "em": 16.95,
+       "faz": "soco",
+       "forca": 0.1
+      }
+     ],
+     "flutua": "fita pronta subindo da panela",
+     "u": 0.8,
+     "alt": 360,
+     "dx": 10
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.2854,
+     "texto": "GASTARAM TUDO",
+     "tam": 51,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.849999999999998,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 17.89,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Ninguém devolveu: a fita voa pela janela rumo à sombra do lobo lá fora e não volta",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.7778,
+     "y": 0.2708,
+     "escala": 1.45,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "lobo",
+     "tipo": "sombra_lobo",
+     "x": 0.7981,
+     "y": 0.2708,
+     "escala": 0.58,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.490000000000002,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.2
+      },
+      {
+       "em": 18.55,
+       "faz": "soco",
+       "forca": 0.15
+      }
+     ],
+     "flutua": "sombra do lobo lá fora, na janela",
+     "u": 0.4
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.29,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9028,
+     "y": 0.5375,
+     "escala": 0.32,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.19,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_magica",
+     "x": 0.6481,
+     "y": 0.5208,
+     "escala": 0.75,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.89,
+       "faz": "move",
+       "para": [
+        0.787,
+        0.3073
+       ],
+       "dur": 0.6,
+       "curva": "linear"
+      },
+      {
+       "em": 17.89,
+       "faz": "gira",
+       "para": 0.45,
+       "dur": 0.6
+      },
+      {
+       "em": 18.19,
+       "faz": "escala",
+       "para": 0.3,
+       "dur": 0.4
+      },
+      {
+       "em": 18.57,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "fita voando pela janela até o lobo",
+     "u": 1.0,
+     "alt": 300,
+     "dx": 90
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": "NUNCA DEVOLVERAM",
+     "tam": 74,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.06,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 18.86,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "a cozinha volta como no começo: ela toma café, sem gato",
+   "zoom": 1.2,
+   "cx": 0.52,
+   "cy": 0.5104,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.4426,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.06,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8657,
+     "y": 0.5354,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.96,
+       "faz": "pula",
+       "altura": 20
+      }
+     ],
+     "forma": "pipoca",
+     "palpebra": 0.0,
+     "boca": "o"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.1979,
+     "texto": "NÃO É NINJA",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.2604,
+     "texto": "SEU GATO JÁ TE ASSUSTOU?",
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 19.22,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.46,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha de adulto à noite (geladeira com ímãs, azulejo, janela com cortininha, relógio, balcão em primeiro plano até o quadril, fruteira e panela)",
+   "liga_com": "Então não (é ninja): o gato salta de novo na bancada sem som e ela dá o mesmo pulo do quadro 0",
+   "zoom": 1.2,
+   "cx": 0.52,
+   "cy": 0.5104,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "gel",
+     "tipo": "geladeira_aberta",
+     "x": 0.1806,
+     "y": 0.4714,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "interior da geladeira aberta, apoiada no chão"
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8009,
+     "y": 0.2604,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da cozinha"
+    },
+    {
+     "id": "mulher",
+     "tipo": "humano",
+     "x": 0.4426,
+     "y": 0.5128,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.630000000000003,
+       "faz": "pula",
+       "altura": 55
+      },
+      {
+       "em": 19.66,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 6
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "morena",
+     "roupa": "#F5C033",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "mao_d": [
+      128,
+      -36
+     ],
+     "item_d": "caneca",
+     "mao_e": [
+      -18,
+      -62
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8657,
+     "y": 0.5203,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.650000000000002,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "palpebra": 0.0,
+     "boca": "o"
+    },
+    {
+     "id": "chao",
+     "tipo": "chao_cozinha",
+     "x": 0.5,
+     "y": 0.8333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "piso da cozinha na frente do armário"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 1.1389,
+     "y": 0.4167,
+     "escala": 0.68,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.46,
+       "faz": "move",
+       "para": [
+        0.6944,
+        0.4993
+       ],
+       "dur": 0.2,
+       "curva": "linear"
+      },
+      {
+       "em": 19.46,
+       "faz": "pula",
+       "altura": 120
+      },
+      {
+       "em": 19.92,
+       "faz": "squash",
+       "forca": 0.2
+      }
+     ],
+     "especie": "gato",
+     "expressao": "neutro"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.1979,
+     "texto": "NÃO É NINJA",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.2604,
+     "texto": "SEU GATO JÁ TE ASSUSTOU?",
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.47,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   [
+    "assets/sfx/3-pop-sounds/pop2.ogg",
+    0,
+    0.2,
+    0.05
+   ],
+   0.02,
+   0.45
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   1.58,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   3.62,
+   0.6
+  ],
+  [
+   [
+    "assets/sfx/100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",
+    0,
+    0.42,
+    0.12
+   ],
+   6.14,
+   0.75
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   7.5,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   8.95,
+   0.22
+  ],
+  [
+   [
+    "assets/sfx/80-cc0-creature-sfx/roar_02.ogg",
+    0.05,
+    0.24,
+    0.07
+   ],
+   8.91,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   10.8,
+   0.25
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   12.2,
+   0.9
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   13.23,
+   0.9
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   14.3,
+   0.8
+  ],
+  [
+   [
+    "assets/sfx/memes/riser.ogg",
+    0,
+    1.1,
+    0.1
+   ],
+   15.01,
+   0.14
+  ],
+  [
+   [
+    "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+    0,
+    0.3,
+    0.1
+   ],
+   16.16,
+   0.7
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.6,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   19.62,
+   0.75
+  ]
+ ],
+ "musica_ganho": 1.9
+}
