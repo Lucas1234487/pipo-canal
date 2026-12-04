@@ -1,0 +1,57 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "abertura": "A2",
+ "titulo": "Ninguém mexeu no seu pisca-pisca (e ele deu nó)",
+ "angulo": "O nó do pisca-pisca de dezembro explicado pelo experimento real do barbante na caixa girando, refeito pela Pipo com uma caixa de sapato na sala, e fechado com a dica do papelão.",
+ "aposta": "seguro",
+ "loop": [
+  "Enrola num papelão. Senão, no ano que vem, de novo:",
+  "Ninguém mexeu no seu pisca-pisca. Ele deu o nó sozinho."
+ ],
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "Dica de guardar pisca-pisca é batida; o nosso é a prova (barbante girando numa caixa, PNAS 2007) feita pela Pipo na sala, dita com honestidade: foi barbante, não pisca-pisca.",
+  "2_sentimento": "Nos 2 s: frustração reconhecida (o bolo de fio na mão). No fim: tensão de 'vai acontecer de novo' + alívio da dica, emendando no começo.",
+  "3_reconhecivel": "Caixa de enfeite aberta no chão, árvore pelada ao lado, bolo de fio com lâmpadinha na mão de quem vai montar.",
+  "4_precisa_quer_nem_sabe": "Precisa: desembolar hoje. Quer: não passar raiva no ano que vem. Nem sabe que quer: que existe ciência provando que não foi culpa de ninguém da casa.",
+  "5_quem_manda_para_quem": "Quem guardou o pisca-pisca manda para quem monta a árvore (ou vice-versa) para encerrar a briga do 'quem embolou'."
+ },
+ "melhoria_aplicada": "Escada: (a) a Pipo é a protagonista da ação: puxa o fio da caixa, refaz o experimento girando a caixa de sapato, estoura ao abrir e enrola no papelão, sem enfeite parado; (b) espelho/emoção (guardou certinho, abriu e virou bolo) ANTES do dado; (c) final com tensão no ritmo ('Senão, no ano que vem, de novo:') que emenda no gancho; (d) tela final pede para mandar a quem monta a árvore.",
+ "interacao": "fim_compartilhamento (na tela, último 1,5 s: 'MANDA PRA QUEM MONTA A ÁRVORE')",
+ "lines": [
+  {
+   "text": "Ninguém mexeu no seu pisca-pisca. Ele deu o nó sozinho.",
+   "pause": 0.15,
+   "shot": "QUADRO 0: sala à noite, árvore de Natal ainda pelada ao fundo, caixa de enfeites aberta no chão. Adulto (quem monta a árvore) grande, ~40% da altura, cara surpresa/irritada, segurando no alto um bolo de pisca-pisca embolado. Pipo no chão, apoiada, puxando a ponta do fio que sai da caixa. Texto topo 'NINGUÉM MEXEU' até 0,3 s; corte seco."
+  },
+  {
+   "text": "Você guardou ele esticadinho em janeiro. Hoje abriu a caixa: um bolo.",
+   "pause": 0.15,
+   "shot": "mesma sala; Pipo puxa o fio com força e o fio vem vindo, vem vindo, cada vez mais nó; adulto suspira, olha para a câmera (espelho). Texto 'GUARDOU CERTINHO'."
+  },
+  {
+   "text": "Dois cientistas testaram isso com barbante, não com pisca-pisca, numa caixa girando.",
+   "pause": 0.1,
+   "shot": "Pipo pega uma caixa de sapato do chão, joga um barbante dentro, fecha e gira a caixa sobre o tapete (contador de voltas na tampa). Texto pequeno topo 'Raymer e Smith, PNAS 2007'. Texto 'BARBANTE, NÃO PISCA-PISCA'."
+  },
+  {
+   "text": "Em dez segundos, metade dos fios compridos saiu com nó.",
+   "pause": 0.1,
+   "shot": "Pipo abre a caixa e o barbante sai com nó: Pipo ESTOURA (vira pipoca) com som de estouro. Texto 'METADE COM NÓ'. Relógio de 10 s desenhado na caixa. Texto pequeno 'Ig Nobel 2008'."
+  },
+  {
+   "text": "Fio comprido dá muito mais nó.",
+   "pause": 0.1,
+   "shot": "Pipo (forma pipoca) estica o pisca-pisca do adulto pelo chão da sala até a árvore: é bem comprido; adulto arregala os olhos."
+  },
+  {
+   "text": "Enrola num papelão. Senão, no ano que vem, de novo:",
+   "pause": 0.0,
+   "shot": "Pipo (forma pipoca) enrola o pisca-pisca num retângulo de papelão com dois cortes nas pontas, rápido; a câmera fecha devagar (tensão), ritmo de corte acelerando. Último quadro = mesmo cenário e enquadramento do quadro 0 (adulto com o bolo de fio). Texto no último 1,5 s: 'MANDA PRA QUEM MONTA A ÁRVORE'. Sem fade, música corta."
+  }
+ ]
+}
