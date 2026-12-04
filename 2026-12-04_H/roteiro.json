@@ -1,0 +1,144 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "aposta": "seguro",
+ "pilar": "H",
+ "formato": "historia_inspirada",
+ "abertura": "A2",
+ "pauta": {
+  "id": "h-misterio-celeste",
+  "familia": "H-MISTERIO",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  }
+ },
+ "tema": "Mary Celeste (achado em 4/12/1872): o mistério real e a parte inventada",
+ "titulo": "Hoje faz 154 anos: o navio fantasma que um escritor 'consertou' 🚢 #Shorts",
+ "descricao": "Em 4 de dezembro de 1872, o Mary Celeste foi achado à deriva, sem ninguém. Parte da fama do navio perfeito vem de um conto de 1884, em que um jovem Arthur Conan Doyle fingia ser o sobrevivente. O que aconteceu com as dez pessoas ninguém sabe até hoje (o abandono no bote é hipótese).",
+ "hashtags": [
+  "#PipoPop",
+  "#Shorts",
+  "#navioFantasma",
+  "#misterio",
+  "#MaryCeleste"
+ ],
+ "comentario_fixado": "Você subiria no Mary Celeste? 🚢 Marca aqui o amigo que jurava que o chá ainda estava quente!",
+ "interacao": "comeco: pergunta implícita ('você conhece a história') | fim_compartilhamento com destinatário ('quem jura que conhece') + pergunta sim/não na tela",
+ "humor": "referencia",
+ "historia_base": "Mary Celeste, bergantim achado à deriva pelo Dei Gratia em 4/12/1872 (fato real, 2 fontes em fatos.md); conto 'J. Habakuk Jephson's Statement' de Conan Doyle (Cornhill, jan/1884), domínio público",
+ "regra_escondida": "Tudo que é 'perfeito' na tela tem luz dourada demais e é papel; o real é frio e molhado. O narrador nunca diz; o público percebe quando a câmera recua e o convés dourado vira ilustração na mesa do escritor.",
+ "plot_twist": "Semeado: 'Você conhece a história: mesa posta, chá morno, botes no lugar' + luz dourada estranha. Virada: o navio quase perfeito, com os botes no lugar, virou conto na mão de um jovem escritor onze anos depois, e esse jovem era o Conan Doyle. O mistério real (dez pessoas e um bote sumidos) continua.",
+ "pipo": "testemunha: espiga na prateleira de mapas da cabine e em cima dos barris; desconfia das xícaras; ESTOURA em 'escritor' (linha 9) quando a cena vira papel; depois pipoca no escritório e no barril do 1º plano",
+ "efeito_virada": "zoom-out 'era papel': o convés dourado do quadro 0 recua e vira ilustração num manuscrito sobre a mesa de 1884, a borda da folha entra no quadro e a mão termina o último bote; whoosh + estouro da Pipo + troca de paleta dourado->sépia de lampião",
+ "profundidade": "convés sempre com 1º plano (barril, rolo de corda, escotilha aberta ou corrimão) tapando parte do quadro; mar desfocado ao fundo; escritório com lampião em 1º plano",
+ "lugares": [
+  "A convés do navio visto de dentro, mar ao fundo (versão dourada 'mito' e versão fria 'real')",
+  "B cabine do capitão",
+  "C escritório do escritor, 1884"
+ ],
+ "personagens": [
+  "Marinheiro 1 (Deveau)",
+  "Marinheiro 2 (Wright)",
+  "Escritor jovem (desenho próprio, não retrato)",
+  "Pipo"
+ ],
+ "melhoria_aplicada": "Ataca os 2 pontos fracos da escada: (1) virada com EFEITO VISUAL escrito no shot (zoom-out em que o convés vira ilustração no manuscrito, com troca de paleta dourado->real) e semeada por uma pista visual (luz dourada demais) desde o quadro 0; (2) profundidade: todo plano de convés com objeto de 1º plano (barril, corda, escotilha) e mar desfocado. Mundo enxuto: 3 lugares repetíveis, 3 personagens, nenhum animal.",
+ "angulo": "Primeiro H que desmonta um mistério famoso por dentro: o mesmo enquadramento aparece em versão 'mito' (dourada) e 'real' (fria), e o vilão da distorção é o criador do Sherlock Holmes, no dia exato dos 154 anos do achado.",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "Não. Os últimos H foram lenda/mito (sopa de pedra, Midas). Este é fato real com virada sobre a própria história: parte do que se conta do navio fantasma vem de um conto. O NOSSO: a cena dourada que vira papel na mesa do escritor e a Pipo que desconfia das xícaras e estoura quando o mito vira manuscrito.",
+  "2_sentimento": "2 s: arrepio e estranheza (marinheiro assustado num navio arrumado e vazio). Fim: 'eu fui enganado a vida toda' + o arrepio do mistério que sobra (dez pessoas, nenhum rastro), e vontade de corrigir o amigo.",
+  "3_reconhecivel": "Navio fantasma é imagem que todo mundo tem na cabeça (mesa posta, chá quente); o nome do Sherlock Holmes é reconhecível na hora; e todo mundo tem o amigo que conta história aumentando.",
+  "4_precisa_quer_nem_sabe": "Quer: mistério e terror leve. Nem sabe que quer: descobrir que parte da versão famosa vem de ficção e ter um fato pra corrigir alguém.",
+  "5_quem_manda_para_quem": "Quem curte mistério manda pro amigo que conta histórias de terror/navio fantasma, pro grupo da família que adora 'caso real', e pro fã de Sherlock Holmes."
+ },
+ "lines": [
+  {
+   "text": "Esse marinheiro subiu num navio perfeito. E não achou ninguém.",
+   "pause": 0.25,
+   "shot": "QUADRO 0 (convés, lugar A): convés de veleiro de 1872 visto de dentro, mar cinza ao fundo (desfocado), altura dos olhos. 1º PLANO: barril de madeira e rolo de corda tapando o canto inferior esquerdo. Marinheiro 1 (Deveau, 30 anos, barba, casaco de lona) ocupando ~40% da altura, pés no tábuado com sombra, rosto ASSUSTADO olhando o convés vazio. Versão 'perfeita' (a do mito): velas inteiras, tudo arrumado, luz dourada demais (é a pista da virada). Texto 0,3 s: 'PERFEITO. E VAZIO.' Corte seco. SOM: rangido de madeira + pulso grave de tensão no 1º quadro"
+  },
+  {
+   "text": "Você conhece a história: mesa posta, chá morno, botes no lugar.",
+   "pause": 0.2,
+   "shot": "cabine do capitão (lugar B), versão 'perfeita': mesa com toalha, xícaras com fumacinha, prato servido; pela janela redonda, dois botes pendurados certinhos. Marinheiro 2 (Wright, jovem, magro) na porta, nervoso. Pipo (espiga) sentada na prateleira de mapas, apoiada, sombra; olha desconfiada pras xícaras. Mesma luz dourada demais. SOM: tique-taque, pizzicato baixo"
+  },
+  {
+   "text": "Dez pessoas sumiram no meio do mar.",
+   "pause": 0.3,
+   "shot": "convés (A), mesmo enquadramento do quadro 0 mas câmera recua: 1º plano o corrimão molhado; fundo, mar sem fim; os dois marinheiros pequenos olhando o horizonte. Na tela, nome do navio pequeno no canto: 'Mary Celeste, achado em 4/12/1872'. Também, só 10 marcas de risco num caderno de bordo no corrimão (nenhum rosto, nenhuma criança). SOM: vento, nota longa de cordas graves"
+  },
+  {
+   "text": "Só que o marinheiro de verdade contou outra coisa.",
+   "pause": 0.2,
+   "shot": "close do Marinheiro 1 no convés (A) franzindo a testa; a luz dourada 'pisca' e falha uma vez, como lâmpada (1ª rachadura do mito). SOM: zumbido elétrico curto, trilha some"
+  },
+  {
+   "text": "Água até a cintura no porão. Vela rasgada. Escotilha aberta.",
+   "pause": 0.2,
+   "shot": "convés (A), AGORA REAL, luz fria cinza: 1º PLANO a escotilha aberta com tampa caída no tábuado; olhando pra dentro, água escura no porão à altura da cintura do Marinheiro 2, que desceu e está de pé na água; acima, vela rasgada batendo; cordas soltas. Cortes a cada 2 s: água / vela / escotilha. SOM: água batendo, pano rasgado estalando ao vento"
+  },
+  {
+   "text": "Comida pra meses e a carga inteirinha.",
+   "pause": 0.2,
+   "shot": "porão visto da escotilha (A): fileiras de barris de álcool intactos, um caixote de mantimentos aberto com sacos e latas; Marinheiro 2 bate num barril (cheio). SOM: toc oco-cheio, pizzicato volta tenso"
+  },
+  {
+   "text": "Faltava uma coisa só: o único bote do navio.",
+   "pause": 0.35,
+   "shot": "convés (A): suporte de madeira vazio sobre a escotilha principal, onde ficava o bote; amurada baixada; um cabo cortado pendendo pro mar. Os dois marinheiros se olham. Pipo (espiga) em cima de um barril, apoiada, boca aberta. SOM: silêncio quase total, só o cabo batendo no casco"
+  },
+  {
+   "text": "E quem ajudou a deixar o navio perfeito?",
+   "pause": 0.25,
+   "shot": "cabine (B) real: goteira, armário de instrumentos aberto e vazio sobre uma cômoda (sextante e cronômetro faltando, só o molde na espuma). Marinheiro 1 intrigado. SOM: gota pingando, pulso grave sobe"
+  },
+  {
+   "text": "Um escritor, onze anos depois.",
+   "pause": 0.3,
+   "shot": "EFEITO DA VIRADA (zoom-out 'era papel'): close de novo na cena perfeita do quadro 0 (convés dourado); a câmera recua rápido e a cena vira uma ILUSTRAÇÃO num manuscrito em cima de uma mesa de madeira (lugar C, escritório de 1884: lampião a óleo, tinteiro, pilha de papel, janela com chuva). A borda do papel aparece, a mão com caneta-tinteiro termina o último bote no desenho. PIPO ESTOURA em 'escritor' (estava sentada no tinteiro, vira pipoca com estouro e salta). SOM: whoosh de recuo + ESTOURO + trilha troca pra cordas de virada"
+  },
+  {
+   "text": "Um jovem escreveu um conto fingindo ser o único sobrevivente.",
+   "pause": 0.2,
+   "shot": "escritório (C): escritor (25 anos, bigode, colete, desenho próprio, não retrato) escrevendo rápido; 1º PLANO o lampião tapando parte do rosto; na folha, título genérico 'Depoimento'. Pipo pipoca na borda da mesa lendo por cima do ombro. SOM: caneta riscando, chuva"
+  },
+  {
+   "text": "Pôs os botes no lugar e deixou o navio quase intacto.",
+   "pause": 0.2,
+   "shot": "close na ilustração (C): a mão desenha os dois botes pendurados e pinta tudo de dourado; corte seco para o convés REAL (A) com o suporte vazio, mesmo ângulo (contraste lado a lado em 2 cortes). SOM: risco de caneta / estalo de vela rasgada"
+  },
+  {
+   "text": "Muita gente leu como se fosse verdade.",
+   "pause": 0.2,
+   "shot": "escritório (C): pilha de revistas impressas na mesa, a de cima aberta na ilustração do navio dourado; pela janela, a rua com um jornaleiro de costas segurando a mesma revista. SOM: folhear de páginas, burburinho"
+  },
+  {
+   "text": "O jovem era Arthur Conan Doyle. Depois, criou o Sherlock Holmes.",
+   "pause": 0.35,
+   "shot": "escritório (C): escritor olha pra câmera de leve, sorriso de canto; no cabide atrás dele, um chapéu de caçador genérico e um cachimbo na mesa (referência, sem desenhar o personagem); Pipo pipoca arregala os olhos. Texto na tela: 'o mesmo autor'. SOM: acorde de revelação, humor seco"
+  },
+  {
+   "text": "Uma hipótese: acharam que o navio ia afundar e correram pro bote.",
+   "pause": 0.2,
+   "shot": "convés (A) real, flashback em tom azulado com etiqueta 'HIPÓTESE' na tela: visto de fora do casco, adultos de costas descendo pela escada presa na amurada para o bote no mar (sem rosto, sem criança destacada, sem pânico explícito). SOM: ondas, cordas tensas"
+  },
+  {
+   "text": "O navio ficou. Das dez pessoas, nunca se achou nada.",
+   "pause": 0.3,
+   "shot": "convés (A), mesmo enquadramento do quadro 0 mas real e vazio, luz fria; os dois marinheiros de costas olhando o mar; Pipo pipoca sentada no barril do 1º plano. SOM: vento, piano sozinho, arrepio"
+  },
+  {
+   "text": "Manda pra quem jura que conhece essa história. Você subiria nele?",
+   "pause": 0.2,
+   "shot": "escritório (C) à noite: na mesa, as duas imagens lado a lado — a ilustração dourada e um esboço do convés real molhado; o lampião apaga. Texto na tela: 'SUBIRIA? SIM / NÃO'. SOM: acorde final seco na última palavra"
+  }
+ ]
+}
