@@ -458,3 +458,7 @@ Humano: `coroa`, `manto`, `tunica`, `ajoelhado` 0..1, `sem_braco` -1/1, `mao_our
 - Parede/fundo: `janela_noite` (a cozinha chapada não tem janela), `geladeira_aberta` (centro em 195, 905), `clima_parede` (`cor`, `a`: luz fria/quente), `sombra_lobo` (`u` acende o olho), `chao_cozinha` (piso, tapete e pote de ração; em 540, 1600).
 - Objetos: `ondinhas` (som que some, `u`), `clang` (`u`), `onda_passos`, `colher`, `gaveta`, `fita_magica` (`u`, `alt`, `dx`), `panelao` (`brilho`, `splash`), `raiz_pedra`, `barba_tufo`, `peixe_bafo`.
 - Humano com caneca na mão: `item_d: "caneca"` + `mao_d` [128, -36].
+
+## Natal / pisca-pisca (kit2d/natal_m.py, 2026-12-04_M)
+Objetos: `fio_luz` (`pts` relativos, `cada`, `bolos` [[x,y,r]]), `bolo_luz` (`raio`, nó no meio), `arvore_pelada` (base), `caixa_enfeites` (base), `folha_mes` (`mes`).
+Pipo com as mãos em objeto: `maos` [[x,y],[x,y]] locais, `vai_maos` [dx,dy,hz], `na_mao`: fio (`rabo`, `nos`), barbante (`cai`), caixa (`giro` em voltas), caixa_no (`seg`), papelao (`enrolado` 0..1). Anime com `muda`.

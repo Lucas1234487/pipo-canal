@@ -409,6 +409,10 @@ def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
     """Braços em tubo com luva (espiga e pipoca). Mesmas chaves de _bracos: segura celular, aponta_para, pose apontando."""
     ox, oy = ombro
     segura = st.get("segura")
+    if st.get("maos"):   # mãos em pontos locais segurando objeto desenhado (natal_m: maos, vai_maos, na_mao)
+        import natal_m
+        natal_m.pipo_segura(c, st, cor, ombro, mao_r, dy, _m_tubo, _m_luva)
+        return
     if segura == "celular":
         cy = 120 + dy
         for sx in (-1, 1):

@@ -151,6 +151,8 @@ _MI.registra(B, C2, BASE_SOMBRA)   # Rei Midas (H 03/12): cenários midas_* e el
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 import ceia_m as _CE
 BASE_SOMBRA.update(_CE.BASE_SOMBRA)
+import natal_m as _NA
+_NA.registra(B, BASE_SOMBRA)   # nó do pisca-pisca (M 04/12): fio_luz, bolo_luz, arvore_pelada, caixa_enfeites, folha_mes
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
