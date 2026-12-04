@@ -1,4 +1,4 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 04/12 05:16; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 04/12 19:53; não editar)
 
 ## Agora
 - produzir: - · agendar: - · trava ativa: False · comentários pendentes: 12
@@ -36,10 +36,7 @@
 | 2026-12-04_M | pisca-pisca que dá nó sozinho: experimento do barbante na ca | seguro | 8.8 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
-- 03/12 (tarde, vale para a vigia que o Lucas vai rodar à mão hoje): H de HOJE 03/12 = Midas, produzir DEPOIS da uva-passa e agendar às 20h13 (ordem do Lucas, 14h39: oxigênio 16h, uva-passa ~18h, Midas 20h13; o 21h17 fica vazio hoje), estilo misto, voz de sempre (Antonio). Roteiro pronto: docs/diretor/series/midas_roteiro.json (copiar para fila/2026-12-03_H/roteiro.json) e fatos em midas_fatos.md; brief em midas_capitulos.md. Pedido do Lucas: gancho rápido, Capítulo 1 e Capítulo 2 mais lentos, fim sem conclusão que emenda no começo num loop forte (último quadro = quadro 0). Se não ficar pronto até 20h13, vai às 21h17; se nem isso, vira o H de 04/12.
-- 03/12 (tarde): M de HOJE 03/12 = refazer a uva-passa no arroz, PRODUZIR PRIMEIRO e agendar às 18h00; se passar no portão depois das 17h45, agendar 15 min depois de pronto, sempre antes das 19h45 (aviso de horário fora da tabela é esperado). A da vigia da manhã se perdeu quando a sessão caiu, nada foi salvo. Molde M, uma cozinha à noite em loop, estilo misto. Objetos novos (ex.: kit2d/ceia_m.py) vão para o main no mesmo dia.
-- 03/12 (tarde): oxigênio (2026-12-03_C) foi para 16h00. YouTube já movido no Metricool (novo id 452945352). Vigia: LOGO NA POSSE, mover Instagram e Facebook no Buffer de 18h47 para 16h00 (ids em fila/2026-12-03_C/agendado.json) e atualizar o agendado.json; se já passou das 15h50, deixar como está e registrar.
-- 03/12: estilo misto já vale HOJE para tudo que a vigia produzir (não forçar PIPO_ESTILO=classico).
+- 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS (seg-qui 18h47, 20h13, 21h17; sex 18h17, 19h43, 20h43; sáb 17h52, 19h06, 20h37; dom 17h38, 19h09, 20h41).
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
@@ -66,7 +63,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0025_2026-12-04_producao.md)
+## Último handover (0026_2026-12-04_vigia.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -90,6 +87,8 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 - 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
-- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): p
+- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): passe para misto_cen.py antes de usar. Objeto novo de vídeo (ex.: kit2d/oxigenio.py) vai para o main no mesmo dia, senão o próximo não consegue refazer.
+- 04/12: os 3 produtores passaram de 150 mil e o dia fez ~1,6 mi em agentes; o gasto é redesenhar gente e apoio. Antes de elenco/lugar novo, pôr personagem pronto no molde; limitar a 1 lugar novo por dia.
 
-[CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
+## Sob demanda (não leia na posse)
+Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/
