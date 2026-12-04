@@ -236,6 +236,9 @@ def item(ctx, nome, x, y, st, t, pele, r, seed):
         ctx.restore()
     elif nome == "passa":
         passa(ctx, -4, -20, 19, 0.4, seed)
+    elif nome == "caneca":   # caneca com café e vapor segurada pelo lado
+        import escrivaninha
+        ctx.save(); ctx.translate(-34, -14); ctx.scale(0.62, 0.62); escrivaninha.desenha_caneca(ctx, st, t, None, seed); ctx.restore()
     elif nome == "abanador":   # leque de palha abanando
         ctx.save(); ctx.rotate(math.sin(t * 11) * 0.28)
         traco(ctx, [(0, 24), (0, -40)], lw=18, seed=seed); traco(ctx, [(0, 24), (0, -40)], lw=9, cor=MADEIRA, seed=seed, amp=0)

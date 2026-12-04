@@ -421,6 +421,8 @@ def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
             _m_luva(c, sx * 56, cy + 40, mao_r * 0.85, sx * 0.5)
         return
     ap = st.get("aponta_para") or ([1, -0.35] if st.get("pose") == "apontando" else None)
+    if "braco_ang" in st:   # braço animável por ângulo (graus; 0 = direita, negativo = para cima): puxar, arremessar
+        ap = [math.cos(math.radians(st["braco_ang"])), math.sin(math.radians(st["braco_ang"]))]
     lado = (1 if ap[0] >= 0 else -1) if ap else 0
     bal = math.sin(st.get("_t", 0.0) * 2.4) * 6
     for sx in (-1, 1):
@@ -429,7 +431,7 @@ def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
             sxp, syp = sx * ox, oy
             hx, hy = sxp + ux * 150, syp + uy * 150
             _m_tubo(c, [(sxp, syp), (sxp + ux * 75 - uy * 12 * sx, syp + uy * 75 + ux * 12 * sx), (hx, hy)], 28, cor)
-            _m_luva(c, hx + ux * 8, hy + uy * 8, mao_r, math.atan2(uy, ux) + math.pi / 2, aponta=True)
+            _m_luva(c, hx + ux * 8, hy + uy * 8, mao_r, math.atan2(uy, ux) + math.pi / 2, aponta=not st.get("mao_fechada"))
         else:
             ex, ey = sx * (ox + 46), oy + 64 + bal * 0.5
             hx, hy = sx * (ox + 40), oy + 132 + bal
@@ -1198,4 +1200,12 @@ def _registra_oxigenio():   # pulmoes, cronometro, ondas_ouvido, manometro_5, ga
 
 
 _registra_oxigenio()
+
+
+def _registra_cozinha_c():   # cozinha do gato (2026-12-04_C): geladeira_aberta, clima_parede, sombra_lobo, ondinhas, clang, fita_magica, panelao... (kit2d/cozinha_c.py)
+    import cozinha_c
+    DESENHOS.update(cozinha_c.DESENHOS_COZINHA_C)
+
+
+_registra_cozinha_c()
 

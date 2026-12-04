@@ -452,3 +452,9 @@ Humano com objeto na mão: `mao_d`/`mao_e` = [x, y] locais (ou lista de pontos +
 ## Rei Midas (kit2d/midas.py, 2026-12-03_H)
 Cenários: `midas_salao` (`ouro` 0..1, `passaro` "vivo"/"ouro"/false, `janela`, `jx`, `tocha`, `colunas`), `midas_jardim`, `midas_jantar` (mesa na frente). Objetos: `mi_braco` (braço + mão grande, `pts` [ombro, cotovelo, pulso] em px, `ang`, `ouro` 0..1), `mi_menina_costas`, `mi_rosa`, `mi_maca`, `mi_coluna`, `mi_pedestal`, `mi_bau`, `mi_vaso`, `mi_arvore` (`roxo`), `mi_deus`, `mi_porta` (`abre`), `mi_pao`, `mi_brilhos` (`per` fecha o loop), `mi_cartela` (`cap`, `sub`).
 Humano: `coroa`, `manto`, `tunica`, `ajoelhado` 0..1, `sem_braco` -1/1, `mao_ouro` 0..1, `mao_tipo`, `passo` (correndo de frente), `saia_simples`, `sem_piscar`, `item_d`/`item_e` = moeda, pao, taca (`item_ouro`).
+
+### Cozinha do gato (2026-12-04_C, mito do Gleipnir; kit2d/cozinha_c.py)
+- Sobre o lugar `cozinha_noite` (moldes/M registra; serve ao molde C). O que é do balcão vai com `plano="frente"`; o de parede fica atrás.
+- Parede/fundo: `janela_noite` (a cozinha chapada não tem janela), `geladeira_aberta` (centro em 195, 905), `clima_parede` (`cor`, `a`: luz fria/quente), `sombra_lobo` (`u` acende o olho), `chao_cozinha` (piso, tapete e pote de ração; em 540, 1600).
+- Objetos: `ondinhas` (som que some, `u`), `clang` (`u`), `onda_passos`, `colher`, `gaveta`, `fita_magica` (`u`, `alt`, `dx`), `panelao` (`brilho`, `splash`), `raiz_pedra`, `barba_tufo`, `peixe_bafo`.
+- Humano com caneca na mão: `item_d: "caneca"` + `mao_d` [128, -36].
