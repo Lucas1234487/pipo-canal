@@ -77,12 +77,23 @@
   {
    "id": "quadro_investigacao",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "conspiração",
     "mistério",
     "plot twist"
-   ]
+   ],
+   "trilha": "procedural:ambiente_investigacao",
+   "sfx": {
+    "alfinete": "procedural:alfinete",
+    "linha": "procedural:riscar",
+    "foto": "procedural:folha",
+    "postit": "procedural:pagina_pop",
+    "carimbo": "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+    "revela": "procedural:thump",
+    "tique": "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg"
+   },
+   "acessorio_pipo": "chapeu_detetive"
   },
   {
    "id": "caderno_checklist",
