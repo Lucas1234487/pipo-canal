@@ -1,6 +1,6 @@
 # 10. Estilos visuais do PipoPop (pedido do Lucas, 05/12/2026 19h12)
 
-Todo vídeo escolhe UM estilo deste catálogo, o que mais combina com a história. O estilo não é enfeite: o fundo, os objetos, a textura e a tipografia contam o tema. Tudo é 2D desenhado por código no kit2d (o que é "3D" nas referências é feito com truques de 2D: camadas, parallax, sombra, desfoque e perspectiva falsa). Lista oficial e situação de cada um: `kit2d/estilos/estilos.json`.
+Todo vídeo escolhe UM estilo deste catálogo (os estilos são INSPIRAÇÃO: nunca copiar a peça de outro criador, recriar com a nossa cara), o que mais combina com a história. O estilo não é enfeite: o fundo, os objetos, a textura e a tipografia contam o tema. Tudo é 2D desenhado por código no kit2d (o que é "3D" nas referências é feito com truques de 2D: camadas, parallax, sombra, desfoque e perspectiva falsa). Lista oficial e situação de cada um: `kit2d/estilos/estilos.json`.
 
 Origem: 10 estilos vistos no reel de @luizalcortavids (instagram.com/p/DgP-FrlMAbt, assistido sem som em 05/12, engenharia reversa da aparência; a skill dele é paga e NÃO foi comprada), 8 criados por nós, e o padrão da casa.
 
@@ -8,7 +8,7 @@ Origem: 10 estilos vistos no reel de @luizalcortavids (instagram.com/p/DgP-FrlMA
 1. Pelo tema e pela fonte da história (tabela "combina com" abaixo). O estilo tem que ajudar a contar, não só enfeitar.
 2. Não repetir o mesmo estilo em 2 vídeos seguidos do mesmo pilar, salvo se os números de 7 dias mostrarem que ele rende mais (aí registre na escada).
 3. Estilo ainda não implementado no motor: só pode ser escolhido se o produtor daquele dia for implementá-lo (1 estilo novo por dia, é a melhoria de motor do dia, com teste em kit2d/testes/estilo_<id>). Senão, escolha um implementado.
-4. A Pipo SEMPRE aparece reconhecível dentro do estilo (no papel recortado ela é recortada; no giz, desenhada a giz; na silhueta, com o contorno dela). A espiga e a pipoca mudam de material, nunca de forma.
+4. A Pipo é SEMPRE o mesmo modelo, igual em todo vídeo (forma, cores, traço: não vira papel, giz nem silhueta). O que muda é UM ACESSÓRIO que combina com o estilo e a história daquela vez (Lucas, 05/12): chapéu de pirata no mapa antigo, lupa e chapéu de detetive no quadro de investigação, capacete de astronauta no espaço, capa no HQ, coroa de louros no vaso grego, óculos 3D no neon, lanterna no VHS etc. O roteirista anota "acessorio_pipo" no meta.json. A espiga e a pipoca seguem a mesma regra.
 5. Regras de 08 §2 valem em todos: nada flutua sem motivo, fundo ligado à fala, objeto desenhado, proporção e realismo do mundo do estilo.
 6. Os QAs avaliam "o estilo combinou com a história?" e "o estilo foi bem executado?" (nota visual do Gemini; item do QA-Claude).
 
