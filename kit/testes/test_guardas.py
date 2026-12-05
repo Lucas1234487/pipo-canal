@@ -17,7 +17,7 @@ def pasta(qa, gem=GEM_OK, meta=None):
     os.rename(d, d2)
     open(os.path.join(d2, "qa_claude.md"), "w").write(qa)
     open(os.path.join(d2, "avaliacao_gemini.md"), "w").write(gem)
-    json.dump(meta or {"aposta": "seguro", "melhoria_aplicada": "x"}, open(os.path.join(d2, "meta.json"), "w"))
+    json.dump(meta or {"aposta": "seguro", "melhoria_aplicada": "x", "estilo": "pipopop"}, open(os.path.join(d2, "meta.json"), "w"))
     return d2
 
 
@@ -197,7 +197,7 @@ def _pasta_cenas(nome, cenas):
     os.makedirs(d)
     open(os.path.join(d, "qa_claude.md"), "w").write("VEREDITO: APROVA\n")
     open(os.path.join(d, "avaliacao_gemini.md"), "w").write(GEM_OK)
-    json.dump({"aposta": "seguro", "melhoria_aplicada": "x"}, open(os.path.join(d, "meta.json"), "w"))
+    json.dump({"aposta": "seguro", "melhoria_aplicada": "x", "estilo": "pipopop"}, open(os.path.join(d, "meta.json"), "w"))
     json.dump({"cenas": cenas}, open(os.path.join(d, "cenas.json"), "w"))
     return d
 
@@ -249,6 +249,15 @@ def test_fecho_pipo_dispensado_com_loop():
                                         "loop": ["e ele perguntou:", "Qual o seu nome?"]}, pipo_no_fim=False)
         f, _, _ = gancho.checa(w)
         assert not any("fecho" in x or "Pipo" in x for x in f), f
+
+
+
+def test_estilo_fora_do_catalogo_trava():
+    assert item(pasta("## VEREDITO: APROVA", meta={"melhoria_aplicada": "x", "estilo": "qualquer"}), "estilo") == "FALHA"
+
+
+def test_estilo_do_catalogo_passa():
+    assert item(pasta("## VEREDITO: APROVA", meta={"melhoria_aplicada": "x", "estilo": "papel_recortado"}), "estilo") == "OK"
 
 
 if __name__ == "__main__":

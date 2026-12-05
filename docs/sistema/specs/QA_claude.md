@@ -23,3 +23,4 @@ Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gos
 9. O plot/emoção principal está semeado nos primeiros segundos? (menos da metade chega ao fim)
 10. ABERTURA A2 (desde 03/12, specs/G2): no quadro 0 há rosto com emoção em lugar de verdade, texto curto de contradição e voz até 0,3 s? A 1ª fala tem até 12 palavras, fala com quem assiste e não abre com número, ordem ou desconhecido? `kit/gancho.py <WORK>` sem FALHA. Se não = CORRIGE.
 11. ÂNGULO ÚNICO (desde 02/12, docs/biblia/04 §4): o "angulo" do roteiro.json é de fato novo frente aos últimos 14 vídeos (docs/historico.csv) e o esqueleto de cena não repete o vídeo anterior do mesmo pilar? Se não = CORRIGE. Molde repetido é o que o YouTube trata como conteúdo inautêntico e tira da monetização o canal inteiro.
+10. Estilo (10_ESTILOS_VISUAIS.md): o estilo do meta.json combinou com a história? Foi bem executado (textura, camadas, a Pipo reconhecível no material do estilo)?

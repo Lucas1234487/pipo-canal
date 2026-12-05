@@ -276,6 +276,14 @@ def checa(pasta, pilar=None):
     except Exception as e:
         R.aviso("lugar_liga_com", f"cenas.json ilegível: {e}")
 
+    # estilo visual (05/12): todo vídeo escolhe um estilo do catálogo (docs/sistema/10_ESTILOS_VISUAIS.md)
+    try:
+        _cat = {e["id"] for e in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit2d", "estilos", "estilos.json")))["estilos"]}
+    except Exception:
+        _cat = {"pipopop"}
+    _est = str(_m.get("estilo", "")).strip()
+    (R.ok if _est in _cat else R.falha)("estilo", _est if _est in _cat else f"meta.json sem 'estilo' válido ({_est or 'vazio'}); veja 10_ESTILOS_VISUAIS.md")
+
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")
     if os.path.exists(qp):
