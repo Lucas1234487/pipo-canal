@@ -29,10 +29,10 @@ Publicação (para cada rede, em ordem):
 
 ## Retry de rede que falhou (pedido do Lucas, 05/12: "não quero que fique sempre travado")
 - Nada fica travado esperando o Chrome. Toda rede que falhou (erro na publicação, mídia recusada, post sumido) entra em `agendado.json["falhas"]` com {"rede","erro","em"}.
-- No dia seguinte, a vigia reagenda essa rede como VÍDEO EXTRA, num horário mais cedo que a grade: 2 h antes do 1º slot do dia (`kit/tem_trabalho.py::slot_retry`; ex.: domingo 15h38, seg a qui 16h47). Caminho: o próximo da cadeia que ainda não falhou para essa rede (Metricool, Buffer, Chrome). Se o Metricool estiver sem cota, Buffer.
+- No dia seguinte, a vigia reagenda essa rede como VÍDEO EXTRA, num horário mais cedo que a grade: 2 h antes do 1º slot do dia (`kit/tem_trabalho.py::slot_retry`; ex.: domingo 9h13, seg a qui 10h07, sábado 8h41). Caminho: o próximo da cadeia que ainda não falhou para essa rede (Metricool, Buffer, Chrome). Se o Metricool estiver sem cota, Buffer.
 - Ao agendar, grava "retry": {"rede","horario","via","id","extra": true} na falha. Se o retry também falhar, repete no dia seguinte, até sair; só então "publicado": true.
 - `kit/tem_trabalho.py` lista esses casos em "retentar" e devolve 10, então a vigia nunca encerra com retry pendente.
-- 05/12: primeiro caso, o C de 01/12 no Facebook (Buffer recusou a mídia), reagendado pelo Metricool para 06/12 15h38.
+- 05/12: primeiro caso, o C de 01/12 no Facebook (Buffer recusou a mídia), reagendado pelo Metricool para 06/12 9h13.
 Conferência: depois do horário, getScheduledPosts/analytics; post com status de erro volta para a cadeia a partir do caminho seguinte.
 
 ## Limite do Metricool (plano grátis)
