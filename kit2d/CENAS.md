@@ -465,3 +465,6 @@ Pipo com as mãos em objeto: `maos` [[x,y],[x,y]] locais, `vai_maos` [dx,dy,hz],
 
 ## Mary Celeste (kit2d/navio.py, 2026-12-04_H)
 Cenários: `nv_conves` (`ouro` = versão "mito" dourada, `azul`, `rasgada`, `botes`), `nv_cabine` (`ouro`: botes na vigia), `nv_porao` (`agua`, `nivel`), `nv_escritorio` (`janela` "rua", `noite`), `nv_mesa` (mesa vista de cima). Elementos: `nv_primeiro`, `nv_barril` (`toca`), `nv_escotilha`, `nv_corrimao`, `nv_caderno`, `nv_suporte`, `nv_caixote`, `nv_mesa_cabine` (`posta`), `nv_armario`, `nv_tabua`, `nv_folha`, `nv_tinteiro`, `nv_lampiao` (`aceso`), `nv_mao`, `nv_papel` (`img` PNG de uma cena, `u` 0..1 = zoom-out "era papel", `bote`), `nv_revistas`, `nv_foto`, `nv_chapeu`, `nv_cachimbo`, `nv_costas` (adulto de costas), `nv_descendo`, `nv_flash`. Humano: `barba="bigode"`. Lugares no MOLDE H: `conves`, `cabine`, `escritorio_1884`.
+
+## Gato de Schrödinger (kit2d/schrodinger_c.py, 2026-12-05_C)
+Na sala_vo: `caixa_papelao` (`parte` fundo/frente, o bicho vai entre as duas; `aba` 0..1), `retrato` (físico de óculos, plaqueta 1935, `ri`), `atomo` (suporte; `decidido`, `alt`), `puf` (`u`), `balao_caixa`, `regua` (`vetor`).

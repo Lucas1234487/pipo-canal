@@ -157,6 +157,8 @@ import natal_m as _NA
 _NA.registra(B, BASE_SOMBRA)   # nó do pisca-pisca (M 04/12): fio_luz, bolo_luz, arvore_pelada, caixa_enfeites, folha_mes
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
+import schrodinger_c as _SC
+_SC.registra(B, BASE_SOMBRA)   # gato de Schrödinger (C 05/12): caixa_papelao, retrato, atomo, puf, balao_caixa, regua
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
 BASE_SOMBRA.update(_QB.BASE_SOMBRA)   # carrinho de bebê (ep027)
 BASE_SOMBRA.update(_SS.BASE_SOMBRA)   # objetos da sala de sofá (almofada, fone, caixinha, lp, notebook, brinquedos)
