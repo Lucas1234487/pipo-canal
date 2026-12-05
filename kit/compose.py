@@ -6,6 +6,8 @@ e recortes [arquivo, inicio_s, dur_s, fade_s]. 'shot_whoosh': arquivo ou null. O
 Pilulas por idioma: events["pills"] (PT) e events["pills_en"] (EN), se existir.
 """
 import json, subprocess, wave, sys, os, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import audio_estilo as AE
 from PIL import Image, ImageDraw, ImageFont
 
 KIT = os.path.dirname(os.path.abspath(__file__))
@@ -120,7 +122,7 @@ SFX = KIT + "/sfx/"
 
 def resolve(name):
     """'assets/...' = relativo ao repositorio; caminho absoluto = como esta; senao = kit/sfx/ (procedural antigo)."""
-    if os.path.isabs(name):
+    if os.path.isabs(name) or name.startswith("procedural:"):
         return name
     if name.startswith("assets/"):
         return os.path.join(REPO, name)
@@ -128,7 +130,9 @@ def resolve(name):
 
 
 def rd(p):
-    """Le qualquer audio (wav 16/24/32 bit, ogg, mp3, flac) como mono float no SR do projeto, via ffmpeg."""
+    """Le qualquer audio (wav 16/24/32 bit, ogg, mp3, flac) como mono float no SR do projeto, via ffmpeg. 'procedural:<nome>' = kit/sfx_procedural.py."""
+    if p.startswith("procedural:"):
+        return AE.procedural(p)
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True)
     if r.returncode != 0 or not r.stdout:
         raise RuntimeError("audio ilegivel: %s %s" % (p, r.stderr[-200:]))
@@ -159,21 +163,8 @@ for l in T["lines"]:
     a = a / (np.abs(a).max() + 1e-9) * 0.8
     s = int(l["start"] * SR)
     voice[s:s + len(a)] += a[:len(voice) - s]
-mus = rd_cut(E.get("music", "trilha_leve_96bpm.wav"))
-if E.get("music_offset"):
-    mus = mus[int(E["music_offset"] * SR):]
-bed = np.tile(mus, int(np.ceil(len(out) / len(mus))))[:len(out)]
-bed = bed * float(E.get("music_gain", 1.0))   # events["music_gain"] (cenas.json "musica_ganho"): trilha mais presente sem tocar no ducking
-k = int(0.25 * SR)
-env = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-duck = np.convolve(np.where(env > 0.01, 0.10, 0.20), np.ones(k) / k, mode="same")
-tt = np.arange(len(out)) / SR
-gate = np.ones_like(out)
-for a, b in (E.get("music_gaps") or ([E["music_gap"]] if E.get("music_gap") else [])):   # music_gaps: varios silencios (ep003)
-    gate[(tt > a) & (tt < b)] = 0.0
-    r = (tt >= b) & (tt < b + 0.8); gate[r] = (tt[r] - b) / 0.8
-gate = np.convolve(gate, np.ones(480) / 480, mode="same")
-out += bed * duck * gate + voice
+mus = rd_cut(E.get("music", "procedural:ambiente_leve"))   # sem "music": ambiente leve (sem bateria) em vez de nada
+out += AE.cama(mus, voice, len(out), E) + voice   # events["music_ambiente"]: -28 dB sob a voz, -22 dB sem voz; musica_gain/offset/gaps como antes
 pop_t = f2t(E["f_pop"]) if E.get("f_pop") else -9
 SW = E.get("shot_whoosh", "whoosh.wav")      # null = sem whoosh automatico nos cortes
 if SW:

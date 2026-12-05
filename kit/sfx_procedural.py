@@ -54,7 +54,10 @@ def vinheta():  # assinatura sonora do canal (~1,2 s): pop + arpejo marimba + di
 
 def trilha(bpm=96,compassos=16,tom=0,clima="leve"):
     """Loop instrumental simples: acordes (pad), baixo, bumbo/caixa/chimbal e melodia pentatônica aleatória.
-    clima='leve' (maior, alegre) ou 'serio' (menor, tenso)."""
+    clima='leve' (maior, alegre) ou 'serio' (menor, tenso).
+    clima='ambiente_<nome>' (ver AMBIENTES): musica ambiente SEM bateria; 'compassos' vira a duracao: compassos*4*(60/bpm) s."""
+    if clima.startswith("ambiente"):
+        return ambiente(clima[9:] or "leve", compassos*4*60/bpm if compassos*4*60/bpm>=8 else 32.0)
     beat=60/bpm; bar=4*beat; n=int(SR*bar*compassos); out=np.zeros(n)
     base=261.63*2**(tom/12)
     prog=[[0,4,7],[9,12,16],[5,9,12],[7,11,14]] if clima=="leve" else [[0,3,7],[8,12,15],[3,7,10],[10,14,17]]
@@ -75,6 +78,102 @@ def trilha(bpm=96,compassos=16,tom=0,clima="leve"):
                 f=base*2*2**(escala[rng.integers(5)]/12); tm=t(beat/2*0.95)
                 out[s2:s2+len(tm)]+=(np.sin(2*np.pi*f*tm)+0.2*np.sin(2*np.pi*3*f*tm))*env(len(tm),0.003,0.08)*0.07
     return norm(np.tanh(out*1.5),0.8)
+
+
+# ---------------- MUSICA AMBIENTE (estilos visuais, 05/12): sem bateria, so pad + textura, loop sem emenda
+def _fft_banda(x, lo, hi):
+    """Filtro passa-banda por FFT (periodico: a emenda do loop some)."""
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    X *= ((f >= lo) & (f <= hi)) * 1.0
+    return np.fft.irfft(X, len(x))
+# nome: (tom em semitons sobre o do central, progressao de acordes, textura, brilho 0-1)
+AMBIENTES = {
+    "leve": (0, [[0, 4, 7, 11], [9, 12, 16], [5, 9, 12, 16], [7, 11, 14]], "sala", 0.5),
+    "papel": (2, [[0, 4, 7, 14], [5, 9, 12], [9, 12, 16], [7, 11, 14]], "papel", 0.8),
+    "investigacao": (-4, [[0, 3, 7, 10], [8, 12, 15], [5, 8, 12], [7, 10, 14]], "sala", 0.25),
+    "aventura": (-2, [[0, 4, 7, 12], [7, 11, 14], [9, 12, 16], [5, 9, 12]], "mar", 0.45),
+    "misterio": (-5, [[0, 3, 7], [3, 7, 10], [8, 12, 15], [7, 10, 14]], "vento", 0.2),
+    "vhs": (-9, [[0, 3, 6], [0, 3, 7], [1, 4, 8], [0, 3, 6]], "chiado", 0.1),
+    "giz": (0, [[0, 7, 12], [5, 12, 16], [7, 14, 19], [3, 10, 15]], "papel", 0.5),
+    "popup": (4, [[0, 4, 7, 12], [4, 7, 11, 16], [5, 9, 12, 16], [7, 11, 14, 19]], "papel", 0.9),
+    "sombras": (-7, [[0, 3, 7], [5, 8, 12], [3, 7, 10], [7, 10, 14]], "vento", 0.2),
+    "quadrinho": (3, [[0, 4, 7, 11], [5, 9, 12], [7, 11, 14], [0, 4, 7]], "sala", 0.6),
+    "aquarela": (5, [[0, 4, 7, 11, 14], [9, 12, 16, 19], [5, 9, 12, 16], [7, 11, 14, 17]], "sala", 0.85),
+    "grego": (-3, [[0, 7, 12], [2, 9, 14], [3, 10, 15], [0, 7, 12]], "vento", 0.35),
+    "lofi": (-1, [[0, 4, 7, 11], [5, 9, 12, 16], [2, 5, 9, 12], [7, 11, 14, 17]], "chiado", 0.4),
+    "espaco": (-8, [[0, 7, 14], [3, 10, 17], [5, 12, 19], [7, 14, 21]], "vento", 0.7),
+    "maquete": (1, [[0, 4, 7, 11], [4, 7, 11, 14], [5, 9, 12, 16], [7, 11, 14]], "sala", 0.6),
+    "neon": (-6, [[0, 3, 7, 10], [5, 8, 12, 15], [3, 7, 10], [8, 12, 15]], "chiado", 0.5),
+    "caderno": (2, [[0, 4, 7, 11], [9, 12, 16], [5, 9, 12], [7, 11, 14]], "papel", 0.6),
+    "infografico": (0, [[0, 4, 7, 9], [5, 9, 12, 14], [7, 11, 14, 16], [0, 4, 7, 9]], "papel", 0.55),
+    "8bit": (3, [[0, 4, 7], [5, 9, 12], [7, 11, 14], [0, 4, 7]], "sala", 0.9),
+    "massinha": (1, [[0, 4, 7, 11], [9, 12, 16], [5, 9, 12], [7, 11, 14]], "sala", 0.55),
+}
+def ambiente(nome="leve", d=32.0, seed=11):
+    """Cama de musica ambiente SEM bateria: pad que respira (4 acordes que se fundem), drone grave e uma textura do lugar.
+    Loop sem emenda de d segundos. Para criar um clima novo, acrescente uma linha em AMBIENTES."""
+    tom, prog, tex, brilho = AMBIENTES.get(nome, AMBIENTES["leve"])
+    r = np.random.default_rng(seed + sum(map(ord, nome)))
+    n = int(SR * d); L = d / len(prog); out = np.zeros(n)
+    base = 130.81 * 2 ** (tom / 12)
+    q = lambda f: max(1, round(f * d)) / d          # frequencia com ciclos inteiros no loop
+    seg = t(2 * L)
+    jan = np.sin(np.pi * seg / (2 * L)) ** 2          # janelas sobrepostas somam 1 (fusao entre acordes)
+    for i, ch in enumerate(prog):
+        x = np.zeros(len(seg))
+        for k, semi in enumerate(ch):
+            f = base * 2 ** (semi / 12) * (2 if k % 2 else 1)
+            for dt in (-0.0035, 0.0, 0.0035):            # coro: 3 vozes levemente desafinadas
+                ff = f * (1 + dt)
+                x += np.sin(2 * np.pi * ff * seg + r.uniform(0, 6.28) + 0.4 * np.sin(2 * np.pi * (0.13 + 0.05 * k) * seg))
+                x += brilho * 0.25 * np.sin(2 * np.pi * 2 * ff * seg) + brilho * 0.08 * np.sin(2 * np.pi * 3 * ff * seg)
+        x *= jan / (len(ch) * 3)
+        s = int(SR * i * L); idx = (np.arange(len(seg)) + s) % n
+        np.add.at(out, idx, x)
+    dr = np.sin(2 * np.pi * q(base / 2) * t(d)) * (0.5 + 0.2 * np.sin(2 * np.pi * (1 / d) * t(d)))   # drone grave que respira
+    out = out / (np.abs(out).max() + 1e-9) * 0.75 + dr * 0.22
+    tx = np.zeros(n); tt = t(d)
+    if tex == "mar":
+        sw = 0.55 + 0.45 * np.sin(2 * np.pi * (3 / d) * tt)
+        tx = _fft_banda(r.standard_normal(n), 60, 900) * sw
+        tx += 0.5 * _fft_banda(r.standard_normal(n), 1500, 5000) * np.maximum(0, np.sin(2 * np.pi * (3 / d) * tt - 0.8)) ** 3   # espuma
+        for c in range(4):                                # madeira rangendo ao longe
+            s = int(SR * (3 + c * d / 4.2 + r.uniform(0, 1.5))); m = int(SR * 0.7); u = np.arange(m) / SR
+            cr = np.sin(2 * np.pi * np.cumsum(95 + 40 * np.sin(2 * np.pi * 5 * u) + 60 * u) / SR) * np.sin(np.pi * u / 0.7)
+            tx[s:s + m] += cr[:max(0, min(m, n - s))] * 0.18 if s + m <= n else 0
+    elif tex == "papel":
+        for c in range(int(d * 1.2)):                      # farfalhar esparso
+            s = r.integers(0, n - 4000); m = int(SR * r.uniform(0.04, 0.12)); b = _fft_banda(r.standard_normal(m), 1500, 7000) * np.hanning(m)
+            tx[s:s + m] += b * r.uniform(0.05, 0.2)
+    elif tex == "chiado":
+        tx = _fft_banda(r.standard_normal(n), 2500, 9000) * 0.5 + np.sin(2 * np.pi * q(60) * tt) * 0.15
+    elif tex == "vento":
+        tx = _fft_banda(r.standard_normal(n), 120, 700) * (0.5 + 0.5 * np.sin(2 * np.pi * (2 / d) * tt + 1))
+    else:                                                  # "sala": ar de ambiente
+        tx = _fft_banda(r.standard_normal(n), 80, 400) * 0.6
+    tx = tx / (np.abs(tx).max() + 1e-9)
+    return norm(np.tanh(out + tx * 0.18), 0.8)
+def tesoura():
+    """Tesoura cortando papel: duas mordidas curtas de ruido de banda (2-9 kHz) com estalo."""
+    out = np.zeros(int(SR * 0.32))
+    for s, g in ((0.0, 1.0), (0.13, 0.8)):
+        m = int(SR * 0.11); b = _fft_banda(rng.standard_normal(m), 2000, 9000) * np.hanning(m) ** 0.6
+        i = int(SR * s); out[i:i + m] += b * g
+    return norm(np.tanh(2.2 * out), 0.8)
+def alfinete():
+    """Alfinete espetado na cortica: toc seco e curto."""
+    tt = t(0.09); body = np.sin(2 * np.pi * np.cumsum(420 * np.exp(-tt * 40) + 150) / SR) * env(len(tt), 0.0003, 0.02)
+    st = _fft_banda(rng.standard_normal(len(tt)), 1200, 6000) * env(len(tt), 0.0002, 0.006)
+    return norm(np.tanh(2 * (body + 0.6 * st)), 0.85)
+def rangido(d=0.8):
+    """Madeira de navio rangendo: glissando grave com vibrato de atrito."""
+    tt = t(d); f = 90 + 45 * np.sin(2 * np.pi * 4.5 * tt) + 70 * tt / d
+    y = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 + np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6
+    return norm(np.tanh(1.5 * y) * np.sin(np.pi * tt / d) ** 0.8 * (0.7 + 0.3 * np.sin(2 * np.pi * 17 * tt)), 0.7)
+def ondas(d=2.0):
+    """Onda quebrando de leve (mar ao fundo)."""
+    n = int(SR * d); tt = t(d); sw = np.sin(np.pi * tt / d) ** 2
+    return norm(_fft_banda(rng.standard_normal(n), 100, 1800) * sw, 0.7)
 
 def zumbido(d=2.0,f0=470,subida=0.0,vibr=6.0):
     """Zumbido de pernilongo (ep020): ~470 Hz com harmonicos, vibrato rapido, tremolo de asa e um fio de ruido; subida>0 aproxima (tom e volume sobem)."""

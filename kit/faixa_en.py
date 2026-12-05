@@ -19,6 +19,8 @@ if os.path.exists("/root/.ccr/ca-bundle.crt"):
 import asyncio, json, subprocess, sys, tempfile
 import numpy as np
 import edge_tts
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import audio_estilo as AE
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(KIT)
@@ -26,7 +28,7 @@ SR, FPS = 48000, 30
 
 
 def resolve(name):
-    if os.path.isabs(name):
+    if os.path.isabs(name) or name.startswith("procedural:"):
         return name
     if name.startswith("assets/"):
         p = os.path.join(REPO, name)
@@ -35,6 +37,8 @@ def resolve(name):
 
 
 def rd(p):
+    if p.startswith("procedural:"):
+        return AE.procedural(p)
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True)
     if r.returncode != 0 or not r.stdout:
         raise RuntimeError("audio ilegivel: %s %s" % (p, r.stderr[-200:]))
@@ -96,20 +100,8 @@ def fundo(E, voice, n):
         s = max(0, int(t * SR)); e = min(n, s + len(a))
         if e > s:
             out[s:e] += a[:e - s] * g
-    mus = rd_cut(E.get("music", "trilha_leve_96bpm.wav"))
-    if E.get("music_offset"):
-        mus = mus[int(E["music_offset"] * SR):]
-    bed = np.tile(mus, int(np.ceil(n / len(mus))))[:n] * float(E.get("music_gain", 1.0))
-    k = int(0.25 * SR)
-    env = np.convolve(np.abs(voice), np.ones(k) / k, mode="same")
-    duck = np.convolve(np.where(env > 0.01, 0.10, 0.20), np.ones(k) / k, mode="same")
-    tt = np.arange(n) / SR
-    gate = np.ones(n)
-    for a, b in (E.get("music_gaps") or ([E["music_gap"]] if E.get("music_gap") else [])):
-        gate[(tt > a) & (tt < b)] = 0.0
-        r = (tt >= b) & (tt < b + 0.8); gate[r] = (tt[r] - b) / 0.8
-    gate = np.convolve(gate, np.ones(480) / 480, mode="same")
-    out += bed * duck * gate
+    mus = rd_cut(E.get("music", "procedural:ambiente_leve"))
+    out += AE.cama(mus, voice, n, E)
     pop_t = f2t(E["f_pop"]) if E.get("f_pop") else -9
     SW = E.get("shot_whoosh", "whoosh.wav")
     if SW:
@@ -123,10 +115,10 @@ def fundo(E, voice, n):
 
 
 def arquivos(E):
-    ns = [E.get("music", "trilha_leve_96bpm.wav")] + [s[0] for s in E.get("sfx", [])]
+    ns = [E.get("music", "procedural:ambiente_leve")] + [s[0] for s in E.get("sfx", [])]
     if E.get("shot_whoosh", "whoosh.wav"):
         ns.append(E.get("shot_whoosh", "whoosh.wav"))
-    return [x if isinstance(x, str) else x[0] for x in ns]
+    return [x if isinstance(x, str) else x[0] for x in ns if not AE.eh_procedural(x)]   # procedurais nao sao arquivos
 
 
 def main(W):

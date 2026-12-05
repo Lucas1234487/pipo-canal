@@ -18,6 +18,8 @@ import biblioteca as B
 import cenarios2 as C2
 import fundos as F
 import misto_cen as MC
+import estilos as ES
+from estilos import acessorios as ACC
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAUDA = 0.6   # segundos depois da última palavra
@@ -58,7 +60,14 @@ MUSICAS = {
 }
 
 
+SFX_ESTILO = {}   # eventos de som do estilo ligado (Filme.__init__): "tesoura" etc. valem como apelidos
+
+
 def som(nome):
+    if isinstance(nome, str) and nome in SFX_ESTILO:
+        nome = SFX_ESTILO[nome]
+    if isinstance(nome, str) and nome.startswith("procedural:"):
+        return nome
     p = SONS.get(nome, MUSICAS.get(nome, nome))
     if not os.path.exists(os.path.join(REPO, p)):
         raise SystemExit(f"som '{nome}' nao existe ({p}). Apelidos: {', '.join(SONS)}")
@@ -460,6 +469,12 @@ class Filme:
         self.cfg = cfg if cfg is not None else json.load(open(os.path.join(work, "cenas.json")))
         timing = timing if timing is not None else json.load(open(os.path.join(work, "timing.json")))
         self.rel = Relogio(timing)
+        # estilo visual (kit2d/estilos): sem "estilo" (ou "pipopop") = comportamento de sempre
+        self.estilo = ES.carregar(self.cfg.get("estilo"))
+        SFX_ESTILO.clear()
+        if self.estilo:
+            SFX_ESTILO.update(self.estilo.SFX)
+            BASE_SOMBRA.update(getattr(self.estilo, "BASE_SOMBRA", {}))
         total = timing.get("total", self.rel.fim)
         self.N = int(math.ceil((max(total, self.rel.fim) + self.cfg.get("cauda", CAUDA)) * FPS))
         self.cenas = []
@@ -650,7 +665,10 @@ class Filme:
         """Fundo -> chuva -> meio (personagens) -> frente do cenário -> brilho da cena -> topo (textos, cartões)."""
         nome_cen = c.d.get("cenario", "chapado")
         seed = c.idx * 13 + 1
-        if c.d.get("fundo_foto"):     # foto real em tela cheia (Ken Burns, estilo, parallax): kit2d/fundos.py
+        est = self.estilo if (self.estilo and not c.d.get("fundo_foto") and c.d.get("fundo_estilo", True) is not False) else None
+        if est:     # fundo do estilo, ligado a cena["lugar"]
+            est.fundo(ctx, t, c.d); est.pos_camada(ctx, t, "fundo", cena=c.d)
+        elif c.d.get("fundo_foto"):     # foto real em tela cheia (Ken Burns, estilo, parallax): kit2d/fundos.py
             F.foto(ctx, c.pal, t, c.d, seed=seed)
         elif E.MISTO and nome_cen in ("chapado", "celular"):   # misto: cor sólida + círculo grande, sem padrão animado
             MC.chapado(ctx, c.pal, t, c.d, seed=seed)
@@ -662,7 +680,9 @@ class Filme:
         atras = [el for el in c.els if el.d.get("camada", "meio" if el.tipo in ATRAS_DA_FRENTE else "topo") == "meio"]
         for el in atras:
             self.elemento(ctx, el, t, c, caixas)
-        if not c.d.get("fundo_foto"):
+        if est:
+            est.pos_camada(ctx, t, "primeiro_plano", cena=c.d)
+        elif not c.d.get("fundo_foto"):
             C2.cenario_frente(ctx, nome_cen, c.pal, t, c.d, seed=seed)
         b = c.cam["brilho"](t)
         if abs(b - 1) > 0.005:
@@ -748,6 +768,9 @@ class Filme:
                 bx = self.split(ctx, el, st, t, c, caixas)
             elif el.tipo == "pipo":
                 bx = B.desenha_pipo(ctx, st, t, el.seed)
+                acc = el.d.get("acessorio", self.estilo.ACESSORIO_PIPO if self.estilo else None)
+                if acc:   # UM acessorio por cima do mesmo modelo da Pipo (kit2d/estilos/acessorios.py)
+                    ACC.desenhar(ctx, acc, ACC.ancora_pipo(st, t), 1.0)
             elif el.tipo == "humano":
                 bx = B.desenha_humano(ctx, st, t, el.seed)
             elif el.tipo in B.DESENHOS:
@@ -984,10 +1007,12 @@ def qa_cena(filme, boxes):
 def eventos(filme):
     shots = [int(round(c.t0 * FPS)) + 1 for c in filme.cenas]
     sfx = [s for c in filme.cenas for s in c.sons] + [s for c in filme.cenas for el in c.els for s in el.sons]
-    sfx += filme.cfg.get("sfx", [])
-    mus = filme.cfg.get("musica", "percussao")
+    sfx += [[som(x[0]) if isinstance(x[0], str) else x[0]] + list(x[1:]) for x in filme.cfg.get("sfx", [])]
+    mus = filme.cfg.get("musica") or (filme.estilo.TRILHA if filme.estilo else "percussao")   # com estilo: musica ambiente do estilo
     ev = {"N": filme.N, "fps": FPS, "shots": shots, "cortes": shots, "sfx": sorted(sfx, key=lambda s: s[1]),
           "music": som(mus) if isinstance(mus, str) else mus, "pills": [], "motor": "kit2d"}
+    if filme.estilo and not filme.cfg.get("musica"):
+        ev["music_ambiente"] = True    # ganho ambiente: -28 dB sob a voz, -22 dB sem voz (kit/audio_estilo.py)
     if filme.cfg.get("musica_inicio"):
         ev["music_offset"] = filme.cfg["musica_inicio"]
     w = filme.cfg.get("whoosh_nos_cortes", True)
