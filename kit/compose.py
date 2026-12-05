@@ -30,7 +30,10 @@ for l in T["lines"]:
         disp = toks[i] if i < len(toks) and len(toks) == len(l["words"]) else w
         words.append(dict(w=disp, s=s, e=s + du, end_line=(i == len(l["words"]) - 1)))
 chunks, cur = [], []
+_larg = lambda ws: sum(fcap.getlength(w["w"].upper()) + 4 * len(w["w"]) for w in ws) + 22 * (len(ws) - 1)
 for w in words:
+    if cur and _larg(cur + [w]) > OW * 0.86:   # bloco largo demais: quebra em vez de encolher a legenda
+        chunks.append(cur); cur = []
     cur.append(w)
     if len(cur) == 3 or w["w"][-1] in ".,!?:…" or w["end_line"]:
         chunks.append(cur); cur = []
@@ -67,12 +70,17 @@ def draw_caption(img, t, fr=None):
         font = ImageFont.truetype(FONT, int(84 * k)); widths = [w * k for w in widths]; total *= k; sp *= k
     x = OW / 2 - total / 2
     y = int(OH * 0.64)
+    letras = []
     for i, tk in enumerate(toks):
         xx = x
         for ch in tk:
-            d.text((xx, y), ch, font=font, fill=YEL if i == active else (255, 255, 255), stroke_width=11, stroke_fill=DARK, anchor="lm")
+            letras.append((xx, ch, YEL if i == active else (255, 255, 255)))
             xx += font.getlength(ch) + TR * font.size / 84
         x += widths[i] + sp
+    for xx, ch, _ in letras:      # todo o contorno antes do preenchimento (o contorno da letra seguinte riscava a anterior)
+        d.text((xx, y), ch, font=font, fill=DARK, stroke_width=11, stroke_fill=DARK, anchor="lm")
+    for xx, ch, cor in letras:
+        d.text((xx, y), ch, font=font, fill=cor, anchor="lm")
     if fr is not None:
         hh = font.size * 0.75 + 11
         LAYOUT.setdefault(fr, {})["legenda"] = [(OW / 2 - total / 2 - 11) / OW, (y - hh) / OH, (OW / 2 + total / 2 + 11) / OW, (y + hh) / OH]

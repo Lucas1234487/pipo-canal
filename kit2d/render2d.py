@@ -162,6 +162,8 @@ _SC.registra(B, BASE_SOMBRA)   # gato de Schrödinger (C 05/12): caixa_papelao, 
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
 BASE_SOMBRA.update(_QB.BASE_SOMBRA)   # carrinho de bebê (ep027)
 BASE_SOMBRA.update(_SS.BASE_SOMBRA)   # objetos da sala de sofá (almofada, fone, caixinha, lp, notebook, brinquedos)
+import gta_m as _GT
+_GT.registra(B, BASE_SOMBRA, C2)   # GTA VI (M 05/12): controle, mala, folha_dia, monte_notas, pilha_notas, tv_grande, luz_tv e o cenário sala_noite_m
 BASE_SOMBRA.update(_FF.BASE_SOMBRA)   # objetos da festa de firma (travessa, refri, copo, presente, caixa de som, capa)
 BASE_SOMBRA.update(_SV.BASE_SOMBRA)   # objetos da sala de vó (poltrona, estante, armário, novelo, bolo...)
 BASE_SOMBRA.update(_ESC.BASE_SOMBRA)   # objetos da escrivaninha (tênis, prato, livro, caneca, prancheta, controle)

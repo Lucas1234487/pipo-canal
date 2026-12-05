@@ -468,3 +468,8 @@ Cenários: `nv_conves` (`ouro` = versão "mito" dourada, `azul`, `rasgada`, `bot
 
 ## Gato de Schrödinger (kit2d/schrodinger_c.py, 2026-12-05_C)
 Na sala_vo: `caixa_papelao` (`parte` fundo/frente, o bicho vai entre as duas; `aba` 0..1), `retrato` (físico de óculos, plaqueta 1935, `ri`), `atomo` (suporte; `decidido`, `alt`), `puf` (`u`), `balao_caixa`, `regua` (`vetor`).
+
+## GTA VI / sala à noite (kit2d/gta_m.py, 2026-12-05_M)
+Cenário `sala_noite_m` (misto; mesma geometria de `sala_sofa`, parede com janela, quadro, prateleira e abajur: close não fica em fundo liso).
+Objetos: controle, mala (`x_u` 0 a 1 = X vermelho), folha_dia (`dia`, `mes`, `ano`), monte_notas (`nivel`, `larg`, `alt`), pilha_notas (`alt`, `nivel`),
+tv_grande (`modo` selecao | cidade, `u`), luz_tv (`raio`). Tela de celular extra: `sumido`.
