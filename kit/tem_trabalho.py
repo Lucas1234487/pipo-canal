@@ -7,7 +7,11 @@ Olha:
 - pilares (M, H, C) de hoje cujo horário (guardrails.SLOTS) ainda não passou e que não têm pasta na fila;
 - pastas de hoje e de amanhã sem agendado.json completo (youtube + meta_ig_fb);
 - trava de produção ativa (< 5 h): se ativa, não manda produzir;
-- comentários pendentes (feito=false), que só importam se o Chrome do Lucas responder.
+- comentários pendentes (feito=false), que só importam se o Chrome do Lucas responder;
+- RETRY (pedido do Lucas, 05/12): toda rede que falhou fica em agendado.json["falhas"] ({"rede","erro","em"}).
+  Nada fica travado: no dia seguinte à falha (e em todo dia depois, até sair) a vigia reagenda essa rede
+  como VÍDEO EXTRA no horário de retry, 2 h antes do 1º slot do dia (slot_retry), pelo caminho seguinte da
+  cadeia. Ao agendar, grava "retry": {"rede","horario","via","id"} na falha; quando sair, "publicado": true.
 """
 import json, os, sys
 from datetime import datetime, timedelta
@@ -27,9 +31,38 @@ def agendado_ok(p):
     return bool(a.get("youtube")) and bool(a.get("meta_ig_fb"))
 
 
+def slot_retry(dia):
+    """Horário do vídeo extra de retry: 2 h antes do 1º slot do dia (mais cedo que a grade normal)."""
+    hh, mm = map(int, SLOTS[dia.weekday()][0].split(":"))
+    return datetime(dia.year, dia.month, dia.day, hh, mm) - timedelta(hours=2)
+
+
+def retries_pendentes(fila, agora):
+    """Falhas sem retry agendado para depois de agora (inclui retry que já passou e não foi confirmado)."""
+    out = []
+    for nome in sorted(os.listdir(fila)) if os.path.isdir(fila) else []:
+        try:
+            a = json.load(open(os.path.join(fila, nome, "agendado.json")))
+        except Exception:
+            continue
+        for f in a.get("falhas", []):
+            if f.get("publicado"):
+                continue
+            r = f.get("retry") or {}
+            try:
+                futuro = datetime.fromisoformat(r["horario"]).replace(tzinfo=None) > agora
+            except Exception:
+                futuro = False
+            if not futuro:
+                dia = agora.date() if slot_retry(agora.date()) - agora > timedelta(minutes=30) else agora.date() + timedelta(days=1)
+                out.append({"pasta": nome, "rede": f.get("rede"), "erro": f.get("erro", ""),
+                            "horario": slot_retry(dia).isoformat(timespec="minutes") + "-03:00"})
+    return out
+
+
 def triagem(fila, agora):
     out = {"agora": agora.isoformat(timespec="minutes"), "produzir": [], "agendar": [], "trava_ativa": False,
-           "comentarios_pendentes": 0}
+           "comentarios_pendentes": 0, "retentar": []}
     tv = os.path.join(fila, "_trava_producao.json")
     if os.path.exists(tv):
         try:
@@ -49,6 +82,7 @@ def triagem(fila, agora):
                     out["agendar"].append(nome)
             elif dia == hoje and slot - agora > timedelta(hours=2) and not out["trava_ativa"]:
                 out["produzir"].append(nome)  # só se ainda dá tempo (2 h de folga); amanhã é da madrugada
+    out["retentar"] = retries_pendentes(fila, agora)
     try:
         L = json.load(open(os.path.join(RAIZ, "docs", "diretor", "redes", "comentarios_pendentes.json")))
         out["comentarios_pendentes"] = sum(1 for x in L if not x.get("feito"))
@@ -66,5 +100,5 @@ if __name__ == "__main__":
         agora = datetime.fromisoformat(sys.argv[sys.argv.index("--agora") + 1])
     r = triagem(a[0] if a else "fila", agora)
     print(json.dumps(r, ensure_ascii=False) if "--json" in sys.argv else
-          f"produzir: {r['produzir'] or '-'} | agendar: {r['agendar'] or '-'} | trava: {r['trava_ativa']} | comentários: {r['comentarios_pendentes']}")
-    sys.exit(10 if (r["produzir"] or r["agendar"]) else 0)
+          f"produzir: {r['produzir'] or '-'} | agendar: {r['agendar'] or '-'} | trava: {r['trava_ativa']} | retentar: {[(x['pasta'], x['rede'], x['horario']) for x in r['retentar']] or '-'} | comentários: {r['comentarios_pendentes']}")
+    sys.exit(10 if (r["produzir"] or r["agendar"] or r["retentar"]) else 0)

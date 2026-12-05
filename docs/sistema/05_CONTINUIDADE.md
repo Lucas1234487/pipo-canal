@@ -26,6 +26,13 @@ Publicação (para cada rede, em ordem):
 2. Buffer (plano grátis: 3 canais = YouTube Shorts, Instagram e Facebook; até 10 posts na fila por canal, repõe a qualquer hora; sem limite mensal). Script: `python3 kit/buffer.py agendar --rede instagram|facebook|youtube ...` (canais já mapeados no script). Chave: arquivo "PipoPop - segredos Buffer" no Drive (linha BUFFER_API_KEY=) -> ~/.pipo/buffer_key (chmod 600); vence 26/11/2027. No grátis NÃO existe primeiro comentário: a pergunta vai no fim da legenda. Obs.: a YouTube Data API direta NÃO serve: projeto não verificado sobe vídeo travado em privado. Meta Graph API direta fica como reserva do Instagram/Facebook.
 3. Claude in Chrome no Chrome pessoal do Lucas: YouTube Studio (receita em G5) e Meta Business Suite (business.facebook.com, publicar Reel no Instagram e na página).
 4. Nada funcionou: o vídeo fica na fila, o Vigia tenta de novo no próximo horário, e o Lucas recebe UMA mensagem curta dizendo o que travou e o que ele pode fazer (sem pedir decisão que o Diretor pode tomar).
+
+## Retry de rede que falhou (pedido do Lucas, 05/12: "não quero que fique sempre travado")
+- Nada fica travado esperando o Chrome. Toda rede que falhou (erro na publicação, mídia recusada, post sumido) entra em `agendado.json["falhas"]` com {"rede","erro","em"}.
+- No dia seguinte, a vigia reagenda essa rede como VÍDEO EXTRA, num horário mais cedo que a grade: 2 h antes do 1º slot do dia (`kit/tem_trabalho.py::slot_retry`; ex.: domingo 15h38, seg a qui 16h47). Caminho: o próximo da cadeia que ainda não falhou para essa rede (Metricool, Buffer, Chrome). Se o Metricool estiver sem cota, Buffer.
+- Ao agendar, grava "retry": {"rede","horario","via","id","extra": true} na falha. Se o retry também falhar, repete no dia seguinte, até sair; só então "publicado": true.
+- `kit/tem_trabalho.py` lista esses casos em "retentar" e devolve 10, então a vigia nunca encerra com retry pendente.
+- 05/12: primeiro caso, o C de 01/12 no Facebook (Buffer recusou a mídia), reagendado pelo Metricool para 06/12 15h38.
 Conferência: depois do horário, getScheduledPosts/analytics; post com status de erro volta para a cadeia a partir do caminho seguinte.
 
 ## Limite do Metricool (plano grátis)
