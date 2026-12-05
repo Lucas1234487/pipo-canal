@@ -87,8 +87,26 @@ def lanterna_cabeca(ctx, escala):
     ctx.restore()
 
 
+def capelo(ctx, escala):
+    """Capelo de formatura (quadrado preto, botao e borla dourada) sobre uma calota que cobre as pontas do cabelo: giz_lousa / explicacao."""
+    azul, topo = hexc("#2B3552"), hexc("#222B44")
+    ctx.translate(0, 16)
+    _sombra_chapeu(ctx, 0, 8, 170, 26, 0.32)
+    calota = [(-150, 8), (-146, -48), (-100, -82), (0, -92), (100, -82), (146, -48), (150, 8)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, calota, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, calota, azul, sombra=False, lw=5, seed=101, amp=0.3)
+    losango = [(-215, -78), (0, -130), (215, -78), (0, -26)]
+    ctx.save(); ctx.translate(8, 12); ctx.move_to(*losango[0]); [ctx.line_to(*q) for q in losango[1:]]; ctx.close_path(); ctx.set_source_rgba(*INK, 0.28); ctx.fill(); ctx.restore()
+    forma(ctx, losango, topo, sombra=False, lw=5, seed=102, amp=0.2)
+    forma(ctx, [(-215, -78), (0, -26), (0, -14), (-215, -64)], escurece(topo, 0.3), sombra=False, lw=4, seed=103, amp=0.2)   # espessura
+    forma(ctx, [(0, -26), (215, -78), (215, -64), (0, -14)], escurece(topo, 0.4), sombra=False, lw=4, seed=104, amp=0.2)
+    traco(ctx, [(0, -78), (110, -112 + 22), (150, -70), (160, -20)], lw=5, cor=hexc("#E2B13C"), seed=105, amp=0.3)   # cordao da borla
+    forma(ctx, [(150, -22), (174, -22), (180, 20), (144, 20)], hexc("#E2B13C"), sombra=False, lw=4, seed=106, amp=0.3)   # borla
+    forma(ctx, pts_elipse(0, -78, 13, 9, 10), hexc("#E2B13C"), sombra=False, lw=3, seed=107, amp=0.1)                  # botao
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
-              "lanterna_cabeca": lanterna_cabeca}
+              "lanterna_cabeca": lanterna_cabeca, "capelo": capelo}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

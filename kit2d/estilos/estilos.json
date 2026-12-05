@@ -36,11 +36,22 @@
   {
    "id": "giz_lousa",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "curiosidade",
     "explicação"
-   ]
+   ],
+   "trilha": "procedural:ambiente_giz",
+   "sfx": {
+    "giz": "procedural:riscar",
+    "apagar": "procedural:folha",
+    "toc": "procedural:click",
+    "ding": "procedural:ding",
+    "pop": "procedural:pop",
+    "revela": "procedural:whoosh",
+    "pagina": "procedural:pagina_pop"
+   },
+   "acessorio_pipo": "capelo"
   },
   {
    "id": "maquete",
