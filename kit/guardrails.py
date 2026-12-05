@@ -28,12 +28,13 @@ LIMITES = {
     "pico_max_db": -0.5,
 }
 SLOTS = {  # 03_CICLO: seg-qui, sex, sáb, dom
-    # 02/12 (ciclo 01, experimento E1): tudo para a noite. No Instagram, 6 de 7 posts
-    # das 19h em diante passaram de 1.000 views; 0 de 6 antes das 17h (ver EXPERIMENTOS).
-    0: ["18:47", "20:13", "21:17"], 1: ["18:47", "20:13", "21:17"],
-    2: ["18:47", "20:13", "21:17"], 3: ["18:47", "20:13", "21:17"],
-    4: ["18:17", "19:43", "20:43"], 5: ["17:52", "19:06", "20:37"],
-    6: ["17:38", "19:09", "20:41"],
+    # 05/12 (Lucas): volta a grade ORIGINAL de 26/11 (commit 539c820). A grade toda à noite do
+    # experimento E1 (02/12 a 05/12: seg-qui 18:47/20:13/21:17, sex 18:17/19:43/20:43,
+    # sáb 17:52/19:06/20:37, dom 17:38/19:09/20:41) foi encerrada por ele.
+    0: ["12:07", "18:33", "21:17"], 1: ["12:07", "18:33", "21:17"],
+    2: ["12:07", "18:33", "21:17"], 3: ["12:07", "18:33", "21:17"],
+    4: ["11:37", "17:04", "20:43"], 5: ["10:41", "15:52", "19:06"],
+    6: ["11:13", "15:38", "19:09"],
 }
 # GUARDRAILS §1: temas proibidos (palavra inteira, sem acento comparado em minúsculas)
 PROIBIDAS = [

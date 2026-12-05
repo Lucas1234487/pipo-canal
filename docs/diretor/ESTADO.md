@@ -1,4 +1,4 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 13:11; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 13:23; não editar)
 
 ## Agora
 - produzir: - · agendar: - · trava ativa: False · comentários pendentes: 18
@@ -42,7 +42,7 @@
   - C 05/12: o gato de Schrödinger (o experimento mental de 1935, o que ele quer mostrar e o que é mito). Fatos checados em 2 fontes.
   - M 05/12: GTA VI, curiosidades. Só fatos confirmados pela Rockstar ou em 2 fontes confiáveis; boato marcado como boato; nada de data ou preço sem fonte. Sem imagem ou personagem do jogo desenhado igual (só referência e texto).
   - H 05/12: história inspirada em Your Name (Kimi no Na wa), paráfrase com personagens e lugares próprios, sem nomes nem visual do filme. Primeira fala exata: "Qual o seu nome?", logo seguida de "Ele não lembrava o nome dela". No lugar da fita, um par de pulseiras, uma para cada um. Capricho na animação das pulseiras (brilho, cor, o momento em que as duas se encontram). O final não tem conclusão e emenda de volta na pergunta "Qual o seu nome?" do começo, fechando o loop, como no Midas.
-- 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS (seg-qui 18h47, 20h13, 21h17; sex 18h17, 19h43, 20h43; sáb 17h52, 19h06, 20h37; dom 17h38, 19h09, 20h41).
+- 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS. 05/12 (Lucas): a grade padrão voltou a ser a ORIGINAL de 26/11: seg-qui 12h07, 18h33, 21h17; sex 11h37, 17h04, 20h43; sáb 10h41, 15h52, 19h06; dom 11h13, 15h38, 19h09.
 - 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
 - Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
@@ -93,6 +93,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 - 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
-- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTI
+- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C sa
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
