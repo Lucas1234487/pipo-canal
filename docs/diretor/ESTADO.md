@@ -1,14 +1,14 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 03:38; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 11:09; não editar)
 
 ## Agora
-- produzir: ['2026-12-05_C', '2026-12-05_M', '2026-12-05_H'] · agendar: - · trava ativa: False · comentários pendentes: 12
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 18
 
 ## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
 - M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
 - H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
-- 2026-12-05 H: [H-REGRAS] h-regras-porteiro: Porteiro novo do turno da noite recebe uma folha com regras estranhas do condomínio. Gancho: "Regra três: se o interfone tocar do 13º andar, não atende. O prédio tem doze." Virada: A folha está escrita com a letra dele, datada de amanhã.
+- 2026-12-05 H: [H-MUNDO] h-mundo-ultima-frase: Um mundo em que você ouve a última frase que cada pessoa vai te dizer na vida. Gancho: "Ele ouviu a última frase que a mãe ia dizer pra ele. Era uma bronca." Virada: Ele passa anos evitando a bronca; quando ela vem, é 'você esqueceu o casaco', aos noventa anos.
 - 2026-12-05 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
-- 2026-12-06 H: [H-MUNDO] h-mundo-ultima-frase: Um mundo em que você ouve a última frase que cada pessoa vai te dizer na vida. Gancho: "Ele ouviu a última frase que a mãe ia dizer pra ele. Era uma bronca." Virada: Ele passa anos evitando a bronca; quando ela vem, é 'você esqueceu o casaco', aos noventa anos.
+- 2026-12-06 H: [H-LENDA] h-lenda-loira: A Loira do Banheiro, contada como se fosse no banheiro da firma. Gancho: "Na escola você ria dela. Na firma, ela respondeu." Virada: Ela não aparece pra quem chama; aparece pra quem sempre deixa a torneira pingando, e só quer que alguém feche.
 - 2026-12-06 C: [C-ESE] c-ese-girar: E se a Terra parasse de girar por 1 segundo. Gancho: "Se a Terra parasse um segundo, você não para. Você sai voando." Virada: No equador você anda a uns 1.670 km/h sem sentir; a parada joga tudo para o leste.
 
 ## Fila, últimos 7 dias (evite repetir tema)
@@ -33,6 +33,9 @@
 | 2026-12-04_C | por que o gato não faz barulho: o mito nórdico da fita Gleip | ousado | 8.5 | APROVA | sim |
 | 2026-12-04_H | Mary Celeste (achado em 4/12/1872): o mistério real e a part | seguro | 9.0 | APROVA | sim |
 | 2026-12-04_M | pisca-pisca que dá nó sozinho: experimento do barbante na ca | seguro | 8.8 | APROVA | sim |
+| 2026-12-05_C | o gato de Schrödinger nunca existiu: era um experimento ment | ousado | 7.8 | APROVA | sim |
+| 2026-12-05_H | Duas pulseiras e um nome que some (pedido do Lucas, inspiraç | ousado | 6.2 | APROVA | sim |
+| 2026-12-05_M | GTA VI: curiosidades confirmadas (data, vendas do 1º dia seg | seguro | 5.4 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 04/12 (Lucas), PAUTAS DE SÁBADO 05/12, prioridade sobre o banco e a pesquisa G1 (produzir exatamente estas 3, estilo misto, slots padrão 17h52 C, 19h06 M, 20h37 H):
@@ -66,14 +69,14 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0026_2026-12-04_vigia.md)
+## Último handover (0027_2026-12-05_vigia.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
-| 02/12 | AVALIAÇÃO DO LUCAS | todos | ver docs/diretor/avaliacoes_lucas/2026-12-02.md | H: gráfico péssimo (cachorro horroroso, patas desconectadas, bebê grudado na cara da mãe); C/M: ok, nada extraordinário; M: tema da retrospectiva elogiado | anatomia/conexão de membros de bicho novo, sobreposição de personagens (bebê x rosto), subir de "ok" para extraordinário |
-| 04/12 | 2026-12-04_C | C | susto vivido antes do mito (gato e Gleipnir), Pipo joga os ingredientes, cozinha à noite, loop com ação | SIM (Gemini: profundidade, apoio e ligação com a fala; ritmo mais ágil). Gemini 8,5 (visual 7,5, antes da correção); QA-Claude CORRIGE -> APROVA | Pipo vira pipoca sem transição; gaveta/objeto sem apoio só saiu na correção |
-| 04/12 | 2026-12-04_M | M | pisca-pisca que dá nó sozinho (data + utilidade), Pipo faz o teste da caixa, dica final | SIM (Gemini: roteiro mais ágil e útil; piorou: profundidade e personagem estático). Gemini 8,8 (visual 6, antes da correção); QA-Claude CORRIGE -> APROVA | homem com a mesma pose o vídeo todo; closes com verde liso |
 | 04/12 | 2026-12-04_H | H | Mary Celeste no aniversário do achado; virada "virou conto"; convés com 1º plano; navio.py | NÃO (Gemini: Midas mais fluido; vai-e-vem entre mito, fato e autor; personagens desancorados). Gemini 9,0 (visual 8, antes da correção); QA-Claude CORRIGE (fato + 11 visuais) -> 2 passadas -> APROVA | MUDANÇA MAIOR no próximo H: uma linha do tempo só, 1 personagem seguido do começo ao fim, virada única, personagens do molde já apoiados |
+| 05/12 | 2026-12-05_C | C | gato de Schrödinger (pedido do Lucas): parte do presente fechado, Pipo incha antes de estourar, retrato e átomo desenhados | NÃO (Gemini: o gato/Gleipnir de 04/12 integra melhor a piada ao cenário; árvore de Natal polui; explicação picotada). Gemini 7,8 (visual 7,5); QA-Claude CORRIGE -> APROVA (1 rodada) | objeto de cena sem relação com a fala; conceito abstrato: próximo C com cenário só do que a fala cita e ação física contínua |
+| 05/12 | 2026-12-05_M | M | GTA VI (pedido do Lucas): só texto e desenho genérico; legenda longa quebra em blocos (compose.py) | NÃO (Gemini: o pisca-pisca é mais coeso). Gemini 5,4 (objeção de data é falso positivo); QA-Claude CORRIGE -> APROVA; abaixo_do_qa | cenário parado enquanto o assunto muda: próximo M troca de ambiente a cada assunto |
+| 05/12 | 2026-12-05_H | H | pulseiras (pedido do Lucas): um rapaz do começo ao fim, virada única no caderno, toque com anéis de luz, loop | SIM (Gemini: roteiro e efeitos melhores; piorou profundidade e apoio na ponte). Gemini 6,2; QA-Claude CORRIGE -> APROVA; abaixo_do_qa | pés sem sombra na ponte, cena plana |
 
 ## Lições vivas do Diretor
 Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim.
@@ -90,7 +93,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 - 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
-- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): passe para misto_cen.py antes de usar. Objeto novo de vídeo (ex.: kit2d/oxigenio.py) vai para o main no mesmo dia, senão o próximo não consegue refazer.
-- 04/12: os 3 produtores passaram de 150 mil e o dia fez ~1,6 mi em agentes; o gasto é redesen
+- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
