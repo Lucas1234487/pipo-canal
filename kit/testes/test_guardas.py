@@ -102,8 +102,8 @@ def test_vigia_noite_sem_trabalho():
 
 def test_vigia_manha_produz_pilar_faltando():
     r = tem_trabalho.triagem(fila_fake({"2026-11-28_M": True}), datetime(2026, 11, 28, 9, 23))
-    # desde o E1 (02/12) o sábado é 17:52/19:06/20:37: C e H ainda têm 2 h de folga às 9:23; M já existe
-    assert r["produzir"] == ["2026-11-28_C", "2026-11-28_H"], r
+    # grade original (de volta em 05/12): sábado 10:41/15:52/19:06; às 9:23 o C (10:41) não tem 2 h de folga, o H tem; M já existe
+    assert r["produzir"] == ["2026-11-28_H"], r
 
 
 def test_vigia_respeita_trava():
@@ -212,6 +212,43 @@ def test_cena_sem_lugar_falha_a_partir_de_dezembro():
 def test_cena_com_lugar_passa():
     d = _pasta_cenas("2026-12-01_M", [{"lugar": "quarto", "liga_com": "zumbido"}])
     assert item(d, "lugar_liga_com") == item(d, "melhoria_aplicada")
+
+
+import gancho  # noqa: E402
+
+
+def _h_fake(raiz, nome, roteiro, pipo_no_fim=True):
+    w = os.path.join(raiz, nome); os.makedirs(w)
+    json.dump(roteiro, open(os.path.join(w, "roteiro.json"), "w"))
+    json.dump({"pilar": "X"}, open(os.path.join(w, "meta.json"), "w"))
+    els = [{"tipo": "pipo", "id": "pipo"}] if pipo_no_fim else [{"tipo": "texto", "id": "t"}]
+    json.dump({"cenas": [{"cenario": "quarto", "elementos": [{"tipo": "humano", "id": "h", "expressao": "assustado"}]},
+                         {"cenario": "quarto", "elementos": els}]}, open(os.path.join(w, "cenas.json"), "w"))
+    return w
+
+
+def test_fecho_pipo_obrigatorio_sem_loop():
+    with tempfile.TemporaryDirectory() as d:
+        w = _h_fake(d, "2026-12-06_X", {"lines": [{"text": "Você acordou sem sombra."}, {"text": "Fim."}]})
+        f, _, _ = gancho.checa(w)
+        assert any("fecho_pipo" in x for x in f), f
+        r = {"lines": [{"text": "Você acordou sem sombra."}, {"text": "Segue a Pipo antes que a sua sombra fuja também!"}],
+             "fecho_pipo": {"acao": "Pipo pisa na própria sombra", "fala": "Segue a Pipo antes que a sua sombra fuja também!"}}
+        w2 = _h_fake(d, "2026-12-07_X", r)
+        f, a, _ = gancho.checa(w2)
+        assert not any("fecho" in x for x in f), f
+        w3 = _h_fake(d, "2026-12-08_X", r, pipo_no_fim=False)
+        f, a, _ = gancho.checa(w3)
+        assert any("última cena não tem a Pipo" in x for x in f), f
+        assert any("repete" in x for x in a), a
+
+
+def test_fecho_pipo_dispensado_com_loop():
+    with tempfile.TemporaryDirectory() as d:
+        w = _h_fake(d, "2026-12-06_X", {"lines": [{"text": "Qual o seu nome?"}, {"text": "e ele perguntou:"}],
+                                        "loop": ["e ele perguntou:", "Qual o seu nome?"]}, pipo_no_fim=False)
+        f, _, _ = gancho.checa(w)
+        assert not any("fecho" in x or "Pipo" in x for x in f), f
 
 
 if __name__ == "__main__":

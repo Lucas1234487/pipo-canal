@@ -88,6 +88,28 @@ def checa(pasta, pilar=None):
             falhas.append("E4: fecho morto na última fala (inscreve/tchau): corta, o vídeo acaba na resposta e emenda no começo")
         if not r.get("loop"):
             avisos.append("E4: roteiro.json sem \"loop\" (a frase da última fala que emenda na 1ª); escreva-a antes do produtor")
+    # Fecho da Pipo (Lucas, 05/12): vídeo sem loop termina com a Pipo no tema pedindo para seguir/curtir
+    if not r.get("loop"):
+        fp = r.get("fecho_pipo") or {}
+        if not (fp.get("fala") and fp.get("acao")):
+            falhas.append("vídeo sem loop e sem \"fecho_pipo\" {acao, fala}: a última cena é a Pipo no tema do episódio pedindo para seguir/curtir (G2 FECHO DA PIPO)")
+        else:
+            fala_fp = fp["fala"].strip().lower()
+            if not re.search(r"\b(segu|curt|like)", fala_fp):
+                falhas.append("fecho_pipo sem pedido de seguir/curtir na fala")
+            if fala_fp not in falas[-1].strip().lower():
+                avisos.append("fecho_pipo.fala não é a última fala de lines")
+            fila = os.path.dirname(os.path.abspath(pasta))
+            for d in sorted(os.listdir(fila)):
+                q = os.path.join(fila, d, "roteiro.json")
+                if d != os.path.basename(os.path.abspath(pasta)) and os.path.exists(q):
+                    try:
+                        o = (json.load(open(q)).get("fecho_pipo") or {})
+                    except Exception:
+                        continue
+                    if o.get("fala", "").strip().lower() == fala_fp or o.get("acao", "").strip().lower() == fp["acao"].strip().lower():
+                        avisos.append(f"fecho_pipo repete o de {d}: varie a ação e a fala")
+            oks.append("fecho da Pipo presente")
     # pauta forte do banco (H e C, pedido do Lucas 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
     if pilar in ("H", "C"):
         import pauta as _pauta
@@ -128,6 +150,10 @@ def checa(pasta, pilar=None):
             falhas.append("quadro 0 abre com fade/flash: corte seco")
         if r.get("lead", 0.15) > 0.3:
             falhas.append(f"voz só começa em {r.get('lead')} s (lead): máx 0,3")
+        if not r.get("loop"):
+            ult = json.load(open(cp))["cenas"][-1]
+            if not any(e.get("tipo") == "pipo" for e in ult.get("elementos", [])):
+                falhas.append("vídeo sem loop: a última cena não tem a Pipo (fecho da Pipo)")
     else:
         avisos.append("sem cenas.json ainda: rode de novo antes do render")
     return falhas, avisos, oks

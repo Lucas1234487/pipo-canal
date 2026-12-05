@@ -14,6 +14,13 @@ docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/BASE_CONHECIMENTO.md seção
 6. Versão de upload: `ffmpeg -i WORK/final_pt.mp4 -vf scale=720:1280 -c:v libx264 -b:v 800k -maxrate 900k -bufsize 1600k -preset veryfast -c:a aac -b:a 96k WORK/upload.mp4` (precisa ficar abaixo de 3,8 MB; se passar, baixe o bitrate).
 7. WORK/meta.json: titulo (até 50 caracteres, palavra-chave no começo), descricao (2 a 4 frases + 3 a 5 hashtags com #PipoPop, nunca #viral/#fyp), comentario_fixado (a pergunta do vídeo), horario_sugerido (03_CICLO), titulo_en e descricao_en.
 
+## Faixa de áudio em inglês (pedido do Lucas, 05/12: "faixas em inglês a partir de hoje")
+Todo vídeo, depois do passo 6:
+1. Escreva WORK/roteiro_en.json: {"voice": "en-US-AndrewMultilingualNeural" (sério; leve: en-US-EmmaMultilingualNeural), "rate": "+5%", "pitch": "+0Hz", "lines": [...]} com UMA fala em inglês para cada fala de timing.json, na mesma ordem. Localizado (piada e referência que funcionem em inglês), mesmo fato, número e fonte; curto o bastante para caber na janela da fala PT.
+2. `python3 kit/faixa_en.py WORK` grava WORK/faixa_en.mp3 com a duração exata do vídeo. Fala que passar de 1,3x de aceleração (ESTOURA no relatório): encurte a fala EN e rode de novo.
+3. meta.json já tem titulo_en e descricao_en; a faixa sobe no Studio (G5 "FAIXA EM INGLÊS").
+Rede: o edge-tts usa WebSocket. Se der "No server date in headers" ou erro de DNS, o ambiente não deixa passar WebSocket: o vídeo sai sem faixa EN e a pasta fica com roteiro_en.json para outra sessão gerar. Nunca segura o vídeo por causa da faixa EN.
+
 ## Desenvolvedores
 Subagente Claude só para bug do kit2d ou recurso visual novo que o cenas.json não consegue expressar. Nesse caso, o subagente corrige o kit2d (com teste) e o conserto vai para o git.
 

@@ -79,6 +79,14 @@ Base: 23 shorts no Studio (dados/yt_studio_28d_2026-12-02.csv). Todos param em ~
 - O H não muda (45 a 65 s, decisão do Lucas de 24/11).
 - `kit/gancho.py` cobra: palavras (FALHA acima de 70), fecho morto, falta do campo "loop".
 
+## FECHO DA PIPO (vídeo sem loop, pedido do Lucas 05/12: "deve ter uma cena da Pipo interagindo com o main topic e pedindo para seguir, curtir")
+- Vale para todo vídeo que NÃO termina em loop (hoje, o H que não emenda no começo; C e M seguem em loop e não têm fecho).
+- Última cena: a Pipo dentro do mundo do episódio, mexendo com o tema principal (veste a pulseira, foge do monstro, prova a comida, entra na caixa do gato), e na mesma fala pede para seguir e curtir, ligado ao tema ("segue a Pipo antes que a pulseira apague", "curte se você também esqueceria o nome").
+- 2,5 a 4 s, depois da última fala da história e da virada; a história termina antes, o fecho não rouba o final.
+- Nunca o mesmo texto ou a mesma ação de um fecho anterior: varie a ação, a fala e a piada a cada episódio.
+- Grave no roteiro.json o campo "fecho_pipo": {"acao": "...", "fala": "..."}; a fala também vai em lines, como a última. A cena final do cenas.json tem a Pipo.
+- `kit/gancho.py` dá FALHA em vídeo sem "loop" e sem "fecho_pipo", ou sem Pipo na última cena, e AVISO se a fala repetir a de um fecho anterior na fila.
+
 ## Interação: todo vídeo pede uma ação (Lucas, 24/11 15h29: "fazer as pessoas interagirem")
 Todo vídeo tem pelo menos 1 gatilho, no máximo 2, escolhidos deste cardápio e VARIADOS entre vídeos (registre qual usou no meta.json, campo "interacao", para o G6 comparar):
 - Começo (até 3 s): impacto + pergunta que a pessoa responde na cabeça ("Você ia aguentar?").

@@ -50,3 +50,10 @@ O YouTube do canal está conectado no Metricool (marca 8272438, fuso America/Sao
 - O primeiro comentário é postado pelo próprio canal na hora da publicação (em vídeo privado falha; em público funciona). Fixar continua precisando do Chrome do Lucas (tarefa da noite, publicação em lote ou qualquer sessão com o Chrome aberto).
 - Teste de 25/11: vídeo privado "TESTE privado Metricool" (uafsXtjCn8E) subiu certo; o comentário falhou só por ser privado. Pode ser apagado pelo Lucas.
 - Claude in Chrome no Studio vira o caminho alternativo (quando precisar de vídeo relacionado ou o Metricool falhar).
+
+## FAIXA EM INGLÊS no YouTube (pedido do Lucas, 05/12; o canal já tem áudio em vários idiomas liberado)
+Só pelo Chrome pessoal do Lucas, depois que o vídeo existe no Studio (pode ser ainda agendado):
+1. studio.youtube.com/video/<id>/translations. Se pedir, defina o idioma do vídeo como Português (Brasil).
+2. Adicionar idioma > English. Na linha English: Título e descrição > Adicionar (titulo_en e descricao_en do meta.json) e Áudio > Adicionar > enviar WORK/faixa_en.mp3 > Publicar.
+3. O file_upload do Chrome só aceita arquivo compartilhado com a sessão: copie faixa_en.mp3 para a pasta de saídas compartilhada antes.
+4. Grave em agendado.json: "faixa_en": {"publicada": true, "em": ISO}. Vídeo sem faixa_en.mp3 fica com "faixa_en": {"publicada": false, "motivo": "..."} e a próxima sessão com rede tenta de novo.

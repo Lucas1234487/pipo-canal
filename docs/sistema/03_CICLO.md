@@ -12,6 +12,7 @@ Redes sociais (Instagram, Facebook, perfis, stories, memes, interação): o Dire
 - Guardas de falha fechada: `kit/buffer.py agendar --video` exige `--pasta` e guardrails.py = 0; "QA-Claude dispensado: motivo" só passa sem gatilho.
 - Vigia: `python3 kit/tem_trabalho.py fila` primeiro; saída 0 = só métricas e encerra.
 - Abertura A2 (desde 03/12, E3): a 1ª fala e o quadro 0 seguem specs/G2 "ABERTURA A2"; `python3 kit/gancho.py <WORK>` antes do produtor e antes do render, sem FALHA.
+- Fecho da Pipo (desde 05/12, pedido do Lucas): vídeo sem loop termina com a Pipo no tema pedindo para seguir/curtir, variando a cada episódio (specs/G2 "FECHO DA PIPO"); `kit/gancho.py` cobra.
 - C e M curtos em loop (desde 03/12, E4): até 62 palavras de fala, a última frase emenda na primeira; o `kit/gancho.py` cobra.
 - Testes: `python3 kit/testes/test_guardas.py`.
 
