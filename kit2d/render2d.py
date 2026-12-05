@@ -150,6 +150,8 @@ import midas as _MI
 _MI.registra(B, C2, BASE_SOMBRA)   # Rei Midas (H 03/12): cenários midas_* e elementos mi_*
 import navio as _NV
 _NV.registra(B, C2, BASE_SOMBRA)   # Mary Celeste (H 04/12): cenários e elementos nv_*
+import pulseiras_h as _PUL
+_PUL.registra(B, C2, BASE_SOMBRA)   # pulseiras (H 05/12): cenários ph_ponte, ph_quarto, ph_mesa e elementos ph_*
 BASE_SOMBRA.update(_CM.BASE_SOMBRA)
 import ceia_m as _CE
 BASE_SOMBRA.update(_CE.BASE_SOMBRA)

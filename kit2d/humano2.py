@@ -2026,6 +2026,9 @@ def desenha_humano2(ctx, st, t, seed):
         elif it_:
             import ceia_m
             ceia_m.item(ctx, it_, Wr[0], Wr[1], st, t, pele, P["mao"], seed + 130 + sx)
+        if st.get("pulseira") and sx == st.get("pulseira_lado", -1):
+            import pulseiras_h
+            pulseiras_h.no_pulso(ctx, Wr, a2, st, t)
         if st.get("relogio") and sx < 0:
             _relogio(ctx, Wr[0], Wr[1], a2, _cor(st.get("relogio"), "#FF3DA8"))
         if st.get("segura") == "garrafa" and sx > 0:

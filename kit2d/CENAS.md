@@ -473,3 +473,6 @@ Na sala_vo: `caixa_papelao` (`parte` fundo/frente, o bicho vai entre as duas; `a
 Cenário `sala_noite_m` (misto; mesma geometria de `sala_sofa`, parede com janela, quadro, prateleira e abajur: close não fica em fundo liso).
 Objetos: controle, mala (`x_u` 0 a 1 = X vermelho), folha_dia (`dia`, `mes`, `ano`), monte_notas (`nivel`, `larg`, `alt`), pilha_notas (`alt`, `nivel`),
 tv_grande (`modo` selecao | cidade, `u`), luz_tv (`raio`). Tela de celular extra: `sumido`.
+
+## Pulseiras (kit2d/pulseiras_h.py, H 05/12)
+Cenários `ph_ponte` (passarela de estação, `noite`), `ph_quarto` (`dia`), `ph_mesa`. Elementos `ph_*`: braco (close do pulso com pulseira), clarao (`boom`, `flash`), faiscas, halo, caderno (`some`), caderno40 (`n`), nome, placa, multidao, relogio etc. Humano: `pulseira`="#cor", `pulseira_lado` (-1/1), `pk` (brilho).
