@@ -1,0 +1,139 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "abertura": "A2",
+ "pilar": "H",
+ "aposta": "ousado",
+ "formato": "historia_inspirada",
+ "tema": "Duas pulseiras e um nome que some (pedido do Lucas, inspiração livre)",
+ "titulo": "Qual o seu nome? ✨ #Shorts",
+ "pauta": {
+  "id": "nova:lucas-pulseiras",
+  "familia": "H-REGRAS",
+  "pedido_lucas": true,
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "hashtags": [
+  "#PipoPop",
+  "#shorts",
+  "#historia",
+  "#romance",
+  "#misterio"
+ ],
+ "loop": [
+  "A pulseira dele acendeu de novo. E ele perguntou:",
+  "Qual o seu nome?"
+ ],
+ "pergunta_tela": "VOCÊ ENCOSTARIA?",
+ "historia_base": "inspiração livre no tema 'duas pessoas ligadas que esquecem o nome'; personagens, lugares, objeto e virada próprios; sem nomes nem visual de obra existente",
+ "regra_escondida": "Toda vez que as pulseiras se tocam, os dois se esquecem e tudo recomeça; o narrador nunca anuncia a regra, o caderno mostra.",
+ "plot_twist": "O caderno tem a mesma frase quarenta vezes: 'não encosta nela'. Já aconteceu antes.",
+ "lines": [
+  {
+   "text": "Qual o seu nome?",
+   "pause": 0.25,
+   "shot": "QUADRO 0: ponte da estação ao entardecer, rapaz ASSUSTADO/confuso em plano médio (~40% da altura), pulseira azul brilhando no pulso; texto 'QUEM É ELA?'."
+  },
+  {
+   "text": "Ele não lembrava o nome dela.",
+   "pause": 0.08,
+   "shot": "moça de costas/na frente dele com pulseira rosa, lágrima."
+  },
+  {
+   "text": "Só sabia que ela tinha a outra pulseira.",
+   "pause": 0.08,
+   "shot": "close nos dois pulsos: azul e rosa."
+  },
+  {
+   "text": "A dele era azul, e acendia toda noite, às nove em ponto.",
+   "pause": 0.08,
+   "shot": "quarto à noite, relógio 21:00, pulseira azul pulsa e ilumina o rosto."
+  },
+  {
+   "text": "Por um minuto, ele ouvia uma garota do outro lado.",
+   "pause": 0.08,
+   "shot": "tela dividida suave: ele no quarto azul, silhueta dela num halo rosa."
+  },
+  {
+   "text": "Ela falava do cachorro, da prova, da chuva que caía lá.",
+   "pause": 0.08,
+   "shot": "ela (halo rosa): cachorro, prova, chuva aparecem como objetos desenhados."
+  },
+  {
+   "text": "Ele falava do ônibus lotado, da mãe, do medo de escuro.",
+   "pause": 0.08,
+   "shot": "ele: ônibus, mãe, abajur aceso."
+  },
+  {
+   "text": "Em um mês, ele já não dormia sem aquele minuto.",
+   "pause": 0.08,
+   "shot": "ele deitado abraçado ao pulso, calendário passando."
+  },
+  {
+   "text": "Mas, de manhã, o nome dela sumia da cabeça.",
+   "pause": 0.08,
+   "shot": "manhã, ele coça a cabeça, o nome se desfaz em partículas."
+  },
+  {
+   "text": "Ele escrevia no caderno, e a tinta apagava.",
+   "pause": 0.08,
+   "shot": "caderno na mesa: traços de tinta evaporando (sem nome legível)."
+  },
+  {
+   "text": "Então marcaram: sexta, na ponte da estação, pra juntar as pulseiras.",
+   "pause": 0.08,
+   "shot": "as duas pulseiras brilham; mapa/placa da ponte; texto 'SEXTA'."
+  },
+  {
+   "text": "Ela avisou: se a gente se tocar, pode dar errado.",
+   "pause": 0.08,
+   "shot": "ela preocupada, halo rosa."
+  },
+  {
+   "text": "Ele riu: eu nunca ia esquecer você.",
+   "pause": 0.08,
+   "shot": "ele sorri confiante."
+  },
+  {
+   "text": "Na sexta, ele viu um brilho rosa no meio da multidão.",
+   "pause": 0.08,
+   "shot": "multidão na ponte; um ponto rosa brilhando e se aproximando."
+  },
+  {
+   "text": "Os dois levantaram o braço, tremendo.",
+   "pause": 0.08,
+   "shot": "dois braços sobem, pulseiras a um palmo, faíscas azuis e rosas."
+  },
+  {
+   "text": "As pulseiras se tocaram, e tudo virou luz.",
+   "pause": 0.25,
+   "shot": "MOMENTO PRINCIPAL: as pulseiras encostam; anel de luz, partículas azul+rosa misturando em roxo/dourado, flash, silêncio."
+  },
+  {
+   "text": "Quando abriu os olhos, tinha uma moça chorando na frente dele.",
+   "pause": 0.08,
+   "shot": "mesma composição do quadro 0, moça chorando."
+  },
+  {
+   "text": "No caderno, uma frase escrita quarenta vezes: não encosta nela.",
+   "pause": 0.25,
+   "shot": "caderno aberto cheio de 'NÃO ENCOSTA NELA' repetido; câmera se aproxima; Pipo estoura."
+  },
+  {
+   "text": "A pulseira dele acendeu de novo, e ele perguntou:",
+   "pause": 0.0,
+   "shot": "pulseira acende, ele olha para ela; corta para o quadro 0. Último 1,5 s 'VOCÊ ENCOSTARIA?'."
+  }
+ ],
+ "angulo": "primeiro H em que o caderno revela que o encontro já se repetiu"
+}

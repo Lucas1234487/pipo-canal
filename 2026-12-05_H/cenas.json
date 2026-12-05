@@ -1,0 +1,3272 @@
+{
+ "paleta": "mostarda",
+ "musica": "/tmp/claude-0/heavy/ph_trilha.wav",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   44.62,
+   45.1
+  ],
+  [
+   49.95,
+   50.75
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "'Qual o seu nome?': ele assustado na ponte, pulseira azul acesa no pulso",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.75,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 0.73,
+       "faz": "pula",
+       "altura": 10
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -150,
+      -50
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1783,
+     "texto": "QUEM É ELA?",
+     "tam": 80,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.2075,
+     "dur": 1.44,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 1.44,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "Ele não lembrava o nome dela: a moça diante dele, pulseira rosa, chorando",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "nervoso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -150,
+      -50
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "triste",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      150,
+      -50
+     ],
+     "olhar": "esq"
+    },
+    {
+     "id": "lag",
+     "tipo": "ph_lagrima",
+     "x": 0.7315,
+     "y": 0.3594,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "abre": 42
+    }
+   ],
+   "acoes": [
+    {
+     "em": 1.44,
+     "faz": "zoom",
+     "para": 1.1872,
+     "dur": 0.84,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 2.28,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "o nome dela: close no rosto dela com lágrima",
+   "zoom": 1.7,
+   "cx": 0.7037,
+   "cy": 0.4115,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "triste",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      150,
+      -50
+     ],
+     "olhar": "esq"
+    },
+    {
+     "id": "lag",
+     "tipo": "ph_lagrima",
+     "x": 0.7315,
+     "y": 0.3594,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "abre": 42
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.7037,
+     "y": 0.1997,
+     "texto": "O NOME DELA?",
+     "tam": 48,
+     "cor": "#FF8CC6",
+     "acoes": [
+      {
+       "em": 2.28,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.28,
+     "faz": "zoom",
+     "para": 1.836,
+     "dur": 0.84,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 3.12,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "Só sabia que ela tinha a outra pulseira: os dois pulsos, azul e rosa",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ba",
+     "tipo": "ph_braco",
+     "x": 0.2685,
+     "y": 0.3333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.12,
+       "faz": "move",
+       "para": [
+        0.3333,
+        0.3333
+       ],
+       "dur": 1.4,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": -1,
+     "cor": "#2FB8FF",
+     "ang": 0.16,
+     "manga_cor": "#E9A23B",
+     "pele_cor": "#D99A6C",
+     "k": 1.0
+    },
+    {
+     "id": "br",
+     "tipo": "ph_braco",
+     "x": 0.7315,
+     "y": 0.4896,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.28,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.53,
+       "faz": "move",
+       "para": [
+        0.6667,
+        0.4844
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": 1,
+     "cor": "#FF4FA8",
+     "ang": 0.16,
+     "manga_cor": "#2A9D8F",
+     "pele_cor": "#A9683F",
+     "k": 1.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": "A OUTRA PULSEIRA",
+     "tam": 72,
+     "cor": "#FFF8EC",
+     "acoes": [
+      {
+       "em": 4.53,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.12,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 2.36,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 5.48,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "A dele era azul: ele na cama olhando a pulseira azul, despertador no criado",
+   "zoom": 1.12,
+   "cx": 0.5556,
+   "cy": 0.4792,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.4259,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.04,
+       "faz": "muda",
+       "prop": "pk",
+       "para": 1.3,
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "neutro",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -130,
+      -90
+     ],
+     "olhar": "esq",
+     "pk": 0.35
+    },
+    {
+     "id": "rel",
+     "tipo": "ph_relogio",
+     "x": 0.838,
+     "y": 0.5651,
+     "escala": 0.75,
+     "camada": "meio",
+     "acoes": [],
+     "hora": "20:59"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.48,
+     "faz": "zoom",
+     "para": 1.1872,
+     "dur": 1.79,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 7.27,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "acendia toda noite às nove em ponto: 21:00, a luz azul pulsa no rosto",
+   "zoom": 1.2,
+   "cx": 0.5926,
+   "cy": 0.4792,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.4259,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -110,
+      -120
+     ],
+     "olhar": "esq",
+     "pk": 1.4
+    },
+    {
+     "id": "clar",
+     "tipo": "ph_halo",
+     "x": 0.3148,
+     "y": 0.4167,
+     "escala": 0.01,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "rel",
+     "tipo": "ph_relogio",
+     "x": 0.838,
+     "y": 0.5651,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.37,
+       "faz": "pula",
+       "altura": 26
+      },
+      {
+       "em": 8.73,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "hora": "21:00"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5926,
+     "y": 0.1709,
+     "texto": "21:00",
+     "tam": 98,
+     "cor": "#7FD4FF",
+     "acoes": [
+      {
+       "em": 8.37,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 7.27,
+     "faz": "zoom",
+     "para": 1.272,
+     "dur": 1.99,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 9.26,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Por um minuto ele ouvia uma garota do outro lado: ele no quarto azul, ela num halo rosa",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.2685,
+     "y": 0.558,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.81,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -90,
+      -140
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "halo",
+     "tipo": "ph_halo",
+     "x": 0.7315,
+     "y": 0.3021,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#FF4FA8",
+     "raio": 255
+    },
+    {
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "id": "vis",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.3125,
+     "escala": 0.72,
+     "camada": "topo",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "acoes": [
+      {
+       "em": 11.3,
+       "faz": "expressao",
+       "para": "gargalhada"
+      }
+     ],
+     "flutua": "visão dentro do halo",
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      120,
+      -40
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": "1 MINUTO",
+     "tam": 90,
+     "cor": "#FFF8EC",
+     "acoes": [
+      {
+       "em": 9.62,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.26,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 2.81,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 12.07,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Ela falava do cachorro, da prova, da chuva: os três desenhados ao redor dela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "halo",
+     "tipo": "ph_halo",
+     "x": 0.5,
+     "y": 0.3958,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#FF4FA8",
+     "raio": 300
+    },
+    {
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "id": "vis",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.4062,
+     "escala": 0.82,
+     "camada": "topo",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "acoes": [
+      {
+       "em": 13.82,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 14.55,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "flutua": "visão dentro do halo",
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      120,
+      -40
+     ]
+    },
+    {
+     "id": "dogh",
+     "tipo": "ph_halo",
+     "x": 0.1991,
+     "y": 0.2188,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#F5A623",
+     "raio": 150
+    },
+    {
+     "id": "dog",
+     "tipo": "ph_caozinho",
+     "x": 0.1991,
+     "y": 0.2188,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "provah",
+     "tipo": "ph_halo",
+     "x": 0.8009,
+     "y": 0.2188,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#7A5BC0",
+     "raio": 150
+    },
+    {
+     "id": "prova",
+     "tipo": "ph_prova",
+     "x": 0.8009,
+     "y": 0.2188,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "chuvah",
+     "tipo": "ph_halo",
+     "x": 0.7963,
+     "y": 0.526,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.55,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#2F7DD8",
+     "raio": 140
+    },
+    {
+     "id": "chuva",
+     "tipo": "ph_nuvem",
+     "x": 0.7963,
+     "y": 0.526,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.55,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 12.07,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 3.78,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 15.85,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Ele falava do ônibus lotado, da mãe, do medo de escuro: ônibus, mãe e abajur",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5527,
+     "escala": 1.18,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.66,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 18.52,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "feliz",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -140,
+      -30
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "bush",
+     "tipo": "ph_halo",
+     "x": 0.1944,
+     "y": 0.2448,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.66,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#2F7DD8",
+     "raio": 165
+    },
+    {
+     "id": "bus",
+     "tipo": "ph_onibus",
+     "x": 0.1944,
+     "y": 0.2448,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.66,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "halo",
+     "tipo": "ph_halo",
+     "x": 0.8148,
+     "y": 0.2448,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#F5A623",
+     "raio": 160
+    },
+    {
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "coque",
+     "cabelo_cor": "#5A3A22",
+     "roupa": "#7A5BC0",
+     "manga": "longa",
+     "calca": "#33384A",
+     "assento": false,
+     "sem_riscos": true,
+     "id": "vis",
+     "tipo": "humano",
+     "x": 0.8148,
+     "y": 0.2552,
+     "escala": 0.46,
+     "camada": "topo",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "acoes": [
+      {
+       "em": 17.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "visão dentro do halo",
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "lamph",
+     "tipo": "ph_halo",
+     "x": 0.8148,
+     "y": 0.4948,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.52,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#7A5BC0",
+     "raio": 125
+    },
+    {
+     "id": "lamp",
+     "tipo": "ph_abajur",
+     "x": 0.8148,
+     "y": 0.4948,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.52,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.85,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 3.67,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 19.52,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Em um mês ele já não dormia sem aquele minuto: abraçado ao pulso, o calendário passando",
+   "zoom": 1.15,
+   "cx": 0.5185,
+   "cy": 0.4688,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.84,
+       "faz": "expressao",
+       "para": "cansado"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "apaixonado",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      25,
+      -55
+     ],
+     "mao_d": [
+      -35,
+      -35
+     ]
+    },
+    {
+     "id": "rel",
+     "tipo": "ph_relogio",
+     "x": 0.838,
+     "y": 0.5651,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "hora": "21:00"
+    },
+    {
+     "id": "cal",
+     "tipo": "calendario",
+     "x": 0.75,
+     "y": 0.2917,
+     "escala": 0.52,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.62,
+       "faz": "muda",
+       "prop": "comidos",
+       "para": 30,
+       "dur": 2.2,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "titulo": "1 MÊS",
+     "comidos": 0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 19.52,
+     "faz": "zoom",
+     "para": 1.242,
+     "dur": 2.81,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 22.33,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Mas de manhã: o quarto claro, ele coçando a cabeça",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.4792,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.4074,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "neutro",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -120,
+      40
+     ],
+     "olhar": "dir",
+     "pk": 0.15,
+     "mao_d": [
+      80,
+      -300
+     ],
+     "vai_d": [
+      16,
+      6,
+      3.0
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1488,
+     "texto": "DE MANHÃ...",
+     "tam": 73,
+     "cor": "#FFF8EC",
+     "acoes": [
+      {
+       "em": 22.33,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 22.33,
+     "faz": "zoom",
+     "para": 1.1872,
+     "dur": 1.38,
+     "curva": "linear"
+    }
+   ],
+   "dia": true
+  },
+  {
+   "em": 23.71,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "o nome dela sumia da cabeça: o rabisco rosa do nome se desfaz em partículas",
+   "zoom": 1.12,
+   "cx": 0.5556,
+   "cy": 0.4583,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "nervoso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -120,
+      40
+     ],
+     "olhar": "cima",
+     "pk": 0.15,
+     "mao_d": [
+      80,
+      -300
+     ],
+     "vai_d": [
+      16,
+      6,
+      3.0
+     ]
+    },
+    {
+     "id": "nome",
+     "tipo": "ph_nome",
+     "x": 0.7315,
+     "y": 0.2708,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.28,
+       "faz": "muda",
+       "prop": "some",
+       "para": 1.0,
+       "dur": 1.35,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 23.71,
+     "faz": "zoom",
+     "para": 1.1872,
+     "dur": 1.85,
+     "curva": "linear"
+    }
+   ],
+   "dia": true
+  },
+  {
+   "em": 25.56,
+   "cenario": "ph_mesa",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mesa dele vista de cima (caderno, caneca, caneta)",
+   "liga_com": "Ele escrevia no caderno: a mão escrevendo a página",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cad",
+     "tipo": "ph_caderno",
+     "x": 0.4815,
+     "y": 0.3958,
+     "escala": 1.25,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.56,
+       "faz": "muda",
+       "prop": "escrito",
+       "para": 1.0,
+       "dur": 1.39,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "escrito": 0.05
+    },
+    {
+     "id": "can",
+     "tipo": "ph_caneta",
+     "x": 0.4444,
+     "y": 0.2917,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.56,
+       "faz": "move",
+       "para": [
+        0.5741,
+        0.4688
+       ],
+       "dur": 1.39,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 25.56,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 1.39,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 26.95,
+   "cenario": "ph_mesa",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mesa dele vista de cima (caderno, caneca, caneta)",
+   "liga_com": "e a tinta apagava: os traços evaporando da página (sem nome legível)",
+   "zoom": 1.18,
+   "cx": 0.5,
+   "cy": 0.4167,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cad",
+     "tipo": "ph_caderno",
+     "x": 0.5,
+     "y": 0.4062,
+     "escala": 1.25,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 27.15,
+       "faz": "muda",
+       "prop": "some",
+       "para": 1.0,
+       "dur": 0.95,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1031,
+     "texto": "APAGOU",
+     "tam": 81,
+     "cor": "#FFF8EC",
+     "acoes": [
+      {
+       "em": 27.55,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 26.95,
+     "faz": "zoom",
+     "para": 1.2744,
+     "dur": 1.25,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 28.2,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "marcaram sexta na ponte da estação: placa com o desenho da ponte e SEXTA",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.4896,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mult",
+     "tipo": "ph_multidao",
+     "x": 0.5,
+     "y": 0.5885,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "placa",
+     "tipo": "ph_placa",
+     "x": 0.5,
+     "y": 0.2917,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 29.15,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "pe": 610
+    },
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5968,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "feliz",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -140,
+      -150
+     ],
+     "olhar": "cima"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 28.2,
+     "faz": "zoom",
+     "para": 1.1235,
+     "dur": 2.93,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 31.13,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "pra juntar as pulseiras: azul e rosa brilhando, uma indo na direção da outra",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ba",
+     "tipo": "ph_braco",
+     "x": 0.1574,
+     "y": 0.2917,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.13,
+       "faz": "move",
+       "para": [
+        0.2639,
+        0.3333
+       ],
+       "dur": 1.54,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": -1,
+     "cor": "#2FB8FF",
+     "ang": -0.22,
+     "manga_cor": "#E9A23B",
+     "pele_cor": "#D99A6C",
+     "k": 1.0
+    },
+    {
+     "id": "br",
+     "tipo": "ph_braco",
+     "x": 0.8426,
+     "y": 0.5312,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.13,
+       "faz": "move",
+       "para": [
+        0.7361,
+        0.4896
+       ],
+       "dur": 1.54,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": 1,
+     "cor": "#FF4FA8",
+     "ang": -0.22,
+     "manga_cor": "#2A9D8F",
+     "pele_cor": "#A9683F",
+     "k": 1.0
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.16,
+     "texto": "SEXTA",
+     "tam": 110,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 31.13,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 31.13,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 1.54,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 32.67,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Ela avisou: se a gente se tocar pode dar errado: ela preocupada no halo rosa",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "halo",
+     "tipo": "ph_halo",
+     "x": 0.5,
+     "y": 0.3333,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#FF4FA8",
+     "raio": 380
+    },
+    {
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "id": "vis",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.3438,
+     "escala": 1.12,
+     "camada": "topo",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "acoes": [
+      {
+       "em": 35.06,
+       "faz": "expressao",
+       "para": "triste"
+      }
+     ],
+     "flutua": "visão dentro do halo",
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      120,
+      -40
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": "SE TOCAR...",
+     "tam": 66,
+     "cor": "#FF8CC6",
+     "acoes": [
+      {
+       "em": 33.65,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 32.67,
+     "faz": "zoom",
+     "para": 1.12,
+     "dur": 3.16,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 35.83,
+   "cenario": "ph_quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto dele (janela com a cidade, cabeceira, criado-mudo, cama com coberta em 1º plano)",
+   "liga_com": "Ele riu: eu nunca ia esquecer você: ele sorrindo confiante, pulseira azul",
+   "zoom": 1.45,
+   "cx": 0.4352,
+   "cy": 0.4375,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.4259,
+     "y": 0.5492,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 36.57,
+       "faz": "expressao",
+       "para": "charmoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "gargalhada",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -110,
+      -80
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.4352,
+     "y": 0.2099,
+     "texto": "NUNCA",
+     "tam": 69,
+     "cor": "#7FD4FF",
+     "acoes": [
+      {
+       "em": 36.76,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 35.83,
+     "faz": "zoom",
+     "para": 1.595,
+     "dur": 2.48,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 38.31,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "Na sexta ele viu um brilho rosa: o ponto rosa no meio da gente",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mult",
+     "tipo": "ph_multidao",
+     "x": 0.5,
+     "y": 0.5833,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 9
+    },
+    {
+     "id": "mult2",
+     "tipo": "ph_multidao",
+     "x": 0.7037,
+     "y": 0.6406,
+     "escala": 0.75,
+     "camada": "meio",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 4,
+     "sem": 9
+    },
+    {
+     "id": "pt",
+     "tipo": "ph_brilho_rosa",
+     "x": 0.7037,
+     "y": 0.4896,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 39.53,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 39.63,
+       "faz": "muda",
+       "prop": "escala",
+       "para": 0.9,
+       "dur": 1.0
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.2315,
+     "y": 0.5059,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -130,
+      20
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": "SEXTA-FEIRA",
+     "tam": 80,
+     "cor": "#FFF8EC",
+     "acoes": [
+      {
+       "em": 38.31,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 38.31,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 1.89,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 40.2,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "no meio da multidão: ela vem vindo, a pulseira rosa acesa",
+   "zoom": 1.15,
+   "cx": 0.5185,
+   "cy": 0.4792,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mult",
+     "tipo": "ph_multidao",
+     "x": 0.5,
+     "y": 0.5885,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 9
+    },
+    {
+     "id": "mult2",
+     "tipo": "ph_multidao",
+     "x": 0.5,
+     "y": 0.6458,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 6,
+     "sem": 9
+    },
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5059,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "feliz",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -130,
+      20
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.5379,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 40.95,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      -30,
+      -90
+     ],
+     "olhar": "esq"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 40.2,
+     "faz": "zoom",
+     "para": 1.288,
+     "dur": 1.26,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 41.46,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "Os dois levantaram: frente a frente, os braços subindo",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.4844,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.3241,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 41.96,
+       "faz": "muda",
+       "prop": "mao_e",
+       "para": [
+        92,
+        -68
+       ],
+       "dur": 0.5
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "nervoso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -120,
+      90
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.6759,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 41.96,
+       "faz": "muda",
+       "prop": "mao_d",
+       "para": [
+        -92,
+        -68
+       ],
+       "dur": 0.5
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "nervoso",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      120,
+      90
+     ],
+     "olhar": "esq"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 41.46,
+     "faz": "zoom",
+     "para": 1.219,
+     "dur": 0.97,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 42.43,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "o braço tremendo: as duas pulseiras a um palmo, faíscas azuis e rosas",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ba",
+     "tipo": "ph_braco",
+     "x": 0.2315,
+     "y": 0.4688,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 42.43,
+       "faz": "move",
+       "para": [
+        0.3056,
+        0.4427
+       ],
+       "dur": 1.42,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": -1,
+     "cor": "#2FB8FF",
+     "ang": 0.55,
+     "manga_cor": "#E9A23B",
+     "pele_cor": "#D99A6C",
+     "k": 1.0,
+     "treme_k": 1.0
+    },
+    {
+     "id": "br",
+     "tipo": "ph_braco",
+     "x": 0.7685,
+     "y": 0.4688,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 42.43,
+       "faz": "move",
+       "para": [
+        0.6944,
+        0.4427
+       ],
+       "dur": 1.42,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": 1,
+     "cor": "#FF4FA8",
+     "ang": 0.55,
+     "manga_cor": "#2A9D8F",
+     "pele_cor": "#A9683F",
+     "k": 1.0,
+     "treme_k": 1.0
+    },
+    {
+     "id": "fa",
+     "tipo": "ph_faiscas",
+     "x": 0.5,
+     "y": 0.4479,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 42.43,
+       "faz": "muda",
+       "prop": "k",
+       "para": 1.0,
+       "dur": 1.42
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "k": 0.3
+    }
+   ],
+   "acoes": [
+    {
+     "em": 42.43,
+     "faz": "zoom",
+     "para": 1.06,
+     "dur": 1.42,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 43.85,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "As pulseiras se tocaram: pulsos cruzados, a azul e a rosa encostadas, as duas inteiras",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.4583,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ba",
+     "tipo": "ph_braco",
+     "x": 0.3922,
+     "y": 0.447,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.85,
+       "faz": "move",
+       "para": [
+        0.3922,
+        0.447
+       ],
+       "dur": 0.05,
+       "curva": "suave"
+      },
+      {
+       "em": 43.9,
+       "faz": "move",
+       "para": [
+        0.4756,
+        0.4261
+       ],
+       "dur": 0.75,
+       "curva": "suave"
+      },
+      {
+       "em": 44.65,
+       "faz": "muda",
+       "prop": "treme_k",
+       "para": 0.0,
+       "dur": 0.05
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": -1,
+     "cor": "#2FB8FF",
+     "ang": 0.6,
+     "manga_cor": "#E9A23B",
+     "pele_cor": "#D99A6C",
+     "k": 1.0,
+     "treme_k": 0.6,
+     "sem_aro": true
+    },
+    {
+     "id": "br",
+     "tipo": "ph_braco",
+     "x": 0.6078,
+     "y": 0.447,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.85,
+       "faz": "move",
+       "para": [
+        0.6078,
+        0.447
+       ],
+       "dur": 0.05,
+       "curva": "suave"
+      },
+      {
+       "em": 43.9,
+       "faz": "move",
+       "para": [
+        0.5244,
+        0.4261
+       ],
+       "dur": 0.75,
+       "curva": "suave"
+      },
+      {
+       "em": 44.65,
+       "faz": "muda",
+       "prop": "treme_k",
+       "para": 0.0,
+       "dur": 0.05
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": 1,
+     "cor": "#FF4FA8",
+     "ang": 0.6,
+     "manga_cor": "#2A9D8F",
+     "pele_cor": "#A9683F",
+     "k": 1.0,
+     "treme_k": 0.6,
+     "sem_aro": true
+    },
+    {
+     "id": "aa",
+     "tipo": "ph_aro",
+     "x": 0.3574,
+     "y": 0.4604,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.85,
+       "faz": "move",
+       "para": [
+        0.3574,
+        0.4604
+       ],
+       "dur": 0.05,
+       "curva": "suave"
+      },
+      {
+       "em": 43.9,
+       "faz": "move",
+       "para": [
+        0.4407,
+        0.4396
+       ],
+       "dur": 0.75,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#2FB8FF",
+     "ang": -0.6
+    },
+    {
+     "id": "ar",
+     "tipo": "ph_aro",
+     "x": 0.6426,
+     "y": 0.4604,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.85,
+       "faz": "move",
+       "para": [
+        0.6426,
+        0.4604
+       ],
+       "dur": 0.05,
+       "curva": "suave"
+      },
+      {
+       "em": 43.9,
+       "faz": "move",
+       "para": [
+        0.5593,
+        0.4396
+       ],
+       "dur": 0.75,
+       "curva": "suave"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#FF4FA8",
+     "ang": 0.6
+    },
+    {
+     "id": "fa",
+     "tipo": "ph_faiscas",
+     "x": 0.5,
+     "y": 0.4714,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 44.65,
+       "faz": "muda",
+       "prop": "k",
+       "para": 0.8,
+       "dur": 0.15
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "k": 0.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 43.85,
+     "faz": "zoom",
+     "para": 1.265,
+     "dur": 1.27,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 45.12,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "e tudo virou luz: anel de luz, azul e rosa se misturando em roxo e dourado, flash",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.4479,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ba",
+     "tipo": "ph_braco",
+     "x": 0.4756,
+     "y": 0.4261,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": -1,
+     "cor": "#2FB8FF",
+     "ang": 0.6,
+     "manga_cor": "#E9A23B",
+     "pele_cor": "#D99A6C",
+     "k": 1.0,
+     "sem_aro": true
+    },
+    {
+     "id": "br",
+     "tipo": "ph_braco",
+     "x": 0.5244,
+     "y": 0.4261,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "lado": 1,
+     "cor": "#FF4FA8",
+     "ang": 0.6,
+     "manga_cor": "#2A9D8F",
+     "pele_cor": "#A9683F",
+     "k": 1.0,
+     "sem_aro": true
+    },
+    {
+     "id": "aa",
+     "tipo": "ph_aro",
+     "x": 0.4407,
+     "y": 0.4396,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#2FB8FF",
+     "ang": -0.6,
+     "k": 1.0
+    },
+    {
+     "id": "ar",
+     "tipo": "ph_aro",
+     "x": 0.5593,
+     "y": 0.4396,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "cor": "#FF4FA8",
+     "ang": 0.6,
+     "k": 1.0
+    },
+    {
+     "id": "cl",
+     "tipo": "ph_clarao",
+     "x": 0.5,
+     "y": 0.4583,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 45.12,
+       "faz": "muda",
+       "prop": "flash",
+       "para": 0.0,
+       "dur": 0.28
+      },
+      {
+       "em": 45.12,
+       "faz": "muda",
+       "prop": "boom",
+       "para": 1.0,
+       "dur": 1.54,
+       "curva": "linear"
+      },
+      {
+       "em": 46.34,
+       "faz": "muda",
+       "prop": "flash",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "boom": 0.02,
+     "flash": 0.85
+    }
+   ],
+   "acoes": [
+    {
+     "em": 45.12,
+     "faz": "soco",
+     "forca": 0.1
+    },
+    {
+     "em": 45.12,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 1.64,
+     "curva": "suave"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 46.76,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "Quando abriu os olhos, tinha uma moça: mesma composição do começo, agora com ela na frente",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.3241,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.17,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -150,
+      -50
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.22,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.35
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "triste",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      150,
+      -50
+     ],
+     "olhar": "esq"
+    },
+    {
+     "id": "veu",
+     "tipo": "ph_veu",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 46.76,
+       "faz": "muda",
+       "prop": "k",
+       "para": 0.0,
+       "dur": 0.8
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "k": 1.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 46.76,
+     "faz": "zoom",
+     "para": 1.196,
+     "dur": 1.82,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 48.58,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "chorando na frente dele: close no choro dela",
+   "zoom": 1.75,
+   "cx": 0.7037,
+   "cy": 0.4115,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ela",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "#A9683F",
+     "cabelo": "cacheado",
+     "cabelo_cor": "#3A2014",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#2A9D8F",
+     "manga": "longa",
+     "calca": "#4A5A8A",
+     "sapato": "#C8452F",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "chorando",
+     "pulseira": "#FF4FA8",
+     "pulseira_lado": 1,
+     "mao_d": [
+      150,
+      -50
+     ]
+    },
+    {
+     "id": "lag",
+     "tipo": "ph_lagrima",
+     "x": 0.7315,
+     "y": 0.362,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "abre": 48
+    }
+   ],
+   "acoes": [
+    {
+     "em": 48.58,
+     "faz": "zoom",
+     "para": 1.89,
+     "dur": 1.47,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 50.05,
+   "cenario": "ph_mesa",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mesa dele vista de cima (caderno, caneca, caneta)",
+   "liga_com": "No caderno, uma frase escrita quarenta vezes: as páginas se enchendo",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cad",
+     "tipo": "ph_caderno40",
+     "x": 0.5,
+     "y": 0.401,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 50.05,
+       "faz": "muda",
+       "prop": "n",
+       "para": 40,
+       "dur": 2.78,
+       "curva": "linear"
+      }
+     ],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 3
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": "40 VEZES",
+     "tam": 104,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 51.96,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 50.05,
+     "faz": "zoom",
+     "para": 1.07,
+     "dur": 2.93,
+     "curva": "linear"
+    }
+   ],
+   "noite": true
+  },
+  {
+   "em": 52.98,
+   "cenario": "ph_mesa",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mesa dele vista de cima (caderno, caneca, caneta)",
+   "liga_com": "não encosta nela: a câmera chega na frase repetida; Pipo estoura",
+   "zoom": 1.78,
+   "cx": 0.2981,
+   "cy": 0.3359,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cad",
+     "tipo": "ph_caderno40",
+     "x": 0.5,
+     "y": 0.401,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "respira": false,
+     "sombra": false,
+     "pode_sobrepor": true,
+     "permite_sobre_rosto": true,
+     "n": 40
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.437,
+     "y": 0.5143,
+     "escala": 0.36,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 53.83,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.55
+      },
+      {
+       "em": 54.13,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "sombra_larg": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.2981,
+     "y": 0.1449,
+     "texto": "NÃO ENCOSTA NELA",
+     "tam": 43,
+     "cor": "#FF6B6B",
+     "acoes": [
+      {
+       "em": 52.98,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 53.83,
+     "faz": "flash",
+     "dur": 0.15
+    },
+    {
+     "em": 52.98,
+     "faz": "zoom",
+     "para": 1.8868,
+     "dur": 1.42,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 54.4,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "A pulseira dele acendeu de novo: ele olha o pulso apagado, que acende",
+   "zoom": 1.5,
+   "cx": 0.4444,
+   "cy": 0.4427,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 55.16,
+       "faz": "muda",
+       "prop": "pk",
+       "para": 1.5,
+       "dur": 0.3
+      },
+      {
+       "em": 55.26,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "triste",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -130,
+      -60
+     ],
+     "olhar": "esq",
+     "pk": 0.05
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.4444,
+     "y": 0.196,
+     "texto": "VOCÊ ENCOSTARIA?",
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 55.79,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 54.4,
+     "faz": "zoom",
+     "para": 1.62,
+     "dur": 1.95,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "em": 56.35,
+   "cenario": "ph_ponte",
+   "luz": "dia",
+   "paleta": "uva",
+   "lugar": "passarela de estação de cidade brasileira ao entardecer (trilhos e trem metropolitano, morro com casinhas, prédios, postes; guarda-corpo em 1º plano)",
+   "liga_com": "e ele perguntou: volta ao enquadramento do começo (loop)",
+   "zoom": 1.2075,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "ele",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.4971,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "pele": "media",
+     "cabelo": "curto",
+     "cabelo_cor": "#2B1D16",
+     "roupa": "#F4EBDC",
+     "jaqueta": "#E9A23B",
+     "manga": "longa",
+     "calca": "#2B3A55",
+     "sapato": "#F4EBDC",
+     "assento": false,
+     "sem_riscos": true,
+     "expressao": "surpreso",
+     "pulseira": "#2FB8FF",
+     "pulseira_lado": -1,
+     "mao_e": [
+      -150,
+      -50
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1936,
+     "texto": "VOCÊ ENCOSTARIA?",
+     "tam": 65,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 56.35,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 56.35,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 0.942,
+     "curva": "suave"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "/tmp/claude-0/heavy/ph_azul.wav",
+   0.0,
+   0.45
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   2.4,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_azul.wav",
+   3.12,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   4.53,
+   0.35
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_azul.wav",
+   6.14,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_bip.wav",
+   8.37,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   9.36,
+   0.25
+  ],
+  [
+   "assets/sfx/pop-sounds/pop1.ogg",
+   12.93,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   13.82,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_loop_water_02.ogg",
+   14.55,
+   0.1
+  ],
+  [
+   "assets/sfx/pop-sounds/pop2.ogg",
+   16.66,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop7.ogg",
+   17.82,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop1.ogg",
+   18.52,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_bip.wav",
+   19.52,
+   0.15
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   22.23,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   24.38,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   25.76,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   27.45,
+   0.2
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   29.2,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_azul.wav",
+   31.42,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   31.89,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_rosa.wav",
+   39.53,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   41.96,
+   0.25
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_sobe.wav",
+   43.92,
+   0.35
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_boom.wav",
+   45.12,
+   0.7
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_luz.wav",
+   45.12,
+   0.55
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   45.07,
+   0.5
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_luz.wav",
+   46.15,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_03.ogg",
+   50.05,
+   0.3
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_boom.wav",
+   52.98,
+   0.35
+  ],
+  [
+   "/tmp/claude-0/heavy/ph_azul.wav",
+   55.16,
+   0.5
+  ]
+ ],
+ "musica_ganho": 1.5
+}
