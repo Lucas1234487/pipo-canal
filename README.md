@@ -12,6 +12,9 @@ Canal de vídeos curtos (YouTube Shorts @pipopo.88, Instagram Reels @pipo.pop88,
 ## O que o Lucas pediu (as palavras dele, para entender o sentimento)
 `docs/diretor/pedidos_lucas/`: melhora contínua, furar a bolha, transcender. O objetivo nº 1 é crescer e chegar na monetização nas 3 redes (`docs/sistema/06_CRESCIMENTO.md`).
 
+## Órion (conversa com o Lucas)
+`orion/`: o Órion do PipoPop, a porta de conversa do Lucas para pedir vídeo, vetar, publicar e ver o canal (plugin do Claude Code com gerentes, agentes, guardas, aposentadoria, lições e painel). Ele segue estas mesmas regras e escreve nos mesmos lugares. Comece por `orion/README.md`. As tarefas da nuvem não leem `orion/` e seguem iguais.
+
 ## Bíblia de crescimento
 `docs/biblia/00_INDICE.md`: como Shorts e Reels crescem, com fonte, e o que o PipoPop faz com isso.
 

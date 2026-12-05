@@ -1,0 +1,94 @@
+{
+ "licoes": [
+  {
+   "id": "L001",
+   "tema": "chrome",
+   "problema": "Agente fechava a aba de login quando a conta certa não estava conectada",
+   "regra": "Tela de login no Chrome: não digite senha, não feche a aba; avise o Lucas e espere ele entrar",
+   "citacao": "",
+   "origem": "preferência do Lucas",
+   "status": "garantida",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05",
+   "guarda": "guard.py chrome (fechar aba pergunta)",
+   "teste": "chrome_fechar_aba_pergunta"
+  },
+  {
+   "id": "L002",
+   "tema": "chrome",
+   "problema": "O Chrome do PC do trabalho bloqueia sites de IA e não é para coisa pessoal",
+   "regra": "Canal só no Chrome pessoal do Lucas; nunca o PC ou o Chrome do trabalho",
+   "citacao": "",
+   "origem": "decisão do Lucas, 24/11",
+   "status": "garantida",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05",
+   "guarda": "guard.py chrome (sites de trabalho negados)",
+   "teste": "chrome_site_trabalho_nega"
+  },
+  {
+   "id": "L003",
+   "tema": "git",
+   "problema": "git add -A na fila levou 3 GB de frames e o push travou (02/12)",
+   "regra": "Nunca git add amplo: adicione a pasta do vídeo pelo nome; pesados em /tmp",
+   "citacao": "",
+   "origem": "caderno do Diretor, 02/12",
+   "status": "garantida",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05",
+   "guarda": "guard.py shell (git add amplo negado)",
+   "teste": "git_add_amplo_nega"
+  },
+  {
+   "id": "L004",
+   "tema": "pauta",
+   "problema": "Pedido de pauta do Lucas precisa sair exatamente como ele pediu (05/12: Schrödinger, GTA VI, pulseiras)",
+   "regra": "Pedido do Lucas passa na frente do banco e da pesquisa e sai como ele descreveu (primeira fala, final, restrições); dúvida vira pergunta, não reinterpretação",
+   "citacao": "",
+   "origem": "PAUTAS, 04/12",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05"
+  },
+  {
+   "id": "L005",
+   "tema": "qualidade",
+   "problema": "Visual elogiado virou padrão fixo e o Lucas corrigiu (30/11)",
+   "regra": "Elogio do Lucas é inspiração, não padrão: todo vídeo tenta melhorar o anterior (escada de melhoria)",
+   "citacao": "é inspiração, não padrão",
+   "origem": "avaliação do Lucas, 30/11",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05"
+  },
+  {
+   "id": "L006",
+   "tema": "constancia",
+   "problema": "Vídeo travado por nota baixa deixava o dia sem post",
+   "regra": "Melhor postar vídeo fraco do que não postar: nota baixa não trava, mas CORRIGE do QA sempre é corrigido e regra dura sempre trava",
+   "citacao": "",
+   "origem": "Lucas, 30/11",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05"
+  },
+  {
+   "id": "L007",
+   "tema": "conversa",
+   "problema": "Respostas longas cansam; o Lucas pediu direto ao ponto",
+   "regra": "Resposta ao Lucas curta e direta: o que saiu, o que precisa dele (numerado, recomendação primeiro), nada de recapitular passos",
+   "citacao": "",
+   "origem": "preferência do Lucas",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-05",
+   "atualizada": "2026-12-05"
+  }
+ ]
+}

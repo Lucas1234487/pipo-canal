@@ -1,0 +1,127 @@
+{
+  "description": "Ganchos do Órion do PipoPop. guard.py: modelos, orçamento de agentes, git (sem add amplo, commit -a, push forçado), segredos, buffer.py sem --pasta, vídeo da fila nunca se apaga, Chrome só pessoal e sem fechar aba de login, e-mail pergunta. regras.py: aposentar por contexto (60/70), lições na sessão, lembrete de veto e de reclamação. vivo.py: agentes ao vivo. Interpretador: python3 e, se faltar, python (Windows).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" agente 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" agente",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" shell 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" shell",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" escrita 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" escrita",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude-in-chrome__.*|mcp__Claude_Browser__.*|mcp__remote-devices__Claude_Browser__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" chrome 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" chrome",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*Gmail.*__(send_message|reply|forward|create_draft|update_draft)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" envio 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" envio",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task|Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" pre 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" pre",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/vivo.py\" inicio 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/vivo.py\" inicio",
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/vivo.py\" fim 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/vivo.py\" fim",
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" inicio 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" inicio",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" prompt 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" prompt",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" stop 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/regras.py\" stop",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

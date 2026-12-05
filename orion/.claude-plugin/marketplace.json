@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "orion-pipo-local",
+  "description": "Marketplace local do Órion do PipoPop.",
+  "owner": {"name": "Lucas"},
+  "plugins": [
+    {
+      "name": "orion-pipo",
+      "description": "Órion do PipoPop: conversa com o Lucas, delega a gerentes de vídeo e agentes (roteiro, produção, QA, publicação, métricas, comentários), guardas do canal, aposentadoria por contexto, lições e painel.",
+      "source": "./plugin",
+      "category": "productivity"
+    }
+  ]
+}
