@@ -1,4 +1,4 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 13:33; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 19:27; não editar)
 
 ## Agora
 - produzir: - · agendar: - · trava ativa: False · comentários pendentes: 18
