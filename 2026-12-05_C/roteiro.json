@@ -1,0 +1,61 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "O gato de Schrödinger nunca existiu",
+ "angulo": "Primeiro C de física do canal e o primeiro que desmonta um mito pelo avesso: parte do presente fechado de amigo secreto e mostra que o gato da caixa era uma piada contra a física da época, não uma prova dela.",
+ "pauta": {
+  "id": "nova:lucas-c-schrodinger",
+  "familia": "C-PARADOXO",
+  "pedido_lucas": true,
+  "atencao": {"aposta": 2, "provado": 2, "nome": 2, "bar": 1, "virada": 2}
+ },
+ "aposta": "ousado",
+ "abertura": "A2",
+ "hashtags": ["#PipoPop", "#shorts", "#curiosidades", "#fisicaquantica", "#gatodeschrodinger"],
+ "loop": [
+  "Ele tava rindo da ideia. E é por isso que",
+  "Seu presente fechado não é duas coisas ao mesmo tempo."
+ ],
+ "pergunta_tela": "VOCÊ ACHAVA QUE ERA SÉRIO?",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "O gato de Schrödinger é batido, mas quase todo vídeo repete o mito ('vivo e morto até olhar'). O nosso diz o contrário: o gato nunca existiu e era deboche. Nosso: a Pipo que vira 'duas coisas ao mesmo tempo' (espiga e pipoca) e estoura no 'ridículo'.",
+  "2_sentimento": "Nos 2 s: estranhamento ('como assim meu presente?') com a moça confusa sacudindo o pacote. No fim: 'me enganaram a vida toda' e vontade de rever, porque a última fala emenda na primeira.",
+  "3_reconhecivel": "Presente embrulhado de fim de ano que você sacode para adivinhar, e gato que se enfia em qualquer caixa vazia.",
+  "4_precisa_quer_nem_sabe": "Quer: todo mundo já ouviu falar do gato e acha que entende; nem sabe que era uma crítica.",
+  "5_quem_manda_para_quem": "Para o amigo que usa 'gato de Schrödinger' para tudo (o 'relacionamento Schrödinger') ou para o colega nerd, para corrigir ou provocar."
+ },
+ "pergunta_de_todo_video": {
+  "1_mais_do_mesmo": "Tema batido, virada nova: o gato era deboche, não prova.",
+  "2_sentimento": "estranhamento no começo; 'me enganaram' e loop no fim",
+  "3_reconhecivel": "presente fechado sacudido e gato dentro da caixa",
+  "4_precisa_quer_nem_sabe": "quer; nem sabe que era crítica",
+  "5_por_que_mandaria": "para o amigo que usa 'Schrödinger' pra tudo"
+ },
+ "melhoria_aplicada": "Escada: (1) a Pipo não vira pipoca do nada: ela incha e treme na pergunta 'vale pro gato?' e estoura no 'Ridículo'; (2) nada flutua: presente na mesa de centro, caixa no tapete, frasco/quadro no armário; (3) a ideia abstrata parte do presente fechado que a pessoa sacode no amigo secreto. Gato sempre fofo e vivo na tela (o deboche é mostrado com o gato dormindo feliz na caixa), sem a palavra veneno.",
+ "ideia_visual": [
+  "Sala de vó à noite de Natal: moça CONFUSA sacode um presente embrulhado sobre a mesa de centro; Pipo espiga encosta o ouvido no pacote. Texto: 'NÃO É DUAS COISAS'.",
+  "Um gato laranja pula feliz numa caixa de papelão vazia no tapete; a Pipo puxa a aba da caixa e o gato some num 'puf' de desenho (texto 'NUNCA EXISTIU').",
+  "Na estante, um retratinho desenhado de um físico de óculos (1935); a Pipo sobe na poltrona e aponta para ele com uma régua; balão de pensamento com caixa e gato.",
+  "Pipo abre a mão na mesa: um átomo de bolinha gira e pisca entre duas cores, 'indeciso', até a moça olhar para ele e ele parar numa cor só.",
+  "Pipo empurra a caixa com o gato ronronando; ela INFLA e TREME (olho arregalado, 'vale pro gato?') e ESTOURA em pipoca no 'Ridículo' (som de estouro, paleta quente); daqui em diante forma pipoca.",
+  "Pipoca-Pipo rola de rir no tapete ao lado do físico rindo no retrato; corte para o MESMO quadro 0: moça sacode o presente de novo, confusa. Último 1,5 s: 'VOCÊ ACHAVA QUE ERA SÉRIO?'. Sem fade, música só corta."
+ ],
+ "lines": [
+  {"text": "Seu presente fechado não é duas coisas ao mesmo tempo.", "pause": 0.15,
+   "shot": "QUADRO 0 (sala_vo, noite): moça (~40% da altura) CONFUSA sacudindo presente sobre a mesa de centro; texto 'NÃO É DUAS COISAS' até 0,3 s; Pipo espiga apoiada na mesa com ouvido no pacote. Corte seco."},
+  {"text": "E o gato da caixa nunca existiu.", "pause": 0.12,
+   "shot": "gato fofo pula numa caixa no tapete; Pipo fecha a aba, 'puf' de desenho, caixa vazia; texto 'NUNCA EXISTIU'."},
+  {"text": "Em mil novecentos e trinta e cinco, Chrôdinguer imaginou o gato pra provocar uma ideia:", "pause": 0.08,
+   "shot": "retrato desenhado do físico na estante (texto 'SCHRÖDINGER, 1935'); Pipo na poltrona aponta com régua; balão de pensamento com o gato."},
+  {"text": "que o átomo não decide nada até alguém olhar.", "pause": 0.1,
+   "shot": "átomo-bolinha na mesa piscando entre duas cores; a moça olha, ele para numa cor; a Pipo leva um susto."},
+  {"text": "Se vale pro átomo, vale pro gato? Ridículo.", "pause": 0.12,
+   "shot": "gato ronronando na caixa; Pipo INFLA e TREME em 'gato?' e ESTOURA em pipoca no 'Ridículo' (estouro alto, paleta quente). Forma pipoca daqui em diante."},
+  {"text": "Ele tava rindo da ideia. E é por isso que", "pause": 0.0,
+   "shot": "Pipo-pipoca rola de rir no tapete, o físico ri no retrato; corte para o quadro 0 igual: moça sacode o presente, confusa. Texto 'VOCÊ ACHAVA QUE ERA SÉRIO?' no último 1,5 s."}
+ ]
+}

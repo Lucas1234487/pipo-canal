@@ -1,0 +1,3 @@
+1) **O Vídeo A é melhor**, pois tem um roteiro mais fluido, piadas visuais perfeitamente integradas ao cenário (a panela e os ingredientes) e um ritmo mais envolvente.
+2) **No Vídeo B, melhorou:** a inclusão de elementos didáticos diretos (quadro de Schrödinger, modelo atômico). **Piorou:** a composição visual ficou poluída e sem foco no tema (árvore de Natal ao fundo não tem relação com a fala, reduzindo a profundidade e coerência); o ritmo ficou acelerado e a explicação conceitual acabou ficando picotada e menos divertida.
+3) **Ponto mais fraco do B:** O cenário poluído com elementos fora de contexto (como a árvore de Natal) distrai a atenção do tema principal do roteiro.

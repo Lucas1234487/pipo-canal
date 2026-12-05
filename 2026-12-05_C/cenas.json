@@ -1,0 +1,1990 @@
+{
+ "paleta": "mostarda",
+ "musica": "misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   15.09,
+   15.34
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "Seu presente fechado: a moça sacode o presente sobre a mesa de centro, confusa; a Pipo encosta o ouvido no pacote",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pisca",
+     "tipo": "fio_luz",
+     "x": 0.5,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pisca-pisca preso na parede",
+     "cada": 75,
+     "grossura": 6,
+     "pts": [
+      [
+       -540,
+       -30
+      ],
+      [
+       -270,
+       30
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       270,
+       30
+      ],
+      [
+       540,
+       -30
+      ]
+     ]
+    },
+    {
+     "id": "arv",
+     "tipo": "arvore_natal",
+     "x": 0.8704,
+     "y": 0.5568,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "árvore de Natal apoiada no chão",
+     "altura": 560,
+     "luz": "noite"
+    },
+    {
+     "id": "jan0",
+     "tipo": "janela_noite",
+     "x": 0.8194,
+     "y": 0.2917,
+     "escala": 0.75,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da sala"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6153,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.75,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "mao_e": [
+      -82,
+      82
+     ],
+     "mao_d": [
+      82,
+      82
+     ],
+     "vai_e": [
+      0,
+      16,
+      4.0
+     ],
+     "vai_d": [
+      0,
+      16,
+      4.0
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.3704,
+     "y": 0.6608,
+     "escala": 1.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.02,
+       "faz": "treme",
+       "dur": 1.3,
+       "forca": 11
+      }
+     ],
+     "flutua": "presente seguro nas duas mãos da moça",
+     "cor": "#E8452C",
+     "fita": "#FFD21F"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.613,
+     "y": 0.681,
+     "escala": 0.64,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "palpebra": 0.05,
+     "boca": "o",
+     "rot": -16
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3392,
+     "texto": "NÃO É DUAS COISAS",
+     "tam": 65,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 1.75,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "não é duas coisas ao mesmo tempo: close no pacote sacudido, dois pontos de interrogação, a Pipo escuta",
+   "zoom": 1.4,
+   "cx": 0.46,
+   "cy": 0.7,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pisca",
+     "tipo": "fio_luz",
+     "x": 0.5,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pisca-pisca preso na parede",
+     "cada": 75,
+     "grossura": 6,
+     "pts": [
+      [
+       -540,
+       -30
+      ],
+      [
+       -270,
+       30
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       270,
+       30
+      ],
+      [
+       540,
+       -30
+      ]
+     ]
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6153,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.75,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "baixo",
+     "mao_e": [
+      -82,
+      82
+     ],
+     "mao_d": [
+      82,
+      82
+     ],
+     "vai_e": [
+      14,
+      0,
+      5.0
+     ],
+     "vai_d": [
+      14,
+      0,
+      5.0
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.3704,
+     "y": 0.6608,
+     "escala": 1.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 1.75,
+       "faz": "treme",
+       "dur": 1.3,
+       "forca": 11
+      }
+     ],
+     "flutua": "presente seguro nas duas mãos da moça",
+     "cor": "#E8452C",
+     "fita": "#FFD21F"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5972,
+     "y": 0.7145,
+     "escala": 0.52,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.39,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "rot": -20
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.2121,
+     "y": 0.4643,
+     "texto": "MEIA?",
+     "tam": 54,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 1.9,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.6457,
+     "y": 0.5,
+     "texto": "CANECA?",
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 2.75,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.2199999999999998,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "E o gato da caixa nunca existiu: o gato pula na caixa, a Pipo mexe na aba, puf, caixa vazia",
+   "zoom": 1.4,
+   "cx": 0.48,
+   "cy": 0.755,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "cx_f",
+     "tipo": "caixa_papelao",
+     "x": 0.3796,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo",
+     "sombra_larg": 1.3
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.1991,
+     "y": 0.6649,
+     "escala": 0.66,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.2199999999999998,
+       "faz": "move",
+       "para": [
+        0.3796,
+        0.7118
+       ],
+       "dur": 0.45,
+       "curva": "linear"
+      },
+      {
+       "em": 3.2199999999999998,
+       "faz": "pula",
+       "altura": 170
+      },
+      {
+       "em": 3.6899999999999995,
+       "faz": "squash",
+       "forca": 0.22
+      },
+      {
+       "em": 4.84,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "feliz"
+    },
+    {
+     "id": "cx",
+     "tipo": "caixa_papelao",
+     "x": 0.3796,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.4,
+       "faz": "muda",
+       "prop": "aba",
+       "para": 0.45,
+       "dur": 0.3
+      },
+      {
+       "em": 4.96,
+       "faz": "muda",
+       "prop": "aba",
+       "para": 0.0,
+       "dur": 0.2
+      }
+     ],
+     "parte": "frente",
+     "aba": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6389,
+     "y": 0.7283,
+     "escala": 0.62,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.4,
+       "faz": "gira",
+       "para": -18,
+       "dur": 0.3
+      },
+      {
+       "em": 4.76,
+       "faz": "gira",
+       "para": 10,
+       "dur": 0.15
+      },
+      {
+       "em": 4.76,
+       "faz": "pula",
+       "altura": 45
+      }
+     ],
+     "rot": -8,
+     "braco_ang": 170
+    },
+    {
+     "id": "puf",
+     "tipo": "puf",
+     "x": 0.3796,
+     "y": 0.7135,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.71,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "nuvem de desenho do sumiço",
+     "u": 0.0,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.48,
+     "y": 0.4871,
+     "texto": "NUNCA EXISTIU",
+     "tam": 63,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.4,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 5.57,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "Em 1935, Schrödinger: o retrato do físico na estante e a Pipo, no braço da poltrona, aponta com a régua",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8194,
+     "y": 0.2448,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da sala"
+    },
+    {
+     "id": "ret",
+     "tipo": "retrato",
+     "x": 0.4213,
+     "y": 0.207,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "retrato na prateleira em cima da estante",
+     "ri": 0.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "tudo"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.6385,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.41,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "pose": "mao_na_cintura"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.5213,
+     "escala": 0.6,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.41,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "braco_ang": -110,
+     "mao_fechada": true
+    },
+    {
+     "id": "reg",
+     "tipo": "regua",
+     "x": 0.3889,
+     "y": 0.4922,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.41,
+       "faz": "pula",
+       "altura": 16
+      }
+     ],
+     "flutua": "régua na mão da Pipo",
+     "vetor": [
+      14,
+      -340
+     ]
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.745,
+     "texto": "SCHRÖDINGER, 1935",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.01,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 7.83,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "imaginou o gato pra provocar uma ideia: balão de pensamento do físico com a caixa e o gato",
+   "zoom": 1.08,
+   "cx": 0.52,
+   "cy": 0.485,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8194,
+     "y": 0.2448,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da sala"
+    },
+    {
+     "id": "ret",
+     "tipo": "retrato",
+     "x": 0.4213,
+     "y": 0.207,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.82,
+       "faz": "muda",
+       "prop": "ri",
+       "para": 0.45,
+       "dur": 0.2
+      }
+     ],
+     "flutua": "retrato na prateleira em cima da estante",
+     "ri": 0.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "tudo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.5421,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.35,
+       "faz": "pula",
+       "altura": 20
+      },
+      {
+       "em": 8.82,
+       "faz": "squash",
+       "forca": 0.14
+      }
+     ],
+     "boca": "o"
+    },
+    {
+     "id": "bal",
+     "tipo": "balao_caixa",
+     "x": 0.5556,
+     "y": 0.4427,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.93,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 8.82,
+       "faz": "soco",
+       "forca": 0.1
+      }
+     ],
+     "flutua": "balão de pensamento do retrato"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.7119,
+     "texto": "SÓ NA IMAGINAÇÃO",
+     "tam": 65,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.35,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.850000000000001,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "petroleo",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "o átomo não decide nada até alguém olhar: o átomo pisca entre duas cores, ela olha e ele para numa só; a Pipo se assusta",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.7,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pisca",
+     "tipo": "fio_luz",
+     "x": 0.5,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pisca-pisca preso na parede",
+     "cada": 75,
+     "grossura": 6,
+     "pts": [
+      [
+       -540,
+       -30
+      ],
+      [
+       -270,
+       30
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       270,
+       30
+      ],
+      [
+       540,
+       -30
+      ]
+     ]
+    },
+    {
+     "id": "arv",
+     "tipo": "arvore_natal",
+     "x": 0.8704,
+     "y": 0.5568,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "árvore de Natal apoiada no chão",
+     "altura": 560,
+     "luz": "noite"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.25,
+     "y": 0.6277,
+     "escala": 1.05,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.58,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 11.58,
+       "faz": "expressao",
+       "para": "desconfiado"
+      },
+      {
+       "em": 11.91,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "mao_na_cintura"
+    },
+    {
+     "id": "atomo",
+     "tipo": "atomo",
+     "x": 0.5278,
+     "y": 0.8063,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.86,
+       "faz": "muda",
+       "prop": "decidido",
+       "para": 1.0,
+       "dur": 0.05
+      },
+      {
+       "em": 11.86,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "alt": 330,
+     "decidido": 0.0,
+     "sombra_larg": 1.9,
+     "sombra_dy": 8
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7227,
+     "escala": 0.64,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.91,
+       "faz": "pula",
+       "altura": 70
+      },
+      {
+       "em": 11.91,
+       "faz": "gira",
+       "para": 12,
+       "dur": 0.15
+      }
+     ],
+     "braco_ang": 190
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3792,
+     "texto": "INDECISO?",
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.69,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 11.53,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3792,
+     "texto": "OLHOU, DECIDIU",
+     "tam": 63,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.58,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 12.28,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "Se vale pro átomo: a Pipo empurra a caixa com o gato ronronando",
+   "zoom": 1.35,
+   "cx": 0.5,
+   "cy": 0.72,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "cx_f",
+     "tipo": "caixa_papelao",
+     "x": 0.3333,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.479999999999999,
+       "faz": "move",
+       "para": [
+        0.375,
+        0.7552
+       ],
+       "dur": 1.0
+      }
+     ],
+     "parte": "fundo"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.3333,
+     "y": 0.7118,
+     "escala": 0.66,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.479999999999999,
+       "faz": "move",
+       "para": [
+        0.375,
+        0.7118
+       ],
+       "dur": 1.0
+      },
+      {
+       "em": 12.28,
+       "faz": "treme",
+       "dur": 1.4,
+       "forca": 3
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "feliz",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "cx",
+     "tipo": "caixa_papelao",
+     "x": 0.3333,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.479999999999999,
+       "faz": "move",
+       "para": [
+        0.375,
+        0.7552
+       ],
+       "dur": 1.0
+      }
+     ],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.7283,
+     "escala": 0.62,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.479999999999999,
+       "faz": "move",
+       "para": [
+        0.6343,
+        0.7283
+       ],
+       "dur": 1.0
+      },
+      {
+       "em": 13.12,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "rot": -15,
+     "braco_ang": 180
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.4422,
+     "texto": "VALE PRO ÁTOMO?",
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.65,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.2926,
+     "y": 0.5274,
+     "texto": "prrr...",
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.58,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.66,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "tomate",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "vale pro gato? Ridículo: a Pipo arregala o olho, incha, treme e estoura em pipoca",
+   "zoom": 1.2,
+   "cx": 0.54,
+   "cy": 0.705,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "quente",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.34,
+       "faz": "muda",
+       "prop": "a",
+       "para": 0.85,
+       "dur": 0.12
+      }
+     ],
+     "flutua": "luz quente do estouro",
+     "cor": "#F05D4E",
+     "a": 0.0
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pisca",
+     "tipo": "fio_luz",
+     "x": 0.5,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pisca-pisca preso na parede",
+     "cada": 75,
+     "grossura": 6,
+     "pts": [
+      [
+       -540,
+       -30
+      ],
+      [
+       -270,
+       30
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       270,
+       30
+      ],
+      [
+       540,
+       -30
+      ]
+     ]
+    },
+    {
+     "id": "cx_f",
+     "tipo": "caixa_papelao",
+     "x": 0.3472,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "fundo"
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.3472,
+     "y": 0.7118,
+     "escala": 0.66,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.34,
+       "faz": "pula",
+       "altura": 40
+      },
+      {
+       "em": 15.34,
+       "faz": "expressao",
+       "para": "assustado"
+      },
+      {
+       "em": 15.74,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "pose": "agachado",
+     "expressao": "feliz",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "cx",
+     "tipo": "caixa_papelao",
+     "x": 0.3472,
+     "y": 0.7552,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6389,
+     "y": 0.719,
+     "escala": 0.7,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.18,
+       "faz": "escala",
+       "para": 0.91,
+       "dur": 1.06,
+       "curva": "linear"
+      },
+      {
+       "em": 14.18,
+       "faz": "move",
+       "para": [
+        0.6389,
+        0.6878
+       ],
+       "dur": 1.06,
+       "curva": "linear"
+      },
+      {
+       "em": 14.18,
+       "faz": "treme",
+       "dur": 1.16,
+       "forca": 9
+      },
+      {
+       "em": 14.68,
+       "faz": "squash",
+       "forca": 0.12
+      },
+      {
+       "em": 15.34,
+       "faz": "estoura",
+       "som": "estouro",
+       "volume": 0.71
+      },
+      {
+       "em": 15.79,
+       "faz": "pula",
+       "altura": 60
+      }
+     ],
+     "boca": "o",
+     "palpebra": 0.0,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.54,
+     "y": 0.3842,
+     "texto": "VALE PRO GATO?",
+     "tam": 67,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.18,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 15.29,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.54,
+     "y": 0.3967,
+     "texto": "RIDÍCULO!",
+     "tam": 100,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 15.34,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.34,
+     "faz": "flash",
+     "dur": 0.2
+    },
+    {
+     "em": 15.34,
+     "faz": "soco",
+     "forca": 0.08
+    },
+    {
+     "em": 15.34,
+     "faz": "treme",
+     "dur": 0.45,
+     "forca": 14
+    }
+   ]
+  },
+  {
+   "em": 16.14,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "tomate",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "Ele tava rindo da ideia: a Pipo-pipoca rola de rir na poltrona e o físico ri no retrato",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.555,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "jan",
+     "tipo": "janela_noite",
+     "x": 0.8194,
+     "y": 0.2448,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da sala"
+    },
+    {
+     "id": "ret",
+     "tipo": "retrato",
+     "x": 0.4213,
+     "y": 0.1979,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.240000000000002,
+       "faz": "muda",
+       "prop": "ri",
+       "para": 1.0,
+       "dur": 0.15
+      },
+      {
+       "em": 16.81,
+       "faz": "soco",
+       "forca": 0.08
+      }
+     ],
+     "flutua": "retrato na prateleira em cima da estante",
+     "ri": 0.0
+    },
+    {
+     "id": "pol_f",
+     "tipo": "poltrona",
+     "x": 0.6667,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "parte": "tudo"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.6385,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.81,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "pose": "acenando"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.6187,
+     "escala": 0.62,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.14,
+       "faz": "gira",
+       "para": -28,
+       "dur": 0.28
+      },
+      {
+       "em": 16.44,
+       "faz": "gira",
+       "para": 28,
+       "dur": 0.35
+      },
+      {
+       "em": 16.82,
+       "faz": "gira",
+       "para": -28,
+       "dur": 0.35
+      },
+      {
+       "em": 17.2,
+       "faz": "gira",
+       "para": 18,
+       "dur": 0.3
+      },
+      {
+       "em": 16.240000000000002,
+       "faz": "treme",
+       "dur": 1.5,
+       "forca": 6
+      },
+      {
+       "em": 16.81,
+       "faz": "pula",
+       "altura": 40
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "palpebra": 0.3
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.8,
+     "texto": "ERA DEBOCHE",
+     "tam": 74,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 16.81,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.76,
+     "y": 0.455,
+     "texto": "HA HA HA!",
+     "tam": 70,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.34,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 17.93,
+   "cenario": "sala_vo",
+   "luz": "noite",
+   "paleta": "uva",
+   "lugar": "sala de vó na noite de Natal: estante, janela com a noite, pisca-pisca, árvore, tapete de crochê e mesa de centro",
+   "liga_com": "E é por isso que (seu presente fechado...): o mesmo quadro 0, ela sacode o presente de novo",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "noite",
+     "tipo": "clima_parede",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tom de noite na parede",
+     "cor": "#2B2F6B",
+     "a": 0.62
+    },
+    {
+     "id": "est",
+     "tipo": "estante",
+     "x": 0.4213,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pisca",
+     "tipo": "fio_luz",
+     "x": 0.5,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pisca-pisca preso na parede",
+     "cada": 75,
+     "grossura": 6,
+     "pts": [
+      [
+       -540,
+       -30
+      ],
+      [
+       -270,
+       30
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       270,
+       30
+      ],
+      [
+       540,
+       -30
+      ]
+     ]
+    },
+    {
+     "id": "arv",
+     "tipo": "arvore_natal",
+     "x": 0.8704,
+     "y": 0.5568,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "árvore de Natal apoiada no chão",
+     "altura": 560,
+     "luz": "noite"
+    },
+    {
+     "id": "jan0",
+     "tipo": "janela_noite",
+     "x": 0.8194,
+     "y": 0.2917,
+     "escala": 0.75,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "pendurado na parede da sala"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6153,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.68,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "sereia",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2F8F5B",
+     "calca": "#2B3A67",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "mao_e": [
+      -82,
+      82
+     ],
+     "mao_d": [
+      82,
+      82
+     ],
+     "vai_e": [
+      0,
+      16,
+      4.0
+     ],
+     "vai_d": [
+      0,
+      16,
+      4.0
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "pres",
+     "tipo": "presente",
+     "x": 0.3704,
+     "y": 0.6608,
+     "escala": 1.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.95,
+       "faz": "treme",
+       "dur": 1.3,
+       "forca": 11
+      }
+     ],
+     "flutua": "presente seguro nas duas mãos da moça",
+     "cor": "#E8452C",
+     "fita": "#FFD21F"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.613,
+     "y": 0.681,
+     "escala": 0.64,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.83,
+       "faz": "squash",
+       "forca": 0.12
+      }
+     ],
+     "palpebra": 0.05,
+     "boca": "o",
+     "rot": -16
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3392,
+     "texto": "NÃO É DUAS COISAS",
+     "tam": 65,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.8642,
+     "texto": "VOCÊ ACHAVA QUE ERA SÉRIO?",
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 19.26,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   0.02,
+   0.5
+  ],
+  [
+   [
+    "assets/sfx/100-cc0-sfx-2/sfx100v2_door_03.ogg",
+    0,
+    0.2,
+    0.05
+   ],
+   0.5,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   1.9,
+   0.55
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   2.75,
+   0.55
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.17,
+   0.35
+  ],
+  [
+   [
+    "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+    0,
+    0.6,
+    0.1
+   ],
+   3.7,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   4.68,
+   0.5
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   4.76,
+   0.9
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   5.37,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   7.41,
+   0.6
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   7.91,
+   0.6
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   8.82,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.81,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   10.69,
+   0.4
+  ],
+  [
+   "assets/sfx/memes/certo.ogg",
+   11.86,
+   0.45
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   12.24,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/breath.ogg",
+   12.44,
+   0.3
+  ],
+  [
+   [
+    "assets/sfx/memes/riser.ogg",
+    0,
+    1.1,
+    0.1
+   ],
+   14.14,
+   0.2
+  ],
+  [
+   [
+    "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_07.ogg",
+    0,
+    0.3,
+    0.1
+   ],
+   15.34,
+   0.57
+  ],
+  [
+   "assets/sfx/pop-effect-sounds/p_4.ogg",
+   15.34,
+   0.85
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   16.09,
+   0.3
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   16.81,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.85,
+   0.35
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   17.98,
+   0.6
+  ]
+ ],
+ "musica_ganho": 1.9
+}
