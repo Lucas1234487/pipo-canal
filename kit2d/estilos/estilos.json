@@ -14,13 +14,24 @@
   {
    "id": "papel_recortado",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "superação",
     "vida",
     "infância",
     "fábula"
-   ]
+   ],
+   "trilha": "procedural:ambiente_papel",
+   "sfx": {
+    "corte": "procedural:tesoura",
+    "papel": "procedural:folha",
+    "dobra": "procedural:folha",
+    "pop": "procedural:pop",
+    "risco": "procedural:riscar",
+    "entra": "procedural:pagina_pop",
+    "revela": "procedural:whoosh"
+   },
+   "acessorio_pipo": "chapeu_papel"
   },
   {
    "id": "giz_lousa",
@@ -45,13 +56,25 @@
   {
    "id": "mapa_antigo",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "mitologia",
     "épico",
     "viagem",
     "lenda de lugar"
-   ]
+   ],
+   "trilha": "procedural:ambiente_aventura",
+   "sfx": {
+    "tinta": "procedural:riscar",
+    "mar": "procedural:ondas",
+    "madeira": "assets/sfx/100-cc0-sfx-2/sfx100v2_wood_hit_01.ogg",
+    "rangido": "procedural:rangido",
+    "pergaminho": "procedural:folha",
+    "tesouro": "procedural:ding",
+    "x": "procedural:thump",
+    "monstro": "assets/sfx/cc0-deep-monster-roar/monster_roar.wav"
+   },
+   "acessorio_pipo": "chapeu_pirata"
   },
   {
    "id": "teatro_sombras",

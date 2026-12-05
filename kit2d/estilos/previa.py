@@ -87,6 +87,7 @@ def montar_cena(id, mod, lugar=None):
         o = dict(prev["objeto"]); o.setdefault("id", "objeto"); o.setdefault("camada", "topo")   # topo = depois da frente do cenario (primeiro plano)
         els.append(o)
     cena = {"em": 0, "cenario": "chapado", "deriva": 0, "lugar": lugar or prev.get("lugar"), "elementos": els}
+    cena.update(prev.get("cena", {}))
     return {"estilo": id, "paleta": "mostarda", "whoosh_nos_cortes": False, "cauda": 0.0, "sfx": prev.get("sfx", []), "cenas": [cena]}
 
 
