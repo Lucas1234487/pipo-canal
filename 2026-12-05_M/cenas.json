@@ -1,0 +1,1539 @@
+{
+ "paleta": "noite",
+ "musica": "percussao",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.0,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "Seu amigo sumiu (rapaz surpreso com o celular sem resposta ao lado da almofada vazia dele)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6296,
+     "y": 0.6455,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 8
+      }
+     ],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "tela": "sumido",
+     "mao_e": [
+      -60,
+      22
+     ],
+     "mao_d": [
+      60,
+      22
+     ],
+     "_sombra_dx": 165,
+     "sombra_larg": 0.8,
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3357,
+     "texto": "SEU AMIGO SUMIU?",
+     "tam": 69,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.9,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 1.35,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "sumiu (close: a conversa com AMIGO sem resposta, ao lado da almofada vazia)",
+   "zoom": 2.1,
+   "cx": 0.52,
+   "cy": 0.575,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6157,
+     "y": 0.6479,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 1.7,
+       "faz": "olha",
+       "para": "dir"
+      }
+     ],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "triste",
+     "segura": "celular",
+     "tela": "sumido",
+     "mao_e": [
+      -60,
+      22
+     ],
+     "mao_d": [
+      60,
+      22
+     ],
+     "_sombra_dx": 165,
+     "sombra_larg": 0.8,
+     "olhar": "camera"
+    },
+    {
+     "id": "t0b",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.394,
+     "texto": "SEM RESPOSTA",
+     "tam": 39,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 1.35,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 1.4,
+     "faz": "zoom",
+     "para": 2.2,
+     "dur": 0.7
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 2.0,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "Só que não é viagem (mala de viagem levando um X vermelho)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6481,
+     "y": 0.6479,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3333,
+     "y": 0.6495,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.72,
+       "faz": "pose",
+       "para": "bracos_cruzados"
+      },
+      {
+       "em": 2.72,
+       "faz": "expressao",
+       "para": "bravo"
+      }
+     ],
+     "pose": "maos_na_cabeca",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "camera"
+    },
+    {
+     "id": "mala",
+     "tipo": "mala",
+     "x": 0.6389,
+     "y": 0.8802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.47,
+       "faz": "squash",
+       "forca": 0.15
+      },
+      {
+       "em": 2.72,
+       "faz": "muda",
+       "prop": "x_u",
+       "para": 1.0,
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3286,
+     "texto": "NÃO É VIAGEM",
+     "tam": 61,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 2.37,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 3.32,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "é GTA seis (o amigo de fone no escuro, controle na mão, só a luz da TV no rosto)",
+   "zoom": 1.9,
+   "cx": 0.5,
+   "cy": 0.592,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6574,
+     "y": 0.6555,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "amigo",
+     "tipo": "humano",
+     "x": 0.4676,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.84,
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 3.84,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "cacheado",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#3D8F6E",
+     "calca": "#33304F",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "fone": "#FF5A6E",
+     "olhar": "camera",
+     "mao_e": [
+      -48,
+      62
+     ],
+     "mao_d": [
+      48,
+      62
+     ]
+    },
+    {
+     "id": "controle",
+     "tipo": "controle",
+     "x": 0.4676,
+     "y": 0.6323,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 30.0,
+       "forca": 3
+      }
+     ],
+     "flutua": "nas duas mãos do amigo",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "luz",
+     "tipo": "luz_tv",
+     "x": 0.4676,
+     "y": 0.526,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "luz",
+     "raio": 330,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.4088,
+     "texto": "É GTA VI",
+     "tam": 63,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.4,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.4,
+     "faz": "zoom",
+     "para": 2.05,
+     "dur": 1.0
+    }
+   ],
+   "brilho": 0.5
+  },
+  {
+   "em": 4.4399999999999995,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "Saiu em dezenove de novembro (calendário na parede em 19 de novembro de 2026)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "folha_dia",
+     "x": 0.5787,
+     "y": 0.3958,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.12,
+       "faz": "squash",
+       "forca": 0.15
+      }
+     ],
+     "flutua": "pendurada na parede",
+     "ano": 2026,
+     "mes": "NOVEMBRO",
+     "dia": "19"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.2685,
+     "y": 0.6495,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.72,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "pose": "apontando",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "feliz",
+     "aponta_para": [
+      1,
+      -0.75
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.12,
+       "faz": "pula",
+       "altura": 20
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "maos": [
+      [
+       -150,
+       20
+      ],
+      [
+       120,
+       60
+      ]
+     ],
+     "vai_maos": [
+      30,
+      -26,
+      2.2
+     ],
+     "boca": "o"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2515,
+     "texto": "SAIU!",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.62,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.12,
+     "faz": "zoom",
+     "para": 1.32,
+     "dur": 0.9
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 6.28,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "treze anos depois do cinco (as folhas voam e o ano vai de 2013 a 2026; a Pipo vira as folhas)",
+   "zoom": 1.4,
+   "cx": 0.52,
+   "cy": 0.527,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "folha_dia",
+     "x": 0.5787,
+     "y": 0.3958,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.38,
+       "faz": "muda",
+       "prop": "ano",
+       "para": 2026,
+       "dur": 1.19,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "pendurada na parede",
+     "ano": 2013,
+     "mes": "NOVEMBRO",
+     "dia": "19"
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.2685,
+     "y": 0.6495,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "maos_na_cabeca",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "maos": [
+      [
+       -150,
+       20
+      ],
+      [
+       120,
+       60
+      ]
+     ],
+     "vai_maos": [
+      30,
+      -26,
+      2.2
+     ],
+     "boca": "o"
+    },
+    {
+     "id": "voa",
+     "tipo": "fluxo",
+     "x": 0.5,
+     "y": 0.5,
+     "de": [
+      0.5787,
+      0.3125
+     ],
+     "para": [
+      0.1111,
+      0.4688
+     ],
+     "ritmo": 8,
+     "vida": 0.8,
+     "escala": 0.6,
+     "camada": "topo"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.2484,
+     "texto": "13 ANOS DEPOIS",
+     "tam": 73,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.38,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 7.959999999999999,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "No primeiro dia, vendeu mais de 3,7 bilhões de dólares (monte de notas e moedas cresce na mesa e soterra a Pipo)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "mao_e": [
+      -132,
+      -225
+     ],
+     "mao_d": [
+      132,
+      -225
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "monte_t",
+     "tipo": "monte_notas",
+     "x": 0.6111,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.04,
+       "faz": "muda",
+       "prop": "nivel",
+       "para": 1.0,
+       "dur": 2.83,
+       "curva": "linear"
+      }
+     ],
+     "alt": 520,
+     "larg": 600,
+     "nivel": 0.15
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6157,
+     "y": 0.6624,
+     "escala": 0.52,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.91,
+       "faz": "pula",
+       "altura": 60
+      },
+      {
+       "em": 10.87,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 8
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "flutua": "apoiada dentro do monte de dinheiro",
+     "boca": "o"
+    },
+    {
+     "id": "monte_f",
+     "tipo": "monte_notas",
+     "x": 0.6019,
+     "y": 0.8984,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.04,
+       "faz": "muda",
+       "prop": "nivel",
+       "para": 1.0,
+       "dur": 2.83,
+       "curva": "linear"
+      }
+     ],
+     "alt": 345,
+     "semente": 11,
+     "larg": 600,
+     "nivel": 0.15
+    },
+    {
+     "id": "d1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3315,
+     "texto": "US$ 3,79 BI",
+     "tam": 100,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "d2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3854,
+     "texto": "EM 1 DIA",
+     "tam": 65,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 10.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.91,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 11.950000000000001,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "diz a Rockstar (close na Pipo dentro do monte; fonte do número na tela)",
+   "zoom": 1.5,
+   "cx": 0.52,
+   "cy": 0.615,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "feliz",
+     "mao_e": [
+      -132,
+      -225
+     ],
+     "mao_d": [
+      132,
+      -225
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "monte_t",
+     "tipo": "monte_notas",
+     "x": 0.6111,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "alt": 520,
+     "larg": 600,
+     "nivel": 1.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6157,
+     "y": 0.6624,
+     "escala": 0.52,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.37,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "flutua": "apoiada dentro do monte de dinheiro",
+     "boca": "o"
+    },
+    {
+     "id": "monte_f",
+     "tipo": "monte_notas",
+     "x": 0.6019,
+     "y": 0.8984,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "alt": 345,
+     "semente": 11,
+     "larg": 600,
+     "nivel": 1.0
+    },
+    {
+     "id": "d1",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.355,
+     "texto": "DIZ A ROCKSTAR",
+     "tam": 53,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "d2",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.3983,
+     "texto": "estimativa da própria empresa",
+     "tam": 31,
+     "cor": "#C9D2FF",
+     "acoes": [
+      {
+       "em": 12.37,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 13.04,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "Quase cinco vezes a estreia do anterior (pilha de 800 milhões de 2013 baixinha ao lado da pilha de 3,79 bilhões de 2026)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.2407,
+     "y": 0.6495,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.89,
+       "faz": "olha",
+       "para": "camera"
+      }
+     ],
+     "pose": "apontando",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "aponta_para": [
+      1,
+      0.12
+     ],
+     "olhar": "dir"
+    },
+    {
+     "id": "p13",
+     "tipo": "pilha_notas",
+     "x": 0.4583,
+     "y": 0.8932,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "alt": 118
+    },
+    {
+     "id": "p26",
+     "tipo": "pilha_notas",
+     "x": 0.7037,
+     "y": 0.8932,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.12,
+       "faz": "muda",
+       "prop": "nivel",
+       "para": 1.0,
+       "dur": 0.7300000000000004
+      }
+     ],
+     "alt": 560,
+     "nivel": 0.21
+    },
+    {
+     "id": "q",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3238,
+     "texto": "QUASE 5x",
+     "tam": 102,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.21,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "a1",
+     "tipo": "texto",
+     "x": 0.7083,
+     "y": 0.4931,
+     "texto": "2026",
+     "tam": 54,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 13.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "a2",
+     "tipo": "texto",
+     "x": 0.7083,
+     "y": 0.5354,
+     "texto": "US$ 3,79 bi",
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.6,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b1",
+     "tipo": "texto",
+     "x": 0.463,
+     "y": 0.6315,
+     "texto": "2013",
+     "tam": 49,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 14.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "volume": 0.3
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "b2",
+     "tipo": "texto",
+     "x": 0.463,
+     "y": 0.6715,
+     "texto": "US$ 800 mi",
+     "tam": 45,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.39,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.6,
+     "faz": "soco",
+     "forca": 0.04
+    }
+   ],
+   "brilho": 0.92
+  },
+  {
+   "em": 15.48,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "Lúcia é a primeira protagonista mulher (cartão de seleção na TV com silhueta genérica e estrela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.535,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tv",
+     "tipo": "tv_grande",
+     "x": 0.5,
+     "y": 0.3073,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.45,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 16.45,
+       "faz": "squash",
+       "forca": 0.06
+      }
+     ],
+     "flutua": "na parede",
+     "modo": "selecao",
+     "u": 0.0
+    },
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6111,
+     "y": 0.6553,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "amigo",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.09,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "cacheado",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#3D8F6E",
+     "calca": "#33304F",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "fone": "#FF5A6E",
+     "mao_e": [
+      -54,
+      -30
+     ],
+     "mao_d": [
+      54,
+      -30
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.65,
+       "faz": "pula",
+       "altura": 18
+      },
+      {
+       "em": 17.51,
+       "faz": "pula",
+       "altura": 18
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "controle",
+     "tipo": "controle",
+     "x": 0.3981,
+     "y": 0.5813,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 30.0,
+       "forca": 3
+      }
+     ],
+     "flutua": "nas duas mãos do amigo",
+     "permite_sobre_rosto": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.51,
+     "faz": "zoom",
+     "para": 1.36,
+     "dur": 0.8
+    }
+   ],
+   "brilho": 0.85
+  },
+  {
+   "em": 18.470000000000002,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "a cidade é uma Miami inventada (na TV: prédios, palmeiras, pôr do sol rosa e a placa VICE CITY; o amigo levanta os braços)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.535,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tv",
+     "tipo": "tv_grande",
+     "x": 0.5,
+     "y": 0.3073,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.43,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 19.43,
+       "faz": "squash",
+       "forca": 0.06
+      }
+     ],
+     "flutua": "na parede",
+     "modo": "cidade",
+     "u": 0.0
+    },
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6111,
+     "y": 0.6553,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "amigo",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.43,
+       "faz": "pula",
+       "altura": 22
+      }
+     ],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "cacheado",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#3D8F6E",
+     "calca": "#33304F",
+     "sapato": "#F2F2F2",
+     "expressao": "feliz",
+     "fone": "#FF5A6E",
+     "mao_e": [
+      -170,
+      -150
+     ],
+     "mao_d": [
+      170,
+      -150
+     ],
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.85,
+       "faz": "pula",
+       "altura": 24
+      }
+     ],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "controle",
+     "tipo": "controle",
+     "x": 0.2176,
+     "y": 0.5833,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no braço do sofá"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 18.83,
+     "faz": "zoom",
+     "para": 1.35,
+     "dur": 1.2
+    }
+   ],
+   "brilho": 0.85
+  },
+  {
+   "em": 20.64,
+   "cenario": "sala_noite_m",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de apartamento à noite (sofá verde-água com braços e almofadas, TV na parede com brilho azul, prateleira de discos e caixinha de som, janela com o prédio em frente, abajur, tapete e mesa de centro em primeiro plano)",
+   "liga_com": "É por isso que (volta o quadro 0: seu amigo sumiu)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "almofada",
+     "tipo": "almofada",
+     "x": 0.6296,
+     "y": 0.6455,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [],
+     "afunda": 0.0
+    },
+    {
+     "id": "homem",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.5964,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "sentado",
+     "assento": false,
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0653A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "segura": "celular",
+     "tela": "sumido",
+     "mao_e": [
+      -60,
+      22
+     ],
+     "mao_d": [
+      60,
+      22
+     ],
+     "_sombra_dx": 165,
+     "sombra_larg": 0.8,
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7546,
+     "y": 0.5343,
+     "escala": 0.46,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.9,
+     "palpebra": 0.05,
+     "sobrancelha": 1.0,
+     "boca": "o"
+    },
+    {
+     "id": "f1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3107,
+     "texto": "SEU AMIGO",
+     "tam": 69,
+     "cor": "#FFFFFF",
+     "acoes": [],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "f2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3679,
+     "texto": "SUMIU TAMBÉM?",
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "brilho": 0.92
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   4.319999999999999,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   7.839999999999999,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   15.360000000000001,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   20.490000000000002,
+   0.22
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   1.33,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   3.3,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   13.02,
+   0.35
+  ]
+ ],
+ "musica_ganho": 1.2
+}
