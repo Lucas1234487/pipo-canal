@@ -105,8 +105,23 @@ def capelo(ctx, escala):
     forma(ctx, pts_elipse(0, -78, 13, 9, 10), hexc("#E2B13C"), sombra=False, lw=3, seed=107, amp=0.1)                  # botao
 
 
+def chapeu_conto(ctx, escala):
+    """Chapeu pontudo de conto de fadas (azul com estrelas e aba larga, ponta caida): cobre as pontas do cabelo de milho."""
+    azul, aba = hexc("#4A5FB0"), hexc("#3A4C94")
+    ctx.translate(0, 14)
+    _sombra_chapeu(ctx, 0, 8, 185, 28, 0.32)
+    cone = [(-120, 0), (-90, -90), (-40, -200), (10, -290), (50, -330), (86, -300), (60, -230), (70, -130), (120, 0)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, [(-190, 8), (0, -22), (190, 8), (0, 30)], True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, pts_elipse(0, 6, 190, 30, 24), aba, sombra=False, lw=5, seed=111, amp=0.4)
+    forma(ctx, cone, azul, sombra=False, lw=5, seed=112, amp=0.4)
+    forma(ctx, [(-116, -12), (116, -12), (112, -40), (-112, -40)], hexc("#E2B13C"), sombra=False, lw=4, seed=113, amp=0.3)   # fita dourada
+    for x, y, r in ((-40, -110, 13), (40, -160, 11), (-10, -220, 10), (62, -70, 9)):
+        p = [(x + (r if i % 2 == 0 else r * 0.42) * math.sin(math.pi * i / 5), y - (r if i % 2 == 0 else r * 0.42) * math.cos(math.pi * i / 5)) for i in range(10)]
+        forma(ctx, p, hexc("#FFE98A"), sombra=False, lw=2, seed=114, amp=0)
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
-              "lanterna_cabeca": lanterna_cabeca, "capelo": capelo}
+              "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

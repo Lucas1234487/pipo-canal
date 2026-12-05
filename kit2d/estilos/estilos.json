@@ -206,12 +206,24 @@
   {
    "id": "livro_popup",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "conto de fada",
     "lenda",
     "era uma vez"
-   ]
+   ],
+   "trilha": "procedural:ambiente_popup",
+   "sfx": {
+    "pop": "procedural:pop",
+    "pagina": "procedural:pagina_pop",
+    "levanta": "procedural:whoosh",
+    "papel": "procedural:folha",
+    "dobra": "procedural:folha",
+    "ding": "procedural:ding",
+    "revela": "procedural:riser",
+    "toc": "procedural:click"
+   },
+   "acessorio_pipo": "chapeu_conto"
   },
   {
    "id": "aquarela",
