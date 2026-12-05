@@ -18,5 +18,19 @@
   "instagram": "6b0e976b5ed03043de89b427",
   "facebook": "6b0e976b3bd958f566502e59",
   "imagem": "social/2026-12-01_story_C/story.jpg"
- }
+ },
+ "falhas": [
+  {
+   "rede": "facebook",
+   "erro": "Buffer: Facebook was unable to process the media (post 6b0e976a91177e9c04e8e845)",
+   "em": "2026-12-01T12:07-03:00",
+   "retry": {
+    "rede": "facebook",
+    "horario": "2026-12-06T15:38-03:00",
+    "via": "metricool",
+    "id": 455543892,
+    "extra": true
+   }
+  }
+ ]
 }
