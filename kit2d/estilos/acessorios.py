@@ -68,7 +68,27 @@ def chapeu_pirata(ctx, escala):
     traco(ctx, [(84, -60), (122, -108), (150, -96)], lw=7, cor=hexc("#C8362A"), seed=83, amp=0.5)            # pena
 
 
-ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata}
+def lanterna_cabeca(ctx, escala):
+    """Capacete de lanterna de cabeca (cinza com lampada e feixe fraco): VHS / lenda urbana. Cobre as pontas do cabelo de milho."""
+    ferro, aba = hexc("#5A6468"), hexc("#3F484C")
+    ctx.translate(0, 18)
+    _sombra_chapeu(ctx, 0, 8, 175, 28, 0.32)
+    cupula = [(-172, 6), (-166, -70), (-120, -140), (-50, -176), (50, -176), (120, -140), (166, -70), (172, 6)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, cupula, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, cupula, ferro, sombra=False, lw=5, seed=91, amp=0.4)
+    forma(ctx, [(-182, 14), (182, 14), (178, -14), (-178, -14)], aba, sombra=False, lw=5, seed=92, amp=0.3)          # aba
+    traco(ctx, [(-110, -130), (0, -160), (110, -130)], lw=4, cor=clareia(ferro, 0.25), seed=93, amp=0.2)              # brilho
+    forma(ctx, [(-168, -34), (168, -34), (166, -58), (-166, -58)], hexc("#2A3033"), sombra=False, lw=3, seed=94, amp=0.2)   # elastico
+    ctx.save(); ctx.translate(0, -74)                                                                               # lanterna na frente
+    g = cairo.RadialGradient(0, 0, 0, 0, 0, 120); g.add_color_stop_rgba(0, 1, 0.97, 0.7, 0.45); g.add_color_stop_rgba(1, 1, 0.97, 0.7, 0)
+    ctx.set_source(g); ctx.arc(0, 0, 120, 0, 6.2832); ctx.fill()
+    forma(ctx, pts_elipse(0, 0, 38, 30, 16), hexc("#2A3033"), sombra=False, lw=4, seed=95, amp=0.2)
+    forma(ctx, pts_elipse(0, 0, 25, 20, 14), hexc("#FFF4B0"), sombra=False, lw=3, seed=96, amp=0.1)
+    ctx.restore()
+
+
+ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
+              "lanterna_cabeca": lanterna_cabeca}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

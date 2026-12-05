@@ -164,12 +164,24 @@
   {
    "id": "vhs_analog_horror",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "creepypasta",
     "analog horror",
     "lenda urbana"
-   ]
+   ],
+   "trilha": "procedural:ambiente_vhs",
+   "sfx": {
+    "ruido": "procedural:zumbido",
+    "tracking": "procedural:riscar",
+    "fita": "procedural:folha",
+    "clique": "procedural:click",
+    "susto": "procedural:thump",
+    "revela": "procedural:riser",
+    "rangido": "procedural:rangido",
+    "vento": "procedural:whoosh"
+   },
+   "acessorio_pipo": "lanterna_cabeca"
   },
   {
    "id": "vaso_grego",
