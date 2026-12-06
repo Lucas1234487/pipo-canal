@@ -308,6 +308,10 @@ def checa(pasta, pilar=None):
             R.aviso("faixa_en", f"sem faixa_en.mp3, motivo: {_mot[:90]} (próxima sessão refaz)")
         else:
             R.falha("faixa_en", "sem faixa_en.mp3: rode python3 kit/faixa_en.py <pasta> (G3) ou grave 'faixa_en_motivo' no meta.json")
+        # hashtags EN traduzidas (Lucas, 06/12): tag igual à da descrição PT, fora #PipoPop/#shorts, é suspeita
+        _tag = lambda s: {t.lower() for t in re.findall(r"#(\w+)", str(s or ""))} - {"pipopop", "shorts"}
+        _iguais = sorted(_tag(_m.get("descricao_en")) & _tag(_m.get("descricao")))
+        (R.aviso if _iguais else R.ok)("hashtags_en", f"iguais às do PT (traduza, se não for nome próprio): {_iguais}" if _iguais else "traduzidas")
 
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")

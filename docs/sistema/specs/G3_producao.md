@@ -12,7 +12,7 @@ docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/BASE_CONHECIMENTO.md seção
 4. `python3 kit/compose.py WORK` (legenda karaokê, som, -14 LUFS) e `python3 kit/qa_check.py WORK pt`.
 5. Olhe WORK/qa_sheet_pt.jpg uma vez. Defeito visual (personagem cortado, texto sobre texto, quadro vazio): corrija o cenas.json e renderize só de novo; no máximo 2 voltas.
 6. Versão de upload: `ffmpeg -i WORK/final_pt.mp4 -vf scale=720:1280 -c:v libx264 -b:v 800k -maxrate 900k -bufsize 1600k -preset veryfast -c:a aac -b:a 96k WORK/upload.mp4` (precisa ficar abaixo de 3,8 MB; se passar, baixe o bitrate).
-7. WORK/meta.json: titulo (até 50 caracteres, palavra-chave no começo), descricao (2 a 4 frases + 3 a 5 hashtags com #PipoPop, nunca #viral/#fyp), comentario_fixado (a pergunta do vídeo), horario_sugerido (03_CICLO), titulo_en e descricao_en.
+7. WORK/meta.json: titulo (até 50 caracteres, palavra-chave no começo), descricao (2 a 4 frases + 3 a 5 hashtags com #PipoPop, nunca #viral/#fyp), comentario_fixado (a pergunta do vídeo), horario_sugerido (03_CICLO), titulo_en e descricao_en (Lucas, 06/12: hashtags da descricao_en TRADUZIDAS para o inglês, ex.: #curiosidades -> #funfacts, #ciencia -> #science; só #PipoPop, #shorts e nomes próprios ficam iguais).
 
 ## Faixa de áudio em inglês (pedido do Lucas, 05/12: "faixas em inglês a partir de hoje")
 Todo vídeo, depois do passo 6:

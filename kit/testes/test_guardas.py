@@ -306,6 +306,15 @@ def test_faixa_en_antes_de_0612_nao_cobra():
     R = guardrails.checa(_pasta_data("2026-12-05"))
     assert not [i for i in R.itens if i[1] == "faixa_en"]
 
+def test_hashtags_en_iguais_ao_pt_avisa():
+    d = _pasta_data("2026-12-07", meta={"aposta": "seguro", "estilo": "pipopop", "descricao": "x #PipoPop #curiosidades", "descricao_en": "x #PipoPop #curiosidades"})
+    assert item(d, "hashtags_en") == "AVISO"
+
+
+def test_hashtags_en_traduzidas_ok():
+    d = _pasta_data("2026-12-07", meta={"aposta": "seguro", "estilo": "pipopop", "descricao": "x #PipoPop #curiosidades", "descricao_en": "x #PipoPop #funfacts"})
+    assert item(d, "hashtags_en") == "OK"
+
 
 if __name__ == "__main__":
     fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
