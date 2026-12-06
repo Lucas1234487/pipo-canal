@@ -120,8 +120,25 @@ def chapeu_conto(ctx, escala):
         forma(ctx, p, hexc("#FFE98A"), sombra=False, lw=2, seed=114, amp=0)
 
 
+def coroa_papelao(ctx, escala):
+    """Coroa de papelao preto recortado (teatro de sombras): picos e bolinhas vazadas por onde passa a luz. Cobre o cabelo de milho."""
+    preto, luz = hexc("#14100F"), hexc("#FFB23C")
+    ctx.translate(0, 34); ctx.scale(1.3, 1.0)
+    _sombra_chapeu(ctx, 0, 8, 150, 24, 0.3)
+    base = [(-130, 6), (-132, -50), (-96, -112), (-62, -62), (-32, -150), (0, -70), (32, -150), (62, -62), (96, -112), (132, -50), (130, 6)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, base, False); ctx.close_path(); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    ctx.move_to(*base[0]); [ctx.line_to(*p) for p in base[1:]]; ctx.close_path()
+    ctx.set_source_rgb(*preto); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(5); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
+    for x in (-80, -40, 0, 40, 80):   # furos redondos recortados: a luz passa
+        ctx.arc(x, -22, 9, 0, 2 * math.pi); ctx.set_source_rgb(*luz); ctx.fill()
+    ctx.rectangle(-130, -4, 260, 10); ctx.set_source_rgb(*hexc("#2A2220")); ctx.fill()
+    for x, y in ((-96, -112), (96, -112), (-32, -150), (32, -150)):   # bolinhas nas pontas
+        ctx.arc(x, y, 6, 0, 2 * math.pi); ctx.set_source_rgb(*luz); ctx.fill()
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
-              "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto}
+              "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
+              "coroa_papelao": coroa_papelao}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

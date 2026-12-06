@@ -90,13 +90,29 @@
   {
    "id": "teatro_sombras",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "lenda",
     "fábula antiga",
     "terror leve",
     "conto oral"
-   ]
+   ],
+   "trilha": "procedural:ambiente_sombras",
+   "sfx": {
+    "tecido": "procedural:folha",
+    "cortina": "procedural:folha",
+    "vareta": "procedural:click",
+    "luz": "procedural:zumbido",
+    "sino": "procedural:ding",
+    "revela": "procedural:whoosh",
+    "vento": "procedural:whoosh",
+    "pop": "procedural:pop",
+    "thump": "procedural:thump",
+    "risco": "procedural:riscar",
+    "pagina": "procedural:pagina_pop",
+    "entra": "procedural:pagina_pop"
+   },
+   "acessorio_pipo": "coroa_papelao"
   },
   {
    "id": "fliperama_8bit",
