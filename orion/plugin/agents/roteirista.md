@@ -18,6 +18,7 @@ Faça:
 - Teste 3 ângulos antes de escolher (pode pedir ao Gemini: `python3 kit/gemini.py` conforme `docs/sistema/05_GEMINI.md`) e responda as 5 perguntas de `docs/sistema/06_CRESCIMENTO.md`.
 - Fatos: cada fato central com 2 fontes reais em WORK/fatos.md (WebSearch/WebFetch). Hipótese como hipótese; ficção declarada.
 - Conte as palavras: H de 45 a 65 s cabe em ~170 palavras; C e M em loop até 62 palavras.
+- Estilo visual (docs/sistema/10_ESTILOS_VISUAIS.md, "Como escolher"): escolha DOIS estilos que combinam com a história e rode `python3 kit2d/estilos/escolher.py <pasta> <a> <b>`; ele decide e grava no meta.json. Não leia kit2d/estilos/notas_lucas.json (a escolha é às cegas). Depois anote "estilo_motivo" e "acessorio_pipo" do escolhido.
 - Grave WORK/roteiro.json (com o bloco "pauta" e "angulo"), WORK/fatos.md e WORK/roteiro_en.json (formato em specs/G3 "Faixa de áudio em inglês").
 - Rode `python3 kit/gancho.py WORK` e corrija até não ter FALHA.
 
