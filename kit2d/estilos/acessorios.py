@@ -151,9 +151,24 @@ def capuz_heroi(ctx, escala):
     ctx.set_source_rgb(*ouro); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
 
 
+def boina_pintor(ctx, escala):
+    """Boina de pintor (vinho, com cabinho e manchas de tinta): disco achatado e inclinado que cobre o cabelo de milho."""
+    vinho = hexc("#8E2F4A")
+    ctx.translate(0, 38); ctx.rotate(math.radians(-6))
+    _sombra_chapeu(ctx, 0, 10, 160, 22, 0.3)
+    boina = [(-170, 6), (-176, -30), (-140, -84), (-70, -118), (20, -124), (110, -104), (166, -56), (176, -14), (150, 12), (60, 22), (-60, 22)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, boina, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, boina, vinho, sombra=False, lw=5, seed=131, amp=0.4)
+    forma(ctx, [(-120, 6), (-120, -4), (120, -4), (120, 6), (60, 22), (-60, 22)], escurece(vinho, 0.25), sombra=False, lw=4, seed=132, amp=0.3)   # barra
+    forma(ctx, [(16, -124), (24, -148), (40, -148), (42, -124)], escurece(vinho, 0.3), sombra=False, lw=4, seed=133, amp=0.2)                      # cabinho
+    for x, y, r, c in ((-80, -62, 16, "#F7D56A"), (-30, -86, 11, "#7FB8E0"), (70, -70, 14, "#F2A7B8")):   # respingos de tinta
+        forma(ctx, pts_elipse(x, y, r, r * 0.8, 10), hexc(c), sombra=False, lw=0, seed=134, amp=0.5)
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
-              "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi}
+              "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
+              "boina_pintor": boina_pintor}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

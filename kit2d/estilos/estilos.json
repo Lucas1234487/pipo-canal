@@ -260,13 +260,26 @@
   {
    "id": "aquarela",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "história de vida",
     "emoção",
     "saudade",
     "família"
-   ]
+   ],
+   "trilha": "procedural:ambiente_aquarela",
+   "sfx": {
+    "pincel": "procedural:riscar",
+    "gota": "procedural:pop",
+    "agua": "procedural:ondas",
+    "papel": "procedural:folha",
+    "ding": "procedural:ding",
+    "revela": "procedural:whoosh",
+    "pop": "procedural:pop",
+    "pagina": "procedural:pagina_pop",
+    "toque": "procedural:click"
+   },
+   "acessorio_pipo": "boina_pintor"
   },
   {
    "id": "isometrico_lofi",
