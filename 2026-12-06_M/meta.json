@@ -1,0 +1,49 @@
+{
+ "pilar": "M",
+ "abertura": "A2",
+ "titulo": "Seu carrinho não é lista. É um museu 🛒",
+ "descricao": "Seu carrinho não é lista de compras: é um museu de coisas esperando baixar.\nQuantos itens tem no seu? Conta aqui 👇\nO 12.12 é sábado, 12 de dezembro (Shopee 12.12 Liquidação de Natal). Fontes: Canaltech; Blog da Shopee; Cupom Online. #PipoPop #shorts #1212 #promoção #carrinhodecompras",
+ "hashtags": [
+  "#PipoPop",
+  "#shorts",
+  "#1212",
+  "#promoção",
+  "#carrinhodecompras"
+ ],
+ "comentario_fixado": "Sinceridade: quantos itens tem no seu carrinho agora? 🛒 Marca quem tem mais de 100 e jura que 'só compra quando baixar' 👇",
+ "horario_sugerido": "2026-12-06 15:38",
+ "interacao": "fim_comentario (\"QUANTOS ITENS NO SEU?\" na tela no último 1,5 s e na 2ª linha da legenda); comentário fixado com número e marcação",
+ "humor": "identificação (carrinho que vira museu, 'só quando baixar', o tênis que ficou mais caro)",
+ "experimentos": [
+  "E3",
+  "E4"
+ ],
+ "aposta": "seguro",
+ "tema": "12.12 de 12/12/2026 e as promoções de Natal; o carrinho cheio de itens esperando baixar",
+ "emocao": "susto de reconhecimento no quadro 0, riso de culpa no estouro e no loop",
+ "reconhecivel": "o carrinho do app com dezenas de itens, o tênis que ficou mais caro, a caixa debaixo da árvore",
+ "meme": "nenhum",
+ "erro_proposital": "nenhum",
+ "foto_real": false,
+ "voz": "pt-BR-AntonioNeural",
+ "titulo_en": "Your cart isn't a list. It's a museum 🛒",
+ "descricao_en": "Your shopping cart isn't a list: it's a museum of stuff waiting for a price drop.\nHow many items are in yours? Tell us 👇\n12.12 falls on Saturday, December 12 (Shopee's 12.12 Christmas sale in Brazil). Sources: Canaltech; Shopee Blog; Cupom Online. #PipoPop #shorts #1212 #sale #shoppingcart",
+ "melhoria_aplicada": "Escada (cenário parado enquanto o assunto muda): troca de ambiente a cada assunto no mesmo mundo isométrico (quarto -> museu do carrinho -> rua de lojas -> vitrine de tênis -> sala de Natal -> volta ao quarto do quadro 0), 12 cenas, cada uma com 'lugar' e 'liga_com'; o objeto citado é desenhado e apoiado com sombra (carrinho com contador 47/52, pedestais com plaquinha 'desde março', 4 letreiros só com o NOME, outdoor 12.12, folhinha SÁB 12, tênis com etiqueta que vira para o número maior, caixa de entrega). Estilo visível: projeção 2:1, faces em 3 tons, luz de luminária/vitrine/lareira, diorama apoiado numa mesa que enche o terço de baixo. Métrica: % visto > 57% e sem queda em 0:04-0:08.",
+ "vs_anterior": "2026-12-05_M",
+ "abaixo_do_qa": false,
+ "estilo": "isometrico_lofi",
+ "estilos_candidatos": [
+  "isometrico_lofi",
+  "caderno_checklist"
+ ],
+ "estilo_motivo": "Isométrico lofi: M de cotidiano em casa (o carrinho do app aberto no quarto à noite, a luz quente da luminária) e a projeção isométrica de 'casinha de jogo' deixa cada troca de lugar (quarto, museu, rua de lojas, vitrine, sala de Natal) virar um cômodo/quarteirão novo do mesmo mundo, que é a melhoria da escada. Candidato perdedor: caderno_checklist (lista de compras com checkbox). Não repete o M de 05/12 (pipopop padrão) nem o C de hoje (maquete).",
+ "acessorio_pipo": "gorro_lofi (gorrinho de dezembro, combina com o quarto lofi à noite e com o frio de compra de Natal)",
+ "producao": {
+  "duracao_s": 23.2,
+  "upload_mb": 2.56,
+  "qa_check": "APROVADO",
+  "cenas": 12,
+  "estilo_novo": "kit2d/estilos/lofi_lugares.py (museu, rua, vitrine, sala + 11 objetos) ligado a isometrico_lofi.py",
+  "folha_objetos": "folha_objetos.jpg"
+ }
+}

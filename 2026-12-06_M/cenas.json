@@ -1,0 +1,1572 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite, cama e janela com chuva e luz de rua, abajur aceso, tapete, escrivaninha",
+   "liga_com": "Seu carrinho não é lista de compras (quadro 0: a moça surpresa ao lado do carrinho de supermercado transbordando, contador 47)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_super",
+     "x": 0.4885,
+     "y": 0.7282,
+     "escala": 1.25,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "n": 47,
+     "sombra": false
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.554,
+     "escala": 0.88,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.6,
+       "forca": 0.008
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7009,
+     "y": 0.546,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.012
+      }
+     ]
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.115,
+     "texto": "NÃO É LISTA",
+     "tam": 88,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ]
+  },
+  {
+   "em": 2.98,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite, cama e janela com chuva e luz de rua, abajur aceso, tapete, escrivaninha",
+   "liga_com": "É um museu (aproxima do carrinho cheio; o título MUSEU entra)",
+   "zoom": 1.35,
+   "cx": 0.463,
+   "cy": 0.651,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_super",
+     "x": 0.4885,
+     "y": 0.7282,
+     "escala": 1.25,
+     "camada": "meio",
+     "acoes": [],
+     "n": 47,
+     "sombra": false
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.554,
+     "escala": 0.88,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.0,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7009,
+     "y": 0.546,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.0,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "tm",
+     "tipo": "texto",
+     "x": 0.5371,
+     "y": 0.3584,
+     "texto": "MUSEU",
+     "tam": 89,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.21,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.9,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao de museu, piso de madeira, quadros na parede, cordao de veludo, placa SALA 47, pedestais com os itens do carrinho",
+   "liga_com": "Quarenta e sete itens, todos esperando baixar (pedestais com plaquinha 'desde março'; a Pipo guia entra pela porta do salão; teia num item)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pA",
+     "tipo": "pedestal_museu",
+     "x": 0.6148,
+     "y": 0.5958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.03,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "item": "airfryer",
+     "placa": "AIR FRYER",
+     "placa2": "desde março",
+     "teia": true
+    },
+    {
+     "id": "pB",
+     "tipo": "pedestal_museu",
+     "x": 0.7756,
+     "y": 0.641,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.77,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "item": "tenis",
+     "placa": "TÊNIS",
+     "placa2": "desde abril"
+    },
+    {
+     "id": "pC",
+     "tipo": "pedestal_museu",
+     "x": 0.9363,
+     "y": 0.6862,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.67,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "item": "luminaria",
+     "placa": "LUMINÁRIA",
+     "placa2": "desde sempre",
+     "teia": true
+    },
+    {
+     "id": "cordao",
+     "tipo": "cordao_veludo",
+     "x": 0.4311,
+     "y": 0.6733,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "vao": 335
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.6197,
+     "escala": 0.74,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.67,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "envergonhado",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4352,
+     "y": 0.5627,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.94,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.4
+      },
+      {
+       "em": 4.77,
+       "faz": "pula",
+       "altura": 0.025,
+       "som": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 6.78,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "rua: rua de lojas a noite, fachadas com luzinhas de Natal, outdoor 12.12, calendario SAB 12 no poste",
+   "liga_com": "Aí chega o doze do doze, sábado (rua de lojas à noite, outdoor 12.12 piscando, folhinha SÁB 12 no poste)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "loja0",
+     "tipo": "letreiro_loja",
+     "x": 0.0694,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.25,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "SHOPEE",
+     "lado": "e",
+     "cor": "#2F6F8F",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja1",
+     "tipo": "letreiro_loja",
+     "x": 0.3565,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.94,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MERCADO|LIVRE",
+     "lado": "e",
+     "cor": "#8A5AA0",
+     "w": 250,
+     "h": 104,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja2",
+     "tipo": "letreiro_loja",
+     "x": 0.6435,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "AMAZON",
+     "lado": "d",
+     "cor": "#3F7A6A",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja3",
+     "tipo": "letreiro_loja",
+     "x": 0.9306,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.66,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MAGALU",
+     "lado": "d",
+     "cor": "#B0553E",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "out",
+     "tipo": "outdoor_1212",
+     "x": 0.4885,
+     "y": 0.6443,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "poste",
+     "tipo": "poste_calendario",
+     "x": 0.2187,
+     "y": 0.6394,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.6249,
+     "escala": 0.74,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.54,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7694,
+     "y": 0.5734,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.61,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 9.15,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "rua: rua de lojas a noite, fachadas com luzinhas de Natal, outdoor 12.12, calendario SAB 12 no poste",
+   "liga_com": "Shopee, Mercado Livre (as duas fachadas da esquerda acendem uma a uma, só o nome em letra simples)",
+   "zoom": 1.55,
+   "cx": 0.2315,
+   "cy": 0.5573,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "loja0",
+     "tipo": "letreiro_loja",
+     "x": 0.0694,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.25,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "SHOPEE",
+     "lado": "e",
+     "cor": "#2F6F8F",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja1",
+     "tipo": "letreiro_loja",
+     "x": 0.3565,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.94,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MERCADO|LIVRE",
+     "lado": "e",
+     "cor": "#8A5AA0",
+     "w": 250,
+     "h": 104,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja2",
+     "tipo": "letreiro_loja",
+     "x": 0.6435,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "AMAZON",
+     "lado": "d",
+     "cor": "#3F7A6A",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja3",
+     "tipo": "letreiro_loja",
+     "x": 0.9306,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.66,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MAGALU",
+     "lado": "d",
+     "cor": "#B0553E",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2315,
+     "y": 0.5838,
+     "escala": 0.4,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.25,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      },
+      {
+       "em": 9.94,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 10.88,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "rua: rua de lojas a noite, fachadas com luzinhas de Natal, outdoor 12.12, calendario SAB 12 no poste",
+   "liga_com": "Amazon, Magalu (as duas fachadas da direita acendem)",
+   "zoom": 1.55,
+   "cx": 0.7685,
+   "cy": 0.5573,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "loja0",
+     "tipo": "letreiro_loja",
+     "x": 0.0694,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "SHOPEE",
+     "lado": "e",
+     "cor": "#2F6F8F",
+     "w": 230,
+     "h": 92,
+     "acesa": 1.0
+    },
+    {
+     "id": "loja1",
+     "tipo": "letreiro_loja",
+     "x": 0.3565,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MERCADO|LIVRE",
+     "lado": "e",
+     "cor": "#8A5AA0",
+     "w": 250,
+     "h": 104,
+     "acesa": 1.0
+    },
+    {
+     "id": "loja2",
+     "tipo": "letreiro_loja",
+     "x": 0.6435,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "AMAZON",
+     "lado": "d",
+     "cor": "#3F7A6A",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "loja3",
+     "tipo": "letreiro_loja",
+     "x": 0.9306,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.66,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.25,
+       "som": "tique"
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MAGALU",
+     "lado": "d",
+     "cor": "#B0553E",
+     "w": 230,
+     "h": 92,
+     "acesa": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6481,
+     "y": 0.5838,
+     "escala": 0.4,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      },
+      {
+       "em": 11.66,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 12.25,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "rua: rua de lojas a noite, fachadas com luzinhas de Natal, outdoor 12.12, calendario SAB 12 no poste",
+   "liga_com": "todo app piscando (todas as fachadas piscam, a moça com o celular vibrando)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "loja0",
+     "tipo": "letreiro_loja",
+     "x": 0.0694,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "SHOPEE",
+     "lado": "e",
+     "cor": "#2F6F8F",
+     "w": 230,
+     "h": 92,
+     "acesa": 1.0
+    },
+    {
+     "id": "loja1",
+     "tipo": "letreiro_loja",
+     "x": 0.3565,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MERCADO|LIVRE",
+     "lado": "e",
+     "cor": "#8A5AA0",
+     "w": 250,
+     "h": 104,
+     "acesa": 1.0
+    },
+    {
+     "id": "loja2",
+     "tipo": "letreiro_loja",
+     "x": 0.6435,
+     "y": 0.3216,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "AMAZON",
+     "lado": "d",
+     "cor": "#3F7A6A",
+     "w": 230,
+     "h": 92,
+     "acesa": 1.0
+    },
+    {
+     "id": "loja3",
+     "tipo": "letreiro_loja",
+     "x": 0.9306,
+     "y": 0.4023,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 0.55,
+       "dur": 0.18
+      },
+      {
+       "em": 13.11,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.18
+      }
+     ],
+     "flutua": "letreiro preso na fachada",
+     "nome": "MAGALU",
+     "lado": "d",
+     "cor": "#B0553E",
+     "w": 230,
+     "h": 92,
+     "acesa": 1.0
+    },
+    {
+     "id": "out",
+     "tipo": "outdoor_1212",
+     "x": 0.4885,
+     "y": 0.6443,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "poste",
+     "tipo": "poste_calendario",
+     "x": 0.2187,
+     "y": 0.6394,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.6249,
+     "escala": 0.74,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.25,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.014
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7694,
+     "y": 0.5734,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.86,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 13.51,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "vitrine: vitrine de loja de tenis, prateleira com spot de luz, vidro, calcada na frente",
+   "liga_com": "E aquele tênis que você viu em março? (vitrine de tênis; o tênis na prateleira com etiqueta; a Pipo encosta o nariz no vidro e INFLA em 'março')",
+   "zoom": 1.3,
+   "cx": 0.7407,
+   "cy": 0.5365,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tenis",
+     "tipo": "tenis_etiqueta",
+     "x": 0.6722,
+     "y": 0.4234,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.11,
+       "faz": "squash",
+       "forca": 0.08,
+       "som": "pop"
+      }
+     ],
+     "flutua": "apoiado na prateleira da vitrine",
+     "u": 0.0
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.6222,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.14,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8157,
+     "y": 0.5759,
+     "escala": 0.45,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.55,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.4
+      },
+      {
+       "em": 15.14,
+       "faz": "escala",
+       "para": 0.5192,
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 15.14,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.012
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 16.31,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "vitrine: vitrine de loja de tenis, prateleira com spot de luz, vidro, calcada na frente",
+   "liga_com": "Tá mais caro (a etiqueta vira para o número maior, a Pipo estoura e vira pipoca no vidro)",
+   "zoom": 1.4,
+   "cx": 0.7685,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tenis",
+     "tipo": "tenis_etiqueta",
+     "x": 0.6722,
+     "y": 0.4234,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.43,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55,
+       "som": "tique",
+       "volume": 0.5
+      }
+     ],
+     "flutua": "apoiado na prateleira da vitrine",
+     "u": 0.0
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.5185,
+     "y": 0.6222,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.68,
+       "faz": "expressao",
+       "para": "gargalhada"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8157,
+     "y": 0.5425,
+     "escala": 0.675,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.31,
+       "faz": "treme",
+       "dur": 0.370000000000001,
+       "forca": 0.02
+      },
+      {
+       "em": 16.68,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.68,
+     "faz": "flash",
+     "cor": "#FFD58A"
+    }
+   ]
+  },
+  {
+   "em": 17.17,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala com arvore de Natal acesa, lareira com meias, tapete e sofa",
+   "liga_com": "Você compra mesmo assim, porque agora é Natal (sala com árvore; a moça põe a caixa de entrega debaixo da árvore, rindo de culpa; a pipoca Pipo pula na caixa)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_mao",
+     "tipo": "caixa_entrega",
+     "x": 0.4074,
+     "y": 0.6328,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.77,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "nos bracos da moça",
+     "chao": false
+    },
+    {
+     "id": "caixa",
+     "tipo": "caixa_entrega",
+     "x": 0.7067,
+     "y": 0.6733,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.77,
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "queda"
+      }
+     ]
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.4074,
+     "y": 0.6231,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.62,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 19.37,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "segura": null
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1389,
+     "y": 0.5968,
+     "escala": 0.4,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.37,
+       "faz": "move",
+       "para": [
+        0.7067,
+        0.5869
+       ],
+       "dur": 0.35
+      },
+      {
+       "em": 19.37,
+       "faz": "pula",
+       "altura": 0.04,
+       "som": "pop"
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": 19.95,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite, cama e janela com chuva e luz de rua, abajur aceso, tapete, escrivaninha",
+   "liga_com": "E o carrinho enche de novo (o mesmo quarto do quadro 0; o contador sobe 46, 48, 52; caixinhas caem no carrinho)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_super",
+     "x": 0.4885,
+     "y": 0.7282,
+     "escala": 1.25,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.26,
+       "faz": "muda",
+       "prop": "n",
+       "para": 48,
+       "dur": 0.6,
+       "som": "tique",
+       "volume": 0.4
+      },
+      {
+       "em": 20.73,
+       "faz": "muda",
+       "prop": "n",
+       "para": 52,
+       "dur": 0.8,
+       "som": "tique",
+       "volume": 0.4
+      },
+      {
+       "em": 20.73,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.006
+      }
+     ],
+     "n": 46,
+     "sombra": false
+    },
+    {
+     "id": "ic1",
+     "tipo": "item_caixa",
+     "x": 0.4515,
+     "y": 0.6436,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.73,
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "queda"
+      }
+     ],
+     "cor": "#E9B872",
+     "flutua": "caindo no carrinho"
+    },
+    {
+     "id": "ic2",
+     "tipo": "item_caixa",
+     "x": 0.5163,
+     "y": 0.6384,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.13,
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "queda"
+      }
+     ],
+     "cor": "#5A7AD0",
+     "flutua": "caindo no carrinho"
+    },
+    {
+     "id": "ic3",
+     "tipo": "item_caixa",
+     "x": 0.483,
+     "y": 0.628,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.09,
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "queda"
+      }
+     ],
+     "cor": "#C9695B",
+     "flutua": "caindo no carrinho"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.554,
+     "escala": 0.88,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.73,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 20.73,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "envergonhado",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7009,
+     "y": 0.5645,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.09,
+       "faz": "pula",
+       "altura": 0.02
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": 21.65,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite, cama e janela com chuva e luz de rua, abajur aceso, tapete, escrivaninha",
+   "liga_com": "É por isso que (corte seco para o quadro 0 igual: a moça surpresa ao lado do carrinho cheio, contador 47; emenda na primeira fala)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_super",
+     "x": 0.4885,
+     "y": 0.7282,
+     "escala": 1.25,
+     "camada": "meio",
+     "acoes": [],
+     "n": 47,
+     "sombra": false
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.554,
+     "escala": 0.88,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.008
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#2FA59A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "msgs",
+     "n": 3
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7009,
+     "y": 0.546,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.012
+      }
+     ]
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.115,
+     "texto": "QUANTOS ITENS NO SEU?",
+     "tam": 88,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 21.65,
+     "faz": "soco",
+     "forca": 0.05,
+     "som": "impacto",
+     "volume": 0.5
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.76,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.640000000000001,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   13.370000000000001,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.03,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   19.81,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   21.529999999999998,
+   0.2
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}

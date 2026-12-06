@@ -1,0 +1,57 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "abertura": "A2",
+ "pilar": "M",
+ "aposta": "seguro",
+ "tema": "12.12 (sábado, 12/12/2026) e a corrida de promoções de Natal: o carrinho cheio de coisas que a gente só compra 'quando baixar'",
+ "titulo": "Seu carrinho não é lista. É um museu 🛒",
+ "titulo_en": "Your cart isn't a list. It's a museum 🛒",
+ "angulo": "Primeiro M do canal sobre o carrinho esquecido do app: o carrinho vira um museu de coisas que esperam baixar, e cada fala troca de lugar (quarto, museu, rua de lojas, vitrine de tênis, sala de Natal) em vez de ficar numa sala só como o GTA de ontem.",
+ "pauta": {
+  "id": "m-1212-carrinho-museu",
+  "familia": "M-MOMENTO",
+  "fonte": "assunto do momento (campanha 12.12 de 12/12/2026; brief do Diretor de 06/12)",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 2, "bar": 2, "virada": 1}
+ },
+ "hashtags": ["#PipoPop", "#shorts", "#1212", "#promoção", "#carrinhodecompras"],
+ "loop": [
+  "E o carrinho enche de novo. É por isso que",
+  "Seu carrinho não é lista de compras."
+ ],
+ "pergunta_tela": "QUANTOS ITENS NO SEU?",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "Promoção de fim de ano todo canal fala; o nosso não fala de desconto, fala do carrinho de 47 itens que vira museu, com a Pipo de guia de museu e cada fala num lugar novo. Nada de 'dicas para economizar'.",
+  "2_sentimento": "Nos 2 s: susto de reconhecimento (moça surpresa com o carrinho transbordando no quarto). No fim: riso de culpa ('sou eu') e o loop que recomeça o carrinho cheio.",
+  "3_reconhecivel": "O carrinho do app com dezenas de itens parados, o tênis que você viu mais barato em março, o app piscando promoção e a caixa chegando perto da árvore de Natal.",
+  "4_precisa_quer_nem_sabe": "Quer: todo mundo está com o app aberto esperando o 12.12; nem sabe que quer rir do próprio carrinho.",
+  "5_quem_manda_para_quem": "Para a amiga, o irmão ou o par que vive com o carrinho lotado e diz 'só vou comprar quando baixar'."
+ },
+ "melhoria_aplicada": "Escada (ponto fraco 'cenário parado enquanto o assunto muda'): TROCA de ambiente a cada assunto, 5 lugares para 6 falas (quarto à noite -> museu do carrinho -> rua de lojas -> vitrine de tênis -> sala de Natal -> quarto do quadro 0), cada cena com 'lugar' e 'liga_com' e o objeto que a fala cita desenhado e apoiado (carrinho no chão, itens em pedestais, placas nas fachadas, tênis na prateleira, caixa debaixo da árvore). A Pipo atravessa os lugares (cruza a porta, sai pela vitrine) para a troca ser ação e não só corte. Métrica: % visto acima de 57% (mediana C/M) e sem queda na curva em 0:04-0:08 (troca do 1º para o 2º lugar).",
+ "ideia_visual": [
+  {"cena": 0, "lugar": "quarto à noite, cama e janela com luz de rua, abajur aceso", "liga_com": "Seu carrinho não é lista de compras. É um museu.", "acao": "QUADRO 0: moça (~40% da altura) SURPRESA, celular na mão, ao lado de um carrinho de supermercado DESENHADO de verdade, apoiado no chão do quarto, transbordando de caixas, roupas, um tênis, uma air fryer genérica; contador '47' na alça do carrinho. Pipo espiga sentada na beira da cama, de olho no carrinho. Texto 'NÃO É LISTA' até 0,3 s. Corte seco."},
+  {"cena": 1, "lugar": "salão de museu: piso de madeira, cordão de veludo, quadros na parede", "liga_com": "Quarenta e sete itens, todos esperando baixar.", "acao": "a Pipo entra pela porta do salão de guia de museu; os itens do carrinho estão em pedestais com plaquinha ('AIR FRYER, desde março', 'TÊNIS, desde abril', 'LUMINÁRIA, desde sempre'); um item tem teia de aranha; contador '47' na parede como placa de sala; a moça atrás do cordão, cara de culpa."},
+  {"cena": 2, "lugar": "rua de lojas à noite, fachadas com luzinhas de Natal", "liga_com": "Aí chega o doze do doze, sábado: Shopee, Mercado Livre, Amazon, Magalu, todo app piscando.", "acao": "quatro fachadas desenhadas com o NOME em letra simples e cores genéricas (NUNCA logo ou identidade visual das marcas), cada uma acende ao ser falada; um outdoor '12.12' pisca; folhinha de calendário presa num poste em 'SÁB 12'; a moça caminha pela calçada com o celular vibrando."},
+  {"cena": 3, "lugar": "vitrine de loja de tênis, prateleira com spot de luz", "liga_com": "E aquele tênis que você viu em março? Tá mais caro.", "acao": "o tênis do museu na prateleira com etiqueta pendurada; a etiqueta vira mostrando um número MAIOR (sem R$ falado); a Pipo encosta o nariz no vidro, INFLA em 'março' e ESTOURA em 'caro' (estouro alto, flash quente); a pipoca bate no vidro. Forma pipoca daqui em diante."},
+  {"cena": 4, "lugar": "sala com árvore de Natal acesa, tapete e sofá", "liga_com": "Você compra mesmo assim, porque agora é Natal.", "acao": "a moça abraça uma caixa de entrega desenhada (fita, etiqueta) e põe debaixo da árvore, rindo de culpa; a pipoca Pipo pula para cima da caixa com gorrinho/acessório."},
+  {"cena": 5, "lugar": "o mesmo quarto, o mesmo enquadramento do quadro 0", "liga_com": "E o carrinho enche de novo. É por isso que", "acao": "o contador do carrinho sobe de 46 para 47, 48, 52; itens novos caem no carrinho; corte seco para o quadro 0 igual (moça surpresa). Texto 'QUANTOS ITENS NO SEU?' no último 1,5 s. Sem fade, música só corta."}
+ ],
+ "lines": [
+  {"text": "Seu carrinho não é lista de compras. É um museu.", "pause": 0.12,
+   "shot": "QUADRO 0 (quarto à noite): moça (~40% da altura) SURPRESA com o celular ao lado de um carrinho desenhado transbordando, contador '47'; Pipo espiga na cama; texto 'NÃO É LISTA' até 0,3 s. Corte seco."},
+  {"text": "Quarenta e sete itens, todos esperando baixar.", "pause": 0.1,
+   "shot": "salão de museu: itens em pedestais com plaquinha 'desde março'; Pipo guia entra pela porta; teia num item; moça atrás do cordão."},
+  {"text": "Aí chega o doze do doze, sábado: Shopee, Mercado Livre, Amazon, Magalu, todo app piscando.", "pause": 0.1,
+   "shot": "rua de lojas à noite: 4 fachadas com o nome em letra simples (sem logo) acendendo uma a uma; outdoor '12.12'; folhinha 'SÁB 12' num poste."},
+  {"text": "E aquele tênis que você viu em março? Tá mais caro.", "pause": 0.1,
+   "shot": "vitrine de tênis: etiqueta vira para número maior; Pipo com nariz no vidro INFLA em 'março' e ESTOURA em 'caro'."},
+  {"text": "Você compra mesmo assim, porque agora é Natal.", "pause": 0.1,
+   "shot": "sala com árvore: moça põe a caixa de entrega debaixo da árvore, rindo de culpa; pipoca Pipo pula na caixa."},
+  {"text": "E o carrinho enche de novo. É por isso que", "pause": 0.0,
+   "shot": "quarto do quadro 0: contador 47 -> 52, itens caem no carrinho; corte seco para o quadro 0. 'QUANTOS ITENS NO SEU?' no último 1,5 s."}
+ ]
+}
