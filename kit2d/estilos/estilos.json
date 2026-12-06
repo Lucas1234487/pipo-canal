@@ -180,13 +180,29 @@
   {
    "id": "hq_quadrinho",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "herói",
     "monstro na cidade",
     "ação",
     "humor"
-   ]
+   ],
+   "trilha": "procedural:ambiente_quadrinho",
+   "sfx": {
+    "pow": "procedural:tapa",
+    "crash": "procedural:tum",
+    "whoosh": "procedural:whoosh",
+    "pop": "procedural:pop",
+    "ding": "procedural:ding",
+    "boing": "procedural:boing",
+    "thump": "procedural:thump",
+    "pagina": "procedural:pagina_pop",
+    "entra": "procedural:pagina_pop",
+    "painel": "procedural:click",
+    "revela": "procedural:riser",
+    "risco": "procedural:riscar"
+   },
+   "acessorio_pipo": "capuz_heroi"
   },
   {
    "id": "vhs_analog_horror",

@@ -136,9 +136,24 @@ def coroa_papelao(ctx, escala):
         ctx.arc(x, y, 6, 0, 2 * math.pi); ctx.set_source_rgb(*luz); ctx.fill()
 
 
+def capuz_heroi(ctx, escala):
+    """Capuz de heroi de HQ (vermelho com orelhas pontudas e raio amarelo): cobre o cabelo de milho. Origem = topo da cabeca."""
+    verm, ouro = hexc("#D62839"), hexc("#FFD43B")
+    ctx.translate(0, 40); ctx.scale(1.25, 1.0)
+    _sombra_chapeu(ctx, 0, 8, 150, 24, 0.3)
+    capuz = [(-128, 8), (-136, -46), (-120, -112), (-100, -170), (-70, -112), (-30, -128), (30, -128), (70, -112), (100, -170), (120, -112), (136, -46), (128, 8)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, capuz, False); ctx.close_path(); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    ctx.move_to(*capuz[0]); [ctx.line_to(*p) for p in capuz[1:]]; ctx.close_path()
+    ctx.set_source_rgb(*verm); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
+    ctx.move_to(-128, 8); ctx.curve_to(-60, 30, 60, 30, 128, 8); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()   # borda de baixo do capuz
+    raio = [(10, -112), (-26, -58), (-4, -58), (-18, -12), (28, -72), (4, -72), (24, -112)]
+    ctx.move_to(*raio[0]); [ctx.line_to(*p) for p in raio[1:]]; ctx.close_path()
+    ctx.set_source_rgb(*ouro); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
-              "coroa_papelao": coroa_papelao}
+              "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
