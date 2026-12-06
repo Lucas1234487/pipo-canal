@@ -1,0 +1,69 @@
+{
+  "estilo": "neon_cinema",
+  "estilos_candidatos": [
+    "vhs_analog_horror",
+    "neon_cinema"
+  ],
+  "pilar": "H",
+  "abertura": "A2",
+  "titulo": "Esse Papai Noel saiu do lugar 🎅",
+  "titulo_en": "This Santa moved 🎅",
+  "descricao": "Seu Papai Noel de enfeite não sai do lugar. Esse saiu.\nVocê ficava na sala? Responde aqui 👇\nFicção: releitura de Natal de uma lenda urbana famosa da internet (a babá e a estátua do palhaço). Nada aqui aconteceu de verdade. #PipoPop #shorts #creepypasta #natal #terror",
+  "descricao_en": "Your Santa decoration stays put. This one didn't.\nWould you stay in that living room? Tell us 👇\nFiction: a Christmas retelling of one of the internet's best-known urban legends (the babysitter and the clown statue). No real events. #PipoPop #shorts #creepypasta #christmas #scarystories",
+  "hashtags": [
+    "#PipoPop",
+    "#shorts",
+    "#creepypasta",
+    "#natal",
+    "#terror"
+  ],
+  "comentario_fixado": "Seja sincero: você ficava na sala ou saía correndo com o gato? 🎅 Marca aquele amigo que tem Papai Noel de tamanho real em casa 👇",
+  "interacao": "fim_comentario ('VOCÊ FICAVA NA SALA?' na tela no último 1,5 s) + fecho da Pipo (curte e segue); comentário fixado com dilema + marcação",
+  "humor": "nenhum",
+  "aposta": "ousado",
+  "tema": "Creepypasta de Natal: releitura da lenda urbana da 'estátua do palhaço' (a babá que pede para cobrir a estátua e ouve que a casa não tem estátua nenhuma), trocada por um Papai Noel de tamanho real ao lado da árvore, numa casa onde a moça cuida do gato da vizinha",
+  "emocao": "arrepio de estranhamento no quadro 0, gelo na resposta da vizinha, arrepio na nuca no gato chiando para trás dela",
+  "reconhecivel": "Papai Noel de enfeite, pisca-pisca, cuidar do gato do vizinho, mensagem que demora",
+  "meme": "nenhum",
+  "erro_proposital": "nenhum",
+  "foto_real": false,
+  "voz": "pt-BR-AntonioNeural",
+  "estilo_motivo": "Neon cinema: a sala só é iluminada pelo pisca-pisca, e o brilho neon (vermelho, verde, ciano, magenta) que pulsa e apaga É a regra escondida da história (ele só anda no escuro); o fundo escuro com contornos em glow deixa o Papai Noel legível como silhueta de cinema de suspense, e o número de capítulo pequeno no canto ('CENA 1... 23:41') marca o relógio da noite avançando. Candidato perdedor: vhs_analog_horror (gravação encontrada). Não repete os estilos já usados hoje (maquete, isometrico_lofi, infografico_vintage, aquarela).",
+  "acessorio_pipo": "oculos_3d (óculos 3D de cinema, de papel com lente vermelha e ciano: a Pipo assiste ao 'filme de terror' da sala como espectadora e reage)",
+  "melhoria_aplicada": "Lições do Lucas de 06/12 e reprovação do H 'última frase' ('sem pé na cabeça'): (1) COERÊNCIA escrita no campo 'coerencia': cada fala causa a próxima, uma personagem adulta, uma sala, uma noite com relógio que só avança, nenhum salto de idade ou de tempo; (2) a Pipo nunca sobre ou na frente de ninguém: no chão ao lado da caminha do gato e no tapete, plano declarado, sombra própria; (3) ESCALA em cada cena (Bia 1,65 m ~40-60% do quadro; Papai Noel 1,80 m, MAIS ALTO que ela; árvore 2,0 m; sofá 0,9 m de encosto; gato 0,25 m; Pipo espiga ~1/4 da Bia); (4) camadas frente/meio/fundo em cada cena, tudo apoiado no piso com sombra; (5) mesmo cenário (a sala) do começo ao fim, mudando enquadramento e luz, para o público acompanhar a distância do Papai Noel. Métrica: % visto do H acima de 47% (teto dos H) e sem queda em 0:20-0:30 (antes da resposta).",
+  "vs_anterior": "2026-12-05_H",
+  "pauta": {
+    "id": "nova:h-creepy-papai-noel",
+    "familia": "H-LENDA",
+    "familia_pedida": "H-CREEPY (não existe em kit/pauta.py; usada a mais próxima: lenda urbana/creepypasta)",
+    "pedido_lucas": true,
+    "fonte": "pedido do Lucas (06/12: uma creepypasta, releitura de uma conhecida; substitui o H 'última frase')",
+    "historia_base": "lenda urbana 'a babá e a estátua do palhaço' (Snopes, folklore.usc.edu): estrutura e arrepio; personagens, lugar, objeto, regra e final próprios",
+    "atencao": {
+      "aposta": 2,
+      "provado": 2,
+      "nome": 2,
+      "bar": 2,
+      "virada": 2
+    }
+  },
+  "substitui": "H 'última frase' (reprovado pelo Lucas: 'sem pé na cabeça')",
+  "horario_sugerido": "2026-12-06 19:09",
+  "alturas_px": {
+    "escala": "326 px = 1 m",
+    "bia": 538,
+    "papai_noel": 587,
+    "arvore": 652,
+    "sofa_encosto": 293,
+    "rack": 190,
+    "abajur": 489,
+    "gato": 92,
+    "pipo": 131,
+    "relogio_diametro": 168,
+    "caminha": 40,
+    "gorro": 56,
+    "bota": 150
+  },
+  "estilo_implementacao": "kit2d/estilos/neon_lugares.py (sala de Natal em neon_cinema: tira de filme, CENA N, hora, glow ciano/magenta, pisca-pisca como luz que muda a cena) + oculos_3d em acessorios.py",
+  "abaixo_do_qa": true
+}

@@ -1,0 +1,2327 @@
+{
+ "paleta": "noite",
+ "musica": "procedural:ambiente_misterio",
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [
+  [
+   27.97,
+   31.11
+  ]
+ ],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Seu Papai Noel de enfeite não sai do lugar. Esse saiu. (quadro 0: Bia assustada olha o Papai Noel de 1,80 m; marca dos pés onde ele estava; Pipo no tapete ao lado da caminha)",
+   "zoom": 1.35,
+   "cx": 0.4074,
+   "cy": 0.5599,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 50
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.4444,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "pegadas",
+     "tipo": "nl_pegadas",
+     "x": 0.6898,
+     "y": 0.7578,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "marca desenhada no tapete (pelo amassado)",
+     "sombra": false
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1759,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.006
+      }
+     ],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "assento": false,
+     "segura": "celular",
+     "tela": "apagada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2407,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.01
+      }
+     ],
+     "acessorio": "oculos_3d"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.4667,
+     "y": 0.4006,
+     "texto": "ESSE SAIU DO LUGAR",
+     "tam": 46,
+     "cor": "#FF2BD6",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.35,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "titulo": "CENA 1",
+   "subtitulo": "23:50"
+  },
+  {
+   "em": 4.27,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "A Bia cuidava do gato da vizinha, que viajou no Natal (Bia de pé põe ração nos potes; chaves da vizinha com chaveiro de avião no rack; o gato não vem comer, olha para o canto)",
+   "zoom": 1.35,
+   "cx": 0.3519,
+   "cy": 0.5781,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 41
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.6231,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "pose": "em_pe",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 2",
+   "subtitulo": "23:41"
+  },
+  {
+   "em": 7.59,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Na sala, do lado da árvore, tinha um Papai Noel do tamanho de gente (plano aberto: árvore de 2,0 m, Papai Noel de 1,80 m no tapete, Bia sentada no sofá)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.4948,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 41
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.6852,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.4
+      }
+     ],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.82,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 3",
+   "subtitulo": "23:41"
+  },
+  {
+   "em": 11.78,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "O gato passou a noite embaixo do sofá, chiando pra ele (nível do chão: o gato arrepiado olha as botas ao fundo; a Pipo no chão ao lado)",
+   "zoom": 1.75,
+   "cx": 0.5556,
+   "cy": 0.599,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 42
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.6852,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.27,
+       "faz": "treme",
+       "dur": 0.9,
+       "forca": 0.012
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4167,
+     "y": 0.7698,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.27,
+       "faz": "treme",
+       "dur": 0.8,
+       "forca": 0.012
+      }
+     ],
+     "acessorio": "oculos_3d"
+    },
+    {
+     "id": "fff",
+     "tipo": "texto",
+     "x": 0.4413,
+     "y": 0.5761,
+     "texto": "FFF",
+     "tam": 37,
+     "cor": "#00E5FF",
+     "acoes": [
+      {
+       "em": 14.27,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 15.37,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "CENA 4",
+   "subtitulo": "23:42"
+  },
+  {
+   "em": 15.35,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "O pisca-pisca apagava, acendia, e o Papai Noel estava um passo mais perto (piscada 1: ele está 740 px, um passo mais perto do sofá; nunca visto andando)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.4948,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 43
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       16.16,
+       16.5
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.6852,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 5",
+   "subtitulo": "23:43",
+   "escuro": [
+    [
+     16.16,
+     16.5
+    ]
+   ]
+  },
+  {
+   "em": 16.5,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "O pisca-pisca apagava, acendia, e o Papai Noel estava um passo mais perto (piscada 2: ele está 640 px, um passo mais perto do sofá; nunca visto andando)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.4948,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 44
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       16.5,
+       16.8
+      ],
+      [
+       17.26,
+       17.6
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.5926,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 6",
+   "subtitulo": "23:44",
+   "escuro": [
+    [
+     16.5,
+     16.8
+    ],
+    [
+     17.26,
+     17.6
+    ]
+   ]
+  },
+  {
+   "em": 17.6,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "O pisca-pisca apagava, acendia, e o Papai Noel estava um passo mais perto (piscada 3: ele está 555 px, um passo mais perto do sofá; nunca visto andando)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.4948,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 45
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       17.6,
+       17.9
+      ],
+      [
+       19.55,
+       19.89
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.5139,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 7",
+   "subtitulo": "23:45",
+   "escuro": [
+    [
+     17.6,
+     17.9
+    ],
+    [
+     19.55,
+     19.89
+    ]
+   ]
+  },
+  {
+   "em": 19.89,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Ela riu de nervoso e mandou mensagem pra vizinha (Bia sentada no sofá, a luz da tela no rosto; Papai Noel atrás, mais perto)",
+   "zoom": 1.6,
+   "cx": 0.3056,
+   "cy": 0.575,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 47
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       19.89,
+       20.23
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.4444,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "potes",
+     "tipo": "nl_potes",
+     "x": 0.6389,
+     "y": 0.7891,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.58,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "gargalhada",
+     "olhar": "celular",
+     "pose": "sentado",
+     "assento": false,
+     "segura": "celular",
+     "tela": "msgs"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 8",
+   "subtitulo": "23:47",
+   "escuro": [
+    [
+     19.89,
+     20.23
+    ]
+   ]
+  },
+  {
+   "em": 22.73,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Posso cobrir o Papai Noel? Ele fica me encarando. (a mensagem no celular dela; Papai Noel ao fundo, mais perto)",
+   "zoom": 1.5,
+   "cx": 0.3056,
+   "cy": 0.5651,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 49
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.4444,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "zap",
+     "tipo": "nl_zap",
+     "x": 0.2315,
+     "y": 0.4818,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.87,
+       "faz": "muda",
+       "prop": "p",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "tela do celular em destaque (cartão de conversa)",
+     "msg": "Posso cobrir o Papai Noel? Ele fica me encarando.",
+     "p": 0.0
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "celular",
+     "pose": "sentado",
+     "assento": false,
+     "segura": "celular",
+     "tela": "msgs"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 9",
+   "subtitulo": "23:49"
+  },
+  {
+   "em": 26.43,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "A resposta demorou um minuto inteiro. (close da Bia com o relógio de parede ao fundo: 23:52 passa para 23:53)",
+   "zoom": 1.6,
+   "cx": 0.3704,
+   "cy": 0.5417,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.17,
+       "faz": "muda",
+       "prop": "min",
+       "para": 53.0,
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "relogio preso na parede",
+     "min": 52.0
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.4444,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 27.17,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "assento": false,
+     "segura": "celular",
+     "tela": "msgs"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 10",
+   "subtitulo": "23:52"
+  },
+  {
+   "em": 28.82,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Que Papai Noel? A gente não tem Papai Noel. (a resposta no celular; a Pipo no chão infla e estoura em 'não tem'; flash neon magenta)",
+   "zoom": 1.5,
+   "cx": 0.3056,
+   "cy": 0.5651,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 53
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "noel",
+     "tipo": "nl_noel",
+     "x": 0.4444,
+     "y": 0.75,
+     "escala": 1.06,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.2
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "zap",
+     "tipo": "nl_zap",
+     "x": 0.2315,
+     "y": 0.4818,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "tela do celular em destaque (cartão de conversa)",
+     "msg": "Posso cobrir o Papai Noel? Ele fica me encarando.",
+     "resp": "Que Papai Noel? A gente não tem Papai Noel.",
+     "p": 1.0
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "pose": "sentado",
+     "assento": false,
+     "segura": "celular",
+     "tela": "msgs"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1944,
+     "y": 0.7578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 28.96,
+       "faz": "escala",
+       "para": 0.29,
+       "dur": 2.169999999999998,
+       "curva": "suave"
+      },
+      {
+       "em": 28.96,
+       "faz": "treme",
+       "dur": 2.169999999999998,
+       "forca": 0.02
+      },
+      {
+       "em": 31.13,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 31.13,
+     "faz": "flash",
+     "cor": "#FF2BD6"
+    }
+   ],
+   "titulo": "CENA 11",
+   "subtitulo": "23:53"
+  },
+  {
+   "em": 32.54,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Ela olhou pro canto. Só tinha o gorro, caído no tapete. (o canto vazio: só o gorro e a marca dos pés; Bia de pé, imóvel; pipoca da Pipo no chão)",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.5068,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 55
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gorro",
+     "tipo": "nl_gorro",
+     "x": 0.6111,
+     "y": 0.7562,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pegadas",
+     "tipo": "nl_pegadas",
+     "x": 0.6898,
+     "y": 0.7578,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "marca desenhada no tapete (pelo amassado)",
+     "sombra": false
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.2407,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7667,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 12",
+   "subtitulo": "23:55"
+  },
+  {
+   "em": 36.78,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "O pisca-pisca apagou de novo. (tudo escuro, só o brilho fraco do contorno; relógio 23:58; silêncio)",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.5068,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 58
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       0,
+       99
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gorro",
+     "tipo": "nl_gorro",
+     "x": 0.6111,
+     "y": 0.7562,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.2407,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7667,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "acessorio": "oculos_3d"
+    }
+   ],
+   "titulo": "CENA 13",
+   "subtitulo": "23:58",
+   "tudo_escuro": true
+  },
+  {
+   "em": 38.74,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "E o gato, que chiava pro canto, agora chiava pra trás dela. (a Bia de medo, o gato arrepiado logo atrás dela chiando; uma bota preta pequena entra no último fio de luz, sem corpo)",
+   "zoom": 1.45,
+   "cx": 0.4352,
+   "cy": 0.526,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [
+      [
+       0,
+       99
+      ]
+     ],
+     "desligado": false
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.5,
+     "y": 0.7083,
+     "escala": 0.22,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 41.79,
+       "faz": "treme",
+       "dur": 1.4,
+       "forca": 0.014
+      }
+     ],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "assustado",
+     "pose": "agachado",
+     "olhar": "dir"
+    },
+    {
+     "id": "bia",
+     "tipo": "humano",
+     "x": 0.4352,
+     "y": 0.6127,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [],
+     "sombra_larg": 1.3,
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#E0457B",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "assento": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.25,
+     "y": 0.7761,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "acessorio": "oculos_3d"
+    },
+    {
+     "id": "bota",
+     "tipo": "nl_bota",
+     "x": 0.5926,
+     "y": 0.7552,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "fff2",
+     "tipo": "texto",
+     "x": 0.5786,
+     "y": 0.7212,
+     "texto": "FFF",
+     "tam": 41,
+     "cor": "#FF2BD6",
+     "acoes": [
+      {
+       "em": 41.18,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "CENA 14",
+   "subtitulo": "23:58",
+   "tudo_escuro": true
+  },
+  {
+   "em": 42.83,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal a noite, so a luz do pisca-pisca da arvore",
+   "liga_com": "Curte e segue, que a Pipo vai deixar a luz acesa. (abajur de chão aceso, pisca-pisca desligado; a Pipo no tapete ao lado do gorro; o gato sai de baixo do sofá)",
+   "zoom": 1.15,
+   "cx": 0.5185,
+   "cy": 0.5078,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "nl_relogio",
+     "x": 0.5741,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio preso na parede",
+     "min": 59
+    },
+    {
+     "id": "sofa",
+     "tipo": "nl_sofa",
+     "x": 0.1852,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rack",
+     "tipo": "nl_rack",
+     "x": 0.5926,
+     "y": 0.7005,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "chaves": 1
+    },
+    {
+     "id": "arvore",
+     "tipo": "nl_arvore",
+     "x": 0.838,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "escuro": [],
+     "desligado": true
+    },
+    {
+     "id": "caminha",
+     "tipo": "nl_caminha",
+     "x": 0.088,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gorro",
+     "tipo": "nl_gorro",
+     "x": 0.6111,
+     "y": 0.7562,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "gato",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6994,
+     "escala": 0.22,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "gato",
+     "vista": "frente",
+     "cor": "#9AA3B8",
+     "cor2": "#F2F2F8",
+     "expressao": "neutro",
+     "pose": "parado",
+     "olhar": "dir"
+    },
+    {
+     "id": "abajur",
+     "tipo": "nl_abajur",
+     "x": 0.7407,
+     "y": 0.7292,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "acesa": 1.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7188,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 42.96,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      },
+      {
+       "em": 44.95,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      }
+     ],
+     "forma": "pipoca",
+     "acessorio": "oculos_3d"
+    },
+    {
+     "id": "tf",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.7861,
+     "texto": "VOCÊ FICAVA NA SALA?",
+     "tam": 59,
+     "cor": "#FF2BD6",
+     "acoes": [
+      {
+       "em": 44.21,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "CENA 15",
+   "subtitulo": "23:59",
+   "modo": "abajur"
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   14.27,
+   0.25
+  ],
+  [
+   "zumbido",
+   16.2,
+   0.4
+  ],
+  [
+   "zumbido",
+   17.5,
+   0.4
+  ],
+  [
+   "zumbido",
+   19.3,
+   0.4
+  ],
+  [
+   "thump",
+   16.5,
+   0.5
+  ],
+  [
+   "thump",
+   17.6,
+   0.5
+  ],
+  [
+   "pop",
+   7.63,
+   0.4
+  ],
+  [
+   "ding",
+   22.87,
+   0.35
+  ],
+  [
+   "ding",
+   28.86,
+   0.35
+  ],
+  [
+   "impacto2",
+   31.13,
+   0.9
+  ],
+  [
+   "zumbido",
+   37.32,
+   0.5
+  ],
+  [
+   "whoosh",
+   41.18,
+   0.3
+  ],
+  [
+   "coracao",
+   26.67,
+   0.6
+  ],
+  [
+   "riser",
+   27.37,
+   0.35
+  ],
+  [
+   "pop",
+   44.95,
+   0.5
+  ]
+ ],
+ "estilo": "neon_cinema"
+}
