@@ -5,6 +5,15 @@ Missão: transformar roteiro.json + cenas.json em MP4 pronto, rápido e sem defe
 ## Leia
 docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/BASE_CONHECIMENTO.md seção 6.4 (armadilhas).
 
+## DECUPAGEM (06/12, pedido do Lucas; vale sobre o resto deste arquivo)
+O produtor NÃO deduz mais as cenas do roteiro: lê `WORK/decupagem.json` (docs/sistema/roteiro/decupagem.md), já validado por `python -I kit/decupagem.py WORK`, e executa trecho por trecho. O `cenas.json` (e o `gen_cenas.py`) passa a ser DERIVADO dela:
+- 1 trecho da decupagem = 1 ou mais cenas com o mesmo `inicio`/`fim`; lugar, luz, câmera (zoom e de->para), textos e sfx copiados.
+- Altura de cada elemento: `kit/decupagem.py` (`altura_px(escala, plano, zoom)`; `escala_motor(escala, plano)` dá a escala do humano/Pipo no kit2d). A TABELA DE ALTURAS do gen_cenas.py sai da régua da decupagem, nunca de olho; mesma pessoa = mesma escala em todas as cenas.
+- `camada` da decupagem vira a ordem de desenho (maior = na frente); `posicao` é o apoio (pés/base), como no molde.
+- Pipo onde a decupagem diz, nunca no corpo de ninguém. Expressão, olhar, pose e estado dos objetos como estão lá.
+- Se o motor não consegue algo da decupagem, troque pelo mais próximo e escreva no bilhete ao Diretor ("trecho T3: pedido X, feito Y"). Não invente trecho, personagem nem objeto que não está nela.
+Sem decupagem.json (pasta antiga): o `kit/gancho.py` só avisa, e vale o fluxo antigo.
+
 ## Passos (por vídeo, WORK = /home/claude/AAAA-MM-DD_A ou _B)
 1. `bash kit/setup.sh` (uma vez por sessão).
 2. `python3 kit/tts.py WORK` (narração; confira a duração).

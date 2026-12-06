@@ -14,11 +14,14 @@ Para H e C também cobra o bloco "pauta" do banco (kit/pauta.py, docs/sistema/09
 Roteirista novo (06/12, docs/sistema/roteiro/): cobra o bloco "contrato" (gênero da lista fechada), o "loop" em todo pilar
 e reprova verbo de pedido (comenta, curte, compartilha, marca, salva, manda pra quem, vota...) na fala final,
 no texto de tela da última cena e no pedido_pipo (kit/contrato_roteiro.py).
+Decupagem (06/12, docs/sistema/roteiro/decupagem.md): com WORK/decupagem.json, roda kit/decupagem.py (FALHA se inválida);
+sem ele, AVISO (o roteirista entrega na 2ª passada, depois do juiz).
 Rode duas vezes: com só o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render)."""
 import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import contrato_roteiro  # noqa: E402  roteirista novo (06/12)
+import decupagem  # noqa: E402  2ª passada do roteirista (06/12): decupagem.json
 
 MAX_PALAVRAS_CM = 62        # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
 FECHO_MORTO = ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo")
@@ -48,10 +51,10 @@ def checa(pasta, pilar=None):
     rp = os.path.join(pasta, "roteiro.json")
     if not os.path.exists(rp):
         return ["sem roteiro.json"], [], []
-    r = json.load(open(rp))
+    r = json.load(open(rp, encoding="utf-8"))
     if not pilar:
         try:
-            m = json.load(open(os.path.join(pasta, "meta.json")))
+            m = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
             pilar = m.get("pilar")
         except Exception:
             pass
@@ -94,6 +97,12 @@ def checa(pasta, pilar=None):
     cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
     cf, cw, co = contrato_roteiro.checa(r, cenas, pilar)
     falhas += cf; avisos += cw; oks += co
+    # decupagem (06/12, pedido do Lucas): 2ª passada do roteirista; o produtor executa a partir dela
+    if os.path.exists(os.path.join(pasta, "decupagem.json")):
+        df, dw, do = decupagem.checa_pasta(pasta)
+        falhas += [f"decupagem: {x}" for x in df]; avisos += [f"decupagem: {x}" for x in dw]; oks += [f"decupagem: {x}" for x in do]
+    else:
+        avisos.append("sem decupagem.json: o roteirista escreve na 2ª passada, com a história aprovada (docs/sistema/roteiro/decupagem.md)")
     # pauta forte do banco (H e C, pedido do Lucas 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
     if pilar in ("H", "C"):
         import pauta as _pauta

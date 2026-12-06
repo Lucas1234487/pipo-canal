@@ -19,6 +19,11 @@ Escreva o roteiro com **docs/sistema/roteiro/** (README.md diz como montar): `nu
 - Comentário fixado "puxa marcação": só no YouTube, e por `textos_por_rede.md`.
 Continua valendo: ABERTURA A2 (é o G1-G4 do núcleo), PAUTA DO BANCO, CURTO EM LOOP (duração e palavras do C/M), Voz e pronúncia, fatos com 2 fontes, Pipo estoura, ângulo único, hashtags, "aposta".
 
+## DECUPAGEM: 2ª PASSADA DO ROTEIRISTA (06/12, pedido do Lucas)
+Depois que o juiz aprova a história, o MESMO roteirista (Opus) escreve `WORK/decupagem.json` com a história fechada, sem mudar fala: por trecho de tempo (não necessariamente "cena"), tudo o que compõe a tela (enquadramento, câmera de->para, lugar e luz, cada elemento com escala na RÉGUA ÚNICA adulto = 1,0, plano frente/meio/fundo, camada, posição, pose, expressão, olhar, movimento, estado dos objetos; texto de tela, sfx, liga_com, foco_espectador, onde está a Pipo e o gesto final dela no loop). Cast no topo com escala base, roupa/cor e folha de poses. Formato, regras e exemplo: **docs/sistema/roteiro/decupagem.md**.
+`python -I kit/decupagem.py <WORK>` (0 = passa) e `kit/gancho.py` (AVISO sem o arquivo, FALHA se inválido): trechos cobrindo a fala inteira sem buraco nem sobreposição, escala plausível e igual à do cast, adulto nunca menor que criança, Pipo nunca no corpo de ninguém, folha de poses de todo o cast, último trecho com o gesto da Pipo e o loop emendando no 1º. O produtor não deduz mais as cenas: o `cenas.json` é derivado da decupagem.
+Entrega do roteirista passa a ser: roteiro.json (1ª passada) + decupagem.json (2ª passada) + fatos.md.
+
 ## ABERTURA A2 (desde 03/12, experimento E3; vale sobre "gancho" em todo o resto deste arquivo)
 Base: 24 shorts lidos no YouTube Studio em 02/12 (dados/yt_retencao_2026-12-02.csv). Os que mais ficaram (60 a 68% "stayed to watch") abriam com fala em 2ª pessoa sobre algo que quem assiste vive, uma contradição curta e um rosto com emoção na tela no quadro 0. Os que menos ficaram (28 a 45%) abriam com número, dinheiro, data, ordem ("Tira print"), desconhecido em 3ª pessoa ("A tia comprou") ou infográfico sem rosto.
 Fala (1ª linha):

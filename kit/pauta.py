@@ -33,11 +33,11 @@ OBRIGATORIOS = ("aposta", "provado")   # zero em qualquer um destes reprova, mes
 def carregar(caminho=BANCO):
     if not os.path.exists(caminho):
         return []
-    return [json.loads(l) for l in open(caminho) if l.strip()]
+    return [json.loads(l) for l in open(caminho, encoding="utf-8") if l.strip()]
 
 
 def salvar(pautas, caminho=BANCO):
-    with open(caminho, "w") as f:
+    with open(caminho, "w", encoding="utf-8") as f:
         for p in pautas:
             f.write(json.dumps(p, ensure_ascii=False) + "\n")
 
@@ -139,7 +139,7 @@ def checa_roteiro(r, pilar, pautas=None):
 
 def _pilar_da_pasta(pasta):
     try:
-        return json.load(open(os.path.join(pasta, "meta.json"))).get("pilar")
+        return json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8")).get("pilar")
     except Exception:
         return os.path.basename(os.path.normpath(pasta))[-1:]
 
@@ -184,7 +184,7 @@ def main(a):
     if cmd == "checa":
         pasta = a[1]
         pilar = a[a.index("--pilar") + 1] if "--pilar" in a else _pilar_da_pasta(pasta)
-        r = json.load(open(os.path.join(pasta, "roteiro.json")))
+        r = json.load(open(os.path.join(pasta, "roteiro.json"), encoding="utf-8"))
         f, w, o = checa_roteiro(r, pilar, pautas)
         for x in o: print("OK    ", x)
         for x in w: print("AVISO ", x)

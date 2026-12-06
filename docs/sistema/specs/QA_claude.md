@@ -1,5 +1,5 @@
 # QA-Claude (revisor final; agente NOVO, que não fez o vídeo)
-Recebe só o vídeo pronto: WORK/upload.mp4, roteiro.json, fatos.md, meta.json, qa_sheet_pt.jpg, avaliacao_gemini.md (se já existir).
+Recebe só o vídeo pronto: WORK/upload.mp4, roteiro.json, decupagem.json (se existir), fatos.md, meta.json, qa_sheet_pt.jpg, avaliacao_gemini.md (se já existir).
 Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REPROVA:
 1. Piso de 02_GUARDRAILS §3 item a item.
 2. Fatos: cada afirmação tem 2 fontes reais em fatos.md e a fala não exagera a fonte.
@@ -24,3 +24,4 @@ Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gos
 10. ABERTURA A2 (desde 03/12, specs/G2): no quadro 0 há rosto com emoção em lugar de verdade, texto curto de contradição e voz até 0,3 s? A 1ª fala tem até 12 palavras, fala com quem assiste e não abre com número, ordem ou desconhecido? `kit/gancho.py <WORK>` sem FALHA. Se não = CORRIGE.
 11. ÂNGULO ÚNICO (desde 02/12, docs/biblia/04 §4): o "angulo" do roteiro.json é de fato novo frente aos últimos 14 vídeos (docs/historico.csv) e o esqueleto de cena não repete o vídeo anterior do mesmo pilar? Se não = CORRIGE. Molde repetido é o que o YouTube trata como conteúdo inautêntico e tira da monetização o canal inteiro.
 10. Estilo (10_ESTILOS_VISUAIS.md): o estilo do meta.json combinou com a história? Foi bem executado (textura, camadas, a Pipo reconhecível no material do estilo)?
+12. DECUPAGEM (desde 06/12, docs/sistema/roteiro/decupagem.md): com WORK/decupagem.json, pegue 1 quadro do meio de cada trecho (pelo inicio/fim) e compare com o que o trecho diz: ESCALA (mesma pessoa com o mesmo tamanho em todo o vídeo; adulto nunca menor que criança; caminhão, porta e móvel no tamanho da régua, menores só se o plano for meio/fundo), CAMADA (quem está na frente de quem), POSIÇÃO (terço/lado certo; a Pipo nunca no corpo de ninguém), EXPRESSÃO e olhar, estado dos objetos, enquadramento/câmera e o foco_espectador visível. Divergência = CORRIGE com o id do trecho, o segundo e o campo ("T2, 4,1 s: mãe com escala menor que a do T1"). Sem decupagem.json: anote "sem decupagem" e siga o checklist.

@@ -9,7 +9,8 @@ Base: docs/diretor/pesquisa_roteiro/moderador_final.md (veredito + respostas do 
 4. **Carrega no prompt:** `nucleo.md` + espinha + cartão (+ modificador). Teto: **~1.500 tokens** de instrução por geração. Nada de colar a G2 antiga, a Bíblia ou exemplos longos junto.
 5. **Juiz** (`juiz.md`) em contexto separado; no máximo 1 revisão.
 6. **Texto fora do vídeo** por rede: `textos_por_rede.md`.
-7. **Checagem automática:** `python kit/gancho.py <WORK>` (cobra o bloco "contrato", o loop e os verbos de pedido proibidos).
+7. **Decupagem (2ª passada, depois do juiz):** o mesmo roteirista escreve `decupagem.json` com a história fechada (`decupagem.md`); `python -I kit/decupagem.py <WORK>`.
+8. **Checagem automática:** `python kit/gancho.py <WORK>` (cobra o bloco "contrato", o loop e os verbos de pedido proibidos).
 
 Precedência (nucleo.md): núcleo > cartão > espinha > motor > modificador.
 
