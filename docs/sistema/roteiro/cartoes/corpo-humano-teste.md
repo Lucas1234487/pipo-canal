@@ -1,0 +1,15 @@
+# Corpo humano: teste agora
+- pilares: C
+- promessa: "Seu corpo faz isso, e você vai testar agora."
+- pra quem manda: quem está do seu lado AGORA (o sofá, o ônibus) pra testar junto, ou quem vai testar e não acreditar
+- motores de lacuna permitidos: como-é-possível, contradição, identificação
+- ganchos-modelo:
+  - "Você está respirando no manual agora."
+  - "Você não consegue mexer esse dedo sozinho. Tenta."
+  - "Você está piscando e não percebia."
+- virada típica: o teste funciona no espectador e a explicação vem enquanto ele ainda está testando
+- final + pedido da Pipo:
+  - pergunta de rever: "Funcionou? Volta e tenta com a outra mão."
+  - gesto: Pipo trava o dedo e olha pra câmera em pânico, em loop
+- proibido neste gênero: fato sem 2 fontes; teste com risco (prender respiração, girar, pressionar olho/pescoço); conselho médico, sintoma ou doença; nojo gráfico
+- exemplo de pauta: o dedo anelar que não levanta com o dedo médio dobrado; a Pipo tenta e entra em crise

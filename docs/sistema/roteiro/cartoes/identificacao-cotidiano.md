@@ -1,0 +1,15 @@
+# Identificação do cotidiano
+- pilares: M, H, C
+- promessa: "Isso aqui é você, e você achava que era só você."
+- pra quem manda: o melhor amigo que faz IGUALZINHO a você (cúmplice, "somos nós"); não é família, colega, turma nem crush
+- motores de lacuna permitidos: identificação, contradição, absurdo
+- ganchos-modelo:
+  - "Você jura que vai dormir cedo... e olha a hora."
+  - "Você diz 'só mais um episódio' sabendo que é mentira."
+  - "Você abre o app pra uma coisa e esquece o quê."
+- virada típica: a mania escala até o limite absurdo, e a Pipo admite que faz de novo amanhã
+- final + pedido da Pipo:
+  - gesto: Pipo olha pra câmera, aponta pro lado (outro milho) e cochicha "você também, né?"
+  - pergunta de rever: "Reparou no relógio no começo?" (relógio real no quadro 0 e no fim)
+- proibido neste gênero: zoar grupo (gordo, pobre, região, gênero); "eu quando" sem situação concreta; situação que só existe em uma cidade
+- exemplo de pauta: Pipo vai "só deitar 5 minutinhos" às 14h e acorda no escuro sem saber que dia é

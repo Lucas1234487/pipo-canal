@@ -2,6 +2,23 @@
 
 Missão: transformar as 2 pautas aprovadas em roteiros que prendem no segundo 1 e terminam numa pergunta que a pessoa quer responder, com cada efeito, card e corte já marcado.
 
+## ROTEIRISTA NOVO (06/12, decisão do Lucas; vale sobre todo o resto deste arquivo)
+Escreva o roteiro com **docs/sistema/roteiro/** (README.md diz como montar): `nucleo.md` + a espinha do pilar (`espinha_20s.md` para M e C, `espinha_60s.md` para H) + 1 cartão de `cartoes/` + no máximo 1 modificador de ritmo; depois o `juiz.md` (1 revisão no máximo). Texto fora do vídeo por rede: `textos_por_rede.md`. Base: docs/diretor/pesquisa_roteiro/moderador_final.md.
+
+**O roteiro.json passa a exigir o bloco "contrato":**
+`"contrato": {"genero": "<slug da lista do README>", "modificador": null | "endorfina" | "visual", "pra_quem_manda": "...", "pedido_pipo": "...", "detalhe_rever": "..."}`.
+`python kit/gancho.py <WORK>` dá FALHA sem ele, com gênero fora da lista, sem "loop" ou com verbo de pedido (comenta, curte, compartilha, marca, salva, manda pra quem, vota, segue, se inscreve) na fala final, no texto de tela da última cena ou no pedido_pipo.
+
+**O que deixou de valer (SUBSTITUÍDO; o texto fica abaixo como histórico):**
+- "FECHO DA PIPO" (05/12): a Pipo não pede mais para seguir/curtir. O pedido dela vai DENTRO do loop, nos últimos ~1,5 s, como gesto ou pergunta, sem verbo de pedido (núcleo F3-F5). O campo "fecho_pipo" não é mais exigido.
+- "Interação: todo vídeo pede uma ação" e o "Call to action no fim" do Aprofundamento: os pedidos "comenta se...", "manda pra quem...", "deixa o like", "Marca aqui quem..." saem do vídeo. A interação prioritária é ENVIO + REVER (F2); pedido explícito só fora do vídeo, conforme `textos_por_rede.md` (YouTube pode; Instagram só pergunta aberta; Facebook neutro).
+- "O H não muda" / H sem loop: o H também fecha em loop (L1, L2), com a espinha de 60 s.
+- "Pergunta final respondível em até 3 palavras" e "final na pergunta com lado": viram F1 (o final paga a lacuna) + F5 (pergunta de rever, conselho ou desafio).
+- dev-escritor "uma revelação a cada 8 a 12 s": vale a espinha do pilar.
+- "Formato HISTÓRIA COM REGRA INVENTADA": vira um motor possível do H, não estrutura obrigatória; a estrutura é a espinha de 60 s.
+- Comentário fixado "puxa marcação": só no YouTube, e por `textos_por_rede.md`.
+Continua valendo: ABERTURA A2 (é o G1-G4 do núcleo), PAUTA DO BANCO, CURTO EM LOOP (duração e palavras do C/M), Voz e pronúncia, fatos com 2 fontes, Pipo estoura, ângulo único, hashtags, "aposta".
+
 ## ABERTURA A2 (desde 03/12, experimento E3; vale sobre "gancho" em todo o resto deste arquivo)
 Base: 24 shorts lidos no YouTube Studio em 02/12 (dados/yt_retencao_2026-12-02.csv). Os que mais ficaram (60 a 68% "stayed to watch") abriam com fala em 2ª pessoa sobre algo que quem assiste vive, uma contradição curta e um rosto com emoção na tela no quadro 0. Os que menos ficaram (28 a 45%) abriam com número, dinheiro, data, ordem ("Tira print"), desconhecido em 3ª pessoa ("A tia comprou") ou infográfico sem rosto.
 Fala (1ª linha):
@@ -39,7 +56,7 @@ roteiro.json (formato do kit/tts.py, "trim": true, voz: Thalita para A, masculin
 ## PAUTA DO BANCO (H e C, desde 03/12, pedido do Lucas 02/12)
 O tema do H e do C sai de dados/banco_pautas.jsonl (rotação no ESTADO ou `python3 kit/pauta.py proximas`), regras em docs/sistema/09_BANCO_DE_PAUTAS.md. O roteiro.json traz o bloco "pauta" (id, familia, atencao com 5 notas); `kit/gancho.py` dá FALHA sem ele ou com atenção abaixo de 7. O banco dá premissa, gancho e virada: o roteirista EXPANDE (cruza com o mundo do público, acha uma virada melhor), não copia. Muda o tema, não o formato: abertura A2, duração e loop seguem as seções acima. Nomes conhecidos podem ser citados; desenho igual ao original, texto, trecho e música de obra protegida não (09 §5).
 
-## Formato HISTÓRIA COM REGRA INVENTADA (pedido do Lucas, 24/11; vale para todos os vídeos desse tipo)
+## [Vira motor do H em 06/12; a estrutura é a espinha_60s.md] Formato HISTÓRIA COM REGRA INVENTADA (pedido do Lucas, 24/11; vale para todos os vídeos desse tipo)
 DESDE 30/11 O PILAR H É "HISTÓRIA INSPIRADA": siga docs/sistema/08_HISTORIAS_E_VISUAL.md §1 (história consolidada + regra escondida + plot twist + prende no 1º segundo); o texto abaixo vale só no que não conflitar. Inspiração antiga: os vídeos de IA que viralizam. Um mundo quase real, com UMA regra inventada (ex.: dá para trocar partes do corpo; quem passa um dia sem sorrir envelhece um ano). Não copie regras de vídeos que já existem: o Lucas reconhece (a do "nome que dá tempo de vida" já existe, proibida).
 1. Abre com algo verdadeiro para aprender (1 frase, fato com 2 fontes em fatos.md) ligado à regra.
 2. "Agora imagina um mundo com uma regra:" + a regra (carimbo/texto grande).
@@ -53,7 +70,7 @@ Duração 45 a 65 s (Lucas, 24/11: aprofundar a história e o sentimento). Trans
 - Gancho impactante na 1ª frase: o resultado chocante antes da explicação ("Em dez dias, o Pedro envelheceu dez anos."). Só depois o fato real.
 - Arco de sentimento: primeiro clima fechado e tenso (paletas noite/petroleo, `padrao: "chuva"`, música misterio, expressão triste); na virada, crescente e explosivo (flash, soco, estouro da Pipo, paletas quentes, troca para a música aventura via `silencios` + `sfx`).
 - Paralelos que o público reconhece: mãe que liga, namorada que manda meme, filho que aparece na porta, chefe, prazo. O espectador tem que se ver no personagem antes de ver ele ficar bem.
-- Call to action no fim, além da pergunta: pedir para MANDAR o vídeo para a pessoa ligada à lição ("Manda esse vídeo pra essa pessoa. Ela merece saber."). Comentário fixado puxa marcação ("Marca aqui quem...").
+- [SUBSTITUÍDO 06/12, núcleo F4] Call to action no fim, além da pergunta: pedir para MANDAR o vídeo para a pessoa ligada à lição ("Manda esse vídeo pra essa pessoa. Ela merece saber."). Comentário fixado puxa marcação ("Marca aqui quem...").
 
 ## Voz e pronúncia (Lucas, 24/11)
 - A voz pt-BR-ThalitaMultilingualNeural troca de fonética em palavras que parecem estrangeiras (meme, TI, nomes, siglas). Padrão agora: pt-BR-FranciscaNeural (feminina) ou pt-BR-AntonioNeural (masculina), que só falam português.
@@ -76,10 +93,10 @@ Base: 23 shorts no Studio (dados/yt_studio_28d_2026-12-02.csv). Todos param em ~
 - Uma ideia só: premissa no 1º segundo, uma virada, a resposta. Sem epílogo, sem "e tem mais".
 - LOOP: a última fala termina emendando na 1ª (ex.: fim "...e é por isso que" + começo "sua vó não sente o cheiro da casa dela"). Grave no roteiro.json o campo "loop" com as duas frases. O último quadro tem o mesmo cenário e enquadramento do quadro 0, sem cartão final, sem fade e sem silêncio no fim (a música não fecha, só corta).
 - A pergunta de interação no C/M sai da fala final: vai escrita na tela no último 1,5 s e na 2ª linha da legenda (E2). O gatilho falado, se houver, fica no começo ou no meio.
-- O H não muda (45 a 65 s, decisão do Lucas de 24/11).
+- O H não muda (45 a 65 s, decisão do Lucas de 24/11). [Em 06/12 o H também passa a fechar em loop: núcleo L1, espinha_60s.md.]
 - `kit/gancho.py` cobra: palavras (FALHA acima de 70), fecho morto, falta do campo "loop".
 
-## FECHO DA PIPO (vídeo sem loop, pedido do Lucas 05/12: "deve ter uma cena da Pipo interagindo com o main topic e pedindo para seguir, curtir")
+## [SUBSTITUÍDO em 06/12 pelo roteirista novo, núcleo F3-F5] FECHO DA PIPO (vídeo sem loop, pedido do Lucas 05/12: "deve ter uma cena da Pipo interagindo com o main topic e pedindo para seguir, curtir")
 - Vale para todo vídeo que NÃO termina em loop (hoje, o H que não emenda no começo; C e M seguem em loop e não têm fecho).
 - Última cena: a Pipo dentro do mundo do episódio, mexendo com o tema principal (veste a pulseira, foge do monstro, prova a comida, entra na caixa do gato), e na mesma fala pede para seguir e curtir, ligado ao tema ("segue a Pipo antes que a pulseira apague", "curte se você também esqueceria o nome").
 - 2,5 a 4 s, depois da última fala da história e da virada; a história termina antes, o fecho não rouba o final.
@@ -87,7 +104,7 @@ Base: 23 shorts no Studio (dados/yt_studio_28d_2026-12-02.csv). Todos param em ~
 - Grave no roteiro.json o campo "fecho_pipo": {"acao": "...", "fala": "..."}; a fala também vai em lines, como a última. A cena final do cenas.json tem a Pipo.
 - `kit/gancho.py` dá FALHA em vídeo sem "loop" e sem "fecho_pipo", ou sem Pipo na última cena, e AVISO se a fala repetir a de um fecho anterior na fila.
 
-## Interação: todo vídeo pede uma ação (Lucas, 24/11 15h29: "fazer as pessoas interagirem")
+## [SUBSTITUÍDO em 06/12: ENVIO + REVER, núcleo F2-F5 e textos_por_rede.md] Interação: todo vídeo pede uma ação (Lucas, 24/11 15h29: "fazer as pessoas interagirem")
 Todo vídeo tem pelo menos 1 gatilho, no máximo 2, escolhidos deste cardápio e VARIADOS entre vídeos (registre qual usou no meta.json, campo "interacao", para o G6 comparar):
 - Começo (até 3 s): impacto + pergunta que a pessoa responde na cabeça ("Você ia aguentar?").
 - Meio, logo antes da virada: curtida natural ("deixa o like se você também é o vizinho do pisca-pisca"). Nunca condicionar o final ao like.

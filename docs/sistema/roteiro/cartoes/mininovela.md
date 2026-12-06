@@ -1,0 +1,15 @@
+# Mininovela com reviravolta
+- pilares: H
+- promessa: "Um drama de novela em 60 segundos, com a reviravolta que você não viu chegar."
+- pra quem manda: quem vê novela com você (a parceira do capítulo, o comentarista do sofá)
+- motores de lacuna permitidos: contradição, injustiça, como-é-possível
+- ganchos-modelo:
+  - "Você acha que ela foi abandonada. Ela é a herdeira."
+  - "Você confiou nesse grão. Não devia."
+  - "Você vai descobrir quem é o pai do milho no final."
+- virada típica: revelação de identidade, herança ou troca, plantada com uma pista visual no quadro 0
+- final + pedido da Pipo:
+  - pergunta de rever: "Viu a marca no grão logo no começo?"
+  - gesto: close dramático da Pipo, câmera gira, corte seco pro loop
+- proibido neste gênero: traição, violência ou abuso como trama; romance adulto; novela, ator ou bordão real; reviravolta sem pista plantada (trapaça)
+- exemplo de pauta: a espiga abandonada descobre ser herdeira da maior plantação

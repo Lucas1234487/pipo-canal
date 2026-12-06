@@ -1,0 +1,15 @@
+# História real absurda
+- pilares: H, C
+- promessa: "Aconteceu de verdade, e é mais estranho que ficção."
+- pra quem manda: o amigo que ama história, pro "você não vai acreditar nisso"
+- motores de lacuna permitidos: como-é-possível, absurdo, contradição
+- ganchos-modelo:
+  - "Você acha que guerra dura anos. Essa acabou antes do almoço."
+  - "Você não vai acreditar no que esse rei proibiu."
+  - "Você conhece a cidade que declarou guerra e esqueceu."
+- virada típica: um detalhe real e verificável é mais absurdo que a premissa; fecha com o veredito da Pipo
+- final + pedido da Pipo:
+  - pergunta de rever: "Viu a data no cronômetro do começo?"
+  - gesto: Pipo para o cronômetro, olha pra câmera e encolhe os ombros
+- proibido neste gênero: fato sem 2 fontes; mortes, sangue, tortura, massacres; ditaduras e temas políticos atuais; figura religiosa; ridicularizar pessoa real recente
+- exemplo de pauta: a guerra Anglo-Zanzibar, contada pela Pipo de cronômetro na mão (sem violência)

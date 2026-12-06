@@ -1,0 +1,15 @@
+# Etiqueta e regras invisíveis
+- pilares: M, C
+- promessa: "A regra que todo mundo segue e ninguém ensinou."
+- pra quem manda: quem você precisa avisar SEM falar na cara (indireta educada pro amigo que fala no elevador, deixa áudio de 5 minutos)
+- motores de lacuna permitidos: contradição, injustiça, absurdo
+- ganchos-modelo:
+  - "Você falou no elevador. O elevador inteiro te julgou."
+  - "Você mandou 'oi' e esperou a resposta pra falar o resto."
+  - "Você não sabe pra que lado vai o pão na mesa, e todo mundo sabe."
+- virada típica: a Pipo quebra a regra, o mundo reage em silêncio exagerado, e a regra é dita em 1 frase
+- final + pedido da Pipo:
+  - gesto: Pipo entra no elevador de novo e fica muda, olhando pra câmera
+  - pergunta: "Ninguém me avisou. Alguém te avisou?"
+- proibido neste gênero: etiqueta de classe (garfo de rico x pobre) como humilhação; regra religiosa; regra inventada vendida como universal
+- exemplo de pauta: a Pipo fala no elevador e o silêncio do elevador inteiro a julga

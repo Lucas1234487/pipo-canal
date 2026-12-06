@@ -1,0 +1,15 @@
+# Você sabia? (curiosidade de choque)
+- pilares: C, M
+- promessa: "Um fato real que vai mudar o que você acha que sabe."
+- pra quem manda: o curioso da turma que vai responder "mentira!" (manda pra ver a reação)
+- motores de lacuna permitidos: como-é-possível, absurdo, contradição
+- ganchos-modelo:
+  - "Você tem um coração. O polvo tem três."
+  - "Você acha que o Sol é o mais quente. Um raio é pior."
+  - "Você nunca viu essa cor, e ela existe."
+- virada típica: o fato vira escala concreta com a Pipo (ela no lugar do bicho, do planeta, do recorde)
+- final + pedido da Pipo:
+  - pergunta de rever: "Conta quantos corações apareceram no fundo."
+  - gesto: Pipo põe a mão no peito, conta nos dedos e fica com inveja
+- proibido neste gênero: fato sem 2 fontes; arredondar número pra ficar chocante; foto/vídeo real de bicho machucado; abrir com o número
+- exemplo de pauta: o polvo tem três corações e sangue azul; a Pipo, com um só, fica com inveja

@@ -1,0 +1,15 @@
+# Paródia de gênero (o banal como épico)
+- pilares: H, M
+- promessa: "Uma situação boba contada como filme de ação ou novela."
+- pra quem manda: quem ESTAVA JUNTO naquela situação (quem foi ao mercado domingo com você)
+- motores de lacuna permitidos: absurdo, contradição, identificação
+- ganchos-modelo:
+  - "Você foi ao mercado domingo. Ninguém volta igual."
+  - "Você achou que era só buscar o pão."
+  - "Você não estava pronto para a fila do caixa rápido."
+- virada típica: a pompa do gênero (trailer, novela, documentário de natureza) cresce até o objetivo banal ser cumprido ou perdido
+- final + pedido da Pipo:
+  - gesto: Pipo volta com a sacola em câmera lenta e para olhando pra câmera
+  - pergunta de rever: "Viu o vilão no fundo do primeiro corredor?"
+- proibido neste gênero: obra, franquia, frase, trilha ou personagem protegido (gênero sim, filme não); kaiju ou ação com tom de terror ou violência real
+- exemplo de pauta: ir ao mercado no domingo, versão trailer de ação, com "a Estourada" heroína do bairro

@@ -1,0 +1,15 @@
+# Psicologia do cotidiano
+- pilares: C, M
+- promessa: "Tem explicação para essa coisa estranha que você faz."
+- pra quem manda: o amigo que você chamava de "esquisito" por isso; agora ele tem a explicação (manda como defesa ou desculpa)
+- motores de lacuna permitidos: como-é-possível, identificação, contradição
+- ganchos-modelo:
+  - "Você abre a geladeira sem fome. Tem um motivo."
+  - "Você esquece o que ia fazer quando passa por uma porta."
+  - "Você ensaia uma briga no banho que nunca aconteceu."
+- virada típica: o nome do efeito aparece e muda o sentido da mania (não é defeito, é o cérebro)
+- final + pedido da Pipo:
+  - gesto: Pipo passa pela porta, para e esquece, de novo, no loop
+  - pergunta de rever: "Percebeu que eu fiz isso no começo também?"
+- proibido neste gênero: efeito sem 2 fontes (artigo ou livro-texto); diagnóstico de transtorno; conselho terapêutico; teste "você tem X?"; estudo fraco vendido como lei
+- exemplo de pauta: efeito da porta: Pipo entra na cozinha e não sabe pra quê

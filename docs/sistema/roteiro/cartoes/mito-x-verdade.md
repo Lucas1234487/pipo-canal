@@ -1,0 +1,15 @@
+# Mito x verdade
+- pilares: C, M
+- promessa: "O que você sempre acreditou está errado (ou certo)."
+- pra quem manda: o tio ou a mãe que REPETE o mito com convicção ("eu falei!")
+- motores de lacuna permitidos: contradição, como-é-possível, ameaça (leve)
+- ganchos-modelo:
+  - "Você ainda acha que manga com leite faz mal?"
+  - "Você aprendeu que cenoura melhora a vista. Quem te contou isso?"
+  - "Você acende a luz pra não estragar o olho. Não estraga."
+- virada típica: Pipo testa, o resultado contraria a crença, e vem a origem do mito em 1 frase
+- final + pedido da Pipo:
+  - gesto: Pipo come a manga com leite olhando fixo pra câmera, desafiando
+  - pergunta de rever: "Viu a cara da avó no fundo quando eu bebi?"
+- proibido neste gênero: fato sem 2 fontes confiáveis checadas; conselho médico ou de dosagem; mito religioso ou de fé; "pesquisas dizem" sem fonte nomeada no roteiro
+- exemplo de pauta: "Sair no vento depois do banho quente dá derrame?" Pipo sai, a avó grita, a ciência responde

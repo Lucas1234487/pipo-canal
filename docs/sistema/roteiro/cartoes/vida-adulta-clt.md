@@ -1,0 +1,15 @@
+# Vida adulta e trabalho (CLT)
+- pilares: M, H
+- promessa: "O perrengue de adulto que ninguém avisou."
+- pra quem manda: o colega de trabalho ou o grupo do trabalho (quem divide o mesmo chefe, reunião e boleto)
+- motores de lacuna permitidos: injustiça, identificação, absurdo
+- ganchos-modelo:
+  - "Você entrou na reunião que podia ser um e-mail."
+  - "Você recebeu o salário de manhã e à tarde ele já foi."
+  - "Você responde 'tudo ótimo' na segunda às 8h."
+- virada típica: o perrengue escala de forma burocrática até o absurdo, e a Pipo aceita com sorriso profissional
+- final + pedido da Pipo:
+  - gesto: Pipo fecha o notebook, olha pra câmera e ouve a notificação de nova reunião
+  - pedido de conselho: "Me ajuda: eu respondo o e-mail ou finjo que não vi?"
+- proibido neste gênero: empresa, marca ou banco real; política trabalhista, reforma, governo; humilhar profissão; conselho financeiro ou jurídico
+- exemplo de pauta: Pipo desliga a câmera na reunião e o chefe diz "Pipo, só uma coisinha rápida"

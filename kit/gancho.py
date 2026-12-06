@@ -11,10 +11,14 @@ Uso:
   python3 kit/gancho.py <pasta> --pilar C   # sem meta.json
 Saída 0 = passa; 1 = tem FALHA (o Diretor reescreve a 1ª fala ou o quadro 0 ANTES de mandar ao produtor/render).
 Para H e C também cobra o bloco "pauta" do banco (kit/pauta.py, docs/sistema/09_BANCO_DE_PAUTAS.md).
+Roteirista novo (06/12, docs/sistema/roteiro/): cobra o bloco "contrato" (gênero da lista fechada), o "loop" em todo pilar
+e reprova verbo de pedido (comenta, curte, compartilha, marca, salva, manda pra quem, vota...) na fala final,
+no texto de tela da última cena e no pedido_pipo (kit/contrato_roteiro.py).
 Rode duas vezes: com só o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render)."""
 import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import contrato_roteiro  # noqa: E402  roteirista novo (06/12)
 
 MAX_PALAVRAS_CM = 62        # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
 FECHO_MORTO = ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo")
@@ -82,43 +86,22 @@ def checa(pasta, pilar=None):
         (falhas if tot > MAX_PALAVRAS_CM + 8 else avisos if tot > MAX_PALAVRAS_CM else oks).append(
             f"E4: {tot} palavras na fala (alvo <= {MAX_PALAVRAS_CM}, ~18-26 s)")
         ult = falas[-1].strip().lower()
-        if ult.endswith("?"):
-            avisos.append("E4: a última fala é pergunta; no loop a pergunta vai só na tela e na legenda, a fala termina emendando na 1ª frase")
         if any(m in ult for m in FECHO_MORTO):
             falhas.append("E4: fecho morto na última fala (inscreve/tchau): corta, o vídeo acaba na resposta e emenda no começo")
-        if not r.get("loop"):
-            avisos.append("E4: roteiro.json sem \"loop\" (a frase da última fala que emenda na 1ª); escreva-a antes do produtor")
-    # Fecho da Pipo (Lucas, 05/12): vídeo sem loop termina com a Pipo no tema pedindo para seguir/curtir
-    if not r.get("loop"):
-        fp = r.get("fecho_pipo") or {}
-        if not (fp.get("fala") and fp.get("acao")):
-            falhas.append("vídeo sem loop e sem \"fecho_pipo\" {acao, fala}: a última cena é a Pipo no tema do episódio pedindo para seguir/curtir (G2 FECHO DA PIPO)")
-        else:
-            fala_fp = fp["fala"].strip().lower()
-            if not re.search(r"\b(segu|curt|like)", fala_fp):
-                falhas.append("fecho_pipo sem pedido de seguir/curtir na fala")
-            if fala_fp not in falas[-1].strip().lower():
-                avisos.append("fecho_pipo.fala não é a última fala de lines")
-            fila = os.path.dirname(os.path.abspath(pasta))
-            for d in sorted(os.listdir(fila)):
-                q = os.path.join(fila, d, "roteiro.json")
-                if d != os.path.basename(os.path.abspath(pasta)) and os.path.exists(q):
-                    try:
-                        o = (json.load(open(q)).get("fecho_pipo") or {})
-                    except Exception:
-                        continue
-                    if o.get("fala", "").strip().lower() == fala_fp or o.get("acao", "").strip().lower() == fp["acao"].strip().lower():
-                        avisos.append(f"fecho_pipo repete o de {d}: varie a ação e a fala")
-            oks.append("fecho da Pipo presente")
+    # Roteirista novo (06/12, decisão do Lucas; substitui o FECHO DA PIPO de 05/12): bloco "contrato",
+    # loop em todo pilar e pedido da Pipo sem verbo de pedido na fala e na tela finais (docs/sistema/roteiro/)
+    cp = os.path.join(pasta, "cenas.json")
+    cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
+    cf, cw, co = contrato_roteiro.checa(r, cenas, pilar)
+    falhas += cf; avisos += cw; oks += co
     # pauta forte do banco (H e C, pedido do Lucas 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
     if pilar in ("H", "C"):
         import pauta as _pauta
         pf, pw, po = _pauta.checa_roteiro(r, pilar)
         falhas += pf; avisos += pw; oks += po
     # quadro 0
-    cp = os.path.join(pasta, "cenas.json")
-    if os.path.exists(cp):
-        c0 = json.load(open(cp))["cenas"][0]
+    if cenas:
+        c0 = cenas["cenas"][0]
         els = c0.get("elementos", [])
         cen = c0.get("cenario") or ("foto" if c0.get("foto") or c0.get("imagem") or c0.get("fundo_foto") else "chapado")
         foto = cen == "foto"
@@ -150,10 +133,9 @@ def checa(pasta, pilar=None):
             falhas.append("quadro 0 abre com fade/flash: corte seco")
         if r.get("lead", 0.15) > 0.3:
             falhas.append(f"voz só começa em {r.get('lead')} s (lead): máx 0,3")
-        if not r.get("loop"):
-            ult = json.load(open(cp))["cenas"][-1]
-            if not any(e.get("tipo") == "pipo" for e in ult.get("elementos", [])):
-                falhas.append("vídeo sem loop: a última cena não tem a Pipo (fecho da Pipo)")
+        ult = cenas["cenas"][-1]
+        if not any(e.get("tipo") == "pipo" for e in ult.get("elementos", [])):
+            avisos.append("a última cena não tem a Pipo: o pedido dela (gesto ou pergunta, núcleo F3) acontece ali")
     else:
         avisos.append("sem cenas.json ainda: rode de novo antes do render")
     return falhas, avisos, oks

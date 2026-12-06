@@ -1,0 +1,15 @@
+# Desafio e quiz: "você consegue?"
+- pilares: C, M
+- promessa: "Teste seu olho ou sua cabeça agora."
+- pra quem manda: o rival que se acha esperto (manda como desafio: "duvido você achar")
+- motores de lacuna permitidos: contradição, como-é-possível
+- ganchos-modelo:
+  - "Você acha que enxerga bem. Ache o grão que não estourou."
+  - "Você vai errar essa, e é a mais fácil."
+  - "Você consegue antes de a Pipo piscar?"
+- virada típica: a resposta estava à vista desde o quadro 0; a pegadinha é de atenção, não de saber
+- final + pedido da Pipo:
+  - pergunta de rever: "Achou? Volta e olha o canto esquerdo."
+  - desafio: "Eu achei em dois segundos. E você?"
+- proibido neste gênero: resposta ambígua ou com duas soluções; enigma copiado de obra/livro protegido; "comenta a resposta", "1 ou 2", emoji; revelar a resposta antes do fim do loop
+- exemplo de pauta: ache o grão que não estourou no meio de 200 pipocas antes de a Pipo piscar

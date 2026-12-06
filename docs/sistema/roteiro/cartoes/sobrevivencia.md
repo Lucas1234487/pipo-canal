@@ -1,0 +1,15 @@
+# Sobrevivência: "o que fazer se"
+- pilares: H (e C)
+- promessa: "Se isso acontecer com você, agora você sabe o que fazer."
+- pra quem manda: quem vai passar por aquilo (vai viajar, pega elevador velho, vai acampar)
+- motores de lacuna permitidos: ameaça, contradição, como-é-possível
+- ganchos-modelo:
+  - "Você ficou preso no elevador. Não faça o que todo mundo faz."
+  - "Você acha que correr é o certo. Aqui não é."
+  - "Você tem dez segundos pra decidir."
+- virada típica: o instinto comum é o erro; a Pipo faz o certo, que parece contraintuitivo
+- final + pedido da Pipo:
+  - pergunta de rever: "Viu o botão que eu apertei primeiro?"
+  - pedido de conselho: "Me ajuda: eu espero ou grito?"
+- proibido neste gênero: instrução sem 2 fontes oficiais (bombeiros, defesa civil, fabricante); primeiros socorros, remédio ou procedimento médico; morte, ferimento ou desastre real; tom de terror ou pânico
+- exemplo de pauta: o que fazer se o elevador parar: a Pipo resiste a forçar a porta e aperta o alarme

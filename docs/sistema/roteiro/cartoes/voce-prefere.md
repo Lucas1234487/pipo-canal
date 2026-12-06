@@ -1,0 +1,15 @@
+# Você prefere (dilema)
+- pilares: M, C
+- promessa: "Uma escolha impossível, e a sua resposta diz quem você é."
+- pra quem manda: o amigo com quem você vai DISCUTIR a resposta (que vai escolher o contrário)
+- motores de lacuna permitidos: contradição, absurdo
+- ganchos-modelo:
+  - "Você aguentaria nunca mais comer pipoca?"
+  - "Você escolheria saber tudo ou esquecer tudo?"
+  - "Você acha fácil. Espera a segunda opção."
+- virada típica: a Pipo escolhe, vive a consequência e se arrepende; a opção rejeitada era melhor
+- final + pedido da Pipo:
+  - desafio: "Eu escolhi. E você?"
+  - gesto: Pipo, arrependida, olha a outra opção com saudade
+- proibido neste gênero: pedir voto no vídeo ("1 ou 2", "comenta", emoji, "time A ou B" como padrão); dilema de vida ou morte, violência ou moral pesada; enquete em todo vídeo (só recurso nativo, em lotes)
+- exemplo de pauta: nunca mais pipoca, ou só pipoca queimada? A Pipo escolhe e se arrepende

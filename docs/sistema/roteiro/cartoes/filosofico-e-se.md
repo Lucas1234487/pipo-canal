@@ -1,0 +1,15 @@
+# Filosófico / "e se"
+- pilares: H (e C quando o "e se" for de ciência)
+- promessa: "Uma pergunta que parece boba e não sai mais da sua cabeça."
+- pra quem manda: o amigo da conversa de madrugada (papo cabeça)
+- motores de lacuna permitidos: contradição, como-é-possível, absurdo
+- ganchos-modelo:
+  - "Se eu não estourar, eu ainda sou pipoca?"
+  - "E se todo mundo fizesse o que você acabou de fazer?"
+  - "Você entraria numa máquina que te deixa feliz pra sempre?"
+- virada típica: a resposta óbvia cai com um caso concreto da Pipo; fecha com uma pergunta nova, não com lição
+- final + pedido da Pipo:
+  - desafio: "Eu já sei a minha resposta. E você?"
+  - gesto: Pipo olha o milho que não estourou e fica em silêncio
+- proibido neste gênero: pensador ou experimento sem 2 fontes (o banco de temas marca quais faltam); conclusão moral pronta; distopia com alvo político; dilema com morte gráfica; fé ou religião
+- exemplo de pauta: e se ninguém te julgasse por 24 horas? A Pipo tenta e descobre que quem julgava era ela

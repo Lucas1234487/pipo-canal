@@ -1,0 +1,15 @@
+# Absurdo autoral
+- pilares: H, M
+- promessa: "Uma lógica impossível que faz sentido até o fim."
+- pra quem manda: o amigo de humor estranho, o único que vai rir disso
+- motores de lacuna permitidos: absurdo, como-é-possível
+- ganchos-modelo:
+  - "Você nunca tentou pagar boleto com pipoca."
+  - "Você acha que o caixa vai recusar. Ele aceita."
+  - "Você vai entender essa regra no final, juro."
+- virada típica: a premissa absurda é levada a sério com regras internas, e a consequência lógica é mais absurda ainda
+- final + pedido da Pipo:
+  - pergunta de rever: "Percebeu o troco que ele me deu no começo?"
+  - gesto: Pipo guarda o recibo com cara de normalidade e volta pra fila
+- proibido neste gênero: absurdo sem regra interna (aleatório puro); humor que depende de meme ou personagem alheio; violência como piada
+- exemplo de pauta: a Pipo tenta pagar o boleto com pipoca e o caixa aceita, mas o troco vem em milho

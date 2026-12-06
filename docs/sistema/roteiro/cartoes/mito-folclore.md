@@ -1,0 +1,15 @@
+# Mito, folclore e lenda
+- pilares: H
+- promessa: "A lenda que você ouviu de criança, contada do jeito que ninguém contou."
+- pra quem manda: quem ouvia a lenda da avó (primo do interior, amigo da mesma região)
+- motores de lacuna permitidos: como-é-possível, absurdo, contradição
+- ganchos-modelo:
+  - "Você sempre achou que o Saci só pregava peça."
+  - "Você conhece o Curupira, mas não sabe por que os pés são virados."
+  - "Você tentou pegar o Saci. Ele pegou sua pipoca."
+- virada típica: a regra da lenda (pés virados, gorro, redemoinho) vira a armadilha da própria Pipo
+- final + pedido da Pipo:
+  - pergunta de rever: "Viu o redemoinho passando no começo?"
+  - pergunta: "Na sua cidade contavam diferente?"
+- proibido neste gênero: tom de terror, susto, criatura assustadora, morte; mito como religião viva (orixás, santos, entidades); mitologia de franquia; versão local sem dizer que é uma das versões
+- exemplo de pauta: a Pipo tenta prender o Saci na garrafa e ele leva o gorro dela

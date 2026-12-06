@@ -1,0 +1,15 @@
+# Pets engraçados
+- pilares: M, H
+- promessa: "O que seu bicho está pensando de verdade."
+- pra quem manda: o DONO de gato ou cachorro ("seu gato é igualzinho")
+- motores de lacuna permitidos: identificação, absurdo, injustiça
+- ganchos-modelo:
+  - "Você acha que seu gato derrubou o copo sem querer."
+  - "Você sai de casa e seu cachorro acha que você morreu."
+  - "Você chama o gato e ele ouve. Ele só não liga."
+- virada típica: a voz interna do bicho revela um plano lógico e soberbo; a Pipo é a última a saber
+- final + pedido da Pipo:
+  - gesto: Pipo põe outro copo na mesa e o gato olha pra câmera
+  - pergunta de rever: "Viu a pata dele se mexer antes?"
+- proibido neste gênero: maus-tratos, bicho em perigo, comida tóxica pra pet como piada; raça como defeito; conselho veterinário; vídeo real de pet de terceiros
+- exemplo de pauta: o gato derruba o copo olhando pra Pipo e a gente ouve o que ele pensa

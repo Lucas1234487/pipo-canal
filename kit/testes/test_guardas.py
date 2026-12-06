@@ -227,29 +227,30 @@ def _h_fake(raiz, nome, roteiro, pipo_no_fim=True):
     return w
 
 
-def test_fecho_pipo_obrigatorio_sem_loop():
+CONTRATO = {"genero": "tipos-de-pessoa", "modificador": None, "pra_quem_manda": "o amigo atrasado",
+            "pedido_pipo": "Pipo aponta a própria sombra: 'Viu ela piscar?'", "detalhe_rever": "a sombra pisca no 3º segundo"}
+
+
+def test_fecho_pipo_antigo_substituido_por_loop_e_contrato():
+    """Roteirista novo (06/12): o FECHO DA PIPO de 05/12 (pedir seguir/curtir) saiu; todo vídeo fecha em loop."""
     with tempfile.TemporaryDirectory() as d:
-        w = _h_fake(d, "2026-12-06_X", {"lines": [{"text": "Você acordou sem sombra."}, {"text": "Fim."}]})
+        w = _h_fake(d, "2026-12-06_X", {"lines": [{"text": "Você acordou sem sombra."}, {"text": "Fim."}], "contrato": CONTRATO})
         f, _, _ = gancho.checa(w)
-        assert any("fecho_pipo" in x for x in f), f
+        assert any('sem "loop"' in x for x in f), f
         r = {"lines": [{"text": "Você acordou sem sombra."}, {"text": "Segue a Pipo antes que a sua sombra fuja também!"}],
-             "fecho_pipo": {"acao": "Pipo pisa na própria sombra", "fala": "Segue a Pipo antes que a sua sombra fuja também!"}}
-        w2 = _h_fake(d, "2026-12-07_X", r)
-        f, a, _ = gancho.checa(w2)
-        assert not any("fecho" in x for x in f), f
-        w3 = _h_fake(d, "2026-12-08_X", r, pipo_no_fim=False)
-        f, a, _ = gancho.checa(w3)
-        assert any("última cena não tem a Pipo" in x for x in f), f
-        assert any("repete" in x for x in a), a
+             "fecho_pipo": {"acao": "Pipo pisa na própria sombra", "fala": "Segue a Pipo antes que a sua sombra fuja também!"},
+             "contrato": CONTRATO, "loop": ["fuja também!", "Você acordou sem sombra."]}
+        f, _, _ = gancho.checa(_h_fake(d, "2026-12-07_X", r))
+        assert any("verbo de pedido" in x for x in f), f
 
 
-def test_fecho_pipo_dispensado_com_loop():
+def test_loop_com_contrato_passa_e_sem_pipo_no_fim_so_avisa():
     with tempfile.TemporaryDirectory() as d:
         w = _h_fake(d, "2026-12-06_X", {"lines": [{"text": "Qual o seu nome?"}, {"text": "e ele perguntou:"}],
-                                        "loop": ["e ele perguntou:", "Qual o seu nome?"]}, pipo_no_fim=False)
-        f, _, _ = gancho.checa(w)
-        assert not any("fecho" in x or "Pipo" in x for x in f), f
-
+                                        "loop": ["e ele perguntou:", "Qual o seu nome?"], "contrato": CONTRATO}, pipo_no_fim=False)
+        f, a, _ = gancho.checa(w)
+        assert not any("contrato" in x or "Pipo" in x or "loop" in x or "verbo" in x for x in f), f
+        assert any("última cena não tem a Pipo" in x for x in a), a
 
 
 def test_estilo_fora_do_catalogo_trava():

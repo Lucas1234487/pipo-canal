@@ -1,0 +1,15 @@
+# Regionalismo
+- pilares: M, C
+- promessa: "No seu estado se diz diferente, e cada um jura que está certo."
+- pra quem manda: o amigo de OUTRO estado (pra provocar quem fala diferente)
+- motores de lacuna permitidos: contradição, identificação, absurdo
+- ganchos-modelo:
+  - "Você pede biscoito e te entregam bolacha."
+  - "Você fala mandioca e alguém do lado jura que é aipim."
+  - "Você acha que 'mãinha' é só no Nordeste."
+- virada típica: a Pipo viaja e cada região dá um nome; ninguém cede; no fim surge um quarto nome
+- final + pedido da Pipo:
+  - pergunta: "E aí na sua terra, como chama?"
+  - gesto: Pipo segura o objeto, abre a boca pra dizer o nome e corta pro loop
+- proibido neste gênero: estereótipo ofensivo ou xenofobia (sotaque como burrice, preguiça, pobreza); imitar sotaque de forma caricata; ranking de "melhor" estado; palavra regional de baixo calão
+- exemplo de pauta: a Pipo pede aipim no Rio, mandioca no Sul e macaxeira no Nordeste e sai sem nada

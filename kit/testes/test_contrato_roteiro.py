@@ -1,0 +1,117 @@
+"""Roteirista novo (06/12): bloco "contrato" e pedido da Pipo sem verbo de pedido (kit/contrato_roteiro.py, via kit/gancho.py).
+Rodar: python -I kit/testes/test_contrato_roteiro.py   (ou python -m pytest -q kit/testes, se houver pytest)
+"""
+import json, os, sys, tempfile
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import contrato_roteiro as cr  # noqa: E402
+import gancho  # noqa: E402
+
+BOM = {"genero": "familia-brasileira", "modificador": None, "pra_quem_manda": "a mãe que pergunta se você já comeu",
+       "pedido_pipo": "Pipo, de boca cheia, olha a câmera: 'Viu o prato no canto?'", "detalhe_rever": "o prato enche sozinho no fundo"}
+
+
+def _r(**kw):
+    r = {"lines": [{"text": "Sua mãe não pergunta se você comeu. Ela fiscaliza."}, {"text": "Viu o prato no canto? E é por isso que"}],
+         "loop": ["E é por isso que", "Sua mãe não pergunta se você comeu."], "contrato": dict(BOM)}
+    r.update(kw)
+    return r
+
+
+def _falhas(r, cenas=None, pilar="M"):
+    return cr.checa(r, cenas, pilar)[0]
+
+
+def test_roteiro_bom_passa():
+    assert _falhas(_r()) == []
+
+
+def test_sem_contrato_falha():
+    r = _r(); del r["contrato"]
+    assert any('bloco "contrato"' in x for x in _falhas(r))
+
+
+def test_contrato_incompleto_falha():
+    c = dict(BOM); del c["pra_quem_manda"]; c["detalhe_rever"] = " "
+    f = _falhas(_r(contrato=c))
+    assert any("pra_quem_manda" in x and "detalhe_rever" in x for x in f), f
+
+
+def test_genero_fora_da_lista_falha():
+    c = dict(BOM, genero="terror")
+    assert any("fora da lista" in x for x in _falhas(_r(contrato=c)))
+
+
+def test_todos_os_26_slugs_aceitos():
+    assert len(cr.GENEROS) == 26 and len(set(cr.GENEROS)) == 26
+    for g in cr.TOP22:
+        assert not _falhas(_r(contrato=dict(BOM, genero=g)), pilar="C"), g
+
+
+def test_genero_narrativo_so_no_h():
+    c = dict(BOM, genero="mininovela")
+    assert any("só do H" in x for x in _falhas(_r(contrato=c), pilar="M"))
+    assert not _falhas(_r(contrato=c), pilar="H")
+
+
+def test_modificador_so_um_e_de_ritmo():
+    assert any("no máximo 1" in x for x in _falhas(_r(contrato=dict(BOM, modificador=["endorfina", "visual"]))))
+    assert any("não é de ritmo" in x for x in _falhas(_r(contrato=dict(BOM, modificador="melancolico"))))
+    assert not _falhas(_r(contrato=dict(BOM, modificador="endorfina")))
+
+
+def test_verbos_proibidos_na_fala_final():
+    for fala in ("Comenta aqui se a sua mãe faz isso!", "Manda pra quem tem uma mãe assim.", "Curte se você já viveu isso.",
+                 "Compartilha com a sua família.", "Marca a sua mãe.", "Salva esse vídeo.", "Vota: 1 ou 2?",
+                 "E aí, deixa o like.", "Segue a Pipo!", "Se inscreve no canal.", "Manda esse vídeo pra sua tia.",
+                 "Deixa um emoji de prato."):
+        r = _r(lines=[{"text": "Sua mãe não pergunta se você comeu."}, {"text": fala}])
+        assert any("verbo de pedido" in x for x in _falhas(r)), fala
+
+
+def test_pedidos_permitidos_passam():
+    for fala in ("Viu o grão no canto? E é por isso que", "Me ajuda: eu abro ou não?", "Eu sei. E você?",
+                 "Adivinha antes de rodar de novo.", "A marca do biscoito mudou, e é por isso que",
+                 "Minha mãe manda em tudo, e é por isso que", "uma vida curta demais pra comer frio."):
+        r = _r(lines=[{"text": "Sua mãe não pergunta se você comeu."}, {"text": fala}])
+        assert not _falhas(r), (fala, _falhas(r))
+
+
+def test_texto_de_tela_final_com_verbo_falha():
+    cenas = {"cenas": [{"elementos": [{"tipo": "texto", "texto": "Comenta aí!"}]},
+                       {"elementos": [{"tipo": "pipo"}, {"tipo": "texto", "texto": "Manda pra tua mãe"}]}]}
+    assert any("texto de tela final" in x for x in _falhas(_r(), cenas))
+    cenas["cenas"][-1]["elementos"][1]["texto"] = "Viu o prato?"
+    assert not _falhas(_r(), cenas)     # o "Comenta" da 1ª cena não é o final
+
+
+def test_tela_final_do_roteiro_e_pedido_pipo():
+    assert any("texto de tela final" in x for x in _falhas(_r(tela_final="Salva pra depois")))
+    c = dict(BOM, pedido_pipo="Pipo pede: compartilha com a sua mãe")
+    assert any("pedido_pipo" in x for x in _falhas(_r(contrato=c)))
+
+
+def test_sem_loop_falha_em_todo_pilar():
+    r = _r(); del r["loop"]
+    for p in ("M", "C", "H"):
+        assert any('sem "loop"' in x for x in _falhas(r, pilar=p)), p
+
+
+def test_gancho_chama_a_checagem():
+    with tempfile.TemporaryDirectory() as d:
+        w = os.path.join(d, "2026-12-07_M"); os.makedirs(w)
+        r = _r(lines=[{"text": "Sua mãe não pergunta se você comeu."}, {"text": "Comenta se a sua é assim."}])
+        json.dump(r, open(os.path.join(w, "roteiro.json"), "w", encoding="utf-8"))
+        json.dump({"pilar": "M"}, open(os.path.join(w, "meta.json"), "w", encoding="utf-8"))
+        f, _, _ = gancho.checa(w)
+        assert any("verbo de pedido" in x for x in f), f
+        json.dump(_r(), open(os.path.join(w, "roteiro.json"), "w", encoding="utf-8"))
+        f, _, _ = gancho.checa(w)
+        assert not any("contrato" in x or "verbo" in x or "loop" in x for x in f), f
+
+
+if __name__ == "__main__":
+    fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
+    for f in fs:
+        f(); print("ok", f.__name__)
+    print(len(fs), "testes ok")

@@ -1,0 +1,15 @@
+# Alerta de golpe
+- pilares: M, C
+- promessa: "Esse golpe está rodando; proteja quem você ama."
+- pra quem manda: o pai, a mãe ou a avó que recebe mensagem de número estranho (o vulnerável, não o amigo)
+- motores de lacuna permitidos: ameaça, contradição, como-é-possível
+- ganchos-modelo:
+  - "Você recebeu 'oi mãe, troquei de número'? Não é seu filho."
+  - "Você acha que só cai em golpe quem é distraído."
+  - "Você vai receber essa mensagem esta semana."
+- virada típica: Pipo quase cai, e o detalhe que denuncia o golpe aparece na tela (foto, link, urgência)
+- final + pedido da Pipo:
+  - pergunta de rever: "Viu o erro no link? Volta e acha."
+  - gesto: Pipo bloqueia o número e abraça um milho idoso
+- proibido neste gênero: golpe sem 2 fontes (Febraban, polícia, banco central, imprensa); banco, app ou marca real como vilã; ensinar a aplicar o golpe; número, link ou QR real na tela; pânico
+- exemplo de pauta: o "filho com número novo" pede Pix e a Pipo desmascara pela foto de perfil

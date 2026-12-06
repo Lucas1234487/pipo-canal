@@ -1,0 +1,15 @@
+# Nostalgia BR
+- pilares: M, H
+- promessa: "Lembra disso? Sumiu e você nem percebeu."
+- pra quem manda: o amigo de infância ou o irmão da mesma época (quem viveu aquilo junto)
+- motores de lacuna permitidos: identificação, contradição
+- ganchos-modelo:
+  - "Você esperava a internet discada pra abrir uma foto."
+  - "Você rebobinava a fita com a caneta e achava normal."
+  - "Você decorava o telefone de todo mundo. Hoje não sabe o seu."
+- virada típica: antes x depois; o objeto antigo volta e ninguém mais sabe usar
+- final + pedido da Pipo:
+  - pergunta: "Você também fazia isso?" (Pipo com o objeto na mão)
+  - gesto: Pipo assopra o cartucho genérico e ele volta a funcionar
+- proibido neste gênero: marca, logo, embalagem, personagem ou programa desenhado ou nomeado (usar objeto genérico); jingle ou música; pessoa real; "antes era melhor" político
+- exemplo de pauta: a Pipo espera a internet discada abrir uma foto e ela vira pipoca velha

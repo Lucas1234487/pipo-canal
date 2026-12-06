@@ -1,0 +1,15 @@
+# Comida brasileira
+- pilares: C, H, M
+- promessa: "A verdade (ou a polêmica) da comida que você come."
+- pra quem manda: o parceiro de rango que DISCORDA do seu jeito de comer (o do pão com ou sem miolo)
+- motores de lacuna permitidos: contradição, como-é-possível, injustiça
+- ganchos-modelo:
+  - "Você põe farofa no feijão. Metade do Brasil acha crime."
+  - "Você come coxinha e não sabe de onde ela veio."
+  - "Você esquenta pizza no micro-ondas. Por quê?"
+- virada típica: a origem real da comida desmonta a polêmica, ou o teste maluco dá certo
+- final + pedido da Pipo:
+  - pergunta: "Eu tô errada?" (Pipo com a colher cheia, sem esperar resposta)
+  - gesto: o feijão ofendido vira de costas; Pipo põe mais farofa olhando pra câmera
+- proibido neste gênero: origem sem 2 fontes; marca de produto ou restaurante; desperdício; dieta, emagrecimento ou "faz mal"; zoar comida de região pobre
+- exemplo de pauta: farofa no feijão: a Pipo vira juíza e o feijão se ofende

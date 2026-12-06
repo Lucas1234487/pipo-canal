@@ -1,0 +1,15 @@
+# Tipos de pessoa
+- pilares: M, H
+- promessa: "Você conhece alguém assim, e sabe quem é."
+- pra quem manda: o amigo que É aquele tipo (alvo carinhoso da zoeira, em terceira pessoa); manda pra ele ou pro grupo marcando ele
+- motores de lacuna permitidos: identificação, absurdo, injustiça
+- ganchos-modelo:
+  - "Você tem um amigo que 'chega em 5 minutos'. Ele nunca chega."
+  - "Você conhece aquela pessoa que fala 'sem querer ser chato'..."
+  - "Você sabe quem é o amigo que some quando chega a conta."
+- virada típica: o tipo é levado ao extremo (Pipo envelhece esperando), e no fim a própria Pipo é o tipo
+- final + pedido da Pipo:
+  - gesto: Pipo cobre a boca e olha de lado, como quem já sabe o nome
+  - pergunta: "Só eu conheço um desses?"
+- proibido neste gênero: tipo baseado em aparência, classe, região, gênero, orientação, profissão humilhada; signos; tipo que vira xingamento
+- exemplo de pauta: o amigo que diz "tô saindo" ainda no banho; Pipo espera até virar pipoca velha

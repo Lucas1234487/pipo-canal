@@ -1,0 +1,15 @@
+# Família brasileira
+- pilares: M, H
+- promessa: "A sua família é exatamente assim."
+- pra quem manda: o grupo da família no WhatsApp, a mãe ou o irmão (quem mora/morou na mesma casa)
+- motores de lacuna permitidos: identificação, injustiça, contradição
+- ganchos-modelo:
+  - "Você já comeu, mas sua mãe não acredita."
+  - "Você chega na casa da vó achando que vai embora cedo."
+  - "Você pede ajuda pro seu pai e ganha uma aula de 40 minutos."
+- virada típica: a regra da casa se revela inquebrável (a mãe vence sempre), ou o filho vira o pai sem perceber
+- final + pedido da Pipo:
+  - gesto: Pipo vira o celular pra câmera mostrando "mãe digitando..." e engole seco
+  - pedido de conselho: "Me ajuda: eu falo que já comi ou só aceito o prato?"
+- proibido neste gênero: briga séria, divórcio, doença, luto, violência doméstica; ridicularizar idoso por limitação; religião no almoço de domingo
+- exemplo de pauta: a mãe da Pipo pergunta "já comeu?" pela quinta vez enquanto ela come

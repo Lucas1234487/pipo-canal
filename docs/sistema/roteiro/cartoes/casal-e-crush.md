@@ -1,0 +1,15 @@
+# Casal e crush
+- pilares: M, H
+- promessa: "O namoro (ou a paquera) do jeitinho que acontece."
+- pra quem manda: o crush ou o parceiro (indireta), nunca o grupo
+- motores de lacuna permitidos: identificação, contradição, injustiça
+- ganchos-modelo:
+  - "Você visualizou e não respondeu. Ele tá contando os minutos."
+  - "Você diz 'tanto faz' e não é tanto faz."
+  - "Você escolhe o filme em 40 minutos e não assiste."
+- virada típica: os dois lados pensam a mesma coisa ao mesmo tempo, ou o mal-entendido se inverte
+- final + pedido da Pipo:
+  - pedido de conselho: "Me ajuda: respondo agora ou espero mais dez minutos?"
+  - gesto: Pipo digita, apaga, digita, e a tela mostra "digitando..." do outro lado
+- proibido neste gênero: ciúme possessivo ou controle como fofo; traição; conteúdo sexual; estereótipo "homem é / mulher é"; pessoa real
+- exemplo de pauta: a Pipo visualiza e não responde; o grão do outro lado estoura de ansiedade

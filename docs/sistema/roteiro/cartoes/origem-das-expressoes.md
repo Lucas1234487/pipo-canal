@@ -1,0 +1,15 @@
+# Origem das expressões
+- pilares: C, H
+- promessa: "Por que a gente fala isso?"
+- pra quem manda: quem usa a expressão toda hora ("é você falando")
+- motores de lacuna permitidos: como-é-possível, contradição, absurdo
+- ganchos-modelo:
+  - "Você fala 'pagar o pato' e nunca viu o pato."
+  - "Você diz 'tirar o cavalo da chuva' sem ter cavalo."
+  - "Você usa essa frase e ela significava outra coisa."
+- virada típica: a Pipo encena a expressão ao pé da letra, e a origem real explica a cena
+- final + pedido da Pipo:
+  - gesto: Pipo entrega o pato a alguém e olha pra câmera
+  - pergunta: "Qual eu explico agora?"
+- proibido neste gênero: origem sem 2 fontes (dicionário etimológico, Academia); quando há versões, dizer "a mais aceita"; expressão racista ou ofensiva (nem para explicar); origem religiosa
+- exemplo de pauta: de onde vem "pagar o pato"? A Pipo paga um pato de verdade

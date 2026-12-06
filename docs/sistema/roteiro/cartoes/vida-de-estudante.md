@@ -1,0 +1,15 @@
+# Vida de estudante
+- pilares: M, H
+- promessa: "A escola (ou o ENEM) como ela é."
+- pra quem manda: o colega de turma ou o grupo da sala (quem tem a mesma prova)
+- motores de lacuna permitidos: identificação, injustiça, absurdo
+- ganchos-modelo:
+  - "Você estudou tudo, menos o que caiu."
+  - "Você deixa pra estudar na véspera e jura que é estratégia."
+  - "Você foi o único que fez o trabalho em grupo."
+- virada típica: a estratégia furada dá certo por acaso, ou a matéria que "não cai" cai inteira
+- final + pedido da Pipo:
+  - pedido de conselho: "Me ajuda: eu leio o resumo ou durmo?"
+  - gesto: Pipo fecha o livro, o livro abre sozinho de novo
+- proibido neste gênero: professor ou escola real; bullying como graça; cola e fraude como ensinamento; data, regra ou nota de ENEM sem fonte
+- exemplo de pauta: a Pipo estuda pra prova na véspera e o livro foge dela

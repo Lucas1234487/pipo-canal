@@ -40,12 +40,12 @@ Atualizado em 24/11/2026 com as decisões do Lucas. Este arquivo vale acima de q
 2. fatos.md com 2 fontes por fato central.
 3. Nenhum item da seção 1 violado.
 4. Quadro 1 com conflito ou pergunta visível sem som.
-5. Pelo menos 1 gatilho de interação (curtir, comentar ou compartilhar) escrito de um jeito natural e específico do vídeo (ver specs/G2, "Interação"). Pedido genérico e solto ("deixa o like aí", "se inscreve", "comenta aí") não conta.
+5. (Lucas, 06/12) Interação prioritária = ENVIO + REVER, e ela nasce do tema (todo roteiro declara "pra quem manda"). O pedido da Pipo fica DENTRO do loop, nos últimos ~1,5 s, como gesto ou pergunta, SEM verbo de pedido no áudio e no texto da tela (comenta, curte, compartilha, marca, salva, manda pra quem, vota, segue, se inscreve). Pedido de conselho e pergunta de rever com detalhe real são permitidos. Pedido explícito só fora do vídeo e por rede (docs/sistema/roteiro/textos_por_rede.md). Regras completas: docs/sistema/roteiro/nucleo.md; checagem: kit/gancho.py.
 6. QA-Claude sem REPROVA e QA-Gemini sem erro grave (fato errado, ofensa, trecho incompreensível, erro de continuidade visível).
 Reprovou: uma rodada de correção pelo organizador certo. Reprovou de novo: entra a reserva e o caso vai para o handover.
 
 ## 4. Anti-cringe
-Nunca "você sabia", nunca fato batido (polvo de três corações, mel que não estraga, 10% do cérebro, galinha é dinossauro), nunca gíria forçada (aura, sigma, rizz, 6-7, brainrot), nunca pedido de interação genérico e solto (ele tem que nascer da história: "comenta se já aconteceu com você", "manda pra quem acende o pisca-pisca em outubro"), nunca chantagem do tipo "só conto o final se der like" (o vídeo sempre entrega), nunca personagem parado enquanto a voz fala, nunca o mesmo susto ou frase em todo vídeo, nunca frases de IA ("fascinante", "mergulhar", "é importante notar"). Lição de moral só no pilar história: uma frase curta, sem sermão.
+Nunca abrir a fala com "você sabia" (o gênero "Você sabia?" existe, a frase de abertura não), nunca fato batido (polvo de três corações, mel que não estraga, 10% do cérebro, galinha é dinossauro), nunca gíria forçada (aura, sigma, rizz, 6-7, brainrot), nunca verbo de pedido de interação dentro do vídeo (regra 5; o envio nasce do tema, não do pedido), nunca chantagem do tipo "só conto o final se der like" (o vídeo sempre entrega), nunca personagem parado enquanto a voz fala, nunca o mesmo susto ou frase em todo vídeo, nunca frases de IA ("fascinante", "mergulhar", "é importante notar"). Lição de moral só no pilar história: uma frase curta, sem sermão.
 
 ## 5. Veto do Lucas
 - Se o Lucas disser "segura", "não posta" ou reprovar um vídeo em qualquer conversa, a sessão grava fila/<pasta>/segurar.json (motivo, data) e, se já estiver agendado, muda o vídeo para privado no Studio. Nada com segurar.json é agendado.
