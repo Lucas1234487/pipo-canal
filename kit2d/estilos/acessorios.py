@@ -275,13 +275,29 @@ def canotier(ctx, escala):
     forma(ctx, pts_elipse(0, -128, 96, 14, 18), clareia(palha, 0.12), sombra=False, lw=4, seed=206, amp=0.2)                  # topo da copa
 
 
+def bone_arcade(ctx, escala):
+    """Bone arcade em blocos de pixel (vermelho com emblema branco): fliperama_8bit. Copa larga e escalonada cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    ver, br, esc = hexc("#E8352E"), hexc("#F4F0FF"), hexc("#A8201B")
+    ctx.translate(0, 40)
+    _sombra_chapeu(ctx, 0, 10, 170, 24, 0.3)
+    copa = [(-156, 14), (-156, -50), (-132, -50), (-132, -110), (-100, -110), (-100, -160), (-60, -160), (-60, -184), (60, -184), (60, -160), (100, -160), (100, -110), (132, -110), (132, -50), (156, -50), (156, 14)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, copa, False); ctx.close_path(); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    ctx.move_to(*copa[0]); [ctx.line_to(*p) for p in copa[1:]]; ctx.close_path()
+    ctx.set_source_rgb(*ver); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.set_line_join(cairo.LINE_JOIN_MITER); ctx.stroke()
+    aba = [(-180, 14), (-180, 40), (180, 40), (180, 14)]
+    ctx.move_to(*aba[0]); [ctx.line_to(*p) for p in aba[1:]]; ctx.close_path()
+    ctx.set_source_rgb(*esc); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
+    for x, y, w, h in ((-24, -142, 48, 12), (-36, -130, 12, 48), (24, -130, 12, 30), (-24, -98, 48, 12), (-24, -116, 48, 12)):   # emblema "P" em pixels
+        ctx.rectangle(x, y, w, h); ctx.set_source_rgb(*br); ctx.fill()
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
               "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta,
               "capacete_obra": capacete_obra,
               "cartola_neon": cartola_neon,
-              "bone_estudante": bone_estudante, "canotier": canotier}
+              "bone_estudante": bone_estudante, "canotier": canotier, "bone_arcade": bone_arcade}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

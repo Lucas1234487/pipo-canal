@@ -128,12 +128,24 @@
   {
    "id": "fliperama_8bit",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "desafio",
     "regras do jogo",
     "nostalgia"
-   ]
+   ],
+   "trilha": "procedural:ambiente_8bit",
+   "sfx": {
+    "click": "procedural:click",
+    "moeda": "procedural:ding",
+    "pop": "procedural:pop",
+    "boing": "procedural:boing",
+    "level": "procedural:riser",
+    "game_over": "procedural:thump",
+    "pagina": "procedural:pagina_pop",
+    "revela": "procedural:whoosh"
+   },
+   "acessorio_pipo": "bone_arcade"
   },
   {
    "id": "quadro_investigacao",
