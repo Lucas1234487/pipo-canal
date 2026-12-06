@@ -180,10 +180,26 @@ def elmo_grego(ctx, escala):
     traco(ctx, [(-100, -92), (-40, -128), (30, -136)], lw=6, cor=clareia(bronze, 0.4), seed=144, amp=0.2)                       # brilho
 
 
+def gorro_lofi(ctx, escala):
+    """Gorro de la lofi (lilas com barra canelada creme e pompom): cobre o cabelo de milho. Origem = topo da cabeca."""
+    la, creme = hexc("#8C6BB1"), hexc("#F1E3C8")
+    ctx.translate(0, 44); ctx.scale(1.2, 1.04)
+    _sombra_chapeu(ctx, 0, 10, 150, 24, 0.3)
+    cupula = [(-150, 14), (-158, -60), (-136, -140), (-70, -178), (0, -190), (70, -178), (136, -140), (158, -60), (150, 14), (100, 30), (-100, 30)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, cupula, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, cupula, la, sombra=False, lw=6, seed=151, amp=0.4)
+    for x in range(-100, 101, 40):   # carreiras de trico
+        traco(ctx, [(x * 0.9, -150), (x, -70), (x * 1.05, -30)], lw=3, cor=escurece(la, 0.18), seed=152 + x, amp=0.2)
+    forma(ctx, [(-156, -34), (156, -34), (162, 24), (-162, 24)], creme, sombra=False, lw=6, seed=153, amp=0.3)   # barra
+    for x in range(-132, 133, 22):
+        traco(ctx, [(x, -28), (x, 18)], lw=3, cor=escurece(creme, 0.22), seed=154 + x, amp=0.1)
+    forma(ctx, pts_elipse(0, -204, 30, 28, 14), creme, sombra=False, lw=5, seed=155, amp=0.8)                       # pompom
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
-              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego}
+              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

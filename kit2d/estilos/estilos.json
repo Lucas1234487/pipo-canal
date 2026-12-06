@@ -296,13 +296,25 @@
   {
    "id": "isometrico_lofi",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "cotidiano",
     "rotina",
     "casa",
     "madrugada"
-   ]
+   ],
+   "trilha": "procedural:ambiente_lofi",
+   "sfx": {
+    "chuva": "procedural:zumbido",
+    "ding": "procedural:ding",
+    "click": "procedural:click",
+    "pop": "procedural:pop",
+    "tum": "procedural:tum",
+    "pagina": "procedural:pagina_pop",
+    "vento": "procedural:whoosh",
+    "madeira": "procedural:rangido"
+   },
+   "acessorio_pipo": "gorro_lofi"
   },
   {
    "id": "infografico_vintage",
