@@ -135,3 +135,6 @@ Observação sobre o nº 22: a nota V = 6 vem do final natural do gênero, que �
 5. **Recomendação por diversidade** (o ranking fica por mérito):
    - trocar o nº 22 (Você prefere, o mais arriscado na regra de pedido) pela **Mininovela com reviravolta** (26), que dá ao H um contrato de ficção com virada;
    - considerar **Folclore, mitos e lendas** no lugar do nº 21 (Origem das expressões), porque é contrato do Lucas, tem identidade BR e serve o H.
+
+## Decisão do Lucas (06/12)
+O top 22 fica como saiu, por mérito. O pilar H ganha uma lista própria de gêneros narrativos, fora do top 22: Mito/folclore/lenda, Filosófico/"e se", Mininovela com reviravolta e Sobrevivência. O H também pode usar os narrativos do top 22: História real absurda, Paródia de gênero e Absurdo autoral.
