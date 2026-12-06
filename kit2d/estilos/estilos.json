@@ -169,13 +169,25 @@
   {
    "id": "espaco_3d",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "ciência",
     "escala",
     "e se",
     "universo"
-   ]
+   ],
+   "trilha": "procedural:ambiente_espaco",
+   "sfx": {
+    "whoosh": "procedural:whoosh",
+    "riser": "procedural:riser",
+    "ding": "procedural:ding",
+    "pop": "procedural:pop",
+    "click": "procedural:click",
+    "zumbido": "procedural:zumbido",
+    "tum": "procedural:tum",
+    "vinheta": "procedural:vinheta"
+   },
+   "acessorio_pipo": "capacete_astronauta"
   },
   {
    "id": "hq_quadrinho",

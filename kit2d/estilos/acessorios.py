@@ -196,10 +196,27 @@ def gorro_lofi(ctx, escala):
     forma(ctx, pts_elipse(0, -204, 30, 28, 14), creme, sombra=False, lw=5, seed=155, amp=0.8)                       # pompom
 
 
+def capacete_astronauta(ctx, escala):
+    """Capacete de astronauta: bolha de vidro translucida (a Pipo aparece inteira dentro), colar branco com faixa azul e antena. Origem = topo da cabeca."""
+    ctx.save()
+    ctx.translate(0, 96)
+    g = cairo.RadialGradient(-50, -90, 10, 0, 0, 200); g.add_color_stop_rgba(0, 0.85, 0.95, 1, 0.34); g.add_color_stop_rgba(1, 0.55, 0.75, 1, 0.12)
+    ctx.save(); ctx.scale(1, 1.1); ctx.arc(0, 0, 190, 0, math.tau); ctx.restore()
+    ctx.set_source(g); ctx.fill_preserve(); ctx.set_source_rgba(0.92, 0.97, 1, 0.9); ctx.set_line_width(7); ctx.stroke()
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_source_rgba(1, 1, 1, 0.75); ctx.set_line_width(9)      # reflexos
+    ctx.arc(0, 0, 160, math.radians(205), math.radians(250)); ctx.stroke()
+    ctx.set_line_width(6); ctx.arc(0, 0, 160, math.radians(262), math.radians(274)); ctx.stroke()
+    ctx.restore()
+    ctx.move_to(130, -90); ctx.line_to(150, -170); ctx.set_source_rgb(*hexc("#D9DEE8")); ctx.set_line_width(6); ctx.stroke()    # antena
+    ctx.arc(150, -174, 10, 0, math.tau); ctx.set_source_rgb(*hexc("#E8433F")); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(3); ctx.stroke()
+    forma(ctx, [(-170, 196), (170, 196), (176, 238), (0, 252), (-176, 238)], hexc("#E8ECF4"), sombra=False, lw=5, seed=161, amp=0.3)   # colar
+    forma(ctx, [(-172, 214), (172, 214), (174, 226), (0, 238), (-174, 226)], hexc("#3F7FD9"), sombra=False, lw=2, seed=162, amp=0.1)
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
-              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi}
+              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
