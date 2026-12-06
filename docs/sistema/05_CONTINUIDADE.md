@@ -40,6 +40,7 @@ O plano grátis publica no máximo 20 posts por mês, contando cada rede separad
 - Prioridade dos 20 do Metricool: vídeos novos no YouTube > vídeos novos no Instagram > Facebook > stories > arquivo.
 - O resto vai pelo Buffer (caminho 2) ou pelo Chrome (3). Decisão do Lucas em 26/11: API grátis primeiro, Chrome em último caso.
 - 26/11: os 10 Reels de arquivo ficaram como RASCUNHO no Metricool (não publicar) e foram agendados pelo Buffer no Instagram e no Facebook nos horários do YouTube de 26/11. Primeiro caso real da cadeia.
+- DEZEMBRO/2026 (aviso do Metricool em 06/12: 15 de 20 usados no mês; com o M e o H de 06/12 ficam 17): o YouTube muda para o Buffer (`kit/buffer.py agendar --rede youtube --pasta ...`) a partir da produção de 07/12. O 1º vídeo de 07/12 é o teste do Buffer no YouTube: se o post sair com erro ou travado em privado, os 3 do Metricool que sobram cobrem os vídeos até a vigia achar outro caminho (Chrome, G5). Os 3 restantes do Metricool ficam só para esse socorro e para retry. Rascunho no Metricool não conta na cota. A cota volta em 01/01; até lá, nada novo no Metricool sem conferir a contagem em getScheduledPosts/analytics.
 
 ## Avisar o Lucas (ele pode demorar a abrir o chat)
 - As tarefas têm notificação no celular. Decisão drástica ou bloqueio que a cadeia inteira não resolveu: SendUserMessage NA HORA, curta (o que é, as opções, a recomendação, o que acontece se ele não responder).
