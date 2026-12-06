@@ -123,6 +123,8 @@ def _soma(ctx, surf, x, y, alpha=1.0):
 
 
 def fundo(ctx, t, cena):
+    if NL.tipo(cena.get("lugar")):          # sala: neon_lugares.py (H 06/12, Papai Noel)
+        return NL.fundo_sala(ctx, t, cena)
     lugar = cena.get("lugar") or "cinema"
     titulo = str(cena.get("titulo") or "CENA 1").upper(); sub = str(cena.get("subtitulo") or "CAPÍTULO").upper()
     g = cairo.LinearGradient(0, -MARG, 0, SH)
@@ -151,6 +153,8 @@ def _pipo(cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    if cena and NL.tipo(cena.get("lugar")):
+        return NL.pos_camada_sala(ctx, t, camada, cena)
     if camada == "fundo":
         K.vinheta(ctx, 0.5, (0.0, 0.0, 0.04))
     elif camada == "personagem":
@@ -194,3 +198,8 @@ def neon_pipoca(ctx, st, t, pal, seed):
 
 OBJETOS = {"neon_pipoca": neon_pipoca}
 BASE_SOMBRA = {"neon_pipoca": (110, 150)}
+
+
+from estilos import neon_lugares as NL      # noqa: E402 (depois das funcoes que ele importa)
+OBJETOS.update(NL.OBJETOS)
+BASE_SOMBRA.update(NL.BASE_SOMBRA)

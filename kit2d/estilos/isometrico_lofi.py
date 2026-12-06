@@ -1,7 +1,7 @@
 """Estilo isometrico_lofi: quarto em isometrico 2:1 (como casinha de jogo cortada), cada bloco com 3 tons (topo claro, esquerda media,
 direita escura), noite, luz quente de luminaria, janela com chuva e cidade ao longe. A Pipo e' o modelo de sempre, de pe no chao do quarto,
 com gorro de la. Grade do quarto: iso(gx, gy, z), gx e gy em 0..1 (0,0 = canto de tras, (1,1) = ponta da frente), z em pixels de altura.
-Lugares (cena["lugar"]): quarto (padrao) | madrugada (mais escuro, luz so da luminaria) | sala."""
+Lugares (cena["lugar"], 1a palavra antes dos ":"): quarto (padrao) | madrugada (mais escuro) | museu | rua | vitrine | sala (lofi_lugares.py)."""
 import math
 import cairo
 from estilos import comum as K
@@ -105,11 +105,15 @@ def _halo(ctx, x, y, r, a):
 
 def fundo(ctx, t, cena):
     lugar = (cena.get("lugar") or "quarto")
+    tag = LL.tipo(lugar)
+    if tag in LL.FUNDOS:          # museu | rua | vitrine | sala (M 06/12): lofi_lugares.py
+        return LL.FUNDOS[tag](ctx, t, cena)
     mad = lugar == "madrugada"
     K.gradiente_v(ctx, -MARG, H + MARG, "#15123A" if mad else "#1F1B4F", "#0E0C28")
     for i in range(24):   # estrelinhas / luzes ao longe acima do quarto
         x = (i * 211 + 37) % W; y = (i * 97) % 260 + 30
         ctx.arc(x, y, 2 + i % 2, 0, math.tau); ctx.set_source_rgba(1, 0.95, 0.8, 0.35 + 0.25 * math.sin(t * 1.5 + i)); ctx.fill()
+    LL.mesa(ctx, t)                      # mesa de madeira embaixo do diorama (enche o terco de baixo)
     # base do diorama (espessura do piso)
     L, R, F = iso(0, 1), iso(1, 0), iso(1, 1)
     poli(ctx, [L, F, (F[0], F[1] + 70), (L[0], L[1] + 70)], "#4A3A6E")      # lateral esquerda
@@ -165,6 +169,9 @@ def fundo(ctx, t, cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    tag = LL.tipo((cena or {}).get("lugar"))
+    if tag in LL.FUNDOS:
+        return LL.pos_camada(ctx, t, camada, cena, tag)
     if camada == "fundo":
         # luz quente da luminaria (halo) sobre mesa e piso + vinheta escura
         lx, ly = iso(0.14, 0.9, 400)
@@ -213,3 +220,6 @@ def lofi_mesinha(ctx, st, t, pal, seed):
 
 OBJETOS = {"lofi_mesinha": lofi_mesinha}
 BASE_SOMBRA = {"lofi_mesinha": (80, 160)}
+from estilos import lofi_lugares as LL      # noqa: E402 (depois das funcoes que ele importa)
+OBJETOS.update(LL.OBJETOS)
+BASE_SOMBRA.update(LL.BASE_SOMBRA)

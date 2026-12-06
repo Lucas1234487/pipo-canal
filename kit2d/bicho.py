@@ -24,6 +24,7 @@ ESPECIES = {
     "cavalo":  dict(cor="#9C5B33", cor2="#C9905F", crina="#3A2418", casco="#2E2530", campo=350),
     "coelho":  dict(cor="#C8BFC9", cor2="#F7F1F3", nariz="#F07B9C", interno="#F5B2C4", campo=360),
     "cachorro": dict(cor="#DC9A44", cor2="#F6D79B", campo=250),   # vira-lata caramelo (kit2d/cachorro.py)
+    "raptor_peru": dict(cor="#9B6B3D", cor2="#F1DDB0", campo=130),   # Velociraptor de verdade: peru emplumado de garra (kit2d/raptor_peru.py, C 06/12)
 }
 AVES = ("pombo", "galinha")
 LID = {"neutro": 0.1, "desconfiado": 0.5, "julgando": 0.46, "assustado": 0.0, "feliz": 0.0}
@@ -867,6 +868,9 @@ def desenha_bicho(ctx, st, t, pal, seed):
     elif S["nome"] == "cachorro":
         import cachorro
         bx = cachorro.desenha(ctx, S, P, st, vista)
+    elif S["nome"] == "raptor_peru":
+        import raptor_peru
+        bx = raptor_peru.desenha(ctx, S, P, st, vista)
     elif vista == "cima":
         bx = _cima(ctx, S, P, st)
     elif vista == "perfil":

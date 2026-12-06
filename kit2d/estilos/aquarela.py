@@ -82,6 +82,9 @@ def _arvore(ctx, x, base, h, cor, seed, k):
 
 
 def fundo(ctx, t, cena):
+    tag = LA.tipo(cena.get("lugar"))
+    if tag in LA.FUNDOS:          # cozinha_* | rua_* | apto (H 06/12): aquarela_lugares.py
+        return LA.FUNDOS[tag](ctx, t, cena)
     tipo = _tipo(cena.get("lugar") or "campo")
     _papel(ctx)
     k1, k2, k3 = _espalha(t, 0.0, 1.6), _espalha(t, 0.25, 1.4), _espalha(t, 0.5, 1.2)
@@ -129,6 +132,8 @@ def pos_camada(ctx, t, camada, cena=None):
         ctx.save(); ctx.rectangle(-MARG, -MARG, W + 2 * MARG, H + 2 * MARG); ctx.clip(); K.aplica_grao(ctx, 0.3); ctx.restore()
         K.vinheta(ctx, 0.07, (0.3, 0.2, 0.1))
     elif camada == "primeiro_plano":
+        if LA.frente(ctx, t, cena):
+            return
         # pinceladas de capim/folhas soltas na frente, so no piso (abaixo dos pes), pintadas e com nanquim
         k = _espalha(t, 0.6, 1.0)
         tipo = _tipo((cena or {}).get("lugar") or "campo")
@@ -170,3 +175,6 @@ def vaso_aquarela(ctx, st, t, pal, seed):
 
 OBJETOS = {"vaso_aquarela": vaso_aquarela}
 BASE_SOMBRA = {"vaso_aquarela": (0, 70)}
+from estilos import aquarela_lugares as LA      # noqa: E402 (depois das funcoes que ele importa)
+OBJETOS.update(LA.OBJETOS)
+BASE_SOMBRA.update(LA.BASE_SOMBRA)
