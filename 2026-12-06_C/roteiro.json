@@ -1,0 +1,58 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "O raptor do filme era do tamanho de um peru",
+ "titulo_en": "The raptor that scared you was turkey-sized 🦃",
+ "angulo": "Primeiro C de dinossauro do canal e o primeiro que mostra o tamanho em vez de dizer: o monstro do cinema encolhe até caber na balança da cozinha de Natal, ao lado do peru da ceia, e ganha penas.",
+ "pauta": {
+  "id": "c-tela-raptor",
+  "familia": "C-TELA",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 2, "bar": 2, "virada": 1}
+ },
+ "aposta": "evolucao",
+ "abertura": "A2",
+ "hashtags": ["#PipoPop", "#shorts", "#curiosidades", "#dinossauros", "#jurassicpark"],
+ "loop": [
+  "Era um peru de garra. E é por isso que",
+  "O raptor que te assustou no cinema não era gigante."
+ ],
+ "pergunta_tela": "VOCÊ ENCARAVA UM?",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "O 'raptor tinha penas' já circulou, mas quase sempre em infográfico com régua. O nosso mostra o tamanho dentro da cozinha de dezembro: o bicho sobe na balança e fica do lado do peru da ceia; a Pipo estoura e a pipoca vira as penas.",
+  "2_sentimento": "Nos 2 s: susto (rapaz assustado na porta da cozinha com a sombra de garra na parede). No fim: riso e 'me enganaram', com vontade de rever porque a última fala emenda na primeira.",
+  "3_reconhecivel": "O filme que todo mundo viu na Sessão da Tarde e o peru da ceia de Natal na cozinha de casa.",
+  "4_precisa_quer_nem_sabe": "Quer: todo mundo lembra do raptor do filme; nem sabe que ele era do tamanho de um peru e que o do filme era outro bicho.",
+  "5_quem_manda_para_quem": "Para o amigo ou irmão que morria de medo do raptor do filme, e para quem vai assar o peru da ceia ('olha o primo do seu peru')."
+ },
+ "pergunta_de_todo_video": {
+  "1_mais_do_mesmo": "Fato conhecido de nicho, mostrado no tamanho real numa cozinha de Natal.",
+  "2_sentimento": "susto no começo; riso e loop no fim",
+  "3_reconhecivel": "o filme dos dinossauros e o peru da ceia",
+  "4_precisa_quer_nem_sabe": "quer; nem sabe do tamanho",
+  "5_por_que_mandaria": "para quem tinha medo do raptor do filme"
+ },
+ "melhoria_aplicada": "Escada (ponto fraco 'objeto de cena sem relação com a fala; conceito abstrato'): UMA cozinha de dezembro do começo ao fim e só com o que a fala cita (cinema = balde de pipoca e sombra na parede; peru = peru da ceia; quinze quilos = balança de chão; primo maior = desenho preso na geladeira; penas = pena saindo do braço); o tamanho se mostra por ação física contínua (a sombra encolhe até o bicho real na balança, a Pipo mede com fita métrica, o bicho passa por baixo da maçaneta da porta). Cada cena tem 'lugar' e 'liga_com'.",
+ "ideia_visual": [
+  {"cena": 0, "lugar": "cozinha de casa à noite em dezembro, porta da sala ao fundo com a luz azul da TV", "liga_com": "o raptor que te assustou no cinema", "acao": "QUADRO 0: rapaz (~40% da altura) ASSUSTADO na porta da cozinha, abraçado a um balde de pipoca; na parede, sombra ENORME de garra e cabeça de bicho. Pipo espiga no balcão, tremendo. Texto 'NÃO ERA GIGANTE' até 0,3 s. Corte seco."},
+  {"cena": 1, "lugar": "a mesma cozinha, chão perto da geladeira", "liga_com": "do tamanho de um peru, uns quinze quilos", "acao": "a sombra encolhe e revela o bicho de verdade (desenho PRÓPRIO: corpo de peru emplumado marrom, focinho fino, garra no pé, cauda longa) subindo numa balança de chão que marca 15 kg; ao lado, o peru da ceia cru na assadeira sobre o banco, mesma altura; a Pipo estica uma fita métrica do chão até a cabeça dele (batendo no joelho do rapaz)."},
+  {"cena": 2, "lugar": "a mesma cozinha, porta da geladeira", "liga_com": "o do Parque dos Dinossauros foi feito com base num primo americano bem maior", "acao": "na geladeira, um desenho de criança preso com ímã: o bicho pequeno ao lado de um primo grande e careca (silhueta genérica, nunca o raptor do filme), seta 'DEINONYCHUS' e bandeirinha EUA; a Pipo puxa o desenho e o primo grande 'cresce' no papel; o bicho real olha para o desenho, ofendido."},
+  {"cena": 3, "lugar": "a mesma cozinha, chão perto da balança", "liga_com": "tinha penas: as marcas delas estão no osso do braço", "acao": "a Pipo aponta uma lupa para o braço do bicho: 6 bolinhas em fila no osso (desenho de raio-x preso no braço com fita) e uma pena longa sai dali; a Pipo INFLA e TREME no 'penas' e ESTOURA em pipoca no 'braço' (estouro alto, flash quente); a pipoca cai no bicho como se fossem mais penas. Forma pipoca daqui em diante."},
+  {"cena": 4, "lugar": "a mesma cozinha, o mesmo enquadramento do quadro 0", "liga_com": "era um peru de garra", "acao": "o bicho e o peru da ceia lado a lado no banco, o bicho cisca a pipoca do chão; o rapaz ri, aliviado; corte seco para o quadro 0 igual (rapaz assustado, sombra na parede). Texto 'VOCÊ ENCARAVA UM?' no último 1,5 s. Sem fade, música só corta."}
+ ],
+ "lines": [
+  {"text": "O raptor que te assustou no cinema não era gigante.", "pause": 0.12,
+   "shot": "QUADRO 0 (cozinha à noite, dezembro): rapaz (~40% da altura) ASSUSTADO na porta com balde de pipoca; sombra enorme de garra na parede; Pipo espiga no balcão tremendo; texto 'NÃO ERA GIGANTE' até 0,3 s. Corte seco."},
+  {"text": "Era do tamanho de um peru, uns quinze quilos.", "pause": 0.12,
+   "shot": "sombra encolhe; bicho próprio emplumado sobe na balança de chão (15 kg); peru da ceia do lado na mesma altura; Pipo mede com fita métrica."},
+  {"text": "O do Parque dos Dinossauros foi feito com base num primo americano bem maior.", "pause": 0.1,
+   "shot": "desenho na geladeira com ímã: bicho pequeno ao lado do primo grande (silhueta genérica), seta 'DEINONYCHUS' e bandeirinha EUA; bicho real olha ofendido."},
+  {"text": "E o de verdade tinha penas: as marcas delas estão no osso do braço.", "pause": 0.1,
+   "shot": "Pipo com lupa no braço do bicho (6 bolinhas no osso, pena saindo); Pipo INFLA em 'penas' e ESTOURA em 'braço'; pipoca cai como penas."},
+  {"text": "Era um peru de garra. E é por isso que", "pause": 0.0,
+   "shot": "bicho e peru da ceia lado a lado, rapaz ri; corte seco para o quadro 0 igual. 'VOCÊ ENCARAVA UM?' no último 1,5 s."}
+ ]
+}

@@ -1,0 +1,758 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha de casa à noite em dezembro, porta da sala ao fundo com a luz azul da TV",
+   "liga_com": "O raptor que te assustou no cinema (balde de pipoca, sombra de garra na parede)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sombra",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.3547,
+     "escala": 1.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 2.8,
+       "forca": 0.01
+      }
+     ],
+     "flutua": "sombra projetada na parede",
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "silhueta": true,
+     "abre": 1.0,
+     "alpha": 0.55,
+     "sombra": false
+    },
+    {
+     "id": "rapaz",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 2.6,
+       "forca": 0.012
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#C0453A",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.351,
+     "escala": 0.4,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 2.8,
+       "forca": 0.02
+      }
+     ],
+     "boca": "o"
+    },
+    {
+     "id": "balde",
+     "tipo": "balde_pipoca",
+     "x": 0.2778,
+     "y": 0.599,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "abraçado pelo rapaz"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.215,
+     "texto": "NÃO ERA GIGANTE",
+     "tam": 84,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ]
+  },
+  {
+   "em": 3.03,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, chão perto da geladeira, balança de chão, peru da ceia na assadeira sobre o banquinho e fita métrica",
+   "liga_com": "do tamanho de um peru, uns quinze quilos (bicho na balança de chão, peru da ceia ao lado, fita métrica)",
+   "zoom": 1.2,
+   "cx": 0.47,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sombra",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.3547,
+     "escala": 1.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.03,
+       "faz": "escala",
+       "para": 0.4167,
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 3.4299999999999997,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 0.0,
+       "dur": 0.45
+      }
+     ],
+     "flutua": "sombra projetada na parede",
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "silhueta": true,
+     "abre": 1.0,
+     "alpha": 0.55,
+     "sombra": false
+    },
+    {
+     "id": "bal",
+     "tipo": "balanca_chao",
+     "x": 0.3056,
+     "y": 0.7677,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "quinze",
+       "faz": "muda",
+       "prop": "kg",
+       "para": 15,
+       "dur": 0.45,
+       "som": "tique"
+      }
+     ],
+     "kg": 0
+    },
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.3056,
+     "y": 0.6769,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "tamanho",
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "queda"
+      }
+     ],
+     "especie": "raptor_peru",
+     "vista": "perfil"
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_ceia",
+     "x": 0.75,
+     "y": 0.724,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "peru",
+       "faz": "squash",
+       "forca": 0.1,
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.5185,
+     "y": 0.7687,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "peru",
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.9,
+       "som": "whoosh",
+       "volume": 0.4
+      }
+     ],
+     "u": 0.0,
+     "altura": 330
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6111,
+     "y": 0.7189,
+     "escala": 0.42,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "tamanho",
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "em": 5.88,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, porta da geladeira com o desenho de criança preso por ímã",
+   "liga_com": "o do Parque dos Dinossauros foi feito com base num primo americano (desenho na geladeira, bicho ofendido)",
+   "zoom": 1.4,
+   "cx": 0.72,
+   "cy": 0.7,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.6958,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "expressao": "julgando",
+     "olhar": "dir",
+     "pose": "ofendido"
+    },
+    {
+     "id": "desenho",
+     "tipo": "desenho_crianca",
+     "x": 0.838,
+     "y": 0.4583,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "parque",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "desenho preso com ímã na porta da geladeira",
+     "u": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.7189,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "dinossauros",
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "pose": "apontando",
+     "aponta_para": [
+      90,
+      -330
+     ]
+    }
+   ]
+  },
+  {
+   "em": "primo",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, porta da geladeira, o primo grande cresce no desenho",
+   "liga_com": "um primo americano bem maior (o primo cresce no papel)",
+   "zoom": 1.5,
+   "cx": 0.72,
+   "cy": 0.7,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.6958,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "expressao": "julgando",
+     "olhar": "dir",
+     "pose": "ofendido"
+    },
+    {
+     "id": "desenho",
+     "tipo": "desenho_crianca",
+     "x": 0.838,
+     "y": 0.4583,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "primo",
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0,
+       "som": "boing",
+       "volume": 0.5
+      },
+      {
+       "em": "primo",
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      }
+     ],
+     "flutua": "desenho preso com ímã na porta da geladeira",
+     "u": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.7189,
+     "escala": 0.42,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "pose": "apontando",
+     "aponta_para": [
+      90,
+      -330
+     ]
+    }
+   ]
+  },
+  {
+   "em": 9.88,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, chão perto da balança, o bicho de braço à mostra",
+   "liga_com": "e o de verdade tinha penas (pena sai do braço do bicho; a Pipo infla)",
+   "zoom": 1.25,
+   "cx": 0.45,
+   "cy": 0.7,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.3981,
+     "y": 0.6798,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "penas",
+       "faz": "muda",
+       "prop": "pena",
+       "para": 1.0,
+       "dur": 0.6,
+       "som": "pop2"
+      }
+     ],
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "expressao": "neutro",
+     "pena": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7222,
+     "y": 0.7307,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "penas",
+       "faz": "escala",
+       "para": 0.3808,
+       "dur": 1.2,
+       "curva": "suave"
+      },
+      {
+       "em": "penas",
+       "faz": "treme",
+       "dur": 0.7,
+       "forca": 0.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "marcas",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, chão perto da balança, a lupa sobre o osso do braço do bicho",
+   "liga_com": "as marcas delas estão no osso do braço (raio-x com 6 bolinhas, lupa, a Pipo estoura e vira pipoca-pena)",
+   "zoom": 1.6,
+   "cx": 0.55,
+   "cy": 0.8,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.3981,
+     "y": 0.6798,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "marcas",
+       "faz": "muda",
+       "prop": "raiox",
+       "para": 1.0,
+       "dur": 0.5,
+       "som": "pop"
+      }
+     ],
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "braco": 0.0,
+     "pena": 1.0,
+     "raiox": 0.0,
+     "expressao": "neutro"
+    },
+    {
+     "id": "lupa",
+     "tipo": "lupa_m",
+     "x": 0.6389,
+     "y": 0.6719,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "osso",
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "tique"
+      }
+     ],
+     "flutua": "lupa segurada pela Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7105,
+     "escala": 0.476,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.88,
+       "faz": "treme",
+       "dur": 2.4,
+       "forca": 0.025
+      },
+      {
+       "em": "braco",
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ]
+    },
+    {
+     "id": "chuva",
+     "tipo": "pipoca_chuva",
+     "x": 0.5185,
+     "y": 0.6979,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "braco",
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.55
+      }
+     ],
+     "flutua": "pipoca caindo",
+     "u": 0.0
+    }
+   ]
+  },
+  {
+   "em": 13.92,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "a mesma cozinha, o bicho e o peru da ceia lado a lado no chão perto do banquinho, o rapaz aliviado",
+   "liga_com": "era um peru de garra (bicho e peru da ceia lado a lado, o bicho cisca a pipoca, o rapaz ri)",
+   "zoom": 1.1,
+   "cx": 0.54,
+   "cy": 0.68,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bicho",
+     "tipo": "bicho",
+     "x": 0.4074,
+     "y": 0.6904,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "pose": "ciscando",
+     "expressao": "feliz"
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_ceia",
+     "x": 0.8519,
+     "y": 0.7272,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "pc",
+     "tipo": "pipoca_chao",
+     "x": 0.5648,
+     "y": 0.7708,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "rapaz",
+     "tipo": "humano",
+     "x": 0.1204,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": "peru",
+       "faz": "pula",
+       "altura": 0.015
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#C0453A",
+     "calca": "#2B3A67",
+     "expressao": "gargalhada",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7222,
+     "y": 0.7395,
+     "escala": 0.4,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": "garra",
+       "faz": "pula",
+       "altura": 0.03,
+       "som": "pop"
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ]
+  },
+  {
+   "em": 15.35,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha de casa à noite em dezembro, porta da sala ao fundo com a luz azul da TV",
+   "liga_com": "e é por isso que: corte seco para o quadro 0 (rapaz assustado, sombra na parede), emenda na primeira fala",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sombra",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.3547,
+     "escala": 1.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sombra projetada na parede",
+     "especie": "raptor_peru",
+     "vista": "perfil",
+     "silhueta": true,
+     "abre": 1.0,
+     "alpha": 0.55,
+     "sombra": false
+    },
+    {
+     "id": "rapaz",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5876,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.5,
+       "forca": 0.012
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#C0453A",
+     "calca": "#2B3A67",
+     "expressao": "surpreso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.351,
+     "escala": 0.4,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 2.8,
+       "forca": 0.02
+      }
+     ],
+     "boca": "o"
+    },
+    {
+     "id": "balde",
+     "tipo": "balde_pipoca",
+     "x": 0.2778,
+     "y": 0.599,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "abraçado pelo rapaz"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.215,
+     "texto": "VOCÊ ENCARAVA UM?",
+     "tam": 84,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.35,
+     "faz": "soco",
+     "forca": 0.05,
+     "som": "impacto",
+     "volume": 0.6
+    }
+   ]
+  }
+ ],
+ "sfx": [],
+ "estilo": "maquete"
+}
