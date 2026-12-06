@@ -1,0 +1,1422 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "leitura: sala de leitura da biblioteca nacional da França à noite, estantes altas, janela em arco com lua, mesa de madeira com abajur verde",
+   "liga_com": "Seu caderno da escola vai pro lixo (quadro 0: a moça surpresa com o caderno da escola sobre a lixeira; na mesa, a caixa com o caderno antigo brilhando e o medidor apitando)",
+   "zoom": 1.3,
+   "cx": 0.5185,
+   "cy": 0.599,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5529,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.6,
+       "forca": 0.008
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "apagada"
+    },
+    {
+     "id": "mesa",
+     "tipo": "vi_mesa",
+     "x": 0.5324,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 640
+    },
+    {
+     "id": "abajur",
+     "tipo": "vi_abajur",
+     "x": 0.8148,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.6019,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 1,
+     "brilho": 1.0,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "medidor",
+     "tipo": "vi_medidor",
+     "x": 0.4676,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "lixeira",
+     "tipo": "vi_lixeira",
+     "x": 0.1111,
+     "y": 0.7318,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caderno",
+     "tipo": "vi_caderno_espiral",
+     "x": 0.2944,
+     "y": 0.5609,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.004
+      }
+     ],
+     "flutua": "na mão da moça (ela segura o caderno da escola)",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7315,
+     "y": 0.5864,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.012
+      }
+     ]
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.3798,
+     "texto": "NO LIXO x RADIOATIVO",
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.05
+    }
+   ],
+   "titulo": "NO LIXO x RADIOATIVO",
+   "numero": "?",
+   "carimbo": "ARQUIVO CURIE"
+  },
+  {
+   "em": 2.94,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "leitura: sala de leitura da biblioteca nacional da França à noite, estantes altas, janela em arco com lua, mesa de madeira com abajur verde",
+   "liga_com": "O dela, não: ainda é radioativo (aproxima da caixa: o caderno antigo brilha e o medidor aperta o ritmo)",
+   "zoom": 1.3,
+   "cx": 0.5278,
+   "cy": 0.5885,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5529,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.99,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "apagada"
+    },
+    {
+     "id": "mesa",
+     "tipo": "vi_mesa",
+     "x": 0.5324,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 640
+    },
+    {
+     "id": "abajur",
+     "tipo": "vi_abajur",
+     "x": 0.8148,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.6019,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 1,
+     "brilho": 1.0,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "medidor",
+     "tipo": "vi_medidor",
+     "x": 0.4676,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "lixeira",
+     "tipo": "vi_lixeira",
+     "x": 0.1111,
+     "y": 0.7318,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caderno",
+     "tipo": "vi_caderno_espiral",
+     "x": 0.2944,
+     "y": 0.5609,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mão da moça (ela segura o caderno da escola)",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7315,
+     "y": 0.5864,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.99,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "tr",
+     "tipo": "texto",
+     "x": 0.5278,
+     "y": 0.3577,
+     "texto": "AINDA RADIOATIVO",
+     "tam": 60,
+     "cor": "#F1E6C8",
+     "acoes": [
+      {
+       "em": 3.66,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "O DELA, NAO",
+   "numero": "100+",
+   "carimbo": "RADIOATIVO"
+  },
+  {
+   "em": 4.6,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "barracao: barracão-laboratório de Paris em 1900, paredes de tábua, janela, prateleira de frascos, bancada de madeira, medalhas FÍSICA 1903 e QUÍMICA 1911",
+   "liga_com": "Marie Curie, Nobel em duas ciências (barracão-laboratório de 1900; Marie respeitosa atrás da bancada; medalhas FÍSICA 1903 e QUÍMICA 1911 na parede; Pipo no chão ao lado da bancada)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "med1",
+     "tipo": "vi_medalha",
+     "x": 0.6389,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "flutua": "medalha pendurada na parede",
+     "topo": "FÍSICA",
+     "ano": "1903",
+     "brilha": false
+    },
+    {
+     "id": "med2",
+     "tipo": "vi_medalha",
+     "x": 0.8056,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.52,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "flutua": "medalha pendurada na parede",
+     "topo": "QUÍMICA",
+     "ano": "1911",
+     "brilha": false
+    },
+    {
+     "id": "marie",
+     "tipo": "humano",
+     "x": 0.3333,
+     "y": 0.5564,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.73,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "vestido": "#2E2B3B",
+     "manga": "longa",
+     "sapato": "#1F1B24",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "bancada",
+     "tipo": "vi_bancada",
+     "x": 0.5046,
+     "y": 0.7302,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760
+    },
+    {
+     "id": "fr1",
+     "tipo": "vi_frasco",
+     "x": 0.3056,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr2",
+     "tipo": "vi_frasco",
+     "x": 0.3444,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr3",
+     "tipo": "vi_frasco",
+     "x": 0.6481,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr4",
+     "tipo": "vi_frasco",
+     "x": 0.6898,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.7828,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.64,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.4
+      },
+      {
+       "em": 6.52,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ]
+    }
+   ],
+   "titulo": "2 NOBEL = 2 CIÊNCIAS",
+   "numero": "1903",
+   "carimbo": "NOBEL 1903 E 1911"
+  },
+  {
+   "em": 8.6,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "barracao: barracão-laboratório de Paris em 1900, paredes de tábua, janela, prateleira de frascos, bancada de madeira, medalhas FÍSICA 1903 e QUÍMICA 1911",
+   "liga_com": "um pó que brilha no escuro (a luz da janela se apaga e os frascos acendem como luzinhas; as medalhas cintilam)",
+   "zoom": 1.3,
+   "cx": 0.5185,
+   "cy": 0.5885,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "med1",
+     "tipo": "vi_medalha",
+     "x": 0.6389,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "flutua": "medalha pendurada na parede",
+     "topo": "FÍSICA",
+     "ano": "1903",
+     "brilha": true
+    },
+    {
+     "id": "med2",
+     "tipo": "vi_medalha",
+     "x": 0.8056,
+     "y": 0.4688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.52,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "flutua": "medalha pendurada na parede",
+     "topo": "QUÍMICA",
+     "ano": "1911",
+     "brilha": true
+    },
+    {
+     "id": "marie",
+     "tipo": "humano",
+     "x": 0.3333,
+     "y": 0.5564,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.0,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "vestido": "#2E2B3B",
+     "manga": "longa",
+     "sapato": "#1F1B24",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "bancada",
+     "tipo": "vi_bancada",
+     "x": 0.5046,
+     "y": 0.7302,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760
+    },
+    {
+     "id": "fr1",
+     "tipo": "vi_frasco",
+     "x": 0.3056,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.95,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr2",
+     "tipo": "vi_frasco",
+     "x": 0.3444,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.95,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr3",
+     "tipo": "vi_frasco",
+     "x": 0.6481,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.95,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "brilho": 0.0
+    },
+    {
+     "id": "fr4",
+     "tipo": "vi_frasco",
+     "x": 0.6898,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.95,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "brilho": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.7828,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.0,
+       "faz": "pula",
+       "altura": 0.04,
+       "som": "pop"
+      }
+     ]
+    }
+   ],
+   "titulo": "PÓ QUE BRILHA",
+   "numero": "Ra",
+   "carimbo": "RÁDIO",
+   "apaga": 8.95
+  },
+  {
+   "em": 9.94,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "barracao: barracão-laboratório de Paris em 1900, paredes de tábua, janela, prateleira de frascos, bancada de madeira, medalhas FÍSICA 1903 e QUÍMICA 1911",
+   "liga_com": "O pó grudou no papel (close da bancada: pontinhos verde-azulados entram nas páginas do caderno; Pipo na bancada à esquerda dá um passo para trás)",
+   "zoom": 1.7,
+   "cx": 0.5046,
+   "cy": 0.5729,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marie",
+     "tipo": "humano",
+     "x": 0.6481,
+     "y": 0.5564,
+     "escala": 0.78,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.22,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "vestido": "#2E2B3B",
+     "manga": "longa",
+     "sapato": "#1F1B24",
+     "expressao": "neutro",
+     "olhar": "baixo"
+    },
+    {
+     "id": "bancada",
+     "tipo": "vi_bancada",
+     "x": 0.5046,
+     "y": 0.7302,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760
+    },
+    {
+     "id": "fr1",
+     "tipo": "vi_frasco",
+     "x": 0.3657,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.6
+    },
+    {
+     "id": "fr2",
+     "tipo": "vi_frasco",
+     "x": 0.4046,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "brilho": 0.6
+    },
+    {
+     "id": "caderno",
+     "tipo": "vi_caderno_aberto",
+     "x": 0.5046,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.149999999999999,
+       "faz": "muda",
+       "prop": "pontos",
+       "para": 9,
+       "dur": 0.1
+      },
+      {
+       "em": 10.149999999999999,
+       "faz": "muda",
+       "prop": "brilho",
+       "para": 1.0,
+       "dur": 1.2
+      }
+     ],
+     "brilho": 0.0,
+     "pontos": 0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2778,
+     "y": 0.5578,
+     "escala": 0.2,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.45,
+       "faz": "treme",
+       "dur": 0.8,
+       "forca": 0.015
+      },
+      {
+       "em": 10.45,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ]
+    }
+   ],
+   "titulo": "GRUDOU NO PAPEL",
+   "numero": "Ra",
+   "carimbo": "NO PAPEL",
+   "apaga": 0.0
+  },
+  {
+   "em": 11.53,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: depósito de arquivos da biblioteca, estantes de metal até o teto, balcão de consulta, carrinho de arquivo, formulário com carimbo ARQUIVADO",
+   "liga_com": "Hoje, os cadernos ficam guardados na biblioteca francesa (depósito de arquivos; bibliotecária de jaleco guarda a caixa; caixa cinza M. CURIE com trinco; a moça do quadro 0 entra e assina; Pipo no carrinho de arquivo)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bibliotecaria",
+     "tipo": "humano",
+     "x": 0.5648,
+     "y": 0.5514,
+     "escala": 0.82,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.9,
+       "faz": "expressao",
+       "para": "neutro"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "roupa": "#5C6B7A",
+     "avental": "#F7F7F2",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B38",
+     "oculos": true,
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": -0.1111,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "move",
+       "para": [
+        0.2222,
+        0.5571
+       ],
+       "dur": 1.4,
+       "curva": "suave"
+      }
+     ],
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.4444,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 700
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.3056,
+     "y": 0.587,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 0,
+     "trinco": 1,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "form",
+     "tipo": "vi_formulario",
+     "x": 0.5556,
+     "y": 0.587,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.1,
+       "faz": "muda",
+       "prop": "p",
+       "para": 1.0,
+       "dur": 0.35,
+       "som": "carimbo"
+      }
+     ],
+     "p": 0.0
+    },
+    {
+     "id": "carrinho",
+     "tipo": "vi_carrinho",
+     "x": 0.838,
+     "y": 0.7427,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.5609,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.4
+      },
+      {
+       "em": 13.1,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.1,
+     "faz": "flash",
+     "cor": "#F1E6C8"
+    }
+   ],
+   "titulo": "GUARDADO NA BnF",
+   "numero": "BnF",
+   "carimbo": "ARQUIVADO"
+  },
+  {
+   "em": 15.03,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "leitura: sala de leitura da biblioteca nacional da França à noite, estantes altas, janela em arco com lua, mesa de madeira com abajur verde",
+   "liga_com": "O rádio leva mil e seiscentos anos pra perder metade (a mesma sala; cartaz 1.600 ANOS = METADE com contador e barra; ampulheta quase parada; Pipo na mesa ao lado da ampulheta INFLA e ESTOURA em 'metade')",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cartaz",
+     "tipo": "vi_cartaz",
+     "x": 0.8102,
+     "y": 0.375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.07,
+       "faz": "muda",
+       "prop": "n",
+       "para": 1600,
+       "dur": 2.319999999999998,
+       "curva": "suave"
+      },
+      {
+       "em": 16.15,
+       "faz": "muda",
+       "prop": "p",
+       "para": 1.0,
+       "dur": 1.3399999999999999
+      }
+     ],
+     "flutua": "cartaz preso na parede",
+     "p": 0.0,
+     "n": 0
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5529,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.15,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "mesa",
+     "tipo": "vi_mesa",
+     "x": 0.5324,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 640
+    },
+    {
+     "id": "abajur",
+     "tipo": "vi_abajur",
+     "x": 0.8148,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "ampulheta",
+     "tipo": "vi_ampulheta",
+     "x": 0.4074,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.07,
+       "faz": "muda",
+       "prop": "p",
+       "para": 0.1,
+       "dur": 3.0
+      }
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.5556,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 1,
+     "brilho": 1.0,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "lixeira",
+     "tipo": "vi_lixeira",
+     "x": 0.1111,
+     "y": 0.7318,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6852,
+     "y": 0.5864,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.92,
+       "faz": "escala",
+       "para": 0.29,
+       "dur": 0.6299999999999987,
+       "curva": "suave"
+      },
+      {
+       "em": 15.92,
+       "faz": "treme",
+       "dur": 1.5699999999999985,
+       "forca": 0.02
+      },
+      {
+       "em": 17.49,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.49,
+     "faz": "flash",
+     "cor": "#FFD58A"
+    }
+   ],
+   "titulo": "1.600 ANOS = METADE",
+   "numero": "1.600",
+   "carimbo": "RÁDIO-226"
+  },
+  {
+   "em": 18.17,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "leitura: sala de leitura da biblioteca nacional da França à noite, estantes altas, janela em arco com lua, mesa de madeira com abajur verde",
+   "liga_com": "Daqui a mil anos, ainda vai valer (a mesma sala do quadro 0; o calendário gira de 2026 para 3026; o caderno continua brilhando e o medidor apitando)",
+   "zoom": 1.3,
+   "cx": 0.5185,
+   "cy": 0.599,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cal",
+     "tipo": "vi_calendario",
+     "x": 0.8102,
+     "y": 0.3333,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.61,
+       "faz": "muda",
+       "prop": "ano",
+       "para": 3026,
+       "dur": 1.4,
+       "curva": "suave",
+       "som": "tique"
+      }
+     ],
+     "flutua": "calendário preso na parede",
+     "ano": 2026
+    },
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5529,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.21,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "mesa",
+     "tipo": "vi_mesa",
+     "x": 0.5324,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 640
+    },
+    {
+     "id": "abajur",
+     "tipo": "vi_abajur",
+     "x": 0.8148,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.6019,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 1,
+     "brilho": 1.0,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "medidor",
+     "tipo": "vi_medidor",
+     "x": 0.4676,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "lixeira",
+     "tipo": "vi_lixeira",
+     "x": 0.1111,
+     "y": 0.7318,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7315,
+     "y": 0.5953,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.94,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ],
+     "forma": "pipoca"
+    }
+   ],
+   "titulo": "2026 -> 3026",
+   "numero": "3026",
+   "carimbo": "AINDA VALE"
+  },
+  {
+   "em": 18.7,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "leitura: sala de leitura da biblioteca nacional da França à noite, estantes altas, janela em arco com lua, mesa de madeira com abajur verde",
+   "liga_com": "Seu caderno da escola vai pro lixo (corte seco para o quadro 0 igual; emenda na primeira fala; VOCÊ ABRIRIA? no último 1,5 s)",
+   "zoom": 1.3,
+   "cx": 0.5185,
+   "cy": 0.599,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "moca",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.5529,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.008
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#4F7FA3",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "segura": "celular",
+     "tela": "apagada"
+    },
+    {
+     "id": "mesa",
+     "tipo": "vi_mesa",
+     "x": 0.5324,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 640
+    },
+    {
+     "id": "abajur",
+     "tipo": "vi_abajur",
+     "x": 0.8148,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caixa",
+     "tipo": "vi_caixa",
+     "x": 0.6019,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "aberta": 1,
+     "brilho": 1.0,
+     "etiqueta": "M. CURIE"
+    },
+    {
+     "id": "medidor",
+     "tipo": "vi_medidor",
+     "x": 0.4676,
+     "y": 0.6161,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "lixeira",
+     "tipo": "vi_lixeira",
+     "x": 0.1111,
+     "y": 0.7318,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "caderno",
+     "tipo": "vi_caderno_espiral",
+     "x": 0.2944,
+     "y": 0.5609,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.004
+      }
+     ],
+     "flutua": "na mão da moça (ela segura o caderno da escola)",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7315,
+     "y": 0.5953,
+     "escala": 0.2,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.012
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "t0",
+     "tipo": "texto",
+     "x": 0.5185,
+     "y": 0.8298,
+     "texto": "VOCÊ ABRIRIA?",
+     "tam": 74,
+     "cor": "#C8553D",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 18.7,
+     "faz": "soco",
+     "forca": 0.05,
+     "som": "impacto",
+     "volume": 0.5
+    }
+   ],
+   "titulo": "NO LIXO x RADIOATIVO",
+   "numero": "?",
+   "carimbo": "ARQUIVO CURIE"
+  }
+ ],
+ "sfx": [
+  [
+   "pagina",
+   4.46,
+   0.4
+  ],
+  [
+   "pagina",
+   9.8,
+   0.35
+  ],
+  [
+   "pagina",
+   11.39,
+   0.4
+  ],
+  [
+   "pagina",
+   14.89,
+   0.35
+  ],
+  [
+   "pagina",
+   18.03,
+   0.35
+  ],
+  [
+   "click",
+   5.73,
+   0.4
+  ],
+  [
+   "click",
+   6.52,
+   0.4
+  ],
+  [
+   "ding",
+   9.0,
+   0.4
+  ],
+  [
+   "carimbo",
+   13.2,
+   0.7
+  ]
+ ],
+ "estilo": "infografico_vintage"
+}

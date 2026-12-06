@@ -1,0 +1,139 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "abertura": "A2",
+ "pilar": "C",
+ "aposta": "seguro",
+ "tema": "Marie Curie: os cadernos dela ainda são radioativos, mais de cem anos depois, e a biblioteca nacional da França só libera com registro de arquivo (rádio-226, meia-vida de 1.600 anos)",
+ "titulo": "O caderno dela ainda é radioativo ☢️",
+ "titulo_en": "Her notebook is still radioactive ☢️",
+ "descricao_en": "Your school notebook ends up in the trash. Marie Curie's is still radioactive, over a century later.\nWould you open it? Tell us 👇\nMarie Curie, who won Nobel Prizes in two different sciences (Physics 1903, Chemistry 1911), handled radium without knowing the danger. Her notebooks are kept at France's national library (BnF) and can only be consulted on special request. Radium-226 has a half-life of about 1,600 years. Sources: BnF; Nobel Prize; US EPA; Christian Science Monitor; AIP. #PipoPop #shorts #science #mariecurie #funfacts",
+ "angulo": "Primeiro C do canal sobre uma pessoa histórica real da ciência: parte do caderno da escola de quem assiste (que vai pro lixo) e vira para o caderno da Marie Curie que, mais de cem anos depois, ainda é radioativo, fica guardado a registro de arquivo e continua assim por séculos.",
+ "pauta": {
+  "id": "nova:c-marie-curie",
+  "familia": "C-MISTERIO",
+  "familia_pedida": "C-CIENCIA (não existe em kit/pauta.py; usada a mais próxima: por que os cadernos ficam trancados, resolvido em 20 s)",
+  "pedido_lucas": true,
+  "fonte": "pedido do Lucas (06/12: curiosidade científica sobre a Marie Curie; substitui o C do raptor)",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "hashtags": [
+  "#PipoPop",
+  "#shorts",
+  "#curiosidades",
+  "#mariecurie",
+  "#ciencia"
+ ],
+ "loop": [
+  "Daqui a mil anos, ainda vai valer:",
+  "Seu caderno da escola vai pro lixo. O dela, não: ainda é radioativo."
+ ],
+ "pergunta_tela": "VOCÊ ABRIRIA?",
+ "cinco_perguntas": {
+  "1_mais_do_mesmo": "Marie Curie todo mundo conhece de nome, mas quase nenhum vídeo em português conta que os cadernos dela ainda são radioativos e trancados. O nosso começa no caderno da escola de quem assiste, e a Pipo estoura no 'mil e seiscentos anos'.",
+  "2_sentimento": "Nos 2 s: susto de 'como assim?' (moça surpresa com o caderno na mão e um medidor apitando numa caixa de arquivo). No fim: arrepio bom de 'isso ainda está lá' e vontade de rever, porque a última fala emenda na primeira.",
+  "3_reconhecivel": "O caderno espiral da escola que vai pro lixo no fim do ano (dezembro, fim de ano letivo), uma biblioteca, um frasco brilhando no escuro.",
+  "4_precisa_quer_nem_sabe": "Nem sabe que quer: ninguém pensa que um caderno pode ser perigoso; descobre e quer contar.",
+  "5_quem_manda_para_quem": "Para o amigo de química ou o professor de ciências, e para quem guarda caderno velho 'de recordação' ('o seu pelo menos não é radioativo')."
+ },
+ "melhoria_aplicada": "Lições do Lucas de 06/12 já no roteiro: (1) tema de interesse geral (nome famoso + objeto de todo mundo, o caderno da escola); (2) a Pipo NUNCA sobre ou na frente do peito de ninguém: em toda cena ela está no chão ou na mesa AO LADO, num plano declarado (frente ou fundo) com sombra própria; (3) ESCALA escrita em cada cena (altura relativa: adulto ~40-70% do quadro, Pipo espiga ~1/4 da altura do adulto, frasco ~1/10, caixa de arquivo do tamanho de uma caixa de sapato grande, estantes mais altas que as pessoas); (4) cada cena com 'lugar', 'liga_com', 'camadas' (fundo, meio, frente) e 'escala'. Métrica: % visto acima de 57% (mediana C/M) e sem queda em 0:03-0:07 (passagem do quadro 0 para o laboratório).",
+ "ideia_visual": [
+  {
+   "cena": 0,
+   "lugar": "sala de leitura da biblioteca nacional da França, à noite: mesas de madeira com abajur verde, estantes altas ao fundo, janela alta",
+   "liga_com": "Seu caderno da escola vai pro lixo. O dela, não: ainda é radioativo.",
+   "camadas": "fundo: estantes e janela (leve desfoque); meio: moça de pé atrás da mesa; frente: borda da mesa com a caixa de arquivo aberta e a lixeira no chão à esquerda",
+   "escala": "moça adulta ~40% da altura do quadro; mesa na altura do quadril dela; caixa de arquivo cinza do tamanho de uma caixa de sapato grande; caderno espiral do tamanho de uma folha A4 na mão dela; lixeira de papel até o joelho; Pipo espiga ~1/4 da altura da moça, EM CIMA DA MESA, à direita da caixa, mesmo plano da caixa (frente)",
+   "acao": "QUADRO 0: moça SURPRESA (boca aberta, sobrancelhas para cima) segura o próprio caderno espiral sobre a lixeira; na mesa, uma caixa de arquivo aberta mostra um caderno antigo de capa escura com um leve brilho verde-azulado e um pequeno medidor ao lado apitando (ponteiro tremendo, símbolo de radiação). Texto 'NO LIXO x RADIOATIVO' até 0,3 s. Corte seco."
+  },
+  {
+   "cena": 1,
+   "lugar": "barracão-laboratório de Paris por volta de 1900: paredes de tábua, janela de vidro, bancada de madeira com frascos, fogareiro e balança",
+   "liga_com": "Marie Curie, Nobel em duas ciências, mexia com rádio, um pó que brilha no escuro.",
+   "camadas": "fundo: parede de tábuas com quadro e duas medalhas desenhadas (FÍSICA 1903, QUÍMICA 1911); meio: Marie Curie de pé atrás da bancada; frente: bancada com frascos e o caderno aberto",
+   "escala": "Marie Curie adulta ~65% da altura do quadro; bancada na altura da cintura dela; frascos ~1/10 da altura dela; Pipo espiga ~1/4 da altura dela, no CHÃO ao lado da perna da bancada (frente, à direita), com sombra no piso",
+   "acao": "Marie Curie desenhada com respeito (vestido escuro longo de época, cabelo preso, rosto concentrado e sereno, nunca caricatura, sem foto real) segura um frasco de vidro com pó azul-esverdeado que brilha fraco; a luz da janela apaga e os frascos acendem como luzinhas no escuro; as duas medalhas cintilam na parede em 'duas ciências'. A Pipo olha para cima, encantada."
+  },
+  {
+   "cena": 2,
+   "lugar": "a mesma bancada, plano mais fechado: caderno aberto ao lado dos frascos, à luz de lampião",
+   "liga_com": "ele grudou no papel.",
+   "camadas": "fundo: parede de tábuas desfocada; meio: mãos e antebraços da Marie escrevendo; frente: caderno aberto e frasco",
+   "escala": "caderno do tamanho de uma folha A4 sobre a bancada; frasco mais baixo que o caderno de pé; Pipo espiga em cima da bancada, à ESQUERDA do caderno, do tamanho de um frasco grande (~2 vezes a altura do frasco), sombra na madeira",
+   "acao": "pontinhos verde-azulados saem do frasco e da ponta dos dedos e entram nas páginas, uma a uma; a escrita à mão fica com leve brilho; a Pipo dá um passo para trás e franze a testa. Nada de dano ao corpo, só o papel brilhando."
+  },
+  {
+   "cena": 3,
+   "lugar": "depósito de arquivos da biblioteca: estantes de metal até o teto, carrinho de arquivo, balcão de consulta",
+   "liga_com": "Hoje, a biblioteca francesa guarda os cadernos.",
+   "camadas": "fundo: corredor de estantes de metal (desfoque); meio: bibliotecária de luvas e jaleco atrás do balcão; frente: balcão com a caixa cinza fechada, carimbo e formulário",
+   "escala": "estantes mais altas que as pessoas (~2 vezes a altura da bibliotecária); bibliotecária adulta ~55% do quadro; caixa cinza do tamanho de caixa de sapato grande; carrinho de arquivo na altura da cintura; Pipo espiga em cima do carrinho de arquivo, à direita do balcão (meio), ~1/4 da altura da bibliotecária",
+   "acao": "a bibliotecária carimba 'GUARDADO' num formulário; a moça do quadro 0 (mesma roupa) aparece entrando pela esquerda e assina; a caixa fica fechada com trinco e etiqueta 'M. CURIE'. Sem afirmar 'chumbo' em texto."
+  },
+  {
+   "cena": 4,
+   "lugar": "a mesma sala de leitura do quadro 0, com um cartaz antigo na parede e uma ampulheta grande na mesa",
+   "liga_com": "O rádio leva mil e seiscentos anos pra perder metade.",
+   "camadas": "fundo: parede com cartaz vintage '1.600 ANOS = METADE' e uma barra que se esvazia até 50%; meio: moça sentada; frente: mesa com ampulheta e a caixa",
+   "escala": "ampulheta do tamanho de uma garrafa de 2 litros sobre a mesa; moça sentada ~35% do quadro; Pipo espiga na MESA ao lado da ampulheta (frente), um pouco mais alta que ela, nunca na frente da moça",
+   "acao": "a areia da ampulheta mal se mexe; o contador do cartaz roda '1.600' e a barra para na metade; a Pipo INFLA em 'mil e seiscentos' e ESTOURA em 'metade' (estouro alto, flash quente); a pipoca quica na mesa. Forma pipoca daqui em diante."
+  },
+  {
+   "cena": 5,
+   "lugar": "a mesma sala de leitura, o mesmo enquadramento do quadro 0",
+   "liga_com": "Daqui a mil anos, ainda vai valer:",
+   "camadas": "iguais ao quadro 0, mais um calendário de parede no fundo",
+   "escala": "igual ao quadro 0; pipoca Pipo na mesa à direita da caixa (mesmo lugar da espiga no quadro 0)",
+   "acao": "o calendário da parede gira de '2026' para '3026'; o caderno da caixa continua com o mesmo brilho fraco e o medidor apita; a moça volta à pose surpresa com o caderno sobre a lixeira; corte seco para o quadro 0 igual. Texto 'VOCÊ ABRIRIA?' no último 1,5 s. Sem fade, música só corta."
+  }
+ ],
+ "lines": [
+  {
+   "text": "Seu caderno da escola vai pro lixo. O dela ainda é radioativo.",
+   "pause": 0.12,
+   "shot": "QUADRO 0 (sala de leitura da biblioteca): moça (~40% da altura) SURPRESA com o caderno espiral sobre a lixeira; caixa de arquivo aberta com caderno antigo brilhando fraco e medidor apitando; Pipo espiga na mesa ao lado da caixa; texto 'NO LIXO x RADIOATIVO' até 0,3 s. Corte seco."
+  },
+  {
+   "text": "Marie Curie, Nobel em duas ciências, mexia com rádio, um pó que brilha no escuro.",
+   "pause": 0.1,
+   "shot": "barracão-laboratório ~1900: Marie Curie (respeitosa, ~65% da altura) com frasco de pó brilhando; medalhas FÍSICA 1903 e QUÍMICA 1911 na parede; luz apaga e os frascos acendem; Pipo no chão ao lado da bancada."
+  },
+  {
+   "text": "O pó grudou no papel.",
+   "pause": 0.1,
+   "shot": "close da bancada: pontinhos brilhantes entram nas páginas do caderno; Pipo na bancada à esquerda do caderno dá um passo para trás."
+  },
+  {
+   "text": "Hoje, os cadernos ficam guardados na biblioteca francesa.",
+   "pause": 0.1,
+   "shot": "depósito de arquivos: bibliotecária de luvas guarda a caixa; caixa cinza 'M. CURIE' com trinco; moça assina o registro; Pipo no carrinho de arquivo."
+  },
+  {
+   "text": "O rádio leva mil e seiscentos anos pra perder metade.",
+   "pause": 0.1,
+   "shot": "sala de leitura: cartaz '1.600 ANOS' e barra parando na metade; ampulheta quase parada; Pipo na mesa INFLA em 'mil e seiscentos' e ESTOURA em 'metade'."
+  },
+  {
+   "text": "Daqui a mil anos, ainda vai valer:",
+   "pause": 0.0,
+   "shot": "enquadramento do quadro 0: calendário gira 2026 -> 3026; o caderno ainda brilha; corte seco para o quadro 0. 'VOCÊ ABRIRIA?' no último 1,5 s."
+  }
+ ],
+ "estilo": "infografico_vintage",
+ "estilos_candidatos": [
+  "giz_lousa",
+  "infografico_vintage"
+ ],
+ "estilo_motivo": "Infográfico vintage: a curiosidade gira em torno de números de cartaz (Nobel 1903 e 1911, 1.600 anos, metade, 2026 -> 3026) e de um objeto de arquivo; o papel creme envelhecido, a retícula, o vermelho/azul desbotados e o CARIMBO ('GUARDADO', símbolo de radiação de cartaz de época) contam a biblioteca e a era da Marie Curie (anos 1900-1950) sem foto real. Os lugares (sala de leitura, barracão-laboratório, depósito de arquivos) são desenhados como ilustração de cartaz antigo, não fundo chapado. Candidato perdedor: giz_lousa (explicação de química em lousa). Não repete os estilos já usados hoje (maquete, isometrico_lofi, aquarela).",
+ "acessorio_pipo": "canotier (chapéu de palha de época, combina com o cartaz vintage e com a Paris de 1900 do laboratório dos Curie)"
+}

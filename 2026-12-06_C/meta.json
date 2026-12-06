@@ -1,0 +1,52 @@
+{
+ "pilar": "C",
+ "abertura": "A2",
+ "titulo": "O caderno dela ainda é radioativo ☢️",
+ "titulo_en": "Her notebook is still radioactive ☢️",
+ "descricao": "Seu caderno da escola vai pro lixo. O da Marie Curie ainda é radioativo, mais de cem anos depois.\nVocê abriria? Responde aqui 👇\nMarie Curie ganhou o Nobel em duas ciências (Física 1903, Química 1911) e mexia com rádio. Os cadernos dela estão na Biblioteca Nacional da França (BnF) e ficam guardados com cuidado. O rádio-226 leva cerca de 1.600 anos para perder metade. Fontes: BnF; Nobel Prize; EPA (EUA); Christian Science Monitor; AIP. #PipoPop #shorts #curiosidades #mariecurie #ciencia",
+ "descricao_en": "Your school notebook ends up in the trash. Marie Curie's is still radioactive, over a century later.\nWould you open it? Tell us 👇\nMarie Curie, who won Nobel Prizes in two different sciences (Physics 1903, Chemistry 1911), handled radium. Her notebooks are kept at France's national library (BnF) and are kept under careful protocols. Radium-226 has a half-life of about 1,600 years. Sources: BnF; Nobel Prize; US EPA; Christian Science Monitor; AIP. #PipoPop #shorts #science #mariecurie #funfacts",
+ "hashtags": [
+  "#PipoPop",
+  "#shorts",
+  "#curiosidades",
+  "#mariecurie",
+  "#ciencia"
+ ],
+ "comentario_fixado": "Você abriria o caderno da Marie Curie? ☢️ Sim ou não. Marca aquele amigo que guarda caderno velho 'de recordação' 👇",
+ "horario_sugerido": "2026-12-06 11:13",
+ "interacao": "fim_comentario (\"VOCÊ ABRIRIA?\" na tela no último 1,5 s e na 2ª linha da legenda); comentário fixado sim/não + marcação",
+ "humor": "nenhum",
+ "aposta": "seguro",
+ "tema": "Marie Curie: os cadernos dela ainda são radioativos, mais de cem anos depois, e a biblioteca nacional da França só libera com registro de arquivo (rádio-226, meia-vida de 1.600 anos)",
+ "emocao": "susto de 'como assim?' no quadro 0, arrepio bom no estouro dos 1.600 anos e no loop",
+ "reconhecivel": "caderno da escola que vai pro lixo, biblioteca, frasco que brilha no escuro",
+ "meme": "nenhum",
+ "erro_proposital": "nenhum",
+ "foto_real": false,
+ "voz": "pt-BR-AntonioNeural",
+ "melhoria_aplicada": "Lições do Lucas de 06/12 já no roteiro: (1) tema de interesse geral (nome famoso + objeto de todo mundo, o caderno da escola); (2) a Pipo NUNCA sobre ou na frente do peito de ninguém: em toda cena ela está no chão ou na mesa AO LADO, num plano declarado (frente ou fundo) com sombra própria; (3) ESCALA escrita em cada cena (altura relativa: adulto ~40-70% do quadro, Pipo espiga ~1/4 da altura do adulto, frasco ~1/10, caixa de arquivo do tamanho de uma caixa de sapato grande, estantes mais altas que as pessoas); (4) cada cena com 'lugar', 'liga_com', 'camadas' (fundo, meio, frente) e 'escala'. Métrica: % visto acima de 57% (mediana C/M) e sem queda em 0:03-0:07 (passagem do quadro 0 para o laboratório). | Feito no render: tabela de alturas em px no topo do gen_cenas.py (1 m = 326 px; moça 538, Marie 524, bibliotecária 551, Pipo 131, mesa 245, bancada 290, caixa 76, frasco 40); estilo infografico_vintage ganhou 3 lugares ilustrados e 16 objetos (kit2d/estilos/infografico_lugares.py) com animação (contador, barra, calendário 2026->3026, medidor, frascos que acendem, medalhas, carimbo); folha_modelos.jpg conferida antes do render; QA automático APROVADO e rosto coberto por pixel 0.",
+ "vs_anterior": "2026-12-05_C",
+ "pauta": {
+  "id": "nova:c-marie-curie",
+  "familia": "C-MISTERIO",
+  "familia_pedida": "C-CIENCIA (não existe em kit/pauta.py; usada a mais próxima: por que os cadernos ficam trancados, resolvido em 20 s)",
+  "pedido_lucas": true,
+  "fonte": "pedido do Lucas (06/12: curiosidade científica sobre a Marie Curie; substitui o C do raptor)",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "estilo_motivo": "Infográfico vintage: a curiosidade gira em torno de números de cartaz (Nobel 1903 e 1911, 1.600 anos, metade, 2026 -> 3026) e de um objeto de arquivo; o papel creme envelhecido, a retícula, o vermelho/azul desbotados e o CARIMBO ('GUARDADO', símbolo de radiação de cartaz de época) contam a biblioteca e a era da Marie Curie (anos 1900-1950) sem foto real. Os lugares (sala de leitura, barracão-laboratório, depósito de arquivos) são desenhados como ilustração de cartaz antigo, não fundo chapado. Candidato perdedor: giz_lousa (explicação de química em lousa). Não repete os estilos já usados hoje (maquete, isometrico_lofi, aquarela).",
+ "acessorio_pipo": "canotier (chapéu de palha de época, combina com o cartaz vintage e com a Paris de 1900 do laboratório dos Curie)",
+ "estilo": "infografico_vintage",
+ "estilos_candidatos": [
+  "giz_lousa",
+  "infografico_vintage"
+ ],
+ "duracao_s": 22.1,
+ "upload_mb": 2.35
+}
