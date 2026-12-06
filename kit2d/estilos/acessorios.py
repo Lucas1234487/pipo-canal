@@ -213,10 +213,59 @@ def capacete_astronauta(ctx, escala):
     forma(ctx, [(-172, 214), (172, 214), (174, 226), (0, 238), (-174, 226)], hexc("#3F7FD9"), sombra=False, lw=2, seed=162, amp=0.1)
 
 
+def capacete_obra(ctx, escala):
+    """Capacete de obra (laranja com crista e aba): maquete / cidade. Cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    la, cl = hexc("#F28A1E"), hexc("#FFC66B")
+    ctx.translate(0, 40); ctx.scale(1.2, 1.04)
+    _sombra_chapeu(ctx, 0, 10, 160, 24, 0.3)
+    cupula = [(-150, 14), (-156, -50), (-128, -130), (-60, -176), (0, -184), (60, -176), (128, -130), (156, -50), (150, 14), (100, 26), (-100, 26)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, cupula, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, cupula, la, sombra=False, lw=6, seed=171, amp=0.4)
+    forma(ctx, [(-26, -182), (26, -182), (24, -100), (-24, -100)], cl, sombra=False, lw=4, seed=172, amp=0.2)          # crista central
+    traco(ctx, [(-110, -118), (-60, -156)], lw=6, cor=clareia(la, 0.35), seed=173, amp=0.2)                            # brilho
+    forma(ctx, [(-176, 12), (176, 12), (170, 34), (-170, 34)], escurece(la, 0.2), sombra=False, lw=5, seed=174, amp=0.3)   # aba
+    forma(ctx, [(-150, -8), (150, -8), (152, 10), (-152, 10)], hexc("#2A2F36"), sombra=False, lw=3, seed=175, amp=0.1)    # faixa preta
+
+
+def cartola_neon(ctx, escala):
+    """Cartola preta com faixa de neon magenta e contorno ciano: neon_cinema. Aba larga cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    pr, mg, ci = hexc("#16081F"), hexc("#FF2BD6"), hexc("#00E5FF")
+    ctx.translate(0, 36)
+    _sombra_chapeu(ctx, 0, 10, 175, 26, 0.35)
+    forma(ctx, [(-182, 14), (-176, -6), (176, -6), (182, 14), (120, 30), (-120, 30)], pr, sombra=False, lw=5, seed=181, amp=0.3)       # aba
+    copa = [(-152, -2), (-150, -110), (-120, -196), (-80, -214), (80, -214), (120, -196), (150, -110), (152, -2)]
+    ctx.save(); ctx.translate(8, 10); path_suave(ctx, copa, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, copa, pr, sombra=False, lw=5, seed=182, amp=0.3)
+    forma(ctx, [(-151, -30), (151, -30), (150, -74), (-150, -74)], mg, sombra=False, lw=3, seed=183, amp=0.2)                          # faixa neon
+    traco(ctx, [(-76, -206), (76, -206)], lw=5, cor=ci, seed=184, amp=0.2)                                                           # luz de contorno
+    traco(ctx, [(-176, 22), (176, 22)], lw=4, cor=ci, seed=185, amp=0.2, alpha=0.8)
+
+
+def bone_estudante(ctx, escala):
+    """Bone vermelho de estudante com aba e selo de check: caderno_checklist. A copa larga cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    ver, br = hexc("#E8505B"), hexc("#FBF7EA")
+    ctx.translate(0, 40)
+    _sombra_chapeu(ctx, 0, 10, 170, 24, 0.3)
+    copa = [(-156, 14), (-158, -60), (-128, -140), (-60, -184), (0, -192), (60, -184), (128, -140), (158, -60), (156, 14), (100, 26), (-100, 26)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, copa, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, copa, ver, sombra=False, lw=6, seed=191, amp=0.4)
+    for x in (-70, 70):
+        traco(ctx, [(x * 0.3, -186), (x, -100), (x * 1.1, -10)], lw=3, cor=escurece(ver, 0.2), seed=192 + x, amp=0.2)
+    forma(ctx, [(-190, 22), (190, 22), (170, 48), (-170, 48)], escurece(ver, 0.18), sombra=False, lw=5, seed=193, amp=0.4)          # aba larga
+    ctx.save(); ctx.translate(0, -80)
+    forma(ctx, pts_elipse(0, 0, 52, 52, 18), br, sombra=False, lw=4, seed=194, amp=0.2)                                           # selo
+    traco(ctx, [(-24, 2), (-6, 22), (28, -22)], lw=9, cor=hexc("#2C8F5A"), seed=195, amp=0.2)
+    ctx.restore()
+    forma(ctx, pts_elipse(0, -196, 16, 14, 10), escurece(ver, 0.25), sombra=False, lw=3, seed=196, amp=0.2)                       # botao
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
-              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta}
+              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta,
+              "capacete_obra": capacete_obra,
+              "cartola_neon": cartola_neon,
+              "bone_estudante": bone_estudante}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

@@ -56,13 +56,24 @@
   {
    "id": "maquete",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "bastidores",
     "como funciona",
     "cidade",
     "rotina"
-   ]
+   ],
+   "trilha": "procedural:ambiente_maquete",
+   "sfx": {
+    "click": "procedural:click",
+    "pop": "procedural:pop",
+    "tum": "procedural:tum",
+    "madeira": "procedural:rangido",
+    "carrinho": "procedural:zumbido",
+    "ding": "procedural:ding",
+    "pagina": "procedural:pagina_pop"
+   },
+   "acessorio_pipo": "capacete_obra"
   },
   {
    "id": "mapa_antigo",
@@ -148,23 +159,45 @@
   {
    "id": "caderno_checklist",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "lista",
     "dicas",
     "regras",
     "rotina"
-   ]
+   ],
+   "trilha": "procedural:ambiente_caderno",
+   "sfx": {
+    "risco": "procedural:riscar",
+    "click": "procedural:click",
+    "pagina": "procedural:pagina_pop",
+    "folha": "procedural:folha",
+    "ding": "procedural:ding",
+    "pop": "procedural:pop",
+    "toc": "procedural:tum"
+   },
+   "acessorio_pipo": "bone_estudante"
   },
   {
    "id": "neon_cinema",
    "origem": "reel",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "série em partes",
     "contagem",
     "suspense"
-   ]
+   ],
+   "trilha": "procedural:ambiente_neon",
+   "sfx": {
+    "zumbido": "procedural:zumbido_duo",
+    "click": "procedural:click",
+    "riser": "procedural:riser",
+    "thump": "procedural:thump",
+    "ding": "procedural:ding",
+    "revela": "procedural:whoosh",
+    "pop": "procedural:pop"
+   },
+   "acessorio_pipo": "cartola_neon"
   },
   {
    "id": "espaco_3d",
