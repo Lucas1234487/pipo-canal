@@ -30,3 +30,6 @@ hq_quadrinho, espaco_3d e neon_cinema (depois deles: isometrico_lofi e fliperama
 - vhs: a Pipo não leva o efeito de fita (é de propósito: ela não muda).
 - Cada estilo tem lugares alternativos (cidade, floresta etc.), mas só o lugar padrão da prévia foi olhado em imagem.
 - O teste_escrivaninha já falhava antes do lote (não investigado).
+
+## Notas do Lucas (06/12)
+Ele discordou da minha lista de fracos: maquete levou 9 e massinha 8. Os de verdade mais fracos para ele: teatro_sombras 4 (silhuetas precisam se mover, presas a varetas com sombra, como mão humana), fliperama_8bit 5.5 (precisa ser pixel art de verdade; só textos, lua e chapéu estão bons), quadro_investigacao 6, vhs 7, vaso_grego 7. Os preferidos: aquarela e isometrico_lofi 10, papel_recortado 9.5. Ordem de polimento em 10_ESTILOS.
