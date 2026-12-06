@@ -260,11 +260,6 @@ def test_estilo_do_catalogo_passa():
     assert item(pasta("## VEREDITO: APROVA", meta={"melhoria_aplicada": "x", "estilo": "papel_recortado"}), "estilo") == "OK"
 
 
-if __name__ == "__main__":
-    fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
-    for f in fs:
-        f(); print("ok", f.__name__)
-    print(len(fs), "testes ok")
 
 
 def test_estilo_escolha_as_cegas_fica_com_maior_nota():
@@ -280,3 +275,40 @@ def test_estilo_escolha_errada_trava():
 def test_estilo_abaixo_do_corte_trava():
     m = {"melhoria_aplicada": "x", "estilo": "aquarela", "estilos_candidatos": ["teatro_sombras", "aquarela"]}
     assert item(pasta("## VEREDITO: APROVA", meta=m), "estilo_escolha") == "FALHA"
+
+
+def _pasta_data(data, meta=None):
+    d = tempfile.mkdtemp()
+    d2 = os.path.join(d, data + "_C")
+    os.mkdir(d2)
+    open(os.path.join(d2, "qa_claude.md"), "w").write("VEREDITO: APROVA")
+    open(os.path.join(d2, "avaliacao_gemini.md"), "w").write(GEM_OK)
+    json.dump(meta or {"aposta": "seguro", "melhoria_aplicada": "x", "estilo": "pipopop"}, open(os.path.join(d2, "meta.json"), "w"))
+    return d2
+
+
+def test_faixa_en_falta_falha():
+    assert item(_pasta_data("2026-12-07"), "faixa_en") == "FALHA"
+
+
+def test_faixa_en_presente_ok():
+    d = _pasta_data("2026-12-07")
+    open(os.path.join(d, "faixa_en.mp3"), "wb").write(b"x")
+    assert item(d, "faixa_en") == "OK"
+
+
+def test_faixa_en_com_motivo_aviso():
+    d = _pasta_data("2026-12-07", meta={"aposta": "seguro", "estilo": "pipopop", "faixa_en_motivo": "edge-tts fora"})
+    assert item(d, "faixa_en") == "AVISO"
+
+
+def test_faixa_en_antes_de_0612_nao_cobra():
+    R = guardrails.checa(_pasta_data("2026-12-05"))
+    assert not [i for i in R.itens if i[1] == "faixa_en"]
+
+
+if __name__ == "__main__":
+    fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
+    for f in fs:
+        f(); print("ok", f.__name__)
+    print(len(fs), "testes ok")

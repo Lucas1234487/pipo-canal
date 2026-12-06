@@ -298,6 +298,17 @@ def checa(pasta, pilar=None):
     elif _est:
         R.aviso("estilo_escolha", "meta.json sem 'estilos_candidatos' (2 estilos): rode kit2d/estilos/escolher.py (10_ESTILOS)")
 
+    # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante)
+    _dm = re.match(r"(\d{4}-\d{2}-\d{2})_", nome)
+    if _dm and _dm.group(1) >= "2026-12-06":
+        _mot = str(_m.get("faixa_en_motivo", "")).strip()
+        if os.path.exists(os.path.join(pasta, "faixa_en.mp3")):
+            R.ok("faixa_en", "faixa_en.mp3 presente")
+        elif _mot:
+            R.aviso("faixa_en", f"sem faixa_en.mp3, motivo: {_mot[:90]} (próxima sessão refaz)")
+        else:
+            R.falha("faixa_en", "sem faixa_en.mp3: rode python3 kit/faixa_en.py <pasta> (G3) ou grave 'faixa_en_motivo' no meta.json")
+
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")
     if os.path.exists(qp):
