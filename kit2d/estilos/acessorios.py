@@ -165,10 +165,25 @@ def boina_pintor(ctx, escala):
         forma(ctx, pts_elipse(x, y, r, r * 0.8, 10), hexc(c), sombra=False, lw=0, seed=134, amp=0.5)
 
 
+def elmo_grego(ctx, escala):
+    """Elmo de hoplita (bronze com cimeira vermelha e protetores de bochecha): cobre o cabelo de milho. Origem = topo da cabeca."""
+    bronze, verm = hexc("#C98A3A"), hexc("#B3262E")
+    ctx.translate(0, 44); ctx.scale(1.2, 1.04)
+    _sombra_chapeu(ctx, 0, 10, 150, 24, 0.3)
+    cimeira = [(-70, -150), (-40, -205), (0, -222), (40, -205), (70, -150), (40, -140), (0, -146), (-40, -140)]
+    ctx.save(); ctx.translate(8, 10); path_suave(ctx, cimeira, True); ctx.set_source_rgba(*INK, 0.2); ctx.fill(); ctx.restore()
+    forma(ctx, cimeira, verm, sombra=False, lw=5, seed=141, amp=0.4)
+    cupula = [(-150, 14), (-158, -60), (-136, -140), (-70, -178), (0, -186), (70, -178), (136, -140), (158, -60), (150, 14), (100, 40), (-100, 40)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, cupula, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, cupula, bronze, sombra=False, lw=6, seed=142, amp=0.4)
+    forma(ctx, [(-150, -6), (150, -6), (148, 14), (-148, 14)], escurece(bronze, 0.25), sombra=False, lw=4, seed=143, amp=0.2)   # aro
+    traco(ctx, [(-100, -92), (-40, -128), (30, -136)], lw=6, cor=clareia(bronze, 0.4), seed=144, amp=0.2)                       # brilho
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
-              "boina_pintor": boina_pintor}
+              "boina_pintor": boina_pintor, "elmo_grego": elmo_grego}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
