@@ -364,11 +364,23 @@
   {
    "id": "infografico_vintage",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "curiosidade com números",
     "comparação"
-   ]
+   ],
+   "trilha": "procedural:ambiente_infografico",
+   "sfx": {
+    "carimbo": "procedural:tum",
+    "ding": "procedural:ding",
+    "pagina": "procedural:pagina_pop",
+    "folha": "procedural:folha",
+    "click": "procedural:click",
+    "pop": "procedural:pop",
+    "revela": "procedural:whoosh",
+    "risco": "procedural:riscar"
+   },
+   "acessorio_pipo": "canotier"
   },
   {
    "id": "massinha",

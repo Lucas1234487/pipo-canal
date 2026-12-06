@@ -259,13 +259,29 @@ def bone_estudante(ctx, escala):
     forma(ctx, pts_elipse(0, -196, 16, 14, 10), escurece(ver, 0.25), sombra=False, lw=3, seed=196, amp=0.2)                       # botao
 
 
+def canotier(ctx, escala):
+    """Canotier (chapeu de palha de aba reta) com fita vermelha e azul: infografico_vintage. A aba larga cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    palha, fita = hexc("#E8D49A"), hexc("#C8553D")
+    ctx.translate(0, 38); ctx.scale(1.2, 1.0)
+    _sombra_chapeu(ctx, 0, 10, 170, 24, 0.3)
+    ctx.save(); ctx.translate(8, 11); path_suave(ctx, pts_elipse(0, 8, 170, 30, 24)); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, pts_elipse(0, 8, 170, 30, 24), clareia(palha, 0.1), sombra=False, lw=5, seed=201, amp=0.4)                    # aba reta
+    copa = [(-112, 6), (-114, -96), (-96, -128), (96, -128), (114, -96), (112, 6)]
+    forma(ctx, copa, palha, sombra=False, lw=5, seed=202, amp=0.4)
+    for y in (-100, -66, -32):
+        traco(ctx, [(-108, y), (108, y)], lw=2, cor=escurece(palha, 0.18), seed=203 + y, amp=0.2)                              # trama da palha
+    forma(ctx, [(-113, -52), (113, -52), (112, -12), (-112, -12)], fita, sombra=False, lw=4, seed=204, amp=0.3)               # fita larga
+    forma(ctx, [(-113, -38), (113, -38), (113, -30), (-113, -30)], hexc("#2F5D7C"), sombra=False, lw=2, seed=205, amp=0.1)
+    forma(ctx, pts_elipse(0, -128, 96, 14, 18), clareia(palha, 0.12), sombra=False, lw=4, seed=206, amp=0.2)                  # topo da copa
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
               "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta,
               "capacete_obra": capacete_obra,
               "cartola_neon": cartola_neon,
-              "bone_estudante": bone_estudante}
+              "bone_estudante": bone_estudante, "canotier": canotier}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
