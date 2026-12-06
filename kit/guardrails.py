@@ -283,6 +283,20 @@ def checa(pasta, pilar=None):
         _cat = {"pipopop"}
     _est = str(_m.get("estilo", "")).strip()
     (R.ok if _est in _cat else R.falha)("estilo", _est if _est in _cat else f"meta.json sem 'estilo' válido ({_est or 'vazio'}); veja 10_ESTILOS_VISUAIS.md")
+    # escolha às cegas (06/12): com "estilos_candidatos", o estilo tem que ser o que kit2d/estilos/escolher.py devolve
+    _cand = _m.get("estilos_candidatos")
+    if isinstance(_cand, list) and len(_cand) == 2:
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit2d", "estilos"))
+            import escolher as _esc
+            _v = _esc.vencedor(str(_cand[0]), str(_cand[1]))
+            (R.ok if _v == _est else R.falha)("estilo_escolha", f"candidatos {_cand} -> {_v}" if _v == _est else f"estilo '{_est}' não é o escolhido entre {_cand}: rode kit2d/estilos/escolher.py")
+        except ValueError as e:
+            R.falha("estilo_escolha", f"candidatos {_cand}: {e}")
+        except Exception as e:
+            R.aviso("estilo_escolha", f"não deu para conferir: {e}")
+    elif _est:
+        R.aviso("estilo_escolha", "meta.json sem 'estilos_candidatos' (2 estilos): rode kit2d/estilos/escolher.py (10_ESTILOS)")
 
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")

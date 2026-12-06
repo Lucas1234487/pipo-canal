@@ -33,3 +33,4 @@ hq_quadrinho, espaco_3d e neon_cinema (depois deles: isometrico_lofi e fliperama
 
 ## Notas do Lucas (06/12)
 Ele discordou da minha lista de fracos: maquete levou 9 e massinha 8. Os de verdade mais fracos para ele: teatro_sombras 4 (silhuetas precisam se mover, presas a varetas com sombra, como mão humana), fliperama_8bit 5.5 (precisa ser pixel art de verdade; só textos, lua e chapéu estão bons), quadro_investigacao 6, vhs 7, vaso_grego 7. Os preferidos: aquarela e isometrico_lofi 10, papel_recortado 9.5. Ordem de polimento em 10_ESTILOS.
+Atualização (06/12): corte 5; infografico_vintage liberado e por último na fila de polimento; escolha às cegas de 2 candidatos por kit2d/estilos/escolher.py (notas em notas_lucas.json, fora do estilos.json).

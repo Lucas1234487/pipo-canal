@@ -265,3 +265,18 @@ if __name__ == "__main__":
     for f in fs:
         f(); print("ok", f.__name__)
     print(len(fs), "testes ok")
+
+
+def test_estilo_escolha_as_cegas_fica_com_maior_nota():
+    m = {"melhoria_aplicada": "x", "estilo": "aquarela", "estilos_candidatos": ["vhs_analog_horror", "aquarela"]}
+    assert item(pasta("## VEREDITO: APROVA", meta=m), "estilo_escolha") == "OK"
+
+
+def test_estilo_escolha_errada_trava():
+    m = {"melhoria_aplicada": "x", "estilo": "vhs_analog_horror", "estilos_candidatos": ["vhs_analog_horror", "aquarela"]}
+    assert item(pasta("## VEREDITO: APROVA", meta=m), "estilo_escolha") == "FALHA"
+
+
+def test_estilo_abaixo_do_corte_trava():
+    m = {"melhoria_aplicada": "x", "estilo": "aquarela", "estilos_candidatos": ["teatro_sombras", "aquarela"]}
+    assert item(pasta("## VEREDITO: APROVA", meta=m), "estilo_escolha") == "FALHA"
