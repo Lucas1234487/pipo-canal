@@ -3,6 +3,7 @@
 Desde 03/12 (pedido do Lucas, 02/12): H e C saem do banco de temas fortes (docs/sistema/09_BANCO_DE_PAUTAS.md, dados/banco_pautas.jsonl); esta fila serve ao M (atualidade) e ao C-COTIDIANO. O G1 reabastece a fila todo domingo. O Diretor marca a pauta como usada no dia em que o vídeo entra na fila de publicação. Não repetir tema dos últimos 20 vídeos.
 
 ## Pedidos do Lucas (prioridade sobre a fila)
+- 06/12 (Lucas, via Órion) para 07/12: H 07/12: A Loira do Banheiro no banheiro da firma (pauta h-lenda-loira do banco; gancho 'Na escola você ria dela. Na firma, ela respondeu.'; virada: ela só aparece pra quem deixa a torneira pingando e só quer que alguém feche). OK do Lucas em 06/12 ao vivo. Estilo vhs_analog_horror (nada de neon synthwave: o H do Papai Noel em neon_cinema foi apagado, nota 2). Antes do render completo, o produtor renderiza 1 quadro de teste e o QA-Claude confere estilo, proporções e camadas; personagem humano com folha de poses. Pipo nunca sobre o corpo de ninguém.
 - 04/12 (Lucas), PAUTAS DE SÁBADO 05/12, prioridade sobre o banco e a pesquisa G1 (produzir exatamente estas 3, estilo misto, slots padrão 17h52 C, 19h06 M, 20h37 H):
   - C 05/12: o gato de Schrödinger (o experimento mental de 1935, o que ele quer mostrar e o que é mito). Fatos checados em 2 fontes.
   - M 05/12: GTA VI, curiosidades. Só fatos confirmados pela Rockstar ou em 2 fontes confiáveis; boato marcado como boato; nada de data ou preço sem fonte. Sem imagem ou personagem do jogo desenhado igual (só referência e texto).
