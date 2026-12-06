@@ -229,11 +229,23 @@
   {
    "id": "vaso_grego",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "mitologia grega",
     "mito antigo"
-   ]
+   ],
+   "trilha": "procedural:ambiente_grego",
+   "sfx": {
+    "cerâmica": "procedural:click",
+    "vento": "procedural:whoosh",
+    "ding": "procedural:ding",
+    "pop": "procedural:pop",
+    "trovao": "procedural:thump",
+    "tum": "procedural:tum",
+    "riscar": "procedural:riscar",
+    "ondas": "procedural:ondas"
+   },
+   "acessorio_pipo": "elmo_grego"
   },
   {
    "id": "livro_popup",
