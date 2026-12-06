@@ -123,3 +123,9 @@ Base: 00 (com as 4 decisões novas do Lucas), as pesquisas 01 a 06, moderador_r1
 1. **Aceita texto fora do vídeo diferente por rede?** Seria: no YouTube, pedido explícito na descrição e no comentário fixado; no Instagram, pergunta aberta; no Facebook, texto neutro. O Diretor confere se a cadeia Metricool → Buffer publica isso por rede.
 2. **O pedido dentro do loop pode ser não verbal ou em forma de pergunta?** Isto é: gesto, pergunta de rever ou pedido de conselho, em vez de um verbo de pedir. É o que a evidência permite nas 3 redes.
 3. **O canal está marcado como "feito para crianças" no YouTube?** Nenhuma rodada teve essa resposta. Se estiver, comentários e talvez os adesivos somem. E você libera 20 vídeos publicados com a retenção do Studio para o retroteste do juiz?
+
+## Respostas do Lucas (06/12, depois do veredito)
+1. Texto fora do vídeo diferente por rede: SIM.
+2. Pedido dentro do loop como gesto ou pergunta, sem verbo de pedido: SIM.
+3. "Feito para crianças": NÃO (conferido no Studio em 06/12: canal em "revisar a cada vídeo"; vídeos com comentários ativos). Liberou usar o Chrome para calibrar o juiz com a retenção do Studio, das outras redes e de OUTROS canais.
+4. Contratos = GÊNEROS DE CONTEÚDO globais (Ação, Romance, História, Geek...), não temas: 3 proponentes trazem 50 gêneros cada, ranqueados (generos_00_rubrica.md); os 22 melhores viram contrato. Os arquivos temas_*.md ficam como banco de pautas, fora da competição.
