@@ -170,6 +170,8 @@ BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC
 _SC.registra(B, BASE_SOMBRA)   # gato de Schrödinger (C 05/12): caixa_papelao, retrato, atomo, puf, balao_caixa, regua
+import cozinha_raptor as _CR
+_CR.registra(B, BASE_SOMBRA)   # raptor-peru (C 06/12): balanca_chao, peru_ceia, fita_metrica, desenho_crianca, lupa_m, balde_pipoca, pipoca_chuva, pipoca_chao
 BASE_SOMBRA.update(_PH.BASE_SOMBRA)
 BASE_SOMBRA.update(_QB.BASE_SOMBRA)   # carrinho de bebê (ep027)
 BASE_SOMBRA.update(_SS.BASE_SOMBRA)   # objetos da sala de sofá (almofada, fone, caixinha, lp, notebook, brinquedos)
@@ -555,8 +557,8 @@ class Filme:
             cobertos = []
             for L in depois:
                 if L == "__frente__":
-                    if c.d.get("fundo_foto"):
-                        continue
+                    if c.d.get("fundo_foto") or (self.estilo and c.d.get("fundo_estilo", True) is not False):
+                        continue          # com estilo ligado o primeiro plano do cenário não é desenhado (camadas()): não pode cobrir rosto (06/12)
                     nome = f"cenário (primeiro plano de '{nome_cen}')"
                 else:
                     nome = L.id

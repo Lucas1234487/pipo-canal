@@ -134,7 +134,8 @@ def main(W):
     en, starts, rel = [], [], []
     for k, (l, txt) in enumerate(zip(L, R["lines"])):
         mp3 = f"{W}/aud_en/l{k}.mp3"
-        asyncio.run(tts(txt, R.get("voice", "en-US-AndrewMultilingualNeural"), R.get("rate", "+5%"), R.get("pitch", "+0Hz"), mp3))
+        vl = (R.get("voz_linhas") or {}).get(str(k), {})      # voz propria por fala (ex.: grito da mae)
+        asyncio.run(tts(txt, vl.get("voice", R.get("voice", "en-US-AndrewMultilingualNeural")), vl.get("rate", R.get("rate", "+5%")), vl.get("pitch", R.get("pitch", "+0Hz")), mp3))
         a = trim(rd(mp3))
         fim = L[k + 1]["start"] if k + 1 < len(L) else T["total"]
         jan = max(0.4, fim - l["start"] - 0.06)

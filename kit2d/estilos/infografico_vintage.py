@@ -101,7 +101,14 @@ def _seta(ctx, pts_c, cor, lw=12):
                 (x3 + math.cos(a - 2.4) * 34, y3 + math.sin(a - 2.4) * 34)], cor, 0.9)
 
 
+def _tag_lugar(cena):
+    cab = (cena.get("lugar") or "").lower().split(":")[0].strip() if cena else ""
+    return cab if cab in ("leitura", "barracao", "deposito") else None
+
+
 def fundo(ctx, t, cena):
+    if _tag_lugar(cena):          # leitura | barracao | deposito (C 06/12, Marie Curie): infografico_lugares.py
+        return LG.FUNDOS[_tag_lugar(cena)](ctx, t, cena)
     lugar = (cena.get("lugar") or "cartaz")
     if lugar in ("cidade", "campo"):
         pass
@@ -115,7 +122,7 @@ def fundo(ctx, t, cena):
     _poly(ctx, [(60, 140), (1020, 140), (1000, 200), (1020, 260), (60, 260), (80, 200)], VERM, 0.93, TINTA, 4)
     _poly(ctx, [(60, 140), (1020, 140), (1020, 150), (60, 150)], CREME, 0.35)
     _txt(ctx, str(cena.get("titulo", "QUANTO CUSTA?")).upper(), 540, 203, 96, CREME)
-    _txt(ctx, "CURIOSIDADE EM NUMEROS  -  EDICAO ESPECIAL", 540, 308, 30, AZUL, alpha=0.8)
+    _txt(ctx, "CURIOSIDADE EM NÚMEROS  -  EDIÇÃO ESPECIAL", 540, 308, 30, AZUL, alpha=0.8)
     ctx.rectangle(34, 34, W - 68, H - 68); ctx.set_source_rgba(*hexc(AZUL), 0.85); ctx.set_line_width(7); ctx.stroke()
     ctx.rectangle(52, 52, W - 104, H - 104); ctx.set_source_rgba(*hexc(VERM), 0.75); ctx.set_line_width(3); ctx.stroke()
     # seta de chamada apontando do titulo para o numero
@@ -137,6 +144,8 @@ def fundo(ctx, t, cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    if _tag_lugar(cena):
+        return LG.pos_camada(ctx, t, camada, cena, _tag_lugar(cena))
     if camada == "fundo":      # papel velho: grao, mancha amarelada nas bordas e vinheta quente (so no fundo: nunca recolore a Pipo)
         ctx.save(); ctx.rectangle(-MARG, -MARG, W + 2 * MARG, H + 2 * MARG); ctx.clip(); K.aplica_grao(ctx, 1.0); ctx.restore()
         K.vinheta(ctx, 0.30, (0.35, 0.22, 0.05))
@@ -171,3 +180,6 @@ def pilha_moedas(ctx, st, t, pal, seed):
 
 OBJETOS = {"pilha_moedas": pilha_moedas}
 BASE_SOMBRA = {"pilha_moedas": (110, 150)}
+from estilos import infografico_lugares as LG      # noqa: E402 (depois das funcoes que ele importa)
+OBJETOS.update(LG.OBJETOS)
+BASE_SOMBRA.update(LG.BASE_SOMBRA)

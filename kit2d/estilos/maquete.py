@@ -141,11 +141,64 @@ def _desenha_estatico(ctx, lugar):
     _poli(ctx, [(-30, 1640), (1110, 1640), (1112, 1654), (-32, 1654)], "#B98657")
 
 
+def _tipo_lugar(lugar):
+    l = (lugar or "cidade").lower()
+    return "cozinha" if "cozinha" in l else ("campo" if l in ("campo", "floresta", "fazenda") else "cidade")
+
+
+def _desenha_cozinha(ctx):
+    """Cozinha de casa à noite em dezembro, diorama de brinquedo: parede creme com faixa de azulejo, porta ao fundo com a luz azul da TV, bancada e geladeira. Piso em perspectiva."""
+    YF = 1080                                                              # linha parede/piso
+    K.gradiente_v(ctx, -MARG, YF, "#EBD9B8", "#D8BE92")
+    ctx.rectangle(-MARG, 700, SW, YF - 700); ctx.set_source_rgb(*hexc("#79B1AE")); ctx.fill()                 # faixa de azulejo
+    for i in range(-6, 14):
+        ctx.move_to(i * 100, 700); ctx.line_to(i * 100, YF); ctx.set_source_rgba(1, 1, 1, 0.22); ctx.set_line_width(3); ctx.stroke()
+    ctx.rectangle(-MARG, 696, SW, 10); ctx.set_source_rgb(*hexc("#F4EBD8")); ctx.fill()
+    # porta da sala (esquerda) com luz azul da TV
+    _poli(ctx, [(70, 330), (340, 330), (340, YF), (70, YF)], "#6B4526")
+    g = cairo.LinearGradient(0, 350, 0, YF); g.add_color_stop_rgb(0, 0.18, 0.30, 0.62); g.add_color_stop_rgb(1, 0.50, 0.70, 1.0)
+    ctx.rectangle(92, 352, 226, YF - 352); ctx.set_source(g); ctx.fill()
+    _poli(ctx, [(92, YF - 120), (318, YF - 150), (318, YF), (92, YF)], "#1F2A4A", 0.85)                        # encosto do sofá
+    _poli(ctx, [(92, 352), (130, 352), (130, YF)], "#FFFFFF", 0.10)
+    # piso de ladrilho em perspectiva, continua ate o fim do quadro (sem faixa de mesa vazia na zona da legenda)
+    K.gradiente_v(ctx, YF, SH, "#E8D5B0", "#BE9A6A")
+    ys = [YF]; k = 0
+    while ys[-1] < SH - MARG + 40:
+        ys.append(ys[-1] + 40 * (1.22 ** k)); k += 1
+    for r in range(len(ys) - 1):
+        for c in range(-12, 13):
+            if (r + c) % 2:
+                f0 = (ys[r] - 300) / (YF - 300.0); f1 = (ys[r + 1] - 300) / (YF - 300.0)
+                _poli(ctx, [(540 + c * 120 * f0, ys[r]), (540 + (c + 1) * 120 * f0, ys[r]), (540 + (c + 1) * 120 * f1, ys[r + 1]), (540 + c * 120 * f1, ys[r + 1])], "#9E7A52", 0.30)
+    _poli(ctx, [(-MARG, YF), (W + MARG, YF), (W + MARG, YF + 14), (-MARG, YF + 14)], "#7A5632", 0.55)            # rodape
+    # luz azul que escapa da porta para o piso
+    _poli(ctx, [(92, YF), (318, YF), (470, 1380), (-60, 1330)], "#7FB2FF", 0.20)
+    # bancada com portas
+    _sombra_mole(ctx, 535, YF + 22, 230, 20, 0.45)
+    _poli(ctx, [(330, 814), (740, 814), (740, YF + 10), (330, YF + 10)], "#F4EBD8")
+    for x0 in (345, 540):
+        _poli(ctx, [(x0, 836), (x0 + 185, 836), (x0 + 185, YF - 14), (x0, YF - 14)], "#E4D2AE")
+        ctx.arc(x0 + (160 if x0 < 500 else 25), 940, 8, 0, math.tau); ctx.set_source_rgb(*hexc("#8A5A34")); ctx.fill()
+    _poli(ctx, [(352, 742), (716, 742), (752, 800), (318, 800)], "#C79A6A")                                      # tampo visto de cima
+    _poli(ctx, [(318, 800), (752, 800), (752, 814), (318, 814)], "#8A5E3A")                                      # borda frontal
+    _sombra_mole(ctx, 560, 788, 78, 11, 0.55)                                                                      # sombra de contato da Pipo no tampo
+    # geladeira (direita)
+    _sombra_mole(ctx, 905, YF + 24, 130, 18, 0.5)
+    _poli(ctx, [(780, 380), (1030, 380), (1030, YF + 8), (780, YF + 8)], "#D5E6EC")
+    _poli(ctx, [(780, 380), (810, 380), (810, YF + 8), (780, YF + 8)], "#FFFFFF", 0.35)
+    _poli(ctx, [(1000, 380), (1030, 380), (1030, YF + 8), (1000, YF + 8)], "#7C93A0", 0.35)
+    ctx.rectangle(780, 640, 250, 8); ctx.set_source_rgb(*hexc("#7C93A0")); ctx.fill()
+    for y0, y1 in ((430, 590), (700, 900)):
+        _poli(ctx, [(990, y0), (1002, y0), (1002, y1), (990, y1)], "#5E6C78")
+    ctx.rectangle(780, 380, 250, 6); ctx.set_source_rgb(*hexc("#FFFFFF")); ctx.fill()
+
+
 def _fundo_cache(lugar):
     if lugar in _cache:
         return _cache[lugar]
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, SW, SH)
-    c = cairo.Context(s); c.translate(MARG, MARG); _desenha_estatico(c, lugar); s.flush()
+    c = cairo.Context(s); c.translate(MARG, MARG)
+    (_desenha_cozinha(c) if lugar == "cozinha" else _desenha_estatico(c, lugar)); s.flush()
     im = _para_pil(s)
     # tilt-shift: borrao em gradiente (foco entre y 880 e 1460), mais saturacao e contraste
     peq = im.resize((SW // 2, SH // 2), Image.BILINEAR)
@@ -178,13 +231,46 @@ def _carrinho(ctx, esc=1.0, cor="#D9534F", t=0.0):
 
 
 def fundo(ctx, t, cena):
-    lugar = (cena.get("lugar") or "cidade")
-    surf, _ = _fundo_cache("campo" if lugar in ("campo", "floresta", "fazenda") else "cidade")
+    kind = _tipo_lugar(cena.get("lugar"))
+    surf, _ = _fundo_cache(kind)
     ctx.set_source_surface(surf, -MARG, -MARG); ctx.paint()
+    if kind == "cozinha":      # luz da TV da sala piscando na porta (quantizada: stop-motion)
+        qf = math.floor(t * 10); v = 0.5 + 0.5 * math.sin(qf * 2.3) * math.cos(qf * 0.7)
+        g = cairo.RadialGradient(205, 760, 20, 205, 760, 560); g.add_color_stop_rgba(0, 0.45, 0.65, 1.0, 0.14 + 0.12 * v); g.add_color_stop_rgba(1, 0.4, 0.6, 1.0, 0)
+        ctx.rectangle(-MARG, -MARG, SW, SH); ctx.set_source(g); ctx.fill()
+        return
     # carrinho amarelo na estrada de tras, andando em passos (8 quadros/s: efeito stop-motion de miniatura)
     q = math.floor(t * 8) / 8
     x = 160 + abs(((q * 90) % 1500) - 750) * 1.0 * (780 / 750)   # vai e volta so sobre a estrada
     ctx.save(); ctx.translate(x, 1066); _carrinho(ctx, 0.5, "#F2B84B"); ctx.restore()
+
+
+_ts = {}
+
+
+def _tilt_shift_tela(ctx):
+    """Tilt-shift em TELA (06/12, QA: 'o estilo maquete nao aparece'): o que ja foi desenhado (cenario + personagens + objetos) ganha desfoque em faixa
+    (nitido entre 24% e 60% da altura, borrando para o topo e a base), saturacao e contraste de brinquedo e um brilho quente de cima-esquerda."""
+    tgt = ctx.get_target(); tgt.flush()
+    w, h = tgt.get_width(), tgt.get_height()
+    buf = tgt.get_data(); st = tgt.get_stride()
+    a = np.ndarray((h, st // 4, 4), np.uint8, buf)[:, :w]
+    if (w, h) not in _ts:
+        y = (np.arange(h) / h)[:, None]
+        m = np.clip((0.24 - y) / 0.20, 0, 1) + np.clip((y - 0.60) / 0.22, 0, 1)
+        m = np.clip(m, 0, 1) * np.ones((1, w))
+        xx = (np.arange(w) / w)[None, :]; yy = (np.arange(h) / h)[:, None]
+        luz = np.clip(1 - np.hypot(xx - 0.15, (yy - 0.12) * 0.8) / 1.1, 0, 1) ** 1.5 * 22
+        _ts[(w, h)] = (Image.fromarray((m * 255).astype(np.uint8), "L"), luz[..., None])
+    mask, luz = _ts[(w, h)]
+    im = Image.fromarray(np.ascontiguousarray(a[..., [2, 1, 0]]), "RGB")
+    desf = im.resize((w // 3, h // 3), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3.2)).resize((w, h), Image.BILINEAR)
+    im = Image.composite(desf, im, mask)
+    im = ImageEnhance.Color(im).enhance(1.18); im = ImageEnhance.Contrast(im).enhance(1.07)
+    out = np.clip(np.asarray(im).astype(np.float32) + luz * np.array([1.0, 0.8, 0.45], np.float32), 0, 255).astype(np.uint8)
+    a[..., 0], a[..., 1], a[..., 2] = out[..., 2], out[..., 1], out[..., 0]
+    a[..., 3] = 255
+    tgt.mark_dirty()
 
 
 def pos_camada(ctx, t, camada, cena=None):
@@ -194,6 +280,7 @@ def pos_camada(ctx, t, camada, cena=None):
         ctx.rectangle(-MARG, -MARG, SW, SH); ctx.set_source(g); ctx.fill()
         K.vinheta(ctx, 0.30, (0.12, 0.06, 0.02))
     elif camada == "primeiro_plano":
+        _tilt_shift_tela(ctx)
         ctx.save(); ctx.rectangle(-MARG, H * 0.90, SW, H); ctx.clip(); K.vinheta(ctx, 0.25, (0.12, 0.06, 0.02)); ctx.restore()
 
 

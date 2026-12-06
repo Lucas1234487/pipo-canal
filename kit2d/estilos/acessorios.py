@@ -8,6 +8,7 @@ import math
 import cairo
 from estilo import INK, hexc, escurece, clareia, path_suave, pts_elipse, forma, traco
 
+_ULT = [None, -258]
 TOPO_ESPIGA = (0, -258)   # onde assenta um chapeu na espiga (acima dos olhos, sobre o cabelo de milho)
 TOPO_PIPOCA = (0, -262)
 
@@ -319,12 +320,30 @@ ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, 
               "bone_estudante": bone_estudante, "canotier": canotier, "bone_arcade": bone_arcade, "chapeu_massinha": chapeu_massinha}
 
 
+def oculos_3d(ctx, escala):
+    """Oculos 3D de cinema (armacao de papel branco, lente vermelha e lente ciano) sobre os olhos: neon_cinema. Origem = topo da cabeca; olhos a +108 (espiga) ou +152 (pipoca)."""
+    dy = 152 if _ULT[1] <= -261 else 108
+    papel = hexc("#F4EFE6")
+    ctx.translate(0, dy)
+    for sx, cor in ((-1, "#E8283C"), (1, "#18C8E8")):
+        cx = sx * 50
+        forma(ctx, [(cx - 48, -34), (cx + 48, -34), (cx + 48, 36), (cx - 48, 36)], papel, sombra=False, lw=5, seed=211 + sx, amp=0.3)          # moldura de papel
+        ctx.save(); ctx.rectangle(cx - 38, -26, 76, 54); ctx.set_source_rgba(*hexc(cor), 0.62); ctx.fill_preserve(); ctx.set_source_rgba(*INK, 0.8); ctx.set_line_width(3); ctx.stroke(); ctx.restore()
+        traco(ctx, [(cx - 28, -18), (cx - 6, -22)], lw=5, cor=(1, 1, 1), seed=213 + sx, amp=0.1, alpha=0.7)
+    traco(ctx, [(-4, -8), (4, -8)], lw=8, cor=papel, seed=215, amp=0.1)                                                                          # ponte
+    traco(ctx, [(-98, -10), (-132, -14)], lw=7, cor=papel, seed=216, amp=0.2); traco(ctx, [(98, -10), (132, -14)], lw=7, cor=papel, seed=217, amp=0.2)   # hastes
+
+
+ACESSORIOS["oculos_3d"] = oculos_3d
+
+
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
     if nome in (None, False, "nenhum", "nenhuma"):
         return
     fn = ACESSORIOS.get(nome)
     if fn is None:
         raise SystemExit(f"acessorio '{nome}' nao existe. Use: {', '.join(ACESSORIOS)}")
+    _ULT[1] = ancora_cabeca[1]
     ctx.save()
     ctx.translate(*ancora_cabeca); ctx.scale(escala, escala)
     fn(ctx, escala)

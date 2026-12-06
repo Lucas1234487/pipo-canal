@@ -112,6 +112,11 @@ def catalogo_bicho(so_especie=None):
             if not so_especie:
                 continue                                  # o cachorro tem catálogo próprio (cachorro.py)
             out += catalogo_cachorro(); continue
+        if esp == "raptor_peru":
+            if not so_especie:
+                continue                                  # catálogo próprio (raptor_peru.py)
+            import raptor_peru
+            out += list(raptor_peru.POSES); continue
         if esp == "macaco":
             for k, ex in (("bracos0", dict(bracos=0.0)), ("bracos1", dict(bracos=1.0)), ("braco_dir1", dict(braco_dir=1.0)), ("mira", dict(mira=[300, -100]))):
                 out.append((f"{esp} frente {k}", dict(especie=esp, vista="frente", **ex)))

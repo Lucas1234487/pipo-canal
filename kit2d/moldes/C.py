@@ -34,6 +34,10 @@ LUGARES = {
         cenario="sala_vo", luz="dia", paleta="mostarda", extras={}, chao_y=1330,
         descricao="sala de vó (porta aberta, estante de livros velhos, armário, relógio de parede, poltrona, tapete e mesa de centro com toalhinha de crochê)",
         superficies={"mesa": 1706, "colo": 1260, "poltrona": 1172, "armario": 0, "balao": 0, "tapete": 1560}),
+    "cozinha_maquete": dict(
+        cenario="cozinha", luz="noite", paleta="mostarda", extras={}, chao_y=1500,
+        descricao="cozinha de casa à noite em dezembro em maquete (porta da sala com a luz azul da TV, bancada, geladeira, piso de ladrilho)",
+        superficies={"bancada": 788, "balanca": 1474, "banco": 0}),
     "festa_firma": dict(
         cenario="festa_firma", luz="noite", paleta="uva", extras={}, chao_y=1420,
         descricao="confraternização de firma à noite (bandeirinhas, balões, globo de luz, caixa de som, mesa do bufê com toalha em primeiro plano com salgadinhos, refri e amigo secreto)",
@@ -117,7 +121,7 @@ def erros_sobreposicao(i, ms, elementos):
     return erros
 
 
-def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=()):
+def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=(), estilo=None):
     """Checagem por PIXEL (render2d.Filme.rosto_coberto): qualquer coisa desenhada depois de um personagem (objeto, móvel, balão, texto, outro personagem ou o
     primeiro plano do cenário) que cubra 30% ou mais da elipse do rosto dele, em 3 quadros por cena (de 15% a 30% só imprime aviso). Não depende de caixa declarada nem de tipo conhecido.
     Exceção: permite_sobre_rosto=True no que cobre ou em quem é coberto. `ja_acusados`: erros que já saíram da checagem por caixa (não repete o par)."""
@@ -126,6 +130,8 @@ def erros_rosto_pixel(cenas, TM, paleta=None, sombra=True, ja_acusados=()):
     except Exception as e:                       # sem cairo/numpy: avisa alto, não passa em silêncio
         return [f"checagem de rosto coberto por pixel NÃO rodou ({type(e).__name__}: {e}); rode onde o render2d funciona"]
     cfg = dict(paleta=paleta, cenas=copy.deepcopy(cenas), sombra_contato=sombra)
+    if estilo:
+        cfg["estilo"] = estilo      # com estilo ligado o primeiro plano do cenário não é desenhado (06/12)
     for c in cfg["cenas"]:
         c.setdefault("paleta", paleta)
     filme = render2d.Filme(None, cfg=cfg, timing=TM)
@@ -260,6 +266,7 @@ class Molde:
                    cauda=cauda, silencios=[list(s) for s in silencios], sombra_contato=True, cenas=self.cenas, sfx=[list(s) for s in sfx])
         cfg.update(kw)
         self._sombra_global = cfg.get("sombra_contato", True) is not False
+        self.estilo = cfg.get("estilo")
         return cfg
 
     def salva(self, cfg, work):
@@ -312,7 +319,7 @@ class Molde:
                         erros.append(f"{tag}: rosto na faixa da legenda")
         for i, c in enumerate(self.cenas):
             erros += erros_sobreposicao(i, por_cena.get(i, []), c["elementos"])
-        erros += erros_rosto_pixel(self.cenas, self.TM, self.L["paleta"], self._sombra_global, erros)     # por pixel (02/12): cadeira/carteira na frente do rosto
+        erros += erros_rosto_pixel(self.cenas, self.TM, self.L["paleta"], self._sombra_global, erros, getattr(self, 'estilo', None))     # por pixel (02/12): cadeira/carteira na frente do rosto
         # achado REPETIDO do QA (ep023 M e C de 01/12): Pipo pairando, sem apoio nem sombra de contato. Vale para C e M.
         for i, c in enumerate(self.cenas):
             for el in c["elementos"]:
