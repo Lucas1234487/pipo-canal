@@ -1,21 +1,19 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 05/12 13:33; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 06/12 07:54; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 18
+- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 0
 
 ## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
 - M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
 - H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
-- 2026-12-05 H: [H-MUNDO] h-mundo-ultima-frase: Um mundo em que você ouve a última frase que cada pessoa vai te dizer na vida. Gancho: "Ele ouviu a última frase que a mãe ia dizer pra ele. Era uma bronca." Virada: Ele passa anos evitando a bronca; quando ela vem, é 'você esqueceu o casaco', aos noventa anos.
-- 2026-12-05 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
-- 2026-12-06 H: [H-LENDA] h-lenda-loira: A Loira do Banheiro, contada como se fosse no banheiro da firma. Gancho: "Na escola você ria dela. Na firma, ela respondeu." Virada: Ela não aparece pra quem chama; aparece pra quem sempre deixa a torneira pingando, e só quer que alguém feche.
-- 2026-12-06 C: [C-ESE] c-ese-girar: E se a Terra parasse de girar por 1 segundo. Gancho: "Se a Terra parasse um segundo, você não para. Você sai voando." Virada: No equador você anda a uns 1.670 km/h sem sentir; a parada joga tudo para o leste.
+- 2026-12-06 H: [H-MUNDO] h-mundo-ultima-frase: Um mundo em que você ouve a última frase que cada pessoa vai te dizer na vida. Gancho: "Ele ouviu a última frase que a mãe ia dizer pra ele. Era uma bronca." Virada: Ele passa anos evitando a bronca; quando ela vem, é 'você esqueceu o casaco', aos noventa anos.
+- 2026-12-06 C: [C-TELA] c-tela-raptor: O velociraptor de 'Jurassic Park' era do tamanho de um peru e tinha penas. Gancho: "O bicho que te assustou no filme tinha o tamanho de um peru." Virada: O monstro do filme foi feito com base em outro dinossauro maior, e o raptor de verdade tinha penas.
+- 2026-12-07 H: [H-LENDA] h-lenda-loira: A Loira do Banheiro, contada como se fosse no banheiro da firma. Gancho: "Na escola você ria dela. Na firma, ela respondeu." Virada: Ela não aparece pra quem chama; aparece pra quem sempre deixa a torneira pingando, e só quer que alguém feche.
+- 2026-12-07 C: [C-ESE] c-ese-girar: E se a Terra parasse de girar por 1 segundo. Gancho: "Se a Terra parasse um segundo, você não para. Você sai voando." Virada: No equador você anda a uns 1.670 km/h sem sentir; a parada joga tudo para o leste.
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-11-28_C | de onde vem a poeira de casa | seguro | 8.6 | APROVA | sim |
-| 2026-11-28_H | olhos pra frente parte 2: dinossauros | evolucao | 8.4 | APROVA | sim |
 | 2026-11-29_C | por que a areia queima e o mar não | seguro | 9.2 | APROVA | sim |
 | 2026-11-29_M | amigo secreto: alguém sempre tira o próprio nome (matemática | ousado | 8.8 | APROVA | sim |
 | 2026-11-30_C | por que o pernilongo zune no ouvido (cantada afinada) | seguro | 8.2 | APROVA | sim |
@@ -36,6 +34,7 @@
 | 2026-12-05_C | o gato de Schrödinger nunca existiu: era um experimento ment | ousado | 7.8 | APROVA | sim |
 | 2026-12-05_H | Duas pulseiras e um nome que some (pedido do Lucas, inspiraç | ousado | 6.2 | APROVA | sim |
 | 2026-12-05_M | GTA VI: curiosidades confirmadas (data, vendas do 1º dia seg | seguro | 5.4 | APROVA | sim |
+| 2026-12-06_M | 12.12 de 12/12/2026 e as promoções de Natal; o carrinho chei | seguro | 7.0 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 04/12 (Lucas), PAUTAS DE SÁBADO 05/12, prioridade sobre o banco e a pesquisa G1 (produzir exatamente estas 3, estilo misto, slots padrão 17h52 C, 19h06 M, 20h37 H):
@@ -93,6 +92,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
 - 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
 - 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 7/10; o M segue a atualidade do dia, citando as marcas pelo nome (Spotify, YouTube). Os exemplos do Lucas são o piso: expanda.
-- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o
+- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
