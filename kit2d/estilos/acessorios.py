@@ -291,13 +291,32 @@ def bone_arcade(ctx, escala):
         ctx.rectangle(x, y, w, h); ctx.set_source_rgb(*br); ctx.fill()
 
 
+def chapeu_massinha(ctx, escala):
+    """Chapeu de festa de massinha (cone azul com tira amarela, bolota rosa no topo, marcas de dedo): massinha. A base larga e achatada cobre as pontas do cabelo de milho. Origem = topo da cabeca."""
+    az, am, ro = hexc("#4A9BD9"), hexc("#F7C948"), hexc("#F28DB2")
+    ctx.translate(0, 40)
+    _sombra_chapeu(ctx, 0, 10, 150, 24, 0.3)
+    cone = [(-156, 16), (-154, -24), (-134, -104), (-98, -156), (-44, -196), (0, -216), (44, -196), (98, -156), (134, -104), (154, -24), (156, 16), (80, 30), (-80, 30)]
+    ctx.save(); ctx.translate(9, 11); path_suave(ctx, cone, True); ctx.set_source_rgba(*INK, 0.25); ctx.fill(); ctx.restore()
+    forma(ctx, cone, az, sombra=False, lw=5, seed=211, amp=0.8)
+    g = cairo.RadialGradient(-50, -110, 6, 0, -80, 190); g.add_color_stop_rgba(0, 1, 1, 1, 0.3); g.add_color_stop_rgba(0.5, 1, 1, 1, 0); g.add_color_stop_rgba(1, 0, 0, 0.1, 0.3)
+    path_suave(ctx, cone, True); ctx.set_source(g); ctx.fill()
+    for y, x in ((-20, 128), (-70, 82)):      # tira de massa amarela enrolada
+        traco(ctx, [(-x, y), (-x * 0.4, y + 14), (x * 0.4, y - 8), (x, y + 6)], lw=16, cor=am, seed=212 + y, amp=0.6)
+    for fx, fy in ((-50, -50), (40, -110), (-14, -140)):       # marcas de dedo
+        for k in range(3):
+            ctx.arc(fx, fy, 6 + k * 5, 0.5, 3.0); ctx.set_source_rgba(0.1, 0.2, 0.4, 0.35); ctx.set_line_width(2); ctx.stroke()
+    forma(ctx, pts_elipse(0, -216, 28, 26, 14), ro, sombra=False, lw=4, seed=213, amp=0.8)         # bolota no topo
+    traco(ctx, [(-12, -226), (-4, -230)], lw=7, cor=clareia(ro, 0.5), seed=214, amp=0.1)
+
+
 ACESSORIOS = {"chapeu_papel": chapeu_papel, "chapeu_detetive": chapeu_detetive, "chapeu_pirata": chapeu_pirata,
               "lanterna_cabeca": lanterna_cabeca, "capelo": capelo, "chapeu_conto": chapeu_conto,
               "coroa_papelao": coroa_papelao, "capuz_heroi": capuz_heroi,
               "boina_pintor": boina_pintor, "elmo_grego": elmo_grego, "gorro_lofi": gorro_lofi, "capacete_astronauta": capacete_astronauta,
               "capacete_obra": capacete_obra,
               "cartola_neon": cartola_neon,
-              "bone_estudante": bone_estudante, "canotier": canotier, "bone_arcade": bone_arcade}
+              "bone_estudante": bone_estudante, "canotier": canotier, "bone_arcade": bone_arcade, "chapeu_massinha": chapeu_massinha}
 
 
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):

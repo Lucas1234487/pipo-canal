@@ -397,12 +397,23 @@
   {
    "id": "massinha",
    "origem": "nosso",
-   "implementado": false,
+   "implementado": true,
    "combina": [
     "humor absurdo",
     "ruim de propósito",
     "meme"
-   ]
+   ],
+   "trilha": "procedural:ambiente_massinha",
+   "sfx": {
+    "pop": "procedural:pop",
+    "squish": "procedural:squish",
+    "boing": "procedural:boing",
+    "tum": "procedural:tum",
+    "click": "procedural:click",
+    "pagina": "procedural:pagina_pop",
+    "revela": "procedural:whoosh"
+   },
+   "acessorio_pipo": "chapeu_massinha"
   }
  ]
 }
