@@ -10,14 +10,14 @@
  "cenas": [
   {
    "em": 0,
-   "cenario": "chapado",
+   "cenario": "curral nevado",
    "luz": "noite",
    "paleta": "noite",
    "lugar": "curral_inverno: curral de renas no Artico noruegues em aquarela, cerca de madeira, betulas, neve, colinas, crepusculo azul de inverno",
    "liga_com": "T1 Your eyes stay one color. Reindeer eyes don't. (QUADRO 0: Nils surpreso, lanterna acesa, os olhos da rena ja AZUIS no feixe; Pipo espiga espia atras do monte de neve)",
    "zoom": 1.2,
    "cx": 0.5,
-   "cy": 0.56,
+   "cy": 0.643,
    "deriva": 0.0,
    "elementos": [
     {
@@ -78,7 +78,7 @@
      "id": "pipo",
      "tipo": "pipo",
      "x": 0.1991,
-     "y": 0.7514,
+     "y": 0.84,
      "escala": 0.201,
      "olhar": "dir",
      "camada": "topo",
@@ -98,7 +98,7 @@
      "id": "monte_neve",
      "tipo": "monte_neve",
      "x": 0.1991,
-     "y": 0.7833,
+     "y": 0.8719,
      "escala": 0.5153,
      "camada": "topo",
      "acoes": [],
@@ -122,7 +122,7 @@
      "id": "t_inverno",
      "tipo": "texto",
      "x": 0.5,
-     "y": 0.26,
+     "y": 0.343,
      "texto": {
       "en": "WINTER EYES\nRIGHT NOW",
       "pt": "OLHO DE INVERNO\nAGORA"
@@ -406,7 +406,7 @@
     {
      "id": "rena",
      "tipo": "bicho",
-     "x": 0.5926,
+     "x": 0.6481,
      "y": 0.6794,
      "escala": 0.8558,
      "camada": "meio",
@@ -423,7 +423,7 @@
     {
      "id": "pipo",
      "tipo": "pipo",
-     "x": 0.4074,
+     "x": 0.3333,
      "y": 0.9077,
      "escala": 0.2311,
      "olhar": "dir",
@@ -953,14 +953,14 @@
   },
   {
    "em": 18.93,
-   "cenario": "chapado",
+   "cenario": "curral nevado",
    "luz": "noite",
    "paleta": "noite",
    "lugar": "curral_inverno: curral de renas no Artico noruegues em aquarela, cerca de madeira, betulas, neve, colinas, crepusculo azul de inverno",
    "liga_com": "T9 Turns out (corte seco para o quadro 0 igual: Nils surpreso, rena de olhos azuis no feixe; Pipo pipoca aponta os olhos da rena e ergue a sobrancelha; pergunta na tela)",
    "zoom": 1.2,
    "cx": 0.5,
-   "cy": 0.56,
+   "cy": 0.643,
    "deriva": 0.0,
    "elementos": [
     {
@@ -983,7 +983,7 @@
      "id": "monte_neve",
      "tipo": "monte_neve",
      "x": 0.1991,
-     "y": 0.7833,
+     "y": 0.8719,
      "escala": 0.5153,
      "camada": "meio",
      "acoes": [],
@@ -993,7 +993,7 @@
      "id": "poca_congelada",
      "tipo": "poca_congelada",
      "x": 0.3194,
-     "y": 0.8099,
+     "y": 0.8984,
      "escala": 1.1843,
      "camada": "meio",
      "acoes": [],
@@ -1041,7 +1041,7 @@
      "id": "pipo",
      "tipo": "pipo",
      "x": 0.2176,
-     "y": 0.7838,
+     "y": 0.8723,
      "escala": 0.201,
      "olhar": "camera",
      "camada": "topo",
@@ -1074,7 +1074,7 @@
      "id": "t_final",
      "tipo": "texto",
      "x": 0.5,
-     "y": 0.2475,
+     "y": 0.3305,
      "texto": {
       "en": "What color were its eyes\nin the first shot?",
       "pt": "De que cor estava o olho dela\nno primeiro quadro?"

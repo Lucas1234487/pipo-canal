@@ -29,7 +29,7 @@
   "cenas": 9,
   "estilo_novo": "bicho 'rena' (kit2d/rena.py, derivado do cavalo) + lugares curral_*/olho_corte e 10 objetos em kit2d/estilos/aquarela_artico.py"
  },
- "nota_qa": "QA-Gemini ok (media 6,4: puxada para baixo por perfis BR que nao entendem EN, esperado no master EN; visual 8,5); QA-Claude pendente (Diretor dispara).",
+ "nota_qa": "QA-Gemini ok (media 6,4: puxada para baixo por perfis BR que nao entendem EN, esperado no master EN; visual 8,5); QA-Claude pendente (Diretor dispara). Rodada de correcao 08/12: cenario real no c0 (gancho.py sem FALHA), T4 rena x~0,66/Pipo x~0,15 (RX=700), T1/T9 camera mais baixa para a legenda nao cobrir pescoco/focinho/mao; re-render EN+PT, uploads 720x1280 (2,2 MB); QA-Claude novo pendente.",
  "vs_anterior": "2026-12-06_C",
  "melhoria_aplicada": "Ponto fraco do C anterior (fundo do meio generico e cena desconexa): UM lugar ilustrado em aquarela ligado a cada fala (o mesmo curral de renas em 3 climas: inverno, verao dourado, noite; mais o corte do olho), cada trecho com lugar/luz da decupagem, bicho NOVO proprio (rena, kit2d/rena.py) com folha de poses conferida (20 poses, 0 membros soltos), olhos que mudam de cor no motor (dourado<->azul) e detalhe de rever no quadro 0 (olho ja azul)."
 }

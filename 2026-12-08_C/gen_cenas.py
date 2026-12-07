@@ -106,8 +106,8 @@ def lamp_nils(c, forca=1.0):
     return W1(c, "lanterna_nils", "feixe_lanterna", LAMP[0] + 6, LAMP[1] + 8, 1.0, "frente", motivo="lanterna presa no gorro do Nils", dx=0, dy=0, forca=forca)
 
 
-def monte(c, lay="frente", wx=PIP[0]):
-    return O(c, "monte_neve", "monte_neve", wx, PIP[1] + 4, 0.115, "frente", 120, lay=lay, sombra=False)
+def monte(c, lay="frente", wx=PIP[0], dy=0):
+    return O(c, "monte_neve", "monte_neve", wx, PIP[1] + 4 + dy, 0.115, "frente", 120, lay=lay, sombra=False)
 
 
 # ------------------------------------------------------------------ marcos (palavras reais do timing EN)
@@ -130,13 +130,15 @@ def quadro0(c, final=False):
     return f, p
 
 
-c = m.cam(CZ, 0.5, 0.56)
+CY0 = 0.643      # quadros 0/T9: camera mais baixa -> Nils e rena sobem na tela, a legenda (y 0,64) deixa de cobrir pescoco/focinho/mao; Pipo e monte descem no mundo (DY0) para ficar abaixo da legenda
+DY0 = 170
+c = m.cam(CZ, 0.5, CY0)
 f, p = quadro0(c)
-p.append(pipo(c, PIP[0], PIP[1], olhar="dir", sobrancelha=0.9, acoes=[dict(em=0.35, faz="muda", prop="inclina", para=16, dur=0.4)]))
-fr = [monte(c)]
+p.append(pipo(c, PIP[0], PIP[1] + DY0, olhar="dir", sobrancelha=0.9, acoes=[dict(em=0.35, faz="muda", prop="inclina", para=16, dur=0.4)]))
+fr = [monte(c, dy=DY0)]
 tx = [T(c, "t_inverno", {"en": "WINTER EYES\nRIGHT NOW", "pt": "OLHO DE INVERNO\nAGORA"}, 0.5, 0.14, 0.0, tam=70, cor="#FFD23F", sai=0.3)]
 m.cena(0, c, "T1 Your eyes stay one color. Reindeer eyes don't. (QUADRO 0: Nils surpreso, lanterna acesa, os olhos da rena ja AZUIS no feixe; Pipo espiga espia atras do monte de neve)",
-       fundo=[lamp_feixe(c, lay="fundo")], personagem=p, frente=fr + [lamp_nils(c)], textos=tx, lugar=L_INV)
+       fundo=[lamp_feixe(c, lay="fundo")], personagem=p, frente=fr + [lamp_nils(c)], textos=tx, lugar=L_INV, cenario="curral nevado")
 
 # ------------------------------------------------------------------ T2: verao dourado
 c = m.cam(CZ, 0.47, 0.56)
@@ -163,10 +165,10 @@ m.cena(T2_FIM, c, "T3 But in winter, after months of darkness (volta ao inverno,
 # ------------------------------------------------------------------ T4: close na rena, a Pipo estoura em "deep blue"
 c = m.cam(1.5, 0.56, 0.72)
 t_deep, t_blue = tw(2, "deep"), tw(2, "blue")
-RX, RY = 640, 1480
+RX, RY = 700, 1480
 pe = D.escala_motor(0.244, "frente", "pipo")
 p = [rena(c, RX, RY, [], vista="frente", esc=0.78, azul=1.0, olho_cor="#2B5FC9", brilho=1.0, pupila_aberta=0.9, olhar="camera"),
-     pipo(c, 440, 1800, olhar="dir", sobrancelha=1.0, acoes=[dict(em=t_deep, faz="estoura", som="estouro"), dict(em=t_deep + 0.05, faz="pula", altura=0.05, som=None)])]
+     pipo(c, 360, 1800, olhar="dir", sobrancelha=1.0, acoes=[dict(em=t_deep, faz="estoura", som="estouro"), dict(em=t_deep + 0.05, faz="pula", altura=0.05, som=None)])]
 p[1]["escala"] = round(p[1]["escala"] * 1.15, 4)
 ce = m.cam(1.75, 0.56, 0.72)      # texto ancorado na camera FINAL do zoom (senao sobe para fora da tela)
 tx = [T(ce, "t_azul", {"en": "WINTER: BLUE", "pt": "INVERNO: AZUL"}, 0.5, 0.13, t_blue + 0.15, tam=56, cor="#FFD23F", som="pop2")]
@@ -234,17 +236,17 @@ m.cena(T7_FIM, c, "T8 Pipo tried it all night. (zoom ate a Pipo na beira da poca
        fundo=fundo, personagem=p, lugar=L_NOI, acoes=[dict(em=T7_FIM, faz="zoom", para=1.9, dur=T8_FIM - T7_FIM)])
 
 # T9
-c = m.cam(CZ, 0.5, 0.56)
+c = m.cam(CZ, 0.5, CY0)
 f, p = quadro0(c)
 p[0]["olhar"] = "dir"
-p.append(pipo(c, 235, 1545, forma="pipoca", olhar="camera", sobrancelha=1.1, boca="sorriso_torto", pose="apontando", aponta_para=[1, -0.45], acoes=[]))
-fr = [monte(c, lay="fundo"),
-      O(c, "poca_congelada", "poca_congelada", 345, 1555, 0.05, "frente", 50, lay="fundo", sombra=False),
+p.append(pipo(c, 235, 1545 + DY0, forma="pipoca", olhar="camera", sobrancelha=1.1, boca="sorriso_torto", pose="apontando", aponta_para=[1, -0.45], acoes=[]))
+fr = [monte(c, lay="fundo", dy=DY0),
+      O(c, "poca_congelada", "poca_congelada", 345, 1555 + DY0, 0.05, "frente", 50, lay="fundo", sombra=False),
       lamp_feixe(c, lay="fundo")]
 fr[1]["escala"] = round(fr[1]["escala"] * 2.2, 4)
 tx = [T(c, "t_final", {"en": "What color were its eyes\nin the first shot?", "pt": "De que cor estava o olho dela\nno primeiro quadro?"}, 0.5, 0.125, T9_INI + 0.02, tam=50, cor="#FFD23F", som="pop2")]
 m.cena(T9_INI, c, "T9 Turns out (corte seco para o quadro 0 igual: Nils surpreso, rena de olhos azuis no feixe; Pipo pipoca aponta os olhos da rena e ergue a sobrancelha; pergunta na tela)",
-       fundo=[fr[2], fr[0], fr[1]], personagem=p, frente=[lamp_nils(c)], textos=tx, lugar=L_INV)
+       fundo=[fr[2], fr[0], fr[1]], personagem=p, frente=[lamp_nils(c)], textos=tx, lugar=L_INV, cenario="curral nevado")
 
 # ------------------------------------------------------------------ monta
 A = "assets/sfx/"
