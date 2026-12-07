@@ -42,5 +42,5 @@ Short ~0,5 M tokens; longo original 3 a 5 M; compilado 0,8 a 1,2 M; corte ~só r
 1. Motor 16:9 no kit2d (os originais esperam por ele).
 2. ~~Roteiro do longo~~ **FEITO (07/12):** `docs/sistema/roteiro/nucleo_longo.md` (regras NL), `espinha_longo.md` (ELC terça, ELH sexta, ELK compilado de domingo), `cartoes_longo/` (22 cartões + `INDICE.md`) e `juiz_longo.md` (rubrica de 20 itens, marcação dos cortes e decupagem por capítulo: `decupagem_capNN.json` + `capitulos.json`). Pendências que dependem de outros itens: `kit/decupagem.py` e `kit/contrato_roteiro.py` ainda não validam longo (entram com os itens 1 e 5); tempos, palavras/min e calibração do juiz a calibrar com o 1º longo.
 3. Pipeline do compilado costurado e dos cortes (marcação pelos 2 revisores, fila com data).
-4. Registro de licenças da mídia pronta por vídeo.
+4. ~~Registro de licenças da mídia pronta por vídeo~~ **FEITO (07/12):** `docs/sistema/longos/licencas.md` (fontes, armadilhas, crédito, checklist) e `kit/licencas.py` (`validar`, `creditos`, `adicionar`; teste `kit/testes/test_licencas.py`). Falta ligar `validar` ao portão do longo (item 5).
 5. Entrar no prompt da produção e na grade de `kit/guardrails.py` (os horários dos longos já estão lá).
