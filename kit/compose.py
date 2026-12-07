@@ -12,12 +12,14 @@ Virada para o ingles (07/12): RENDER DUPLO. O mestre e o idioma do timing.json (
   python3 kit/compose.py WORK pt              -> final_pt.mp4 com timing_pt.json + aud_pt/ (do kit/faixa_pt.py), pills_pt
                                                  e os quadros de WORK/frames_pt/ quando existem (cenas com texto desenhado,
                                                  PIPO_LANG=pt kit2d/render2d.py WORK --lang); o resto vem de WORK/frames/.
+  Legenda (07/12, kit/legenda.py): 60 px, posição por trecho e cores por vídeo lidas do WORK/decupagem.json; sem ela, "baixo" (y 0,76).
   Depois: upload.mp4 (EN, YouTube) e upload_pt.mp4 (PT, Instagram/Facebook), os dois em 720x1280 ate 3,8 MB.
 """
 import json, subprocess, wave, sys, os, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
 import idioma
+import legenda as LEG
 from PIL import Image, ImageDraw, ImageFont
 
 KIT = os.path.dirname(os.path.abspath(__file__))
@@ -33,9 +35,13 @@ FRAMES_LANG = f"{WORK}/frames_{lang}" if lang and os.path.isdir(f"{WORK}/frames_
 E = json.load(open(f"{WORK}/events.json"))
 N = E["N"]
 FONT = KIT + "/Fredoka-700.ttf"
-fcap = ImageFont.truetype(FONT, 84)
+fcap = ImageFont.truetype(FONT, LEG.TAM)   # 60 px desde 07/12 (era 84; o Lucas achou grande demais)
 DARK = (26, 8, 36)
 YEL = (255, 214, 30)
+# Legenda dinâmica (07/12, kit/legenda.py): posição POR TRECHO e cores POR VÍDEO vêm do WORK/decupagem.json (sem ele: "baixo",
+# y 0,76, amarelo/branco/escuro). A versão PT usa a mesma posição pelo tempo: os tempos PT são alinhados às janelas do mestre.
+DECUP = LEG.carrega(WORK)
+CORES = LEG.cores(DECUP)   # bloco legenda_cores inválido ou sem contraste: ValueError (corrija a decupagem)
 f2t = lambda fr: (fr - 1) / FPS
 
 words = []
@@ -45,9 +51,9 @@ for l in T["lines"]:
         disp = toks[i] if i < len(toks) and len(toks) == len(l["words"]) else w
         words.append(dict(w=disp, s=s, e=s + du, end_line=(i == len(l["words"]) - 1)))
 chunks, cur = [], []
-_larg = lambda ws: sum(fcap.getlength(w["w"].upper()) + 4 * len(w["w"]) for w in ws) + 22 * (len(ws) - 1)
+_larg = lambda ws: sum(fcap.getlength(w["w"].upper()) + 4 * len(w["w"]) * LEG.TAM / 84 for w in ws) + 20 * (len(ws) - 1)
 for w in words:
-    if cur and _larg(cur + [w]) > OW * 0.86:   # bloco largo demais: quebra em vez de encolher a legenda
+    if cur and _larg(cur + [w]) > OW * LEG.LARG_MAX:   # bloco largo demais: quebra em vez de encolher a legenda
         chunks.append(cur); cur = []
     cur.append(w)
     if len(cur) == 3 or w["w"][-1] in ".,!?:…" or w["end_line"]:
@@ -74,31 +80,36 @@ def draw_caption(img, t, fr=None):
     d = ImageDraw.Draw(img)
     toks = [clean(w["w"]) for w in c]
     active = max([i for i, w in enumerate(c) if w["s"] <= t] or [0])
-    sp = 22
-    TR = 4   # tracking (px a 84): o "I" fino colava no T e no V ("TIVESSE" saia "TVESSE", ep019)
-    tl = lambda x, f: sum(f.getlength(ch) + TR * f.size / 84 for ch in x) - TR * f.size / 84
+    sp = 20
+    TR = 4 * LEG.TAM / 84   # tracking: o "I" fino colava no T e no V ("TIVESSE" saia "TVESSE", ep019)
+    tl = lambda x, f: sum(f.getlength(ch) + TR * f.size / LEG.TAM for ch in x) - TR * f.size / LEG.TAM
     widths = [tl(x, fcap) for x in toks]
     total = sum(widths) + sp * (len(toks) - 1)
     font = fcap
-    if total > OW * 0.86:   # encolhe se nao couber na zona segura
-        k = OW * 0.86 / total
-        font = ImageFont.truetype(FONT, int(84 * k)); widths = [w * k for w in widths]; total *= k; sp *= k
-    x = OW / 2 - total / 2
-    y = int(OH * 0.64)
+    if total > OW * LEG.LARG_MAX:   # encolhe se nao couber na zona segura
+        k = OW * LEG.LARG_MAX / total
+        font = ImageFont.truetype(FONT, int(LEG.TAM * k)); widths = [w * k for w in widths]; total *= k; sp *= k
+    yf = LEG.y_em(DECUP, c[0]["cs"])   # posição do trecho em que o BLOCO começa (o bloco não pula no meio)
+    if yf - LEG.MEIA < LEG.PILULA_FIM and any(a <= t < b for a, b, *_ in pills):
+        yf = LEG.TOPO                   # pílula no ar: a legenda desce para logo abaixo dela
+    cx = OW * LEG.x_centro(yf)
+    x = cx - total / 2
+    y = int(OH * yf)
+    ST = LEG.CONTORNO
     letras = []
     for i, tk in enumerate(toks):
         xx = x
         for ch in tk:
-            letras.append((xx, ch, YEL if i == active else (255, 255, 255)))
-            xx += font.getlength(ch) + TR * font.size / 84
+            letras.append((xx, ch, CORES["ativa"] if i == active else CORES["base"]))
+            xx += font.getlength(ch) + TR * font.size / LEG.TAM
         x += widths[i] + sp
     for xx, ch, _ in letras:      # todo o contorno antes do preenchimento (o contorno da letra seguinte riscava a anterior)
-        d.text((xx, y), ch, font=font, fill=DARK, stroke_width=11, stroke_fill=DARK, anchor="lm")
+        d.text((xx, y), ch, font=font, fill=CORES["contorno"], stroke_width=ST, stroke_fill=CORES["contorno"], anchor="lm")
     for xx, ch, cor in letras:
         d.text((xx, y), ch, font=font, fill=cor, anchor="lm")
     if fr is not None:
-        hh = font.size * 0.75 + 11
-        LAYOUT.setdefault(fr, {})["legenda"] = [(OW / 2 - total / 2 - 11) / OW, (y - hh) / OH, (OW / 2 + total / 2 + 11) / OW, (y + hh) / OH]
+        hh = font.size * 0.75 + ST
+        LAYOUT.setdefault(fr, {})["legenda"] = [(cx - total / 2 - ST) / OW, (y - hh) / OH, (cx + total / 2 + ST) / OW, (y + hh) / OH]
 
 
 def _pilula(p):

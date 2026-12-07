@@ -17,11 +17,16 @@ Uso:
     cfg = m.monta(sfx=[...], musica="misterio", silencios=[...]); m.salva(cfg, WORK)
     m.valida()   # levanta SystemExit com a lista de problemas (flutuando, texto na legenda, plano faltando, lugar/liga_com vazios)
 """
-import json, math, os
+import json, math, os, sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "kit"))
+import legenda as LEG  # noqa: E402  posição da legenda por trecho (07/12)
 
 H = 1920.0
 W = 1080.0
-FAIXA_LEGENDA = (0.60, 0.72)          # y de tela onde não pode haver texto nem rosto
+# Faixa da legenda: desde 07/12 a posição vem POR TRECHO do decupagem.json (kit/legenda.py). FAIXA_LEGENDA é só a do PADRÃO
+# ("baixo", y 0,76), para quem não tem decupagem; as checagens usam Molde.faixas_legenda(i), a faixa REAL de cada cena.
+FAIXA_LEGENDA = LEG.faixa(LEG.Y_PADRAO)          # y de tela onde não pode haver texto nem rosto
 MARGEM_TETO = 0.06                    # nada pendurado acima disso (nem no teto)
 
 # ---------------------------------------------------------------- lugares prontos
@@ -157,6 +162,20 @@ class Molde:
         self.cenas = []; self.meta = []; self.BASE = _bases()
         self._cena = None; self._sombra_global = True
 
+    # ---------------- legenda (07/12): a faixa REAL da cena, pela decupagem do vídeo
+    def usa_decupagem(self, decup):
+        """decup = dict ou caminho (WORK ou decupagem.json). Sem chamar: valida() procura WORK/decupagem.json sozinho (kit/legenda.carrega_auto)."""
+        self.decupagem = decup if isinstance(decup, dict) or decup is None else LEG.carrega(decup)
+        return self
+
+    def faixas_legenda(self, i):
+        """Faixas (y0, y1) da tela que a legenda ocupa durante a cena i (do 'em' dela ao 'em' da próxima)."""
+        if not hasattr(self, "decupagem"):
+            self.decupagem = LEG.carrega_auto()
+        t0 = float(self.cenas[i].get("em", 0) or 0) if i < len(self.cenas) else 0.0
+        t1 = float(self.cenas[i + 1].get("em", t0 + 0.1)) if i + 1 < len(self.cenas) else t0 + 60.0
+        return LEG.faixas_no_intervalo(self.decupagem, t0, max(t1, t0 + 0.01))
+
     # ---------------- tempo (palavras do timing.json)
     def tw(self, linha, palavra, n=1):
         k = 0
@@ -286,6 +305,8 @@ class Molde:
             if not c.get("lugar") or not c.get("liga_com"):
                 erros.append(f"cena {i}: falta lugar/liga_com")
             ms = por_cena.get(i, [])
+            fx = self.faixas_legenda(i)
+            fxt = " / ".join(f"{a:.2f}-{b:.2f}" for a, b in fx)
             planos = {m.get("plano") for m in ms}
             if "personagem" not in planos:
                 erros.append(f"cena {i} ({c['liga_com'][:30]}): sem personagem")
@@ -295,8 +316,8 @@ class Molde:
                 tag = f"cena {i} '{m['id']}'"
                 if m.get("plano") == "texto":
                     y = m["sy"]
-                    if FAIXA_LEGENDA[0] <= y <= FAIXA_LEGENDA[1]:
-                        erros.append(f"{tag}: texto na faixa da legenda (y {y})")
+                    if LEG.na_faixa(y, y, fx):
+                        erros.append(f"{tag}: texto na faixa da legenda (y {y}; legenda em {fxt}): mova o texto ou a legenda do trecho")
                     continue
                 if m.get("ancorado"):
                     continue
@@ -315,8 +336,13 @@ class Molde:
                 if m.get("rosto") and m["tipo"] == "humano" and m["rosto"][1]:
                     s_ = m["rosto"][1]
                     base = m["sy"] * H; f0 = base - (338 + 334) * s_; f1 = base - (338 + 138) * s_
-                    if not (f1 < FAIXA_LEGENDA[0] * H or f0 > FAIXA_LEGENDA[1] * H):
-                        erros.append(f"{tag}: rosto na faixa da legenda")
+                    if LEG.na_faixa(f0 / H, f1 / H, fx):
+                        erros.append(f"{tag}: rosto na faixa da legenda ({fxt}): mude a legenda do trecho (decupagem) ou o enquadramento")
+                if m["tipo"] == "pipo" and m.get("ss"):   # o qa_check reprova >35% do corpo
+                    cb = caixa_corpo(m)
+                    corpo, rosto = LEG.cobre(cb, fx), LEG.cobre(cb, fx, 0.55)
+                    if corpo > 0.35 or rosto > 0.25:
+                        erros.append(f"{tag}: legenda ({fxt}) cobre a Pipo (corpo {corpo:.0%}, rosto {rosto:.0%}): mude a legenda do trecho ou a Pipo de altura")
         for i, c in enumerate(self.cenas):
             erros += erros_sobreposicao(i, por_cena.get(i, []), c["elementos"])
         erros += erros_rosto_pixel(self.cenas, self.TM, self.L["paleta"], self._sombra_global, erros, getattr(self, 'estilo', None))     # por pixel (02/12): cadeira/carteira na frente do rosto

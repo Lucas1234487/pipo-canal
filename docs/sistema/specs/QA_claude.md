@@ -5,6 +5,7 @@ Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REP
 2. Fatos: cada afirmação tem 2 fontes reais em fatos.md e a fala não exagera a fonte.
 3. Continuidade: números, idades, nomes e objetos batem do começo ao fim.
 4. Técnica: legenda legível, nada cortado, ritmo (nada parado > 3 s), estouro da Pipo, fim na pergunta/chamada.
+   Legenda (07/12, pedido do Lucas): pequena (60 px) e FORA do meio; em cada trecho, confira que ela não cobre rosto, a Pipo, o objeto do `foco_espectador` nem texto de tela, e não entra na coluna de botões nem abaixo de y ~0,80 (interface dos Shorts). Cores do vídeo legíveis contra o fundo. Cobriu algo importante = CORRIGE com o segundo e a posição nova (`"legenda": {"y": ...}` do trecho na decupagem.json).
 5. Conteúdo: o gancho prende em 1 s? a história tem sentimento? alguém mandaria para outra pessoa?
 6. Fotos: licença CC0/PD registrada em img/proveniencia.tsv e crédito na descrição.
 Escreve WORK/qa_claude.md (até 20 linhas). Não conserta nada.

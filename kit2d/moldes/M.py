@@ -1,7 +1,7 @@
 """MOLDE do pilar M (assunto do momento): especialização do molde C para a COZINHA DE ADULTO à noite (ep023, 2026-12-01_M, golpe da voz clonada).
 Mesma ideia do C (um lugar só do começo ao fim, câmera por cena, 3 planos, sombra de contato, `valida()`), com o que o M pede em cima:
   * mãe EM PÉ atrás do balcão em PLANO MÉDIO (cintura pra cima, ~50-60% da altura da tela); o balcão é o primeiro plano e só cobre até o quadril;
-  * câmera calculada pelo balcão (`cam_balcao`): o tampo cai em y 0,64 da tela, o rosto da mãe fica acima da faixa da legenda (0,60 a 0,72) e a Pipo
+  * câmera calculada pelo balcão (`cam_balcao`): o tampo cai em y 0,64 da tela, o rosto da mãe fica fora da faixa da legenda (desde 07/12 a faixa REAL do trecho, kit/legenda.py; padrão y 0,72-0,80) e a Pipo
     fica no PISO, na frente do armário do balcão (terço de baixo ocupado; o rosto dela cai abaixo da faixa; em cima do balcão cairia dentro dela);
   * celular com TELA desenhada (chamada, story, mensagens, agenda, filha, grupo), escala coerente com a cabeça da mãe;
   * dado GRANDE (`dado(...)`: número enorme + rótulo + fonte) e contador regressivo visível.
@@ -14,7 +14,7 @@ Teste: python3 kit2d/testes/molde_M/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from moldes import C as _C
-from moldes.C import Molde, H, W, FAIXA_LEGENDA
+from moldes.C import Molde, H, W, FAIXA_LEGENDA, LEG
 
 PX, PY = 1080.0, 1920.0
 BALCAO_TOPO = 1100          # y de mundo (px) do tampo do balcão
@@ -39,7 +39,7 @@ _C.LUGARES["sala_sofa"] = dict(
 SOFA_ASSENTO = 1285         # topo das almofadas do assento (o quadril de quem senta)
 SOFA_BRACO = 1165           # topo do braço do sofá (onde a Pipo se apoia)
 MESA_Y = 1715               # superfície da mesa de centro
-PIPO_FACE_MAX = 0.74        # na sala: com os pés (base) acima disso o rosto da Pipo fica ACIMA da faixa da legenda (0,60); abaixo de 0,90 e acima de 0,74 ele cai na faixa
+PIPO_FACE_MAX = 0.74        # histórico (faixa fixa 0,60-0,72 até 07/12); a checagem da Pipo sob a legenda agora é a geral do molde C, com a faixa real do trecho
 SOFA_APOIOS = ("braco_esq", "braco_dir", "almofada", "assento", "mesa")
 HOMEM_MUNDO = (0.9, 1.15)   # escala de mundo de um adulto (175 cm = 672 px = escala 1,0, a mesma da porta de apartamento no molde H); criança abaixo
 CRIANCA_MUNDO = (0.5, 0.8)
@@ -156,9 +156,7 @@ class MoldeM(Molde):
             em_cima = [m for m in ms if m.get("plano") != "texto" and not m.get("parede") and m.get("sy") is not None and m["sy"] >= 0.60]
             if not em_cima:
                 erros.append(f"cena {i}: nada ocupa o terço de baixo (objeto ou personagem com apoio abaixo de y 0,60)")
-            for m in ms:
-                if m["tipo"] == "pipo" and m.get("sy") is not None and m["sy"] < 0.90:
-                    erros.append(f"cena {i}: Pipo com os pés em y {m['sy']:.2f}: o rosto cai na faixa da legenda (0,60 a 0,72); ponha no piso (pipo_piso)")
+            # Pipo sob a legenda: desde 07/12 é a checagem geral do molde C, com a faixa REAL do trecho (kit/legenda.py)
             cel = [m for m in ms if m["tipo"] == "celular_pe" and m.get("ss")]
             mae = [m for m in ms if m["id"] == "mae" and m.get("rosto")]
             if cel and mae and not (0.35 * mae[0]["rosto"][1] <= cel[0]["ss"] <= 0.95 * mae[0]["rosto"][1]):
@@ -192,15 +190,13 @@ class MoldeM(Molde):
                         erros.append(f"cena {i}: Pipo sem apoio de sofá (sobre={m.get('sobre')}; use braco_dir, braco_esq, almofada, assento ou mesa)")
                     if not el.get("flutua") and el.get("sombra_larg", 1.0) < 1.6:
                         erros.append(f"cena {i}: Pipo com sombra de contato pequena (sombra_larg {el.get('sombra_larg', 1.0)} < 1,6): no sofá a sombra tem que ser grande")
-                    if m.get("sy") is not None and PIPO_FACE_MAX < m["sy"] < 0.90:
-                        erros.append(f"cena {i}: Pipo com os pés em y {m['sy']:.2f}: o rosto cai na faixa da legenda (0,60 a 0,72); suba a câmera ou apoie mais alto")
                 if m.get("quem"):
                     lo, hi = HOMEM_MUNDO if m["quem"] == "adulto" else CRIANCA_MUNDO
                     if not lo <= m["s_mundo"] <= hi:
                         erros.append(f"cena {i}: {m['quem']} fora de escala real (escala de mundo {m['s_mundo']:.2f}; esperado {lo} a {hi})")
                     fy = 0.5 + (m["face_wy"] / PY - cy) * z
                     meio = 98 * m["s_mundo"] * z / PY
-                    if not (fy + meio < _C.FAIXA_LEGENDA[0] or fy - meio > _C.FAIXA_LEGENDA[1]):
+                    if LEG.na_faixa(fy - meio, fy + meio, self.faixas_legenda(i)):
                         erros.append(f"cena {i}: rosto de '{m['id']}' na faixa da legenda (y {fy:.2f})")
                     if m["quem"] == "adulto" and m["s_mundo"] * z < 1.0:
                         erros.append(f"cena {i}: adulto pequeno na tela (escala {m['s_mundo'] * z:.2f} < 1,0): plano médio, não figura pequena")

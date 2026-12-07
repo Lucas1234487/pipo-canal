@@ -131,3 +131,30 @@ Elemento:
   ]
 }
 ```
+
+## Legenda: onde e de que cor (07/12, pedido do Lucas)
+O Lucas, ao ver os 1ºs shorts em inglês (que achou muito bons): *"As legendas estão muito grandes e estão no meio da tela, isso atrapalha a visualização. Elas podem ser dinâmicas. Quem produz o JSON (a decupagem) pode dizer onde vai a legenda para não ocupar a tela. Gosto do estilo e das cores; as cores também podem contrastar com o tema, uma coisa diferente."*
+
+O que mudou (fonte única: `kit/legenda.py`; quem desenha é o `kit/compose.py`, nas versões EN e PT):
+- **Tamanho:** 60 px (era 84), contorno 8 (era 11). Mesmo estilo: Fredoka, karaokê, maiúsculas, encolhe se o bloco não cabe.
+- **Posição por trecho:** em cada trecho, `"legenda": {"y": <centro em fração da altura>, "motivo": "..."}`, ou os atalhos `"topo"` (y 0,23, logo abaixo das pílulas de texto, que ficam em 0,13-0,185) e `"baixo"` (y 0,76, acima da barra de título dos Shorts). Também vale só `"legenda": "topo"`.
+  - **Sem a chave = `"baixo"`** (nunca mais o meio). Vídeo antigo sem nenhuma chave cai no padrão.
+  - Faixa permitida: y **0,13 a 0,77** (a caixa fica em 0,10-0,80, a zona segura do QA; abaixo de ~0,80 é a interface dos Shorts). Na altura da coluna de botões (y > 0,42) o bloco anda para a esquerda (centro x 0,46, no máximo até x 0,86).
+  - O roteirista escolhe o **espaço vazio** da composição do trecho: céu, parede, chão vazio. Nunca sobre rosto, nunca sobre o detalhe do `foco_espectador`.
+  - O bloco de palavras fica na posição do trecho em que ELE começa (não pula no meio). Com uma pílula no ar, uma legenda alta desce sozinha para o "topo".
+- **Cores por vídeo (topo do arquivo, opcional):** `"legenda_cores": {"ativa": "#hex", "base": "#hex", "contorno": "#hex"}` — `ativa` = palavra sendo falada, `base` = as outras, `contorno` = o traço. Padrão: amarelo `#FFD61E`, branco `#FFFFFF`, roxo-escuro `#1A0824`. Escolha para CONTRASTAR com a paleta do vídeo (ex.: tema amarelo/quente -> ativa ciano; tema azul/neve -> ativa laranja). Regra: ativa e base com contraste **WCAG >= 4,5** contra o contorno, e ativa diferente da base.
+
+Validação (`kit/decupagem.py`):
+- FALHA: `y` fora de 0,13-0,77 ou atalho desconhecido; cor que não é `#RRGGBB`/`#RGB`, chave desconhecida ou contraste < 4,5; legenda DECLARADA que cai sobre o rosto (caixa estimada) de quem está no trecho, Pipo incluída.
+- AVISO: legenda no meio (y 0,40-0,65) sem `motivo`; cobre mais de 35% do corpo de alguém; bate num `texto_tela` do trecho; trecho SEM a chave em que o padrão "baixo" cairia sobre um rosto ("declare legenda").
+- O motor protege a faixa REAL de cada trecho: os moldes C/H/M (`m.valida()` lê o `decupagem.json` da pasta do `gen_cenas.py`, ou `m.usa_decupagem(...)`), a revisão por quadro do `kit2d/render2d.py` e o `kit/qa_check.py` (caixa real gravada no `layout_<lang>.json`).
+
+Dica por molde: com a Pipo no piso (pés em y ~0,90-0,95) o "baixo" cobre o rosto dela. No M de balcão use `{"y": 0.45, "motivo": "frente do balcão, entre o rosto da mãe e o tampo"}`; num quadro com o rosto do adulto no alto, "baixo" só se a Pipo estiver num móvel; com céu/teto vazio, "topo".
+
+Exemplos (trechos resumidos):
+```
+"legenda_cores": {"ativa": "#7FE3FF", "base": "#FFFFFF", "contorno": "#0B1F3A"}       (vídeo de neve/aquarela quente: ciano no lugar do amarelo)
+{"id": "T1", ..., "legenda": "topo"}                                                    (Nils e a rena no terço de baixo, céu vazio em cima)
+{"id": "T4", ..., "legenda": {"y": 0.45, "motivo": "parede vazia entre o rosto da mãe e o balcão"}}
+{"id": "T6", ...}                                                                        (sem a chave: "baixo", y 0,76)
+```

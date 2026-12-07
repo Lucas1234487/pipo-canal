@@ -20,8 +20,12 @@ def confere(nome, cond):
     ok = ok and cond
 
 
+# 07/12: no balcão a Pipo no piso fica em y 0,66-0,95; a legenda padrão ("baixo", 0,76) cobriria o rosto dela -> a decupagem do M põe a legenda em 0,45
+DECUP = {"trechos": [{"id": "T1", "inicio": 0.0, "fim": 99.0, "legenda": {"y": 0.45, "motivo": "frente do balcão, entre o rosto da mãe e o tampo"}}]}
+
+
 def monta(mae_s=1.2, dado_tam=150, pipo_piso=True, flutua=False, texto_y=0.115, cel_s=0.9, sombra=True, zoom=1.6, pipo_kw=None):
-    m = MoldeM(TM)
+    m = MoldeM(TM).usa_decupagem(DECUP)
     c = m.cam_balcao(zoom, 0.5)
     pipo = m.pipo_piso(c, 720, 0.5, **(pipo_kw or {})) if pipo_piso else m.pipo(c, *m.at(c, 720, 1112), 0.5 * c.z, sobre="balcao")
     cel = m.O(c, "cel", "celular_pe", 560, 1106 if not flutua else 700, cel_s, plano="frente", sobre="balcao", tela="chamada")
@@ -39,7 +43,7 @@ confere("validador PEGA mãe pequena atrás do balcão", any("mãe pequena" in e
 confere("validador PEGA dado pequeno", any("dado" in e for e in monta(dado_tam=70)[0].valida(aviso=True)))
 confere("validador PEGA Pipo no balcão (rosto na faixa da legenda)", any("Pipo" in e for e in monta(pipo_piso=False)[0].valida(aviso=True)))
 confere("validador PEGA celular flutuando", any("flutua" in e or "superfície" in e for e in monta(flutua=True)[0].valida(aviso=True)))
-confere("validador PEGA texto na faixa da legenda", any("legenda" in e for e in monta(texto_y=0.66)[0].valida(aviso=True)))
+confere("validador PEGA texto na faixa da legenda", any("legenda" in e for e in monta(texto_y=0.45)[0].valida(aviso=True)))
 confere("validador PEGA celular fora de escala (gigante)", any("celular fora de escala" in e for e in monta(cel_s=2.4)[0].valida(aviso=True)))
 
 # achado repetido (ep023 M e C): Pipo sem sombra de contato / pairando tem que ser acusada, a menos que declare "flutua"
@@ -61,5 +65,6 @@ sx, sy = m_.at(m_.cam_balcao(1.6, 0.5), 720, 1478)
 y0, y1, x0, x1 = int(sy * 1920) + 2, int(sy * 1920) + 16, int(sx * 1080) - 70, int(sx * 1080) + 70
 d = px[False][y0:y1, x0:x1].mean() - px[True][y0:y1, x0:x1].mean()
 confere(f"sombra de contato escurece sob os pés da Pipo no piso (diferença {d:.1f})", d > 1.0)
-confere("a Pipo no piso fica abaixo da faixa da legenda (pés em y > 0,90)", sy > 0.90)
+confere("a Pipo no piso fica no pé do quadro (pés em y > 0,90)", sy > 0.90)
+confere("validador PEGA a legenda padrão (baixo) sobre a Pipo no piso", any("cobre a Pipo" in e for e in (lambda mm: (mm.usa_decupagem(None), mm.valida(aviso=True))[1])(monta()[0])))
 sys.exit(0 if ok else 1)

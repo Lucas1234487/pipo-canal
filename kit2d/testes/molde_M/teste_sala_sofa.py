@@ -20,8 +20,8 @@ def confere(nome, cond):
     ok = ok and cond
 
 
-def monta(s_homem=1.0, sobre="braco_dir", sombra_larg=1.9, texto_y=0.12, dado_tam=104, crianca_em_pe=False, sombra=True):
-    m = MoldeM(TM, "sala_sofa")
+def monta(s_homem=1.0, sobre="braco_dir", sombra_larg=1.9, texto_y=0.12, dado_tam=104, crianca_em_pe=False, sombra=True, leg=None):
+    m = MoldeM(TM, "sala_sofa").usa_decupagem({"trechos": [{"id": "T1", "inicio": 0, "fim": 99, "legenda": leg}]} if leg else None)
     c = m.cam_sala(1.4, 0.56, 0.60)
     pipo = m.pipo_sofa(c, 790, sobre=sobre, sombra_larg=sombra_larg) if sobre != "piso_chao" else m.pipo(c, *m.at(c, 790, 1500), 0.5 * c.z, sobre=None, sombra_larg=sombra_larg)
     pers = [m.homem(c, 520, s_homem, "envergonhado", segura="celular", olhar="celular", tela="retro"), pipo]
@@ -39,8 +39,8 @@ confere("cena boa: validador aprova", m.valida(aviso=True) == [])
 confere("validador PEGA Pipo sem apoio de sofá (no chão)", any("Pipo sem apoio" in e for e in monta(sobre="piso_chao")[0].valida(aviso=True)))
 confere("validador PEGA Pipo com sombra pequena", any("sombra de contato pequena" in e for e in monta(sombra_larg=1.0)[0].valida(aviso=True)))
 confere("validador PEGA adulto fora de escala real", any("fora de escala real" in e for e in monta(s_homem=1.5)[0].valida(aviso=True)))
-confere("validador PEGA criança em pé com o rosto na faixa da legenda", any("faixa da legenda" in e and "crianca" in e for e in monta(crianca_em_pe=True)[0].valida(aviso=True)))
-confere("validador PEGA texto na faixa da legenda", any("legenda" in e for e in monta(texto_y=0.66)[0].valida(aviso=True)))
+confere("validador PEGA criança em pé com o rosto na faixa da legenda", any("faixa da legenda" in e and "crianca" in e for e in monta(crianca_em_pe=True, leg={"y": 0.60})[0].valida(aviso=True)))
+confere("validador PEGA texto na faixa da legenda", any("legenda" in e for e in monta(texto_y=0.76)[0].valida(aviso=True)))
 confere("validador PEGA dado pequeno", any("dado" in e for e in monta(dado_tam=60)[0].valida(aviso=True)))
 confere("validador PEGA Pipo sem sombra de contato (sombra_contato desligada)", any("sem sombra" in e for e in monta(sombra=False)[0].valida(aviso=True)))
 

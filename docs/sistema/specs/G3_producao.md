@@ -28,6 +28,7 @@ O produtor NÃO deduz mais as cenas do roteiro: lê `WORK/decupagem.json` (docs/
 - Pipo onde a decupagem diz, nunca no corpo de ninguém. Expressão, olhar, pose e estado dos objetos como estão lá.
 - Se o motor não consegue algo da decupagem, troque pelo mais próximo e escreva no bilhete ao Diretor ("trecho T3: pedido X, feito Y"). Não invente trecho, personagem nem objeto que não está nela.
 Sem decupagem.json (pasta antiga): o `kit/gancho.py` só avisa, e vale o fluxo antigo.
+- **Legenda (07/12, pedido do Lucas: "muito grande e no meio da tela"):** 60 px, posição POR TRECHO (`"legenda"` de cada trecho: `{"y"}`, `"topo"` ou `"baixo"`; sem a chave = "baixo", y 0,76) e cores do vídeo (`"legenda_cores"`), tudo lido da decupagem pelo `kit/compose.py` (EN e PT). Os moldes (`m.valida()`), o render2d e o qa_check protegem a faixa REAL de cada trecho. Se o molde acusar rosto/Pipo/texto na faixa, mova o elemento ou ajuste o `"legenda"` do trecho para o espaço vazio e anote no bilhete ("T3: legenda baixo -> topo, Pipo no piso"). Ver docs/sistema/roteiro/decupagem.md, "Legenda: onde e de que cor".
 
 ## Passos (por vídeo, WORK = /home/claude/AAAA-MM-DD_A ou _B)
 1. `bash kit/setup.sh` (uma vez por sessão).

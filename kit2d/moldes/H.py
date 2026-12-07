@@ -10,7 +10,7 @@ Teste: python3 kit2d/testes/molde_H/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from moldes import C as _C
-from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO, erros_sobreposicao, erros_rosto_pixel
+from moldes.C import Molde, H, W, FAIXA_LEGENDA, MARGEM_TETO, LEG, erros_sobreposicao, erros_rosto_pixel
 import predio_h as PH
 
 LUG = {
@@ -125,12 +125,14 @@ class MoldeH(Molde):
             if not [m for m in ms if m.get("plano") != "texto" and not m.get("parede") and m.get("sy") is not None and m["sy"] >= 0.60]:
                 erros.append(f"{tag0}: nada ocupa o terço de baixo (apoio abaixo de y 0,60)")
             sh = hum[0]["rosto"][1] if hum else None
+            fx = self.faixas_legenda(i)                               # faixa REAL da legenda nesta cena (decupagem, 07/12)
+            fxt = " / ".join(f"{a:.2f}-{b:.2f}" for a, b in fx)
             erros += erros_sobreposicao(i, ms, c["elementos"])        # bebê/bicho/objeto em cima do rosto de um humano (H de 02/12)
             for m in ms:
                 tag = f"cena {i} '{m['id']}'"
                 if m.get("plano") == "texto":
-                    if FAIXA_LEGENDA[0] <= m["sy"] <= FAIXA_LEGENDA[1]:
-                        erros.append(f"{tag}: texto na faixa da legenda (y {m['sy']})")
+                    if LEG.na_faixa(m["sy"], m["sy"], fx):
+                        erros.append(f"{tag}: texto na faixa da legenda (y {m['sy']}; legenda em {fxt})")
                     if m.get("cam") and tuple(m["cam"]) != tuple(self.cena_cam[i]):
                         erros.append(f"{tag}: texto posicionado com a câmera de OUTRA cena (sai deslocado da zona segura)")
                     hw = m["nchar"] * m["tam"] * 0.5 / W / 2       # meia-largura estimada (px de tela / largura)
@@ -144,16 +146,15 @@ class MoldeH(Molde):
                         erros.append(f"{tag}: Pipo cortada na borda do quadro (x {x0:.2f}-{x1:.2f})")
                     if y1 > 1.0:
                         erros.append(f"{tag}: Pipo sai por baixo do quadro (pés em y {y1:.2f})")
-                    LA, LB = FAIXA_LEGENDA[0], 0.68; corpo = max(0.0, min(y1, LB) - max(y0, LA)) / (y1 - y0)
-                    rosto = max(0.0, min(y0 + 0.55 * (y1 - y0), LB) - max(y0, LA)) / (0.55 * (y1 - y0))
+                    corpo, rosto = LEG.cobre((x0, y0, x1, y1), fx), LEG.cobre((x0, y0, x1, y1), fx, 0.55)
                     if corpo > 0.2 or rosto > 0.1:
-                        erros.append(f"{tag}: legenda cobre a Pipo (corpo {corpo:.0%}, rosto {rosto:.0%}): suba ou desça a Pipo da faixa y {LA}-{LB}")
+                        erros.append(f"{tag}: legenda cobre a Pipo (corpo {corpo:.0%}, rosto {rosto:.0%}): suba ou desça a Pipo da faixa y {fxt} ou mude a legenda do trecho")
                 if m["tipo"] == "humano" and m.get("rosto") and not (HUMANO_MIN <= m["rosto"][1] <= HUMANO_MAX * 2.2):
                     erros.append(f"{tag}: pessoa fora de escala na tela ({m['rosto'][1]:.2f})")
                 if m["tipo"] == "humano" and m.get("rosto"):          # rosto fora da faixa da legenda
                     base = m["sy"] * H; s_ = m["rosto"][1]; f0 = base - (338 + 334) * s_; f1 = base - (338 + 138) * s_
-                    if not (f1 < FAIXA_LEGENDA[0] * H or f0 > FAIXA_LEGENDA[1] * H):
-                        erros.append(f"{tag}: rosto na faixa da legenda")
+                    if LEG.na_faixa(f0 / H, f1 / H, fx):
+                        erros.append(f"{tag}: rosto na faixa da legenda ({fxt})")
                 if m.get("parede"):
                     if m["wy"] / H < MARGEM_TETO:
                         erros.append(f"{tag}: pendurado perto do teto (y {m['wy'] / H:.2f})")

@@ -4,6 +4,8 @@ e o MP4 final. Gera WORK/qa_report_<lang>.md e WORK/qa_sheet_<lang>.jpg (folha d
 Sai com codigo 1 se houver reprovacao."""
 import json, sys, os, subprocess
 from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import legenda as LEG  # noqa: E402  zona dos botões dos Shorts (07/12)
 
 WORK = sys.argv[1]
 lang = sys.argv[2] if len(sys.argv) > 2 else "pt"
@@ -56,6 +58,7 @@ if not lay:
     FAIL.append(f"layout_{lang}.json ausente: rode o compose antes")
 bad_overlap, bad_safe, bad_multi, bad_3d = [], [], [], []
 bad_pipo_leg, bad_pipo_borda = [], []
+bad_rosto_leg, bad_botoes = [], []   # 07/12 (legenda por trecho): a caixa REAL da legenda (layout do compose) contra rostos e botões
 boxes3d = scene.get("boxes", {}) if scene else {}  # ep multi-cena: o foco fora da faixa de legenda vem em scene["foco"]
 for fr, L in lay.items():
     cap = L.get("legenda"); pills = L.get("pilulas", [])
@@ -67,10 +70,18 @@ for fr, L in lay.items():
     for bx in [cap] + pills:
         if bx and (bx[0] < 0.05 or bx[2] > 0.95 or bx[1] < 0.10 or bx[3] > 0.80):
             bad_safe.append(int(fr))
+    # legenda na coluna de botões dos Shorts (curtir/comentar/compartilhar): o compose desloca o bloco; se cair lá, reprova
+    if cap and cap[3] > LEG.BOTOES_Y and cap[2] > LEG.BOTOES_X:
+        bad_botoes.append(int(fr))
     # legenda em cima do rosto da Pipo (pega o quadro QA mais proximo)
     if cap and boxes3d:
         k = min(boxes3d, key=lambda q: abs(int(q) - int(fr)))
         for name, b in boxes3d[k].items():
+            if name.startswith("rosto_") and b:   # rosto de gente (render2d grava a caixa esticada: os 55% de cima = rosto)
+                face = [b[0], b[1], b[2], b[1] + (b[3] - b[1]) * 0.55]
+                fa = (face[2] - face[0]) * (face[3] - face[1])
+                if fa > 0 and inter(cap, face) / fa > 0.3:
+                    bad_rosto_leg.append(int(fr))
             if name.startswith("pipo") and b:
                 face = [b[0], b[1], b[2], b[1] + (b[3] - b[1]) * 0.55]   # metade de cima = rosto
                 fa = (face[2] - face[0]) * (face[3] - face[1])
@@ -104,7 +115,9 @@ elif len(bad_pipo_txt) > 2:
     WARN.append(f"Pipo encostando em texto/botao da cena (>10% do corpo): {len(bad_pipo_txt)} quadros (ex.: {bad_pipo_txt[:6]})")
 for lst, msg, hard in ((bad_overlap, "legenda sobreposta a pilula de texto", True), (bad_multi, "duas pilulas ao mesmo tempo", True),
                        (bad_safe, "texto fora da zona segura", True), (bad_3d, "legenda cobrindo o rosto da Pipo", False),
-                       (sorted(set(bad_pipo_leg)), "legenda cobrindo o corpo da Pipo (>35%)", True), (sorted(set(bad_pipo_borda)), "Pipo cortada na borda do quadro", True)):
+                       (sorted(set(bad_pipo_leg)), "legenda cobrindo o corpo da Pipo (>35%)", True), (sorted(set(bad_pipo_borda)), "Pipo cortada na borda do quadro", True),
+                       (sorted(set(bad_rosto_leg)), "legenda cobrindo o rosto de uma pessoa (>30%): mude a legenda do trecho na decupagem", True),
+                       (sorted(set(bad_botoes)), "legenda na coluna de botões dos Shorts", True)):
     if lst:
         lst.sort()
         (FAIL if hard and len(lst) > 2 else WARN).append(f"{msg}: {len(lst)} quadros (ex.: {lst[:6]})")

@@ -42,7 +42,7 @@ for lugar in LUGARES:
     confere(f"{lugar}: validador aprova a cena boa", m.valida(aviso=True) == [])
     m2, _ = monta(lugar, flutua=True)
     confere(f"{lugar}: validador PEGA objeto flutuando", any("flutua" in e for e in m2.valida(aviso=True)))
-    m3, _ = monta(lugar, texto_y=0.66)
+    m3, _ = monta(lugar, texto_y=0.76)   # faixa do padrão "baixo" (07/12; era 0,66)
     confere(f"{lugar}: validador PEGA texto na faixa da legenda", any("legenda" in e for e in m3.valida(aviso=True)))
     # achado repetido (ep023 M e C): Pipo sem apoio ou sem sombra de contato tem que ser acusada; "flutua" declarado passa
     def pipo_caso(**kw):

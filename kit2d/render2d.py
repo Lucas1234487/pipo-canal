@@ -28,6 +28,7 @@ from estilos import acessorios as ACC
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "kit"))
 import idioma as IDI  # noqa: E402  texto de tela por idioma (07/12)
+import legenda as LEG  # noqa: E402  faixa da legenda POR TRECHO (decupagem.json, 07/12)
 CAUDA = 0.6   # segundos depois da última palavra
 
 SONS = {   # apelidos -> arquivos CC0 de assets/ (ver assets/LICENCAS.md)
@@ -979,24 +980,29 @@ def _render(args):
 
 
 def qa_cena(filme, boxes):
-    """Revisão por quadro: texto na faixa da legenda (60-72% da altura), fora da zona segura, textos sobrepostos."""
+    """Revisão por quadro: texto/rosto na faixa REAL da legenda (a do trecho na decupagem.json, kit/legenda.py; sem ela, o padrão
+    "baixo" 0,72-0,80), fora da zona segura, textos sobrepostos. O compose fixa a posição pelo INÍCIO do bloco de palavras, que
+    pode ter começado até ~1,2 s antes: protege as faixas de [t - 1,2, t]."""
     issues, out = [], {}
+    decup = LEG.carrega(getattr(filme, "work", None))
     janelas = [(r["t0"], r["t0"] + r["dur"]) for c in filme.cenas for r in c.reacoes]
     em_reacao = lambda fr: any(a <= (fr - 1) / FPS < b for a, b in janelas)
     for fr, bx in boxes.items():
         out[fr] = {}
         textos = []
+        t = (fr - 1) / FPS
+        fx = LEG.faixas_no_intervalo(decup, t - 1.2, t)
         for nome, (b, tipo, entrou, pode) in bx.items():
             el, parte = nome.split("|")
             if parte == "rosto":
                 fb = [b[0], b[1], b[2], b[1] + (b[3] - b[1]) / 0.55]
                 out[fr][("pipo_" if tipo == "pipo" else "rosto_") + el] = fb
-                if b[3] > 0.60 and b[1] < 0.72:
+                if LEG.na_faixa(b[1], b[3], fx):
                     issues.append({"tipo": "rosto_na_faixa_legenda", "alvo": el, "frame": fr})
             elif parte == "texto" and entrou:
                 out[fr]["texto_" + el] = b
                 textos.append((el, b, pode))
-                vis_y = min(b[3], 0.72) - max(b[1], 0.60)
+                vis_y = max([min(b[3], y1) - max(b[1], y0) for y0, y1 in fx] or [0])
                 if vis_y > 0.005:
                     issues.append({"tipo": "texto_na_faixa_legenda", "alvo": el, "frame": fr})
                 if b[0] < 0.03 or b[2] > 0.97 or b[1] < 0.07 or b[3] > 0.84:

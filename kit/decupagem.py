@@ -18,6 +18,8 @@ Chamado por kit/gancho.py quando WORK/decupagem.json existe (aviso se faltar, FA
 import ast, json, os, re, sys, unicodedata
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)   # roda com python -I (sem a pasta do script no path)
+import legenda as LEG  # noqa: E402  legenda por trecho e cores por vídeo (07/12)
 RAIZ = os.path.dirname(AQUI)
 GEN_CENAS_REF = os.path.join(RAIZ, "fila", "2026-12-06_C", "gen_cenas.py")
 
@@ -176,6 +178,51 @@ def _area(a):
     return (a[2] - a[0]) * (a[3] - a[1])
 
 
+# ---------------------------------------------------------------- legenda (07/12, kit/legenda.py)
+FACE_TOPO = {"humano": (672 - 476) / 672, "pipo": 0.55, "bicho": 0.45}   # fração de cima da caixa do corpo que é o rosto
+
+
+def _valida_legenda(t, tid, z, mw, corpos, pipo_el, F, A):
+    """legenda {"y": 0,13-0,77 | "topo" | "baixo", "motivo"}: faixa permitida, não cai no rosto/corpo de quem está no trecho
+    (caixas estimadas), não bate no texto_tela, e avisa se ficar no meio da tela (0,40-0,65) sem "motivo"."""
+    leg = t.get("legenda")
+    try:
+        y = LEG.y_valor(leg)
+    except ValueError as e:
+        F.append(f"trecho {tid}: {e}"); return
+    fx = [LEG.faixa(y)]
+    cx = LEG.x_centro(y); lx = (cx - LEG.LARG_MAX / 2, cx + LEG.LARG_MAX / 2)   # pior caso: bloco de largura máxima
+    nome = f"y {y:.2f}" + ("" if leg is not None else " (padrão 'baixo')")
+    if LEG.MEIO[0] <= y <= LEG.MEIO[1] and not (isinstance(leg, dict) and str(leg.get("motivo") or "").strip()):
+        A.append(f"trecho {tid}: legenda no meio da tela ({nome}) sem \"motivo\": o Lucas pediu fora do meio (07/12); use topo/baixo ou explique o espaço vazio")
+    quem = [(el, esp) for el, esp in corpos] + ([(pipo_el, "pipo")] if pipo_el is not None else [])
+    for el, esp in quem:
+        posicoes = [_pos(el.get("posicao"))]
+        mv = el.get("movimento") if isinstance(el.get("movimento"), dict) else {}
+        posicoes += [_pos(mv.get(k)) for k in ("de", "para") if isinstance(mv.get(k), dict)]
+        for pp in [p for p in posicoes if p]:
+            cb = caixa(el, esp, z, pp, mw)
+            if not cb or cb[2] < lx[0] or cb[0] > lx[1]:
+                continue
+            rosto, corpo = LEG.cobre(cb, fx, FACE_TOPO.get(esp, 0.3)), LEG.cobre(cb, fx)
+            if rosto > 0.25:   # sem a chave (vídeo antigo ou esquecida) é AVISO: não trava a fila; declarada no lugar errado é FALHA
+                (F if leg is not None else A).append(f"trecho {tid}: legenda ({nome}) cai sobre o rosto de '{el.get('id')}' ({rosto:.0%} do rosto, caixa estimada): "
+                                                     + ("mude" if leg is not None else "declare") + " \"legenda\" do trecho no espaço vazio")
+                break
+            if corpo > 0.35:
+                A.append(f"trecho {tid}: legenda ({nome}) cobre {corpo:.0%} do corpo de '{el.get('id')}' (caixa estimada): prefira o espaço vazio")
+                break
+    for tx in t.get("texto_tela") or []:
+        p = _pos(tx.get("posicao")) if isinstance(tx, dict) else None
+        if not p:
+            continue
+        txt = tx.get("texto")
+        txt = next(iter(txt.values()), "") if isinstance(txt, dict) else str(txt or "")
+        meia = 0.03 * (txt.count(chr(10)) + 1)              # ~0,06 de altura por linha de texto de tela
+        if LEG.na_faixa(p[1] - meia, p[1] + meia, fx):
+            A.append(f"trecho {tid}: legenda ({nome}) bate no texto de tela '{txt[:24]}' (y {p[1]:.2f}): separe os dois")
+
+
 # ---------------------------------------------------------------- validação
 def _zoom(t):
     cam = t.get("camera") if isinstance(t.get("camera"), dict) else {}
@@ -255,6 +302,7 @@ def valida(d, pasta=None, cap=None):
         F.append('sem "cast" no topo do arquivo')
     if "pipo" not in cast:
         F.append("a Pipo (id 'pipo') não está no cast")
+    F += LEG.valida_cores(d.get("legenda_cores"))         # cores da legenda do vídeo (07/12): hex válido e contraste WCAG >= 4,5
     trechos = d.get("trechos")
     if not isinstance(trechos, list) or not trechos:
         return F + ['sem "trechos"'], A, O
@@ -392,6 +440,8 @@ def valida(d, pasta=None, cap=None):
         for zc, quem in camadas.items():
             if len(quem) > 1:
                 A.append(f"trecho {tid}: camada {zc} repetida ({', '.join(map(str, quem))}): diga quem fica na frente")
+        if mw == W:
+            _valida_legenda(t, tid, z, mw, corpos, pipo_el, F, A)
         pb = t.get("pipo")
         if isinstance(pb, dict):
             if not pb.get("onde") or not (pb.get("reacao") or pb.get("reação")):
