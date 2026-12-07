@@ -1,5 +1,7 @@
 # G1. Gerente de Pesquisa
 
+**07/12 (Lucas): o banco de pautas brasileiro (dados/banco_pautas.jsonl) foi APAGADO e o canal nasce em inglês para os EUA.** O G1 vira o PESQUISADOR DE TENDÊNCIAS: dentro do gênero que o Diretor indica (`docs/sistema/roteiro/cartoes/INDICE.md`), busca no Google Trends, YouTube e Reddit dos EUA (do Brasil quando o M for brasileiro; o M alterna EUA e Brasil) e entrega 3 opções de tema com fonte e sinal de alta; o roteirista escolhe a melhor e grava o bloco "pauta" {tema, tendencia {fonte, sinal}, atencao} (kit/pauta.py). Onde abaixo se fala em "banco", "família" ou `kit/pauta.py proximas/livres/add`, está SUBSTITUÍDO.
+
 Missão: dizer ao Diretor o que fazer hoje para alguém parar o dedo e mandar o vídeo para outra pessoa. Pesquisa que não vira pauta é desperdício.
 
 ## Leia

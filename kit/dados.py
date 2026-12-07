@@ -14,10 +14,16 @@ Uso:
   python3 kit/dados.py analise                          comparação por característica (rodar na semanal; regressão na mensal)
 Métricas padrão (preencher as que a rede der): views, alcance, curtidas, comentarios, compartilhamentos,
 salvamentos, seguidores_ganhos, retencao_media_pct, visualizado_pct (Visualizado vs. Deslizado),
-duracao_media_s, cliques_perfil.
+duracao_media_s, cliques_perfil, engaged_views, views_faixa_pt (YouTube: views pela faixa de áudio PT).
+Virada para o inglês (07/12): cada vídeo grava lang_audio/lang_texto (en desde 08/12), faixa_adicional, voz/voz_pt,
+genero e braco_horario (teste de horário de 14 dias desde 08/12: noite x tarde). Compare sempre dentro do mesmo idioma.
 """
 import json, os, sys, re, subprocess
 from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import idioma  # noqa: E402  virada para o inglês (07/12)
+from guardrails import braco_horario  # noqa: E402  teste de horário (07/12)
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados")
 os.makedirs(RAIZ, exist_ok=True)
@@ -25,11 +31,11 @@ os.makedirs(RAIZ, exist_ok=True)
 
 def _ler(nome):
     p = os.path.join(RAIZ, nome)
-    return [json.loads(l) for l in open(p)] if os.path.exists(p) else []
+    return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
 
 
 def _escrever(nome, linhas):
-    with open(os.path.join(RAIZ, nome), "w") as f:
+    with open(os.path.join(RAIZ, nome), "w", encoding="utf-8") as f:
         for l in linhas:
             f.write(json.dumps(l, ensure_ascii=False) + "\n")
 
@@ -61,8 +67,24 @@ def caracteristicas(pasta):
     notas = []
     if os.path.exists(gem):
         notas = [float(x.replace(",", ".")) for x in re.findall(r"Nota[^:\n]*:?\**\s*\**\s*(\d+(?:[.,]\d+)?)\s*/\s*10", open(gem).read())]
+    en = idioma.nasce_en(pasta, meta, rot)
+    h = meta.get("horario_sugerido") or meta.get("horario")
+    try:
+        braco = meta.get("braco_horario") or (braco_horario(str(h)[:10]) if h else None)
+    except Exception:
+        braco = meta.get("braco_horario")
     return {
         "video": nome,
+        # idioma (07/12): métricas EN e PT não se misturam; IG/FB recebem a versão PT do mesmo vídeo
+        "lang_audio": meta.get("lang_audio") or ("en" if en else "pt"),
+        "lang_texto": "en" if en else "pt",
+        "faixa_adicional": "pt" if en else ("en" if os.path.exists(os.path.join(pasta, "faixa_en.mp3")) else None),
+        "versao_pt_ig_fb": os.path.exists(os.path.join(pasta, "upload_pt.mp4")) if en else None,
+        "voz": meta.get("voz") or rot.get("voz") or rot.get("voice"),
+        "voz_pt": rot.get("voz_pt"),
+        "genero": (rot.get("contrato") or {}).get("genero"),
+        "braco_horario": braco,
+        "formato": meta.get("formato", "short"),
         "data": nome[:10],
         "pilar": m.group(1) if m else meta.get("pilar"),
         "aposta": meta.get("aposta") or rot.get("aposta"),
@@ -82,7 +104,7 @@ def caracteristicas(pasta):
         "reconhecivel": meta.get("reconhecivel") or rot.get("reconhecivel"),
         "estilo_animacao": meta.get("estilo_animacao", "2D kit2d"),
         "versao_pipo": meta.get("versao_pipo", "espiga/pipoca 2D v1"),
-        "voz": meta.get("voz"), "musica": meta.get("musica"),
+        "musica": meta.get("musica"),
         "foto_real": os.path.isdir(os.path.join(pasta, "img")),
         "meme": meta.get("meme"), "erro_proposital": meta.get("erro_proposital"),
         "serie": meta.get("serie"), "parte": meta.get("parte"),
@@ -115,7 +137,7 @@ def analise(janela="72h"):
     if not L:
         print("sem métricas ainda"); return
     print(f"n = {len(L)} (vídeo x rede, janela {janela})")
-    for chave in ("rede", "pilar", "aposta", "emocao", "reconhecivel", "titulo_tem_numero", "titulo_tem_pergunta", "foto_real", "meme", "estilo_animacao"):
+    for chave in ("rede", "lang_audio", "braco_horario", "voz", "genero", "pilar", "aposta", "emocao", "reconhecivel", "titulo_tem_numero", "titulo_tem_pergunta", "foto_real", "meme", "estilo_animacao"):
         g = {}
         for r in L:
             g.setdefault(str(r.get(chave)), []).append(r)

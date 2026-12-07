@@ -1,6 +1,8 @@
 """Faixa de áudio em inglês para o YouTube (pedido do Lucas, 05/12: "faixas em inglês a partir de hoje").
+Vale para os vídeos que NASCERAM EM PT (até 07/12). Desde 08/12 o mestre é EN e a faixa adicional é a PT:
+kit/faixa_pt.py, que usa este mesmo código com os papéis trocados (main(W, "pt")).
 
-Uso: python3 kit/faixa_en.py WORK
+Uso: python3 kit/faixa_en.py WORK        (saída 3 = alguma fala estoura a janela mesmo a 1,3x)
 Precisa de WORK/roteiro_en.json: {"voice": "en-US-AndrewMultilingualNeural", "rate": "+5%", "pitch": "+0Hz",
      "lines": ["fala 0 em inglês", "fala 1", ...]}  -> UMA fala EN para cada fala PT de timing.json, na mesma ordem.
      Localizado, não traduzido palavra por palavra (piada e referência que funcionem em inglês), mesmo fato e fonte.
@@ -18,7 +20,6 @@ if os.path.exists("/root/.ccr/ca-bundle.crt"):
     certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
 import asyncio, json, subprocess, sys, tempfile
 import numpy as np
-import edge_tts
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
 
@@ -58,15 +59,36 @@ def rd_cut(spec):
 
 
 def trim(a, thr=0.01, tail=0.1):
+    return trim_off(a, thr, tail)[0]
+
+
+def trim_off(a, thr=0.01, tail=0.1):
+    """Corta silêncio do começo e do fim; devolve (áudio, segundos cortados do começo)."""
     idx = np.where(np.abs(a) > thr)[0]
     if not len(idx):
-        return a
-    return a[max(0, idx[0] - int(0.02 * SR)):min(len(a), idx[-1] + int(tail * SR))]
+        return a, 0.0
+    i0 = max(0, idx[0] - int(0.02 * SR))
+    return a[i0:min(len(a), idx[-1] + int(tail * SR))], i0 / SR
 
 
 async def tts(text, voice, rate, pitch, path):
-    c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=os.environ.get("HTTPS_PROXY") or None)
-    await c.save(path)
+    """Grava o mp3 e devolve as palavras [(palavra, início_s, duração_s)] (WordBoundary, para a legenda da versão no idioma)."""
+    import edge_tts   # aqui dentro: os testes rodam sem edge-tts instalado
+    kw = dict(rate=rate, pitch=pitch, proxy=os.environ.get("HTTPS_PROXY") or None)
+    try:
+        c = edge_tts.Communicate(text, voice, boundary="WordBoundary", **kw)
+    except TypeError:   # edge-tts antigo, sem "boundary"
+        c = edge_tts.Communicate(text, voice, **kw)
+    buf, ws = b"", []
+    async for ch in c.stream():
+        if ch["type"] == "audio":
+            buf += ch["data"]
+        elif ch["type"] == "WordBoundary":
+            ws.append((ch["text"], ch["offset"] / 1e7, ch["duration"] / 1e7))
+    if not buf:
+        raise RuntimeError("audio vazio")
+    open(path, "wb").write(buf)
+    return ws
 
 
 def atempo(a, f):
@@ -121,58 +143,94 @@ def arquivos(E):
     return [x if isinstance(x, str) else x[0] for x in ns if not AE.eh_procedural(x)]   # procedurais nao sao arquivos
 
 
-def main(W):
-    T = json.load(open(f"{W}/timing.json"))
-    E = json.load(open(f"{W}/events.json"))
-    R = json.load(open(f"{W}/roteiro_en.json"))
+def _texto(l):
+    return l if isinstance(l, str) else (l.get("text") or l.get("texto") or "")
+
+
+def main(W, lang="en", teto=1.3):
+    """Faixa no idioma `lang` sobre o vídeo do idioma mestre (timing.json).
+    Grava WORK/faixa_<lang>.mp3 (faixa do YouTube) e, para a versão do vídeo nesse idioma (compose.py WORK <lang>),
+    WORK/aud_<lang>/l<k>.wav + WORK/timing_<lang>.json (palavras já no tempo do vídeo, com a aceleração aplicada).
+    Devolve o número de falas que estouram a janela mesmo a `teto`x."""
+    sys.path.insert(0, KIT)
+    import idioma
+    T = json.load(open(f"{W}/timing.json", encoding="utf-8"))
+    E = json.load(open(f"{W}/events.json", encoding="utf-8"))
+    R = json.load(open(f"{W}/roteiro_{lang}.json", encoding="utf-8"))
+    try:
+        M = json.load(open(f"{W}/roteiro.json", encoding="utf-8"))
+    except Exception:
+        M = {}
     L = T["lines"]
-    assert len(R["lines"]) == len(L), f"roteiro_en tem {len(R['lines'])} falas, o PT tem {len(L)}"
-    dur_video = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                      f"{W}/upload.mp4"], capture_output=True, text=True).stdout)
+    linhas = [_texto(x) for x in R["lines"]]
+    assert len(linhas) == len(L), f"roteiro_{lang} tem {len(linhas)} falas, o mestre (timing.json) tem {len(L)}"
+    voice = R.get("voz") or R.get("voice") or M.get(f"voz_{lang}") or idioma.VOZ_PADRAO.get(lang, "en-US-AndrewMultilingualNeural")
+    pad = idioma.VOZES.get(lang, {}).get(voice, {})
+    rate = R.get("rate") or M.get(f"rate_{lang}") or pad.get("rate", "+5%")
+    pitch = R.get("pitch") or M.get(f"pitch_{lang}") or pad.get("pitch", "+0Hz")
+    up = f"{W}/upload.mp4" if os.path.exists(f"{W}/upload.mp4") else None
+    if up:
+        dur_video = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", up],
+                                         capture_output=True, text=True).stdout)
+    else:   # versão PT feita antes do upload EN: duração dos quadros do events.json
+        dur_video = E["N"] / FPS
     n = int(round(dur_video * SR))
-    os.makedirs(f"{W}/aud_en", exist_ok=True)
-    en, starts, rel = [], [], []
-    for k, (l, txt) in enumerate(zip(L, R["lines"])):
-        mp3 = f"{W}/aud_en/l{k}.mp3"
+    AD = f"{W}/aud_{lang}"
+    os.makedirs(AD, exist_ok=True)
+    vz, starts, rel, tl = [], [], [], []
+    estoura = 0
+    for k, (l, txt) in enumerate(zip(L, linhas)):
+        mp3 = f"{AD}/l{k}.mp3"
         vl = (R.get("voz_linhas") or {}).get(str(k), {})      # voz propria por fala (ex.: grito da mae)
-        asyncio.run(tts(txt, vl.get("voice", R.get("voice", "en-US-AndrewMultilingualNeural")), vl.get("rate", R.get("rate", "+5%")), vl.get("pitch", R.get("pitch", "+0Hz")), mp3))
-        a = trim(rd(mp3))
+        ws = asyncio.run(tts(txt, vl.get("voice", voice), vl.get("rate", rate), vl.get("pitch", pitch), mp3))
+        a, off = trim_off(rd(mp3))
         fim = L[k + 1]["start"] if k + 1 < len(L) else T["total"]
         jan = max(0.4, fim - l["start"] - 0.06)
         d = len(a) / SR
         f = 1.0
         if d > jan:
-            f = min(1.3, d / jan)
+            f = min(teto, d / jan)
             a = atempo(a, f)
-        en.append(a); starts.append(l["start"])
-        rel.append(f"{k}: {d:.2f}s janela {jan:.2f}s" + (f" acelerada {f:.2f}x" + (" (ESTOURA)" if d / f > jan + 0.05 else "") if f > 1 else ""))
-    v_en = voz(en, starts, n)
+        est = d / f > jan + 0.05
+        estoura += est
+        vz.append(a); starts.append(l["start"])
+        wr(f"{AD}/l{k}.wav", a)
+        tl.append(dict(i=k, text=txt, start=l["start"], dur=len(a) / SR,
+                       words=[(w, round(l["start"] + max(0.0, o - off) / f, 3), round(du / f, 3)) for w, o, du in ws]))
+        rel.append(f"{k}: {d:.2f}s janela {jan:.2f}s" + (f" acelerada {f:.2f}x" + (" (ESTOURA)" if est else "") if f > 1 else ""))
+    json.dump(dict(lines=tl, total=T["total"], aud=AD, voz=voice, lang=lang, mestre="timing.json"),
+              open(f"{W}/timing_{lang}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    v_l = voz(vz, starts, n)
     falta = [x for x in arquivos(E) if not os.path.exists(resolve(x))]
-    if not falta:
+    if not falta or not up:
         modo = "refeito"
-        out = fundo(E, v_en, n) + v_en
+        out = fundo(E, v_l, n) + v_l
     else:
         modo = "residuo"
-        mix = rd(f"{W}/upload.mp4")[:n]
+        mix = rd(up)[:n]
         mix = np.pad(mix, (0, n - len(mix)))
-        pt = [trim(rd(f"{W}/aud/l{l['i']}.wav"), thr=0.0) for l in L]
-        v_pt = voz(pt, [l["start"] for l in L], n)
-        # atraso do codificador: procura o deslocamento que melhor alinha a voz PT conhecida com o mix
+        mestre = [trim(rd(f"{W}/aud/l{l['i']}.wav"), thr=0.0) for l in L]
+        v_m = voz(mestre, [l["start"] for l in L], n)
+        # atraso do codificador: procura o deslocamento que melhor alinha a voz mestre conhecida com o mix
         best, lag = -1, 0
         for s in range(-3000, 3001, 8):
-            c = np.dot(np.roll(v_pt, s), mix)
+            c = np.dot(np.roll(v_m, s), mix)
             if c > best:
                 best, lag = c, s
-        v_pt = np.roll(v_pt, lag)
-        g = np.dot(v_pt, mix) / (np.dot(v_pt, v_pt) + 1e-9)
-        out = (mix - g * v_pt) / g + np.roll(v_en, lag)
+        v_m = np.roll(v_m, lag)
+        g = np.dot(v_m, mix) / (np.dot(v_m, v_m) + 1e-9)
+        out = (mix - g * v_m) / g + np.roll(v_l, lag)
     out = out / (np.abs(out).max() + 1e-9) * 0.9
-    wr(f"{W}/faixa_en.wav", out)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{W}/faixa_en.wav", "-b:a", "192k", f"{W}/faixa_en.mp3"], check=True)
-    os.remove(f"{W}/faixa_en.wav")
-    print(f"faixa_en.mp3: {dur_video:.2f}s, fundo {modo}" + (f" (faltam {len(falta)} sons)" if falta else ""))
+    wr(f"{W}/faixa_{lang}.wav", out)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{W}/faixa_{lang}.wav", "-b:a", "192k", f"{W}/faixa_{lang}.mp3"], check=True)
+    os.remove(f"{W}/faixa_{lang}.wav")
+    print(f"faixa_{lang}.mp3: {dur_video:.2f}s, voz {voice}, fundo {modo}" + (f" (faltam {len(falta)} sons)" if falta else ""))
+    print(f"timing_{lang}.json + {AD}/l*.wav (para `python3 kit/compose.py {W} {lang}`)")
     print("\n".join(rel))
+    if estoura:
+        print(f"ATENÇÃO: {estoura} fala(s) ESTOURA(M) a janela mesmo a {teto}x: encurte essas falas em roteiro_{lang}.json e rode de novo")
+    return estoura
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    sys.exit(3 if main(sys.argv[1], "en") else 0)

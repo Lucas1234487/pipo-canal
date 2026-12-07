@@ -897,7 +897,17 @@ def desenha_texto(ctx, st, t, pal, seed):
         tw = medir(ctx, s, tam)
         forma(ctx, pts_ret(-tw / 2 - 40, -tam * 0.65, tw + 80, tam * 1.3, tam * 0.4), hexc(st["fundo"]), seed=seed)
     linhas = s.split("\n")
-    caixas = [texto(ctx, ln, 0, (i - (len(linhas) - 1) / 2) * tam * 1.15, tam, cor=cor, max_w=st.get("max_w", 860)) for i, ln in enumerate(linhas)]
+    sub = st.get("sub")   # unidade convertida (07/12): menor, apagada, à direita da linha (ex.: "30 FT" + "9 m")
+    if sub and len(linhas) == 1:
+        ts = tam * 0.5
+        w1, w2 = min(medir(ctx, s, tam), st.get("max_w", 860)), medir(ctx, sub, ts)
+        x0 = -(w1 + 18 + w2) / 2
+        c1 = texto(ctx, s, x0, 0, tam, cor=cor, ancora="l", max_w=st.get("max_w", 860))
+        apagada = tuple(0.55 * k + 0.45 * 0.62 for k in cor)
+        c2 = texto(ctx, sub, c1[2] + 10, tam * 0.12, ts, cor=apagada, ancora="l", sombra=False)
+        caixas = [c1, c2]
+    else:
+        caixas = [texto(ctx, ln, 0, (i - (len(linhas) - 1) / 2) * tam * 1.15, tam, cor=cor, max_w=st.get("max_w", 860)) for i, ln in enumerate(linhas)]
     b = (min(c[0] for c in caixas), min(c[1] for c in caixas), max(c[2] for c in caixas), max(c[3] for c in caixas))
     return {"corpo": b, "texto": b}
 

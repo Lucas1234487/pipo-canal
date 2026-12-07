@@ -1,0 +1,14 @@
+# Absurd true history (história absurda e real)
+- pilares: C, H
+- promessa: "Isso aconteceu mesmo, em 60 s."
+- pra quem manda: o amigo que ama história ("this really happened"); não é o fã de mistério (real-mystery)
+- motores de lacuna: como-é-possível, plano absurdo, contradição
+- ganchos-modelo:
+  - "You think armies fight people. This one fought birds."
+  - "You can't sell the Eiffel Tower. He did. Twice."
+  - "You think this was a smart plan. It wasn't."
+- virada típica: o plano absurdo dá errado do jeito mais irônico
+- final: Pipo, de chapéu de época, encolhe os ombros; tela: "Did you know this one?"
+- como vira H: o fato contado como arco (plano, execução, desastre, ironia final) em 60 s
+- proibido: fonte única (2 fontes); guerra com mortes em detalhe, gore ou terror; tema político ou religioso atual
+- exemplo de pauta: a Grande Guerra dos Emus; a Pipo de general perdendo pros emus

@@ -1,0 +1,15 @@
+# Expectation vs reality (expectativa x realidade)
+- pilares: M, H
+- promessa: "O plano lindo contra o que acontece de verdade."
+- pra quem manda: quem fez o plano junto com você (o parceiro da academia, da viagem, da dieta); não é o cúmplice da mania (relatable-pov) nem o alvo (types-of-people)
+- motores de lacuna: contraste, contradição, escalada
+- ganchos-modelo:
+  - "You planned the perfect morning. Then you woke up."
+  - "You bought the gym membership. The gym never saw you."
+  - "You think the photo looks like the food. It doesn't."
+- virada típica: a realidade fica pior, até a Pipo desistir feliz do plano
+- final: tela dividida, a Pipo da realidade acena pra Pipo da expectativa; narrador: "Which side are you on today?"
+- como vira H: um dia inteiro em 60 s, expectativa e realidade se separando cena a cena
+- como vira M: o plano da semana (Ano Novo, Black Friday nos EUA; férias de janeiro no Brasil)
+- proibido: corpo como piada (peso, aparência); marca real como vilã
+- exemplo de pauta: "Expectation: New Year gym. Reality:", a Pipo abraçada na esteira desligada

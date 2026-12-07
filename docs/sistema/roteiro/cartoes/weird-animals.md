@@ -1,0 +1,13 @@
+# Weird animals (bichos com superpoderes)
+- pilares: C
+- promessa: "Um bicho real com uma habilidade absurda."
+- pra quem manda: o fã de bicho; não é o cético do fato geral (weird-but-true) nem o dono do pet (pet-humor)
+- motores de lacuna: superpoder, comparação com você, contradição
+- ganchos-modelo:
+  - "You think you punch hard. This shrimp disagrees."
+  - "You need sleep. This animal sleeps half its brain."
+  - "You think it's tiny and harmless. It's neither."
+- virada típica: o poder vira escala com a Pipo (ela no lugar do bicho)
+- final: Pipo imita o bicho e falha; narrador: "Which power would you take?"
+- proibido: fato sem 2 fontes; caça, predação sangrenta ou bicho ferido; abrir com número
+- exemplo de pauta: o camarão-mantis soca mais rápido que uma bala; a Pipo tenta e cai

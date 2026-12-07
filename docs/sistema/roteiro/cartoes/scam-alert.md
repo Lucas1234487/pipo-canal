@@ -1,0 +1,14 @@
+# Scam alert (golpes e fraudes)
+- pilares: M, C
+- promessa: "Como tentam te enganar, e o sinal pra perceber."
+- pra quem manda: pai, mãe ou avó que atende tudo ("watch this before you answer"); único gênero de proteção
+- motores de lacuna: ameaça próxima, sinal escondido, contradição
+- ganchos-modelo:
+  - "You think your boss texted you. Your boss didn't."
+  - "You'd never fall for this. Smart people do."
+  - "You got a package notice. You didn't order anything."
+- virada típica: o sinal que entrega o golpe aparece em close, a Pipo trava antes de clicar
+- final: Pipo apaga a mensagem e respira aliviada; tela: "Would your parents spot it?"
+- como vira M: o golpe da temporada (gift card no Natal, IRS em abril; Pix falso no Brasil; ou o mesmo golpe nos dois países)
+- proibido: ensinar a aplicar; marca, banco ou pessoa real como golpista; fonte única (2 fontes: FTC, FBI, banco central); medo exagerado
+- exemplo de pauta: o texto do "chefe" pedindo gift cards; a Pipo repara no número estranho

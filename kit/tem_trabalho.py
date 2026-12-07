@@ -17,9 +17,9 @@ import json, os, sys
 from datetime import datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from guardrails import SLOTS  # noqa: E402
+from guardrails import SLOTS, PILARES, slots_do_dia  # noqa: E402  (07/12: grade nova + teste de horário)
 
-PILARES = "CMH"  # ordem dos slots do dia (03_CICLO §3: C no 1º, M no 2º, H no 3º; corrigido 28/11)
+# PILARES vem do guardrails (07/12: "MCH", a ordem dos slots do dia: M 20h, C 21h, H 22h; no braço TARDE 15h/17h/18h)
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -33,7 +33,7 @@ def agendado_ok(p):
 
 def slot_retry(dia):
     """Horário do vídeo extra de retry: 2 h antes do 1º slot do dia (mais cedo que a grade normal)."""
-    hh, mm = map(int, SLOTS[dia.weekday()][0].split(":"))
+    hh, mm = map(int, min(slots_do_dia(dia)).split(":"))
     return datetime(dia.year, dia.month, dia.day, hh, mm) - timedelta(hours=2)
 
 
@@ -75,7 +75,7 @@ def triagem(fila, agora):
     for dia in (hoje, hoje + timedelta(days=1)):
         for i, pil in enumerate(PILARES):
             nome = f"{dia.isoformat()}_{pil}"
-            hh, mm = map(int, SLOTS[dia.weekday()][i].split(":"))
+            hh, mm = map(int, slots_do_dia(dia)[i].split(":"))
             slot = datetime(dia.year, dia.month, dia.day, hh, mm)
             if nome in pastas:
                 if not agendado_ok(os.path.join(fila, nome)) and slot > agora:

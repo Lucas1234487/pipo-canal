@@ -1,0 +1,14 @@
+# Could you survive...? (você sobreviveria?)
+- pilares: C, H
+- promessa: "Você numa situação extrema, segundo a segundo."
+- pra quem manda: o amigo que se acha durão ("you'd last two seconds"); não é o amigo das hipóteses (what-if)
+- motores de lacuna: contagem de tempo, consequência, contradição
+- ganchos-modelo:
+  - "You think you'd last a day on Mars. Try a minute."
+  - "You're tougher than you think. Not this tough."
+  - "You'd survive the cold. Your fingers wouldn't."
+- virada típica: o detalhe que mata não é o óbvio, e a Pipo escapa por pouco
+- final: Pipo embrulhada em cobertor, tremendo de alívio; narrador: "How long would you last?"
+- como vira H: a Pipo vive a situação em 60 s, com relógio na tela e virada de resgate
+- proibido: terror desligado (sem morte mostrada, sangue ou pânico); dica de sobrevivência perigosa; fato sem 2 fontes
+- exemplo de pauta: "Could you survive a day on Mars?", com a Pipo de traje furado

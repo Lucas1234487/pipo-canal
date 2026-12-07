@@ -1,0 +1,14 @@
+# American customs explained (costumes americanos explicados)
+- pilares: M, C
+- promessa: "Por que americano faz X, e a regra que ninguém explica."
+- pra quem manda: o estrangeiro curioso, ou o americano que manda rindo de si; não é o amigo de um estado só (us-states-oddities)
+- motores de lacuna: regra invisível, origem, contradição
+- ganchos-modelo:
+  - "You tip at dinner. You never knew why."
+  - "You put ranch on everything. Nobody else does."
+  - "You think it's normal. The rest of the world disagrees."
+- virada típica: a origem do costume é acidental ou bem mais recente do que parece
+- final: Pipo copia o costume, sem jeito, e sorri; narrador: "Does your family do this?"
+- como vira M: o costume da semana (Thanksgiving, Halloween); o costume brasileiro visto por americanos; ou os dois lado a lado
+- proibido: origem sem 2 fontes; costume religioso ou político; zoar o país ou o estrangeiro
+- exemplo de pauta: por que se dá gorjeta de 20% nos EUA; a Pipo confusa com a calculadora

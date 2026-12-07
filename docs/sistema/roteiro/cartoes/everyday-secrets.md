@@ -1,0 +1,13 @@
+# Everyday secrets (segredos do cotidiano)
+- pilares: C
+- promessa: "O porquê escondido de algo que você usa todo dia."
+- pra quem manda: o curioso que vai dizer "I never knew" sobre algo da própria casa; não é o cético do fato exótico (weird-but-true)
+- motores de lacuna: detalhe ignorado, para-que-serve, contradição
+- ganchos-modelo:
+  - "You use this every day. You never saw this hole."
+  - "You say 'bless you' without knowing why."
+  - "You think it's decoration. It's a safety feature."
+- virada típica: o detalhe bobo tem uma função séria (às vezes salva vidas)
+- final: Pipo procura o detalhe nos próprios objetos e acha; tela: "How many did you have at home?"
+- proibido: origem sem 2 fontes; lenda vendida como fato; marca real como protagonista; abrir com número
+- exemplo de pauta: por que a tampa de caneta tem furo; a Pipo examina a caneta com lupa

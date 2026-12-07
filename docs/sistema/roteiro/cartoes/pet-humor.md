@@ -1,0 +1,15 @@
+# Pet humor (humor de pets)
+- pilares: M, H
+- promessa: "Seu cão ou gato agindo como gente."
+- pra quem manda: o dono do pet ("this is literally Max"); não é o cúmplice humano (relatable-pov)
+- motores de lacuna: identificação, exagero, contradição
+- ganchos-modelo:
+  - "You said one word. Your dog heard 'walk.'"
+  - "You think you own the cat. The cat disagrees."
+  - "You sit down for one second. Now you're furniture."
+- virada típica: o pet vence e a Pipo (coadjuvante) obedece
+- final: pet 2D original dorme no lugar da Pipo, ela olha pra câmera resignada; narrador: "Does yours do this too?"
+- como vira H: um dia do pet em 60 s, com a virada de quem manda na casa
+- como vira M: o pet no evento da semana (fogos do 4 de Julho; Carnaval no Brasil)
+- proibido: pet real, raça famosa de marca ou personagem com IP; maus-tratos como piada; pet sofrendo com fogos
+- exemplo de pauta: "Dogs when you say the word walk", o cão 2D dá a volta no quarteirão sozinho

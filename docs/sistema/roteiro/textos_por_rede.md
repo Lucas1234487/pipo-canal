@@ -1,5 +1,7 @@
 # Pedido fora do vídeo, por rede
 
+**Virada para o inglês (07/12):** desde 08/12 o YouTube recebe o vídeo EN (`upload.mp4`) com título, descrição e comentário fixado EM INGLÊS (`titulo`, `descricao`, `comentario_fixado`) e a faixa de áudio PT; o Instagram e o Facebook recebem a versão PT (`upload_pt.mp4`) com texto EM PORTUGUÊS (`titulo_pt`, `descricao_pt`, `comentario_fixado_pt`). As regras por rede abaixo valem igual, cada uma no seu idioma; no YouTube, os pedidos em inglês ("Send this to the friend who...", "Comment: how long did you wait?").
+
 Decisão do Lucas (06/12): o vídeo é idêntico nas 3 redes (pedido da Pipo pelas regras F3-F5 do núcleo); o texto fora do vídeo muda por rede. Marcas: **[oficial]** página da plataforma; **[secundário]** reportagem citando a plataforma; **[hipótese]** em teste no canal.
 
 | | YouTube | Instagram | Facebook |
@@ -9,7 +11,7 @@ Decisão do Lucas (06/12): o vídeo é idêntico nas 3 redes (pedido da Pipo pel
 | **Recursos nativos** | Adesivo de quiz ou enquete em lotes de teste, não em todo vídeo (enquete repetida é punida) [oficial]. | "Add Yours" quando o tema comportar; enquete em sticker [oficial]. | Nenhum. |
 
 ## Exemplos (reescreva a cada vídeo)
-- YouTube: "Manda pro amigo que jura que chega em 5 minutos." / "Comenta: quanto tempo você já esperou?"
+- YouTube (EN): "Send this to the friend who swears they're 5 minutes away." / "Comment: what's the longest you've waited?"
 - Instagram: "Quanto tempo você já esperou alguém que 'tava chegando'?"
 - Facebook: "O amigo que chega em 5 minutos, versão Pipo."
 

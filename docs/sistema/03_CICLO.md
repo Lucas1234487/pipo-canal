@@ -42,15 +42,16 @@ Uma tarefa agendada que exige o PC pessoal do Lucas (Claude in Chrome no Chrome 
 2. G5 sobe cada vídeo no YouTube Studio com o AGENDAMENTO do próprio Studio nos horários da tabela abaixo, preenche título, descrição, "não é para crianças", vídeo relacionado e declaração de IA (GUARDRAILS seção 2), e registra o link.
 3. O comentário fixado é postado depois que o vídeo vai ao ar (próxima sessão com o PC ligado), junto com a rodada de comentários (curtir, responder, ocultar spam).
 4. Se o PC estiver desligado, nada se perde: a fila acumula e a próxima sessão agenda os atrasados nos próximos horários livres.
-Horários (Brasília, minuto quebrado, a partir do relatório 08):
-| Dia | 1º | 2º | 3º |
-|---|---|---|---|
-| Seg a qui | 12h07 | 18h33 | 21h17 |
-| Sexta | 11h37 | 17h04 | 20h43 |
-| Sábado | 10h41 | 15h52 | 19h06 |
-| Domingo | 11h13 | 15h38 | 19h09 |
-(05/12, pedido do Lucas: volta a grade original de 26/11. O E1, grade toda à noite de 02/12 a 05/12, foi encerrado por ele; os dados de 03 a 05/12 seguem valendo para leitura. Retry de rede que falhou: 2 h antes do 1º horário, ver 05_CONTINUIDADE.)
-Ordem: C no 1º horário, M no 2º, H no 3º (história à noite, quando a pessoa tem tempo e manda para alguém). Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.
+Horários (07/12, decisão do Lucas: o canal nasce em inglês para os EUA; Brasília; código em `kit/guardrails.py` SLOTS/slots_do_dia):
+| Vídeo | Todos os dias (braço NOITE) | Braço TARDE do teste |
+|---|---|---|
+| Short M | 20h00 | 15h00 |
+| Short C | 21h00 | 17h00 |
+| Short H | 22h00 | 18h00 |
+| Longo | terça 11h00 (original do C), sexta 13h00 (original do H), domingo 11h00 (compilado) | (longos não entram no teste) |
+Teste de horário: 14 dias a partir de 08/12/2026; dia PAR do mês = NOITE, dia ÍMPAR = TARDE. Grave o braço no meta.json (`"braco_horario": "noite"|"tarde"`); o guardrails avisa se o horário ou o braço não batem com o dia. A partir de 14/03/2027 (horário de verão dos EUA) tudo 1 h mais cedo (o código já faz). IG/FB recebem a versão PT sempre no horário do Brasil à noite (M 20h00, C 21h00, H 22h00), também nos dias do braço TARDE (`guardrails.slot_ig_fb`, meta `horario_ig_fb`).
+(A grade de 26/11, de volta em 05/12 — seg-qui 12h07/18h33/21h17, sex 11h37/17h04/20h43, sáb 10h41/15h52/19h06, dom 11h13/15h38/19h09 — foi encerrada em 07/12. Retry de rede que falhou: 2 h antes do 1º horário do dia, ver 05_CONTINUIDADE.)
+Ordem (07/12): M no 1º horário, C no 2º, H no 3º. Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.
 Instagram (@pipo.pop88): mesmo vídeo, 15 a 45 min depois, quando o login no Chrome pessoal estiver ativo. Se não estiver, deixa a aba de login aberta e segue.
 
 ## 4. Métricas

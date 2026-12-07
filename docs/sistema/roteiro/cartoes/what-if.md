@@ -1,0 +1,13 @@
+# What if (e se...?)
+- pilares: C
+- promessa: "Uma hipótese absurda, resolvida em 20 s."
+- pra quem manda: o amigo das discussões de madrugada que ama hipótese; não é quem se acha durão (could-you-survive)
+- motores de lacuna: e-se, escalada de consequência, contradição
+- ganchos-modelo:
+  - "You think the Moon is optional. Watch what happens."
+  - "You'd love a longer day. You wouldn't."
+  - "You think you could dig to China. You'd hit ocean."
+- virada típica: a consequência cresce em cadeia até o efeito mais inesperado
+- final: Pipo olha pro céu (ou pro buraco) e cobre a boca; narrador: "Still want that?"
+- proibido: ciência sem base (2 fontes para a física); fim do mundo com mortes, pânico ou desastre gráfico; abrir com número
+- exemplo de pauta: "What if the Moon disappeared for one second?", as marés e a Pipo na praia

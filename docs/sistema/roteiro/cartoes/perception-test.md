@@ -1,0 +1,13 @@
+# Perception test & illusions (teste de percepção e ilusões)
+- pilares: C
+- promessa: "Seus olhos ou ouvidos te enganam? Ache, compare, confira."
+- pra quem manda: o rival que se acha observador (manda como desafio); o rever vem embutido
+- motores de lacuna: desafio, cronômetro, contradição
+- ganchos-modelo:
+  - "You think you see everything. Find the odd popcorn."
+  - "You'd swear these are different colors. They're not."
+  - "You hear one word. Your friend hears another."
+- virada típica: a resposta aparece e a ilusão se desmonta (as cores lado a lado)
+- final: Pipo circula a resposta e congela de olho arregalado; tela: "Did you find it before the timer?"
+- proibido: pedir voto, comentário ou resposta (só a pergunta); flash ou pisca forte; ilusão sem explicação real
+- exemplo de pauta: "Find the odd popcorn in five seconds", com a Pipo escondida entre pipocas

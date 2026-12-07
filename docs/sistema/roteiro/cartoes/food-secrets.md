@@ -1,0 +1,13 @@
+# Food secrets (segredos da comida)
+- pilares: C
+- promessa: "O que você come é mais estranho do que parece."
+- pra quem manda: o foodie, o parceiro de jantar; não é o curioso do objeto (everyday-secrets)
+- motores de lacuna: origem inesperada, química, contradição
+- ganchos-modelo:
+  - "You put ketchup on fries. Doctors once prescribed it."
+  - "You think movie popcorn tastes better. There's a reason."
+  - "You think this fruit is a berry. It isn't."
+- virada típica: a explicação química ou histórica surpreende mais que o fato
+- final: Pipo cheira a pipoca, desconfiada, e come mesmo assim; narrador: "Still hungry?"
+- proibido: fato sem 2 fontes; conselho de dieta ou saúde; marca real; abrir com número
+- exemplo de pauta: o ketchup já foi remédio; a Pipo de farmacêutica vendendo frascos

@@ -30,7 +30,7 @@ SEGREDO = re.compile(
 )
 ARQ_SEGREDO = re.compile(r"(^|/)(\.pipo(/|$)|\.env(\.|$)|[^/]*(gemini_key|segredo|secret|token|credential)[^/]*$|[^/]*\.(key|pem)$)", re.I)
 VIDEO_FILA = re.compile(r"(^|/)fila/(\d{4}-\d\d-\d\d_[MHC]|arquivo|social|reserva)"
-                        r"(/(upload\.mp4|final_pt\.mp4|final_en\.mp4|faixa_en\.mp3|meta\.json|agendado\.json))?/?$")
+                        r"(/(upload\.mp4|upload_pt\.mp4|final_pt\.mp4|final_en\.mp4|faixa_en\.mp3|faixa_pt\.mp3|meta\.json|agendado\.json))?/?$")
 
 
 def nega(guarda, motivo):

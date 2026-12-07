@@ -1,0 +1,13 @@
+# Weird but true (fato absurdo verdadeiro)
+- pilares: C
+- promessa: "Isso não pode ser real. E é."
+- pra quem manda: o cético que vai responder "no way" (manda pra ver a reação); não é o fã de bicho (weird-animals) nem quem testa no corpo (your-body-is-weird)
+- motores de lacuna: como-é-possível, absurdo, contradição
+- ganchos-modelo:
+  - "You think poop is round. Wombats disagree."
+  - "You'd never eat a bug. You already did today."
+  - "You trust your toothpaste. It used to be ground bones."
+- virada típica: o fato vira prova concreta com a Pipo (ela testa, mede, compara)
+- final: Pipo segura o objeto do fato e encolhe os ombros; narrador: "Still think it's fake?"
+- proibido: fato sem 2 fontes; arredondar número pra chocar; abrir com número; foto real de bicho ferido
+- exemplo de pauta: wombats fazem cocô em cubo; a Pipo tenta moldar pipoca quadrada e falha

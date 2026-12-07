@@ -2,6 +2,12 @@
 
 **Por quê:** o produtor deduzia as cenas do roteiro e errava proporção e camadas: Pipo em cima do peito de personagem (C raptor, H "última frase"), caminhão e mãe menores que o Tiago. Agora o roteirista diz TUDO o que compõe a tela em cada trecho e o produtor executa sem adivinhar.
 
+## Virada para o inglês (07/12, decisão do Lucas)
+- A decupagem é do vídeo MESTRE, em inglês: `fala` ancora no `timing.json` EN. A versão PT usa os mesmos trechos e tempos (a fala PT cabe na janela da EN; não há decupagem PT).
+- **A Pipo não fala.** `pipo.reacao` e `pipo.gesto_final` são gesto, expressão e som; a pergunta final, se houver, é do narrador (na fala) ou da tela (`texto_tela`).
+- `texto_tela[].texto` vai nas duas línguas: `{"en": "SHE INSPECTS", "pt": "ELA FISCALIZA"}`. O kit2d desenha uma vez por idioma só as cenas com texto (`PIPO_LANG=pt kit2d/render2d.py WORK --lang`). Meça pelo mais longo (em geral o PT) para caber na zona segura.
+- **Unidades:** a dos EUA em destaque e a convertida ao lado, menor e apagada: `{"texto": {"en": "30 FT", "pt": "9 M"}, "sub": {"en": "9 m", "pt": ""}, "em": 2.1, "posicao": {...}}`. Na versão PT a tela mostra o métrico em destaque (e a fala PT usa métrico/°C/R$).
+
 ## Fluxo (duas passadas, o MESMO roteirista Opus)
 1. **1ª passada:** a história (`roteiro.json`, como hoje: núcleo + espinha + cartão; README.md).
 2. **Juiz** (`juiz.md`) aprova a história. Nada de decupar antes disso.
@@ -36,11 +42,11 @@ Cada trecho em `trechos[]`:
 | `camera` | `{tipo: parada|zoom|pan|acompanha, de: {zoom, x, y}, para: {zoom, x, y}, alvo}`; de/para obrigatórios fora de `parada`; `alvo` em `acompanha` |
 | `lugar`, `luz` | lugar do molde/estilo e luz/hora (dia, fim de tarde, noite de abajur...) |
 | `elementos[]` | ver abaixo |
-| `texto_tela` | `[{texto, em, posicao}]` (pode ser vazio) |
+| `texto_tela` | `[{texto, em, posicao, sub?}]` (pode ser vazio); `texto` = `{"en", "pt"}`; `sub` = unidade convertida |
 | `sfx` | `[{som, em}]` (pode ser vazio) |
 | `liga_com` | continuidade com o trecho anterior (no T1: "abre o vídeo; emenda com o fim do loop") |
 | `foco_espectador` | o que TEM que ser notado; o detalhe de rever (`contrato.detalhe_rever`) aparece em algum trecho |
-| `pipo` | `{onde, reacao}`; no último trecho também `gesto_final` (o pedido da Pipo, dentro do loop, F3) |
+| `pipo` | `{onde, reacao}`; no último trecho também `gesto_final` (o pedido da Pipo, dentro do loop, F3: GESTO, a Pipo não fala) |
 | `loop` | só no último: `{volta_para: "<id do 1º trecho>", como: "o que do último quadro casa com o quadro 0"}` |
 
 Elemento:
@@ -58,7 +64,7 @@ Elemento:
 5. Todo personagem do cast com `folha_poses`; todo personagem dos trechos está no cast.
 6. Último trecho com a Pipo nos elementos, `pipo.gesto_final` e `loop.volta_para` = id do 1º trecho.
 
-## Exemplo completo (3 trechos; validado em `kit/testes/test_decupagem.py`)
+## Exemplo completo (3 trechos; validado em `kit/testes/test_decupagem.py`; falas do exemplo ainda em PT, de 06/12: num vídeo novo a `fala` é a EN do timing.json)
 ```json
 {
   "pilar": "M",
@@ -85,7 +91,7 @@ Elemento:
        {"id": "pipo", "tipo": "personagem", "escala": 0.244, "plano": "frente", "camada": 6, "posicao": {"x": 0.88, "y": 0.9},
         "pose": "em_pe", "expressao": "surpreso", "olhar": "prato"}
      ],
-     "texto_tela": [{"texto": "ELA FISCALIZA", "em": 0.1, "posicao": {"x": "centro", "y": "alto"}}],
+     "texto_tela": [{"texto": {"en": "SHE INSPECTS", "pt": "ELA FISCALIZA"}, "em": 0.1, "posicao": {"x": "centro", "y": "alto"}}],
      "sfx": [{"som": "whoosh", "em": 0.0}],
      "liga_com": "abre o vídeo; é o quadro em que o loop emenda",
      "foco_espectador": "o prato cheio na mão do Tiago",

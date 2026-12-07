@@ -1,0 +1,15 @@
+# Nature-doc parody (paródia de documentário de natureza)
+- pilares: M, H
+- promessa: "Um narrador sério descreve humanos como bichos selvagens."
+- pra quem manda: quem estava junto na cena coletiva (o colega da fila, do escritório, da loja); não é o alvo de um tipo (types-of-people)
+- motores de lacuna: estranhamento, narração solene, escalada
+- ganchos-modelo:
+  - "You think you're shopping. You're being hunted."
+  - "You call it a meeting. Nature calls it a ritual."
+  - "You think you're civilized. Watch the parking lot."
+- virada típica: o "predador" é o mais frágil da cena (a Pipo sai com a presa errada)
+- final: Pipo, a espécie observada, percebe a câmera e se esconde; narrador: "Spotted yourself in the wild?"
+- como vira H: uma caçada completa (preparo, espera, ataque, fim) em 60 s
+- como vira M: o habitat da semana (Black Friday, Super Bowl; fila de pão no Brasil; ou as duas espécies)
+- proibido: grupo real como "bicho" (etnia, classe, país); trilha ou narração de série real
+- exemplo de pauta: "The wild American at the Black Friday sale", a Pipo em pele de camuflagem

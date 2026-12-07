@@ -3,7 +3,11 @@ Uso:
   python3 kit2d/render2d.py WORK               # grava WORK/frames/fNNNN.png, WORK/events.json e WORK/qa_scene.json
   python3 kit2d/render2d.py WORK --previa      # só uma folha de contato (WORK/previa.jpg), 1 quadro a cada 1,5 s
   python3 kit2d/render2d.py WORK --quadros 1,45,200   # só esses quadros, em WORK/prev/
-Lê WORK/cenas.json (formato em kit2d/CENAS.md) e WORK/timing.json (gerado pelo kit/tts.py).
+  PIPO_LANG=pt python3 kit2d/render2d.py WORK --lang   # 2ª passada (virada para o inglês, 07/12): só as cenas com texto
+                                                       # por idioma, em WORK/frames_pt/ (o compose pt usa estes e o resto de frames/)
+Lê WORK/cenas.json (formato em kit2d/CENAS.md) e WORK/timing.json (gerado pelo kit/tts.py; sempre o do idioma mestre).
+Texto de tela por idioma (kit/idioma.py): "texto": {"en": "...", "pt": "..."} ou "@chave" de WORK/textos.json,
+resolvido pelo PIPO_LANG (padrão en). Elemento texto aceita "sub" (unidade convertida, menor e apagada, ao lado).
 """
 import json, math, os, sys, time, unicodedata
 from multiprocessing import Pool
@@ -22,6 +26,8 @@ import estilos as ES
 from estilos import acessorios as ACC
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "kit"))
+import idioma as IDI  # noqa: E402  texto de tela por idioma (07/12)
 CAUDA = 0.6   # segundos depois da última palavra
 
 SONS = {   # apelidos -> arquivos CC0 de assets/ (ver assets/LICENCAS.md)
@@ -468,7 +474,12 @@ class Filme:
     def __init__(self, work, cfg=None, timing=None):
         """`cfg`/`timing` opcionais: os moldes validam a cena na memória (sem arquivos), ver rosto_coberto()."""
         self.work = work
-        self.cfg = cfg if cfg is not None else json.load(open(os.path.join(work, "cenas.json")))
+        self.cfg = cfg if cfg is not None else json.load(open(os.path.join(work, "cenas.json"), encoding="utf-8"))
+        # virada para o inglês (07/12): guarda o bruto (para achar as cenas com texto por idioma) e resolve pelo PIPO_LANG
+        self.textos = IDI.carregar_textos(work)
+        self.cfg_bruto = self.cfg
+        self.lang = IDI.lang()
+        self.cfg = IDI.resolve_textos(self.cfg, self.lang, self.textos)
         timing = timing if timing is not None else json.load(open(os.path.join(work, "timing.json")))
         self.rel = Relogio(timing)
         # estilo visual (kit2d/estilos): sem "estilo" (ou "pipopop") = comportamento de sempre
@@ -1054,6 +1065,28 @@ def main():
             folha(paths, f"{work}/previa.jpg"); print("folha:", f"{work}/previa.jpg")
         else:
             print("\n".join(paths))
+        return
+    if "--lang" in sys.argv:
+        # 2ª passada por idioma: só os quadros das cenas cujo texto muda com o idioma (cenas.json bruto), em frames_<lang>/
+        lg = filme.lang
+        dest = f"{work}/frames_{lg}"
+        os.makedirs(dest, exist_ok=True)
+        for f in os.listdir(dest):
+            if f.endswith(".png"):
+                os.remove(f"{dest}/{f}")
+        brutas = filme.cfg_bruto.get("cenas", [])
+        frs = set()
+        for c, cb in zip(filme.cenas, brutas):
+            if IDI.tem_bilingue(cb, filme.textos):
+                a = max(1, int(c.d["_t0"] * FPS) + 1 - 3)
+                b = min(filme.N, int(math.ceil(c.d["_t1"] * FPS)) + 3)
+                frs.update(range(a, b + 1))
+        if IDI.tem_bilingue({k: v for k, v in filme.cfg_bruto.items() if k != "cenas"}, filme.textos):
+            frs = set(range(1, filme.N + 1))     # texto por idioma fora das cenas (global): refaz tudo
+        with Pool(J, _init, (work,)) as p:
+            for _ in p.imap_unordered(_render, [(f, f"{dest}/f%04d.png") for f in sorted(frs)], chunksize=8):
+                pass
+        print(f"OK {len(frs)} de {filme.N} quadros em {lg} ({dest}) em {time.time() - t_ini:.1f} s")
         return
     os.makedirs(f"{work}/frames", exist_ok=True)
     for f in os.listdir(f"{work}/frames"):

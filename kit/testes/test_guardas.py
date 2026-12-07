@@ -102,8 +102,8 @@ def test_vigia_noite_sem_trabalho():
 
 def test_vigia_manha_produz_pilar_faltando():
     r = tem_trabalho.triagem(fila_fake({"2026-11-28_M": True}), datetime(2026, 11, 28, 9, 23))
-    # grade original (de volta em 05/12): sábado 10:41/15:52/19:06; às 9:23 o C (10:41) não tem 2 h de folga, o H tem; M já existe
-    assert r["produzir"] == ["2026-11-28_H"], r
+    # grade de 07/12 (EUA): M 20:00, C 21:00, H 22:00 todo dia; às 9:23 C e H têm folga; M já existe
+    assert r["produzir"] == ["2026-11-28_C", "2026-11-28_H"], r
 
 
 def test_vigia_respeita_trava():
@@ -227,7 +227,7 @@ def _h_fake(raiz, nome, roteiro, pipo_no_fim=True):
     return w
 
 
-CONTRATO = {"genero": "tipos-de-pessoa", "modificador": None, "pra_quem_manda": "o amigo atrasado",
+CONTRATO = {"genero": __import__("contrato_roteiro").generos()[0][0], "modificador": None, "pra_quem_manda": "o amigo atrasado",
             "pedido_pipo": "Pipo aponta a própria sombra: 'Viu ela piscar?'", "detalhe_rever": "a sombra pisca no 3º segundo"}
 
 

@@ -193,7 +193,7 @@ class Molde:
         d = dict(id=id, tipo="texto", x=x, y=y, texto=s, tam=round(tam / cam.z), cor=cor, acoes=acoes, pode_sobrepor=True)
         if extra:
             d.update(extra)
-        return self._reg(d, plano="texto", sx=sx, sy=sy, tam=tam, nchar=len(s))
+        return self._reg(d, plano="texto", sx=sx, sy=sy, tam=tam, nchar=max(map(len, s.values())) if isinstance(s, dict) else len(s))   # {en, pt}: mede a mais longa (07/12)
 
     def obj(self, cam, id, tipo, sx, sy, s, acoes=None, plano="fundo", sobre=None, parede=False, **kw):
         """Objeto desenhado. (sx, sy) = onde o APOIO (base) toca: chão, `sobre` uma superfície do lugar (mesa, cama...) ou, com `parede=True`, o CENTRO de algo pendurado

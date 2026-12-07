@@ -10,7 +10,9 @@ Uso:
   python3 kit/gancho.py <pasta>             # pasta com roteiro.json (e cenas.json, se já existir) e meta.json (pilar)
   python3 kit/gancho.py <pasta> --pilar C   # sem meta.json
 Saída 0 = passa; 1 = tem FALHA (o Diretor reescreve a 1ª fala ou o quadro 0 ANTES de mandar ao produtor/render).
-Para H e C também cobra o bloco "pauta" do banco (kit/pauta.py, docs/sistema/09_BANCO_DE_PAUTAS.md).
+Cobra o bloco "pauta" (kit/pauta.py; 07/12: sem banco, o tema vem do pesquisador de tendências): FALHA no H e C, AVISO no M.
+Virada para o inglês (07/12): regras e tetos por idioma (REGRAS["en"|"pt"]); roteiro EN exige "voz" e "voz_pt" da lista
+de kit/idioma.py; a Pipo não fala; verbos de pedido proibidos em PT e EN.
 Roteirista novo (06/12, docs/sistema/roteiro/): cobra o bloco "contrato" (gênero da lista fechada), o "loop" em todo pilar
 e reprova verbo de pedido (comenta, curte, compartilha, marca, salva, manda pra quem, vota...) na fala final,
 no texto de tela da última cena e no pedido_pipo (kit/contrato_roteiro.py).
@@ -23,13 +25,48 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import contrato_roteiro  # noqa: E402  roteirista novo (06/12)
 import decupagem  # noqa: E402  2ª passada do roteirista (06/12): decupagem.json
 
-MAX_PALAVRAS_CM = 62        # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
-FECHO_MORTO = ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo")
-MAX_PALAVRAS = 12            # 1ª fala; a do H da 702 (15 palavras) ficou em 52,7%
-PROIBIDO_INICIO = ("você sabia", "parte ", "oi", "olá", "ola", "hoje eu", "hoje vamos", "neste vídeo", "nesse vídeo", "fala galera", "e aí")
-SEGUNDA = re.compile(r"\b(você|voce|seu|sua|seus|suas|te|teu|tua)\b", re.I)
-VIRADA = re.compile(r"\b(não|nao|só que|mas|nunca|ninguém|ninguem|errado|mentira)\b", re.I)
-ABSTRATO = re.compile(r"^\s*(em \w+ dias|\d|r\$|dia \d|até (segunda|terça|quarta|quinta|sexta|sábado|domingo))", re.I)
+import idioma  # noqa: E402  virada para o inglês (07/12)
+
+# Regras por idioma (07/12, virada para o inglês). O idioma do roteiro: roteiro.json "lang" > meta.json "lang_audio"
+# > data da pasta (>= 2026-12-08 nasce em inglês; ver kit/idioma.py). PT fica para os vídeos antigos.
+# Tetos de palavras: PT MEDIDO (~2,7 palavras/s com rate +10%, lição 28/11: 62 palavras para 18-26 s).
+# EN ESTIMADO (premissa registrada em kit/idioma.py TAXA_FALA): vozes neurais en-US do edge-tts a ~150-160 palavras/min
+# em rate +0%, ~2,8 palavras/s com +5% a +10%. 26 s x 2,8 = 73 palavras brutas; descontando lead (0,3 s) e as pausas entre
+# falas (~0,3 s x 6-8 falas = ~2 s, ~10%), ~66 palavras. 1ª frase: PT 12 -> EN 10 (a frase inglesa diz o mesmo com
+# ~15-20% menos palavras, doc 05). Recalibrar depois do piloto de 3 shorts EN medindo o timing.json real.
+REGRAS = {
+    "pt": {
+        "max_cm": 62,          # E4 (ciclo 03): C/M de 18-26 s; ~2,7 palavras/s com rate +10% (lição 28/11)
+        "max_1a": 12,          # 1ª fala; a do H da 702 (15 palavras) ficou em 52,7%
+        "falha_1a": 14,
+        "fecho_morto": ("se inscreve", "segue a pipo", "até a próxima", "tchau", "fui", "beijo"),
+        "proibido_inicio": ("você sabia", "parte ", "oi", "olá", "ola", "hoje eu", "hoje vamos", "neste vídeo", "nesse vídeo", "fala galera", "e aí"),
+        "segunda": re.compile(r"\b(você|voce|seu|sua|seus|suas|te|teu|tua)\b", re.I),
+        "virada": re.compile(r"\b(não|nao|só que|mas|nunca|ninguém|ninguem|errado|mentira)\b", re.I),
+        "abstrato": re.compile(r"^\s*(em \w+ dias|\d|r\$|dia \d|até (segunda|terça|quarta|quinta|sexta|sábado|domingo))", re.I),
+        "parte": re.compile(r"\bparte (um|dois|três|tres|1|2|3)\b"),
+    },
+    "en": {
+        "max_cm": 66,          # ESTIMADO 07/12 (~2,8 palavras/s en-US, ver acima); recalibrar com o piloto
+        "max_1a": 10,
+        "falha_1a": 13,
+        "fecho_morto": ("subscribe", "follow pipo", "follow for more", "see you next time", "see ya", "bye", "peace out", "that's all for today"),
+        "proibido_inicio": ("did you know", "part ", "hi ", "hi,", "hello", "hey guys", "hey everyone", "what's up", "whats up", "today i",
+                            "today we", "in this video", "welcome", "fun fact"),
+        "segunda": re.compile(r"\b(you|your|yours|you're|youre|you've|you'll|you'd|yourself|ya)\b", re.I),
+        "virada": re.compile(r"\b(not|no|never|nobody|no one|but|wrong|lie|lying|actually|isn't|isnt|aren't|wasn't|doesn't|don't|can't|won't|n't)\b|n't\b", re.I),
+        "abstrato": re.compile(r"^\s*(in \w+ days|\d|\$|us\$|on the \d|by (monday|tuesday|wednesday|thursday|friday|saturday|sunday))", re.I),
+        "parte": re.compile(r"\bpart (one|two|three|1|2|3)\b"),
+    },
+}
+# nomes antigos (PT), mantidos para quem importa daqui
+MAX_PALAVRAS_CM = REGRAS["pt"]["max_cm"]
+FECHO_MORTO = REGRAS["pt"]["fecho_morto"]
+MAX_PALAVRAS = REGRAS["pt"]["max_1a"]
+PROIBIDO_INICIO = REGRAS["pt"]["proibido_inicio"]
+SEGUNDA = REGRAS["pt"]["segunda"]
+VIRADA = REGRAS["pt"]["virada"]
+ABSTRATO = REGRAS["pt"]["abstrato"]
 CENARIO_INFOGRAFICO = {"chapado", "celular"}     # fundo liso ou tela de celular: o 13º (34,8%) e o print do preço (38,5%)
 NEUTRAS = {"neutro", None, ""}
 
@@ -52,13 +89,15 @@ def checa(pasta, pilar=None):
     if not os.path.exists(rp):
         return ["sem roteiro.json"], [], []
     r = json.load(open(rp, encoding="utf-8"))
+    try:
+        meta = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
+    except Exception:
+        meta = {}
     if not pilar:
-        try:
-            m = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
-            pilar = m.get("pilar")
-        except Exception:
-            pass
-        pilar = pilar or os.path.basename(os.path.normpath(pasta))[-1:]
+        pilar = meta.get("pilar") or os.path.basename(os.path.normpath(pasta))[-1:]
+    lang = "en" if idioma.nasce_en(pasta, meta, r) else "pt"
+    RG = REGRAS[lang]
+    oks.append(f"idioma do roteiro: {lang}" + (" (nasce em inglês; faixa PT e versão PT depois)" if lang == "en" else ""))
     pilar = (pilar or "").upper()
     falas = _falas(r)
     if not falas:
@@ -66,48 +105,62 @@ def checa(pasta, pilar=None):
     f0 = falas[0].strip()
     frase0 = re.split(r"(?<=[.!?])\s+", f0)[0]
     n = len(frase0.split())
-    (falhas if n > 14 else avisos if n > MAX_PALAVRAS else oks).append(f"1ª frase com {n} palavras (máx {MAX_PALAVRAS}): '{frase0}'")
+    (falhas if n > RG["falha_1a"] else avisos if n > RG["max_1a"] else oks).append(f"1ª frase com {n} palavras (máx {RG['max_1a']}, {lang}): '{frase0}'")
     low = f0.lower()
-    if low.startswith(PROIBIDO_INICIO):
+    if low.startswith(RG["proibido_inicio"]):
         falhas.append(f"1ª fala começa com abertura morta ('{f0[:20]}...'): comece no conflito")
-    if re.search(r"\bparte (um|dois|três|tres|1|2|3)\b", " ".join(falas[:2]).lower()):
+    if RG["parte"].search(" ".join(falas[:2]).lower()):
         falhas.append("'parte N' falado nos primeiros segundos (lição 29/11): só pequeno na tela")
     abertura = " ".join(falas[:2])
-    if SEGUNDA.search(abertura):
+    if RG["segunda"].search(abertura):
         oks.append("2ª pessoa na abertura")
     elif pilar in ("C", "M"):
-        falhas.append("C/M sem 2ª pessoa na abertura (seu/sua/você): fale do corpo, da casa ou da família DE QUEM ASSISTE")
+        falhas.append("C/M sem 2ª pessoa na abertura (seu/sua/você; you/your): fale do corpo, da casa ou da família DE QUEM ASSISTE")
     else:
         avisos.append("H sem 2ª pessoa: ok se o quadro 0 já mostra a pessoa em perigo/conflito")
-    (oks if VIRADA.search(abertura) else avisos).append(
-        "contradição na abertura" if VIRADA.search(abertura) else "abertura sem contradição ('não é X, é Y', 'só que não é ela'): os 2 melhores tinham")
-    if ABSTRATO.search(f0):
+    (oks if RG["virada"].search(abertura) else avisos).append(
+        "contradição na abertura" if RG["virada"].search(abertura) else "abertura sem contradição ('não é X, é Y', 'só que não é ela'): os 2 melhores tinham")
+    if RG["abstrato"].search(f0):
         avisos.append("1ª fala abre com número/data/dinheiro: os 3 piores abriam assim; ponha a pessoa antes do número")
     # E4 (ciclo 03, 02/12): C e M curtos e em loop
     if pilar in ("C", "M"):
         tot = sum(len(x.split()) for x in falas)
-        (falhas if tot > MAX_PALAVRAS_CM + 8 else avisos if tot > MAX_PALAVRAS_CM else oks).append(
-            f"E4: {tot} palavras na fala (alvo <= {MAX_PALAVRAS_CM}, ~18-26 s)")
+        mx = RG["max_cm"]
+        (falhas if tot > mx + 8 else avisos if tot > mx else oks).append(
+            f"E4: {tot} palavras na fala (alvo <= {mx} em {lang}, ~18-26 s)")
         ult = falas[-1].strip().lower()
-        if any(m in ult for m in FECHO_MORTO):
+        if any(m in ult for m in RG["fecho_morto"]):
             falhas.append("E4: fecho morto na última fala (inscreve/tchau): corta, o vídeo acaba na resposta e emenda no começo")
     # Roteirista novo (06/12, decisão do Lucas; substitui o FECHO DA PIPO de 05/12): bloco "contrato",
     # loop em todo pilar e pedido da Pipo sem verbo de pedido na fala e na tela finais (docs/sistema/roteiro/)
     cp = os.path.join(pasta, "cenas.json")
     cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
-    cf, cw, co = contrato_roteiro.checa(r, cenas, pilar)
+    cf, cw, co = contrato_roteiro.checa(r, cenas, pilar, lang)
     falhas += cf; avisos += cw; oks += co
+    # virada para o inglês (07/12): vozes escolhidas pelo roteirista; texto de tela com as duas línguas
+    if lang == "en":
+        for campo, lg in (("voz", "en"), ("voz_pt", "pt")):
+            v = r.get(campo) or (r.get("voice") if campo == "voz" else None)
+            if not v:
+                falhas.append(f'roteiro.json sem "{campo}": escolha a voz do narrador ({lg}) mais adequada ao tema em kit/idioma.py VOZES')
+            elif not idioma.voz_valida(v, lg):
+                falhas.append(f'"{campo}" = {v}: fora da lista de vozes {lg} do motor (kit/idioma.py VOZES)')
+            else:
+                oks.append(f"{campo}: {v}")
+        if cenas:
+            sem = idioma.textos_sem_par(cenas, idioma.carregar_textos(pasta))
+            if sem:
+                avisos.append(f"{len(sem)} texto(s) de tela só numa língua (sairiam iguais na versão PT): use {{\"en\": ..., \"pt\": ...}}: {sem[:3]}")
     # decupagem (06/12, pedido do Lucas): 2ª passada do roteirista; o produtor executa a partir dela
     if os.path.exists(os.path.join(pasta, "decupagem.json")):
         df, dw, do = decupagem.checa_pasta(pasta)
         falhas += [f"decupagem: {x}" for x in df]; avisos += [f"decupagem: {x}" for x in dw]; oks += [f"decupagem: {x}" for x in do]
     else:
         avisos.append("sem decupagem.json: o roteirista escreve na 2ª passada, com a história aprovada (docs/sistema/roteiro/decupagem.md)")
-    # pauta forte do banco (H e C, pedido do Lucas 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
-    if pilar in ("H", "C"):
-        import pauta as _pauta
-        pf, pw, po = _pauta.checa_roteiro(r, pilar)
-        falhas += pf; avisos += pw; oks += po
+    # pauta (07/12: sem o banco brasileiro; tema do pesquisador de tendências no gênero do Diretor; FALHA no H/C, AVISO no M)
+    import pauta as _pauta
+    pf, pw, po = _pauta.checa_roteiro(r, pilar)
+    falhas += pf; avisos += pw; oks += po
     # quadro 0
     if cenas:
         c0 = cenas["cenas"][0]

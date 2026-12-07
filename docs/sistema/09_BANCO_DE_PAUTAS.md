@@ -1,5 +1,7 @@
 # 09. Banco de pautas fortes (pedido do Lucas, 02/12/2026)
 
+> **07/12 (Lucas): BANCO APAGADO.** `dados/banco_pautas.jsonl` não existe mais e o canal nasce em inglês para os EUA. O tema vem do pesquisador de tendências (G1) dentro do gênero do Diretor. Deste arquivo continuam valendo só o **§3 (filtro "chama atenção", 5 notas, >= 7)** e o **§5 (direitos)**; o bloco "pauta" agora é `{tema, tendencia: {fonte, sinal}, atencao}` (kit/pauta.py). Famílias, rotação e reabastecimento (§1, §2, §4, §6) ficam como histórico.
+
 Vale para G1, Diretor, O1/roteirista e QA. Onde divergir de PAUTAS.md, G1, G2 ou 08_HISTORIAS, vale este no que é ESCOLHA DE TEMA. Formato (abertura A2, duração, loop) não muda aqui: E3 julga em 09/12 e E4 em 11/12.
 
 ## 0. Por que existe (o que deu errado)

@@ -1,0 +1,13 @@
+# Scale comparison (comparação de escala)
+- pilares: C
+- promessa: "O tamanho ou o tempo real de algo, desenhado."
+- pra quem manda: o amigo que acha que sabe o tamanho das coisas (manda pelo susto da proporção)
+- motores de lacuna: proporção, revelação progressiva, contradição
+- ganchos-modelo:
+  - "You think all the gold ever mined is a mountain. It's a cube."
+  - "You picture a billion. You're way off."
+  - "You think the ocean is deep. Look where the bottom is."
+- virada típica: o zoom-out final revela a escala verdadeira
+- final: Pipo minúscula ao lado do objeto final, sentada; narrador: "Smaller than you pictured?"
+- proibido: número sem 2 fontes; arredondar pra chocar; escala de desastre com vítimas; abrir com número
+- exemplo de pauta: todo o ouro já minerado cabe num cubo; a Pipo dá a volta nele em segundos

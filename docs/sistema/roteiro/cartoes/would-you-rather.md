@@ -1,0 +1,14 @@
+# Would you rather (você prefere?)
+- pilares: M
+- promessa: "Duas opções impossíveis, e você precisa escolher."
+- pra quem manda: o amigo que vai escolher o contrário (pra brigar sobre a escolha); não é o rival do desafio (perception-test)
+- motores de lacuna: dilema, consequência escondida, contradição
+- ganchos-modelo:
+  - "You think the choice is easy. Wait for the catch."
+  - "You'd pick the first one. Everyone regrets it."
+  - "You hate both. You still have to choose."
+- virada típica: a consequência escondida da opção "fácil" aparece no fim
+- final: Pipo para entre as duas portas, cruza os braços e pensa; tela: "Which one would you pick?"
+- como vira M: o dilema da semana (peru ou torta no Thanksgiving; praia ou frio no fim de ano; EUA ou Brasil)
+- proibido: pedir voto, comentário ou "tell me" (só a pergunta); dilema com morte, doença ou violência
+- exemplo de pauta: "Would you rather have popcorn hands or corn teeth?"

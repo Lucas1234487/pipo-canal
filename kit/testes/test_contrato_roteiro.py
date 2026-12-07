@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import contrato_roteiro as cr  # noqa: E402
 import gancho  # noqa: E402
 
-BOM = {"genero": "familia-brasileira", "modificador": None, "pra_quem_manda": "a mãe que pergunta se você já comeu",
+BOM = {"genero": cr.generos()[0][0], "modificador": None, "pra_quem_manda": "a mãe que pergunta se você já comeu",
        "pedido_pipo": "Pipo, de boca cheia, olha a câmera: 'Viu o prato no canto?'", "detalhe_rever": "o prato enche sozinho no fundo"}
 
 
@@ -42,14 +42,19 @@ def test_genero_fora_da_lista_falha():
     assert any("fora da lista" in x for x in _falhas(_r(contrato=c)))
 
 
-def test_todos_os_26_slugs_aceitos():
-    assert len(cr.GENEROS) == 26 and len(set(cr.GENEROS)) == 26
-    for g in cr.TOP22:
+def test_todos_os_slugs_do_indice_aceitos():
+    # 07/12: a lista vem de docs/sistema/roteiro/cartoes/INDICE.md (vai trocar para a lista EUA), não de um número fixo
+    gerais, so_h, todos = cr.generos()
+    assert len(todos) >= 10 and len(set(todos)) == len(todos)
+    for g in gerais:
         assert not _falhas(_r(contrato=dict(BOM, genero=g)), pilar="C"), g
 
 
 def test_genero_narrativo_so_no_h():
-    c = dict(BOM, genero="mininovela")
+    so_h = cr.generos()[1]
+    if not so_h:
+        return
+    c = dict(BOM, genero=so_h[0])
     assert any("só do H" in x for x in _falhas(_r(contrato=c), pilar="M"))
     assert not _falhas(_r(contrato=c), pilar="H")
 

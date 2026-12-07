@@ -173,7 +173,7 @@ def test_cli_exit_code():
 def test_gancho_chama_a_decupagem():
     r = {"lines": [{"text": "Sua mãe não pergunta se você comeu."}, {"text": "Viu o prato no canto? E é por isso que"}],
          "loop": ["E é por isso que", "Sua mãe não pergunta se você comeu."],
-         "contrato": {"genero": "familia-brasileira", "modificador": None, "pra_quem_manda": "a mãe que pergunta se você já comeu",
+         "contrato": {"genero": "relatable-pov", "modificador": None, "pra_quem_manda": "a mãe que pergunta se você já comeu",
                       "pedido_pipo": "Pipo aponta o prato: 'Viu o prato no canto?'", "detalhe_rever": "o prato enche sozinho no fundo"}}
     with tempfile.TemporaryDirectory() as d:
         w = os.path.join(d, "2026-12-07_M"); os.makedirs(w)

@@ -5,6 +5,21 @@ Missão: transformar roteiro.json + cenas.json em MP4 pronto, rápido e sem defe
 ## Leia
 docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/BASE_CONHECIMENTO.md seção 6.4 (armadilhas).
 
+## RENDER DUPLO (07/12, decisão do Lucas; vale sobre os Passos e a "Faixa de áudio em inglês" abaixo)
+Desde 08/12 o vídeo nasce em inglês. YouTube = vídeo EN + faixa de áudio PT; Instagram/Facebook = versão PT do mesmo vídeo. A animação roda 1 vez; o compose e as cenas com texto desenhado rodam 2 vezes (uma por idioma). Vídeos antigos em PT não são reprocessados.
+1. `bash kit/setup.sh`.
+2. `python3 kit/tts.py WORK` — voz = `roteiro.json` "voz" (en-US); grava `timing.json` com `"lang": "en"` (mestre).
+3. `python3 kit2d/render2d.py WORK` — quadros (textos em EN; `PIPO_LANG` padrão = en) + events.json.
+4. `python3 kit/compose.py WORK` -> `final_en.mp4`; `python3 kit/qa_check.py WORK en`.
+5. `upload.mp4` (EN) = o ffmpeg do passo 6 abaixo sobre `final_en.mp4`.
+6. `python3 kit/faixa_pt.py WORK` (precisa de `roteiro_pt.json` do roteirista) -> `faixa_pt.mp3` (YouTube) + `aud_pt/` + `timing_pt.json`. Saída 3 = fala PT ESTOURA a janela mesmo a 1,3x: encurte essa fala no roteiro_pt.json e rode de novo.
+7. `PIPO_LANG=pt python3 kit2d/render2d.py WORK --lang` -> `frames_pt/` só com as cenas que têm texto por idioma (`{"en","pt"}`).
+8. `python3 kit/compose.py WORK pt` -> `final_pt.mp4` (legenda karaokê PT, pílulas PT, voz PT; quadros de frames_pt/ onde houver); `python3 kit/qa_check.py WORK pt`.
+9. `upload_pt.mp4` = o mesmo ffmpeg sobre `final_pt.mp4` (720x1280, até 3,8 MB, mesma duração do upload.mp4).
+10. meta.json com os campos EN e PT (G2 "VIRADA PARA O INGLÊS"), `"lang_audio": "en"`, `"braco_horario"`, `"horario_ig_fb"` e #shorts na descrição EN. Guardrails cobra `faixa_pt.mp3`, `upload_pt.mp4`, título/descrição EN e titulo_pt/descricao_pt.
+Rede: se o edge-tts falhar na faixa PT, grave `faixa_pt_motivo` e `upload_pt_motivo` no meta.json (AVISO em vez de FALHA), deixe o roteiro_pt.json na pasta e publique só o YouTube; IG/FB esperam a versão PT (retry da próxima sessão). Disco: apague `frames/` e `frames_pt/` depois dos dois uploads.
+A seção "Faixa de áudio em inglês" abaixo vale só para os vídeos que nasceram em PT (até 07/12); `kit/faixa_en.py` continua funcionando para eles.
+
 ## DECUPAGEM (06/12, pedido do Lucas; vale sobre o resto deste arquivo)
 O produtor NÃO deduz mais as cenas do roteiro: lê `WORK/decupagem.json` (docs/sistema/roteiro/decupagem.md), já validado por `python -I kit/decupagem.py WORK`, e executa trecho por trecho. O `cenas.json` (e o `gen_cenas.py`) passa a ser DERIVADO dela:
 - 1 trecho da decupagem = 1 ou mais cenas com o mesmo `inicio`/`fim`; lugar, luz, câmera (zoom e de->para), textos e sfx copiados.

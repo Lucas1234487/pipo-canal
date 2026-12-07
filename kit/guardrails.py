@@ -14,6 +14,9 @@ em EXPERIMENTOS.md ou BASE_CONHECIMENTO.md.
 import json, os, re, subprocess, sys
 from datetime import datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import idioma  # noqa: E402  virada para o inglês (07/12)
+
 LIMITES = {
     "tamanho_max_mb": 3.8,
     "largura": 720, "altura": 1280,
@@ -27,23 +30,87 @@ LIMITES = {
     "lufs_alvo": -14.0, "lufs_tol": 2.5,
     "pico_max_db": -0.5,
 }
-SLOTS = {  # 03_CICLO: seg-qui, sex, sáb, dom
-    # 05/12 (Lucas): volta a grade ORIGINAL de 26/11 (commit 539c820). A grade toda à noite do
-    # experimento E1 (02/12 a 05/12: seg-qui 18:47/20:13/21:17, sex 18:17/19:43/20:43,
-    # sáb 17:52/19:06/20:37, dom 17:38/19:09/20:41) foi encerrada por ele.
-    0: ["12:07", "18:33", "21:17"], 1: ["12:07", "18:33", "21:17"],
-    2: ["12:07", "18:33", "21:17"], 3: ["12:07", "18:33", "21:17"],
-    4: ["11:37", "17:04", "20:43"], 5: ["10:41", "15:52", "19:06"],
-    6: ["11:13", "15:38", "19:09"],
-}
+# HORÁRIOS (07/12, decisão do Lucas; Brasília). O canal nasce em inglês para os EUA: Shorts à noite no horário de lá
+# (M 18h, C 19h, H 20h ET = 20h, 21h, 22h em Brasília até 13/03/2027), TODOS os dias. Ordem das listas: PILARES (M, C, H).
+# A grade anterior (12:07/18:33/21:17 seg-qui...; 05/12) foi encerrada.
+PILARES = "MCH"
+NOITE = ["20:00", "21:00", "22:00"]          # M, C, H
+TARDE = ["15:00", "17:00", "18:00"]          # braço TARDE do teste de horário (M 13h, C 15h, H 16h ET)
+SLOTS = {d: list(NOITE) for d in range(7)}   # padrão por dia da semana (seg=0); use slots_do_dia(data) para o teste e o horário de verão
+# Teste de horário (moderador_r1 §2b): 14 dias a partir de 08/12/2026, alternando: dia PAR do mês = NOITE (controle),
+# dia ÍMPAR = TARDE. 7 observações por braço e por pilar; métrica: views e engaged views em 72 h, cada pilar contra ele mesmo.
+# O braço vai no meta.json ("braco_horario": "noite"|"tarde") e no dados.py. TARDE só vira padrão se >= 20% acima em 2 de 3 pilares.
+TESTE_HORARIO = ("2026-12-08", 14)
+# Longos (16:9; não entram no teste): terça 11:00 (original vindo do C), sexta 13:00 (original vindo do H), domingo 11:00 (compilado)
+LONGOS = {1: ("11:00", "original_C"), 4: ("13:00", "original_H"), 6: ("11:00", "compilado")}
+# Horário de verão dos EUA (Brasília = ET+1 em vez de ET+2): tudo 1 h mais cedo em Brasília nesse intervalo
+VERAO_EUA = (("2027-03-14", "2027-11-07"), ("2028-03-12", "2028-11-05"))
+
+
+def _menos_1h(hm):
+    h, m = map(int, hm.split(":"))
+    return f"{(h - 1) % 24:02d}:{m:02d}"
+
+
+def _data(d):
+    from datetime import date as _date
+    if isinstance(d, str):
+        return _date.fromisoformat(d[:10])
+    return d.date() if isinstance(d, datetime) else d
+
+
+def braco_horario(d):
+    """'noite' ou 'tarde' dentro do teste de horário; None fora dele."""
+    from datetime import date as _date, timedelta as _td
+    d = _data(d)
+    ini = _date.fromisoformat(TESTE_HORARIO[0])
+    if not ini <= d < ini + _td(days=TESTE_HORARIO[1]):
+        return None
+    return "noite" if d.day % 2 == 0 else "tarde"
+
+
+def slots_do_dia(d):
+    """Horários dos Shorts no dia, na ordem M, C, H (Brasília), já com o braço do teste e o horário de verão dos EUA."""
+    d = _data(d)
+    base = list(TARDE) if braco_horario(d) == "tarde" else list(SLOTS[d.weekday()])
+    if any(a <= d.isoformat() < b for a, b in VERAO_EUA):
+        base = [_menos_1h(x) for x in base]
+    return base
+
+
+def slot_pilar(d, pilar):
+    return slots_do_dia(d)[PILARES.index(pilar)] if pilar in PILARES else None
+
+
+def slot_ig_fb(d, pilar):
+    """Versão PT no Instagram/Facebook (sabatina 07/12): horário do Brasil À NOITE, sempre o do braço NOITE
+    (M 20:00, C 21:00, H 22:00), também nos dias TARDE do teste e sem o ajuste do horário de verão dos EUA."""
+    return NOITE[PILARES.index(pilar)] if pilar in PILARES and len(pilar) == 1 else None
+
+
+def slot_longo(d):
+    """(horário, tipo) do longo do dia, ou None (terça, sexta, domingo)."""
+    d = _data(d)
+    x = LONGOS.get(d.weekday())
+    if not x:
+        return None
+    hm = _menos_1h(x[0]) if any(a <= d.isoformat() < b for a, b in VERAO_EUA) else x[0]
+    return hm, x[1]
+
+
 # GUARDRAILS §1: temas proibidos (palavra inteira, sem acento comparado em minúsculas)
 PROIBIDAS = [
     r"\bbolsonaro\b", r"\blula\b", r"\bpt\b(?=.*elei)", r"\belei[cç][aã]o\b", r"\bpartido\b",
     r"\bigreja\b", r"\bjesus\b", r"\bdeus\b", r"\bpastor\b", r"\bbiblia\b", r"\bb[ií]blia\b",
     r"\bflamengo\b", r"\bcorinthians\b", r"\bpalmeiras\b", r"\bs[aã]o paulo fc\b", r"\bneymar\b",
     r"\bsele[cç][aã]o brasileira\b", r"\bcbf\b",
+    # inglês (07/12, público EUA): política, religião, esporte de time
+    r"\btrump\b", r"\bbiden\b", r"\bkamala\b", r"\bharris\b(?=.*(vote|elect|president))", r"\belections?\b",
+    r"\bdemocrats?\b", r"\brepublicans?\b", r"\bgop\b", r"\bmaga\b", r"\bcongress\b", r"\bchurch\b", r"\bgospel\b",
+    r"\bnfl\b", r"\bnba\b", r"\bsuper bowl\b",
 ]
-GENERICOS = ["deixa o like", "se inscreve", "se inscreva", "comenta aí", "ativa o sininho"]
+GENERICOS = ["deixa o like", "se inscreve", "se inscreva", "comenta aí", "ativa o sininho",
+             "smash that like", "like and subscribe", "hit the bell", "comment below", "don't forget to subscribe"]
 
 
 class Res:
@@ -123,8 +190,81 @@ def marca(pasta):
     ag = os.path.join(pasta, "agendado.json")
     d = json.load(open(ag)) if os.path.exists(ag) else {}
     d["upload_sha256"] = sha256(os.path.join(pasta, "upload.mp4"))
+    if os.path.exists(os.path.join(pasta, "upload_pt.mp4")):   # versão PT do IG/FB (07/12)
+        d["upload_pt_sha256"] = sha256(os.path.join(pasta, "upload_pt.mp4"))
     json.dump(d, open(ag, "w"), ensure_ascii=False, indent=1)
-    print("upload_sha256 gravado em", ag)
+    print("upload_sha256" + (" e upload_pt_sha256" if "upload_pt_sha256" in d else "") + " gravado(s) em", ag)
+
+
+def _tags(s):
+    return {t.lower() for t in re.findall(r"#(\w+)", str(s or ""))} - {"pipopop", "shorts"}
+
+
+def checa_idioma_en(R, pasta, m):
+    """Vídeo que nasceu em inglês (08/12+): título/descrição EN, versão PT para IG/FB, faixa PT para o YouTube."""
+    tit, desc = m.get("titulo", ""), m.get("descricao", "")
+    if tit and idioma.parece_portugues(tit):
+        R.falha("titulo_en", f"título parece português ('{tit[:50]}'): o vídeo nasce em inglês; o PT vai em 'titulo_pt' (IG/FB)")
+    elif tit:
+        R.ok("titulo_en", "título em inglês")
+    if desc and idioma.parece_portugues(re.sub(r"#\w+", "", desc)):
+        R.falha("descricao_en", "descrição parece português: a do YouTube é em inglês; o PT vai em 'descricao_pt' (IG/FB)")
+    elif desc:
+        R.ok("descricao_en", "descrição em inglês")
+    falta = [k for k in ("titulo_pt", "descricao_pt") if not str(m.get(k) or "").strip()]
+    if falta:
+        R.falha("textos_pt", f"meta.json sem {', '.join(falta)}: o Instagram/Facebook recebem a versão PT com texto PT (G5)")
+    else:
+        R.ok("textos_pt", "titulo_pt e descricao_pt (IG/FB)")
+        dpt = m.get("descricao_pt", "")
+        iguais = sorted(_tags(desc) & _tags(dpt))
+        (R.aviso if iguais else R.ok)("hashtags_pt", f"iguais às do EN (traduza, se não for nome próprio): {iguais}" if iguais else "traduzidas")
+        if "#pipopop" not in dpt.lower():
+            R.falha("hashtags_pt", "descricao_pt sem #PipoPop")
+    tags = [t.lower() for t in re.findall(r"#\w+", desc)]
+    if desc and "#shorts" not in tags and str(m.get("formato", "short")) == "short":
+        R.falha("hashtag_shorts", "descrição EN sem #shorts (sabatina 07/12: 3 a 5 hashtags com #shorts e #PipoPop)")
+    elif desc:
+        R.ok("hashtag_shorts", "#shorts")
+    hig = m.get("horario_ig_fb")
+    pil = (m.get("pilar") or os.path.basename(os.path.normpath(pasta))[-1:]).upper()
+    if hig and slot_ig_fb(None, pil):
+        try:
+            hm = datetime.fromisoformat(str(hig).replace("Z", "+00:00")).strftime("%H:%M")
+            (R.ok if hm == slot_ig_fb(None, pil) else R.aviso)("horario_ig_fb", f"{hm}" + ("" if hm == slot_ig_fb(None, pil) else f" (IG/FB PT: noite do Brasil, {slot_ig_fb(None, pil)} para o {pil})"))
+        except Exception:
+            R.aviso("horario_ig_fb", f"não entendi '{hig}'")
+    else:
+        R.aviso("horario_ig_fb", f"meta.json sem 'horario_ig_fb' (versão PT: noite do Brasil, {slot_ig_fb(None, pil) or '20:00/21:00/22:00'})")
+    lg = str(m.get("lang_audio") or "").lower()
+    (R.ok if lg == "en" else R.aviso)("lang_audio", "en" if lg == "en" else "meta.json sem 'lang_audio': \"en\" (dados.py separa as métricas por idioma)")
+    for arq, chave, motivo, como in (
+            ("faixa_pt.mp3", "faixa_pt", "faixa_pt_motivo", "python3 kit/faixa_pt.py <pasta> (G3)"),
+            ("upload_pt.mp4", "upload_pt", "upload_pt_motivo", "render duplo: faixa_pt + render2d --lang + compose pt (G3)")):
+        mot = str(m.get(motivo, "")).strip()
+        if os.path.exists(os.path.join(pasta, arq)):
+            R.ok(chave, f"{arq} presente")
+        elif mot:
+            R.aviso(chave, f"sem {arq}, motivo: {mot[:90]} (próxima sessão refaz; IG/FB esperam a versão PT)")
+        else:
+            R.falha(chave, f"sem {arq}: {como}, ou grave '{motivo}' no meta.json")
+    up, upt = os.path.join(pasta, "upload.mp4"), os.path.join(pasta, "upload_pt.mp4")
+    if os.path.exists(up) and os.path.exists(upt):
+        try:
+            i1, i2 = ffprobe(up), ffprobe(upt)
+            d1, d2 = float(i1.get("format", {}).get("duration", 0)), float(i2.get("format", {}).get("duration", 0))
+            v2 = [x for x in i2.get("streams", []) if x.get("codec_type") == "video"]
+            mb = os.path.getsize(upt) / 1e6
+            erros = []
+            if abs(d1 - d2) > 0.5:
+                erros.append(f"duração {d2:.1f}s x {d1:.1f}s do EN")
+            if v2 and (v2[0].get("width"), v2[0].get("height")) != (LIMITES["largura"], LIMITES["altura"]):
+                erros.append(f"{v2[0].get('width')}x{v2[0].get('height')}")
+            if mb > LIMITES["tamanho_max_mb"]:
+                erros.append(f"{mb:.2f} MB")
+            (R.falha if erros else R.ok)("upload_pt_tecnico", "; ".join(erros) if erros else "mesma duração, 720x1280, até 3,8 MB")
+        except Exception as e:
+            R.aviso("upload_pt_tecnico", f"não conferi: {e}")
 
 
 def checa(pasta, pilar=None):
@@ -170,6 +310,13 @@ def checa(pasta, pilar=None):
             if _h0:
                 (R.ok if _h0 == sha256(_up) else R.falha)("upload_inalterado",
                     "igual ao agendado" if _h0 == sha256(_up) else "upload.mp4 mudou depois de agendado: reagende as 3 redes com o arquivo novo (falha do FB de 01/12)")
+                try:
+                    _h1 = json.load(open(_ag)).get("upload_pt_sha256")
+                except Exception:
+                    _h1 = None
+                _upt = os.path.join(pasta, "upload_pt.mp4")
+                if _h1 and os.path.exists(_upt) and _h1 != sha256(_upt):
+                    R.falha("upload_pt_inalterado", "upload_pt.mp4 mudou depois de agendado: reagende Instagram/Facebook com o arquivo novo")
             else:
                 R.aviso("upload_inalterado", "agendado.json sem upload_sha256: rode `python3 kit/guardrails.py --marca <pasta>` logo depois de agendar")
         if a:
@@ -223,7 +370,19 @@ def checa(pasta, pilar=None):
         try:
             dt = datetime.fromisoformat(str(h).replace("Z", "+00:00"))
             hm = dt.strftime("%H:%M")
-            (R.ok if hm in SLOTS[dt.weekday()] else R.aviso)("horario", f"{hm} ({'slot da tabela' if hm in SLOTS[dt.weekday()] else 'fora da tabela do 03_CICLO'})")
+            sl = slots_do_dia(dt)
+            lg = slot_longo(dt)
+            if pilar in PILARES and len(pilar) == 1:
+                esp = slot_pilar(dt, pilar)
+                (R.ok if hm == esp else R.aviso)("horario", f"{hm} ({'slot do pilar ' + pilar if hm == esp else f'o slot do {pilar} neste dia é {esp}'}; 07/12)")
+            else:
+                ok_h = hm in sl or (lg and hm == lg[0])
+                (R.ok if ok_h else R.aviso)("horario", f"{hm} ({'slot da tabela' if ok_h else 'fora da tabela (guardrails.SLOTS/LONGOS)'})")
+            br = braco_horario(dt)
+            if br:
+                mb = str(meta.get("braco_horario") or "").lower()
+                (R.ok if mb == br else R.aviso)("braco_horario", f"teste de horário: braço {br}" if mb == br else
+                                               f"meta.json 'braco_horario' = '{mb or 'vazio'}', o dia {dt:%d/%m} é do braço {br.upper()} (teste de horário)")
         except Exception:
             R.aviso("horario", f"não entendi '{h}'")
     else:
@@ -236,7 +395,9 @@ def checa(pasta, pilar=None):
             c0 = json.load(open(cp))["cenas"][0]
             ok1 = False
             for e in c0.get("elementos", []):
-                if e.get("tipo") != "texto" or len(str(e.get("texto", "")).split()) < 3:
+                _tx0 = e.get("texto", "")
+                _tx0 = (_tx0.get("en") or "") if isinstance(_tx0, dict) else str(_tx0)   # texto por idioma (07/12): o mestre
+                if e.get("tipo") != "texto" or len(_tx0.split()) < 3:
                     continue
                 ents = [a.get("em", 0) for a in e.get("acoes", []) if a.get("faz") == "entra"]
                 if not ents or min(ents) <= 0.3:
@@ -298,9 +459,14 @@ def checa(pasta, pilar=None):
     elif _est:
         R.aviso("estilo_escolha", "meta.json sem 'estilos_candidatos' (2 estilos): rode kit2d/estilos/escolher.py (10_ESTILOS)")
 
-    # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante)
+    # VIRADA PARA O INGLÊS (07/12, decisão do Lucas): de 08/12 em diante o vídeo nasce em EN; o YouTube recebe a faixa PT
+    # (faixa_pt.mp3) e o Instagram/Facebook a versão PT (upload_pt.mp4, com titulo_pt/descricao_pt).
     _dm = re.match(r"(\d{4}-\d{2}-\d{2})_", nome)
-    if _dm and _dm.group(1) >= "2026-12-06":
+    _en = idioma.nasce_en(pasta, _m)
+    if _en:
+        checa_idioma_en(R, pasta, _m)
+    # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante QUE NASCERAM EM PT)
+    if _dm and _dm.group(1) >= "2026-12-06" and not _en:
         _mot = str(_m.get("faixa_en_motivo", "")).strip()
         if os.path.exists(os.path.join(pasta, "faixa_en.mp3")):
             R.ok("faixa_en", "faixa_en.mp3 presente")

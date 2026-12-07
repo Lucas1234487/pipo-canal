@@ -3,20 +3,33 @@ Uso: python3 compose.py WORK [lang] [saida.mp4]
 Precisa de WORK/timing[_lang].json, WORK/events.json e quadros WORK/frames/fNNNN.png.
 Som (22/11/2026): events sfx/music aceitam 'assets/sfx/...' (CC0, ver assets/LICENCAS.md) em qualquer formato,
 e recortes [arquivo, inicio_s, dur_s, fade_s]. 'shot_whoosh': arquivo ou null. Os .wav de kit/sfx/ (procedurais) foram reprovados pelo Lucas.
-Pilulas por idioma: events["pills"] (PT) e events["pills_en"] (EN), se existir.
+Pilulas por idioma: events["pills"] (idioma mestre) e events["pills_<lang>"] (secundario), se existir; o texto da pilula
+pode ser {"en": ..., "pt": ...} (kit/idioma.py). Pilula: [a, b, texto, bg, fg] ou [a, b, texto, bg, fg, sub] ou
+{"a", "b", "texto", "bg", "fg", "sub"}; "sub" = unidade convertida (ex.: "9 m" ao lado de "30 FT"), menor e apagada.
+
+Virada para o ingles (07/12): RENDER DUPLO. O mestre e o idioma do timing.json ("lang"; sem o campo = PT, videos antigos).
+  python3 kit/compose.py WORK                 -> final_<mestre>.mp4 (EN desde 08/12; vira o upload.mp4 do YouTube)
+  python3 kit/compose.py WORK pt              -> final_pt.mp4 com timing_pt.json + aud_pt/ (do kit/faixa_pt.py), pills_pt
+                                                 e os quadros de WORK/frames_pt/ quando existem (cenas com texto desenhado,
+                                                 PIPO_LANG=pt kit2d/render2d.py WORK --lang); o resto vem de WORK/frames/.
+  Depois: upload.mp4 (EN, YouTube) e upload_pt.mp4 (PT, Instagram/Facebook), os dois em 720x1280 ate 3,8 MB.
 """
 import json, subprocess, wave, sys, os, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
+import idioma
 from PIL import Image, ImageDraw, ImageFont
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 WORK = sys.argv[1]
-lang = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] not in ("", "pt") else ""
+MESTRE = json.load(open(f"{WORK}/timing.json", encoding="utf-8")).get("lang") or "pt"   # sem "lang" = video antigo, PT
+LANG = (sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else MESTRE).lower()
+lang = "" if LANG == MESTRE else LANG
 suf = "_" + lang if lang else ""
-OUT = sys.argv[3] if len(sys.argv) > 3 else f"{WORK}/final{suf or '_pt'}.mp4"
+OUT = sys.argv[3] if len(sys.argv) > 3 else f"{WORK}/final_{LANG}.mp4"
 OW, OH, FPS = 1080, 1920, 30
-T = json.load(open(f"{WORK}/timing{suf}.json"))
+T = json.load(open(f"{WORK}/timing{suf}.json", encoding="utf-8"))
+FRAMES_LANG = f"{WORK}/frames_{lang}" if lang and os.path.isdir(f"{WORK}/frames_{lang}") else None
 E = json.load(open(f"{WORK}/events.json"))
 N = E["N"]
 FONT = KIT + "/Fredoka-700.ttf"
@@ -88,22 +101,35 @@ def draw_caption(img, t, fr=None):
         LAYOUT.setdefault(fr, {})["legenda"] = [(OW / 2 - total / 2 - 11) / OW, (y - hh) / OH, (OW / 2 + total / 2 + 11) / OW, (y + hh) / OH]
 
 
-pills = E.get("pills_" + lang, E.get("pills", [])) if lang else E.get("pills", [])
+def _pilula(p):
+    if isinstance(p, dict):
+        return p["a"], p["b"], p.get("texto") or p.get("text", ""), p.get("bg", YEL), p.get("fg", DARK), p.get("sub")
+    p = list(p) + [None] * (6 - len(p))
+    return tuple(p[:6])
+
+
+pills = [_pilula(p) for p in idioma.resolve_textos(E.get("pills_" + lang, E.get("pills", [])) if lang else E.get("pills", []),
+                                                    LANG, idioma.carregar_textos(WORK))]
 
 
 def draw_pill(img, t, fr=None):
-    for a, b, txt, bg, fg in pills:
+    for a, b, txt, bg, fg, sub in pills:
         if a <= t < b:
             sc = min(1.0, 0.7 + (t - a) * 3)
             fnt = ImageFont.truetype(FONT, int(58 * sc))
             d = ImageDraw.Draw(img)
             w = d.textlength(txt, font=fnt)
+            fsub = ImageFont.truetype(FONT, int(34 * sc)) if sub else None
+            ws = d.textlength(sub, font=fsub) + 16 * sc if sub else 0   # unidade convertida: menor, ao lado, apagada
             h = int(92 * sc)
             cx, cy = OW // 2, int(OH * 0.155)
-            box = (cx - w / 2 - 36 * sc, cy - h / 2, cx + w / 2 + 36 * sc, cy + h / 2)
+            box = (cx - (w + ws) / 2 - 36 * sc, cy - h / 2, cx + (w + ws) / 2 + 36 * sc, cy + h / 2)
             d.rounded_rectangle((box[0] + 7, box[1] + 9, box[2] + 7, box[3] + 9), radius=h // 2, fill=DARK)
             d.rounded_rectangle(box, radius=h // 2, fill=tuple(bg), outline=DARK, width=6)
-            d.text((cx, cy + 2), txt, font=fnt, fill=tuple(fg), anchor="mm")
+            d.text((cx - ws / 2, cy + 2), txt, font=fnt, fill=tuple(fg), anchor="mm")
+            if sub:
+                apagada = tuple(int(0.45 * c + 0.55 * b) for c, b in zip(tuple(fg)[:3], tuple(bg)[:3]))
+                d.text((cx - ws / 2 + w / 2 + 16 * sc, cy + 6), sub, font=fsub, fill=apagada, anchor="lm")
             if fr is not None:
                 LAYOUT.setdefault(fr, {}).setdefault("pilulas", []).append([box[0] / OW, box[1] / OH, (box[2] + 7) / OW, (box[3] + 9) / OH])
 
@@ -193,7 +219,8 @@ def encode_chunk(rg):
                           "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-threads", "1", part], stdin=subprocess.PIPE)
     lay = {}
     for fr in range(a, b + 1):
-        im = Image.open(f"{WORK}/frames/f{fr:04d}.png").convert("RGB").resize((OW, OH), Image.LANCZOS)
+        fp = f"{FRAMES_LANG}/f{fr:04d}.png" if FRAMES_LANG and os.path.exists(f"{FRAMES_LANG}/f{fr:04d}.png") else f"{WORK}/frames/f{fr:04d}.png"
+        im = Image.open(fp).convert("RGB").resize((OW, OH), Image.LANCZOS)
         t = f2t(fr)
         LAYOUT.clear()
         draw_pill(im, t, fr)
@@ -215,7 +242,7 @@ with open(lst, "w") as fh:
     for part, lay in res:
         fh.write(f"file '{os.path.basename(part)}'\n")
         layout.update(lay)
-json.dump(layout, open(f"{WORK}/layout{suf or '_pt'}.json", "w"))
+json.dump(layout, open(f"{WORK}/layout_{LANG}.json", "w"))
 vid = f"{WORK}/video{suf}.mp4"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
 tmp = OUT + ".tmp.mp4"

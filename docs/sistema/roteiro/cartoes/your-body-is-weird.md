@@ -1,0 +1,13 @@
+# Your body is weird (corpo humano estranho)
+- pilares: C
+- promessa: "Seu corpo faz isso agora, e você não sabe."
+- pra quem manda: quem está do seu lado agora, pra testar junto ("bro, try this"); não é o cético do fato distante (weird-but-true)
+- motores de lacuna: teste-agora, como-é-possível, contradição
+- ganchos-modelo:
+  - "You blink all day. Your brain deletes it."
+  - "You think you see everything. You have a hole in your vision."
+  - "You can't tickle yourself. Here's why."
+- virada típica: o espectador testa em si mesmo e confirma o fato
+- final: Pipo faz o teste, arregala os olhos e repete; tela: "Did it work on you?"
+- proibido: fato sem 2 fontes; conselho médico ou diagnóstico; teste que machuca ou envolve sufocar, girar, prender respiração; abrir com número
+- exemplo de pauta: o ponto cego; a Pipo fecha um olho e um milho some do quadro

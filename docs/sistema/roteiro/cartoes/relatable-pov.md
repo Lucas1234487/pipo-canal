@@ -1,0 +1,15 @@
+# Relatable POV humor (humor de identificação)
+- pilares: M, H
+- promessa: "Isso é você, e você achava que era só você."
+- pra quem manda: o cúmplice que faz IGUALZINHO a você ("this is us"); não é o amigo-alvo (types-of-people) nem o parceiro do plano furado (expectation-vs-reality)
+- motores de lacuna: identificação, contradição, escalada absurda
+- ganchos-modelo:
+  - "You said one more episode. You lied."
+  - "You open the app for one thing, then forget what."
+  - "You're 'almost there.' You haven't left the house."
+- virada típica: a mania escala até o absurdo e a Pipo, flagrada, faz de novo
+- final: Pipo olha pra câmera e aponta pro milho ao lado; tela: "Did you catch the clock at the start?"
+- como vira H: começo normal, 3 escaladas, flagra final que devolve ao quadro 0
+- como vira M: POV da semana (Daylight Saving nos EUA; calor de dezembro no Brasil; ou os dois lado a lado)
+- proibido: zoar grupo (peso, renda, região, gênero); "me when" sem situação concreta
+- exemplo de pauta: "POV: one more episode at 11 PM", e a Pipo vira zumbi de pipoca às 4 h

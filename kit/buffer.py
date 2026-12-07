@@ -115,6 +115,17 @@ if __name__ == "__main__":
         if not R.passou:
             falhas = "; ".join(f"{k}: {m}" for st, k, m in R.itens if st == "FALHA")
             sys.exit(print("RECUSADO pelo guardrails: " + falhas, file=sys.stderr) or 2)
+        # Virada para o inglês (07/12): YouTube recebe upload.mp4 (EN, com faixa PT); Instagram/Facebook recebem upload_pt.mp4
+        import idioma
+        try:
+            _meta = json.load(open(os.path.join(a.pasta, "meta.json"), encoding="utf-8"))
+        except Exception:
+            _meta = {}
+        _base = a.video.rstrip("/").split("/")[-1].split("?")[0]
+        if idioma.nasce_en(a.pasta, _meta) and _base in ("upload.mp4", "upload_pt.mp4"):
+            _esp = "upload_pt.mp4" if a.rede in ("instagram", "facebook") else "upload.mp4"
+            if _base != _esp:
+                sys.exit(print(f"RECUSADO: {a.rede} recebe {_esp} (vídeo nasceu em inglês; IG/FB = versão PT, YouTube = EN)", file=sys.stderr) or 2)
         os.environ.setdefault("PIPO_PASTA", a.pasta)
     if a.acao == "canais":
         print(json.dumps(gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service type } }', {"o": ORG}), indent=1, ensure_ascii=False))

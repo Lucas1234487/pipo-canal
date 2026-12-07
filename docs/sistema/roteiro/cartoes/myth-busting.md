@@ -1,0 +1,13 @@
+# Myth busting (mito desmentido)
+- pilares: C
+- promessa: "Você acreditou nisso a vida toda."
+- pra quem manda: o tio ou a mãe que repete o mito; não é o cético (weird-but-true)
+- motores de lacuna: crença desmontada, contradição, prova
+- ganchos-modelo:
+  - "You think goldfish forget everything. They don't."
+  - "You were told to wait thirty minutes after eating. Why?"
+  - "You think cracking knuckles is bad. Science checked."
+- virada típica: a prova derruba o mito e a origem dele é inesperada
+- final: Pipo rasga o cartaz do mito; narrador: "Who taught you this one?"
+- proibido: mito de saúde com conselho médico; mito sem 2 fontes; mito político ou religioso; abrir com número
+- exemplo de pauta: o peixinho dourado lembra por meses; a Pipo o treina pra achar a pipoca

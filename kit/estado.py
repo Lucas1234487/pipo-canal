@@ -48,14 +48,9 @@ def gerar(fila, agora=None):
     out = [f"# ESTADO do PipoPop (gerado por kit/estado.py em {agora:%d/%m %H:%M}; não editar)", ""]
     t = tem_trabalho.triagem(fila, agora)
     out += ["## Agora", f"- produzir: {t['produzir'] or '-'} · agendar: {t['agendar'] or '-'} · trava ativa: {t['trava_ativa']} · comentários pendentes: {t['comentarios_pendentes']}", ""]
-    out += ["## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)",
-            "- M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).",
-            "- H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco \"pauta\" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila."]
-    for dia, pil, p in pauta.proximas(pauta.carregar(), 2, agora.date()):
-        out += [f"- {dia} {pil}: " + (f"[{p['familia']}] {p['id']}: {p['premissa']} Gancho: \"{p['gancho']}\" Virada: {p['virada']}" if p else "BANCO VAZIO: G1 reabastece hoje")]
-    baixas = [f for f, n in pauta.livres(pauta.carregar()).items() if n < 2]
-    if baixas:
-        out += [f"- Famílias com menos de 2 pautas livres (G1 reabastece hoje): {', '.join(baixas)}"]
+    out += ["## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)",
+            "- O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.",
+            "- O roteiro.json traz o bloco \"pauta\" {tema, tendencia {fonte, sinal}, atencao (5 notas, >= 7)}; `kit/gancho.py` cobra (FALHA no H e C, AVISO no M)."]
     out += [""]
     ini = (agora - timedelta(days=7)).date().isoformat()
     vids = sorted(n for n in os.listdir(fila) if re.match(r"\d{4}-\d\d-\d\d_[MHC]$", n) and n >= ini) if os.path.isdir(fila) else []

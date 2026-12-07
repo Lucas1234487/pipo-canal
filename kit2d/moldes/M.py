@@ -45,6 +45,11 @@ HOMEM_MUNDO = (0.9, 1.15)   # escala de mundo de um adulto (175 cm = 672 px = es
 CRIANCA_MUNDO = (0.5, 0.8)
 
 
+
+def _tx(v):
+    """Texto de tela que pode vir por idioma ({"en", "pt"}, 07/12): o PT (mais longo, e o das regras antigas) para as checagens."""
+    return (v.get("pt") or v.get("en") or "") if isinstance(v, dict) else (v or "")
+
 class MoldeM(Molde):
     def __init__(self, timing, lugar="cozinha_noite"):
         super().__init__(lugar, timing)
@@ -160,7 +165,7 @@ class MoldeM(Molde):
                 erros.append(f"cena {i}: celular fora de escala com a mãe (celular {cel[0]['ss']:.2f} x mãe {mae[0]['rosto'][1]:.2f}; esperado 0,35 a 0,95 da mãe)")
         for cn in self.cenas:       # dado "N SEGUNDOS": tem que ser GRANDE
             for e in cn["elementos"]:
-                if e.get("tipo") == "texto" and "SEGUNDOS" in e.get("texto", "") and e["texto"][0].isdigit() and e.get("tam", 0) * cn.get("zoom", 1.0) < DADO_MIN:
+                if e.get("tipo") == "texto" and "SEGUNDOS" in _tx(e.get("texto")) and _tx(e.get("texto"))[:1].isdigit() and e.get("tam", 0) * cn.get("zoom", 1.0) < DADO_MIN:
                     erros.append(f"dado '{e['texto']}' pequeno (tam {e.get('tam', 0) * cn.get('zoom', 1.0):.0f} < {DADO_MIN})")
         if erros and not aviso:
             raise SystemExit("MOLDE M reprovou:\n - " + "\n - ".join(erros))
@@ -204,7 +209,7 @@ class MoldeM(Molde):
                 erros.append(f"cena {i}: nada ocupa o terço de baixo (objeto ou personagem com apoio abaixo de y 0,70)")
         for cn in self.cenas:       # dado grande ("30 ANOS E MEIO", "6 EM CADA 10")
             for e in cn["elementos"]:
-                if e.get("tipo") == "texto" and e.get("texto", "")[:1].isdigit() and ("ANOS" in e["texto"] or "EM CADA" in e["texto"]) and e.get("tam", 0) * cn.get("zoom", 1.0) < DADO_MIN_SOFA:
+                if e.get("tipo") == "texto" and _tx(e.get("texto"))[:1].isdigit() and ("ANOS" in _tx(e.get("texto")) or "EM CADA" in _tx(e.get("texto"))) and e.get("tam", 0) * cn.get("zoom", 1.0) < DADO_MIN_SOFA:
                     erros.append(f"dado '{e['texto']}' pequeno (tam {e.get('tam', 0) * cn.get('zoom', 1.0):.0f} < {DADO_MIN_SOFA})")
         if erros and not aviso:
             raise SystemExit("MOLDE M (sala_sofa) reprovou:\n - " + "\n - ".join(erros))

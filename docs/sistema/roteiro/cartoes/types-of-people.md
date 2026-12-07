@@ -1,0 +1,15 @@
+# Types of people (tipos de pessoa)
+- pilares: M, H
+- promessa: "Todo mundo que você conhece em 4 a 6 tipos."
+- pra quem manda: o amigo que É aquele tipo (alvo carinhoso, "this is you"); não é o cúmplice que faz igual a você (relatable-pov)
+- motores de lacuna: identificação, lista com lacuna (qual é o próximo?), contradição
+- ganchos-modelo:
+  - "You think you're the normal one. You're type four."
+  - "You know all of these people. You're one of them."
+  - "You swear you're not that guest at dinner."
+- virada típica: o último tipo é o próprio espectador (ou a Pipo, que achava que não era nenhum)
+- final: Pipo faz os tipos em fila e para no último, apontando pra câmera; tela: "Which one were you?"
+- como vira H: os tipos viram personagens de uma cena só (um jantar), com virada no último
+- como vira M: tipos do evento da semana (Thanksgiving, Super Bowl party; réveillon no Brasil; ou "types at a US vs Brazilian barbecue")
+- proibido: tipo por etnia, religião, corpo ou classe; tipo que humilha
+- exemplo de pauta: "Types of people at Thanksgiving dinner", a Pipo fazendo cada um

@@ -1,0 +1,14 @@
+# Real mystery, no gore (mistério real leve)
+- pilares: C, H
+- promessa: "Um enigma real, com a virada no fim."
+- pra quem manda: quem curte true crime leve (precisa ver o fim); não é o fã de história absurda (absurd-true-history)
+- motores de lacuna: enigma aberto, pista, contradição
+- ganchos-modelo:
+  - "You'd notice if a whole crew vanished. Nobody did."
+  - "You think every mystery gets solved. This one almost did."
+  - "You found dinner still on the table. Where's everyone?"
+- virada típica: a pista final aponta a explicação mais provável (ou mostra que segue aberto)
+- final: Pipo de lupa fecha o arquivo e olha pra câmera; tela: "What do you think happened?"
+- como vira H: investigação em 60 s (achado, pistas, teorias, virada final)
+- proibido: terror desligado (sem susto, sangue, corpo, crime recente ou vítima identificável); fonte única (2 fontes); sobrenatural como fato
+- exemplo de pauta: o navio achado com o jantar ainda na mesa (Mary Celeste)

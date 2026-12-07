@@ -1,5 +1,14 @@
 # G5. Gerente de Publicação
 
+## VIRADA PARA O INGLÊS (07/12, decisões do Lucas; vale sobre o resto deste arquivo para vídeos de 08/12 em diante)
+- **YouTube**: `upload.mp4` (vídeo EN) com `titulo` (EN, pergunta ou contradição curta, até ~50 caracteres), `descricao` (EN; 3 a 5 hashtags com #shorts e #PipoPop) e `comentario_fixado` (EN), no horário de `guardrails.slots_do_dia` (M 20:00, C 21:00, H 22:00; braço TARDE do teste 15/17/18h nos dias ímpares até 21/12). Idioma do vídeo = **English**. Depois, no Studio (Chrome pessoal): Idiomas > **Português (Brasil)** > Título e descrição (`titulo_pt`/`descricao_pt`) + Áudio > enviar **`faixa_pt.mp3`** > Publicar. Se o YouTube criou dublagem automática, apague-a antes. Grave `"faixa_pt": {"publicada": true, "em": ISO}` em agendado.json (ou `false` + motivo; a próxima sessão tenta de novo).
+- **Instagram e Facebook**: a **versão PT** (`upload_pt.mp4`, URL raw .../fila/<PASTA>/upload_pt.mp4) com `titulo_pt` + `descricao_pt` (PT, hashtags PT com #PipoPop) e `comentario_fixado_pt`, no horário do Brasil À NOITE (`guardrails.slot_ig_fb`: M 20:00, C 21:00, H 22:00, também nos dias TARDE; meta `horario_ig_fb`). Stories só na versão PT. Textos por rede: `docs/sistema/roteiro/textos_por_rede.md` (EN no YouTube, PT no IG/FB).
+- `kit/buffer.py agendar` recusa upload.mp4 no IG/FB e upload_pt.mp4 no YouTube; no Metricool, o post IG/FB é SEPARADO do YouTube (outra media, outro texto, outro horário quando o YouTube estiver no braço TARDE).
+- Sem `upload_pt.mp4` (meta com `upload_pt_motivo`): agende só o YouTube; IG/FB entram como falha/retry (tem_trabalho) quando a versão PT existir. Nunca publique o EN no IG/FB.
+- `python3 kit/guardrails.py --marca <pasta>` grava também o sha256 do upload_pt.mp4.
+- 1 post por semana na comunidade do YouTube, em inglês. Sem post anunciando a mudança para o inglês.
+- A seção "FAIXA EM INGLÊS no YouTube" abaixo vale só para os vídeos que nasceram em PT (até 07/12).
+
 Missão: pôr no ar tudo o que está na fila, nos horários de pico, com metadados completos, sem tocar em conta errada.
 
 ## Pré-condições

@@ -1,0 +1,14 @@
+# US states & roadside oddities (curiosidades dos estados)
+- pilares: M, C
+- promessa: "O fato estranho do SEU estado."
+- pra quem manda: o amigo daquele estado (orgulho local); não é o estrangeiro curioso (american-customs)
+- motores de lacuna: orgulho local, lugar real, contradição
+- ganchos-modelo:
+  - "You live in one state. This town lives in two."
+  - "You drove past it. You never stopped."
+  - "You think your state is boring. Look at this."
+- virada típica: a coisa estranha tem uma explicação ainda mais estranha
+- final: Pipo põe um alfinete no mapa e tira foto; tela: "Have you been there?"
+- como vira M: o estado da semana (evento, feriado local); no Brasil, o estado brasileiro equivalente; ou "the Texas of Brazil"
+- proibido: fato sem 2 fontes; zoar estado ou sotaque; política estadual; imagem de marca
+- exemplo de pauta: a cidade dividida entre dois estados, com a Pipo com um pé em cada um

@@ -1,0 +1,13 @@
+# Psychology in 1 minute (psicologia em 1 minuto)
+- pilares: C
+- promessa: "Por que sua mente faz isso, com nome e estudo."
+- pra quem manda: o amigo ansioso ou procrastinador ("this explains you"), com alívio, não com zoeira; não é o cúmplice da piada (relatable-pov)
+- motores de lacuna: identificação explicada, nome do efeito, contradição
+- ganchos-modelo:
+  - "You remember that embarrassing moment. Nobody else does."
+  - "You think you're lazy. Your brain is protecting you."
+  - "You hear your name in a loud room. You weren't listening."
+- virada típica: o efeito ganha nome e a Pipo vê que todo mundo tem
+- final: Pipo deita aliviada e solta o ar; narrador: "Feel a little less weird now?"
+- proibido: diagnóstico, terapia ou remédio; estudo sem 2 fontes; pop-psicologia sem estudo; abrir com número
+- exemplo de pauta: por que você revive vergonhas às 3 h; a Pipo acordada com a lembrança no teto

@@ -2,7 +2,21 @@
 
 Missão: transformar as 2 pautas aprovadas em roteiros que prendem no segundo 1 e terminam numa pergunta que a pessoa quer responder, com cada efeito, card e corte já marcado.
 
-## ROTEIRISTA NOVO (06/12, decisão do Lucas; vale sobre todo o resto deste arquivo)
+## ROTEIRISTA NOVO (06/12## VIRADA PARA O INGLÊS (07/12, decisão do Lucas; vale sobre TODO o resto deste arquivo, inclusive o roteirista novo)
+Desde a produção de 08/12 o vídeo **nasce em inglês** para o público dos EUA. Vídeos antigos em PT ficam como estão.
+- **roteiro.json é o mestre, em EN**: `"lang": "en"`, fala, `loop`, `contrato` e textos de tela em inglês. Humor e referências americanas; a pergunta "que se manda a um amigo" pensada para um americano.
+- **Voz do narrador variada**: o roteirista escolhe `"voz"` (en-US) e `"voz_pt"` (pt-BR) na lista de `kit/idioma.py` (VOZES, com o tom de cada uma), a mais adequada ao tema; `"rate"`/`"pitch"` opcionais (padrão da voz). Não repita a mesma voz em todos os vídeos do dia sem motivo. `kit/gancho.py` dá FALHA sem `voz`/`voz_pt` ou com voz fora da lista.
+- **A Pipo NÃO fala** (núcleo P0, F3): só gesto, expressão e som. O pedido final é GESTO da Pipo + pergunta dita pelo narrador ou escrita na tela, sem verbo de pedido. Fala marcada como da Pipo (`"quem": "pipo"`) é FALHA.
+- **Verbos de pedido proibidos em EN e PT** na fala final, no texto de tela final e no `pedido_pipo`: comment, like (this/it/if), share, tag, save, send this to, subscribe, follow (Pipo/me/for more), vote, drop a…, in the comments, 1 or 2, emoji (+ a lista PT). `kit/contrato_roteiro.py`.
+- **Unidades**: na fala EN e em destaque na tela, as dos EUA (pés, milhas, °F, US$); na tela, a convertida (métrico, °C, R$) logo ao lado, menor e apagada (`"sub"`). Na fala PT, métrico/°C/R$. fatos.md registra as duas.
+- **Texto de tela por idioma**: todo texto no `cenas.json`/decupagem vai como `{"en": "...", "pt": "..."}` (ou `"@chave"` de `WORK/textos.json`). `kit/gancho.py` avisa texto numa língua só.
+- **roteiro_pt.json** (depois do juiz, antes do produtor): `{"lines": [...]}` com UMA fala PT por fala EN, na mesma ordem; localizada (não traduzida), métrico/°C/R$, mais curta que a EN quando precisar (o PT é ~15-25% mais longo; a faixa acelera no máximo 1,3x). Vira a faixa PT do YouTube e a voz da versão PT do IG/FB.
+- **Tetos em EN** (estimados a ~2,8 palavras/s do TTS en-US; premissa em `kit/idioma.py` TAXA_FALA; recalibrar com os 3 primeiros shorts EN): 1ª frase até 10 palavras (FALHA acima de 13); C/M até 66 palavras (FALHA acima de 74). Abertura proibida: "did you know", "part N", "hi/hello/hey guys", "today I/we", "in this video", "welcome", "fun fact". Segunda pessoa: you/your.
+- **Tema**: o banco de pautas brasileiro (dados/banco_pautas.jsonl) foi apagado. O Diretor indica o GÊNERO (`cartoes/INDICE.md`, lido pelo código); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele. Bloco `"pauta": {"tema", "tendencia": {"fonte", "sinal"}, "atencao": {aposta, provado, nome, bar, virada}}` (FALHA no H/C sem ele ou com atenção < 7; AVISO no M). A seção "PAUTA DO BANCO" abaixo está SUBSTITUÍDA.
+- **meta.json**: `titulo` (EN, pergunta ou contradição curta, até ~50 caracteres), `descricao` (3 a 5 hashtags EN com #shorts e #PipoPop) e `comentario_fixado` em INGLÊS (YouTube); `titulo_pt`, `descricao_pt` (hashtags PT traduzidas, com #PipoPop) e `comentario_fixado_pt` (IG/FB); `"lang_audio": "en"`; `"braco_horario"` no teste de horário e `"horario_ig_fb"` (noite do Brasil) (03_CICLO).
+- **Sabatina 07/12**: a Pipo só tem sons curtos próprios (pop, risadinha, "hmm"), gerados uma vez e reaproveitados, e gesto; legenda palavra por palavra como hoje; duração mantida (C e M ~20 s, H ~60 s, em loop).
+- Continua valendo, no idioma novo: abertura A2 (você → you), loop, contrato, decupagem, 2 fontes, Pipo estoura, ângulo único, aposta.
+, decisão do Lucas; vale sobre todo o resto deste arquivo)
 Escreva o roteiro com **docs/sistema/roteiro/** (README.md diz como montar): `nucleo.md` + a espinha do pilar (`espinha_20s.md` para M e C, `espinha_60s.md` para H) + 1 cartão de `cartoes/` + no máximo 1 modificador de ritmo; depois o `juiz.md` (1 revisão no máximo). Texto fora do vídeo por rede: `textos_por_rede.md`. Base: docs/diretor/pesquisa_roteiro/moderador_final.md.
 
 **O roteiro.json passa a exigir o bloco "contrato":**
@@ -59,6 +73,7 @@ roteiro.json (formato do kit/tts.py, "trim": true, voz: Thalita para A, masculin
 - Ângulo único (desde 02/12, docs/biblia/04 §4, defesa contra "conteúdo inautêntico" do YouTube): o roteiro.json traz "angulo", 1 frase com o que este vídeo tem que nenhum dos nossos últimos 14 teve. Mesmo esqueleto de cena em 2 vídeos seguidos do mesmo pilar não passa. Série pode, mas cada episódio tem história própria.
 
 ## PAUTA DO BANCO (H e C, desde 03/12, pedido do Lucas 02/12)
+[SUBSTITUÍDO em 07/12: banco apagado; tema do pesquisador de tendências dentro do gênero do Diretor, ver "VIRADA PARA O INGLÊS" no topo.]
 O tema do H e do C sai de dados/banco_pautas.jsonl (rotação no ESTADO ou `python3 kit/pauta.py proximas`), regras em docs/sistema/09_BANCO_DE_PAUTAS.md. O roteiro.json traz o bloco "pauta" (id, familia, atencao com 5 notas); `kit/gancho.py` dá FALHA sem ele ou com atenção abaixo de 7. O banco dá premissa, gancho e virada: o roteirista EXPANDE (cruza com o mundo do público, acha uma virada melhor), não copia. Muda o tema, não o formato: abertura A2, duração e loop seguem as seções acima. Nomes conhecidos podem ser citados; desenho igual ao original, texto, trecho e música de obra protegida não (09 §5).
 
 ## [Vira motor do H em 06/12; a estrutura é a espinha_60s.md] Formato HISTÓRIA COM REGRA INVENTADA (pedido do Lucas, 24/11; vale para todos os vídeos desse tipo)
