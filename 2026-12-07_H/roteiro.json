@@ -1,0 +1,92 @@
+{
+ "lang": "en",
+ "pilar": "H",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "The Voynich Manuscript: 600 years unreadable, and a 2026 study says it was bound in the wrong order",
+ "titulo": "Nobody can read this book. Maybe it's shuffled.",
+ "titulo_pt": "Ninguém lê este livro. Talvez esteja embaralhado.",
+ "hashtags": ["#shorts", "#PipoPop", "#VoynichManuscript", "#UnsolvedMysteries", "#History"],
+ "hashtags_pt": ["#shorts", "#PipoPop", "#ManuscritoVoynich", "#misterio", "#historia"],
+ "angulo": "First H in English and first book/cipher mystery: the twist is physical (the binding, a water stain), not a new translation; the rewatch clue is visible in frame 0.",
+ "aposta": "ousado",
+ "pauta": {
+  "tema": "The Voynich Manuscript (Yale, Beinecke MS 408): unreadable for 600 years; Oct 2026 study (Davis & Layfield, Digital Medievalist) says it was bound in the wrong order in the 1400s",
+  "genero": "real-mystery",
+  "tendencia": {
+   "fonte": "News cycle 2026: Live Science 20/10/2026 and Archaeology Magazine 10/2026 (bound out of order); The Art Newspaper 07/01/2026 (new cipher idea); perennial 'unsolved mysteries' search (fila/2026-12-07_H/pesquisa_temas.md, option 3)",
+   "sinal": "fresh study from 6 weeks ago covered by US science outlets; evergreen 'book nobody can read' interest; Gemini search was 429, research by WebSearch"
+  },
+  "opcoes": [
+   "Flannan Isles: 3 lighthouse keepers vanish, Dec 1900",
+   "Kryptos K4: the CIA sculpture code whose answer was auctioned",
+   "Voynich Manuscript: the book nobody can read, bound out of order (chosen)"
+  ],
+  "escolha_motivo": "Voynich has the strongest sources (Yale catalog + 2 US outlets on a 2026 study published in Digital Medievalist + carbon dating), a physical twist that fits the loop ('which page comes first?'), an American hero who failed (Friedman, the Purple codebreaker) and zero victims; Flannan is too close to the Mary Celeste we already posted and mixes legend with fact; Kryptos' status after the auction is murky.",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2}
+ },
+ "contrato": {
+  "genero": "real-mystery",
+  "modificador": null,
+  "pra_quem_manda": "the puzzle-and-escape-room friend who swears every code can be cracked",
+  "pedido_pipo": "Pipo (popcorn, detective hat, magnifying glass) holds two loose pages up to the lamp, slides them until the brown water stain lines up, then turns to the camera and shrugs with one eyebrow up; screen: 'Did you spot the stain in the first shot?'",
+  "detalhe_rever": "in frame 0 the open book already shows a brown water stain in the top margin that stops dead at the gutter and does NOT continue on the facing page: the exact clue of the twist, shown before it is explained"
+ },
+ "loop": [
+  "Which page comes first? Nobody knows yet. Until then,",
+  "You can read every book in here. Not this one."
+ ],
+ "tela_final": {
+  "en": "Did you spot the stain in the first shot?",
+  "pt": "Você viu a mancha no primeiro quadro?"
+ },
+ "textos_tela": [
+  {"quando": "quadro 0, até 0,3 s", "en": "NOT THIS ONE", "pt": "ESTE, NÃO"},
+  {"quando": "linha 1", "en": "9 IN TALL", "sub": {"en": "23 cm", "pt": "23 cm"}, "pt": "23 cm DE ALTURA", "nota": "na versão PT o destaque vira 23 cm e o sub some"},
+  {"quando": "linha 2", "en": "EARLY 1400s", "pt": "COMEÇO DOS ANOS 1400"},
+  {"quando": "linha 3", "en": "BOUGHT: 1912", "pt": "COMPRADO: 1912"},
+  {"quando": "linha 4", "en": "CRACKED JAPAN'S PURPLE CODE", "pt": "QUEBROU O CÓDIGO PÚRPURA"},
+  {"quando": "linha 6", "en": "NEVER PROVEN", "pt": "NUNCA PROVADO"},
+  {"quando": "linha 8, no estouro", "en": "WRONG ORDER", "pt": "FORA DE ORDEM"},
+  {"quando": "linha 9", "en": "600 YEARS SHUFFLED", "pt": "600 ANOS EMBARALHADO"},
+  {"quando": "últimos ~1,5 s", "en": "Did you spot the stain in the first shot?", "pt": "Você viu a mancha no primeiro quadro?"}
+ ],
+ "estilo": "quadro_investigacao",
+ "estilos_candidatos": ["quadro_investigacao", "mapa_antigo"],
+ "estilo_motivo": "Investigation board: the story is literally evidence (pages, stain, carbon date, a codebreaker's file) pinned and connected with red string, and the twist is re-ordering the pinned pages. Losing candidate: mapa_antigo (parchment look fits, but it's for journeys and legends, not a case file). Doesn't repeat today's C (aquarela) nor M (papel_recortado), and no recent H used it.",
+ "acessorio_pipo": "chapeu_detetive (the style's own accessory; the card asks for Pipo with a magnifying glass closing the case, so the fedora + a hand-held magnifier carry the plot)",
+ "ideia_visual": [
+  {"linha": 0, "lugar": "rare-book reading room at night: glowing stone walls, long wooden table, reading lamp (generic, no logo)", "acao": "FRAME 0: a researcher (adult woman, cardigan, glasses pushed up) leans over an open old book with a STUNNED, frowning face, finger frozen on a line of strange curly script; a plant drawing on the left page; a brown water stain in the TOP MARGIN of the right page ends at the gutter and doesn't continue on the facing page (rewatch detail). Pipo (espiga, detective hat) peeks over the book's top edge with a magnifier. 'NOT THIS ONE' until 0.3 s. Hard cut."},
+  {"linha": 1, "lugar": "same table, close on the open book", "acao": "camera pushes in: a strange plant with too many roots, a circular star chart on a fold-out, lines of curly script; Pipo runs the magnifier over the letters and tilts her head; a ruler beside the book shows '9 IN' (sub 23 cm)."},
+  {"linha": 2, "lugar": "investigation board (cork wall) in the same room", "acao": "a page strip is pinned to the board with a lab tag 'CARBON DATED'; red string from it to a card 'EARLY 1400s'; Pipo pins the card and nods."},
+  {"linha": 3, "lugar": "old bookshop, 1912, warm light", "acao": "a mustached book dealer (adult man, bowler hat) lifts the book from a crate with a delighted face; behind him people in 1912 clothes crowd in, scratching their heads; Pipo pins a photo of him to the board: 'BOUGHT: 1912'."},
+  {"linha": 4, "lugar": "1940s US Army codebreaking office: desks, typewriters, punched cards, a flag on the wall", "acao": "William Friedman (adult man, round glasses, bow tie, mustache) at a desk with a cracked cipher machine drawing behind him ('CRACKED JAPAN'S PURPLE CODE'); he opens the book with total confidence; Pipo hands him a pencil."},
+  {"linha": 5, "lugar": "same office, late night, piles of punched cards", "acao": "Friedman rubs his eyes, cards everywhere, the book still open; a clock spins; younger codebreakers replace him at the desk, each one sighs; Pipo deflates a little."},
+  {"linha": 6, "lugar": "investigation board", "acao": "papers labeled 'SOLUTION' get pinned and stamped red 'NEVER PROVEN' one after another; Pipo flinches at each stamp."},
+  {"linha": 7, "lugar": "the reading room of frame 0, today", "acao": "two researchers (a woman with a notebook and a man with a laptop) tilt the book sideways to look at the binding; close-up of the top margin: the water stain jumps from one page to a page far away; a drawing's leaf cut off at the edge continues several pages later; red string connects them."},
+  {"linha": 8, "lugar": "investigation board, everything connected", "acao": "PEAK: the pinned pages fly off and re-shuffle into a new order on the board; Pipo INFLATES on 'fourteen hundreds' and POPS on 'wrong order' (espiga -> pipoca), confetti of torn paper; 'WRONG ORDER'."},
+  {"linha": 9, "lugar": "the reading room, pages spread across the long table", "acao": "loose pages laid out in a long row; popcorn Pipo walks along them with the magnifier, swapping two; '600 YEARS SHUFFLED'."},
+  {"linha": 10, "lugar": "the reading room of frame 0, same framing", "acao": "researcher and book back in frame-0 positions; popcorn Pipo holds two loose pages to the lamp, slides them until the stain lines up, turns to camera, shrugs with one eyebrow up; screen question in the last ~1.5 s; hard cut to frame 0. No fade, no end card."}
+ ],
+ "lines": [
+  {"text": "You can read every book in here. Not this one.", "pause": 0.15, "shot": "FRAME 0: stunned researcher over the open book; water stain in the top margin stops at the gutter; Pipo peeks with a magnifier; 'NOT THIS ONE'."},
+  {"text": "So you lean in: a nine-inch book of plants botanists still argue over, star charts, and an alphabet from nowhere.", "pause": 0.1, "shot": "push-in on the pages; ruler '9 IN' (sub 23 cm); Pipo scans the script."},
+  {"text": "But the parchment isn't new. Carbon dating puts it in the early fourteen hundreds.", "pause": 0.1, "shot": "board: 'CARBON DATED' tag, red string to 'EARLY 1400s'."},
+  {"text": "So when a book dealer named Wilfrid Voynich bought it in nineteen twelve, the guessing began.", "pause": 0.1, "shot": "1912 bookshop; delighted dealer lifts the book; crowd scratching heads; 'BOUGHT: 1912'."},
+  {"text": "So America sent its best: William Friedman, whose team cracked Japan's Purple code before Pearl Harbor.", "pause": 0.1, "shot": "1940s codebreaking office; Friedman confident; 'CRACKED JAPAN'S PURPLE CODE'."},
+  {"text": "He worked on it for years. He failed. So did everyone after him.", "pause": 0.1, "shot": "late night, punched cards everywhere; codebreakers replace each other; Pipo deflates."},
+  {"text": "Every solution so far? Never proven.", "pause": 0.15, "shot": "board: 'SOLUTION' papers stamped 'NEVER PROVEN'."},
+  {"text": "But this October, two researchers looked at the binding instead: a water stain that doesn't line up, and drawings that continue pages later.", "pause": 0.1, "shot": "two researchers tilt the book; stain jumps pages; cut-off leaf continues pages later; red string."},
+  {"text": "Their answer: someone in the fourteen hundreds bound the book in the wrong order.", "pause": 0.15, "shot": "PEAK: pages re-shuffle on the board; Pipo POPS on 'wrong order'; 'WRONG ORDER'."},
+  {"text": "So maybe nobody could read it because we've been reading it shuffled for six hundred years.", "pause": 0.1, "shot": "pages laid out on the long table; popcorn Pipo swaps two; '600 YEARS SHUFFLED'."},
+  {"text": "Which page comes first? Nobody knows yet. Until then,", "pause": 0.0, "shot": "back to frame-0 framing; Pipo lines up the stain against the lamp, shrugs at camera; screen question; hard cut to frame 0."}
+ ]
+}

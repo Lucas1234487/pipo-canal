@@ -1,0 +1,1678 @@
+{
+ "pilar": "H",
+ "duracao_s": 55.48,
+ "nota_tempos": "reancorado pela fala real do timing.json EN (07/12, produtor); T13 comeca em 'Which page comes first?'",
+ "cast": [
+  {
+   "id": "pesquisadora",
+   "nome": "Researcher (woman)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "cardigã mostarda #C9A227, blusa creme, óculos na cabeça, cabelo castanho preso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pesquisador",
+   "nome": "Researcher (man)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa azul-marinho #2B3A67, calça cinza, barba curta",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "voynich",
+   "nome": "Wilfrid Voynich (book dealer, 1912)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "terno marrom de 1912, colete, chapéu-coco, bigode farto",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "cliente1",
+   "nome": "1912 customer A",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "vestido longo verde-escuro de 1912, chapéu",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "cliente2",
+   "nome": "1912 customer B",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "terno cinza de 1912, boina",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "friedman",
+   "nome": "William Friedman (1940s)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.98,
+   "roupa": "terno cinza, gravata-borboleta, óculos redondos, bigode fino",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "decifrador1",
+   "nome": "codebreaker 1 (1950s)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.95,
+   "roupa": "camisa branca de manga arregaçada, gravata fina",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "decifrador2",
+   "nome": "codebreaker 2 (1950s)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.95,
+   "roupa": "cardigã verde, saia lápis",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela com folhas verdes (pipoca depois do estouro no T11), chapéu de detetive (chapeu_detetive) e lupa",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.92,
+   "fala": "You can read every book in here. Not this one.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.4
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos por trás"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso, luz quente"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa de madeira"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.68
+     },
+     "estado": "aberto: planta estranha na página esquerda, escrita curva na direita; MANCHA D'ÁGUA marrom na margem de cima da direita que para na dobra e NÃO continua na página ao lado",
+     "acao": "aberto sobre a mesa"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.95
+     },
+     "pose": "debrucada_na_mesa, dedo parado numa linha do livro",
+     "expressao": "pasma",
+     "olhar": "livro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "pose": "em_pe_espiando, lupa na mão erguida",
+     "expressao": "curiosa",
+     "olhar": "livro",
+     "acao": "no chão, ao pé do abajur, espia o livro de baixo com a lupa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT THIS ONE",
+      "pt": "ESTE, NÃO"
+     },
+     "em": 0.05,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (mesmo enquadramento do T13)",
+   "foco_espectador": "o rosto pasmo da pesquisadora e, de relance, a mancha d'água na margem de cima que para na dobra (detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, à direita, ao pé do abajur, longe da pesquisadora",
+    "reacao": "espia de baixo com a lupa, cabeça inclinada"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.92,
+   "fim": 5.05,
+   "fala": "So you lean in: a nine-inch book",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.7,
+     "x": 0.45,
+     "y": 0.65
+    }
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos por trás"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso, luz quente"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa de madeira"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.68
+     },
+     "estado": "aberto, escrita curva; régua de madeira ao lado marcando 9 in",
+     "acao": "aberto sobre a mesa"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.95
+     },
+     "pose": "debrucada_na_mesa",
+     "expressao": "concentrada",
+     "olhar": "livro"
+    },
+    {
+     "id": "regua",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.69
+     },
+     "estado": "régua de madeira deitada ao lado do livro, marca 9 IN"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.93
+     },
+     "pose": "em_pe, lupa erguida",
+     "expressao": "curiosa",
+     "olhar": "livro",
+     "acao": "dá dois passinhos para perto da mesa, no chão",
+     "movimento": {
+      "de": {
+       "x": 0.88,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.82,
+       "y": 0.93
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 IN TALL",
+      "pt": "23 cm DE ALTURA"
+     },
+     "em": 4.33,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "23 cm",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 3.8
+    }
+   ],
+   "liga_com": "mesma sala e posições do T1; a câmera chega no livro",
+   "foco_espectador": "o tamanho do livro (régua de 9 in)",
+   "pipo": {
+    "onde": "no chão, à direita da mesa",
+    "reacao": "estica o pescoço com a lupa"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.05,
+   "fim": 10.57,
+   "fala": "of plants botanists still argue over, star charts, and an alphabet from nowhere.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.95
+     },
+     "pose": "em_pe, segura aberta a página dobrável do mapa de estrelas de frente para a câmera",
+     "expressao": "maravilhada",
+     "olhar": "livro"
+    },
+    {
+     "id": "folha_dobravel",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.62
+     },
+     "estado": "aberta: mapa circular de estrelas, raiz de planta com raízes demais, linhas de escrita curva",
+     "acao": "nas mãos da pesquisadora, à frente do peito"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.93
+     },
+     "pose": "em_pe, lupa no olho",
+     "expressao": "intrigada",
+     "olhar": "folha_dobravel"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel_desdobra",
+     "em": 7.6
+    }
+   ],
+   "liga_com": "mesma sala; a pesquisadora levanta a folha dobrável",
+   "foco_espectador": "a planta estranha, o mapa de estrelas e o alfabeto desconhecido",
+   "pipo": {
+    "onde": "no chão, à direita da mesa",
+    "reacao": "olha pela lupa, coça a cabeça sob o chapéu"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 10.57,
+   "fim": 15.87,
+   "fala": "But the parchment isn't new. Carbon dating puts it in the early fourteen hundreds.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quadro de investigação (parede de cortiça com fotos, páginas e barbante vermelho) num canto da sala de livros raros",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "quadro_cortica",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "cheio de páginas presas, barbante vermelho"
+    },
+    {
+     "id": "tira_pergaminho",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.36
+     },
+     "estado": "tira de pergaminho presa com etiqueta 'CARBON DATED'"
+    },
+    {
+     "id": "cartao_data",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 1.1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "cartão preso, ligado por barbante vermelho à tira"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.95
+     },
+     "pose": "prendendo_cartao no quadro",
+     "expressao": "focada",
+     "olhar": "quadro_cortica"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.93
+     },
+     "pose": "em_pe, braço levantado segurando um alfinete",
+     "expressao": "orgulhosa",
+     "olhar": "cartao_data"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "EARLY 1400s",
+      "pt": "COMEÇO DOS ANOS 1400"
+     },
+     "em": 13.95,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "alfinete",
+     "em": 13.0
+    }
+   ],
+   "liga_com": "corte para o canto da mesma sala: o quadro de investigação",
+   "foco_espectador": "o barbante ligando o pergaminho a 'EARLY 1400s'",
+   "pipo": {
+    "onde": "no chão, ao pé do quadro, à direita da pesquisadora",
+    "reacao": "acena com a cabeça, satisfeita"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 15.87,
+   "fim": 20.88,
+   "fala": "So when a book dealer named Wilfrid Voynich bought it in nineteen twelve, the guessing began.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.35,
+     "x": 0.45,
+     "y": 0.6
+    }
+   },
+   "lugar": "livraria antiga de 1912: estantes até o teto, caixotes de madeira",
+   "luz": "dia, luz quente e empoeirada pela vitrine",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.82
+     },
+     "estado": "lotada de livros velhos"
+    },
+    {
+     "id": "cliente1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "coçando_a_cabeca",
+     "expressao": "confuso",
+     "olhar": "livro"
+    },
+    {
+     "id": "cliente2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1.1,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.8
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "intrigado",
+     "olhar": "livro"
+    },
+    {
+     "id": "caixote",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.93
+     },
+     "estado": "aberto, palha saindo"
+    },
+    {
+     "id": "voynich",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.95
+     },
+     "pose": "erguendo o livro com as duas mãos",
+     "expressao": "encantado",
+     "olhar": "livro"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.55
+     },
+     "estado": "fechado, capa de velino gasta",
+     "acao": "nas mãos do livreiro, acima da cabeça"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.93
+     },
+     "pose": "em_pe, aponta para o livro",
+     "expressao": "animada",
+     "olhar": "livro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BOUGHT: 1912",
+      "pt": "COMPRADO: 1912"
+     },
+     "em": 18.63,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 16.2
+    },
+    {
+     "som": "sino_porta",
+     "em": 16.4
+    }
+   ],
+   "liga_com": "corte para 1912 (paleta sépia); o mesmo livro do T1, agora fechado",
+   "foco_espectador": "o livreiro feliz e a dúvida nos rostos ao fundo",
+   "pipo": {
+    "onde": "no chão, à direita do caixote",
+    "reacao": "pula de animação"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 20.88,
+   "fim": 27.73,
+   "fala": "So America sent its best: William Friedman, whose team cracked Japan's Purple code before Pearl Harbor.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritório de criptografia dos EUA, anos 1940 (genérico, sem logo): mesas, máquinas de escrever, cartões perfurados, bandeira na parede",
+   "luz": "dia, luz fluorescente fria",
+   "elementos": [
+    {
+     "id": "bandeira",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.5
+     },
+     "estado": "bandeira americana pendurada na parede"
+    },
+    {
+     "id": "quadro_maquina",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 0.1,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.45
+     },
+     "estado": "desenho de máquina de cifra com carimbo 'SOLVED'"
+    },
+    {
+     "id": "escrivaninha",
+     "tipo": "objeto",
+     "escala": 0.46,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.93
+     },
+     "estado": "com máquina de escrever e o livro aberto"
+    },
+    {
+     "id": "friedman",
+     "tipo": "personagem",
+     "escala": 0.98,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.95
+     },
+     "pose": "sentado abrindo o livro, peito estufado",
+     "expressao": "confiante",
+     "olhar": "livro"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.68
+     },
+     "estado": "aberto na escrivaninha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.93
+     },
+     "pose": "em_pe, oferece um lápis erguido",
+     "expressao": "admirada",
+     "olhar": "friedman"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CRACKED JAPAN'S PURPLE CODE",
+      "pt": "QUEBROU O CÓDIGO PÚRPURA"
+     },
+     "em": 24.94,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "maquina_escrever",
+     "em": 22.2
+    }
+   ],
+   "liga_com": "corte para os anos 1940; o livro passa para a escrivaninha",
+   "foco_espectador": "o desenho da máquina quebrada atrás dele: o melhor decifrador dos EUA",
+   "pipo": {
+    "onde": "no chão, ao lado direito da escrivaninha",
+    "reacao": "estende o lápis para ele"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 27.73,
+   "fim": 31.57,
+   "fala": "He worked on it for years. He failed. So did everyone after him.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "o mesmo escritório dos anos 1940",
+   "luz": "madrugada, só a luminária da mesa",
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.3
+     },
+     "estado": "ponteiros girando rápido"
+    },
+    {
+     "id": "decifrador1",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "em_pe, suspira olhando papéis",
+     "expressao": "cansado",
+     "olhar": "livro"
+    },
+    {
+     "id": "decifrador2",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 1.1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "pose": "em_pe, mão na testa",
+     "expressao": "frustrado",
+     "olhar": "livro"
+    },
+    {
+     "id": "escrivaninha",
+     "tipo": "objeto",
+     "escala": 0.46,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.93
+     },
+     "estado": "coberta de cartões perfurados"
+    },
+    {
+     "id": "friedman",
+     "tipo": "personagem",
+     "escala": 0.98,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.95
+     },
+     "pose": "sentado, esfrega os olhos",
+     "expressao": "exausto",
+     "olhar": "livro"
+    },
+    {
+     "id": "cartoes",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.95
+     },
+     "estado": "cartões perfurados espalhados no chão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.93
+     },
+     "pose": "em_pe, ombros caídos",
+     "expressao": "desanimada",
+     "olhar": "friedman"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tique_taque",
+     "em": 27.8
+    }
+   ],
+   "liga_com": "mesmo escritório, agora de madrugada; outros decifradores tomam o lugar ao fundo",
+   "foco_espectador": "o relógio girando e os cartões no chão: anos de tentativa",
+   "pipo": {
+    "onde": "no chão, à direita, entre cartões perfurados",
+    "reacao": "murcha um pouco"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 31.57,
+   "fim": 34.61,
+   "fala": "Every solution so far? Never proven.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quadro de investigação (parede de cortiça com fotos, páginas e barbante vermelho) num canto da sala de livros raros",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "quadro_cortica",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "folhas 'SOLUTION' presas, cada uma recebe carimbo vermelho"
+    },
+    {
+     "id": "folhas_solucao",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "várias folhas 'SOLUTION', carimbadas 'NEVER PROVEN' uma a uma"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.93
+     },
+     "pose": "em_pe, encolhe a cada carimbo",
+     "expressao": "assustada",
+     "olhar": "folhas_solucao"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NEVER PROVEN",
+      "pt": "NUNCA PROVADO"
+     },
+     "em": 33.76,
+     "posicao": {
+      "x": "centro",
+      "y": "meio"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 33.0
+    },
+    {
+     "som": "carimbo",
+     "em": 33.6
+    },
+    {
+     "som": "carimbo",
+     "em": 34.2
+    }
+   ],
+   "liga_com": "volta ao quadro de investigação do T4",
+   "foco_espectador": "os carimbos vermelhos em sequência",
+   "pipo": {
+    "onde": "no chão, ao pé do quadro",
+    "reacao": "dá um pulinho a cada carimbo"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 34.61,
+   "fim": 38.62,
+   "fala": "But this October, two researchers looked at the binding instead:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.42,
+     "y": 0.62
+    }
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão, hoje",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.68
+     },
+     "estado": "inclinado de lado, lombada costurada à mostra"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.95
+     },
+     "pose": "inclina o livro de lado olhando a lombada",
+     "expressao": "intrigada",
+     "olhar": "livro"
+    },
+    {
+     "id": "pesquisador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.95
+     },
+     "pose": "em_pe, notebook aberto na mão",
+     "expressao": "atento",
+     "olhar": "livro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "em_pe, lupa apontada para a lombada",
+     "expressao": "curiosa",
+     "olhar": "livro"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 34.8
+    }
+   ],
+   "liga_com": "volta à sala do quadro 0, hoje; a pesquisadora do T1 agora tem um colega",
+   "foco_espectador": "a lombada costurada (a resposta está na encadernação, não no texto)",
+   "pipo": {
+    "onde": "no chão, à direita do abajur",
+    "reacao": "aponta a lupa para a lombada"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 38.62,
+   "fim": 42.95,
+   "fala": "a water stain that doesn't line up, and drawings that continue pages later.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.42,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.7,
+     "x": 0.42,
+     "y": 0.66
+    }
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão, hoje",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.68
+     },
+     "estado": "aberto em duas páginas distantes: a mancha d'água da margem de cima continua ali; a folha cortada de um desenho continua páginas depois"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.95
+     },
+     "pose": "segura duas páginas distantes lado a lado",
+     "expressao": "surpresa",
+     "olhar": "livro"
+    },
+    {
+     "id": "pesquisador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.95
+     },
+     "pose": "aponta para a margem",
+     "expressao": "surpreso",
+     "olhar": "livro"
+    },
+    {
+     "id": "barbante",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.66
+     },
+     "estado": "barbante vermelho desenhado ligando a mancha de uma página à da outra"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "pose": "em_pe, aponta para cima",
+     "expressao": "boquiaberta",
+     "olhar": "livro"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pista",
+     "em": 40.0
+    }
+   ],
+   "liga_com": "mesmo plano do T9, a câmera chega nas margens",
+   "foco_espectador": "a MESMA mancha do quadro 0 aparecendo numa página distante (paga o detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, à direita da mesa",
+    "reacao": "arregala os olhos, aponta para a mancha"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 42.95,
+   "fim": 46.93,
+   "fala": "Their answer: someone in the fourteen hundreds bound the book in the wrong order.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "quadro de investigação (parede de cortiça com fotos, páginas e barbante vermelho) num canto da sala de livros raros",
+   "luz": "noite; flash quente no estouro, paleta esquenta",
+   "elementos": [
+    {
+     "id": "quadro_cortica",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "páginas presas voam e se reorganizam numa nova ordem, barbante vermelho se refaz"
+    },
+    {
+     "id": "paginas_voando",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "páginas soltas girando no ar e voltando ao quadro em outra ordem"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.93
+     },
+     "pose": "em_pe; infla e ESTOURA (espiga -> pipoca)",
+     "expressao": "explodindo_de_surpresa",
+     "olhar": "camera",
+     "estado": "espiga até 'fourteen hundreds', pipoca a partir de 'wrong order'"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WRONG ORDER",
+      "pt": "FORA DE ORDEM"
+     },
+     "em": 46.11,
+     "posicao": {
+      "x": "centro",
+      "y": "meio"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "infla",
+     "em": 45.6
+    },
+    {
+     "som": "pop",
+     "em": 47.2
+    },
+    {
+     "som": "papel_voando",
+     "em": 43.3
+    }
+   ],
+   "liga_com": "o barbante do T10 puxa para o quadro de investigação",
+   "foco_espectador": "as páginas trocando de lugar: o livro estava embaralhado",
+   "pipo": {
+    "onde": "no chão, no centro, ao pé do quadro",
+    "reacao": "infla em 'fourteen hundreds' e ESTOURA em 'wrong order', confete de papel rasgado"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 46.93,
+   "fim": 51.68,
+   "fala": "So maybe nobody could read it because we've been reading it shuffled for six hundred years.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.35,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão, hoje",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa longa, livro desencadernado"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.82
+     },
+     "pose": "em_pe, mão no queixo",
+     "expressao": "pensativa",
+     "olhar": "paginas_chao"
+    },
+    {
+     "id": "pesquisador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2.1,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.82
+     },
+     "pose": "em_pe, notebook na mão",
+     "expressao": "pensativo",
+     "olhar": "paginas_chao"
+    },
+    {
+     "id": "paginas_chao",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.95
+     },
+     "estado": "fileira longa de páginas soltas no chão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.93
+     },
+     "pose": "andando ao longo das páginas, troca duas de lugar",
+     "expressao": "concentrada",
+     "olhar": "paginas_chao",
+     "movimento": {
+      "de": {
+       "x": 0.6,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.82,
+       "y": 0.93
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "600 YEARS SHUFFLED",
+      "pt": "600 ANOS EMBARALHADO"
+     },
+     "em": 49.79,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 52.0
+    }
+   ],
+   "liga_com": "volta à sala; as páginas agora estão no chão, em fila",
+   "foco_espectador": "a pipoca trocando duas páginas de lugar",
+   "pipo": {
+    "onde": "no chão, caminhando ao longo da fila de páginas (pipoca)",
+    "reacao": "lupa na mão, troca duas páginas"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 51.68,
+   "fim": 55.48,
+   "fala": "Which page comes first? Nobody knows yet. Until then,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.4
+   },
+   "lugar": "sala de livros raros (genérica, sem logo): paredes de pedra translúcida acesas, mesa longa de madeira, abajur de chão",
+   "luz": "noite; luz âmbar do abajur, paredes de pedra brilhando fraco",
+   "elementos": [
+    {
+     "id": "parede_pedra",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "painéis de pedra acesos por trás"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.93
+     },
+     "estado": "aceso, luz quente"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "mesa longa de madeira"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.68
+     },
+     "estado": "aberto como no T1, mancha d'água na margem de cima parando na dobra",
+     "acao": "aberto sobre a mesa"
+    },
+    {
+     "id": "pesquisadora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.95
+     },
+     "pose": "debrucada_na_mesa, dedo parado numa linha do livro",
+     "expressao": "pasma",
+     "olhar": "livro"
+    },
+    {
+     "id": "duas_paginas",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.78
+     },
+     "estado": "duas páginas soltas erguidas contra a luz do abajur; a mancha se alinha quando ela desliza uma sobre a outra"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "pose": "em_pe, ergue duas páginas contra o abajur e desliza uma sobre a outra",
+     "expressao": "maroto",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the stain in the first shot?",
+      "pt": "Você viu a mancha no primeiro quadro?"
+     },
+     "em": 53.98,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 56.2
+    }
+   ],
+   "liga_com": "mesmo enquadramento e posições do T1",
+   "foco_espectador": "a Pipo alinhando a mancha: convite para rever o quadro 0",
+   "pipo": {
+    "onde": "no chão, ao pé do abajur, à direita (mesmo lugar do T1)",
+    "reacao": "alinha a mancha contra a luz",
+    "gesto_final": "desliza as duas páginas até a mancha casar, vira para a câmera e dá de ombros com uma sobrancelha erguida (sem fala)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Until then,' emenda em 'You can read every book in here.'; corte seco para o mesmo quadro do T1 (mesma sala, pesquisadora debruçada, abajur, Pipo ao pé do abajur); só a forma da Pipo difere (pipoca x espiga), aceito pelo estouro"
+   }
+  }
+ ]
+}

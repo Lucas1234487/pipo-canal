@@ -1,0 +1,52 @@
+{
+ "pilar": "H",
+ "abertura": "A2",
+ "estilo": "mapa_antigo",
+ "estilos_candidatos": [
+  "quadro_investigacao",
+  "mapa_antigo"
+ ],
+ "estilo_motivo": "Old map / parchment: the story is a book's physical journey (Prague, Italy, Yale) and a stain that doesn't match across pages, so the world is a cartographer's study, a wall map of the book's route, a 1912 shop of maps and books, and a 1940s map room, all on inked parchment with a dotted route. Chosen by the blind pick (escolher.py) over quadro_investigacao. Doesn't repeat today's C (aquarela) nor M (papel_recortado).",
+ "acessorio_pipo": "chapeu_detetive (kept from the decupagem cast; with the hand-held magnifier it carries the plot; the style's own pirate hat would not fit a manuscript mystery)",
+ "lang_audio": "en",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "tema": "The Voynich Manuscript: 600 years unreadable, and a 2026 study says it was bound in the wrong order",
+ "titulo": "Nobody can read this book. Maybe it's shuffled.",
+ "titulo_pt": "Ninguém lê este livro. Talvez esteja embaralhado.",
+ "descricao": "The Voynich Manuscript (Yale, Beinecke MS 408) is a 9-inch book in an unknown alphabet that nobody has ever demonstrably read. Its parchment dates to the early 1400s (carbon dating), it was bought by Wilfrid Voynich in 1912, and even William Friedman, whose team cracked Japan's Purple code, never solved it. In October 2026, a study published in Digital Medievalist (Davis & Layfield) argued it was bound in the wrong order in the 15th century: a water stain that doesn't line up and drawings that continue pages later. That is a proposal about the binding, not a translation.\nSources: Yale Beinecke Library; Live Science (20 Oct 2026); Archaeology Magazine (Oct 2026); NSA Cryptologic Almanac.\n#shorts #PipoPop #VoynichManuscript #UnsolvedMysteries #History",
+ "descricao_pt": "O Manuscrito Voynich (Yale, Beinecke MS 408) é um livro de 23 cm num alfabeto desconhecido que ninguém conseguiu ler de verdade. O pergaminho é do começo dos anos 1400 (carbono-14), foi comprado por Wilfrid Voynich em 1912 e nem William Friedman, cuja equipe quebrou o código Púrpura do Japão, resolveu. Em outubro de 2026, um estudo publicado no Digital Medievalist (Davis e Layfield) propôs que ele foi encadernado fora de ordem no século XV: uma mancha d'água que não bate e desenhos que continuam páginas depois. É uma proposta sobre a encadernação, não uma tradução.\nFontes: Yale Beinecke Library; Live Science (20/10/2026); Archaeology Magazine (10/2026); NSA Cryptologic Almanac.\n#shorts #PipoPop #ManuscritoVoynich #misterio #historia",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#VoynichManuscript",
+  "#UnsolvedMysteries",
+  "#History"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#ManuscritoVoynich",
+  "#misterio",
+  "#historia"
+ ],
+ "comentario_fixado": "Did you spot the water stain in the very first shot, the one that stops dead at the middle fold? Which page do you think comes first?",
+ "comentario_fixado_pt": "Você viu a mancha d'água no primeiro quadro, a que para seca na dobra do meio? Qual página você acha que vem primeiro?",
+ "braco_horario": "noite",
+ "horario_sugerido": "2026-12-07 22:00",
+ "horario_ig_fb": "2026-12-07T22:00",
+ "foto_real": false,
+ "melhoria_aplicada": "Ponto fraco do H anterior (2026-12-05: cenário genérico e virada só falada): UM mistério físico contado em 4 lugares ilustrados em papel/cortiça (sala de livros raros com painéis de pedra acesos, parede-quadro de investigação, livraria de 1912, escritório de criptografia dos anos 1940), 19 objetos novos desenhados no kit2d (livro com mancha d'água que para seca na dobra, folha dobrável de estrelas, barbante vermelho, páginas que se reembaralham no pico), elenco de 8 personagens com folha de poses conferida, Pipo com ação em todo trecho e estouro em 'wrong order', e detalhe de rever no quadro 0 (a mancha d'água que casa só no último quadro). (refeito em mapa_antigo 07/12: lugares de pergaminho, T5 livro erguido, T6 lapis na mao, sombra propria da Pipo, T13 paginas grandes com zoom, tarja escura nos textos)",
+ "vs_anterior": "2026-12-05_H",
+ "rever": "quadro 0: a mancha d'água marrom na margem de cima da página direita para seca na dobra e não continua na página ao lado; no último quadro a Pipo desliza duas páginas até a mancha casar.",
+ "producao": {
+  "duracao_s": 55.6,
+  "upload_mb": 3.6,
+  "upload_pt_mb": 3.6,
+  "qa_check": "APROVADO (en e pt)",
+  "cenas": 13,
+  "estilo_novo": "mapa_antigo ganhou 4 lugares (sala, quadro, livraria, escritorio) em kit2d/estilos/mapa_lugares.py, tarja escura atras dos textos, lapis e paginas grandes na mao da Pipo (biblioteca segura lapis/paginas)",
+  "pt_encurtado": "roteiro_pt.json linhas 5, 8 e 10 encurtadas (saida 3 do faixa_pt)"
+ },
+ "nota_qa": "QA-Gemini ok (media 8,4; visual 7,5; ressalvas: ritmo em 22-27 s, Pipo pequena de canto, cenarios chapados; idioma EN esperado). QA-Claude pendente (Diretor dispara). | QA-Claude rodada 2: CORRIGE sem regra dura (T5 sem livro, Pipo sem sombra propria, T13 pouco legivel); publicado abaixo_do_qa. | Versao final em mapa_antigo: QA-Claude novo APROVA (rodada 4). Gemini 8,4 foi da versao anterior (quadro_investigacao); sem nova rodada Gemini."
+}
