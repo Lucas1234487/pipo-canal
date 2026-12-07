@@ -167,3 +167,9 @@ O que mudou no rascunho do Órion:
 2. **Abaixo do piso de 5 shorts por semana:** se ainda assim os originais estourarem, o que entra? *Recomendo mais cota. Depois, o original de sexta vira um explicativo de 8 min com molde 100% reaproveitado. Não zerar os shorts: eles são a porta do Related video.*
 3. **Revisão de um nativo americano** (cartões e os 10 primeiros roteiros) e **consulta jurídica** sobre "not made for kids" antes de 01/02? *Recomendo as duas: errar a marcação leva o RPM de ~US$10 para ~US$0,33 e traz risco de FTC.*
 4. **A Pipo no longo:** *recomendo a Pipo (Emma/Ava) no cold open, nas pontes e no fecho, e o Andrew narrando o corpo em ritmo de documentário.* Aprova?
+
+## Respostas do Lucas (07/12, depois do veredito)
+1. Estreia em inglês: AMANHÃ (08/12). O kit é invertido hoje; a produção da madrugada de 08/12 já sai em inglês; a cara do canal (descrição e banner) muda no dia do 1º short EN.
+2. Orçamento: o Lucas decide os cortes; por enquanto 3 shorts/dia e 3 longos/semana (2 originais + 1 compilado). A regra de corte em degraus fica só como proposta, sem gatilho automático.
+3. Revisão: só um americano nativo (cartões e 10 primeiros roteiros). Sem consulta jurídica por ora.
+4. Pipo no longo: trama SECUNDÁRIA dentro do vídeo, sem destaque, interagindo com o ambiente. O longo usa, além da animação do kit e das vozes de IA, MÍDIA PRONTA de domínio público ou licença livre (com registro de licença e atribuição) quando couber.
