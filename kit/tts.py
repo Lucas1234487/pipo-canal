@@ -39,7 +39,8 @@ os.makedirs(AD, exist_ok=True)
 
 
 async def one(i, t):
-    c = edge_tts.Communicate(t, VOICE, rate=RATE, pitch=PITCH, boundary="WordBoundary")
+    c = edge_tts.Communicate(t, VOICE, rate=RATE, pitch=PITCH, boundary="WordBoundary",
+                              proxy=os.environ.get("HTTPS_PROXY") or None)  # nuvem: so sai pelo proxy (07/12)
     ws = []; buf = b""
     async for ch in c.stream():
         if ch["type"] == "audio":
