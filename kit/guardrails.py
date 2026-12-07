@@ -144,7 +144,7 @@ def notas_gemini(pasta):
     gp = os.path.join(pasta, "avaliacao_gemini.md")
     if not os.path.exists(gp):
         return [], ""
-    g = open(gp).read()
+    g = open(gp, encoding="utf-8").read()
     n = [float(x.replace(",", ".")) for x in re.findall(r"Nota[^:\n]*:?\**\s*\**\s*(\d+(?:[.,]\d+)?)\s*/\s*10", g)]
     if not n:
         n = [float(x.replace(",", ".")) for x in re.findall(r"Nota de 0 a 10\**\s*:\s*\**\s*(\d+(?:[.,]\d+)?)", g, re.I)]
@@ -162,7 +162,7 @@ def gatilhos_qa(pasta):
     if re.search(r"erro grave|fato errado|ofensiv", txt, re.I) and not re.search(r"sem erro grave|nenhum erro grave|falso positivo", txt, re.I):
         g.append("Gemini citou erro grave")
     try:
-        m = json.load(open(os.path.join(pasta, "meta.json")))
+        m = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
     except Exception:
         m = {}
     if str(m.get("aposta", "")).lower().startswith("ousad"):
@@ -188,11 +188,11 @@ def sha256(caminho):
 def marca(pasta):
     """Grava o sha256 do upload.mp4 em agendado.json (rodar logo depois de agendar)."""
     ag = os.path.join(pasta, "agendado.json")
-    d = json.load(open(ag)) if os.path.exists(ag) else {}
+    d = json.load(open(ag, encoding="utf-8")) if os.path.exists(ag) else {}
     d["upload_sha256"] = sha256(os.path.join(pasta, "upload.mp4"))
     if os.path.exists(os.path.join(pasta, "upload_pt.mp4")):   # versão PT do IG/FB (07/12)
         d["upload_pt_sha256"] = sha256(os.path.join(pasta, "upload_pt.mp4"))
-    json.dump(d, open(ag, "w"), ensure_ascii=False, indent=1)
+    json.dump(d, open(ag, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("upload_sha256" + (" e upload_pt_sha256" if "upload_pt_sha256" in d else "") + " gravado(s) em", ag)
 
 
@@ -282,7 +282,7 @@ def checa(pasta, pilar=None):
     # 04/12: personagem flutuando/sem pernas repetiu no QA (M e H); o produtor do H não chamou o valida() do molde
     gen = os.path.join(pasta, "gen_cenas.py")
     if os.path.exists(gen):
-        (R.ok if "valida(" in open(gen).read() else R.aviso)("molde_valida", "gen_cenas.py sem valida() do molde (flutuando/rosto/legenda não checados)" if "valida(" not in open(gen).read() else "")
+        (R.ok if "valida(" in open(gen, encoding="utf-8").read() else R.aviso)("molde_valida", "gen_cenas.py sem valida() do molde (flutuando/rosto/legenda não checados)" if "valida(" not in open(gen, encoding="utf-8").read() else "")
     up = os.path.join(pasta, "upload.mp4")
     if os.path.exists(up):
         mb = os.path.getsize(up) / 1e6
@@ -304,14 +304,14 @@ def checa(pasta, pilar=None):
         _ag = os.path.join(pasta, "agendado.json"); _up = os.path.join(pasta, "upload.mp4")
         if os.path.exists(_ag) and os.path.exists(_up):
             try:
-                _h0 = json.load(open(_ag)).get("upload_sha256")
+                _h0 = json.load(open(_ag, encoding="utf-8")).get("upload_sha256")
             except Exception:
                 _h0 = None
             if _h0:
                 (R.ok if _h0 == sha256(_up) else R.falha)("upload_inalterado",
                     "igual ao agendado" if _h0 == sha256(_up) else "upload.mp4 mudou depois de agendado: reagende as 3 redes com o arquivo novo (falha do FB de 01/12)")
                 try:
-                    _h1 = json.load(open(_ag)).get("upload_pt_sha256")
+                    _h1 = json.load(open(_ag, encoding="utf-8")).get("upload_pt_sha256")
                 except Exception:
                     _h1 = None
                 _upt = os.path.join(pasta, "upload_pt.mp4")
@@ -332,7 +332,7 @@ def checa(pasta, pilar=None):
     mp = os.path.join(pasta, "meta.json")
     if os.path.exists(mp):
         try:
-            meta = json.load(open(mp))
+            meta = json.load(open(mp, encoding="utf-8"))
         except Exception as e:
             R.falha("meta.json", f"JSON inválido: {e}")
     tit = meta.get("titulo", "")
@@ -392,7 +392,7 @@ def checa(pasta, pilar=None):
     cp = os.path.join(pasta, "cenas.json")
     if os.path.exists(cp):
         try:
-            c0 = json.load(open(cp))["cenas"][0]
+            c0 = json.load(open(cp, encoding="utf-8"))["cenas"][0]
             ok1 = False
             for e in c0.get("elementos", []):
                 _tx0 = e.get("texto", "")
@@ -411,13 +411,13 @@ def checa(pasta, pilar=None):
     # fatos: pilar C e H precisam de 2 fontes por fato central (pelo menos 2 links)
     fp = os.path.join(pasta, "fatos.md")
     if os.path.exists(fp):
-        n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp).read())))
+        n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp, encoding="utf-8").read())))
         if pilar in ("C", "H", "M"):
             (R.ok if n >= 2 else R.falha)("fontes", f"{n} links em fatos.md (mín 2)")
 
     # escada de melhoria (30/11): todo vídeo declara a melhoria sobre o anterior
     try:
-        _m = json.load(open(os.path.join(pasta, "meta.json")))
+        _m = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
     except Exception:
         _m = {}
     (R.ok if str(_m.get("melhoria_aplicada", "")).strip() else R.falha)(
@@ -425,7 +425,7 @@ def checa(pasta, pilar=None):
 
     # 08 §2.2 (30/11, achado repetido do QA em ep020 e ep021): toda cena declara "lugar" e "liga_com"
     try:
-        _c = json.load(open(os.path.join(pasta, "cenas.json")))
+        _c = json.load(open(os.path.join(pasta, "cenas.json"), encoding="utf-8"))
         _sem = [i for i, sc in enumerate(_c.get("cenas", [])) if not (sc.get("lugar") and sc.get("liga_com"))]
         if _sem:
             _dura = os.path.basename(pasta.rstrip("/"))[:10] >= "2026-12-01"
@@ -439,7 +439,7 @@ def checa(pasta, pilar=None):
 
     # estilo visual (05/12): todo vídeo escolhe um estilo do catálogo (docs/sistema/10_ESTILOS_VISUAIS.md)
     try:
-        _cat = {e["id"] for e in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit2d", "estilos", "estilos.json")))["estilos"]}
+        _cat = {e["id"] for e in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit2d", "estilos", "estilos.json"), encoding="utf-8"))["estilos"]}
     except Exception:
         _cat = {"pipopop"}
     _est = str(_m.get("estilo", "")).strip()
@@ -482,7 +482,7 @@ def checa(pasta, pilar=None):
     # QA-Claude
     qp = os.path.join(pasta, "qa_claude.md")
     if os.path.exists(qp):
-        q = open(qp).read()
+        q = open(qp, encoding="utf-8").read()
         # vale o ÚLTIMO veredito do arquivo (reconferência depois da correção), sem diferenciar maiúsculas (26/11)
         vs = re.findall(r"VEREDITO[^:\n]*:\s*\**\s*(APROVA|CORRIGE|REPROVA)", q, re.I) or re.findall(r"^#.*?:\s*(APROVA|CORRIGE|REPROVA)\b", q, re.M)
         ver = vs[-1].upper() if vs else ""
@@ -508,7 +508,7 @@ def checa(pasta, pilar=None):
     # QA-Gemini: média das notas X / 10 e termos de erro grave
     gp = os.path.join(pasta, "avaliacao_gemini.md")
     if os.path.exists(gp):
-        g = open(gp).read()
+        g = open(gp, encoding="utf-8").read()
         notas = [float(x.replace(",", ".")) for x in re.findall(r"Nota[^:\n]*:?\**\s*\**\s*(\d+(?:[.,]\d+)?)\s*/\s*10", g)]
         if not notas:  # formato "Nota de 0 a 10: 9" (26/11)
             notas = [float(x.replace(",", ".")) for x in re.findall(r"Nota de 0 a 10\**\s*:\s*\**\s*(\d+(?:[.,]\d+)?)", g, re.I)]
@@ -524,7 +524,7 @@ def checa(pasta, pilar=None):
     imgd = os.path.join(pasta, "img")
     if os.path.isdir(imgd) and any(f.lower().endswith((".jpg", ".jpeg", ".png")) for f in os.listdir(imgd)):
         pv = os.path.join(imgd, "proveniencia.tsv")
-        ok = os.path.exists(pv) and re.search(r"\b(cc0|pdm|public domain|dom[ií]nio p[uú]blico|nasa)\b", open(pv).read(), re.I)
+        ok = os.path.exists(pv) and re.search(r"\b(cc0|pdm|public domain|dom[ií]nio p[uú]blico|nasa)\b", open(pv, encoding="utf-8").read(), re.I)
         (R.ok if ok else R.falha)("proveniencia", "licença registrada" if ok else "foto sem proveniencia.tsv com licença livre")
     return R
 

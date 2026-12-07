@@ -17,7 +17,7 @@ TETO = 14000
 
 def ler(p):
     try:
-        return open(os.path.join(RAIZ, p)).read()
+        return open(os.path.join(RAIZ, p), encoding="utf-8").read()
     except Exception:
         return ""
 
@@ -31,11 +31,11 @@ def secao(txt, titulo):
 def linha_video(fila, nome):
     p = os.path.join(fila, nome)
     try:
-        m = json.load(open(os.path.join(p, "meta.json")))
+        m = json.load(open(os.path.join(p, "meta.json"), encoding="utf-8"))
     except Exception:
         m = {}
     n, _ = guardrails.notas_gemini(p)
-    q = open(os.path.join(p, "qa_claude.md")).read() if os.path.exists(os.path.join(p, "qa_claude.md")) else ""
+    q = open(os.path.join(p, "qa_claude.md"), encoding="utf-8").read() if os.path.exists(os.path.join(p, "qa_claude.md")) else ""
     v = re.findall(r"VEREDITO[^:\n]*:\s*\**\s*(APROVA|CORRIGE|REPROVA)", q, re.I)
     qa = v[-1].upper() if v else ("dispensado" if "dispensado" in q.lower() else "-")
     ag = "sim" if tem_trabalho.agendado_ok(p) else "NÃO"
@@ -64,7 +64,7 @@ def gerar(fila, agora=None):
     out += ["## Decisões do Lucas", re.sub(r"^#.*\n", "", dec).strip(), ""]
     hs = sorted(glob.glob(os.path.join(RAIZ, "docs/diretor/handovers/*.md")))
     if hs:
-        h = open(hs[-1]).read()
+        h = open(hs[-1], encoding="utf-8").read()
         out += [f"## Último handover ({os.path.basename(hs[-1])})"]
         for s in ("Estado em uma frase", "Pendências", "1 lição"):
             c = secao(h, s)
@@ -88,5 +88,5 @@ if __name__ == "__main__":
     fila = sys.argv[1] if len(sys.argv) > 1 else "fila"
     saida = sys.argv[2] if len(sys.argv) > 2 else os.path.join(RAIZ, "docs/diretor/ESTADO.md")
     txt = gerar(fila, datetime.now(ZoneInfo("America/Sao_Paulo")).replace(tzinfo=None))
-    open(saida, "w").write(txt)
+    open(saida, "w", encoding="utf-8").write(txt)
     print(f"{saida}: {len(txt)} caracteres (~{len(txt)//4} tokens), teto {TETO}")

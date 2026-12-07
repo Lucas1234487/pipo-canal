@@ -25,7 +25,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 def agendado_ok(p):
     try:
-        a = json.load(open(os.path.join(p, "agendado.json")))
+        a = json.load(open(os.path.join(p, "agendado.json"), encoding="utf-8"))
     except Exception:
         return False
     return bool(a.get("youtube")) and bool(a.get("meta_ig_fb"))
@@ -42,7 +42,7 @@ def retries_pendentes(fila, agora):
     out = []
     for nome in sorted(os.listdir(fila)) if os.path.isdir(fila) else []:
         try:
-            a = json.load(open(os.path.join(fila, nome, "agendado.json")))
+            a = json.load(open(os.path.join(fila, nome, "agendado.json"), encoding="utf-8"))
         except Exception:
             continue
         for f in a.get("falhas", []):
@@ -66,7 +66,7 @@ def triagem(fila, agora):
     tv = os.path.join(fila, "_trava_producao.json")
     if os.path.exists(tv):
         try:
-            ini = datetime.fromisoformat(json.load(open(tv))["inicio"]).replace(tzinfo=None)
+            ini = datetime.fromisoformat(json.load(open(tv, encoding="utf-8"))["inicio"]).replace(tzinfo=None)
             out["trava_ativa"] = agora - ini < timedelta(hours=5)
         except Exception:
             out["trava_ativa"] = True  # trava ilegível: falha fechada (não produz)
@@ -84,7 +84,7 @@ def triagem(fila, agora):
                 out["produzir"].append(nome)  # só se ainda dá tempo (2 h de folga); amanhã é da madrugada
     out["retentar"] = retries_pendentes(fila, agora)
     try:
-        L = json.load(open(os.path.join(RAIZ, "docs", "diretor", "redes", "comentarios_pendentes.json")))
+        L = json.load(open(os.path.join(RAIZ, "docs", "diretor", "redes", "comentarios_pendentes.json"), encoding="utf-8"))
         out["comentarios_pendentes"] = sum(1 for x in L if not x.get("feito"))
     except Exception:
         pass

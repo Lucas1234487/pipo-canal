@@ -1,21 +1,15 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 06/12 13:23; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 07/12 07:56; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 8
+- produzir: ['2026-12-07_M', '2026-12-07_C', '2026-12-07_H'] · agendar: - · trava ativa: False · comentários pendentes: 8
 
-## Pauta (duas trilhas; regras em docs/sistema/09_BANCO_DE_PAUTAS.md)
-- M = atualidade: G1 pesquisa o assunto do momento todo dia (cite as marcas e nomes que o público conhece).
-- H e C saem do banco (dados/banco_pautas.jsonl), pela rotação abaixo; pode trocar por outra do banco ou nova, se passar no filtro de atenção (>= 7/10). `kit/gancho.py` cobra o bloco "pauta" no roteiro.json; `kit/pauta.py usar <id> <data>` ao pôr na fila.
-- 2026-12-06 H: [H-MUNDO] h-mundo-ultima-frase: Um mundo em que você ouve a última frase que cada pessoa vai te dizer na vida. Gancho: "Ele ouviu a última frase que a mãe ia dizer pra ele. Era uma bronca." Virada: Ele passa anos evitando a bronca; quando ela vem, é 'você esqueceu o casaco', aos noventa anos.
-- 2026-12-06 C: [C-ESE] c-ese-girar: E se a Terra parasse de girar por 1 segundo. Gancho: "Se a Terra parasse um segundo, você não para. Você sai voando." Virada: No equador você anda a uns 1.670 km/h sem sentir; a parada joga tudo para o leste.
-- 2026-12-07 H: [H-LENDA] h-lenda-loira: A Loira do Banheiro, contada como se fosse no banheiro da firma. Gancho: "Na escola você ria dela. Na firma, ela respondeu." Virada: Ela não aparece pra quem chama; aparece pra quem sempre deixa a torneira pingando, e só quer que alguém feche.
-- 2026-12-07 C: [C-CORPO] c-corpo-sono: O garoto que ficou 11 dias sem dormir (Randy Gardner, 1964). Gancho: "Ele ficou onze dias acordado. No fim, achava que era jogador famoso." Virada: Depois de tudo, ele dormiu umas 14 horas e acordou bem.
+## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
+- O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
+- O roteiro.json traz o bloco "pauta" {tema, tendencia {fonte, sinal}, atencao (5 notas, >= 7)}; `kit/gancho.py` cobra (FALHA no H e C, AVISO no M).
 
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-11-29_C | por que a areia queima e o mar não | seguro | 9.2 | APROVA | sim |
-| 2026-11-29_M | amigo secreto: alguém sempre tira o próprio nome (matemática | ousado | 8.8 | APROVA | sim |
 | 2026-11-30_C | por que o pernilongo zune no ouvido (cantada afinada) | seguro | 8.2 | APROVA | sim |
 | 2026-11-30_H | olhos pra frente parte 3: primatas e regra invertida | seguro | 6.3 | APROVA | sim |
 | 2026-11-30_M | promessa de ano novo funciona (46% x 4%) | ousado | 8.0 | APROVA | sim |
@@ -35,17 +29,12 @@
 | 2026-12-05_H | Duas pulseiras e um nome que some (pedido do Lucas, inspiraç | ousado | 6.2 | APROVA | sim |
 | 2026-12-05_M | GTA VI: curiosidades confirmadas (data, vendas do 1º dia seg | seguro | 5.4 | APROVA | sim |
 | 2026-12-06_C | Marie Curie: os cadernos dela ainda são radioativos, mais de | seguro | 7.9 | APROVA | sim |
-| 2026-12-06_H | Creepypasta de Natal: releitura da lenda urbana da 'estátua  | ousado | 6.0 | APROVA | sim |
 | 2026-12-06_M | 12.12 de 12/12/2026 e as promoções de Natal; o carrinho chei | seguro | 7.0 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
-- 04/12 (Lucas), PAUTAS DE SÁBADO 05/12, prioridade sobre o banco e a pesquisa G1 (produzir exatamente estas 3, estilo misto, slots padrão 17h52 C, 19h06 M, 20h37 H):
-  - C 05/12: o gato de Schrödinger (o experimento mental de 1935, o que ele quer mostrar e o que é mito). Fatos checados em 2 fontes.
-  - M 05/12: GTA VI, curiosidades. Só fatos confirmados pela Rockstar ou em 2 fontes confiáveis; boato marcado como boato; nada de data ou preço sem fonte. Sem imagem ou personagem do jogo desenhado igual (só referência e texto).
+- 06/12 (Lucas, via Órion) para 07/12: H 07/12: A Loira do Banheiro no banheiro da firma (pauta h-lenda-loira do banco; gancho 'Na escola você ria dela. Na firma, ela respondeu.'; virada: ela só aparece pra quem deixa a torneira pingando e só quer que alguém feche). OK do Lucas em 06/12 ao vivo. ATUALIZADO 06/12 (Lucas): TERROR DESLIGADO até o canal ter estética e voz próprias; contar como MISTÉRIO/LENDA LEVE, sem susto pesado, sem estética VHS/analog horror e sem neon synthwave (o H do Papai Noel em neon_cinema foi apagado, nota 2); estilo de mistério já usado com sucesso (ex.: o do Mary Celeste). Final sem verbo de pedido (comenta/compartilha/marca/manda pra quem): só pergunta ligada ao conteúdo ou convite a rever um detalhe real; meta de interação = envio e rever. Antes do render completo, o produtor renderiza 1 quadro de teste e o QA-Claude confere estilo, proporções e camadas; personagem humano com folha de poses. Pipo nunca sobre o corpo de ninguém.
   - H 05/12: história inspirada em Your Name (Kimi no Na wa), paráfrase com personagens e lugares próprios, sem nomes nem visual do filme. Primeira fala exata: "Qual o seu nome?", logo seguida de "Ele não lembrava o nome dela". No lugar da fita, um par de pulseiras, uma para cada um. Capricho na animação das pulseiras (brilho, cor, o momento em que as duas se encontram). O final não tem conclusão e emenda de volta na pergunta "Qual o seu nome?" do começo, fechando o loop, como no Midas.
 - 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS. 05/12 (Lucas): a grade padrão voltou a ser a ORIGINAL de 26/11: seg-qui 12h07, 18h33, 21h17; sex 11h37, 17h04, 20h43; sáb 10h41, 15h52, 19h06; dom 11h13, 15h38, 19h09.
-- 30/11: publicar o ep019 (H parte 3 da série olhos pra frente, hoje na reserva) num slot de 30/11 ou num slot extra, marcado abaixo_do_qa; corrigir antes o que o QA pediu em CORRIGE. Fecha a série.
-- Série H em 3 partes, dias seguidos (parte 1 = ep013, 26/11; parte 2 = ep015, 28/11 19h06 (o H de 27/11 não saiu); parte 3 = próximo H, 29/11): "E se os animais tivessem olhos pra frente?" (cotidiano, dinossauros, evolução até a sociedade). Brief completo em docs/diretor/series/olhos_pra_frente.md.
 
 ## Pautas usadas (últimas 12)
 | Data | Vídeo | Pauta |
@@ -66,11 +55,11 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 
 | Data | Decisão | Opções | Recomendação do Diretor | Alternativa enquanto isso | Status |
 |---|---|---|---|---|---|
-| 26/11 | Limite do Metricool grátis (20 posts/mês, por rede) | A) Starter, cerca de US$ 25/mês, sem limite; B) API direta grátis do YouTube e da Meta (o Lucas cria as chaves uma vez, ~15 min com o Claude guiando no Chrome); C) depender do Chrome dele aberto | B (grátis e funciona sem o PC); A se quiser zero manutenção | Metricool só para os vídeos novos do YouTube e Instagram; resto pelo Chrome quando ele estiver aberto | aberta |
+| 26/11 | Limite do Metricool grátis (20 posts/mês, por rede) | A) Starter, cerca de US$ 25/mês, sem limite; B) API direta grátis do YouTube e da Meta (o Lucas cria as chaves uma vez, ~15 min com o Claude guiando no Chrome); C) depender do Chrome dele aberto | B (grátis e funciona sem o PC); A se quiser zero manutenção | Metricool só para os vídeos novos do YouTube e Instagram; resto pelo Chrome quando ele estiver aberto | FEITO: B (Lucas criou as chaves do YouTube e da Meta em 05/12; ficam fora do repo) |
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0031_2026-12-06_producao.md)
+## Último handover (0036_2026-12-07_orion-aposentadoria.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -81,18 +70,13 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 
 ## Lições vivas do Diretor
 Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim.
-- 24/11 noite: o Lucas avalia bem quando vê tudo numa página com Gostei/Talvez/Não gostei e copia a resposta. Repetir sempre que o motor ganhar coisa nova (página "PipoPop: o que fica").
-- 24/11: pedido de paródia de pessoa real/futebol ("Neymaro") recusado com alternativa; explicar o porquê em uma linha.
-- 26/11: 10 agentes em paralelo estouraram o limite de 5 h da conta (3 paradas no dia). Um vídeo por vez, organizadores mecânicos no modelo leve, e checar o horário do reset antes de abrir uma leva grande.
-- 28/11 (ep015 H): 215 palavras na voz Antonio deram 81 s (2,7 palavras/s), não 65. Para H de 45-65 s, roteiro com até ~170 palavras e rate +10%; conte antes de mandar ao produtor.
-- 29/11 (ep019 H parte 3, reincidiu "parte 2/3 derruba"): Gemini 6,6 e 6,0 < 7 bloqueou o H. Falar "Parte três" no 4º segundo e repetir gag (café, agulha) derruba quem chega novo; série em Shorts: cada parte tem que se sustentar sozinha, "parte N" só pequeno na tela, nunca na fala do início.
-- 30/11: produtor Sonnet gasta ~300k tokens reescrevendo gen_cenas.py do zero; o Gemini pro está sem cota (use --modelo gemini-3.6-flash ou 2.5-flash) e erra leitura de legenda; o QA-Claude derrubou 3 falsos positivos dele e achou o som ruim do M que o Gemini não viu.
-- 01/12: o produtor reencoda o upload.mp4 sozinho e esquece o 720x1280/3,8 MB (correção C saiu 1080p 80 MB): todo brief de produtor/correção exige "ffprobe + guardrails de dentro de fila/" no fim. Roteirista Opus custou só ~85k por vídeo e entregou H forte; o gasto está nos produtores (200-400k por vídeo com correção).
-- 02/12: nunca `git add -A` na fila: o produtor deixou frames/ (3 GB) na pasta e o push travou; mande gerar pesados em /tmp/claude-0/heavy e só adicione a pasta do vídeo. SendMessage ao produtor que já tem o contexto é mais barato que produtor novo para 1 ajuste (quadro 1, guardrails).
-- 02/12 (Lucas): aprovei H com "resíduos de gosto" e o Lucas achou o gráfico péssimo (cachorro, patas, bebê). Bicho/personagem novo sem teste de poses não vai ao ar: peça a folha de poses antes do render e aborte o abaixo_do_qa quando o defeito é de desenho, não de gosto.
-- 02/12 (ciclo 01): no Instagram o horário pesa mais que o pilar e que a nota do Gemini. Das 19h em diante, 6 de 7 reels passaram de 1.000 views; antes das 17h, 0 de 6. A nota do Gemini teve correlação -0,42 com as views (n=18): ela é portão de erro, não previsão de alcance. Julgar a escada pelos números das redes.
-- 02/12 (ciclo 02): no Studio, os shorts que mais ficaram (60-68%) abriam falando com quem assiste + contradição + rosto assustado no quadro 0; os piores (28-45%) com número, ordem ou infográfico. Rode `kit/gancho.py` em todo roteiro (E3). A semanal de 06/12 julga E1 e E2; E3 em 09/12 (ler "stayed to watch" no Studio pelo Chrome pessoal).
-- 02/12 (ciclo 03): no Studio, todo short faz ~1,1 mil views no 1º dia e depois zera; nenhuma métrica nossa separa quem fura (estamos abaixo da régua em tudo). % visto cai com a duração (-0,69). E4: C/M de 18-26 s em loop (gancho.py cobra 62 palavras). Julgar em 11/12. Não mexer em duração do H nem em abertura antes disso.
-- 02/12 (pauta, Lucas): sopa de pedra e cão de Gelert foram "nada a ver": lenda de domínio público que ninguém conhece é morna, não segura. H e C saem do banco (docs/sistema/09_BANCO_DE_PAUTAS.md) com atenção >= 
+- 03/12 (Lucas): estilo misto vale já na vigia de 03/12 (ele perguntou por que o C saiu no antigo; não forçar classico) (kit2d/estilo.py; `PIPO_ESTILO=classico` volta ao antigo). Lugar fora dos moldes C/M/H ainda sai no visual antigo (handover 0023): passe para misto_cen.py antes de usar. Objeto novo de vídeo (ex.: kit2d/oxigenio.py) vai para o main no mesmo dia, senão o próximo não consegue refazer.
+- 04/12: os 3 produtores passaram de 150 mil e o dia fez ~1,6 mi em agentes; o gasto é redesenhar gente e apoio. Antes de elenco/lugar novo, pôr personagem pronto no molde; limitar a 1 lugar novo por dia.
+- 05/12: o limite semanal acabou no meio da produção (reset sáb 8h); a vigia salvou M e H. Fim de semana de limite: produzir primeiro o mais barato e deixar reserva quando houver folga.
+- 06/12 (Lucas): reprovou C raptor e H por tema fraco, proporção, Pipo sobre o peito e camadas. Ao refazer: tabela de alturas em px por elemento antes do render, Pipo ao lado, história com sentido contínuo. Tema interessante vence truque de estilo. Gemini com busca em 429: use WebSearch.
+- 06/12 (Lucas, nota 2): H creepypasta Papai Noel (neon_cinema) apagado: Buffer removido, Metricool virou rascunho (id 456604601). Lição: creepypasta em neon synthwave e personagem humano genérico não funcionam; testar o estilo num quadro e mostrar ao Lucas antes de produzir H novo.
+- 06/12 (Órion): retomar 6 agentes em paralelo, cada um já com 150-200k de contexto, estourou o limite de 5 h (reincidência da lição de 26/11). Rodada nova de debate = agentes NOVOS e enxutos, no máximo 3 por vez; nunca retomar agente grande só para tarefa nova.
+- 07/12 (Lucas, bronca): o Diretor parou a produção dizendo que o TTS estava bloqueado, testando o edge_tts cru em vez do kit/tts.py que já funcionava. Regra: nunca declarar bloqueio por validação própria; use o caminho que já funcionou; só pare após 2 tentativas reais, com o erro exato.
 
-[CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
+## Sob demanda (não leia na posse)
+Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/
