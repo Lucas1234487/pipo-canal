@@ -9,6 +9,7 @@ import numpy as np
 from estilos import comum as K
 from estilos.comum import W, H, CHAO_Y, MARG, papel, hexc, mix, escurece, clareia
 from estilo import texto, pts_elipse, INK, clamp, ease_in_out
+from estilos import investigacao_lugares as IL      # sala | quadro | livraria | escritorio (H 07/12, Voynich)
 
 PALETA = ["#2C3A3F", "#B98B5A", "#F4EBD0", "#C0392B", "#F2D16B", "#3C6E8F", "#6B4A2B", "#1E1A22"]
 FONTE = ("Fredoka", 700)
@@ -123,6 +124,8 @@ def _linha(ctx, a, b, u, sag=26):
 
 def fundo(ctx, t, cena):
     lugar = cena.get("lugar") or "sala_detetive"
+    if IL.tipo(lugar):
+        return IL.FUNDOS[IL.tipo(lugar)][0](ctx, t, cena)
     porao = lugar == "porao"
     K.gradiente_v(ctx, -MARG, CHAO_Y, "#1F2A2E" if not porao else "#2A2A30", "#34464C" if not porao else "#3A3A44")
     ctx.save(); ctx.rectangle(-MARG, -MARG, W + 2 * MARG, CHAO_Y + MARG); ctx.clip()
@@ -177,6 +180,8 @@ def fundo(ctx, t, cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    if IL.tipo((cena or {}).get("lugar")):
+        return IL.FUNDOS[IL.tipo(cena["lugar"])][1](ctx, t, camada, cena)
     if camada == "fundo":
         K.vinheta(ctx, 0.42, (0.02, 0.02, 0.04))
     elif camada == "primeiro_plano":     # mesa de detetive na frente: tampo (superficie de apoio) + frente escura
@@ -203,3 +208,6 @@ def invest_caixa(ctx, st, t, pal, seed):
 
 OBJETOS = {"invest_caixa": invest_caixa}
 BASE_SOMBRA = {"invest_caixa": (0, 125)}
+
+OBJETOS.update(IL.OBJETOS)
+BASE_SOMBRA.update(IL.BASE_SOMBRA)

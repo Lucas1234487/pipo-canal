@@ -413,6 +413,57 @@ def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
         import natal_m
         natal_m.pipo_segura(c, st, cor, ombro, mao_r, dy, _m_tubo, _m_luva)
         return
+    if segura == "lupa":   # (07/12, H Voynich) um braco erguido segura a lupa pelo cabo; o outro balanca. `lupa_lado` -1 (esq da tela) ou 1.
+        sx0 = -1 if st.get("lupa_lado", -1) < 0 else 1
+        bal = math.sin(st.get("_t", 0.0) * 2.4) * 5
+        hx, hy = sx0 * (ox + 92), oy - 14 + bal * 0.5
+        _m_tubo(c, [(sx0 * ox, oy), (sx0 * (ox + 62), oy + 62), (hx, hy)], 28, cor)
+        k = 1.0
+        cabo_x, cabo_y = hx - sx0 * 54 * k, hy - 96 * k   # cabo inclinado para dentro e para cima; lente no fim
+        _m_tubo(c, [(hx, hy), ((hx + cabo_x) / 2, (hy + cabo_y) / 2), (cabo_x, cabo_y)], 15, (0.42, 0.27, 0.15))
+        lx, ly = cabo_x - sx0 * 22, cabo_y - 52
+        c.new_path(); _m_ell(c, lx, ly, 72, 72); c.set_source_rgb(*INK); c.fill()
+        c.new_path(); _m_ell(c, lx, ly, 62, 62); c.set_source_rgb(0.29, 0.21, 0.15); c.fill()
+        c.new_path(); _m_ell(c, lx, ly, 50, 50); c.set_source_rgba(0.81, 0.90, 0.94, 0.8); c.fill()
+        c.new_path(); _m_ell(c, lx - 16, ly - 18, 17, 10); c.set_source_rgba(1, 1, 1, 0.9); c.fill()
+        _m_luva(c, hx, hy, mao_r, -sx0 * 0.3, aponta=False)
+        ex, ey = -sx0 * (ox + 40), oy + 64 + bal * 0.5
+        _m_tubo(c, [(-sx0 * ox, oy), (ex, ey), (-sx0 * (ox + 36), oy + 126 + bal)], 28, cor)
+        _m_luva(c, -sx0 * (ox + 36), oy + 134 + bal, mao_r, math.pi - sx0 * 0.25)
+        return
+    if segura == "lapis":   # (07/12, H Voynich T6) um braco estendido oferece um lapis grande (ponta para cima e para fora); o outro balanca. `lapis_lado` -1 (esq da tela) ou 1.
+        sx0 = -1 if st.get("lapis_lado", -1) < 0 else 1
+        bal = math.sin(st.get("_t", 0.0) * 2.4) * 5
+        hx, hy = sx0 * (ox + 150), oy - 40 + bal * 0.5
+        _m_tubo(c, [(sx0 * ox, oy), (sx0 * (ox + 80), oy + 12), (hx, hy)], 28, cor)
+        c.save(); c.translate(hx + sx0 * 6, hy - 6); c.rotate(sx0 * math.radians(28))   # lapis quase em pe, inclinado para fora
+        L, Wd = 460, 52
+        c.new_path(); c.rectangle(-Wd / 2 - 5, -L * 0.62 - 5, Wd + 10, L * 0.82 + 10); c.set_source_rgb(*INK); c.fill()
+        c.new_path(); c.move_to(-Wd / 2 - 5, -L * 0.62); c.line_to(0, -L * 0.62 - 66); c.line_to(Wd / 2 + 5, -L * 0.62); c.close_path(); c.set_source_rgb(*INK); c.fill()
+        c.new_path(); c.rectangle(-Wd / 2, -L * 0.62, Wd, L * 0.82 - 36); c.set_source_rgb(0.96, 0.78, 0.18); c.fill()              # corpo amarelo
+        c.new_path(); c.rectangle(-Wd / 2 + 6, -L * 0.62, 7, L * 0.82 - 36); c.set_source_rgba(1, 0.95, 0.6, 0.8); c.fill()           # brilho
+        c.new_path(); c.move_to(-Wd / 2, -L * 0.62); c.line_to(0, -L * 0.62 - 58); c.line_to(Wd / 2, -L * 0.62); c.close_path(); c.set_source_rgb(0.93, 0.78, 0.55); c.fill()  # madeira da ponta
+        c.new_path(); c.move_to(-9, -L * 0.62 - 38); c.line_to(0, -L * 0.62 - 62); c.line_to(9, -L * 0.62 - 38); c.close_path(); c.set_source_rgb(0.22, 0.18, 0.2); c.fill()      # grafite
+        c.new_path(); c.rectangle(-Wd / 2, L * 0.2 - 36, Wd, 18); c.set_source_rgb(0.7, 0.72, 0.76); c.fill()                         # virola
+        c.new_path(); c.rectangle(-Wd / 2, L * 0.2 - 18, Wd, 18); c.set_source_rgb(0.93, 0.45, 0.5); c.fill()                         # borracha
+        c.restore()
+        _m_luva(c, hx, hy, mao_r, -sx0 * 0.3, aponta=False)
+        ex, ey = -sx0 * (ox + 40), oy + 64 + bal * 0.5
+        _m_tubo(c, [(-sx0 * ox, oy), (ex, ey), (-sx0 * (ox + 36), oy + 126 + bal)], 28, cor)
+        _m_luva(c, -sx0 * (ox + 36), oy + 134 + bal, mao_r, math.pi - sx0 * 0.25)
+        return
+    if segura == "paginas":   # as DUAS maos erguem duas folhas (u 0..1: a de tras desliza ate a mancha casar), vistas de frente. paginas_k (tamanho), paginas_y (centro), paginas_mao (x das maos), paginas_dy (maos abaixo do centro)
+        import estilos.mapa_lugares as IL      # duas_paginas do estilo mapa_antigo (as duas metades da mancha casam)
+        py = st.get("paginas_y", -400); pk = st.get("paginas_k", 2.2); pm = st.get("paginas_mao", 150); pdy = st.get("paginas_dy", 30)
+        for sx in (-1, 1):
+            hx, hy = sx * pm, py + pdy
+            _m_tubo(c, [(sx * ox, oy), (sx * (ox + 70), (oy + hy) / 2), (hx, hy)], 28, cor)
+        c.save(); c.translate(0, py); c.scale(pk, pk)
+        IL.duas_paginas(c, {"u": st.get("u", 0.0)}, st.get("_t", 0.0), None, 5)
+        c.restore()
+        for sx in (-1, 1):
+            _m_luva(c, sx * pm, py + pdy, mao_r, -sx * 1.2)
+        return
     if segura == "celular":
         cy = 120 + dy
         for sx in (-1, 1):
