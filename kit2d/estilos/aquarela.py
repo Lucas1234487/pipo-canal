@@ -178,3 +178,17 @@ BASE_SOMBRA = {"vaso_aquarela": (0, 70)}
 from estilos import aquarela_lugares as LA      # noqa: E402 (depois das funcoes que ele importa)
 OBJETOS.update(LA.OBJETOS)
 BASE_SOMBRA.update(LA.BASE_SOMBRA)
+# curral de renas e corte do olho (C 08/12, olho de rena): aquarela_artico.py
+from estilos import aquarela_artico as AR      # noqa: E402
+LA.LUGARES = LA.LUGARES + AR.LUGARES
+LA.FUNDOS.update(AR.FUNDOS)
+OBJETOS.update(AR.OBJETOS)
+BASE_SOMBRA.update(AR.BASE_SOMBRA)
+_frente_orig = LA.frente
+
+
+def _frente_ar(ctx, t, cena):
+    return AR.frente(ctx, t, cena) or _frente_orig(ctx, t, cena)
+
+
+LA.frente = _frente_ar
