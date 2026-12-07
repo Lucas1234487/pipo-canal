@@ -1,0 +1,1140 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_inverno: curral de renas no Artico noruegues em aquarela, cerca de madeira, betulas, neve, colinas, crepusculo azul de inverno",
+   "liga_com": "T1 Your eyes stay one color. Reindeer eyes don't. (QUADRO 0: Nils surpreso, lanterna acesa, os olhos da rena ja AZUIS no feixe; Pipo espiga espia atras do monte de neve)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.4278,
+     "y": 0.5062,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz da lanterna de cabeca (e luz, sem apoio)",
+     "dx": 162.90530612244902,
+     "dy": 276.84428571428566,
+     "larg": 70,
+     "forca": 1.0,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "nils",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A8432E",
+     "calca": "#2E3440",
+     "sapato": "#3A2E2E",
+     "manga": "longa",
+     "bone": "#7A7A80"
+    },
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.6888,
+     "escala": 0.768,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "rena",
+     "vista": "perfil",
+     "sombra": true,
+     "azul": 1.0,
+     "brilho": 1.0,
+     "pupila_aberta": 0.8,
+     "olhar": "esq",
+     "espelha": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.35,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 16,
+       "dur": 0.4
+      }
+     ],
+     "sobrancelha": 0.9,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "monte_neve",
+     "x": 0.1991,
+     "y": 0.7833,
+     "escala": 0.5153,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "lanterna_nils",
+     "tipo": "feixe_lanterna",
+     "x": 0.4333,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "lanterna presa no gorro do Nils",
+     "dx": 0,
+     "dy": 0,
+     "forca": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "t_inverno",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.26,
+     "texto": {
+      "en": "WINTER EYES\nRIGHT NOW",
+      "pt": "OLHO DE INVERNO\nAGORA"
+     },
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.02,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_verao: o MESMO curral no verao, grama verde, betulas com folha, sol da meia-noite dourado no horizonte",
+   "liga_com": "T2 So in summer, under the midnight sun, they glow gold (o MESMO curral no verao; olhos DOURADOS, galhada de veludo; Nils de camiseta; Pipo aperta os olhos, lanterna inutil)",
+   "zoom": 1.2,
+   "cx": 0.47,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "nils",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E7A4A",
+     "calca": "#2E3440",
+     "sapato": "#3A2E2E",
+     "manga": "curta"
+    },
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.6888,
+     "escala": 0.768,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "rena",
+     "vista": "perfil",
+     "sombra": true,
+     "azul": 0.0,
+     "brilho": 1.0,
+     "veludo": 1.0,
+     "pupila_aberta": 0.2,
+     "olhar": "camera",
+     "espelha": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.42,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "triste",
+       "dur": 0.1
+      }
+     ],
+     "palpebra": 0.5,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t_verao",
+     "tipo": "texto",
+     "x": 0.47,
+     "y": 0.26,
+     "texto": {
+      "en": "SUMMER: GOLD",
+      "pt": "VERÃO: DOURADO"
+     },
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.42,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.02,
+     "faz": "pan",
+     "para": [
+      0.53,
+      0.56
+     ],
+     "dur": 3.23
+    }
+   ]
+  },
+  {
+   "em": 6.25,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_noite: o mesmo curral de neve a noite, noite azul fechada, neve caindo",
+   "liga_com": "T3 But in winter, after months of darkness (volta ao inverno, noite; a mancha azul varre o quadro e os olhos da rena passam do dourado ao azul; Pipo nervosa, inflando)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.4278,
+     "y": 0.5062,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz da lanterna de cabeca (e luz, sem apoio)",
+     "dx": 162.90530612244902,
+     "dy": 276.84428571428566,
+     "larg": 70,
+     "forca": 1.0,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "nils",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "bracos_cruzados",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A8432E",
+     "calca": "#2E3440",
+     "sapato": "#3A2E2E",
+     "manga": "longa",
+     "bone": "#7A7A80"
+    },
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.6888,
+     "escala": 0.768,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.13,
+       "faz": "muda",
+       "prop": "azul",
+       "para": 1.0,
+       "dur": 1.4,
+       "curva": "suave"
+      }
+     ],
+     "especie": "rena",
+     "vista": "perfil",
+     "sombra": true,
+     "azul": 0.0,
+     "brilho": 1.0,
+     "pupila_aberta": 0.3,
+     "olhar": "esq",
+     "espelha": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.25,
+       "faz": "escala",
+       "para": 0.2311,
+       "dur": 2.4299999999999997,
+       "curva": "suave"
+      }
+     ],
+     "sobrancelha": 0.9,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "lanterna_nils",
+     "tipo": "feixe_lanterna",
+     "x": 0.4333,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "lanterna presa no gorro do Nils",
+     "dx": 0,
+     "dy": 0,
+     "forca": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "onda_aquarela",
+     "tipo": "onda_aquarela",
+     "x": 1.9,
+     "y": 0.5729,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.45,
+       "faz": "move",
+       "para": [
+        -1.0,
+        0.5729
+       ],
+       "dur": 2.2299999999999995,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "mancha de tinta que atravessa a tela (efeito)",
+     "alfa": 0.55,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.25,
+     "faz": "zoom",
+     "para": 1.35,
+     "dur": 2.4299999999999997
+    }
+   ]
+  },
+  {
+   "em": 8.68,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_noite: o mesmo curral de neve a noite, noite azul fechada, neve caindo",
+   "liga_com": "T4 they turn deep blue. (close na cabeca da rena de frente, olhos azul-escuros brilhando; a Pipo ESTOURA em 'deep blue' e vira pipoca, na neve do canto)",
+   "zoom": 1.5,
+   "cx": 0.56,
+   "cy": 0.72,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.5926,
+     "y": 0.6794,
+     "escala": 0.8558,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "rena",
+     "vista": "frente",
+     "sombra": true,
+     "azul": 1.0,
+     "olho_cor": "#2B5FC9",
+     "brilho": 1.0,
+     "pupila_aberta": 0.9,
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4074,
+     "y": 0.9077,
+     "escala": 0.2311,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.12,
+       "faz": "estoura",
+       "som": "estouro"
+      },
+      {
+       "em": 9.17,
+       "faz": "pula",
+       "altura": 0.05,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.0,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t_azul",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.5086,
+     "texto": {
+      "en": "WINTER: BLUE",
+      "pt": "INVERNO: AZUL"
+     },
+     "tam": 32,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.48,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.68,
+     "faz": "zoom",
+     "para": 1.75,
+     "dur": 1.1899999999999995
+    }
+   ]
+  },
+  {
+   "em": 9.87,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "olho_corte: corte do olho da rena em aquarela, olho gigante sobre uma faixa de neve, noite azul",
+   "liga_com": "T5 The pupils stay wide open so long (corte do olho gigante, pupila abre e fica TRAVADA aberta; 3 luas passam; Pipo embaixo, na neve, ilumina o olho)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "faixa_neve",
+     "tipo": "faixa_neve",
+     "x": 0.5,
+     "y": 0.8245,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "luas",
+     "tipo": "luas",
+     "x": 0.8148,
+     "y": 0.1719,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.87,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.1719
+       ],
+       "dur": 3.8000000000000007,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "luas no ceu (nada de apoio)",
+     "sombra": false
+    },
+    {
+     "id": "olho_gigante",
+     "tipo": "olho_gigante",
+     "x": 0.5556,
+     "y": 0.7526,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.71,
+       "faz": "muda",
+       "prop": "abre",
+       "para": 1.0,
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "olho em corte (ilustracao apoiada na faixa de neve)",
+     "abre": 0.15,
+     "sombra": false
+    },
+    {
+     "id": "espelho_tapetum",
+     "tipo": "espelho_tapetum",
+     "x": 0.5556,
+     "y": 0.7526,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "camada do fundo do olho (ilustracao do corte)",
+     "aperta": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7499,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 1.1,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.1991,
+     "y": 0.7135,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "luz da lanterna da Pipo (e luz)",
+     "dx": 120,
+     "dy": -300,
+     "larg": 55,
+     "forca": 0.85,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.87,
+     "faz": "zoom",
+     "para": 1.1,
+     "dur": 2.3000000000000007
+    }
+   ]
+  },
+  {
+   "em": 12.17,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "olho_corte: corte do olho da rena em aquarela, olho gigante sobre uma faixa de neve, noite azul",
+   "liga_com": "T6 pressure builds and squeezes the mirror behind the eye (as setas apertam; o espelho de fibras passa de dourado espacado a azul apertado)",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "faixa_neve",
+     "tipo": "faixa_neve",
+     "x": 0.5,
+     "y": 0.8245,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "olho_gigante",
+     "tipo": "olho_gigante",
+     "x": 0.5556,
+     "y": 0.7526,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "olho em corte (ilustracao apoiada na faixa de neve)",
+     "abre": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "espelho_tapetum",
+     "tipo": "espelho_tapetum",
+     "x": 0.5556,
+     "y": 0.7526,
+     "escala": 1.2,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.73,
+       "faz": "muda",
+       "prop": "aperta",
+       "para": 1.0,
+       "dur": 1.1,
+       "curva": "suave",
+       "som": "pop2"
+      }
+     ],
+     "flutua": "camada do fundo do olho (ilustracao do corte)",
+     "aperta": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7499,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.13,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "o",
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "setas_pressao",
+     "tipo": "setas_pressao",
+     "x": 0.5556,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      }
+     ],
+     "flutua": "setas graficas de pressao (nada de apoio)",
+     "sombra": false
+    },
+    {
+     "id": "t_aperta",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2231,
+     "texto": {
+      "en": "PRESSURE SQUEEZES\nTHE MIRROR",
+      "pt": "A PRESSÃO\nAPERTA O ESPELHO"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 12.17,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 2.7799999999999994
+    }
+   ]
+  },
+  {
+   "em": 14.95,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_noite: o mesmo curral de neve a noite, noite azul fechada, neve caindo",
+   "liga_com": "T7 Blue bounces more light around in the dark. (volta ao curral; noite quase preta, a lanterna do Nils APAGADA, so os olhos azuis da rena brilham; ela anda ate o liquen)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.4278,
+     "y": 0.5062,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz da lanterna de cabeca (e luz, sem apoio)",
+     "dx": 162.90530612244902,
+     "dy": 276.84428571428566,
+     "larg": 70,
+     "forca": 0.0,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "monte_neve",
+     "x": 0.1806,
+     "y": 0.7833,
+     "escala": 0.5153,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "liquen",
+     "tipo": "liquen",
+     "x": 0.463,
+     "y": 0.7812,
+     "escala": 0.6756,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "nils",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A8432E",
+     "calca": "#2E3440",
+     "sapato": "#3A2E2E",
+     "manga": "longa",
+     "bone": "#7A7A80"
+    },
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.6888,
+     "escala": 0.768,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.95,
+       "faz": "move",
+       "para": [
+        0.7037,
+        0.7708
+       ],
+       "dur": 2.37,
+       "curva": "suave"
+      },
+      {
+       "em": 16.52,
+       "faz": "muda",
+       "prop": "cabeca_baixa",
+       "para": 0.8,
+       "dur": 0.7
+      }
+     ],
+     "especie": "rena",
+     "vista": "perfil",
+     "sombra": true,
+     "azul": 1.0,
+     "brilho": 1.0,
+     "pupila_aberta": 0.9,
+     "olhar": "esq",
+     "expressao": "feliz",
+     "anda": true,
+     "espelha": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2102,
+     "y": 0.7812,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "lanterna_nils",
+     "tipo": "feixe_lanterna",
+     "x": 0.4333,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "lanterna presa no gorro do Nils",
+     "dx": 0,
+     "dy": 0,
+     "forca": 0.0,
+     "sombra": false
+    }
+   ],
+   "brilho": 0.7
+  },
+  {
+   "em": 17.52,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_noite: o mesmo curral de neve a noite, noite azul fechada, neve caindo",
+   "liga_com": "T8 Pipo tried it all night. (zoom ate a Pipo na beira da poca congelada: pisca forte duas vezes, o reflexo nao muda; Nils e rena seguem onde estavam)",
+   "zoom": 1.6,
+   "cx": 0.34,
+   "cy": 0.76,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "monte_neve",
+     "tipo": "monte_neve",
+     "x": 0.1991,
+     "y": 0.7833,
+     "escala": 0.5151,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "poca_congelada",
+     "tipo": "poca_congelada",
+     "x": 0.3333,
+     "y": 0.8021,
+     "escala": 1.1825,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.1991,
+     "y": 0.7396,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz da lanterna da Pipo (e luz)",
+     "dx": 130,
+     "dy": 120,
+     "larg": 40,
+     "forca": 0.9,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1991,
+     "y": 0.7708,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.82,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 18.02,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.0,
+       "dur": 0.1
+      },
+      {
+       "em": 18.37,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 18.57,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.0,
+       "dur": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "acessorio": "lanterna_cabeca"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.52,
+     "faz": "zoom",
+     "para": 1.9,
+     "dur": 1.4100000000000001
+    }
+   ]
+  },
+  {
+   "em": 18.93,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "curral_inverno: curral de renas no Artico noruegues em aquarela, cerca de madeira, betulas, neve, colinas, crepusculo azul de inverno",
+   "liga_com": "T9 Turns out (corte seco para o quadro 0 igual: Nils surpreso, rena de olhos azuis no feixe; Pipo pipoca aponta os olhos da rena e ergue a sobrancelha; pergunta na tela)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "feixe_lanterna",
+     "tipo": "feixe_lanterna",
+     "x": 0.4278,
+     "y": 0.5062,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "luz da lanterna de cabeca (e luz, sem apoio)",
+     "dx": 162.90530612244902,
+     "dy": 276.84428571428566,
+     "larg": 70,
+     "forca": 1.0,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "monte_neve",
+     "x": 0.1991,
+     "y": 0.7833,
+     "escala": 0.5153,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "poca_congelada",
+     "tipo": "poca_congelada",
+     "x": 0.3194,
+     "y": 0.8099,
+     "escala": 1.1843,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "nils",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A8432E",
+     "calca": "#2E3440",
+     "sapato": "#3A2E2E",
+     "manga": "longa",
+     "bone": "#7A7A80"
+    },
+    {
+     "id": "rena",
+     "tipo": "bicho",
+     "x": 0.7407,
+     "y": 0.6888,
+     "escala": 0.768,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "rena",
+     "vista": "perfil",
+     "sombra": true,
+     "azul": 1.0,
+     "brilho": 1.0,
+     "pupila_aberta": 0.8,
+     "olhar": "esq",
+     "espelha": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2176,
+     "y": 0.7838,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 1.1,
+     "boca": "sorriso_torto",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      -0.45
+     ],
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "lanterna_nils",
+     "tipo": "feixe_lanterna",
+     "x": 0.4333,
+     "y": 0.5104,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "lanterna presa no gorro do Nils",
+     "dx": 0,
+     "dy": 0,
+     "forca": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2475,
+     "texto": {
+      "en": "What color were its eyes\nin the first shot?",
+      "pt": "De que cor estava o olho dela\nno primeiro quadro?"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 18.95,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   2.9,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.13,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   8.56,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.75,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.83,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.4,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   5.42,
+   0.25
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_03.ogg",
+   18.93,
+   0.3
+  ]
+ ],
+ "estilo": "aquarela"
+}

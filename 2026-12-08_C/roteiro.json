@@ -1,0 +1,155 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-EmmaMultilingualNeural",
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Reindeer eyes are gold in summer and turn deep blue in winter",
+ "titulo": "Reindeer eyes turn blue in winter. Yours can't.",
+ "titulo_pt": "O olho da rena fica azul no inverno. O seu, não.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#reindeer",
+  "#WeirdAnimals",
+  "#AnimalFacts"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#rena",
+  "#bichos",
+  "#curiosidades"
+ ],
+ "pauta": {
+  "tema": "Reindeer eyes change color with the seasons: gold in summer, deep blue in winter (eye pressure squeezes the mirror behind the retina)",
+  "genero": "weird-animals",
+  "tendencia": {
+   "fonte": "Seasonal (Christmas week) + National Geographic / Live Science coverage of Proc. R. Soc. B 2013",
+   "sinal": "seasonal Christmas signal, medium; old study, not 2026 news (docs/diretor/pesquisa_0812.md, C1)"
+  },
+  "opcoes": [
+   "C1 Reindeer eyes turn from gold to blue in winter (chosen)",
+   "C2 Gentoo penguin was 1 species, now 4",
+   "C3 New golf-ball-sized blue octopus from the Galapagos"
+  ],
+  "escolha_motivo": "C1 is the only one with a real superpower plus a visual payoff (the eye color itself changes on screen), fits Christmas week and has 2 solid sources agreeing on the mechanism; C2 is a taxonomy update (no superpower, weak 'you' angle); C3 is 'new species' with no power to imitate and a deep-sea setting with no human face for frame 0.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "weird-animals",
+  "modificador": "visual",
+  "pra_quem_manda": "the animal-fan friend who thinks they know everything about Santa's reindeer",
+  "pedido_pipo": "Pipo (popcorn, headlamp) stares into a frozen puddle, blinks hard, her eyes stay exactly the same; she raises an eyebrow and points at the reindeer's glowing blue eyes; screen: 'What color were its eyes in the first shot?'",
+  "detalhe_rever": "in frame 0 the reindeer's eyes already glow BLUE in the herder's headlamp beam (it's winter), before the video explains why"
+ },
+ "loop": [
+  "Blue bounces more light around in the dark. Pipo tried it all night. Turns out",
+  "Your eyes stay one color. Reindeer eyes don't."
+ ],
+ "tela_final": {
+  "en": "What color were its eyes in the first shot?",
+  "pt": "De que cor estava o olho dela no primeiro quadro?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "WINTER EYES",
+   "pt": "OLHO DE INVERNO"
+  },
+  {
+   "quando": "linha 2",
+   "en": "SUMMER: GOLD",
+   "pt": "VERÃO: DOURADO"
+  },
+  {
+   "quando": "linha 3, no estouro",
+   "en": "WINTER: BLUE",
+   "pt": "INVERNO: AZUL"
+  },
+  {
+   "quando": "linha 4",
+   "en": "PRESSURE SQUEEZES THE MIRROR",
+   "pt": "A PRESSÃO APERTA O ESPELHO"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "What color were its eyes in the first shot?",
+   "pt": "De que cor estava o olho dela no primeiro quadro?"
+  }
+ ],
+ "estilo": "aquarela",
+ "estilos_candidatos": [
+  "aquarela",
+  "giz_lousa"
+ ],
+ "estilo_motivo": "Watercolor: the whole video is about a COLOR changing (gold wash in summer, blue wash in winter), and wet watercolor bleeds make that shift beautiful; snowy Arctic corral reads soft and safe. Losing candidate: giz_lousa (good for the eye diagram, but kills the color). Doesn't repeat the previous C (infografico_vintage) nor today's M (papel_recortado).",
+ "acessorio_pipo": "lanterna_cabeca (headlamp: the story is about light in the eye; her beam is what makes the reindeer's eyes glow, and what she uses in the failed imitation at the end; chosen over the aquarela default boina_pintor because it carries the plot)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "snowy reindeer corral in Arctic Norway, winter dusk, birch trees, wooden fence",
+   "acao": "FRAME 0: a reindeer herder (adult, parka, headlamp) with a SURPRISED face; his headlamp beam hits the reindeer beside him and its eyes glow BLUE (rewatch detail). Pipo (espiga, headlamp) peeks from behind a snowbank. 'WINTER EYES' until 0.3 s. Hard cut."
+  },
+  {
+   "linha": 1,
+   "lugar": "same corral, summer, midnight sun low and golden, green grass, no snow",
+   "acao": "the same reindeer, antlers in velvet, eyes shining GOLD; the herder in a t-shirt shades his eyes from the sun; Pipo (espiga) squints under her headlamp, which is useless in the daylight."
+  },
+  {
+   "linha": 2,
+   "lugar": "same corral, deep winter night, snow falling",
+   "acao": "a watercolor wash sweeps from gold to blue across the frame; the reindeer's eyes turn deep blue; Pipo INFLATES on 'in winter' and POPS on 'deep blue' (espiga -> pipoca, snow puffs); 'WINTER: BLUE'."
+  },
+  {
+   "linha": 3,
+   "lugar": "inside the reindeer's eye, watercolor cutaway (giant eye filling the frame, Pipo for scale on the snow below)",
+   "acao": "the pupil opens wide and stays; arrows of pressure push in; the gold mirror layer squeezes tight and turns blue; popcorn Pipo stands at the bottom, tiny next to the giant eye, looking up with her headlamp on."
+  },
+  {
+   "linha": 4,
+   "lugar": "the corral of frame 0, same framing, winter dusk",
+   "acao": "the reindeer and herder back in frame-0 positions; popcorn Pipo stares into a frozen puddle with her headlamp, blinks hard, her eyes don't change; she raises an eyebrow and points at the reindeer's blue eyes; screen question in the last ~1.5 s; hard cut to frame 0. No fade, no end card."
+  }
+ ],
+ "lines": [
+  {
+   "text": "Your eyes stay one color. Reindeer eyes don't.",
+   "pause": 0.12,
+   "shot": "FRAME 0: surprised herder, headlamp; the reindeer's eyes glow blue in the beam; 'WINTER EYES'."
+  },
+  {
+   "text": "So in summer, under the midnight sun, they glow gold.",
+   "pause": 0.1,
+   "shot": "same corral in summer, golden low sun; reindeer eyes gold; 'SUMMER: GOLD'."
+  },
+  {
+   "text": "But in winter, after months of darkness, they turn deep blue.",
+   "pause": 0.1,
+   "shot": "gold-to-blue watercolor wash; eyes turn blue; Pipo inflates and POPS on 'deep blue'."
+  },
+  {
+   "text": "The pupils stay wide open so long, pressure builds and squeezes the mirror behind the eye.",
+   "pause": 0.1,
+   "shot": "watercolor cutaway of the giant eye: pupil wide, pressure arrows, gold layer squeezes to blue; popcorn Pipo tiny below."
+  },
+  {
+   "text": "Blue bounces more light around in the dark. Pipo tried it all night. Turns out",
+   "pause": 0.0,
+   "shot": "back to frame 0 framing; Pipo blinks into a frozen puddle, nothing changes, eyebrow up, points at the reindeer's blue eyes; screen question; hard cut to frame 0."
+  }
+ ]
+}

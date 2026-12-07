@@ -1,0 +1,35 @@
+{
+ "estilo": "aquarela",
+ "estilos_candidatos": [
+  "aquarela",
+  "giz_lousa"
+ ],
+ "pilar": "C",
+ "lang_audio": "en",
+ "titulo": "Reindeer eyes turn blue in winter. Yours can't.",
+ "titulo_pt": "O olho da rena fica azul no inverno. O seu, não.",
+ "estilo_motivo": "Watercolor: the whole video is about a COLOR changing (gold wash in summer, blue wash in winter); a wet blue wash sweeps the frame for the season change. Losing candidate: giz_lousa.",
+ "acessorio_pipo": "lanterna_cabeca",
+ "tema": "Reindeer eyes are gold in summer and turn deep blue in winter",
+ "descricao": "Reindeer eyes are golden in summer and deep blue in winter. After months of darkness the pupils stay wide open, pressure builds inside the eye and squeezes the reflective layer behind the retina (the tapetum), so it reflects blue instead of gold. Blue light scatters around inside the eye, which helps in the dark.\nSources: Stokkan et al., Proc. R. Soc. B (2013); National Geographic; Live Science.\n#shorts #PipoPop #reindeer #WeirdAnimals #AnimalFacts",
+ "descricao_pt": "O olho da rena é dourado no verão e azul-escuro no inverno. Depois de meses de escuro, a pupila fica aberta por muito tempo, a pressão sobe dentro do olho e aperta a camada que reflete a luz atrás da retina (o tapetum): ela passa a refletir azul em vez de dourado. A luz azul se espalha mais dentro do olho, o que ajuda no escuro.\nFontes: Stokkan et al., Proc. R. Soc. B (2013); National Geographic; Live Science.\n#shorts #PipoPop #rena #bichos #curiosidades",
+ "comentario_fixado": "What color were the reindeer's eyes in the very first shot? Gold, or blue?",
+ "comentario_fixado_pt": "De que cor estava o olho da rena no primeiro quadro? Dourado ou azul?",
+ "braco_horario": "noite",
+ "horario_sugerido": "2026-12-08 21:00",
+ "horario_ig_fb": "2026-12-08T21:00",
+ "voz": "en-US-EmmaMultilingualNeural",
+ "foto_real": false,
+ "abaixo_do_qa": true,
+ "producao": {
+  "duracao_s": 20.2,
+  "upload_mb": 2.23,
+  "upload_pt_mb": 2.22,
+  "qa_check": "APROVADO (en e pt)",
+  "cenas": 9,
+  "estilo_novo": "bicho 'rena' (kit2d/rena.py, derivado do cavalo) + lugares curral_*/olho_corte e 10 objetos em kit2d/estilos/aquarela_artico.py"
+ },
+ "nota_qa": "QA-Gemini ok (media 6,4: puxada para baixo por perfis BR que nao entendem EN, esperado no master EN; visual 8,5); QA-Claude pendente (Diretor dispara).",
+ "vs_anterior": "2026-12-06_C",
+ "melhoria_aplicada": "Ponto fraco do C anterior (fundo do meio generico e cena desconexa): UM lugar ilustrado em aquarela ligado a cada fala (o mesmo curral de renas em 3 climas: inverno, verao dourado, noite; mais o corte do olho), cada trecho com lugar/luz da decupagem, bicho NOVO proprio (rena, kit2d/rena.py) com folha de poses conferida (20 poses, 0 membros soltos), olhos que mudam de cor no motor (dourado<->azul) e detalhe de rever no quadro 0 (olho ja azul)."
+}

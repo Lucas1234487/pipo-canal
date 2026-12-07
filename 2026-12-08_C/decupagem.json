@@ -1,0 +1,1071 @@
+{
+ "pilar": "C",
+ "duracao_s": 20.15,
+ "estilo": "aquarela",
+ "nota_tempo": "Reancorada no timing.json EN real (total 20,05 s + cauda 0,1): cortes nas mesmas palavras do plano; estouro da Pipo em 'deep' (9,12 s).",
+ "nota_forma_pipo": "Forma da Pipo CONTÍNUA: espiga em T1-T3 e em T4 até 9,6 s (estoura em 'deep blue'); pipoca de T4 (depois do estouro) até T9, sem voltar a espiga dentro do vídeo. Lanterna de cabeça em TODOS os trechos, nas duas formas.",
+ "nota_motor": "Só poses que o motor faz: humano em_pe / bracos_cruzados; Pipo em_pe / apontando (aponta_para) + olha, sobrancelha, boca, palpebra, inclina, move salto, escala, estoura. A Pipo NÃO segura nada (só 'celular' existe no motor). Sem pose agachada, sem dar de ombros. A RENA não existe no kit2d: criar bicho 'rena' (derivar do cavalo de kit2d/bicho.py: corpo cinza-marrom #8C7A66, peito/pescoço claro #E8DCC8, galhada, focinho largo; poses parado/andando; olhos com cor parametrizável: dourado #E8B43A, azul #3A7BD5, brilho de reflexo) e incluir na folha_modelos.jpg. | FEITO (08/12): bicho 'rena' criado em kit2d/rena.py (derivado do cavalo), registrado em bicho.py/poses.py; lugares curral_* e olho_corte + objetos em kit2d/estilos/aquarela_artico.py. Rena em escala 0,70 (pedido 0,85) para o focinho nao tocar o Nils no quadro 0.",
+ "cast": [
+  {
+   "id": "nils",
+   "nome": "Nils (reindeer herder)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "parka vermelho-tijolo #A8432E, gorro de lã cinza #7A7A80, calça escura #2E3440, botas; lanterna de cabeça; no verão (T2) camiseta verde-musgo #5E7A4A; nada de traje étnico caricato",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "rena",
+   "nome": "Rena",
+   "especie": "bicho",
+   "escala_base": 0.7,
+   "roupa": "pelo cinza-marrom #8C7A66, pescoço claro #E8DCC8, galhada (com veludo no verão); olhos dourados no verão, azuis no inverno",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro em T4, pipoca depois) + lanterna_cabeca",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.02,
+   "fala": "Your eyes stay one color. Reindeer eyes don't.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo",
+   "luz": "inverno, crepúsculo azul; feixe quente da lanterna de cabeça do Nils",
+   "elementos": [
+    {
+     "id": "cerca",
+     "tipo": "cenario",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "coberta de neve"
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.9
+     },
+     "estado": "monte de neve baixo, a Pipo espiando por trás"
+    },
+    {
+     "id": "nils",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.84
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "rena",
+     "lanterna": "lanterna de cabeça ACESA, feixe apontado para a cabeça da rena"
+    },
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "nils",
+     "estado": "olhos AZUIS brilhando no feixe da lanterna"
+    },
+    {
+     "id": "feixe_lanterna",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.5
+     },
+     "estado": "feixe de luz amarela suave da testa do Nils até os olhos da rena (sem apoio no chão: é luz)",
+     "flutua": "é luz"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.9
+     },
+     "forma": "espiga",
+     "pose": "em_pe (só cabeça e lanterna acima do monte de neve)",
+     "expressao": "curiosa",
+     "olhar": "rena",
+     "lanterna": "lanterna_cabeca acesa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WINTER EYES\nRIGHT NOW",
+      "pt": "OLHO DE INVERNO\nAGORA"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_neve",
+     "em": 0.0
+    },
+    {
+     "som": "brilho",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T9 repete câmera, Nils, rena e o monte de neve)",
+   "foco_espectador": "o rosto surpreso do Nils e os olhos AZUIS da rena no feixe (detalhe de rever: já é inverno)",
+   "pipo": {
+    "onde": "no chão, atrás do monte de neve, à esquerda, longe do Nils",
+    "reacao": "espia por cima do monte e inclina a cabeça (acao inclina), lanterna acesa"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.02,
+   "fim": 6.25,
+   "fala": "So in summer, under the midnight sun, they glow gold.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "o MESMO curral no verão em aquarela: grama verde, bétulas com folha, sem neve",
+   "luz": "sol da meia-noite baixo e dourado no horizonte, banho de aquarela dourada",
+   "elementos": [
+    {
+     "id": "cerca",
+     "tipo": "cenario",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "madeira sem neve, flores no pé"
+    },
+    {
+     "id": "sol_meia_noite",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.45
+     },
+     "estado": "sol baixo no horizonte, dourado"
+    },
+    {
+     "id": "nils",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.84
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "rena",
+     "roupa_trecho": "camiseta de verão (mesma calça e mesmo cabelo)"
+    },
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "estado": "olhos DOURADOS brilhando; galhada com veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.9
+     },
+     "forma": "espiga",
+     "pose": "em_pe",
+     "expressao": "olhos semicerrados (palpebra 0,5), sem graça",
+     "olhar": "sol",
+     "lanterna": "lanterna_cabeca acesa e inútil na claridade"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SUMMER: GOLD",
+      "pt": "VERÃO: DOURADO"
+     },
+     "em": 5.42,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "passarinho",
+     "em": 3.1
+    },
+    {
+     "som": "brilho",
+     "em": 5.45
+    }
+   ],
+   "liga_com": "mesmo curral e mesmas posições do T1; só a estação muda (corte seco de inverno para verão)",
+   "foco_espectador": "os olhos DOURADOS da rena",
+   "pipo": {
+    "onde": "no chão, à esquerda, na grama, longe do Nils",
+    "reacao": "aperta os olhos contra o sol (palpebra) e olha a própria lanterna inútil (olha cima)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.25,
+   "fim": 8.68,
+   "fala": "But in winter, after months of darkness,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.55,
+     "y": 0.55
+    }
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo; noite fechada",
+   "luz": "uma mancha de aquarela AZUL varre o quadro da direita para a esquerda, apagando o dourado; neve caindo; noite",
+   "elementos": [
+    {
+     "id": "cerca",
+     "tipo": "cenario",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "coberta de neve"
+    },
+    {
+     "id": "onda_aquarela",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.5,
+      "y": 1.0
+     },
+     "estado": "mancha azul translúcida que atravessa a tela (de x 1,2 para x -0,2) e deixa tudo em azul de noite",
+     "movimento": {
+      "de": {
+       "x": 1.2,
+       "y": 1.0
+      },
+      "para": {
+       "x": -0.2,
+       "y": 1.0
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     },
+     "flutua": "efeito de tinta"
+    },
+    {
+     "id": "nils",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.84
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "com frio",
+     "olhar": "rena",
+     "lanterna": "lanterna de cabeça acesa"
+    },
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "nils",
+     "estado": "olhos passando do dourado para o azul enquanto a mancha passa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.9
+     },
+     "forma": "espiga",
+     "pose": "em_pe",
+     "expressao": "nervosa, inflando",
+     "olhar": "rena",
+     "lanterna": "lanterna_cabeca acesa",
+     "acao_motor": "escala 1,0 -> 1,15 (infla) até o fim do trecho"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "vento_neve",
+     "em": 6.4
+    },
+    {
+     "som": "tensao_sobe",
+     "em": 7.8
+    }
+   ],
+   "liga_com": "corte seco de volta ao inverno; mesmas posições; a mancha azul faz a passagem de estação",
+   "foco_espectador": "a cor dos olhos da rena mudando junto com a mancha azul",
+   "pipo": {
+    "onde": "no chão, à esquerda, na neve, longe do Nils",
+    "reacao": "vai inflando (pressão antes do estouro), olhos arregalados na rena"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.68,
+   "fim": 9.87,
+   "fala": "they turn deep blue.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.45,
+     "x": 0.6,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.66,
+     "y": 0.45
+    }
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo; noite",
+   "luz": "noite azul, neve; os olhos da rena são a coisa mais clara do quadro",
+   "elementos": [
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "estado": "olhos AZUL-ESCUROS brilhando forte"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "forma": "espiga -> pipoca em 9,6 s",
+     "pose": "em_pe; ESTOURA (acao estoura) em 'deep blue' e quica (move, easing salto)",
+     "expressao": "chocada, olhos arregalados",
+     "olhar": "rena",
+     "movimento": {
+      "de": {
+       "x": 0.1,
+       "y": 0.92
+      },
+      "para": {
+       "x": 0.13,
+       "y": 0.92
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     },
+     "lanterna": "lanterna_cabeca acesa, continua na cabeça depois do estouro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WINTER: BLUE",
+      "pt": "INVERNO: AZUL"
+     },
+     "em": 9.48,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 9.12
+    },
+    {
+     "som": "risadinha_pipo",
+     "em": 9.75
+    }
+   ],
+   "liga_com": "a câmera fecha na cabeça da rena (o Nils sai do quadro pelo zoom); a Pipo entra no canto de baixo à esquerda",
+   "foco_espectador": "os olhos azuis da rena e o estouro da Pipo",
+   "pipo": {
+    "onde": "na neve, canto de baixo à esquerda, longe da rena",
+    "reacao": "ESTOURA de espiga para pipoca em 'deep blue' e quica; daqui ao fim ela é SEMPRE pipoca"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 9.87,
+   "fim": 12.17,
+   "fala": "The pupils stay wide open so long,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "lugar": "corte do olho da rena em aquarela: um olho GIGANTE enche o quadro, apoiado numa faixa de neve na base",
+   "luz": "noite azul; luz suave vinda de dentro do olho",
+   "elementos": [
+    {
+     "id": "faixa_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 1.0
+     },
+     "estado": "faixa de neve no pé da tela, chão da Pipo"
+    },
+    {
+     "id": "olho_gigante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "olho em corte: íris marrom, PUPILA abrindo até ficar enorme e TRAVADA aberta (relógio de lua passando ao lado: 3 luas)"
+    },
+    {
+     "id": "luas",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.25
+     },
+     "estado": "3 luas crescentes que passam em fila (meses de escuro)",
+     "movimento": {
+      "de": {
+       "x": 1.1,
+       "y": 0.25
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.25
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     },
+     "flutua": "céu"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.93
+     },
+     "forma": "pipoca",
+     "pose": "em_pe",
+     "expressao": "impressionada",
+     "olhar": "olho_gigante",
+     "lanterna": "lanterna_cabeca acesa, feixe para cima no olho"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 9.87
+    }
+   ],
+   "liga_com": "corte do close da rena para DENTRO do olho dela (escala: a Pipo pequena embaixo do olho gigante)",
+   "foco_espectador": "a pupila abrindo e ficando aberta",
+   "pipo": {
+    "onde": "na faixa de neve, à esquerda, embaixo do olho, sem encostar nele",
+    "reacao": "olha para cima, ilumina o olho com a lanterna (olha cima, sobrancelha alta)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 12.17,
+   "fim": 14.95,
+   "fala": "pressure builds and squeezes the mirror behind the eye.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "o mesmo corte do olho em aquarela",
+   "luz": "noite azul; o espelho do fundo do olho passa de dourado a azul",
+   "elementos": [
+    {
+     "id": "faixa_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 1.0
+     },
+     "estado": "igual ao T5"
+    },
+    {
+     "id": "olho_gigante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "mesmo olho, pupila aberta"
+    },
+    {
+     "id": "setas_pressao",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.55
+     },
+     "estado": "4 setas de aquarela empurrando para dentro, pulsando",
+     "flutua": "seta gráfica"
+    },
+    {
+     "id": "espelho_tapetum",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.55
+     },
+     "estado": "camada de fibras no fundo do olho: espaçadas e DOURADAS -> apertadas e AZUIS (anima em 14,5 s)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.93
+     },
+     "forma": "pipoca",
+     "pose": "em_pe",
+     "expressao": "boquiaberta (boca o)",
+     "olhar": "espelho_tapetum",
+     "lanterna": "lanterna_cabeca acesa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PRESSURE SQUEEZES THE MIRROR",
+      "pt": "A PRESSÃO APERTA O ESPELHO"
+     },
+     "em": 13.05,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "aperto_borracha",
+     "em": 13.2
+    },
+    {
+     "som": "brilho",
+     "em": 14.2
+    }
+   ],
+   "liga_com": "mesmo corte do T5; a câmera chega no fundo do olho",
+   "foco_espectador": "o espelho passando de dourado para azul quando as setas apertam",
+   "pipo": {
+    "onde": "na faixa de neve, à esquerda, embaixo do olho",
+    "reacao": "boca em 'o' quando o espelho fica azul; dá um pulinho (move salto)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 14.95,
+   "fim": 17.52,
+   "fala": "Blue bounces more light around in the dark.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo; noite escura",
+   "luz": "noite quase preta; a lanterna do Nils APAGADA; só os olhos azuis da rena brilham",
+   "elementos": [
+    {
+     "id": "cerca",
+     "tipo": "cenario",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "coberta de neve"
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.9
+     },
+     "estado": "igual ao T1"
+    },
+    {
+     "id": "nils",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.84
+     },
+     "pose": "em_pe",
+     "expressao": "confuso",
+     "olhar": "baixo",
+     "lanterna": "lanterna de cabeça APAGADA"
+    },
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.84
+     },
+     "pose": "andando",
+     "expressao": "feliz",
+     "olhar": "liquen",
+     "estado": "olhos azuis brilhando; anda tranquila no escuro até o líquen",
+     "movimento": {
+      "de": {
+       "x": 0.72,
+       "y": 0.84
+      },
+      "para": {
+       "x": 0.66,
+       "y": 0.84
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "liquen",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.86
+     },
+     "estado": "tufo de líquen saindo da neve"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.92
+     },
+     "forma": "pipoca",
+     "pose": "em_pe",
+     "expressao": "maravilhada",
+     "olhar": "rena",
+     "lanterna": "lanterna_cabeca acesa (o único outro ponto de luz)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "clique_lanterna",
+     "em": 15.0
+    },
+    {
+     "som": "passos_neve",
+     "em": 15.4
+    }
+   ],
+   "liga_com": "volta ao curral do T1 (mesma câmera); a lanterna do Nils apaga e só a rena enxerga",
+   "foco_espectador": "a rena enxergando no escuro com os olhos azuis enquanto o Nils não vê nada",
+   "pipo": {
+    "onde": "no chão, à frente do monte de neve, entre ele e o Nils, sem encostar no Nils",
+    "reacao": "acompanha a rena com o olhar e a lanterna (olha dir)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 17.52,
+   "fim": 18.93,
+   "fala": "Pipo tried it all night.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.2,
+     "y": 0.75
+    }
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo; noite",
+   "luz": "noite azul; o feixe da lanterna da Pipo bate na poça congelada",
+   "elementos": [
+    {
+     "id": "monte_neve",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.9
+     },
+     "estado": "igual ao T1"
+    },
+    {
+     "id": "poca_congelada",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.93
+     },
+     "estado": "poça congelada no chão, funciona como espelho; reflexo da Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.9
+     },
+     "forma": "pipoca",
+     "pose": "em_pe, olhando a poça",
+     "expressao": "concentrada; pisca forte (palpebra 0 -> 1 -> 0, 2 vezes)",
+     "olhar": "poca_congelada",
+     "lanterna": "lanterna_cabeca acesa, feixe na poça"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 17.6
+    }
+   ],
+   "liga_com": "zoom do curral até a Pipo na beira da poça (o Nils e a rena continuam onde estavam, fora do quadro fechado)",
+   "foco_espectador": "o reflexo da Pipo na poça: os olhos dela não mudam de cor",
+   "pipo": {
+    "onde": "no chão, à esquerda, na beira da poça, à frente do monte de neve",
+    "reacao": "pisca forte duas vezes e confere o reflexo: nada muda"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 18.93,
+   "fim": 20.15,
+   "fala": "Turns out",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "curral de renas no Ártico norueguês em aquarela: cerca de madeira, bétulas, neve no chão, colinas ao fundo (enquadramento idêntico ao quadro 0)",
+   "luz": "crepúsculo azul de inverno + feixe da lanterna do Nils (igual ao T1)",
+   "elementos": [
+    {
+     "id": "cerca",
+     "tipo": "cenario",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "coberta de neve"
+    },
+    {
+     "id": "monte_neve",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.9
+     },
+     "estado": "igual ao T1"
+    },
+    {
+     "id": "poca_congelada",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.93
+     },
+     "estado": "igual ao T8"
+    },
+    {
+     "id": "nils",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.84
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "rena",
+     "lanterna": "lanterna de cabeça ACESA, feixe na rena (igual ao T1)"
+    },
+    {
+     "id": "rena",
+     "tipo": "personagem",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "nils",
+     "estado": "olhos AZUIS brilhando no feixe da lanterna"
+    },
+    {
+     "id": "feixe_lanterna",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.5
+     },
+     "estado": "igual ao T1",
+     "flutua": "é luz"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.9
+     },
+     "forma": "pipoca",
+     "pose": "apontando (aponta_para a cabeça da rena)",
+     "expressao": "sobrancelha erguida (sobrancelha 1,1), boca sorriso_torto",
+     "olhar": "camera",
+     "lanterna": "lanterna_cabeca acesa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "What color were its eyes in the first shot?",
+      "pt": "De que cor estava o olho dela no primeiro quadro?"
+     },
+     "em": 18.95,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risadinha_pipo",
+     "em": 19.5
+    }
+   ],
+   "liga_com": "o zoom do T8 volta de uma vez para o enquadramento do T1 (corte seco); Nils, rena, feixe e monte de neve nas posições do T1",
+   "foco_espectador": "a pergunta na tela e os olhos azuis da rena (quem volta ao início confere a cor no quadro 0)",
+   "pipo": {
+    "onde": "no chão, à esquerda, na beira da poça, longe do Nils (x 0,2 contra x 0,34)",
+    "reacao": "olha para a câmera com a sobrancelha erguida",
+    "gesto_final": "aponta para os olhos azuis da rena (nunca para botões) e ergue a sobrancelha, olhando a câmera; a pergunta fica só na tela"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Turns out' emenda em 'Your eyes stay one color. Reindeer eyes don't.'; câmera parada zoom 1,3, Nils surpreso, rena de olhos azuis no feixe e monte de neve iguais ao T1; corte seco, sem fade. Única diferença aceita: no T1 a Pipo ainda é espiga atrás do monte (o recomeço é o arco do estouro de novo); dentro do vídeo a forma nunca volta."
+   }
+  }
+ ]
+}
