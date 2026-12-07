@@ -8,6 +8,11 @@ send this to, subscribe, follow, vote...); a lista de gêneros é LIDA de docs/s
 "quem"/"personagem" = pipo é FALHA; o pedido final é gesto + pergunta do narrador ou escrita na tela.
 
 Chamado por kit/gancho.py. checa(roteiro, cenas=None, pilar="", lang=None) -> (falhas, avisos, oks).
+
+LONGO (07/12, docs/sistema/roteiro/nucleo_longo.md): roteiro.json com bloco "contrato_longo" vai para checa_longo():
+gênero de docs/sistema/roteiro/cartoes_longo/INDICE.md (coluna "tipo" diz oC/oH/comp), tipo, capítulos ligados (bool),
+narrador da lista de kit/idioma.py (nunca a voz infantil), SEM loop (LF3) e sem verbo de pedido em NENHUMA fala (F4 inteiro).
+Roteiro sem "contrato_longo" segue a regra dos shorts, sem mudança.
 """
 import os, re
 
@@ -47,6 +52,32 @@ def ler_indice(caminho=INDICE):
     if not gerais and not so_h:
         return _TOP22_RESERVA, _SO_H_RESERVA
     return tuple(dict.fromkeys(gerais)), tuple(dict.fromkeys(so_h))
+
+
+INDICE_LONGO = os.path.join(RAIZ, "docs", "sistema", "roteiro", "cartoes_longo", "INDICE.md")
+TIPOS_LONGO = ("oC", "oH", "comp")
+CAMPOS_LONGO = ("genero", "tipo", "capitulos_ligados", "short_origem", "promessa_0_10", "loop_grande", "pipo_trama",
+                "narrador", "proximo_longo")
+NARRADOR_PROIBIDO = ("en-US-AnaNeural",)   # infantil: só personagem pontual, nunca narrador (kit/idioma.py)
+
+
+def ler_indice_longo(caminho=INDICE_LONGO):
+    """{slug: {tipos}} da tabela de cartoes_longo/INDICE.md (1ª coluna = slug; a célula só com oC/oH/comp = tipos)."""
+    try:
+        linhas = open(caminho, encoding="utf-8").read().splitlines()
+    except Exception:
+        return {}
+    out = {}
+    for l in linhas:
+        if not l.lstrip().startswith("|"):
+            continue
+        cel = [c.strip() for c in l.strip().strip("|").split("|")]
+        m = _SLUG.match(cel[0]) if cel else None
+        if not m or m.group(1) == "slug":
+            continue
+        tp = next((c for c in cel[1:] if c and re.fullmatch(r"(?:oC|oH|comp)(?:\s*,\s*(?:oC|oH|comp))*", c)), "")
+        out[m.group(1)] = set(re.findall(r"oC|oH|comp", tp))
+    return out
 
 
 def generos():
@@ -110,7 +141,82 @@ def _falas(r):
     return [(l.get("text") or l.get("texto") or "") if isinstance(l, dict) else str(l) for l in r.get("lines", [])]
 
 
+def _pipo_fala(r):
+    return [l for l in r.get("lines", []) if isinstance(l, dict) and
+            any(PIPO.search(str(l.get(k) or "")) for k in ("quem", "personagem", "speaker", "fala_de"))]
+
+
+def _vozes_en():
+    try:
+        import idioma
+        return set(idioma.VOZES.get("en", {}))
+    except Exception:
+        return None
+
+
+def checa_longo(r, cenas=None, lang=None):
+    """Roteiro LONGO (nucleo_longo.md, bloco contrato_longo). (falhas, avisos, oks)."""
+    falhas, avisos, oks = [], [], []
+    c = r.get("contrato_longo")
+    if not isinstance(c, dict):
+        return ['roteiro.json sem bloco "contrato_longo" (nucleo_longo.md)'], [], []
+    falta = [k for k in CAMPOS_LONGO if k not in c or (k not in ("short_origem", "capitulos_ligados") and not str(c.get(k) or "").strip())]
+    if falta:
+        falhas.append(f"contrato_longo incompleto: falta {', '.join(falta)}")
+    if "capitulos_ligados" in c and not isinstance(c["capitulos_ligados"], bool):
+        falhas.append("contrato_longo.capitulos_ligados tem que ser true/false (LC6)")
+    so = c.get("short_origem")
+    if so is not None and not (isinstance(so, str) and so.strip()):
+        falhas.append("contrato_longo.short_origem: id do short ligado ou null")
+    tipo = c.get("tipo")
+    if tipo not in TIPOS_LONGO:
+        falhas.append(f"contrato_longo.tipo '{tipo}' fora de {TIPOS_LONGO} (terça oC, sexta oH, domingo comp)")
+    idx = ler_indice_longo()
+    g = c.get("genero")
+    if g and idx and g not in idx:
+        falhas.append(f"contrato_longo.genero '{g}' fora da lista de longos (docs/sistema/roteiro/cartoes_longo/INDICE.md)")
+    elif g and idx and tipo in TIPOS_LONGO and idx[g] and tipo not in idx[g]:
+        falhas.append(f"contrato_longo.genero '{g}' não serve ao tipo {tipo} (o cartão diz {', '.join(sorted(idx[g]))})")
+    elif g and idx:
+        oks.append(f"gênero do longo: {g} ({tipo})")
+    elif g:
+        avisos.append("cartoes_longo/INDICE.md ilegível: gênero do longo não conferido")
+    nar = c.get("narrador")
+    vozes = _vozes_en()
+    if nar in NARRADOR_PROIBIDO:
+        falhas.append(f"contrato_longo.narrador '{nar}' é voz infantil: nunca narrador (LN1)")
+    elif nar and vozes is not None and nar not in vozes:
+        falhas.append(f"contrato_longo.narrador '{nar}' fora da lista de kit/idioma.py (VOZES en) (LN1)")
+    for k in ("proximo_longo", "loop_grande", "promessa_0_10"):
+        v = verbo_proibido(c.get(k))
+        if v:
+            falhas.append(f"contrato_longo.{k} com verbo de pedido proibido ('{v}') (F4)")
+    if _pipo_fala(r):
+        falhas.append("fala da Pipo no longo: a Pipo NÃO fala (gesto e sons; LP2, P0)")
+    for f in _falas(r):     # F4 vale inteiro no longo: nenhuma fala pede engajamento (a tela final aponta o próximo vídeo)
+        v = verbo_proibido(f)
+        if v:
+            falhas.append(f"fala com verbo de pedido proibido ('{v}' em '{f[:60]}') (F4, LF2)")
+            break
+    tf = r.get("tela_final")
+    telas = list(tf.values()) if isinstance(tf, dict) else [str(tf or "")]
+    if cenas and cenas.get("cenas"):
+        telas += _textos_tela(cenas["cenas"][-1])
+    for t in telas:
+        v = verbo_proibido(str(t))
+        if v:
+            falhas.append(f"texto de tela final com verbo de pedido proibido ('{v}' em '{str(t)[:60]}') (F4)")
+            break
+    if r.get("loop"):
+        falhas.append('longo com "loop": o longo termina, não emenda no começo (LF3)')
+    if not any("verbo" in x for x in falhas):
+        oks.append("longo sem verbo de pedido")
+    return falhas, avisos, oks
+
+
 def checa(r, cenas=None, pilar="", lang=None):
+    if isinstance(r, dict) and "contrato_longo" in r:
+        return checa_longo(r, cenas, lang)
     falhas, avisos, oks = [], [], []
     pilar = (pilar or "").upper()
     gerais, so_h, todos = generos()
@@ -139,8 +245,7 @@ def checa(r, cenas=None, pilar="", lang=None):
         if v:
             falhas.append(f"contrato.pedido_pipo com verbo de pedido proibido ('{v}'): gesto ou pergunta, sem pedir (F4)")
     # A Pipo não fala (07/12): só gesto e som; toda fala é do narrador
-    quem = [l for l in r.get("lines", []) if isinstance(l, dict) and
-            any(PIPO.search(str(l.get(k) or "")) for k in ("quem", "personagem", "speaker", "fala_de"))]
+    quem = _pipo_fala(r)
     if quem:
         falhas.append(f"{len(quem)} fala(s) da Pipo: a Pipo NÃO fala (só gesto e som); passe para o narrador ou para a tela (núcleo F3)")
     # fala final (as 2 últimas falas cobrem os últimos ~1,5 s) e fecho_pipo antigo, se vier

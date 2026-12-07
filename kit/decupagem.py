@@ -9,6 +9,8 @@ aplica a perspectiva; o pixel sai daqui (altura_px), batendo com a TABELA DE ALT
 
 Uso:
   python -I kit/decupagem.py <WORK | decupagem.json>         # valida; saída 0 = passa, 1 = tem FALHA
+                                                                # WORK de LONGO (capitulos.json + decupagem_capNN.json, juiz_longo.md):
+                                                                # valida índice, cada capítulo, continuidade, cast e cortes_candidatos
   python -I kit/decupagem.py --px <escala> [plano] [zoom]       # converte régua -> px de mundo/tela
   python -I kit/decupagem.py --tabela [gen_cenas.py]            # mostra a tabela de alturas em px e em régua
 Chamado por kit/gancho.py quando WORK/decupagem.json existe (aviso se faltar, FALHA se inválido).
@@ -21,6 +23,10 @@ GEN_CENAS_REF = os.path.join(RAIZ, "fila", "2026-12-06_C", "gen_cenas.py")
 
 # ---------------------------------------------------------------- régua (bate com a tabela de ALTURAS do gen_cenas.py)
 W, H = 1080.0, 1920.0
+# Longo (07/12, docs/sistema/longos/motor_16x9.md): a ALTURA do mundo fica 1920 px nos dois formatos (a régua em px não muda);
+# no 16:9 o mundo fica mais largo (1920 * 16/9 = 3413 px) e a tela de saída 1920x1080 mostra o mundo inteiro com zoom 1.
+FORMATOS = {"9:16": (1080.0, 1920.0), "16:9": (1920.0, 1080.0)}       # quadro de saída (tela)
+MUNDO_W = {"9:16": W, "16:9": round(H * 16 / 9, 1)}                    # largura do mundo em px (altura = H nos dois)
 PX_POR_M = 326.0                      # gen_cenas.py: "1 m = 326 px"
 HUMANO_PX = 672.0                     # o motor desenha o humano com 672 * escala px (kit2d/moldes/C.py, caixa_corpo)
 PIPO_PX = 0.34 * H                    # Pipo espiga: 0,34 * 1920 * escala (kit2d/moldes/C.py, caixa_corpo)
@@ -51,6 +57,19 @@ TOL_CAST = 0.08               # mesma pessoa = mesma escala (±8%) em todos os t
 SOBRE_PIPO_MAX = 0.05         # fração da caixa da Pipo que pode encostar na caixa do corpo de outro personagem
 CAMPOS_TRECHO = ("id", "inicio", "fim", "fala", "enquadramento", "camera", "lugar", "luz", "elementos", "liga_com", "foco_espectador", "pipo")
 CAMPOS_ELEMENTO = ("id", "tipo", "escala", "plano", "camada", "posicao")
+
+# ---------------------------------------------------------------- longo (juiz_longo.md, "Decupagem por capítulo")
+TIPOS_LONGO = {"oC": "16:9", "oH": "16:9", "comp": "9:16"}   # terça, sexta, domingo (compilado vertical)
+DUR_LONGO = (480.0, 720.0)        # LX1: 8 a 12 min
+CAPS_CONTEUDO = (4, 6)            # LC1: 4 a 6 capítulos (fora o cap00 e um capítulo "final" separado)
+TRECHO_LONGO_S = (3.0, 8.0)       # LN2: a tela muda a cada ~3 a 8 s (fora disso é aviso)
+CAMPOS_TRECHO_LONGO = tuple(k for k in CAMPOS_TRECHO if k != "pipo")   # a Pipo é trama secundária: não está em todo trecho
+CAMPOS_MIDIA = ("id", "arquivo", "licenca_id", "plano", "camada")
+CAMPOS_INDICE = ("tipo", "genero", "capitulos_ligados", "promessa_0_10", "loop_grande", "capitulos")
+CAMPOS_CAP = ("n", "titulo", "inicio", "fim", "arquivo")
+CAMPOS_CORTE = ("de", "ate", "revisor", "por_que")
+REVISORES = ("longo", "short")
+CORTE_S = (15.0, 60.0)            # corte vira short: fora disso é aviso (o corte ganha abertura e gesto próprios depois)
 
 
 def _sem_acento(s):
@@ -139,14 +158,14 @@ def _pos(p):
     return tuple(out)
 
 
-def caixa(el, especie, zoom, pos=None):
+def caixa(el, especie, zoom, pos=None, mw=W):
     """Caixa (x0, y0, x1, y1) em fração da tela: base em `pos`, altura = altura_px na tela, largura pela proporção do molde C."""
     pos = pos or _pos(el.get("posicao"))
     if pos is None or not _num(el.get("escala")) or el.get("plano") not in PLANO:
         return None
     h = altura_px(el["escala"], el["plano"], zoom)
     w = h * LARGURA_SOBRE_ALTURA.get(especie, 0.3)
-    return (pos[0] - w / 2 / W, pos[1] - h / H, pos[0] + w / 2 / W, pos[1])
+    return (pos[0] - w / 2 / mw, pos[1] - h / H, pos[0] + w / 2 / mw, pos[1])
 
 
 def _inter(a, b):
@@ -188,11 +207,34 @@ def _especie(el, cast):
     return c.get("especie") or el.get("especie") or "humano"
 
 
-def valida(d, pasta=None):
-    """d = decupagem.json carregado. Devolve (falhas, avisos, oks)."""
+def _licencas(pasta):
+    """ids de WORK/licencas.json (lista de itens ou {"itens": [...]}), ou None se o arquivo não existe."""
+    p = os.path.join(pasta, "licencas.json") if pasta else None
+    if not p or not os.path.exists(p):
+        return None
+    try:
+        j = json.load(open(p, encoding="utf-8"))
+    except ValueError:
+        return set()
+    itens = j.get("itens", []) if isinstance(j, dict) else j
+    return {str(i.get("id")) for i in itens if isinstance(i, dict) and i.get("id")}
+
+
+def valida(d, pasta=None, cap=None):
+    """d = decupagem.json carregado. Devolve (falhas, avisos, oks).
+    cap = entrada do capítulo no capitulos.json + {"final": bool, "formato": "16:9"|"9:16", "usa_timing": bool} (longo,
+    juiz_longo.md); None = short, comportamento de sempre."""
     F, A, O = [], [], []
     if not isinstance(d, dict):
         return ["decupagem.json não é um objeto JSON"], [], []
+    longo = cap is not None
+    cap = cap or {}
+    mw = MUNDO_W.get(cap.get("formato") or d.get("formato") or "9:16", W)
+    lic = _licencas(pasta) if longo else None
+    if longo and not cap.get("usa_timing", True):
+        pasta_tm = None
+    else:
+        pasta_tm = pasta
     # --- cast
     cast = {}
     for i, c in enumerate(d.get("cast") or []):
@@ -225,7 +267,26 @@ def valida(d, pasta=None):
         if not isinstance(t, dict):
             F.append("trecho que não é objeto"); continue
         tid = t.get("id", "?")
-        falt = [k for k in CAMPOS_TRECHO if k not in t or t[k] in (None, "", [])]
+        if longo:
+            if not re.fullmatch(rf"C{cap.get('n')}T\d+", str(tid)):
+                F.append(f"trecho {tid}: id tem que ser C{cap.get('n')}T<k> (prefixo do capítulo, único no longo)")
+            if t.get("loop"):
+                F.append(f"trecho {tid}: longo não tem loop (LF3)")
+            if _num(t.get("inicio")) and _num(t.get("fim")) and not t.get("bloco_short"):
+                dur = t["fim"] - t["inicio"]
+                if not TRECHO_LONGO_S[0] - 0.05 <= dur <= TRECHO_LONGO_S[1] + 0.05:
+                    A.append(f"trecho {tid}: {dur:.1f} s (no longo a tela muda a cada ~3 a 8 s, LN2)")
+            if t.get("bloco_short"):
+                # compilado (ELK): trecho que é um short reaproveitado, já cortado (sem loop e sem pedido final)
+                ct = t.get("corte")
+                if not (isinstance(ct, list) and len(ct) == 2 and all(_num(x) for x in ct) and ct[1] > ct[0]):
+                    F.append(f"trecho {tid}: bloco_short sem corte [inicio_s, fim_s] no short de origem")
+                elif _num(t.get("inicio")) and _num(t.get("fim")) and abs((ct[1] - ct[0]) - (t["fim"] - t["inicio"])) > 0.1:
+                    F.append(f"trecho {tid}: corte do short ({ct[1] - ct[0]:.2f} s) não bate com fim - inicio do trecho")
+                if not (_num(t.get("inicio")) and _num(t.get("fim")) and t["fim"] > t["inicio"]):
+                    F.append(f"trecho {tid}: inicio/fim inválidos (fim > inicio, em s)")
+                continue
+        falt = [k for k in (CAMPOS_TRECHO_LONGO if longo else CAMPOS_TRECHO) if k not in t or t[k] in (None, "", [])]
         if falt:
             F.append(f"trecho {tid}: falta {', '.join(falt)}")
         if not (_num(t.get("inicio")) and _num(t.get("fim")) and t["fim"] > t["inicio"]):
@@ -246,6 +307,18 @@ def valida(d, pasta=None):
         camadas = {}
         for el in t.get("elementos") or []:
             eid = el.get("id", "?")
+            if longo and _sem_acento(el.get("tipo")) == "midia":
+                # mídia pronta PD/CC0/CC BY (LM1-LM2): sem licenca_id = falha; com WORK/licencas.json, o id tem que estar lá
+                fm = [k for k in CAMPOS_MIDIA if el.get(k) in (None, "")]
+                if fm:
+                    F.append(f"trecho {tid}, mídia '{eid}': falta {', '.join(fm)}")
+                elif lic is not None and str(el["licenca_id"]) not in lic:
+                    F.append(f"trecho {tid}, mídia '{eid}': licenca_id '{el['licenca_id']}' não está em licencas.json")
+                if el.get("plano") not in (None, "") and el["plano"] not in PLANO:
+                    F.append(f"trecho {tid}, mídia '{eid}': plano '{el['plano']}' fora de {list(PLANO)}")
+                if _num(el.get("camada")):
+                    camadas.setdefault(el["camada"], []).append(eid)
+                continue
             fe = [k for k in CAMPOS_ELEMENTO if el.get(k) in (None, "")]
             if fe:
                 F.append(f"trecho {tid}, '{eid}': falta {', '.join(fe)}"); continue
@@ -307,9 +380,9 @@ def valida(d, pasta=None):
                 cps = [_pos(el["posicao"])] + [_pos((el.get("movimento") or {}).get(k)) for k in ("para",) if isinstance((el.get("movimento") or {}).get(k), dict)]
                 bateu = False
                 for pp in [p for p in posicoes if p]:
-                    cb = caixa(pipo_el, "pipo", z, pp)
+                    cb = caixa(pipo_el, "pipo", z, pp, mw)
                     for cp in [p for p in cps if p]:
-                        ob = caixa(el, esp, z, cp)
+                        ob = caixa(el, esp, z, cp, mw)
                         if cb and ob and _inter(cb, ob) > SOBRE_PIPO_MAX * _area(cb):
                             bateu = True
                     if _pos(el["posicao"]) == pp and pipo_el.get("camada") == el.get("camada"):
@@ -323,16 +396,27 @@ def valida(d, pasta=None):
         if isinstance(pb, dict):
             if not pb.get("onde") or not (pb.get("reacao") or pb.get("reação")):
                 F.append(f"trecho {tid}: bloco pipo sem onde/reacao")
+            if longo and not pb.get("arco"):
+                F.append(f"trecho {tid}: bloco pipo sem arco (passo do mini-arco dela, LP1)")
         elif pb is not None:
             F.append(f"trecho {tid}: pipo tem que ser objeto {{onde, reacao}}")
+        elif longo and pipo_el is not None:
+            F.append(f"trecho {tid}: a Pipo está em cena e falta o bloco pipo {{onde, reacao, arco}}")
     for cid in cast:
         if cid not in usados:
             A.append(f"cast '{cid}' não aparece em nenhum trecho")
     # --- cobertura do tempo: sem buraco nem sobreposição, do 0 ao fim da fala
-    tm = _falas_timing(pasta)
+    tm = _falas_timing(pasta_tm)
+    if longo and not cap.get("final"):
+        tm_fim = None                 # só o capítulo final confere o fim da fala e a duração do vídeo
+    else:
+        tm_fim = tm
     ts = sorted([t for t in trechos if isinstance(t, dict) and _num(t.get("inicio")) and _num(t.get("fim"))], key=lambda t: t["inicio"])
     if ts:
-        if ts[0]["inicio"] > TOL_TEMPO:
+        ini = float(cap.get("inicio") or 0.0) if longo else 0.0
+        if longo and abs(ts[0]["inicio"] - ini) > TOL_TEMPO:
+            F.append(f"buraco no começo do capítulo: o 1º trecho começa em {ts[0]['inicio']} s (tem que ser o inicio do capítulo, {ini})")
+        elif not longo and ts[0]["inicio"] > TOL_TEMPO:
             F.append(f"buraco no começo: o 1º trecho começa em {ts[0]['inicio']} s (tem que ser 0)")
         for a, b in zip(ts, ts[1:]):
             dt = b["inicio"] - a["fim"]
@@ -341,23 +425,41 @@ def valida(d, pasta=None):
             elif dt < -TOL_TEMPO:
                 F.append(f"sobreposição de {-dt:.2f} s entre {a.get('id')} e {b.get('id')}")
         fim = ts[-1]["fim"]
-        alvo = tm["total"] if tm else d.get("duracao_s")
-        if tm and fim + TOL_TEMPO < tm["fim_fala"]:
-            F.append(f"a fala vai até {tm['fim_fala']:.2f} s e o último trecho acaba em {fim} s")
-        if _num(alvo) and abs(fim - alvo) > 0.3:
-            F.append(f"o último trecho acaba em {fim} s e o vídeo tem {alvo:.2f} s")
-        elif not _num(alvo):
-            A.append("sem timing.json nem duracao_s: cobertura do fim não conferida")
+        if longo and _num(cap.get("fim")) and abs(fim - cap["fim"]) > TOL_TEMPO:
+            F.append(f"o último trecho acaba em {fim} s e o capítulo acaba em {cap['fim']} s")
+        if not longo or cap.get("final"):
+            alvo = tm_fim["total"] if tm_fim else d.get("duracao_s")
+            if tm_fim and fim + TOL_TEMPO < tm_fim["fim_fala"]:
+                F.append(f"a fala vai até {tm_fim['fim_fala']:.2f} s e o último trecho acaba em {fim} s")
+            if _num(alvo) and abs(fim - alvo) > 0.3:
+                F.append(f"o último trecho acaba em {fim} s e o vídeo tem {alvo:.2f} s")
+            elif not _num(alvo) and not longo:
+                A.append("sem timing.json nem duracao_s: cobertura do fim não conferida")
         if ts[0] is not trechos[0] or ts[-1] is not trechos[-1]:
             A.append("trechos fora de ordem no arquivo")
     if tm:
         tudo = " ".join(tm["textos"])
         for t in trechos:
+            if not isinstance(t, dict) or t.get("bloco_short"):
+                continue
             f = _sem_acento(t.get("fala")).strip(" .,!?:;\"'")
             if f and f not in tudo:
                 A.append(f"trecho {t.get('id')}: fala âncora '{t.get('fala')}' não está no timing.json")
-    # --- último trecho: gesto da Pipo e loop emendando no primeiro
+    # --- último trecho: gesto da Pipo e loop emendando no primeiro (short); no longo, gesto só no fim do capítulo final, sem loop
     ult, pri = trechos[-1], trechos[0]
+    if longo:
+        for t in (trechos[:-1] if cap.get("final") else trechos):
+            if isinstance(t, dict) and isinstance(t.get("pipo"), dict) and t["pipo"].get("gesto_final"):
+                F.append(f"trecho {t.get('id')}: pipo.gesto_final só no último trecho do capítulo final (LF2)")
+        if cap.get("final") and isinstance(ult, dict):
+            pb = ult.get("pipo") if isinstance(ult.get("pipo"), dict) else {}
+            if not pb.get("gesto_final"):
+                F.append(f"último trecho do longo ({ult.get('id')}) sem pipo.gesto_final (gesto da tela final para o elemento de vídeo, LF2)")
+            if not any(_especie(e, cast) == "pipo" for e in ult.get("elementos") or [] if isinstance(e, dict)):
+                F.append(f"último trecho do longo ({ult.get('id')}): a Pipo não está nos elementos")
+        if not F:
+            O.append(f"capítulo {cap.get('n')}: {len(trechos)} trechos, {cap.get('formato') or '9:16'}, mundo {mw:.0f}x{H:.0f} px")
+        return F, A, O
     if isinstance(ult, dict):
         pb = ult.get("pipo") if isinstance(ult.get("pipo"), dict) else {}
         if not pb.get("gesto_final"):
@@ -377,8 +479,141 @@ def valida(d, pasta=None):
     return F, A, O
 
 
+def valida_capitulos(ci):
+    """capitulos.json do longo (juiz_longo.md). Devolve (falhas, avisos, oks, caps): caps = entradas aumentadas com
+    final/formato/usa_timing, na ordem, prontas para valida(d, pasta, cap)."""
+    F, A, O, caps = [], [], [], []
+    if not isinstance(ci, dict):
+        return ["capitulos.json não é um objeto JSON"], [], [], []
+    falt = [k for k in CAMPOS_INDICE if ci.get(k) in (None, "", [])]
+    if falt:
+        F.append(f"capitulos.json: falta {', '.join(falt)}")
+    tipo = ci.get("tipo")
+    if tipo not in TIPOS_LONGO:
+        F.append(f"capitulos.json: tipo '{tipo}' fora de {list(TIPOS_LONGO)}")
+    if "capitulos_ligados" in ci and not isinstance(ci["capitulos_ligados"], bool):
+        F.append("capitulos.json: capitulos_ligados tem que ser true/false (LC6)")
+    formato = ci.get("formato") or TIPOS_LONGO.get(tipo, "16:9")
+    if formato not in FORMATOS:
+        F.append(f"capitulos.json: formato '{formato}' fora de {list(FORMATOS)}")
+    elif tipo in TIPOS_LONGO and formato != TIPOS_LONGO[tipo]:
+        F.append(f"capitulos.json: tipo {tipo} é {TIPOS_LONGO[tipo]} (README dos longos), não {formato}")
+    lista = ci.get("capitulos") if isinstance(ci.get("capitulos"), list) else []
+    for i, c in enumerate(lista):
+        if not isinstance(c, dict):
+            F.append(f"capitulos[{i}] não é objeto"); continue
+        fc = [k for k in CAMPOS_CAP if c.get(k) in (None, "")]
+        if fc:
+            F.append(f"capítulo {c.get('n', i)}: falta {', '.join(fc)}")
+        if not (_num(c.get("inicio")) and _num(c.get("fim")) and c["fim"] > c["inicio"]):
+            F.append(f"capítulo {c.get('n', i)}: inicio/fim inválidos"); continue
+        if c.get("n") != 0 and not c.get("final") and not c.get("pergunta"):
+            A.append(f"capítulo {c.get('n')}: sem pergunta (LC1)")
+        caps.append(dict(c, formato=formato, usa_timing=tipo != "comp", final=c.get("final") is True))
+    if not caps:
+        return F + ["capitulos.json sem capítulos válidos"], A, O, []
+    if abs(caps[0]["inicio"]) > TOL_TEMPO or caps[0].get("n") != 0:
+        F.append("o 1º capítulo tem que ser o n 0 (cold open + mapa) começando em 0")
+    ns = [c.get("n") for c in caps]
+    if len(set(map(str, ns))) != len(ns):
+        F.append("números de capítulo repetidos")
+    for a, b in zip(caps, caps[1:]):
+        dt = b["inicio"] - a["fim"]
+        if abs(dt) > TOL_TEMPO:
+            F.append(f"capítulos {a.get('n')} e {b.get('n')} não estão colados ({'buraco' if dt > 0 else 'sobreposição'} de {abs(dt):.2f} s)")
+    explicito = [c for c in caps if c.get("final") is True]
+    fin = explicito[-1] if explicito else caps[-1]
+    fin["final"] = True
+    if fin is not caps[-1]:
+        F.append("o capítulo final (payoff + tela final) tem que ser o último da lista")
+    conteudo = [c for c in caps if c.get("n") != 0 and not (explicito and c is fin)]
+    if not CAPS_CONTEUDO[0] <= len(conteudo) <= CAPS_CONTEUDO[1]:
+        F.append(f"{len(conteudo)} capítulos de conteúdo: tem que ter {CAPS_CONTEUDO[0]} a {CAPS_CONTEUDO[1]} (LC1)")
+    total = caps[-1]["fim"]
+    if not DUR_LONGO[0] <= total <= DUR_LONGO[1]:
+        F.append(f"o longo tem {total:.0f} s: tem que ter {DUR_LONGO[0]:.0f} a {DUR_LONGO[1]:.0f} s (8 a 12 min, LX1)")
+    if not F:
+        O.append(f"capitulos.json: {tipo}, {formato}, {len(conteudo)} capítulos de conteúdo, {total / 60:.1f} min")
+    return F, A, O, caps
+
+
+def _cortes(ci, ordem):
+    """cortes_candidatos (item 20, docs/sistema/longos/cortes.md). ordem = {id do trecho: (índice global, inicio, fim)}."""
+    F, A = [], []
+    cs = ci.get("cortes_candidatos")
+    if cs in (None, []):
+        return F, A
+    if not isinstance(cs, list):
+        return ["cortes_candidatos tem que ser lista"], A
+    revs, ids = set(), []
+    for i, c in enumerate(cs):
+        nome = c.get("id", f"#{i}") if isinstance(c, dict) else f"#{i}"
+        if not isinstance(c, dict):
+            F.append(f"corte {nome}: não é objeto"); continue
+        fc = [k for k in CAMPOS_CORTE if not str(c.get(k) or "").strip()]
+        if fc:
+            F.append(f"corte {nome}: falta {', '.join(fc)}")
+        if c.get("id"):
+            ids.append(c["id"])
+        if c.get("revisor") and c["revisor"] not in REVISORES:
+            F.append(f"corte {nome}: revisor '{c['revisor']}' fora de {REVISORES}")
+        revs.add(c.get("revisor"))
+        de, ate = ordem.get(c.get("de")), ordem.get(c.get("ate"))
+        for k, v in (("de", de), ("ate", ate)):
+            if c.get(k) and v is None:
+                F.append(f"corte {nome}: trecho '{c.get(k)}' ({k}) não existe nas decupagens")
+        if de and ate:
+            if de[0] > ate[0]:
+                F.append(f"corte {nome}: '{c['de']}' vem depois de '{c['ate']}'")
+            else:
+                dur = ate[2] - de[1]
+                if not CORTE_S[0] <= dur <= CORTE_S[1]:
+                    A.append(f"corte {nome}: {dur:.1f} s (um short tem ~{CORTE_S[0]:.0f} a {CORTE_S[1]:.0f} s)")
+    if len(set(ids)) != len(ids):
+        F.append("ids de corte repetidos")
+    if not set(REVISORES) <= revs:
+        A.append(f"cortes marcados só por {sorted(r for r in revs if r)}: a marcação é dos DOIS revisores (longo e short)")
+    return F, A
+
+
+def valida_longo(pasta):
+    """WORK de longo: capitulos.json + um decupagem_capNN.json por capítulo (juiz_longo.md). (falhas, avisos, oks)."""
+    p = os.path.join(pasta, "capitulos.json")
+    try:
+        ci = json.load(open(p, encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        return [f"capitulos.json ilegível: {e}"], [], []
+    F, A, O, caps = valida_capitulos(ci)
+    ordem, cast0, k = {}, {}, 0
+    for c in caps:
+        arq = os.path.join(pasta, str(c.get("arquivo") or ""))
+        pre = f"cap{int(c['n']):02d}" if isinstance(c.get("n"), int) else f"cap{c.get('n')}"
+        try:
+            d = json.load(open(arq, encoding="utf-8"))
+        except (OSError, ValueError) as e:
+            F.append(f"{pre}: {c.get('arquivo')} ilegível ({type(e).__name__})"); continue
+        f, a, o = valida(d, pasta, c)
+        F += [f"{pre}: {x}" for x in f]; A += [f"{pre}: {x}" for x in a]; O += [f"{pre}: {x}" for x in o]
+        for cc in d.get("cast") or []:
+            if isinstance(cc, dict) and cc.get("id"):
+                b = cast0.setdefault(cc["id"], cc.get("escala_base"))
+                if _num(b) and _num(cc.get("escala_base")) and abs(cc["escala_base"] - b) > 1e-6:
+                    F.append(f"{pre}: cast '{cc['id']}' com escala_base {cc['escala_base']} (nos capítulos anteriores, {b}): mesmo cast em todos")
+        for t in d.get("trechos") or []:
+            if isinstance(t, dict) and t.get("id"):
+                if t["id"] in ordem:
+                    F.append(f"{pre}: id de trecho '{t['id']}' repetido no longo")
+                ordem[t["id"]] = (k, t.get("inicio") or 0.0, t.get("fim") or 0.0); k += 1
+    fc, ac = _cortes(ci, ordem)
+    F += fc; A += ac
+    return F, A, O
+
+
 def checa_pasta(pasta_ou_arquivo):
-    """(falhas, avisos, oks) de WORK/decupagem.json (ou do arquivo dado)."""
+    """(falhas, avisos, oks) de WORK/decupagem.json (ou do arquivo dado). WORK de longo (capitulos.json, sem decupagem.json): valida_longo."""
+    if os.path.isdir(pasta_ou_arquivo) and not os.path.exists(os.path.join(pasta_ou_arquivo, "decupagem.json")) \
+            and os.path.exists(os.path.join(pasta_ou_arquivo, "capitulos.json")):
+        return valida_longo(pasta_ou_arquivo)
     if os.path.isdir(pasta_ou_arquivo):
         pasta, arq = pasta_ou_arquivo, os.path.join(pasta_ou_arquivo, "decupagem.json")
     else:
