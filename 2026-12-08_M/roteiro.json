@@ -1,0 +1,76 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "The Christmas pickle: the 'old German tradition' that almost no German has heard of",
+ "titulo": "The German Christmas pickle Germans never heard of",
+ "titulo_pt": "O picles de Natal 'alemão' que alemão não conhece",
+ "hashtags": ["#shorts", "#PipoPop", "#ChristmasPickle", "#ChristmasTraditions", "#AmericanCustoms"],
+ "hashtags_pt": ["#shorts", "#PipoPop", "#piclesdeNatal", "#tradiçõesdeNatal", "#EUA"],
+ "pauta": {
+  "tema": "Christmas pickle: Americans call it German; 91% of Germans never heard of it",
+  "genero": "american-customs",
+  "tendencia": {
+   "fonte": "Stacker 03/12/2026 (Google search data, 2025 season) + recurring AOL/Yahoo/Scripps holiday pieces",
+   "sinal": "Christmas pickle is the #1 searched holiday tradition in Vermont; seasonal, medium signal (docs/diretor/pesquisa_0812.md, M1)"
+  },
+  "opcoes": [
+   "M1 Christmas pickle: the 'German' tradition Germans don't know (chosen)",
+   "M2 White Elephant vs Secret Santa (office gift swap)",
+   "M3 Christmas US x Brazil: morning of the 25th vs midnight of the 24th"
+  ],
+  "escolha_motivo": "M1 has the only built-in contradiction (it's 'German', Germans never heard of it) plus 2 solid sources (YouGov 2016 + German Consulate); M2 repeats the secret-santa angle from 29/11; M3 has a weak hook and generic sources.",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 2, "bar": 1, "virada": 2}
+ },
+ "contrato": {
+  "genero": "american-customs",
+  "modificador": null,
+  "pra_quem_manda": "the relative who hides the pickle every year and swears it's an old German tradition (or the German friend who has never seen one)",
+  "pedido_pipo": "Pipo, in a folded-paper hat, tries to hang the glass pickle on the tree like the family does; it slides off a branch, she catches it, shrugs and smiles at the camera; screen: 'Did you spot the pickle in the first shot?'",
+  "detalhe_rever": "the green glass pickle is already hidden among the branches in frame 0, right behind the surprised German guest's shoulder"
+ },
+ "loop": [
+  "Most likely, a German-American gave it the backstory. And that's why",
+  "Your Christmas pickle isn't German."
+ ],
+ "tela_final": {"en": "Did you spot the pickle in the first shot?", "pt": "Você achou o picles no primeiro quadro?"},
+ "textos_tela": [
+  {"quando": "quadro 0, até 0,3 s", "en": "NOT GERMAN", "pt": "NÃO É ALEMÃO"},
+  {"quando": "linha 2", "en": "FIRST TO FIND IT = EXTRA GIFT", "pt": "QUEM ACHAR = PRESENTE EXTRA"},
+  {"quando": "linha 3, no estouro", "en": "9 IN 10 GERMANS: NEVER HEARD OF IT", "pt": "9 EM 10 ALEMÃES: NUNCA OUVIRAM FALAR"},
+  {"quando": "linha 4", "en": "1880s: GLASS ORNAMENTS FROM GERMANY", "pt": "ANOS 1880: ENFEITES DE VIDRO DA ALEMANHA"},
+  {"quando": "últimos ~1,5 s", "en": "Did you spot the pickle in the first shot?", "pt": "Você achou o picles no primeiro quadro?"}
+ ],
+ "estilo": "papel_recortado",
+ "estilos_candidatos": ["livro_popup", "papel_recortado"],
+ "estilo_motivo": "Paper cut-out: a cozy holiday living room made of layered colored paper (tree, ornaments, presents) reads like a homemade Christmas card, and the 1880s store beat becomes a paper storefront with cut-out glass fruit; the 'legend' feel without terror. Losing candidate: livro_popup (legend with a plot twist). Doesn't repeat the previous M (isometrico_lofi).",
+ "acessorio_pipo": "chapeu_papel (folded-paper hat: the papel_recortado signature, and it reads as a Christmas-cracker paper crown)",
+ "ideia_visual": [
+  {"linha": 0, "lugar": "American living room in December, decorated tree, fireplace with stockings", "acao": "FRAME 0: a German exchange student (~40% of the height, scarf, polite) with a PUZZLED/SURPRISED face staring at the tree; behind his shoulder, half-hidden in the branches, the green glass pickle (rewatch detail). Proud American host mom at the edge. Pipo (espiga, paper hat) peeks from behind a present. 'NOT GERMAN' until 0.3 s. Hard cut."},
+  {"linha": 1, "lugar": "same tree, closer", "acao": "kids in pajamas search the branches on Christmas morning; one grabs the pickle, a paper gift box pops up next to her; Pipo sneaks through the branches looking too."},
+  {"linha": 2, "lugar": "same room, the German guest center", "acao": "host mom points proudly at the pickle; the German guest shakes his head; Pipo INFLATES on 'German custom' and POPS on 'But nine in ten' (popcorn burst, paper confetti); paper card '9 IN 10 GERMANS: NEVER HEARD OF IT' with 9 of 10 paper figures shrugging."},
+  {"linha": 3, "lugar": "paper storefront of an 1880s American five-and-dime, snowy street", "acao": "window shelf with cut-out glass ornaments: apple, pear, walnut... and a pickle that slides into the spotlight; crate stamped 'GERMANY' (no brand logo); popcorn Pipo presses her face to the glass."},
+  {"linha": 4, "lugar": "the living room of frame 0, same framing", "acao": "the pickle goes back into the branches behind the German guest; Pipo tries to hang the pickle, it slides off, she catches it, shrugs and smiles; screen question in the last ~1.5 s; hard cut to frame 0. No fade, no end card."}
+ ],
+ "lines": [
+  {"text": "Your Christmas pickle isn't German.", "pause": 0.12,
+   "shot": "FRAME 0: German exchange student puzzled at the tree; pickle hidden behind his shoulder; 'NOT GERMAN'."},
+  {"text": "You hide it in the tree, and whoever finds it first gets an extra gift.", "pause": 0.1,
+   "shot": "kids search the tree on Christmas morning; one finds it, a paper gift pops up."},
+  {"text": "An old German custom, right? But nine in ten Germans have never heard of it.", "pause": 0.1,
+   "shot": "host mom proud, guest shakes head; Pipo inflates and POPS on 'But nine in ten'."},
+  {"text": "Back in the 1880s, American stores sold German glass ornaments: fruit, nuts, and a pickle.", "pause": 0.1,
+   "shot": "paper storefront, 1880s; glass apple, walnut... and the pickle slides into the light."},
+  {"text": "Most likely, a German-American gave it the backstory. And that's why", "pause": 0.0,
+   "shot": "back to frame 0 framing; Pipo's pickle slides off, she catches it, shrugs, smiles; screen question; hard cut to frame 0."}
+ ]
+}

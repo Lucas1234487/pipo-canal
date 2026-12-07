@@ -1,0 +1,1514 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T1 Your Christmas pickle isn't German (QUADRO 0: Jonas surpreso olhando a arvore, o picles verde escondido atras do ombro dele, Dana orgulhosa, Pipo espiando atras do presente)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "picles_vidro",
+     "x": 0.55,
+     "y": 0.5365,
+     "escala": 0.3359,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "enfeite pendurado no galho da arvore",
+     "escondido": 1,
+     "brilho": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#C8323C",
+     "calca": "#3B5A8C",
+     "sapato": "#F6EAD0",
+     "estampa": "rena"
+    },
+    {
+     "id": "jonas",
+     "tipo": "humano",
+     "x": 0.438,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.004
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      40,
+      -128
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "caramelo",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#5A5A5A",
+     "sapato": "#4A3A2A",
+     "toalha": "#E0A526"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2056,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "sobrancelha": 0.9
+    },
+    {
+     "id": "presente_t1",
+     "tipo": "presente_papel",
+     "x": 0.2426,
+     "y": 0.8,
+     "escala": 0.7818,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#C8323C",
+     "cor_laco": "#F6EAD0",
+     "sombra": true
+    },
+    {
+     "id": "t_nao",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "IT'S NOT\nGERMAN",
+      "pt": "NÃO É\nALEMÃO"
+     },
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.04
+    }
+   ]
+  },
+  {
+   "em": 2.17,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T2 You hide it in the tree (manha de Natal, Mia na ponta dos pes afasta um galho, Ben agachado olha de baixo, Pipo num galho do lado direito)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "pres_a",
+     "tipo": "presente_papel",
+     "x": 0.2315,
+     "y": 0.776,
+     "escala": 0.5497,
+     "camada": "meio",
+     "acoes": [],
+     "cor": "#2B3A67",
+     "cor_laco": "#F2C14E",
+     "sombra": true
+    },
+    {
+     "id": "pres_b",
+     "tipo": "presente_papel",
+     "x": 0.838,
+     "y": 0.776,
+     "escala": 0.6231,
+     "camada": "meio",
+     "acoes": [],
+     "cor": "#2F7D4F",
+     "cor_laco": "#F6EAD0",
+     "sombra": true
+    },
+    {
+     "id": "mia",
+     "tipo": "humano",
+     "x": 0.3889,
+     "y": 0.6549,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.37,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "pose": "apontando",
+     "aponta_para": [
+      0.5,
+      -1.0
+     ],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "crianca",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#3E7A4A",
+     "calca": "#B8333F",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "ben",
+     "tipo": "humano",
+     "x": 0.6667,
+     "y": 0.6725,
+     "escala": 0.44,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "ajoelhado": 0.0,
+     "expressao": "feliz",
+     "olhar": "cima",
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#8FB8DE",
+     "calca": "#6FA0D0",
+     "sapato": "#F6EAD0"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.613,
+     "y": 0.5328,
+     "escala": 0.1507,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.17,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      },
+      {
+       "em": 2.94,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.17,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.62
+     ],
+     "dur": 1.4300000000000002
+    }
+   ]
+  },
+  {
+   "em": 3.6,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T3 and whoever finds it first gets an extra gift (Mia ergue o picles de vidro como trofeu, o presente dourado pula do chao, Ben frustrado, Pipo bate palmas no chao)",
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.6111,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "ben",
+     "tipo": "humano",
+     "x": 0.6481,
+     "y": 0.6763,
+     "escala": 0.3301,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#8FB8DE",
+     "calca": "#6FA0D0",
+     "sapato": "#F6EAD0"
+    },
+    {
+     "id": "mia",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.6419,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.25,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": "pop2"
+      }
+     ],
+     "pose": "em_pe",
+     "mao_d": [
+      112,
+      -16
+     ],
+     "mao_tipo": "aberta",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "idade": "crianca",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#3E7A4A",
+     "calca": "#B8333F",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7202,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.74,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": "pop"
+      },
+      {
+       "em": 6.09,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "picles_mia",
+     "tipo": "picles_vidro",
+     "x": 0.4218,
+     "y": 0.67,
+     "escala": 0.4928,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.2,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "flutua": "segurado na mao da Mia",
+     "brilho": 0.9,
+     "gira": 1,
+     "sombra": false
+    },
+    {
+     "id": "presente_extra",
+     "tipo": "presente_papel",
+     "x": 0.5185,
+     "y": 0.7552,
+     "escala": 0.9285,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.35
+      }
+     ],
+     "cor": "#E3B53C",
+     "cor_laco": "#2F7D4F",
+     "sombra": true
+    },
+    {
+     "id": "t_extra",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.4267,
+     "texto": {
+      "en": "FIRST TO FIND IT\n= EXTRA GIFT",
+      "pt": "QUEM ACHAR\n= PRESENTE EXTRA"
+     },
+     "tam": 36,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.69,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 6.32,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T4 An old German custom, right? (sala do quadro 0: Dana aponta o picles na arvore orgulhosa e agita a bandeirinha, Jonas educado sem graca, Pipo comeca a inflar no canto)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "picles_vidro",
+     "x": 0.55,
+     "y": 0.5365,
+     "escala": 0.3359,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "enfeite pendurado no galho da arvore",
+     "escondido": 1,
+     "brilho": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.53,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#C8323C",
+     "calca": "#3B5A8C",
+     "sapato": "#F6EAD0",
+     "estampa": "rena",
+     "aponta_para": [
+      -1.0,
+      -0.35
+     ]
+    },
+    {
+     "id": "jonas",
+     "tipo": "humano",
+     "x": 0.438,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.53,
+       "faz": "expressao",
+       "para": "neutro"
+      },
+      {
+       "em": 7.7,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      40,
+      -128
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "caramelo",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#5A5A5A",
+     "sapato": "#4A3A2A",
+     "toalha": "#E0A526"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2056,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.53,
+       "faz": "escala",
+       "para": 0.3116,
+       "dur": 1.8099999999999996,
+       "curva": "suave"
+      },
+      {
+       "em": 7.7,
+       "faz": "treme",
+       "dur": 0.6399999999999997,
+       "forca": 0.01
+      }
+     ],
+     "sobrancelha": 0.9
+    },
+    {
+     "id": "presente_t1",
+     "tipo": "presente_papel",
+     "x": 0.2426,
+     "y": 0.8,
+     "escala": 0.7818,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#C8323C",
+     "cor_laco": "#F6EAD0",
+     "sombra": true
+    },
+    {
+     "id": "bandeirinha",
+     "tipo": "bandeirinha_papel",
+     "x": 0.8889,
+     "y": 0.7656,
+     "escala": 0.3397,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    }
+   ]
+  },
+  {
+   "em": 8.34,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T5 But nine in ten Germans have never heard of it (a Pipo ESTOURA e vira pipoca, o painel de papel desce com 10 bonequinhos, Jonas da de ombros, Dana choca)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "painel_dez",
+     "tipo": "painel_dez",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 0.8797,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.53,
+       "faz": "entra",
+       "jeito": "cai",
+       "som": "papel"
+      }
+     ],
+     "flutua": "faixa de papel que desce como cortina (pendurada no teto)",
+     "sombra": false
+    },
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.38,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "pose": "maos_na_cabeca",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#C8323C",
+     "calca": "#3B5A8C",
+     "sapato": "#F6EAD0",
+     "estampa": "rena"
+    },
+    {
+     "id": "jonas",
+     "tipo": "humano",
+     "x": 0.438,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.25,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "caramelo",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#5A5A5A",
+     "sapato": "#4A3A2A",
+     "toalha": "#E0A526"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2056,
+     "y": 0.7514,
+     "escala": 0.3116,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.38,
+       "faz": "estoura",
+       "som": "estouro"
+      },
+      {
+       "em": 8.48,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "confete",
+     "tipo": "confete_papel",
+     "x": 0.2426,
+     "y": 0.7188,
+     "escala": 1.344,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.38,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.1,
+       "curva": "rapido"
+      }
+     ],
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "bandeirinha",
+     "tipo": "bandeirinha_papel",
+     "x": 0.8704,
+     "y": 0.7812,
+     "escala": 0.3397,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.38,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      }
+     ],
+     "sombra": true
+    },
+    {
+     "id": "t_9em10",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2154,
+     "texto": {
+      "en": "9 IN 10 GERMANS\nNEVER HEARD OF IT",
+      "pt": "9 EM 10 ALEMÃES\nNUNCA OUVIRAM FALAR"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 8.629999999999999,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.38,
+     "faz": "flash",
+     "cor": "#FFD58A"
+    }
+   ]
+  },
+  {
+   "em": 10.98,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "loja: rua nevada dos anos 1880, fachada de tijolo da loja de variedades (placa 5 & 10), vitrine iluminada, lampiao a gas, peitoril",
+   "liga_com": "T6 Back in the 1880s, American stores sold German glass ornaments (rua nevada de loja 5 & 10, vitrine com maca, pera e noz de vidro, caixote GERMANY, Pipo no peitoril)",
+   "zoom": 1.15,
+   "cx": 0.47,
+   "cy": 0.43,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vitrine",
+     "tipo": "vitrine_papel",
+     "x": 0.5,
+     "y": 0.4583,
+     "escala": 0.648,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "o_maca",
+     "tipo": "enfeite_vidro",
+     "x": 0.3796,
+     "y": 0.4469,
+     "escala": 0.4317,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.54,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 13.34,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 0.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "maca",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "o_pera",
+     "tipo": "enfeite_vidro",
+     "x": 0.5,
+     "y": 0.4469,
+     "escala": 0.4317,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.94,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 14.74,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 0.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "pera",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "o_noz",
+     "tipo": "enfeite_vidro",
+     "x": 0.6204,
+     "y": 0.4469,
+     "escala": 0.4317,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.23,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.25
+      },
+      {
+       "em": 15.030000000000001,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 0.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "noz",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "caixote",
+     "tipo": "caixote_papel",
+     "x": 0.8148,
+     "y": 0.5365,
+     "escala": 1.2408,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.25,
+     "y": 0.4785,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      },
+      {
+       "em": 12.54,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "t_1880",
+     "tipo": "texto",
+     "x": 0.47,
+     "y": 0.0952,
+     "texto": {
+      "en": "1880s: GLASS ORNAMENTS\nFROM GERMANY",
+      "pt": "ANOS 1880: ENFEITES DE\nVIDRO DA ALEMANHA"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.61,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t_carimbo",
+     "tipo": "texto",
+     "x": 0.8148,
+     "y": 0.4948,
+     "texto": {
+      "en": "GERMANY",
+      "pt": "ALEMANHA"
+     },
+     "tam": 30,
+     "cor": "#7A1F2E",
+     "acoes": [
+      {
+       "em": 12.54,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "rot": -6
+    }
+   ],
+   "acoes": [
+    {
+     "em": 10.98,
+     "faz": "pan",
+     "para": [
+      0.53,
+      0.43
+     ],
+     "dur": 4.279999999999999
+    }
+   ]
+  },
+  {
+   "em": 15.26,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "loja: rua nevada dos anos 1880, fachada de tijolo da loja de variedades (placa 5 & 10), vitrine iluminada, lampiao a gas, peitoril",
+   "liga_com": "T7 fruit, nuts, and a pickle (de perto na vitrine: a maca e a noz acendem, o picles desliza para o centro e brilha, Pipo pipoca no peitoril esticando a mao)",
+   "zoom": 1.7,
+   "cx": 0.5,
+   "cy": 0.47,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vitrine",
+     "tipo": "vitrine_papel",
+     "x": 0.5,
+     "y": 0.4583,
+     "escala": 0.648,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "o_maca",
+     "tipo": "enfeite_vidro",
+     "x": 0.3796,
+     "y": 0.4469,
+     "escala": 0.7201,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.31,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.2,
+       "som": "pop2"
+      },
+      {
+       "em": 16.049999999999997,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 0.2,
+       "dur": 0.3
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "maca",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "o_noz",
+     "tipo": "enfeite_vidro",
+     "x": 0.5,
+     "y": 0.4469,
+     "escala": 0.7201,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.15,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.2,
+       "som": "pop2"
+      },
+      {
+       "em": 16.63,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 0.2,
+       "dur": 0.3
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "noz",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "o_picles",
+     "tipo": "enfeite_vidro",
+     "x": 0.7222,
+     "y": 0.4469,
+     "escala": 0.7201,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.83,
+       "faz": "move",
+       "para": [
+        0.6204,
+        0.4469
+       ],
+       "dur": 0.55,
+       "curva": "suave"
+      },
+      {
+       "em": 16.88,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.3,
+       "som": "pop2"
+      }
+     ],
+     "flutua": "enfeite de vidro apoiado na prateleira",
+     "qual": "picles",
+     "acende": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3241,
+     "y": 0.4874,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.88,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "lay": "frente"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.26,
+     "faz": "zoom",
+     "para": 1.85,
+     "dur": 2.200000000000001
+    }
+   ]
+  },
+  {
+   "em": 17.46,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T8 Most likely, a German-American gave it the backstory (sala do quadro 0, mesmo enquadramento: Dana fecha o livrinho da lenda e aparece o carimbo, Jonas ri, Pipo pipoca entra pelo canto)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "picles_vidro",
+     "x": 0.55,
+     "y": 0.5365,
+     "escala": 0.3359,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "enfeite pendurado no galho da arvore",
+     "escondido": 1,
+     "brilho": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.82,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#C8323C",
+     "calca": "#3B5A8C",
+     "sapato": "#F6EAD0",
+     "estampa": "rena"
+    },
+    {
+     "id": "jonas",
+     "tipo": "humano",
+     "x": 0.438,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.59,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "gargalhada",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "caramelo",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#5A5A5A",
+     "sapato": "#4A3A2A",
+     "toalha": "#E0A526"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2056,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.46,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.9,
+     "forma": "pipoca"
+    },
+    {
+     "id": "presente_t1",
+     "tipo": "presente_papel",
+     "x": 0.2426,
+     "y": 0.8,
+     "escala": 0.7818,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#C8323C",
+     "cor_laco": "#F6EAD0",
+     "sombra": true
+    },
+    {
+     "id": "livro_lenda",
+     "tipo": "livro_papel",
+     "x": 0.8565,
+     "y": 0.6328,
+     "escala": 0.7169,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.82,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.3,
+       "som": "papel"
+      }
+     ],
+     "flutua": "livrinho que a Dana segura",
+     "u": 0.0,
+     "sombra": false
+    }
+   ]
+  },
+  {
+   "em": 20.37,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "noite",
+   "lugar": "sala: sala de estar americana de Natal em papel recortado, arvore decorada com pisca-pisca, lareira com meias, janela com neve, tapete",
+   "liga_com": "T9 And that's why (corte seco para o quadro 0 igual: Jonas e Dana nas poses do T1; a Pipo pendura o picles no galho baixo, ele escorrega, ela pega no ar, da de ombros e sorri; pergunta na tela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.5463,
+     "y": 0.7307,
+     "escala": 0.8736,
+     "camada": "meio",
+     "acoes": [],
+     "luz": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "picles_vidro",
+     "x": 0.55,
+     "y": 0.5365,
+     "escala": 0.3359,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "enfeite pendurado no galho da arvore",
+     "escondido": 1,
+     "brilho": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.37,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#C8323C",
+     "calca": "#3B5A8C",
+     "sapato": "#F6EAD0",
+     "estampa": "rena"
+    },
+    {
+     "id": "jonas",
+     "tipo": "humano",
+     "x": 0.438,
+     "y": 0.6207,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.37,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      40,
+      -128
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "caramelo",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#5A5A5A",
+     "sapato": "#4A3A2A",
+     "toalha": "#E0A526"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.7514,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.93,
+       "faz": "pula",
+       "altura": 0.04,
+       "som": null
+      },
+      {
+       "em": 21.22,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "presente_t1",
+     "tipo": "presente_papel",
+     "x": 0.2426,
+     "y": 0.8,
+     "escala": 0.7818,
+     "camada": "topo",
+     "acoes": [],
+     "cor": "#C8323C",
+     "cor_laco": "#F6EAD0",
+     "sombra": true
+    },
+    {
+     "id": "galho_baixo",
+     "tipo": "galho_papel",
+     "x": 0.25,
+     "y": 0.6536,
+     "escala": 1.2217,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "galho de arvore saindo do canto do quadro",
+     "sombra": false
+    },
+    {
+     "id": "picles_pipo",
+     "tipo": "picles_vidro",
+     "x": 0.2407,
+     "y": 0.6557,
+     "escala": 0.4481,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.029999999999998,
+       "faz": "move",
+       "para": [
+        0.2593,
+        0.7318
+       ],
+       "dur": 0.28,
+       "curva": "rapido",
+       "som": "tique"
+      },
+      {
+       "em": 21.38,
+       "faz": "move",
+       "para": [
+        0.3056,
+        0.7292
+       ],
+       "dur": 0.3,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "pendurado no galho / na mao da Pipo",
+     "sombra": false
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2115,
+     "texto": {
+      "en": "Did you spot the pickle\nin the first shot?",
+      "pt": "Você achou o picles\nno primeiro quadro?"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   2.05,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.2,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   10.86,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   15.14,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.34,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   8.39,
+   0.3
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_03.ogg",
+   20.37,
+   0.35
+  ]
+ ],
+ "estilo": "papel_recortado"
+}

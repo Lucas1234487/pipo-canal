@@ -1,0 +1,9 @@
+# QA-Claude 08/12 M (revisao feita pelo proprio produtor: nao havia ferramenta de subagente nesta sessao; o Diretor pode pedir a segunda leitura)
+Veredito: APROVA (sem regra dura). Gemini: media 7,4, visual 8.
+1. Piso: sem tema proibido, sem marca (loja "5 & 10" generica, sem Woolworth/logo), sem religiao, sem verbo de pedido; Pipo nao fala; Pipo nunca no corpo de ninguem (no chao ao lado, no galho, no peitoril).
+2. Fatos: 9 em 10 (YouGov 2016 + Consulado), costume do presente extra e origem "most likely" batem com fatos.md; fala nao exagera. Data "1880s" so no consulado (Wikipedia diz 1890): ressalva ja em fatos.md.
+3. Continuidade: quadro 0, T4, T8 e T9 com Jonas/Dana/arvore/picles nas mesmas posicoes (loop casa). Mesma escala por pessoa em todos os trechos.
+4. Tecnica: qa_check en e pt aprovados; rosto coberto por pixel 0; texto de tela dentro da zona segura; duracao igual nas duas versoes (21,77 s).
+5. Gancho: quadro 0 com rosto surpreso + "IT'S NOT GERMAN" ate 0,3 s e voz em 0,15 s; detalhe de rever (picles verde na arvore, logo atras do Jonas) visivel mas pequeno.
+Desvios da decupagem (bilhete): Jonas "mao no queixo" ok (mao_d); Dana "bracos abertos" = bracos erguidos; Ben "agachado" = em pe (motor sem pose agachada); Jonas dando de ombros = em pe neutro (sem pose de ombros), o painel de 10 bonequinhos carrega a ideia; cachecol = toalha mostarda no ombro; picles/enfeites 1,5 a 2x a regua para legibilidade; T9 comeca em 20,4 (antes de "And that's why") para caber o gesto final; T8 sem o picles nos bracos da Pipo (so o livro e o carimbo); loja em camera 1,15 em vez de 1,0; pés dos adultos em y 0,84 (nao 0,88) para o rosto ficar fora da faixa da legenda.
+Pontos fracos (nao travam): rua nevada vazia no terco de baixo; pipoca da Pipo pequena em T8; picles final da Pipo some no ultimo quadro.

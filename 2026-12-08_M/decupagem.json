@@ -1,0 +1,1150 @@
+{
+ "pilar": "M",
+ "duracao_s": 21.67,
+ "estilo": "papel_recortado",
+ "nota_tempo": "Reancorada no timing.json EN real (tts 08/12). T9 comeca em 20.4 (antes das palavras 'And that's why') para caber o gesto final da Pipo.",
+ "cast": [
+  {
+   "id": "jonas",
+   "nome": "Jonas (German exchange student)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de tricô azul-marinho #2B3A67, cachecol mostarda #E0A526, calça cinza #5A5A5A, cabelo castanho claro; jeito educado, nunca caricatura (sem lederhosen)",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "dana",
+   "nome": "Dana (American host mom)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal vermelho #C8323C com rena branca, calça jeans #3B5A8C, meias felpudas; cabelo preso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "mia",
+   "nome": "Mia (daughter)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.62,
+   "roupa": "pijama xadrez verde #3E7A4A e vermelho, pantufas",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "ben",
+   "nome": "Ben (son)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.55,
+   "roupa": "pijama azul-claro #8FB8DE com estrelas, cabelo arrepiado",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro em T5, pipoca depois) + chapeu_papel (chapéu de jornal dobrado)",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0,
+   "fim": 2.17,
+   "fala": "Your Christmas pickle isn't German.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala de estar americana em papel recortado: árvore de Natal decorada, lareira com meias, janela com neve",
+   "luz": "manhã de inverno, luz fria da janela + pisca-pisca quente da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "decorada: bolas de papel vermelhas e douradas, pisca-pisca aceso, estrela no topo"
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.54,
+      "y": 0.6
+     },
+     "estado": "enfeite de vidro verde em forma de picles, meio escondido num galho logo atrás do ombro esquerdo do Jonas (DETALHE DE REVER: visível, mas fácil de perder)"
+    },
+    {
+     "id": "lareira",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.72
+     },
+     "estado": "acesa, 3 meias penduradas"
+    },
+    {
+     "id": "jonas",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.88
+     },
+     "pose": "em_pe, mão no queixo, corpo levemente virado para a árvore",
+     "expressao": "confuso/surpreso (sobrancelhas altas, boca entreaberta)",
+     "olhar": "arvore"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "bracos_abertos, apresentando a árvore",
+     "expressao": "orgulhosa, sorriso largo",
+     "olhar": "jonas"
+    },
+    {
+     "id": "presente_t1",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.92
+     },
+     "estado": "caixa de presente de papel com laço vermelho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.9
+     },
+     "pose": "espiando por trás do presente (só cabeça e chapéu de papel acima da caixa)",
+     "expressao": "curiosa",
+     "olhar": "jonas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT GERMAN",
+      "pt": "NÃO É ALEMÃO"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_amassando_curto",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T9 volta exatamente aqui, corte seco)",
+   "foco_espectador": "a cara confusa do Jonas diante da árvore (e, para quem rever, o picles verde atrás do ombro dele)",
+   "pipo": {
+    "onde": "no chão, atrás do presente, à esquerda, longe dos dois adultos",
+    "reacao": "espia por cima da caixa e inclina a cabeça, imitando o Jonas"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.17,
+   "fim": 3.6,
+   "fala": "You hide it in the tree,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesma sala, a árvore no centro",
+   "luz": "manhã de Natal: pisca-pisca mais forte, presentes no chão",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "estado": "decorada, presentes de papel embaixo"
+    },
+    {
+     "id": "mia",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.9
+     },
+     "pose": "na ponta dos pés, afastando um galho com a mão",
+     "expressao": "concentrada",
+     "olhar": "arvore"
+    },
+    {
+     "id": "ben",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.92
+     },
+     "pose": "agachado, espiando os galhos de baixo",
+     "expressao": "animado",
+     "olhar": "arvore"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.62
+     },
+     "pose": "sentada num galho baixo da ponta direita da árvore, procurando também",
+     "expressao": "concentrada",
+     "olhar": "arvore",
+     "movimento": {
+      "de": {
+       "x": 0.92,
+       "y": 0.66
+      },
+      "para": {
+       "x": 0.85,
+       "y": 0.62
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "galhos_farfalhando",
+     "em": 2.2
+    },
+    {
+     "som": "sininho_enfeite",
+     "em": 3.6
+    }
+   ],
+   "liga_com": "corte seco da sala do T1 para a mesma árvore na manhã de Natal; a câmera anda da Mia para o Ben",
+   "foco_espectador": "as crianças caçando alguma coisa nos galhos",
+   "pipo": {
+    "onde": "num galho baixo da árvore, à direita, longe das crianças",
+    "reacao": "sobe de galho em galho e espia como elas"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 3.6,
+   "fim": 6.32,
+   "fala": "and whoever finds it first gets an extra gift.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.38,
+     "y": 0.62
+    }
+   },
+   "lugar": "mesma árvore, de perto",
+   "luz": "pisca-pisca quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "estado": "decorada"
+    },
+    {
+     "id": "mia",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.92
+     },
+     "pose": "braço erguido segurando o picles de vidro como troféu",
+     "expressao": "vitoriosa, boca aberta",
+     "olhar": "camera"
+    },
+    {
+     "id": "picles_mia",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.31,
+      "y": 0.5
+     },
+     "estado": "picles de vidro verde brilhando na mão da Mia"
+    },
+    {
+     "id": "presente_extra",
+     "tipo": "objeto",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.93
+     },
+     "estado": "caixa de papel dourado que PULA do chão (pop-up) com laço verde",
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 1.05
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.93
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "ben",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "braços caídos",
+     "expressao": "frustrado",
+     "olhar": "mia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.94
+     },
+     "pose": "batendo palmas no chão, ao lado do presente",
+     "expressao": "feliz",
+     "olhar": "presente_extra"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FIRST TO FIND IT = EXTRA GIFT",
+      "pt": "QUEM ACHAR = PRESENTE EXTRA"
+     },
+     "em": 5.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "plim_vidro",
+     "em": 4.8
+    },
+    {
+     "som": "pop_presente",
+     "em": 6.3
+    }
+   ],
+   "liga_com": "mesma árvore; a Mia acha o picles que o T2 procurava e o zoom chega nela",
+   "foco_espectador": "o picles verde na mão da Mia (é ESTE o objeto escondido no quadro 0)",
+   "pipo": {
+    "onde": "no chão, à direita, fora do corpo do Ben",
+    "reacao": "bate palmas e dá uma risadinha (som próprio)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 6.32,
+   "fim": 8.34,
+   "fala": "An old German custom, right?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala do T1, mesmo enquadramento",
+   "luz": "manhã, pisca-pisca",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "decorada, o picles de volta no galho"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "apontando o picles na árvore, peito estufado",
+     "expressao": "orgulhosa",
+     "olhar": "jonas"
+    },
+    {
+     "id": "jonas",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.88
+     },
+     "pose": "em_pe, segurando uma caneca",
+     "expressao": "sorriso educado, sem graça",
+     "olhar": "dana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.9
+     },
+     "pose": "em_pe, começando a inflar",
+     "expressao": "desconfiada",
+     "olhar": "jonas"
+    },
+    {
+     "id": "bandeirinha",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.6
+     },
+     "estado": "bandeirinha de papel preta-vermelha-dourada que a Dana agita, recortada e torta"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "ding_orgulho",
+     "em": 7.8
+    }
+   ],
+   "liga_com": "volta à sala do quadro 0, mesmas posições; a Dana ‘apresenta’ a tradição",
+   "foco_espectador": "o orgulho da Dana x o sorriso amarelo do Jonas",
+   "pipo": {
+    "onde": "no chão, à esquerda, longe dos adultos",
+    "reacao": "infla aos poucos, olhando o Jonas (pressão antes do estouro)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 8.34,
+   "fim": 10.98,
+   "fala": "But nine in ten Germans have never heard of it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala do T1; atrás, um painel de papel desce como cortina",
+   "luz": "flash quente no estouro (9,8 s), depois manhã",
+   "elementos": [
+    {
+     "id": "painel_dez",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "faixa de papel com 10 bonequinhos recortados: 9 dão de ombros com '?' na cabeça, 1 (o último) faz joinha",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.1
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.45
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "jonas",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.88
+     },
+     "pose": "dando de ombros, palmas para cima",
+     "expressao": "sincero, 'nunca vi isso'",
+     "olhar": "camera"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "mão na boca, bandeirinha caindo",
+     "expressao": "chocada",
+     "olhar": "jonas"
+    },
+    {
+     "id": "confete_papel",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.8
+     },
+     "estado": "explosão de pipoca e confete de papel saindo do estouro da Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "pose": "ESTOURA em 'But nine' e vira pipoca (com o chapéu de papel)",
+     "expressao": "chocada, olhos arregalados",
+     "olhar": "camera",
+     "movimento": {
+      "de": {
+       "x": 0.15,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.18,
+       "y": 0.9
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 IN 10 GERMANS: NEVER HEARD OF IT",
+      "pt": "9 EM 10 ALEMÃES: NUNCA OUVIRAM FALAR"
+     },
+     "em": 10.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop_estouro",
+     "em": 9.8
+    },
+    {
+     "som": "papel_caindo",
+     "em": 10.0
+    }
+   ],
+   "liga_com": "mesma sala do T4; o estouro da Pipo é a virada (Ten) e derruba o painel dos 10 bonequinhos",
+   "foco_espectador": "o estouro da Pipo e os 9 bonequinhos dando de ombros",
+   "pipo": {
+    "onde": "no chão, à esquerda, longe dos adultos",
+    "reacao": "estoura (de espiga para pipoca) no 'But' e quica para a frente"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 10.98,
+   "fim": 15.26,
+   "fala": "Back in the 1880s, American stores sold German glass ornaments:",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.35,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua de cidade americana nos anos 1880 em papel recortado: fachada de loja de variedades genérica (five-and-dime, SEM nome de marca nem logo), vitrine grande, lampião a gás, neve",
+   "luz": "fim de tarde de inverno, vitrine iluminada por dentro, tom sépia leve",
+   "elementos": [
+    {
+     "id": "fachada",
+     "tipo": "cenario",
+     "escala": 2.2,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "loja de tijolo de papel, toldo listrado, placa 'GENERAL STORE' / 'LOJA DE VARIEDADES'"
+    },
+    {
+     "id": "caixote_germany",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "caixote de madeira de papel aberto, carimbo 'GERMANY', palha saindo"
+    },
+    {
+     "id": "vitrine",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.72
+     },
+     "estado": "prateleira iluminada com enfeites de vidro recortados: maçã vermelha, pera, noz dourada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.92
+     },
+     "pose": "pipoca com o nariz grudado no vidro da vitrine",
+     "expressao": "encantada",
+     "olhar": "vitrine"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1880s: GLASS ORNAMENTS FROM GERMANY",
+      "pt": "ANOS 1880: ENFEITES DE VIDRO DA ALEMANHA"
+     },
+     "em": 13.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "sino_porta_loja",
+     "em": 13.0
+    },
+    {
+     "som": "vento_neve",
+     "em": 13.0
+    }
+   ],
+   "liga_com": "corte com 'Back in': a sala vira rua antiga (papel em tom sépia); a Pipo pipoca chega à vitrine",
+   "foco_espectador": "o caixote 'GERMANY' e os enfeites de vidro na vitrine",
+   "pipo": {
+    "onde": "na calçada, colada ao vidro da vitrine, à esquerda do caixote",
+    "reacao": "embaça o vidro com o bafo e limpa com a mão"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 15.26,
+   "fim": 17.46,
+   "fala": "fruit, nuts, and a pickle.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.6,
+     "y": 0.62
+    }
+   },
+   "lugar": "dentro da vitrine, de perto",
+   "luz": "spot quente sobre a prateleira",
+   "elementos": [
+    {
+     "id": "enfeite_maca",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.6
+     },
+     "estado": "maçã de vidro vermelha, acende em 'fruit'"
+    },
+    {
+     "id": "enfeite_noz",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "noz de vidro dourada, acende em 'nuts'"
+    },
+    {
+     "id": "picles_vitrine",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "picles de vidro verde que DESLIZA para o centro do spot em 'pickle' e gira, brilhando",
+     "movimento": {
+      "de": {
+       "x": 0.8,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.6
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.94
+     },
+     "pose": "pipoca na ponta dos pés, esticando a mão para o picles",
+     "expressao": "maravilhada",
+     "olhar": "picles_vitrine"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "plim_vidro",
+     "em": 16.0
+    },
+    {
+     "som": "plim_vidro",
+     "em": 16.7
+    },
+    {
+     "som": "brilho_magico",
+     "em": 17.4
+    }
+   ],
+   "liga_com": "o zoom entra na vitrine do T6: cada enfeite acende quando é falado",
+   "foco_espectador": "o picles entrando no spot entre as frutas e nozes",
+   "pipo": {
+    "onde": "no canto de baixo à esquerda, fora da prateleira",
+    "reacao": "estica a mão para o picles e diz 'hmm' (som próprio)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 17.46,
+   "fim": 20.4,
+   "fala": "Most likely, a German-American gave it the backstory.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala do T1, mesmo enquadramento do quadro 0",
+   "luz": "manhã, pisca-pisca",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "decorada"
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.54,
+      "y": 0.6
+     },
+     "estado": "no MESMO galho do T1, atrás do ombro do Jonas"
+    },
+    {
+     "id": "livro_lenda",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.62
+     },
+     "estado": "livrinho de papel 'OLD GERMAN LEGEND' / 'ANTIGA LENDA ALEMÃ' que a Dana fecha, com carimbo 'MADE IN USA' aparecendo na contracapa"
+    },
+    {
+     "id": "jonas",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.88
+     },
+     "pose": "segurando a caneca, rindo",
+     "expressao": "divertido",
+     "olhar": "dana"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "fechando o livrinho, ombros encolhidos",
+     "expressao": "envergonhada, rindo de si",
+     "olhar": "livro_lenda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.17,
+      "y": 0.9
+     },
+     "pose": "pipoca chegando com o picles da vitrine nos braços",
+     "expressao": "determinada",
+     "olhar": "arvore",
+     "movimento": {
+      "de": {
+       "x": 0.02,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.17,
+       "y": 0.9
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "livro_fechando",
+     "em": 19.6
+    }
+   ],
+   "liga_com": "corte da vitrine de volta à sala do quadro 0; a Pipo entra trazendo o picles da loja",
+   "foco_espectador": "o carimbo 'MADE IN USA' no livrinho da 'lenda alemã' (a resposta concreta)",
+   "pipo": {
+    "onde": "no chão, à esquerda, entre a lareira e a árvore, longe dos adultos",
+    "reacao": "entra decidida a copiar o costume"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 20.4,
+   "fim": 21.67,
+   "fala": "And that's why",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala do T1, enquadramento idêntico ao quadro 0",
+   "luz": "manhã, pisca-pisca (igual ao T1)",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "estado": "decorada, igual ao T1"
+    },
+    {
+     "id": "picles_escondido",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.54,
+      "y": 0.6
+     },
+     "estado": "no mesmo galho atrás do ombro do Jonas, igual ao T1"
+    },
+    {
+     "id": "galho_baixo",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.8
+     },
+     "estado": "ponta de galho baixo da árvore entrando pela esquerda do quadro, ao alcance da Pipo"
+    },
+    {
+     "id": "picles_pipo",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.78
+     },
+     "estado": "picles de vidro da vitrine: a Pipo pendura, ele escorrega do galho e ela pega no ar",
+     "movimento": {
+      "de": {
+       "x": 0.24,
+       "y": 0.72
+      },
+      "para": {
+       "x": 0.2,
+       "y": 0.8
+      },
+      "velocidade": "rapida",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "jonas",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.88
+     },
+     "pose": "em_pe, mão no queixo (volta à pose do T1 no último quadro)",
+     "expressao": "confuso/surpreso",
+     "olhar": "arvore"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "bracos_abertos (volta à pose do T1)",
+     "expressao": "orgulhosa",
+     "olhar": "jonas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "pose": "pipoca na ponta dos pés sob o galho baixo, depois dá de ombros",
+     "expressao": "sem jeito, depois sorriso",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the pickle in the first shot?",
+      "pt": "Você achou o picles no primeiro quadro?"
+     },
+     "em": 20.9,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vidro_escorregando",
+     "em": 21.1
+    },
+    {
+     "som": "risadinha_pipo",
+     "em": 21.8
+    }
+   ],
+   "liga_com": "mesma sala e enquadramento do T8; Jonas e Dana voltam às poses do T1 para o corte seco do loop",
+   "foco_espectador": "a pergunta na tela e o galho atrás do Jonas (quem volta ao início acha o picles)",
+   "pipo": {
+    "onde": "no chão, à esquerda, sob o galho baixo, longe do Jonas",
+    "reacao": "tenta pendurar o picles, ele escorrega, ela pega no ar",
+    "gesto_final": "dá de ombros com o picles na mão e sorri para a câmera (sem apontar para botões); a pergunta fica só na tela"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'And that's why' emenda em 'Your Christmas pickle isn't German.'; Jonas (mão no queixo, confuso) e Dana (braços abertos) já estão nas poses do T1, mesma câmera parada zoom 1,3; corte seco, sem fade, a música só corta"
+   }
+  }
+ ]
+}
