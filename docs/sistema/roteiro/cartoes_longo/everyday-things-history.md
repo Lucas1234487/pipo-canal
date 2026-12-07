@@ -1,0 +1,17 @@
+# Surprising history of everyday things (história surpreendente das coisas)
+- tipo: oC (terça) · capítulos: ligados (linha do tempo em eras)
+- promessa: "O passado escondido de um objeto comum, até hoje."
+- quem fica até o fim: o curioso do "I never knew" sobre algo de casa; não é o fã de invenção disputada
+- motor de re-gancho: a próxima virada da linha do tempo ("then a war changed it forever")
+- cold opens-modelo:
+  - "You flush without thinking. Kings didn't have that."
+  - "Money used to be something you could eat."
+- loop grande: por que o objeto é do jeito que é hoje
+- capítulos típicos: a origem → a versão estranha → o acidente que mudou tudo → a versão de massa → hoje
+- virada/escala: a razão do formato atual é absurda ou acidental
+- payoff + tela final: volta ao objeto do cold open, agora entendido; próximo longo
+- Pipo (trama secundária): usa as versões antigas do objeto em cada era, com dificuldade crescente
+- mídia pronta: patentes e catálogos antigos PD (USPTO, Library of Congress), Smithsonian Open Access CC0
+- cortes prováveis: a versão estranha e o acidente que mudou tudo
+- proibido: marca protegida em destaque ou cara de anúncio; data sem 2 fontes; história de origem "folclórica" como fato
+- exemplo de pauta: "The secret history of the toilet" / "The history of money"

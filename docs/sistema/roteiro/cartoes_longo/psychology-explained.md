@@ -1,0 +1,17 @@
+# Psychology explained (psicologia explicada)
+- tipo: oC (terça) · capítulos: ligados (cada mecanismo é um capítulo)
+- promessa: "Por que seu cérebro faz isso."
+- quem fica até o fim: o amigo ansioso ou procrastinador que se vê no vídeo; não é o fã de corpo (your-body-what-happens)
+- motor de re-gancho: o próximo mecanismo explica o anterior ("but the real reason is older")
+- cold opens-modelo:
+  - "You're not lazy. Your brain is protecting you from this."
+  - "You checked your phone 3 times reading this sentence."
+- loop grande: o que de fato funciona contra isso (com estudo)
+- capítulos típicos: a cena reconhecível → o mecanismo 1 → o mecanismo 2 → o experimento clássico → o que funciona
+- virada/escala: o comportamento "ruim" tinha uma função útil
+- payoff + tela final: 1 ideia prática com base em estudo (sem prometer cura); próximo longo
+- Pipo (trama secundária): procrastina a tarefa do cold open o vídeo inteiro e começa no payoff
+- mídia pronta: ilustrações e fotos PD de experimentos clássicos (conferir item a item); a maior parte é animação do kit
+- cortes prováveis: a cena reconhecível e o experimento clássico
+- proibido: diagnóstico, terapia ou conselho clínico; estudo único ou já refutado (2 fontes, e checar replicação); sermão
+- exemplo de pauta: "Why your brain loves procrastinating"

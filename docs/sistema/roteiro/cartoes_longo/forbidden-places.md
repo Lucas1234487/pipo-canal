@@ -1,0 +1,18 @@
+# Forbidden places (lugares proibidos)
+- tipo: oC (terça) ou comp (domingo) · capítulos: desligados (contagem até o mais proibido)
+- promessa: "Onde você nunca vai poder entrar, e por quê."
+- quem fica até o fim: o curioso do proibido; não é o fã de ruína (fora do top 22)
+- motor de re-gancho: o próximo lugar é mais fechado ("this one has a waiting list of 0")
+- cold opens-modelo:
+  - "There's an island you can't land on. The snakes are the reason."
+  - "This vault keeps seeds for the end of the world."
+- loop grande: o lugar mais proibido (e o motivo, que não é o que se pensa)
+- capítulos típicos: 2 lugares por capítulo, crescendo em restrição; o motivo real de cada um
+- virada/escala: o mais proibido protege algo banal ou bonito
+- payoff + tela final: o motivo do nº 1; próximo longo
+- Pipo (trama secundária): tenta entrar em todos com um disfarce diferente e é barrada (com humor)
+- como vira compilado: shorts EN do mesmo tema + ponte com o motivo do bloqueio
+- mídia pronta: NASA/NOAA/USGS para lugares naturais; fotos PD; nada de imagem vazada ou de base militar ativa
+- cortes prováveis: cada lugar do top 3
+- proibido: terror desligado; conspiração, ufologia ou "o governo esconde"; lugar religioso vivo; instrução de invasão; fonte única
+- exemplo de pauta: "Places on Earth you're not allowed to visit"

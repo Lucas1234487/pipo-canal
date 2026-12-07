@@ -1,0 +1,17 @@
+# What if, longo (e se...?)
+- tipo: oC (terça) · capítulos: ligados (cada ato é uma etapa da consequência; busca forte)
+- promessa: "Uma pergunta absurda levada até as últimas consequências, ato por ato."
+- quem fica até o fim: o curioso das hipóteses de madrugada; não é quem se acha durão (could-you-survive-long)
+- motor de re-gancho: escalada de consequência; cada ato piora e abre "and then it gets worse"
+- cold opens-modelo:
+  - "The Earth just stopped spinning. You didn't."
+  - "The Moon is gone. The tide hasn't noticed yet."
+- loop grande: a última consequência ("Would anyone still be here a year later?")
+- capítulos típicos: o 1º segundo → a 1ª hora → o 1º dia → o 1º ano → o que sobra
+- virada/escala: o efeito mais inesperado vem de um detalhe pequeno do cap. 1
+- payoff + tela final: a resposta da pergunta do mapa; a Pipo, que passou o vídeo segurando algo que escorrega, finalmente se acomoda; próximo longo
+- Pipo (trama secundária): uma tarefa doméstica que a hipótese atrapalha (pipoca que voa, guarda-chuva que vira)
+- mídia pronta: imagens da Terra e da Lua da NASA, mapas e dados da NOAA/USGS (conferir item a item)
+- cortes prováveis: o 1º segundo (cap. 1) e a virada (penúltimo cap.)
+- proibido: física sem base (2 fontes por capítulo); mortes, pânico ou desastre gráfico; fim do mundo como terror
+- exemplo de pauta: "What if Earth stopped spinning?" em 5 atos

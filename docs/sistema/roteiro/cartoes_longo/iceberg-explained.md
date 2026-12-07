@@ -1,0 +1,18 @@
+# Iceberg explained (iceberg explicado)
+- tipo: oC (terça) ou comp (domingo) · capítulos: ligados (um nível por capítulo)
+- promessa: "Do que todo mundo sabe ao mais bizarro, nível a nível."
+- quem fica até o fim: o curioso que quer chegar no fundo; não é quem quer o ranking (most-extreme-animals)
+- motor de re-gancho: descer um nível ("everyone knows this one. Almost nobody knows level 4")
+- cold opens-modelo:
+  - "You know popcorn pops. You don't know what's at the bottom."
+  - "Level one is on the bag. Level five is in a lab."
+- loop grande: o que está no último nível
+- capítulos típicos: nível 1 (sabido) → 2 → 3 → 4 → 5 (o bizarro, mas real)
+- virada/escala: o último nível explica algo do nível 1
+- payoff + tela final: o fundo do iceberg ligado à superfície; próximo longo
+- Pipo (trama secundária): desce o iceberg de verdade, com roupa cada vez mais pesada
+- como vira compilado: shorts EN do mesmo tema ordenados do mais conhecido ao mais estranho; a ponte anuncia o nível
+- mídia pronta: depende do tema; arquivo histórico PD (Library of Congress, National Archives)
+- cortes prováveis: os dois níveis mais fundos
+- proibido: TERROR DESLIGADO nos níveis fundos (sem creepypasta, crime, morte, conspiração); boato como fato; fonte única por nível
+- exemplo de pauta: "The popcorn iceberg"

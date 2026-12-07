@@ -1,0 +1,17 @@
+# History's worst jobs & ideas (piores empregos e ideias da história)
+- tipo: oC (terça) ou oH (sexta) · capítulos: desligados (contagem do menos ao mais absurdo)
+- promessa: "O absurdo que já foi normal."
+- quem fica até o fim: quem ri de história e reclama do próprio emprego; não é quem quer um dia inteiro numa época (day-in-the-life)
+- motor de re-gancho: o próximo item é pior ("and that was the GOOD job")
+- cold opens-modelo:
+  - "Your job is bad. You've never been a human alarm clock."
+  - "Someone was paid to do this. Every day."
+- loop grande: qual foi o pior de todos
+- capítulos típicos: 2 a 3 empregos (ou ideias) por capítulo, piorando; um capítulo de "ideias que pareciam boas"
+- virada/escala: o pior de todos tem um equivalente moderno
+- payoff + tela final: o nº 1 + a comparação com hoje em 1 frase; próximo longo
+- Pipo (trama secundária): experimenta cada emprego por 3 segundos e desiste
+- mídia pronta: gravuras e fotos de época PD (Library of Congress, Wellcome Collection só itens PD/CC BY)
+- cortes prováveis: cada emprego do top 3
+- proibido: trabalho infantil ou escravidão como piada; doença ou morte em detalhe; fonte única
+- exemplo de pauta: "The worst jobs in Victorian England"

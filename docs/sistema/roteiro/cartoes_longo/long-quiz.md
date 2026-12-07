@@ -1,0 +1,18 @@
+# Long quiz (quiz longo)
+- tipo: comp (domingo) ou oC · capítulos: ligados (rodadas por assunto)
+- promessa: "Perguntas com pausa; você se pontua sozinho até o fim."
+- quem fica até o fim: quem quer chegar ao fim com a própria pontuação; não é quem quer explicação longa
+- motor de re-gancho: a próxima rodada é mais difícil ("only 1 in 10 get round 4")
+- cold opens-modelo:
+  - "Most Americans miss the first question. Ready?"
+  - "Thirty questions. Keep your own score."
+- loop grande: em que nível você ficou (a escala de pontos no fim)
+- capítulos típicos: 4 a 6 rodadas de 5 perguntas, cada rodada mais difícil; pausa de 3 a 5 s antes da resposta; 1 fato curto por resposta
+- virada/escala: a última rodada tem a pergunta que parece fácil e não é
+- payoff + tela final: a escala "if you got X…" na tela (sem pedir placar); próximo longo
+- Pipo (trama secundária): responde também, com placa, e erra justo a fácil
+- como vira compilado: shorts EN de quiz/perception-test do mesmo tema + perguntas novas nas pontes
+- mídia pronta: mapas e fotos PD conforme o tema (NASA, Library of Congress)
+- cortes prováveis: uma rodada inteira vira corte com loop
+- proibido: pedir voto, placar ou resposta nos comentários (F4); pergunta com resposta disputada; resposta sem 2 fontes
+- exemplo de pauta: "30 American trivia questions — how far can you go?"

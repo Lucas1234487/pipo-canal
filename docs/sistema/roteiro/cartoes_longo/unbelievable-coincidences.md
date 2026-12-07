@@ -1,0 +1,18 @@
+# Unbelievable coincidences (coincidências inacreditáveis)
+- tipo: oH (sexta) ou comp (domingo) · capítulos: desligados (cada caso é uma revelação)
+- promessa: "Histórias que parecem roteiro, mas aconteceram."
+- quem fica até o fim: o cético que diz "no way"; não é quem quer mistério sem resposta (unsolved-mysteries)
+- motor de re-gancho: o caso seguinte é mais improvável ("and that's not even the strangest one")
+- cold opens-modelo:
+  - "Two strangers, same name, same town, same day. That's the boring part."
+  - "He lost his ring in the sea. Then he ordered fish."
+- loop grande: a coincidência mais improvável (e a matemática por trás dela)
+- capítulos típicos: 1 a 2 casos por capítulo, crescendo; um capítulo curto de "por que coincidências acontecem" (probabilidade)
+- virada/escala: a matemática mostra que o "impossível" era provável
+- payoff + tela final: o caso mais forte + a frase de probabilidade; próximo longo
+- Pipo (trama secundária): joga moeda/dado o vídeo inteiro e acerta uma sequência absurda no fim
+- como vira compilado: shorts EN de weird-but-true/absurd-true-history com coincidência + ponte com a probabilidade
+- mídia pronta: jornais de época PD (Chronicling America, Library of Congress)
+- cortes prováveis: cada caso vira corte com loop
+- proibido: caso só de lenda urbana (2 fontes, de preferência jornal da época); morte como piada; sobrenatural como explicação
+- exemplo de pauta: "The most unbelievable coincidences in history"

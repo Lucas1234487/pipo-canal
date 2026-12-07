@@ -1,0 +1,17 @@
+# Heists & con artists (golpes e golpistas históricos)
+- tipo: oH (sexta) · capítulos: desligados (estrutura de filme de assalto)
+- promessa: "Um plano engenhoso, contado como filme de assalto."
+- quem fica até o fim: quem ama um plano esperto e quer ver se dá certo; não é quem quer o mistério aberto (unsolved-mysteries)
+- motor de re-gancho: a próxima etapa do plano e o que pode dar errado nela
+- cold opens-modelo:
+  - "He sold the Eiffel Tower. Then he came back to sell it again."
+  - "Nobody broke in. The money still left."
+- loop grande: como ele foi pego (ou por que não foi)
+- capítulos típicos: o golpista e a época → a ideia → a montagem do plano → o golpe → a fuga ou a queda
+- virada/escala: o detalhe que entrega tudo (ou que salva tudo)
+- payoff + tela final: o fim real do golpista, em 1 a 2 frases; a Pipo fecha o cofre dela; próximo longo
+- Pipo (trama secundária): tenta um "golpe" bobo paralelo (pegar a última pipoca) que dá errado no fim
+- mídia pronta: jornais e fotos de época PD (Library of Congress, Chronicling America), mapas antigos
+- cortes prováveis: a ideia do plano e o golpe em si
+- proibido: golpe recente ou ensinável passo a passo; vítima ridicularizada; glamour do crime sem a queda; pessoa viva acusada; fonte única
+- exemplo de pauta: "The man who sold the Eiffel Tower — twice"

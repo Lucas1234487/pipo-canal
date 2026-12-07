@@ -1,0 +1,17 @@
+# Money & business secrets (segredos do dinheiro e dos negócios)
+- tipo: oC (terça) · capítulos: ligados (cada parte do modelo é um capítulo)
+- promessa: "Como X realmente ganha dinheiro, e o truque que fazem com você."
+- quem fica até o fim: quem desconfia de preço e quer o truque; não é quem quer história de marca
+- motor de re-gancho: o próximo truque escondido ("but the ticket isn't where they make money")
+- cold opens-modelo:
+  - "The movie ticket barely pays for the movie. The popcorn does."
+  - "That 'free' trial was never free."
+- loop grande: onde está o lucro de verdade
+- capítulos típicos: o que você acha → o custo real → o truque 1 → o truque 2 → quem ganha no fim
+- virada/escala: o item mais barato é o mais lucrativo
+- payoff + tela final: o modelo inteiro numa frase + o que isso muda para você (sem conselho financeiro); próximo longo
+- Pipo (trama secundária): tenta montar a própria barraquinha de pipoca e descobre os truques na prática
+- mídia pronta: dados de órgãos dos EUA (BLS, Census, em geral PD), fotos de época PD
+- cortes prováveis: o truque 1 e a virada do item barato
+- proibido: marca protegida em destaque ou cara de anúncio; conselho de investimento; política ou imposto em debate; número sem 2 fontes
+- exemplo de pauta: "How movie theaters actually make money (it's popcorn)"

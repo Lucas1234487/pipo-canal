@@ -1,0 +1,17 @@
+# A day in the life, other era (um dia na vida em outra época)
+- tipo: oH (sexta) ou oC · capítulos: desligados (o relógio do dia é contínuo)
+- promessa: "Seu dia, hora a hora, em outro tempo ou ofício."
+- quem fica até o fim: quem gosta de imersão em época; não é quem quer o ranking de empregos (worst-jobs-ideas)
+- motor de re-gancho: o relógio ("it's 5 a.m., and you're already late")
+- cold opens-modelo:
+  - "It's 3 a.m. in Rome. The bread won't bake itself."
+  - "You wake up in 1850. Nobody's made coffee."
+- loop grande: o que acontece no fim do dia (e se valeu a pena)
+- capítulos típicos: madrugada → manhã → meio-dia → tarde → noite
+- virada/escala: o imprevisto do dia que era rotina naquela época
+- payoff + tela final: o fim do dia + 1 frase de comparação com hoje; próximo longo
+- Pipo (trama secundária): é a "aprendiz" do personagem e erra a tarefa até acertar no fim
+- mídia pronta: gravuras e pinturas de época PD (Metropolitan Museum Open Access CC0, Library of Congress)
+- cortes prováveis: a madrugada e o imprevisto do dia
+- proibido: PERSONAGEM COMPOSTO, nunca pessoa real com vida inventada; escravidão ou violência como entretenimento; anacronismo sem aviso; fonte única por costume
+- exemplo de pauta: "A day in the life of a Roman baker"

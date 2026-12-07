@@ -1,0 +1,17 @@
+# Unsolved mysteries, light (mistérios não resolvidos, sem sangue)
+- tipo: oH (sexta) ou oC · capítulos: desligados (pista por pista; pular estraga a revelação)
+- promessa: "Um caso real ainda aberto, pista por pista, hipótese por hipótese."
+- quem fica até o fim: quem curte true crime leve e precisa saber o fim; não é o fã de golpe (heists-con-artists)
+- motor de re-gancho: pista nova que contradiz a hipótese anterior
+- cold opens-modelo:
+  - "The ship was sailing fine. Nobody was on it."
+  - "Dinner was still on the table. The crew was gone."
+- loop grande: qual hipótese sobrevive às pistas (ou por que segue aberto)
+- capítulos típicos: o achado → o que se sabia → pista 1 e hipótese 1 → pista 2 derruba a 1 → a hipótese mais provável
+- virada/escala: a pista menor do início muda tudo
+- payoff + tela final: a explicação mais aceita com o grau de certeza dito com honestidade; a Pipo de lupa fecha o arquivo; próximo longo
+- Pipo (trama secundária): investiga um mistério doméstico paralelo (a pipoca que sumiu) e resolve no fim
+- mídia pronta: jornais, mapas e fotos de época (Library of Congress, National Archives, Wikimedia Commons PD)
+- cortes prováveis: o achado (cap. 0-1) e a pista que derruba a hipótese
+- proibido: terror desligado (sem susto, sangue, corpo, vítima em foco, crime recente ou pessoa viva acusada); sobrenatural como fato; fonte única
+- exemplo de pauta: "The Mary Celeste: where did everyone go?"

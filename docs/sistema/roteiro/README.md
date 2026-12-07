@@ -35,3 +35,6 @@ Precedência (nucleo.md): núcleo > cartão > espinha > motor > modificador.
 
 ## Cartões esperados (lista fechada)
 A lista é a tabela de **`cartoes/INDICE.md`** (22 gêneros de shorts para os EUA desde 07/12; a lista BR de 06/12 está em `cartoes_br/`, arquivo morto). O `kit/contrato_roteiro.py` lê o INDICE na hora: gênero fora da tabela não passa no `kit/gancho.py`. O H não tem gênero próprio: usa a linha "como vira H" dos cartões com H. O M veste o gênero com o assunto da semana, alternando EUA e Brasil. Sem limite de repetição do mesmo gênero no mesmo pilar enquanto estiver funcionando; 3 gêneros novos testados por semana (sabatina 07/12). Terror segue desligado.
+
+## Longos (desde 07/12)
+O roteiro do longo usa peças próprias, carregadas junto com `nucleo.md`: `nucleo_longo.md` (regras NL; suspende L1/L2), `espinha_longo.md` (ELC terça, ELH sexta, ELK compilado), um cartão de `cartoes_longo/INDICE.md` e o juiz `juiz_longo.md` (com a decupagem por capítulo). As decisões e o resto do pipeline dos longos: `docs/sistema/longos/README.md`. Nada disso muda as regras dos shorts.

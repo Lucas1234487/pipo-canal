@@ -1,0 +1,17 @@
+# Deep ocean descent (descida ao oceano profundo)
+- tipo: oC (terça) · capítulos: ligados (uma zona por capítulo)
+- promessa: "Desça até 11 km, zona por zona."
+- quem fica até o fim: o fã de bicho e de lugar extremo; não é quem quer a escala cósmica (scale-journey)
+- motor de re-gancho: o medidor de profundidade ("at 1,000 meters, the light runs out")
+- cold opens-modelo:
+  - "You're going down. Sunlight quits before you do."
+  - "Down here, the fish make their own light."
+- loop grande: o que vive (ou não) no fundo da fossa
+- capítulos típicos: zona da luz → crepúsculo → meia-noite → abismo → fossa
+- virada/escala: a pressão em termos de casa (o peso de N carros no polegar, com fonte)
+- payoff + tela final: o fundo e o que foi achado lá; a Pipo volta à superfície; próximo longo
+- Pipo (trama secundária): desce num sino de mergulho de brinquedo e vai acendendo uma lanterna
+- mídia pronta: NOAA Ocean Exploration (em geral PD, conferir créditos de terceiros), Biodiversity Heritage Library
+- cortes prováveis: a zona da meia-noite (bichos luminosos) e o fundo
+- proibido: terror desligado (sem "monstro", sem acidente de submarino em foco); número sem 2 fontes
+- exemplo de pauta: "Descending into the Mariana Trench"

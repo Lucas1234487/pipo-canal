@@ -1,0 +1,17 @@
+# True survival & expeditions (sobrevivência real e expedições)
+- tipo: oH (sexta) · capítulos: desligados (suspense dia a dia)
+- promessa: "Quem sobreviveu ao impossível, dia a dia."
+- quem fica até o fim: quem ama superação real; não é quem quer a hipótese com "você" (could-you-survive-long)
+- motor de re-gancho: o contador de dias e a próxima decisão ("day 170: the ice cracks")
+- cold opens-modelo:
+  - "Their ship is crushed. Help is 800 miles away."
+  - "He had one match left. He waited."
+- loop grande: todos voltam? (respondido com honestidade no payoff)
+- capítulos típicos: a missão → o desastre → a primeira decisão → a travessia → a última aposta → o resgate
+- virada/escala: a aposta mais arriscada é a que salva
+- payoff + tela final: o resgate + o que aconteceu depois em 1 a 2 frases; próximo longo
+- Pipo (trama secundária): carrega um mapa amassado que vai sendo remendado até o fim
+- mídia pronta: fotos e diários de expedições em domínio público (conferir item a item; nem toda foto antiga é PD nos EUA)
+- cortes prováveis: o desastre e a última aposta
+- proibido: tragédia gráfica, morte em detalhe, canibalismo ou amputação; tom leve sem desrespeito; fonte única
+- exemplo de pauta: "Shackleton's impossible journey"

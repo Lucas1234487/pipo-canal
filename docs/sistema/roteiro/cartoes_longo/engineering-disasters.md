@@ -1,0 +1,17 @@
+# Engineering disasters explained (desastres de engenharia)
+- tipo: oH (sexta) ou oC · capítulos: desligados (a cadeia de erros é contínua)
+- promessa: "A cadeia de erros por trás do colapso."
+- quem fica até o fim: quem pergunta "como ninguém viu?"; não é o fã de megaprojeto bem-sucedido
+- motor de re-gancho: o próximo elo da cadeia ("the first warning came 4 months earlier")
+- cold opens-modelo:
+  - "This bridge danced in the wind. Then it stopped."
+  - "Everyone saw the crack. Nobody wrote it down."
+- loop grande: qual erro, sozinho, teria evitado tudo
+- capítulos típicos: a obra e a promessa → o projeto → o primeiro sinal → os sinais ignorados → o colapso (sem vítimas em foco) → a regra que mudou
+- virada/escala: o erro decisivo era pequeno e banal
+- payoff + tela final: a regra de engenharia que nasceu ali; próximo longo
+- Pipo (trama secundária): monta uma torre de pipoca no cenário que balança e ela corrige a tempo
+- mídia pronta: filmagens e fotos de época PD (Prelinger/Internet Archive só itens PD, National Archives, Library of Congress HABS/HAER)
+- cortes prováveis: o primeiro sinal e o colapso
+- proibido: vítimas em foco, morte em detalhe ou tragédia recente; culpar pessoa viva; terror desligado; fonte única
+- exemplo de pauta: "The bridge that danced in the wind"

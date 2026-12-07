@@ -1,0 +1,17 @@
+# Weird history of science & medicine (história bizarra da ciência e da medicina)
+- tipo: oC (terça) ou oH (sexta) · capítulos: ligados (um caso por capítulo; busca forte)
+- promessa: "Quando a ciência fez (ou receitou) o absurdo."
+- quem fica até o fim: quem ama "isso era vendido como saudável?"; não é quem quer o emprego da época (worst-jobs-ideas)
+- motor de re-gancho: o próximo caso é ainda mais aceito na época ("and doctors approved this one")
+- cold opens-modelo:
+  - "This drink glowed. People paid extra for it."
+  - "The cure was worse. Everyone bought it anyway."
+- loop grande: qual absurdo durou mais tempo (e o que o derrubou)
+- capítulos típicos: 1 caso por capítulo, da curiosidade ao mais duradouro; a descoberta que encerrou cada um
+- virada/escala: um "absurdo" virou ciência séria depois
+- payoff + tela final: o que derrubou o absurdo e o método que nasceu disso; próximo longo
+- Pipo (trama secundária): monta um laboratório de brinquedo e recusa cada "remédio" com cara de nojo
+- mídia pronta: anúncios e ilustrações de época PD (Library of Congress, NLM Digital Collections só itens PD, Wellcome só PD/CC BY)
+- cortes prováveis: o caso mais chocante e a virada
+- proibido: vítima em foco, sofrimento ou cirurgia em detalhe; conselho médico; antivacina ou "a ciência erra, então…"; fonte única
+- exemplo de pauta: "When doctors sold radium water as a health drink"

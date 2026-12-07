@@ -1,0 +1,18 @@
+# Most extreme animals (os animais mais extremos)
+- tipo: oC (terça) ou comp (domingo) · capítulos: desligados (contagem até o nº 1; pular estraga)
+- promessa: "Um ranking de bichos com poderes absurdos, até o mais extremo."
+- quem fica até o fim: o fã de bicho; não é quem quer a história de um animal só
+- motor de re-gancho: contagem regressiva ("and number 3 survives in space")
+- cold opens-modelo:
+  - "You can freeze it, boil it, launch it into space. It shrugs."
+  - "This fish is older than the United States."
+- loop grande: quem é o nº 1 (com uma pista no cold open)
+- capítulos típicos: 2 a 3 bichos por capítulo, crescendo; categorias (resistência, idade, força, veneno sem gore)
+- virada/escala: o nº 1 é o menor ou o mais comum do vídeo
+- payoff + tela final: revela o nº 1 e liga com a pista do cold open; próximo longo
+- Pipo (trama secundária): monta um "pódio" no cenário e vai trocando os bichos de lugar, errando
+- como vira compilado: shorts EN de weird-animals do mesmo tema + ponte com 1 fato novo por bicho
+- mídia pronta: Biodiversity Heritage Library (ilustrações PD), NOAA, US Fish & Wildlife Service, Smithsonian Open Access CC0 (conferir item a item)
+- cortes prováveis: cada bicho do top 3 vira corte natural
+- proibido: caça, predação sangrenta em close, bicho sofrendo; recorde sem 2 fontes
+- exemplo de pauta: "The most indestructible animals on Earth"

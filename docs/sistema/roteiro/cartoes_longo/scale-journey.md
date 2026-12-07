@@ -1,0 +1,17 @@
+# Scale journey (viagem de escala)
+- tipo: oC (terça) · capítulos: ligados (cada salto de escala é um capítulo)
+- promessa: "Do grão de pipoca à borda do universo (ou o contrário), um salto por vez."
+- quem fica até o fim: quem acha que sabe o tamanho das coisas; não é quem quer a descida no mar (deep-ocean-descent)
+- motor de re-gancho: o próximo salto ("multiply by a thousand, and the Earth disappears")
+- cold opens-modelo:
+  - "This is a popcorn kernel. Keep zooming."
+  - "You're about to be smaller than an atom."
+- loop grande: o que tem no último nível (ou por que não dá para ir além)
+- capítulos típicos: pipoca → cidade → Terra → Sistema Solar → galáxia → o universo observável
+- virada/escala: a volta ao grão, que agora parece outra coisa
+- payoff + tela final: fecha na pipoca do cold open com o sentido da escala; próximo longo
+- Pipo (trama secundária): segura a pipoca do começo e reaparece minúscula em cada nível como referência de tamanho
+- mídia pronta: NASA (imagens de missão, geralmente PD; conferir créditos de terceiros), ESA só se CC BY
+- cortes prováveis: dois saltos seguidos com a comparação mais chocante
+- proibido: número sem fonte (2 fontes para cada escala); confundir "observável" com "inteiro"
+- exemplo de pauta: "Zooming from a popcorn kernel to the observable universe"

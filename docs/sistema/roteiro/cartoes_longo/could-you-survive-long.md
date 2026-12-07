@@ -1,0 +1,17 @@
+# Could you survive...?, longo (você sobreviveria?)
+- tipo: oC (terça) ou oH (sexta) · capítulos: ligados (etapas da jornada)
+- promessa: "Você numa situação extrema, etapa por etapa: até onde aguentaria?"
+- quem fica até o fim: o amigo que se acha durão; não é o curioso das hipóteses (what-if-long)
+- motor de re-gancho: a próxima etapa é pior que a anterior; "you made it this far, but…"
+- cold opens-modelo:
+  - "You packed for six months. You'll need eight."
+  - "You think the cold is the problem. It's the river."
+- loop grande: a chance real de chegar ao fim (dada no payoff, com fonte)
+- capítulos típicos: a partida → o primeiro perigo → o meio sem volta → o pior trecho → a chegada
+- virada/escala: o perigo que matava mais não era o famoso
+- payoff + tela final: "so, could you?" respondido com o dado histórico/científico; a Pipo chega cansada no destino dela; próximo longo
+- Pipo (trama secundária): faz a jornada em miniatura com uma mochila absurda que vai esvaziando
+- mídia pronta: mapas, diários e fotos de época (Library of Congress, National Archives), dados do NOAA/USGS
+- cortes prováveis: o primeiro perigo e o perigo inesperado
+- proibido: morte ou ferimento gráfico; dica de sobrevivência perigosa apresentada como real; fonte única
+- exemplo de pauta: "Could you survive the Oregon Trail?"

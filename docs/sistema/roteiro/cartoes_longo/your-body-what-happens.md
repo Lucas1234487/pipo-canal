@@ -1,0 +1,17 @@
+# Your body: what happens if... (o que acontece com seu corpo se...)
+- tipo: oC (terça) · capítulos: ligados (hora a hora; busca forte)
+- promessa: "Seu corpo numa situação, hora a hora, até o limite."
+- quem fica até o fim: quem quer testar no próprio corpo; não é o fã de psicologia (psychology-explained)
+- motor de re-gancho: o relógio ("By hour 24, something stranger starts")
+- cold opens-modelo:
+  - "You skipped one night of sleep. Your brain already noticed."
+  - "You think water is optional for a day. Your kidneys disagree."
+- loop grande: o que acontece no último marco de tempo
+- capítulos típicos: hora 1 → hora 12 → dia 1 → dia 3 → o limite (e a volta ao normal)
+- virada/escala: o órgão que ninguém esperava ser o primeiro a reclamar
+- payoff + tela final: o que de fato acontece no fim + o que fazer na vida real (sem conselho médico); próximo longo
+- Pipo (trama secundária): vive a situação em versão boba (tenta ficar acordada, boceja, cochila de pé)
+- mídia pronta: ilustrações anatômicas antigas em domínio público (Gray's Anatomy de 1918, Wikimedia Commons PD); imagens da NIH/NLM conferidas item a item
+- cortes prováveis: o 1º marco de tempo e a virada do órgão
+- proibido: conselho médico ou desafio perigoso que dê para imitar; sangue ou cirurgia; fonte única; "do this at home"
+- exemplo de pauta: "What happens to your body if you don't sleep for 7 days"

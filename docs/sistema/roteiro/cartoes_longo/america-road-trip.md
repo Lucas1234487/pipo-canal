@@ -1,0 +1,18 @@
+# America road trip (viagem pelos EUA)
+- tipo: comp (domingo) ou oC · capítulos: ligados (uma região por capítulo)
+- promessa: "Uma parada estranha por estado, em rota."
+- quem fica até o fim: quem espera o próprio estado; não é quem quer um estado só a fundo
+- motor de re-gancho: a próxima parada no mapa ("next stop: a town with one resident")
+- cold opens-modelo:
+  - "There's a giant ball of twine in Kansas. It's not the strangest stop."
+  - "You're 2,000 miles from home and the car smells like popcorn."
+- loop grande: a última parada da rota (a mais estranha)
+- capítulos típicos: costa leste → sul → meio-oeste → montanhas → costa oeste
+- virada/escala: a parada mais estranha fica onde ninguém espera
+- payoff + tela final: o mapa inteiro com a rota feita; próximo longo
+- Pipo (trama secundária): viaja no painel do carro e coleciona um souvenir por parada
+- como vira compilado: shorts EN de us-states-oddities costurados em rota geográfica + ponte com o trecho de estrada
+- mídia pronta: fotos de beira de estrada PD (Library of Congress, coleção de John Margolies), mapas do USGS
+- cortes prováveis: cada parada é um corte natural com loop
+- proibido: zombar de estado ou cidade; marca protegida em destaque; dado de estado sem 2 fontes; política estadual
+- exemplo de pauta: "Road trip through America's strangest roadside attractions"

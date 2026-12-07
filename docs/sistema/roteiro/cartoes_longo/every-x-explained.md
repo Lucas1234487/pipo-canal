@@ -1,0 +1,18 @@
+# Every X explained (cada X explicado)
+- tipo: oC (terça) ou comp (domingo) · capítulos: ligados (a lista é o índice; forte em busca)
+- promessa: "Cada tipo de algo, em sequência, explicado."
+- quem fica até o fim: quem quer saber o nome de tudo que vê; não é quem quer o ranking (most-extreme-animals)
+- motor de re-gancho: o próximo tipo é mais raro ("you've seen this one. You'll probably never see the last")
+- cold opens-modelo:
+  - "You've looked at clouds your whole life. You've seen maybe five kinds."
+  - "That's not fog. It has a different name."
+- loop grande: o tipo mais raro, guardado para o fim
+- capítulos típicos: agrupados por família (do comum ao raro), 3 a 5 tipos por capítulo
+- virada/escala: o tipo que parece comum e é o mais raro
+- payoff + tela final: o raro + como reconhecer na vida real; próximo longo
+- Pipo (trama secundária): vai preenchendo um álbum de figurinhas dos tipos e falta só uma
+- como vira compilado: shorts EN do mesmo tema ordenados do comum ao raro, com a ponte classificando
+- mídia pronta: NOAA, NASA, USGS, Biodiversity Heritage Library (conferir item a item)
+- cortes prováveis: o tipo raro e o que parece comum
+- proibido: classificação sem fonte oficial (2 fontes); lista tão longa que vire leitura de verbete
+- exemplo de pauta: "Every type of cloud explained"
