@@ -89,6 +89,18 @@
    "reincidencias": 0,
    "criada": "2026-12-05",
    "atualizada": "2026-12-05"
+  },
+  {
+   "id": "L008",
+   "tema": "producao",
+   "problema": "Diretor da nuvem declarou o TTS bloqueado e parou a produção de 08/12 sem testar pelo kit (kit/tts.py, que já funcionava); era só passar o proxy",
+   "regra": "Nunca declarar bloqueio por uma validação própria: use o MESMO caminho que já funcionou (scripts do kit); se falhar, tente o caminho anterior e ajuste; só pare depois de 2 tentativas reais e diga o erro exato",
+   "citacao": "É só usar as vozes no mesmo lugar que a gente já usava e colocar para inglês. Nunca existe essa validação.",
+   "origem": "conversa",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-07",
+   "atualizada": "2026-12-07"
   }
  ]
 }

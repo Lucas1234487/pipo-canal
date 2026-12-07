@@ -17,6 +17,8 @@ Redes sociais (Instagram, Facebook, perfis, stories, memes, interação): o Dire
 - Testes: `python3 kit/testes/test_guardas.py`.
 
 ## 1. Produção diária (tarefa agendada na nuvem, de madrugada, sem o Lucas)
+**Nunca declarar bloqueio por validação própria (Lucas, 07/12):** use o mesmo caminho que já funcionou (os scripts do kit, ex.: `kit/tts.py`, que sai pelo proxy da nuvem); se falhar, tente o caminho anterior e ajuste; só pare depois de 2 tentativas reais, com o erro exato no handover e na mensagem ao Lucas.
+
 Uma sessão do Diretor produz os 3 vídeos do dia seguinte, um por pilar (decisão do Lucas, 24/11):
 - M = assunto do momento (data, tendência, notícia leve da semana: Black Friday, Natal, volta às aulas), 18 a 26 s em loop desde 03/12 (E4, specs/G2 "CURTO EM LOOP");
 - H = história que já funciona (terror de regras, lenda, clássico, mitologia, mistério real, mundo com regra, releitura), tirada do banco (docs/sistema/09_BANCO_DE_PAUTAS.md), 45 a 65 s;
