@@ -7,6 +7,7 @@ import cairo
 from estilos import comum as K
 from estilos.comum import W, H, CHAO_Y, MARG, papel, festao, colina, hexc, mix, escurece, clareia
 from estilo import texto, pts_elipse
+from estilos import papel_natal as PN
 
 PALETA = ["#8FD3E8", "#F7E8B0", "#6CC070", "#3F9A5A", "#F2994A", "#EB5757", "#F4EBD0", "#5B4B8A"]
 FONTE = ("Fredoka", 700)
@@ -82,6 +83,8 @@ def _predios(ctx, t, seed):
 
 def fundo(ctx, t, cena):
     lugar = (cena.get("lugar") or "campo")
+    if PN.tipo(lugar):          # sala | loja (M 08/12, picles de Natal): papel_natal.py
+        return PN.FUNDOS[PN.tipo(lugar)][0](ctx, t, cena)
     if lugar in ("praia", "mar", "campo", "floresta", "estrada"):
         lugar = "campo"
     tipo = lugar if lugar in ("cidade", "quarto", "noite") else "campo"
@@ -127,6 +130,8 @@ def fundo(ctx, t, cena):
 
 def pos_camada(ctx, t, camada, cena=None):
     lugar = (cena or {}).get("lugar") or "campo"
+    if PN.tipo(lugar):
+        return PN.FUNDOS[PN.tipo(lugar)][1](ctx, t, camada, cena)
     if camada == "fundo":
         K.vinheta(ctx, 0.22)
     elif camada == "primeiro_plano":   # tira de grama de papel na frente (tapa o pe de quem esta atras e da profundidade)
@@ -162,3 +167,5 @@ def papel_flor(ctx, st, t, pal, seed):
 
 OBJETOS = {"papel_flor": papel_flor}
 BASE_SOMBRA = {"papel_flor": (0, 70)}
+OBJETOS.update(PN.OBJETOS)
+BASE_SOMBRA.update(PN.BASE_SOMBRA)
