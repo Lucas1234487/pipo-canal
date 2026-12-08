@@ -1,0 +1,5 @@
+# Brief: pesquisador de tendencias (08/12/2026), agente sonnet
+Leia docs/sistema/specs/G1_pesquisa.md (so a nota do topo vale) e os cartoes em docs/sistema/roteiro/cartoes/: would-you-rather.md, your-body-is-weird.md, could-you-survive.md.
+Generos de hoje: M = would-you-rather (assunto do momento do BRASIL, contado em ingles para publico dos EUA; a data e 8/12/2026), C = your-body-is-weird (EUA), H = could-you-survive (EUA, 60 s, historia).
+Busque (WebSearch standard; kit/gemini.py texto --busca --tipo flash se funcionar, 429 = so WebSearch; Google Trends, YouTube, Reddit EUA) e traga 3 opcoes de tema por video, cada uma com fonte e sinal de alta (data, numero, link), destinatario concreto, e fora do que o canal ja fez: veja `ls fila/` e as colunas tema de dados/tabela.csv (ultimos 20 videos). Sem politica, religiao, futebol, terror, morte/doenca/violencia em would-you-rather. Fatos verificaveis (2 fontes).
+Entrega: escreva docs/diretor/ciclos/2026-12-08/pesquisa.md (3 blocos x 3 opcoes, ate 60 linhas) e responda so o caminho + 1 linha por video com a opcao que voce recomenda.

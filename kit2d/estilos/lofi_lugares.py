@@ -10,7 +10,7 @@ from estilos.comum import W, H, MARG, hexc, mix, escurece, clareia
 import estilos.isometrico_lofi as I
 from estilos.isometrico_lofi import iso, poli, caixa, sombra_chao, tons, BX, BY, HW, HH, PAREDE
 
-LUGARES = ("quarto", "museu", "rua", "vitrine", "sala")
+LUGARES = ("quarto", "museu", "rua", "vitrine", "sala", "quintal", "duas_casas", "praca", "cozinha")
 
 
 def tipo(lugar):
@@ -678,6 +678,8 @@ FUNDOS = {"museu": fundo_museu, "rua": fundo_rua, "vitrine": fundo_vitrine, "sal
 
 
 def pos_camada(ctx, t, camada, cena, tag):
+    if tag in ("quintal", "duas_casas", "praca", "cozinha"):
+        return LN.pos_camada(ctx, t, camada, cena, tag)
     """Luz quente + vinheta por lugar. Nunca por cima da Pipo (so camada fundo e vinheta leve no primeiro plano)."""
     if camada == "fundo":
         if tag == "museu":
@@ -691,3 +693,10 @@ def pos_camada(ctx, t, camada, cena, tag):
         K.vinheta(ctx, 0.5, (0.02, 0.0, 0.08))
     elif camada == "primeiro_plano":
         ctx.save(); ctx.rectangle(-MARG, H * 0.9, W + 2 * MARG, H); ctx.clip(); K.vinheta(ctx, 0.35, (0.02, 0.0, 0.08)); ctx.restore()
+
+
+# M 2026-12-08 (Natal no calor ou na neve): quintal, duas_casas, praca, cozinha (lofi_natal.py)
+import estilos.lofi_natal as LN      # noqa: E402
+FUNDOS.update(LN.FUNDOS_NOVOS)
+OBJETOS.update(LN.OBJETOS_NOVOS)
+BASE_SOMBRA.update(LN.BASE_SOMBRA_NOVOS)
