@@ -184,6 +184,10 @@ LA.LUGARES = LA.LUGARES + AR.LUGARES
 LA.FUNDOS.update(AR.FUNDOS)
 OBJETOS.update(AR.OBJETOS)
 BASE_SOMBRA.update(AR.BASE_SOMBRA)
+# cocegas (C 08/12): robo, mesinha e balao com cerebro: aquarela_cocegas.py (usa o lugar apto)
+from estilos import aquarela_cocegas as CG     # noqa: E402
+OBJETOS.update(CG.OBJETOS)
+BASE_SOMBRA.update(CG.BASE_SOMBRA)
 _frente_orig = LA.frente
 
 
