@@ -1,0 +1,1166 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quintal: quintal brasileiro isometrico a noite, varal de luzinhas, coqueiro, janela da cozinha iluminada com relogio 11:58 PM e arvorezinha de neve falsa",
+   "liga_com": "T1 You'd pick the hot Christmas (QUADRO 0: turista Tom encantado de bracos abertos no quintal a noite; a janela da cozinha mostra o relogio 11:58 PM e a arvorezinha com neve falsa; Pipo espia atras da piscininha)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.4656,
+     "y": 0.5616,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.004
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2126,
+     "y": 0.6356,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "piscina",
+     "tipo": "piscina_plastico",
+     "x": 0.2015,
+     "y": 0.6862,
+     "escala": 0.6992,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "t_neve_sol",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "SNOW OR SUN?",
+      "pt": "NEVE OU SOL?"
+     },
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "soco",
+     "forca": 0.04
+    }
+   ]
+  },
+  {
+   "em": 1.93,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quintal: quintal brasileiro isometrico a noite, varal de luzinhas, coqueiro, janela da cozinha iluminada com relogio 11:58 PM e arvorezinha de neve falsa",
+   "liga_com": "T2 It's not the easy one (mesmo quintal: Tom abana a camiseta, a Pipo sai de tras da piscininha e levanta a sobrancelha)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.45,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.4656,
+     "y": 0.5616,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.13,
+       "faz": "pose",
+       "para": "em_pe"
+      },
+      {
+       "em": 2.45,
+       "faz": "expressao",
+       "para": "envergonhado"
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2126,
+     "y": 0.6356,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 1.93,
+       "faz": "move",
+       "para": [
+        0.3404,
+        0.6721
+       ],
+       "dur": 0.35
+      },
+      {
+       "em": 2.45,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": "fofo"
+      }
+     ]
+    },
+    {
+     "id": "piscina",
+     "tipo": "piscina_plastico",
+     "x": 0.2015,
+     "y": 0.6862,
+     "escala": 0.6992,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 1.93,
+     "faz": "zoom",
+     "para": 1.36,
+     "dur": 1.2700000000000002
+    }
+   ]
+  },
+  {
+   "em": 3.2,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "duas_casas: duas casinhas isometricas lado a lado, varanda americana com neve | quintal brasileiro esq_aceso",
+   "liga_com": "T3 A snowy porch at fourteen degrees (duas casinhas: a da esquerda, com neve caindo e a janela quente, acesa; Tom de casaco e gorro treme; Pipo treme no chao de neve)",
+   "zoom": 1.12,
+   "cx": 0.47,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.2704,
+     "y": 0.5196,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.2,
+       "faz": "treme",
+       "dur": 2.55,
+       "forca": 0.006
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#3B5A8C",
+     "calca": "#2B3A67",
+     "sapato": "#4A3A2A",
+     "bone": "#3B5A8C",
+     "toalha": "#E8453C"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1096,
+     "y": 0.65,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.2,
+       "faz": "treme",
+       "dur": 2.55,
+       "forca": 0.014
+      },
+      {
+       "em": 3.8,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "t_14f",
+     "tipo": "texto",
+     "x": 0.2914,
+     "y": 0.1786,
+     "texto": {
+      "en": "14°F",
+      "pt": "-10°C"
+     },
+     "tam": 86,
+     "cor": "#CFE6FF",
+     "acoes": [
+      {
+       "em": 4.37,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "-10°C",
+      "pt": ""
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.2,
+     "faz": "pan",
+     "para": [
+      0.48,
+      0.5
+     ],
+     "dur": 2.55
+    },
+    {
+     "em": 3.2,
+     "faz": "treme",
+     "dur": 0.2,
+     "forca": 0.01
+    }
+   ]
+  },
+  {
+   "em": 5.75,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "duas_casas: duas casinhas isometricas lado a lado, varanda americana com neve | quintal brasileiro dir_aceso",
+   "liga_com": "T4 or a sunny backyard at a hundred and four (a casa do sol acende ensolarada; Tom de bermuda de novo, bracos abertos; a Pipo pula da neve para o sol e para ao lado direito dele)",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.6607,
+     "y": 0.5325,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.75,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1096,
+     "y": 0.65,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.75,
+       "faz": "move",
+       "para": [
+        0.7985,
+        0.7081
+       ],
+       "dur": 0.6,
+       "curva": "rapido",
+       "som": "slide"
+      },
+      {
+       "em": 7.35,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ]
+    },
+    {
+     "id": "t_104f",
+     "tipo": "texto",
+     "x": 0.6964,
+     "y": 0.1786,
+     "texto": {
+      "en": "104°F",
+      "pt": "40°C"
+     },
+     "tam": 86,
+     "cor": "#FFE066",
+     "acoes": [
+      {
+       "em": 7.25,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "40°C",
+      "pt": ""
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.75,
+     "faz": "pan",
+     "para": [
+      0.54,
+      0.5
+     ],
+     "dur": 2.6099999999999994
+    }
+   ]
+  },
+  {
+   "em": 8.36,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "praca: praca de cidade brasileira em dezembro, sol forte, fachadas coloridas, palmeiras, bandeirinhas",
+   "liga_com": "T5 In Brazil, Christmas lands in summer (praca ensolarada: arvore de Natal enorme ao lado de guarda-sois e cadeira de praia; Rafa de regata e gorro de Papai Noel; Pipo se abana)",
+   "zoom": 1.15,
+   "cx": 0.47,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_praca",
+     "tipo": "arvore_praca",
+     "x": 0.4426,
+     "y": 0.612,
+     "escala": 1.4307,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "guarda_sois",
+     "tipo": "guarda_sois",
+     "x": 0.7756,
+     "y": 0.7056,
+     "escala": 0.9072,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "rafa",
+     "tipo": "humano",
+     "x": 0.523,
+     "y": 0.634,
+     "escala": 0.4801,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.36,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3E7A4A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "bone": "#C8323C"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.167,
+     "y": 0.6855,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.36,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      },
+      {
+       "em": 9.43,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ],
+     "sobrancelha": 0.9
+    },
+    {
+     "id": "t_brasil",
+     "tipo": "texto",
+     "x": 0.47,
+     "y": 0.1957,
+     "texto": {
+      "en": "BRAZIL: CHRISTMAS\nIN SUMMER",
+      "pt": "BRASIL: NATAL\nNO VERÃO"
+     },
+     "tam": 56,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 8.709999999999999,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.36,
+     "faz": "pan",
+     "para": [
+      0.53,
+      0.5
+     ],
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "em": 10.86,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "praca: praca de cidade brasileira em dezembro, sol forte, fachadas coloridas, palmeiras, bandeirinhas",
+   "liga_com": "T6 and Rio can hit a hundred and four (mesma praca: termometro de poste sobe ate 104 F piscando; Rafa surpreso com o picole; a Pipo sua e ajeita o gorro)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_praca",
+     "tipo": "arvore_praca",
+     "x": 0.4426,
+     "y": 0.612,
+     "escala": 1.4306,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "termometro",
+     "tipo": "termometro_rua",
+     "x": 0.5689,
+     "y": 0.7121,
+     "escala": 0.9304,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.08,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.7800000000000007,
+       "curva": "suave"
+      }
+     ],
+     "u": 0.0,
+     "rotulo": {
+      "en": "F",
+      "pt": "C"
+     },
+     "sombra": false
+    },
+    {
+     "id": "rafa",
+     "tipo": "humano",
+     "x": 0.7067,
+     "y": 0.6728,
+     "escala": 0.4801,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.54,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3E7A4A",
+     "calca": "#2B3A67",
+     "sapato": "#F2F2F2",
+     "bone": "#C8323C"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.167,
+     "y": 0.6855,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.54,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.008
+      },
+      {
+       "em": 11.92,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 10.86,
+     "faz": "zoom",
+     "para": 1.25,
+     "dur": 2.1000000000000014
+    }
+   ]
+  },
+  {
+   "em": 12.96,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha e sala de jantar a meia-noite, mesa posta, forno aceso laranja, ventilador girando",
+   "liga_com": "T7 But they still do the winter version (a cozinha da janela do T1: forno aceso, mesa posta, ventilador, arvorezinha com neve falsa; Dona Lucia orgulhosa, Tom abanando o sorriso derretendo; Pipo comeca a inflar ao pe da arvorezinha)",
+   "zoom": 1.3,
+   "cx": 0.46,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_neve",
+     "tipo": "arvore_neve",
+     "x": 0.2761,
+     "y": 0.6459,
+     "escala": 1.0995,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_parede",
+     "x": 0.8559,
+     "y": 0.3605,
+     "escala": 0.7113,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio pendurado na parede",
+     "hora": 11,
+     "min": 59,
+     "sombra": false
+    },
+    {
+     "id": "lucia",
+     "tipo": "humano",
+     "x": 0.787,
+     "y": 0.6332,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.33,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "vestido": "#F2C14E",
+     "roupa": "#F2C14E",
+     "calca": "#F2C14E",
+     "sapato": "#F6EAD0"
+    },
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.4311,
+     "y": 0.5519,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "envergonhado",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1556,
+     "y": 0.6435,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      },
+      {
+       "em": 13.33,
+       "faz": "escala",
+       "para": 0.3015,
+       "dur": 1.7300000000000004,
+       "curva": "suave"
+      }
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 12.96,
+     "faz": "pan",
+     "para": [
+      0.47,
+      0.55
+     ],
+     "dur": 2.0999999999999996
+    }
+   ]
+  },
+  {
+   "em": 15.06,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha e sala de jantar a meia-noite, mesa posta, forno aceso laranja, ventilador girando",
+   "liga_com": "T8 fake snow on the tree, hot roast turkey at midnight (mesma cozinha: o peru assado solta vapor na mesa, o relogio bate 12:00, Tom suado de sorriso congelado; a Pipo ESTOURA em 'turkey' e vira pipoca)",
+   "zoom": 1.3,
+   "cx": 0.46,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_neve",
+     "tipo": "arvore_neve",
+     "x": 0.2761,
+     "y": 0.6459,
+     "escala": 1.0995,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_parede",
+     "x": 0.8559,
+     "y": 0.3605,
+     "escala": 0.7113,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.42,
+       "faz": "muda",
+       "prop": "hora",
+       "para": 12.0,
+       "dur": 0.05
+      },
+      {
+       "em": 17.42,
+       "faz": "muda",
+       "prop": "min",
+       "para": 0.0,
+       "dur": 0.05
+      }
+     ],
+     "flutua": "relogio pendurado na parede",
+     "hora": 11,
+     "min": 59,
+     "sombra": false
+    },
+    {
+     "id": "lucia",
+     "tipo": "humano",
+     "x": 0.787,
+     "y": 0.6332,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.1,
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 16.56,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "idoso",
+     "corpo": "curvilineo",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "media",
+     "vestido": "#F2C14E",
+     "roupa": "#F2C14E",
+     "calca": "#F2C14E",
+     "sapato": "#F6EAD0"
+    },
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.4311,
+     "y": 0.5519,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.56,
+       "faz": "expressao",
+       "para": "ofegante"
+      },
+      {
+       "em": 17.0,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.006
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "envergonhado",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1556,
+     "y": 0.6435,
+     "escala": 0.3015,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.1,
+       "faz": "treme",
+       "dur": 1.9000000000000004,
+       "forca": 0.012
+      },
+      {
+       "em": 17.0,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ]
+    },
+    {
+     "id": "peru",
+     "tipo": "peru",
+     "x": 0.7181,
+     "y": 0.5511,
+     "escala": 0.9776,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.06,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2",
+       "dur": 0.3
+      }
+     ],
+     "flutua": "peru apoiado na travessa sobre a mesa",
+     "sombra": false
+    },
+    {
+     "id": "t_neve_peru",
+     "tipo": "texto",
+     "x": 0.46,
+     "y": 0.28,
+     "texto": {
+      "en": "FAKE SNOW + HOT\nTURKEY AT MIDNIGHT",
+      "pt": "NEVE FALSA + PERU\nÀ MEIA-NOITE"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 15.06,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 2.99
+    },
+    {
+     "em": 17.0,
+     "faz": "flash",
+     "cor": "#FFB060"
+    }
+   ]
+  },
+  {
+   "em": 18.05,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quintal: quintal brasileiro isometrico a noite, varal de luzinhas, coqueiro, janela da cozinha iluminada com relogio 11:58 PM e arvorezinha de neve falsa",
+   "liga_com": "T9 Sweating over a turkey at midnight, and you still think (corte seco para o quintal do quadro 0: Tom suado e depois de bracos abertos de novo; a Pipo pipoca entre as duas portinhas, bracos cruzados, olha uma porta e a outra, 'hmm'; pergunta so na tela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "piscina",
+     "tipo": "piscina_plastico",
+     "x": 0.2015,
+     "y": 0.6862,
+     "escala": 0.6992,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "tom",
+     "tipo": "humano",
+     "x": 0.4656,
+     "y": 0.5616,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.05,
+       "faz": "expressao",
+       "para": "ofegante"
+      },
+      {
+       "em": 20.27,
+       "faz": "pose",
+       "para": "comemorando"
+      },
+      {
+       "em": 20.27,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "ofegante",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2BB3C0",
+     "calca": "#C9B48A",
+     "sapato": "#8A5A30"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2731,
+     "y": 0.7073,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.05,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      },
+      {
+       "em": 19.37,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 20.259999999999998,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 19.62,
+       "faz": "olha",
+       "para": "camera"
+      },
+      {
+       "em": 19.72,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": "fofo"
+      }
+     ],
+     "forma": "pipoca"
+    },
+    {
+     "id": "porta_neve",
+     "tipo": "porta_iso",
+     "x": 0.1759,
+     "y": 0.7282,
+     "escala": 0.8172,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.05,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      }
+     ],
+     "tipo_porta": "neve",
+     "sombra": false
+    },
+    {
+     "id": "porta_sol",
+     "tipo": "porta_iso",
+     "x": 0.363,
+     "y": 0.7282,
+     "escala": 0.8172,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.150000000000002,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3
+      }
+     ],
+     "tipo_porta": "sol",
+     "sombra": false
+    },
+    {
+     "id": "t_pergunta",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "Which one would you pick?",
+      "pt": "Qual você escolheria?"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 19.32,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.08,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   5.63,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   8.24,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   10.74,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   12.84,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.94,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.93,
+   0.22
+  ],
+  [
+   "assets/sfx/memes/grilo.ogg",
+   0.1,
+   0.12
+  ],
+  [
+   "assets/sfx/memes/gongo.ogg",
+   17.62,
+   0.25
+  ],
+  [
+   "assets/sfx/75-cc0-breaking-falling-hit-sfx/bfh1_hit_03.ogg",
+   18.05,
+   0.3
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}

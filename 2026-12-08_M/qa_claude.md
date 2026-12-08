@@ -1,0 +1,10 @@
+# QA-Claude independente 2026-12-08_M (upload.mp4 EN e upload_pt.mp4 PT; 720x1280, 20,93 s, com áudio)
+Veredito: APROVA. Sem REGRA DURA (sem tema proibido, direito autoral, "made for kids", verbo de pedido; Pipo não fala nem fica sobre corpo de ninguém).
+1. Fatos: 14°F=-10°C e 104°F=40°C certos; "Rio can hit" (não "always") apoiado em Agência Brasil/Revista Oeste; verão, neve falsa e ceia à meia-noite com 2 fontes em fatos.md. Tela: °F grande + °C pequeno (EN), só °C (PT).
+2. Decupagem (quadro do meio de cada trecho): escala de Tom/Lúcia/Rafa/Pipo constante; Pipo no piso, longe dos corpos, só cabeça atrás da piscininha no T1; T3 Tom de casaco azul e gorro (troca do produtor, ok); relógio 11:58 -> 11:59 (T7) -> meia-noite. Trocas do produtor (piscina menor, peru entra na mesa) aceitas.
+3. Loop: T9 emenda no quadro do T1 (Tom braços abertos, relógio 11:58, mesma luz). Fim na pergunta na tela.
+4. Legenda: pequena, fora do meio, sem cobrir rosto em nenhum trecho; T8 em baixo (0,77) livre do rosto do Tom. Ressalvas leves: T5/T6 a legenda cruza a copa da árvore (legível, ciano/branco sobre verde-azul); T9 "TURKEY AT MIDNIGHT" encosta no relógio (~19,5 s). Alerta do qa_check (Pipo x legenda, quadros 543-578) vi como borda, sem cobrir rosto.
+5. Checklist 08: nada flutua (sombras de contato), fundos batem com a fala (quintal, casa de neve, casa de sol, praça, cozinha), objetos desenhados, profundidade ok. Ressalvas: Lúcia cortada na borda direita no T7/T8 e peru cobre ~27% do rosto dela (aviso, abaixo de 30%); Rafa lê meio adulto de bigode no tamanho pequeno (leve).
+6. PT: quadros equivalentes ao EN, textos de tela PT (-10°C, 40°C, NEVE OU SOL?, Qual você escolheria?), termômetro em °C (35°C em vez de 95°F), legendas PT sincronizadas por palavra, sem sobra de texto EN.
+7. Gancho: quadro 0 com rosto de alegria, texto "SNOW OR SUN?", fala "You'd pick the hot Christmas." (5 palavras, fala com quem assiste). Detalhe de rever (relógio e neve falsa na janela) visível.
+8. QA-Gemini indisponível (429/timeout); este QA substitui a autoverificação do produtor. Não ouvi o áudio, só quadros e metadados.

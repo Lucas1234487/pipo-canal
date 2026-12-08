@@ -1,0 +1,1097 @@
+{
+ "pilar": "M",
+ "duracao_s": 20.82,
+ "estilo": "isometrico_lofi",
+ "nota_tempo": "Tempos reancorados no timing.json EN real (20,82 s).",
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "legenda_motivo": "tema quente (luzinhas amarelas, forno laranja, sol): palavra ativa ciano-gelo, a cor da 'neve', contrasta e conversa com o dilema",
+ "cast": [
+  {
+   "id": "tom",
+   "nome": "Tom (American tourist)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "bermuda cáqui #C9B48A, camiseta havaiana azul-turquesa #2BB3C0, óculos escuros na cabeça, suéter de Natal vermelho #C8323C amarrado na cintura, chinelo; no T3 casaco puffer azul #3B5A8C e gorro",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "lucia",
+   "nome": "Dona Lúcia (Brazilian grandma, host)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.95,
+   "roupa": "vestido leve florido amarelo #F2C14E com flores laranja, avental branco, luva de forno vermelha, leque",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "rafa",
+   "nome": "Rafa (grandson)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.6,
+   "roupa": "regata verde #3E7A4A, bermuda, gorro de Papai Noel",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T8, pipoca depois) + gorro_lofi (gorro de lã lilás com pompom: a piada do calor)",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 1.93,
+   "fala": "You'd pick the hot Christmas.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quintal brasileiro isométrico à noite (isometrico_lofi)",
+   "luz": "noite quente de verão: luzinhas amarelas do varal + luz da cozinha",
+   "elementos": [
+    {
+     "id": "casa_quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "casinha isométrica de quintal à noite: varal de luzinhas acesas, coqueiro, janela da cozinha aberta e iluminada"
+    },
+    {
+     "id": "janela_cozinha",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.5
+     },
+     "estado": "janela da cozinha iluminada: RELÓGIO DE PAREDE marcando 11:58 PM e arvorezinha de Natal com NEVE FALSA branca (detalhe de rever, pequeno, fácil de perder)"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.88
+     },
+     "pose": "braços abertos, curtindo o calor",
+     "expressao": "encantado, sorriso enorme",
+     "olhar": "camera"
+    },
+    {
+     "id": "piscina_plastico",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.93
+     },
+     "estado": "piscininha de plástico azul cheia d'água, boia de patinho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "pose": "espiando por trás da piscininha (só cabeça e gorro de lã acima da borda)",
+     "expressao": "curiosa",
+     "olhar": "tom"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SNOW OR SUN?",
+      "pt": "NEVE OU SOL?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "grilos_noite_verao",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T9 volta exatamente aqui, corte seco)",
+   "foco_espectador": "a cara encantada do Tom no calor (e, para quem rever, o relógio 11:58 PM e a árvore com neve falsa na janela da cozinha)",
+   "pipo": {
+    "onde": "no chão, à esquerda, atrás da piscininha, longe do Tom",
+    "reacao": "espia e se abana com a mão, imitando o Tom"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "céu noturno entre a pílula e a cabeça do Tom (topo ~0,52)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 1.93,
+   "fim": 3.2,
+   "fala": "It's not the easy one.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.45,
+     "y": 0.58
+    }
+   },
+   "lugar": "mesmo quintal do T1",
+   "luz": "noite quente, luzinhas",
+   "elementos": [
+    {
+     "id": "casa_quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "casinha isométrica de quintal à noite: varal de luzinhas acesas, coqueiro, janela da cozinha aberta e iluminada"
+    },
+    {
+     "id": "janela_cozinha",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.5
+     },
+     "estado": "janela da cozinha iluminada: RELÓGIO DE PAREDE marcando 11:58 PM e arvorezinha de Natal com NEVE FALSA branca (detalhe de rever, pequeno, fácil de perder)"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.88
+     },
+     "pose": "abana a camiseta com a mão, primeira gota de suor",
+     "expressao": "sorriso começando a vacilar",
+     "olhar": "camera"
+    },
+    {
+     "id": "piscina_plastico",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.93
+     },
+     "estado": "piscininha de plástico azul cheia d'água, boia de patinho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "pose": "sai de trás da piscininha e fica em pé na borda do chão",
+     "expressao": "desconfiada (uma sobrancelha)",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "gota_suor_plim",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "mesmo quintal e posições do T1; zoom leve entra no Tom",
+   "foco_espectador": "a primeira gota de suor na testa do Tom",
+   "pipo": {
+    "onde": "no chão, à esquerda, ao lado da piscininha",
+    "reacao": "levanta a sobrancelha e faz 'hmm' (som próprio)"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T3",
+   "inicio": 3.2,
+   "fim": 5.75,
+   "fala": "A snowy porch at fourteen degrees,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.3,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    }
+   },
+   "lugar": "duas casinhas isométricas lado a lado: à esquerda varanda americana com neve; à direita o quintal brasileiro (ainda no escuro)",
+   "luz": "esquerda: noite de inverno azulada, neve caindo, janela com luz quente",
+   "elementos": [
+    {
+     "id": "casa_neve",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.72
+     },
+     "estado": "casinha isométrica com varanda coberta de neve, guirlanda na porta, neve caindo"
+    },
+    {
+     "id": "casa_sol",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": -1,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.72
+     },
+     "estado": "a casinha do quintal brasileiro, apagada/esmaecida"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "de casaco puffer e gorro, batendo os braços de frio",
+     "expressao": "tremendo, dentes batendo",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "pose": "pulinhos de frio no chão de neve, abraçando o próprio corpo",
+     "expressao": "tremendo",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "14°F",
+      "pt": "-10°C"
+     },
+     "sub": {
+      "en": "-10°C",
+      "pt": ""
+     },
+     "em": 3.79,
+     "posicao": {
+      "x": 0.3,
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_neve",
+     "em": 3.2
+    },
+    {
+     "som": "dentes_batendo",
+     "em": 4.34
+    }
+   ],
+   "liga_com": "corte seco do quintal para o par de casinhas; a câmera começa na da neve",
+   "foco_espectador": "o 14°F grande sobre a casa de neve",
+   "pipo": {
+    "onde": "no chão de neve, à esquerda do Tom, sem encostar",
+    "reacao": "treme e solta o vapor da respiração"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu escuro com neve, abaixo da pílula 14°F e acima do rosto do Tom"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 5.75,
+   "fim": 8.36,
+   "fala": "or a sunny backyard at a hundred and four?",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.65,
+     "y": 0.5
+    }
+   },
+   "lugar": "as duas casinhas; agora a da direita (quintal brasileiro) acende ensolarada",
+   "luz": "direita: sol forte de meio-dia, céu azul, chão quente com ondas de calor",
+   "elementos": [
+    {
+     "id": "casa_neve",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": -1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.72
+     },
+     "estado": "casinha de neve, agora esmaecida"
+    },
+    {
+     "id": "casa_sol",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.72
+     },
+     "estado": "quintal brasileiro ao sol: coqueiro, piscininha, varal de luzinhas apagado"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.9
+     },
+     "pose": "de bermuda de novo, braços abertos para o sol",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.93
+     },
+     "pose": "pula da casa da neve para a do sol e para ao lado direito do Tom",
+     "expressao": "aliviada, sorrindo",
+     "olhar": "camera",
+     "movimento": {
+      "de": {
+       "x": 0.08,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.92,
+       "y": 0.93
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "104°F",
+      "pt": "40°C"
+     },
+     "sub": {
+      "en": "40°C",
+      "pt": ""
+     },
+     "em": 6.66,
+     "posicao": {
+      "x": 0.72,
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 5.79
+    },
+    {
+     "som": "cigarra_verao",
+     "em": 6.32
+    }
+   ],
+   "liga_com": "a câmera continua o pan da casa da neve para a casa do sol",
+   "foco_espectador": "o 104°F grande sobre o quintal ensolarado",
+   "pipo": {
+    "onde": "no chão; atravessa por baixo, pelo chão da frente, sem passar pelo corpo do Tom (vai pela frente da piscininha, camada 6 > Tom 4, e para à direita dele)",
+    "reacao": "suspira aliviada no sol"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu azul acima do rosto do Tom, abaixo da pílula 104°F"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 8.36,
+   "fim": 10.86,
+   "fala": "In Brazil, Christmas lands in summer,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça de cidade brasileira isométrica em dezembro: árvore de Natal grande ao lado de guarda-sóis de praia",
+   "luz": "sol forte, céu azul limpo",
+   "elementos": [
+    {
+     "id": "arvore_praca",
+     "tipo": "cenario",
+     "escala": 2.2,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.75
+     },
+     "estado": "árvore de Natal enorme decorada, com bolas vermelhas"
+    },
+    {
+     "id": "guarda_sois",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.82
+     },
+     "estado": "dois guarda-sóis listrados abertos e cadeira de praia"
+    },
+    {
+     "id": "rafa",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.9
+     },
+     "pose": "de regata e gorro de Papai Noel, tomando picolé",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.93
+     },
+     "pose": "se abanando com uma estrela de papel",
+     "expressao": "com calor",
+     "olhar": "arvore_praca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BRAZIL: CHRISTMAS IN SUMMER",
+      "pt": "BRASIL: NATAL NO VERÃO"
+     },
+     "em": 9.01,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "sininho_natal",
+     "em": 8.41
+    }
+   ],
+   "liga_com": "corte da casa do sol para a praça; mesmo sol",
+   "foco_espectador": "a árvore de Natal ao lado dos guarda-sóis",
+   "pipo": {
+    "onde": "no chão, à esquerda, longe do Rafa",
+    "reacao": "se abana com a estrela de papel"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "céu azul entre a pílula e a copa da árvore; Rafa e Pipo no terço de baixo"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 10.86,
+   "fim": 12.96,
+   "fala": "and Rio can hit a hundred and four.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "lugar": "mesma praça, termômetro de rua de poste",
+   "luz": "sol forte, ondas de calor no ar",
+   "elementos": [
+    {
+     "id": "arvore_praca",
+     "tipo": "cenario",
+     "escala": 2.2,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.75
+     },
+     "estado": "árvore de Natal enorme"
+    },
+    {
+     "id": "termometro_rua",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "termômetro digital de poste: números subindo até 104°F, mostrador piscando vermelho"
+    },
+    {
+     "id": "rafa",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.9
+     },
+     "pose": "picolé derretendo e pingando na mão",
+     "expressao": "surpreso",
+     "olhar": "termometro_rua"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.93
+     },
+     "pose": "começa a suar, o gorro de lã escorrega",
+     "expressao": "com calor, olhos semicerrados",
+     "olhar": "termometro_rua"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "bipes_subindo",
+     "em": 11.23
+    }
+   ],
+   "liga_com": "mesma praça; o zoom entra no termômetro de rua",
+   "foco_espectador": "o termômetro subindo até 104°F",
+   "pipo": {
+    "onde": "no chão, à esquerda",
+    "reacao": "sua e ajeita o gorro de lã que escorrega"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T7",
+   "inicio": 12.96,
+   "fim": 15.06,
+   "fala": "But they still do the winter version:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha da casinha do quintal (a mesma da janela do T1) à noite",
+   "luz": "noite quente, luz amarela da cozinha + brilho laranja do forno",
+   "elementos": [
+    {
+     "id": "cozinha",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "cozinha/sala de jantar isométrica à noite: mesa posta, ventilador girando, forno aceso brilhando laranja"
+    },
+    {
+     "id": "arvore_neve",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.78
+     },
+     "estado": "arvorezinha de Natal coberta de NEVE FALSA branca de algodão"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.28
+     },
+     "estado": "relógio de parede marcando 11:59 PM"
+    },
+    {
+     "id": "lucia",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.88
+     },
+     "pose": "tirando o peru do forno com a luva",
+     "expressao": "orgulhosa",
+     "olhar": "peru"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.88
+     },
+     "pose": "de bermuda, abanando-se com o leque",
+     "expressao": "sorriso derretendo",
+     "olhar": "arvore_neve"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "pose": "começando a INFLAR no chão, ao pé da arvorezinha",
+     "expressao": "desconfiada",
+     "olhar": "arvore_neve"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "forno_abrindo",
+     "em": 13.32
+    }
+   ],
+   "liga_com": "corte com 'But': da praça para a cozinha à noite; é a cozinha que aparecia pela janela no T1",
+   "foco_espectador": "a árvore de neve falsa no calor e o peru saindo do forno",
+   "pipo": {
+    "onde": "no chão, à esquerda, ao pé da arvorezinha, longe do Tom",
+    "reacao": "infla aos poucos (pressão antes do estouro)"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T8",
+   "inicio": 15.06,
+   "fim": 18.05,
+   "fala": "fake snow on the tree, hot roast turkey at midnight.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "mesma cozinha do T7",
+   "luz": "flash quente no estouro (18,6 s), depois luz amarela",
+   "elementos": [
+    {
+     "id": "cozinha",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "cozinha/sala de jantar isométrica à noite: mesa posta, ventilador girando, forno aceso brilhando laranja"
+    },
+    {
+     "id": "arvore_neve",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.78
+     },
+     "estado": "arvorezinha de Natal coberta de NEVE FALSA branca de algodão"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.28
+     },
+     "estado": "relógio bate 12:00 (ponteiros juntos, pequeno balanço)"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.62
+     },
+     "estado": "peru assado SOLTANDO VAPOR na travessa, sobre a mesa"
+    },
+    {
+     "id": "lucia",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.88
+     },
+     "pose": "servindo o peru, feliz",
+     "expressao": "feliz",
+     "olhar": "tom"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.88
+     },
+     "pose": "suando em bicas, camiseta grudada, segurando o prato",
+     "expressao": "sorriso congelado, suado",
+     "olhar": "peru"
+    },
+    {
+     "id": "pipoca_estouro",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.85
+     },
+     "estado": "explosão de pipoca e vapor saindo do estouro da Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "pose": "ESTOURA em 'hot roast turkey' e vira pipoca (com o gorro de lã)",
+     "expressao": "chocada, olhos arregalados",
+     "olhar": "camera",
+     "movimento": {
+      "de": {
+       "x": 0.08,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.1,
+       "y": 0.93
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FAKE SNOW + HOT TURKEY AT MIDNIGHT",
+      "pt": "NEVE FALSA + PERU À MEIA-NOITE"
+     },
+     "em": 16.74,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop_estouro",
+     "em": 16.56
+    },
+    {
+     "som": "badalada_relogio",
+     "em": 17.46
+    }
+   ],
+   "liga_com": "mesma cozinha e posições do T7; o estouro da Pipo é a virada",
+   "foco_espectador": "o peru fumegando e o Tom suado à meia-noite",
+   "pipo": {
+    "onde": "no chão, à esquerda, longe do Tom",
+    "reacao": "estoura (espiga vira pipoca) e quica no chão"
+   },
+   "legenda": {
+    "y": 0.77,
+    "motivo": "piso da cozinha abaixo dos pés do Tom; rosto do Tom ocupa a faixa 0,27-0,35 no enquadramento real (T8: legenda baixo, y 0,31 -> 0,77)"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 18.05,
+   "fim": 20.82,
+   "fala": "Sweating over a turkey at midnight, and you still think",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quintal do T1, enquadramento idêntico ao quadro 0",
+   "luz": "noite quente, luzinhas do varal (igual ao T1)",
+   "elementos": [
+    {
+     "id": "casa_quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "casinha isométrica de quintal à noite: varal de luzinhas acesas, coqueiro, janela da cozinha aberta e iluminada"
+    },
+    {
+     "id": "janela_cozinha",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.5
+     },
+     "estado": "janela da cozinha iluminada: RELÓGIO DE PAREDE marcando 11:58 PM e arvorezinha de Natal com NEVE FALSA branca (detalhe de rever, pequeno, fácil de perder)"
+    },
+    {
+     "id": "porta_neve",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.9
+     },
+     "estado": "portinha isométrica azul coberta de neve, flocos caindo só nela"
+    },
+    {
+     "id": "porta_sol",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.9
+     },
+     "estado": "portinha isométrica amarela com sol desenhado e raio de luz quente"
+    },
+    {
+     "id": "tom",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.88
+     },
+     "pose": "abanando-se, prato de peru na mão; no último quadro volta aos braços abertos do T1",
+     "expressao": "suado, depois encantado (pose do T1)",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.93
+     },
+     "pose": "pipoca em pé ENTRE as duas portinhas, braços cruzados",
+     "expressao": "pensativa",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Which one would you pick?",
+      "pt": "Qual você escolheria?"
+     },
+     "em": 19.61,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 19.83
+    }
+   ],
+   "liga_com": "corte seco da cozinha de volta ao quintal do quadro 0; o Tom volta à pose do T1 no último quadro",
+   "foco_espectador": "a Pipo entre a porta da neve e a do sol, e a pergunta na tela (quem volta ao início acha o relógio 11:58 e a neve falsa na janela)",
+   "pipo": {
+    "onde": "no chão, à esquerda, entre as duas portinhas, longe do Tom",
+    "reacao": "olha para a porta da neve, depois para a do sol",
+    "gesto_final": "cruza os braços, olha uma porta e a outra e faz 'hmm' (som próprio), encarando a câmera; não aponta para nada; a pergunta fica só na tela"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'and you still think' emenda em 'You'd pick the hot Christmas.'; mesmo quintal, câmera parada zoom 1,3, Tom de volta aos braços abertos do T1; corte seco, sem fade"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "céu noturno entre a pílula e a cabeça do Tom; Pipo e portinhas no piso"
+   }
+  }
+ ]
+}

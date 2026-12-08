@@ -1,0 +1,163 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Ava (warm, family) fits a family Christmas dinner dilemma and varies from yesterday's M (Brian); Francisca (clear PT-only) avoids repeating Thalita and reads 'chester/peru' safely.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Would you rather: snowy Christmas at 14F or a Brazilian summer Christmas at 104F (the catch: Brazil still does the winter version)",
+ "titulo": "Hot Christmas or snowy one? There's a catch",
+ "titulo_pt": "Natal no calor ou na neve? Tem um porém",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#WouldYouRather",
+  "#ChristmasInBrazil",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#VocêPrefere",
+  "#NatalNoCalor",
+  "#Natal"
+ ],
+ "pauta": {
+  "tema": "Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas (14F/-10C); Brazil's summer Christmas still keeps the winter rituals",
+  "genero": "would-you-rather",
+  "tendencia": {
+   "fonte": "ND Mais 28/11/2026 (ECMWF via Meteored): El Nino puts December 1-3C above average in almost all of Brazil, Christmas (Fri 25/12) hotter and drier outside RS; Agencia Brasil 25/12/2025: Rio forecast up to 40C on Christmas Day",
+   "sinal": "seasonal Brazil heat story (docs/diretor/ciclos/2026-12-08/pesquisa.md, M opcao 1); medium signal, strong seasonality for a US audience in the Christmas countdown"
+  },
+  "opcoes": [
+   "M1 Christmas in the heat 104F vs snow 14F (chosen)",
+   "M2 6x1 work schedule ends (tangent to politics: avoided)",
+   "M3 13th salary bonus now vs locked in 6 months (needs explaining for US)"
+  ],
+  "escolha_motivo": "M1 is the only one that is a real would-you-rather for Americans with zero explaining, has a hidden consequence (Brazil keeps fake snow and a hot turkey at midnight in summer) and 2+ sources per fact; M2 brushes politics; M3 needs the 13th-salary concept explained.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem_manda": "the friend who swears a real Christmas needs snow (or the one who keeps saying they'd move Christmas to the beach)",
+  "pedido_pipo": "Pipo, in her lofi beanie, stands between two doors (snowy door on the left, sunny door on the right), crosses her arms, looks at one, then the other, and goes 'hmm'; screen: 'Which one would you pick?'",
+  "detalhe_rever": "in frame 0 the kitchen clock behind the delighted American already reads 11:58 PM and the tree in the corner already has fake snow on it"
+ },
+ "loop": [
+  "Sweating over a turkey at midnight, and you still think",
+  "You'd pick the hot Christmas. It's not the easy one."
+ ],
+ "tela_final": {
+  "en": "Which one would you pick?",
+  "pt": "Qual você escolheria?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "SNOW OR SUN?",
+   "pt": "NEVE OU SOL?"
+  },
+  {
+   "quando": "linha 2, porta da neve",
+   "en": "14°F",
+   "sub": "-10°C",
+   "pt": "-10°C"
+  },
+  {
+   "quando": "linha 2, porta do sol",
+   "en": "104°F",
+   "sub": "40°C",
+   "pt": "40°C"
+  },
+  {
+   "quando": "linha 3",
+   "en": "BRAZIL: CHRISTMAS IN SUMMER",
+   "pt": "BRASIL: NATAL NO VERÃO"
+  },
+  {
+   "quando": "linha 4, no estouro",
+   "en": "FAKE SNOW + HOT TURKEY AT MIDNIGHT",
+   "pt": "NEVE FALSA + PERU À MEIA-NOITE"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Which one would you pick?",
+   "pt": "Qual você escolheria?"
+  }
+ ],
+ "estilo": "isometrico_lofi",
+ "estilos_candidatos": [
+  "maquete",
+  "isometrico_lofi"
+ ],
+ "estilo_motivo": "Isometric lofi: the dilemma becomes two little isometric houses side by side (a snowy American porch with warm window light vs a sunny Brazilian backyard with a plastic pool), and the 'winter ritual in summer' beat is the same cozy isometric kitchen at midnight with a hot oven, which reads instantly. Losing candidate: maquete. Not the previous M (papel_recortado).",
+ "acessorio_pipo": "gorro_lofi (wool lofi beanie: the isometrico_lofi signature, and a wool hat in 104F is the joke of the video)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "isometric Brazilian backyard at night-ish dusk, string lights, palm, small house with open kitchen window",
+   "acao": "FRAME 0: an American tourist (~40% of height, shorts, sunglasses on head, Christmas sweater tied at the waist) with a DELIGHTED grin, arms open to the sun; behind him, through the kitchen window, the clock reads 11:58 PM and a small tree has white fake snow (rewatch detail). Pipo (espiga, lofi beanie) peeks from behind a plastic pool. 'SNOW OR SUN?' until 0.3 s. Hard cut."
+  },
+  {
+   "linha": 1,
+   "lugar": "two isometric dioramas side by side: snowy US porch | sunny Brazilian backyard",
+   "acao": "camera slides from the snowy house (snow falling, '14°F' big, '-10°C' small and faded) to the sunny one ('104°F' big, '40°C' small); Pipo hops from the snow side (shivering) to the sun side (happy)."
+  },
+  {
+   "linha": 2,
+   "lugar": "sunny Brazilian street in December, isometric",
+   "acao": "beach umbrellas next to a Christmas tree in the square, a thermometer climbing; 'BRAZIL: CHRISTMAS IN SUMMER'; Pipo fans herself with a paper star."
+  },
+  {
+   "linha": 3,
+   "lugar": "isometric kitchen/dining at midnight, hot oven glowing",
+   "acao": "family table with a steaming roast turkey, tree covered in fake snow, clock hits 12:00; the American's grin melts into a sweaty stare; Pipo INFLATES on 'they still do' and POPS on 'hot roast turkey' (popcorn burst, steam); card 'FAKE SNOW + HOT TURKEY AT MIDNIGHT'."
+  },
+  {
+   "linha": 4,
+   "lugar": "back to the backyard of frame 0, same framing",
+   "acao": "the American fans himself next to the turkey; Pipo stands between two doors (snowy / sunny), crosses arms, looks left, right, 'hmm'; screen question in the last ~1.5 s; hard cut to frame 0. No fade, no end card."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You'd pick the hot Christmas. It's not the easy one.",
+   "pause": 0.12,
+   "shot": "FRAME 0: delighted American in the sunny Brazilian backyard; clock 11:58 PM and fake-snow tree in the window; 'SNOW OR SUN?'."
+  },
+  {
+   "text": "A snowy porch at fourteen degrees, or a sunny backyard at a hundred and four?",
+   "pause": 0.1,
+   "shot": "two isometric houses side by side, 14°F (-10°C) vs 104°F (40°C); Pipo hops from shivering to happy."
+  },
+  {
+   "text": "In Brazil, Christmas lands in summer, and Rio can hit a hundred and four.",
+   "pause": 0.1,
+   "shot": "sunny street, tree next to beach umbrellas, thermometer climbing; 'BRAZIL: CHRISTMAS IN SUMMER'."
+  },
+  {
+   "text": "But they still do the winter version: fake snow on the tree, hot roast turkey at midnight.",
+   "pause": 0.1,
+   "shot": "midnight kitchen, steaming turkey, fake-snow tree; the American's grin melts; Pipo inflates and POPS on 'hot roast turkey'."
+  },
+  {
+   "text": "Sweating over a turkey at midnight, and you still think",
+   "pause": 0.0,
+   "shot": "back to frame 0 framing; Pipo between two doors, arms crossed, 'hmm'; screen question; hard cut to frame 0."
+  }
+ ]
+}

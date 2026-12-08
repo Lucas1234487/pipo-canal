@@ -1,0 +1,36 @@
+{
+ "estilo": "isometrico_lofi",
+ "estilos_candidatos": [
+  "maquete",
+  "isometrico_lofi"
+ ],
+ "estilo_motivo": "Isometric lofi: two little isometric houses (snowy US porch vs sunny Brazilian backyard) plus a midnight isometric kitchen with a glowing oven; losing candidate: maquete. Previous M was papel_recortado.",
+ "acessorio_pipo": "gorro_lofi",
+ "pilar": "M",
+ "lang_audio": "en",
+ "voz": "en-US-AvaMultilingualNeural",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "titulo": "Hot Christmas or snowy one? There's a catch",
+ "titulo_pt": "Natal no calor ou na neve? Tem um porém",
+ "tema": "Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas (14F/-10C); Brazil's summer Christmas still keeps the winter rituals",
+ "genero": "would-you-rather",
+ "descricao": "Snowy Christmas at 14°F (-10°C) or a sunny Brazilian Christmas at 104°F (40°C)? Here's the catch: in Brazil, Christmas lands in summer, and the family still does the winter version, with fake snow on the tree and a hot roast turkey at midnight. Which one would you pick?\nSources: ND Mais / Meteored (ECMWF) forecast, Nov 2026; Agência Brasil.\n#shorts #PipoPop #WouldYouRather #ChristmasInBrazil #Christmas",
+ "descricao_pt": "Natal com neve a -10°C ou Natal ensolarado a 40°C? O porém: no Brasil o Natal cai no verão e a família ainda faz a versão de inverno, com neve falsa na árvore e peru assado quente à meia-noite. Qual você escolheria?\nFontes: ND Mais / Meteored (ECMWF), nov/2026; Agência Brasil.\n#shorts #PipoPop #VocêPrefere #NatalNoCalor #Natal",
+ "comentario_fixado": "Snow at 14°F or sunshine at 104°F: which Christmas would you pick? And did you catch the clock in the window in the first shot?",
+ "comentario_fixado_pt": "Neve a -10°C ou sol a 40°C: qual Natal você escolheria? E você viu o relógio na janela do primeiro quadro?",
+ "braco_horario": "noite",
+ "horario_ig_fb": "2026-12-08T20:00",
+ "horario_sugerido": "2026-12-08 20:00",
+ "foto_real": false,
+ "producao": {
+  "duracao_s": 20.93,
+  "upload_mb": 2.36,
+  "upload_pt_mb": 2.34,
+  "qa_check": "APROVADO (en e pt), alertas: peru 27% rosto Lucia; legenda x Pipo no quadro 543",
+  "cenas": 9,
+  "estilo_novo": "isometrico_lofi ganhou 4 lugares (quintal, duas_casas, praca, cozinha) e 9 objetos em kit2d/estilos/lofi_natal.py"
+ },
+ "melhoria_aplicada": "Ponto fraco do M anterior (cenario chapado e Pipo passiva): 4 lugares isometricos novos (quintal, duas casas, praca, cozinha) com 9 objetos, Pipo com gesto em todo trecho (espia, treme, pula, infla e estoura, cruza os bracos) e detalhe de rever na janela (relogio 11:58 + arvore com neve falsa).",
+ "vs_anterior": "2026-12-07_M",
+ "nota_qa": "QA-Gemini indisponivel (429/timeout em todos os modelos); QA-Claude por autoverificacao do produtor (qa_claude.md): sem regra dura"
+}
