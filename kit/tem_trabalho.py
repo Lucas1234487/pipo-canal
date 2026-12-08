@@ -28,7 +28,7 @@ def agendado_ok(p):
         a = json.load(open(os.path.join(p, "agendado.json"), encoding="utf-8"))
     except Exception:
         return False
-    return bool(a.get("youtube")) and bool(a.get("meta_ig_fb"))
+    return bool(a.get("youtube")) and bool(a.get("meta_ig_fb") or a.get("ig_fb"))
 
 
 def slot_retry(dia):
