@@ -8,3 +8,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 01/12: use o molde (kit2d/moldes/C|M|H.py) e rode m.valida() ANTES do render; Pipo sem sombra, texto fora da zona segura e Pipo na borda foram achados repetidos e agora o validador pega.
 - 04/12: humano sempre de corpo inteiro e apoiado (em pé é mais seguro que sentado no sofá); chame o valida() do molde; nó/objeto orgânico não pode virar símbolo geométrico.
 - 05/12: tema abstrato (Schrödinger) com enfeite que a fala não cita (árvore de Natal) perdeu para o de ontem; cenário só com o citado.
+- 08/12: objeto novo = módulo kit2d/estilos/<estilo>_<tema>.py registrado no estilo; prévia com render2d --quadros (1,5 s) antes do render cheio; texto ancorado no mundo sai da zona segura com zoom+pan; rodar em segundo plano com setsid nohup ... & disown; não passar cenario=apto ao aquarela (puxa o sala antigo).

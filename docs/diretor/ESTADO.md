@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 07/12 16:29; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 08/12 05:38; não editar)
 
 ## Agora
-- produzir: - · agendar: ['2026-12-07_M', '2026-12-07_C', '2026-12-07_H'] · trava ativa: True · comentários pendentes: 14
+- produzir: - · agendar: ['2026-12-08_M', '2026-12-08_C', '2026-12-08_H'] · trava ativa: False · comentários pendentes: 17
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-11-30_C | por que o pernilongo zune no ouvido (cantada afinada) | seguro | 8.2 | APROVA | sim |
-| 2026-11-30_H | olhos pra frente parte 3: primatas e regra invertida | seguro | 6.3 | APROVA | sim |
-| 2026-11-30_M | promessa de ano novo funciona (46% x 4%) | ousado | 8.0 | APROVA | sim |
 | 2026-12-01_C | por que a vó é a única que não sente o cheiro da casa dela ( | seguro | 8.5 | CORRIGE | sim |
 | 2026-12-01_H | Sopa de pedra no prédio (lenda, ATU 1548): porta 702 que nun | seguro | 5.8 | APROVA | sim |
 | 2026-12-01_M | golpe da voz clonada: 3 segundos de áudio bastam (McAfee) e  | ousado | 8.6 | CORRIGE | sim |
@@ -33,6 +30,9 @@
 | 2026-12-07_C | Reindeer eyes are gold in summer and turn deep blue in winte | - | 6.4 | APROVA | NÃO |
 | 2026-12-07_H | The Voynich Manuscript: 600 years unreadable, and a 2026 stu | - | 8.4 | APROVA | NÃO |
 | 2026-12-07_M | The Christmas pickle: the 'old German tradition' that almost | - | 7.4 | APROVA | NÃO |
+| 2026-12-08_C | You can't tickle yourself: the cerebellum cancels the touch  | - | 6.6 | CORRIGE | NÃO |
+| 2026-12-08_H | Could you survive the 1911 race to the South Pole? Your own  | - | - | APROVA | NÃO |
+| 2026-12-08_M | Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas  | - | - | APROVA | NÃO |
 
 ## Pedidos do Lucas (prioridade)
 - 06/12 (Lucas, via Órion) para 07/12: H 07/12: A Loira do Banheiro no banheiro da firma (pauta h-lenda-loira do banco; gancho 'Na escola você ria dela. Na firma, ela respondeu.'; virada: ela só aparece pra quem deixa a torneira pingando e só quer que alguém feche). OK do Lucas em 06/12 ao vivo. ATUALIZADO 06/12 (Lucas): TERROR DESLIGADO até o canal ter estética e voz próprias; contar como MISTÉRIO/LENDA LEVE, sem susto pesado, sem estética VHS/analog horror e sem neon synthwave (o H do Papai Noel em neon_cinema foi apagado, nota 2); estilo de mistério já usado com sucesso (ex.: o do Mary Celeste). Final sem verbo de pedido (comenta/compartilha/marca/manda pra quem): só pergunta ligada ao conteúdo ou convite a rever um detalhe real; meta de interação = envio e rever. Antes do render completo, o produtor renderiza 1 quadro de teste e o QA-Claude confere estilo, proporções e camadas; personagem humano com folha de poses. Pipo nunca sobre o corpo de ninguém.
@@ -62,7 +62,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (0037_2026-12-07_rodada_avulsa_3_shorts_en.md)
+## Último handover (0038_2026-12-08_3_shorts_en_pt.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -80,6 +80,7 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 06/12 (Lucas, nota 2): H creepypasta Papai Noel (neon_cinema) apagado: Buffer removido, Metricool virou rascunho (id 456604601). Lição: creepypasta em neon synthwave e personagem humano genérico não funcionam; testar o estilo num quadro e mostrar ao Lucas antes de produzir H novo.
 - 06/12 (Órion): retomar 6 agentes em paralelo, cada um já com 150-200k de contexto, estourou o limite de 5 h (reincidência da lição de 26/11). Rodada nova de debate = agentes NOVOS e enxutos, no máximo 3 por vez; nunca retomar agente grande só para tarefa nova.
 - 07/12 (Lucas, bronca): o Diretor parou a produção dizendo que o TTS estava bloqueado, testando o edge_tts cru em vez do kit/tts.py que já funcionava. Regra: nunca declarar bloqueio por validação própria; use o caminho que já funcionou; só pare após 2 tentativas reais, com o erro exato.
+- 08/12: produtor não consegue disparar subagentes; o Diretor roda o QA-Claude (sonnet, ~70k) depois de cada produtor e decide se paga a rodada de correção (guardrail aceita CORRIGE sem regra dura só com nota de decisão no qa_claude.md). Agente de roteiro retomado para a decupagem custou pouco; produtor sempre novo.
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

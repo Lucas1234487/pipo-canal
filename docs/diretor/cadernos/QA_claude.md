@@ -18,3 +18,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 02/12 (Lucas: cadeira na frente do rosto de uma criança): o `valida()` e o `qa_check` agora reprovam rosto coberto por PIXEL (mais de 15% da elipse do rosto sob qualquer coisa desenhada depois, inclusive o primeiro plano do cenário), então um `REPROVA` "cobre X% do rosto de" não se resolve com `permite_sobre_rosto`: mova ou ponha atrás; abraço de propósito é a única exceção, e continue olhando o quadro cheio.
 - 04/12: conferir número de braços/pernas em personagem em pose nova (escada) e se a imagem + fala atribui algo sem fonte.
 - 05/12: QA do C custou 116 mil; amostrar os quadros de virada e abrir os demais só se houver suspeita.
+- 08/12: olhar se a ação central do vídeo aparece de fato (C cócegas: mãos nas costelas ocultas pelo sofá) e quadros isolados translúcidos (0,05 s); sem áudio, só quadros: dizer isso no relatório.
