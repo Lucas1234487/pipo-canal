@@ -1,0 +1,38 @@
+{
+ "estilo": "aquarela",
+ "estilos_candidatos": [
+  "neon_cinema",
+  "aquarela"
+ ],
+ "estilo_motivo": "Watercolor living room (existing 'apto' place with sofa_aq): a soft, cozy couch scene where a friend tests on himself reads instantly and keeps the test intimate; the lab beat is a small robot on the same coffee table, so no new place is needed. Losing candidate: neon_cinema. Blind pick via kit2d/estilos/escolher.py.",
+ "acessorio_pipo": "boina_pintor",
+ "pilar": "C",
+ "lang_audio": "en",
+ "voz": "en-US-BrianMultilingualNeural",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "titulo": "Why can't you tickle yourself? It's your brain",
+ "titulo_pt": "Por que você não se faz cócegas? É o cérebro",
+ "tema": "You can't tickle yourself: the cerebellum cancels the touch it predicts; a 0.2 s delay (Blakemore, Wolpert & Frith tickle robot) brings the tickle back",
+ "genero": "your-body-is-weird",
+ "abertura": "A2",
+ "descricao": "You can't tickle yourself, and it's not your skin: your cerebellum sees your own touch coming and cancels it. But when UCL scientists added a fifth-of-a-second delay with a tickle robot, people's own touch got ticklish again. Did it work on you?\nSources: Blakemore, Wolpert & Frith (J. Cogn. Neurosci., 1999); Scientific American; Britannica.\n#shorts #PipoPop #YourBodyIsWeird #Tickle #Brain",
+ "descricao_pt": "Você não se faz cócegas, e não é a pele: o cerebelo vê o próprio toque chegando e cancela. Mas quando cientistas da UCL puseram um atraso de um quinto de segundo num robô de cócegas, a cócega voltou. Funcionou em você?\nFontes: Blakemore, Wolpert & Frith (J. Cogn. Neurosci., 1999); Scientific American; Britannica.\n#shorts #PipoPop #CorpoHumano #Cocegas #Cerebro",
+ "comentario_fixado": "Send this to the friend who swears they're not ticklish. And did you spot the little robot on the shelf in the very first shot?",
+ "comentario_fixado_pt": "Você conseguiu sentir alguma coisa? E viu o robozinho na estante logo no primeiro quadro?",
+ "foto_real": false,
+ "braco_horario": "noite",
+ "horario_sugerido": "2026-12-08 21:00",
+ "horario_ig_fb": "2026-12-08T21:00",
+ "producao": {
+  "duracao_s": 20.97,
+  "upload_mb": 2.22,
+  "upload_pt_mb": 2.22,
+  "qa_check": "APROVADO (en e pt), sem alertas",
+  "cenas": 6,
+  "estilo_usado": "aquarela (vencedor do escolher.py, pre-definido pelo roteirista)",
+  "objetos_novos": "kit2d/estilos/aquarela_cocegas.py: robo_cocega, mesinha_aq, cerebro_aq (registrados em aquarela.py)"
+ },
+ "nota_qa": "QA-Claude CORRIGE sem regra dura (maos nao visiveis, sofa chapado); Diretor decidiu nao gastar rodada: constancia > perfeicao",
+ "melhoria_aplicada": "Primeiro C de 'teste no proprio corpo': o espectador tenta nas costelas no meio do video; 3 objetos aquarela novos (robozinho de cocegas com alavanca e pena animados, mesinha, balao com cerebro cujo cerebelo acende e a seta bate no carimbo); detalhe de rever (robo na estante no quadro 0, volta na mesinha e de novo na estante no loop); legenda no topo com cores contrastantes.",
+ "abaixo_do_qa": true
+}

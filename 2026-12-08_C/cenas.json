@@ -1,0 +1,1186 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T1 You can't tickle yourself (QUADRO 0: Jake de moletom mostarda no sofa, dedos nas costelas, cara de nada; Pipo no braco do sofa imitando; robozinho com pena na estante)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.615,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "robo",
+     "tipo": "robo_cocega",
+     "x": 0.2083,
+     "y": 0.5844,
+     "escala": 0.3647,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "pena": 0.0
+    },
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 0.56,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 0.82,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.08,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.34,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.6,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.86,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.12,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.38,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.64,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.9,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 3.16,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 3.42,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 3.68,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8348,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.4,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 0.7,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.0,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.2999999999999998,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.6,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 1.9,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.1999999999999997,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.5,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 2.8,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 3.0999999999999996,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      }
+     ],
+     "acessorio": "boina_pintor"
+    },
+    {
+     "id": "t_pele",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3458,
+     "texto": {
+      "en": "NOT YOUR SKIN",
+      "pt": "NÃO É A PELE"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.3,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.73,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T2 So try it right now (mesma sala, camera fecha no Jake: ele tenta mais rapido, para e olha para a camera, deadpan; Pipo tenta e encolhe os ombros)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.615,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "robo",
+     "tipo": "robo_cocega",
+     "x": 0.2083,
+     "y": 0.5844,
+     "escala": 0.3647,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.73,
+       "faz": "muda",
+       "prop": "pena",
+       "para": 0.0,
+       "dur": 0.1
+      }
+     ],
+     "sombra": false,
+     "pena": 0.0
+    },
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 3.93,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 4.13,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 4.33,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 4.53,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 4.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 4.93,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 5.13,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 5.33,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 5.53,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 5.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.01
+      },
+      {
+       "em": 6.01,
+       "faz": "olha",
+       "para": "camera",
+       "dur": 0.2
+      },
+      {
+       "em": 6.01,
+       "faz": "expressao",
+       "para": "neutro",
+       "dur": 0.2
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8348,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 3.93,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 4.13,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 4.33,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 4.53,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 4.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 4.93,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 5.13,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 5.33,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 5.53,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 5.73,
+       "faz": "treme",
+       "dur": 0.15,
+       "forca": 0.012
+      },
+      {
+       "em": 6.01,
+       "faz": "olha",
+       "para": "camera",
+       "dur": 0.2
+      }
+     ],
+     "acessorio": "boina_pintor"
+    },
+    {
+     "id": "t_testa",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.3667,
+     "texto": {
+      "en": "TRY IT NOW",
+      "pt": "TESTA AGORA"
+     },
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.93,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.73,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 3.2500000000000004
+    },
+    {
+     "em": 3.73,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.6
+     ],
+     "dur": 3.2500000000000004
+    }
+   ]
+  },
+  {
+   "em": 6.98,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T3 Your cerebellum sees the touch coming and cancels it (balao de pensamento com cerebro: o cerebelo acende, a seta 'toque chegando' bate no carimbo vermelho)",
+   "zoom": 1.5,
+   "cx": 0.55,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.98,
+       "faz": "olha",
+       "para": "cima",
+       "dur": 0.3
+      },
+      {
+       "em": 6.98,
+       "faz": "expressao",
+       "para": "neutro",
+       "dur": 0.2
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "cerebro",
+     "tipo": "cerebro_aq",
+     "x": 0.4074,
+     "y": 0.5885,
+     "escala": 0.6522,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.98,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.3,
+       "volume": 0.5
+      },
+      {
+       "em": 7.24,
+       "faz": "muda",
+       "prop": "cerebelo",
+       "para": 1.0,
+       "dur": 0.5
+      },
+      {
+       "em": 8.44,
+       "faz": "muda",
+       "prop": "seta",
+       "para": 1.0,
+       "dur": 0.8,
+       "curva": "rapido"
+      },
+      {
+       "em": 9.27,
+       "faz": "muda",
+       "prop": "carimbo",
+       "para": 1.0,
+       "dur": 0.25,
+       "curva": "rapido"
+      }
+     ],
+     "flutua": "balao de pensamento (nada de apoio)",
+     "cerebelo": 0.0,
+     "seta": 0.0,
+     "carimbo": 0.0
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8348,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.469999999999999,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "acessorio": "boina_pintor"
+    },
+    {
+     "id": "t_cerebelo",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.3667,
+     "texto": {
+      "en": "CEREBELLUM: CANCELED",
+      "pt": "CEREBELO: CANCELADO"
+     },
+     "tam": 39,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.34,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 10.16,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T4 But London scientists added a tiny delay with a tickle robot (o MESMO robozinho agora na mesinha; alavanca puxada, a pena atrasa; relogio de ponteiro tic)",
+   "zoom": 1.5,
+   "cx": 0.55,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.16,
+       "faz": "olha",
+       "para": "esq",
+       "dur": 0.3
+      },
+      {
+       "em": 10.16,
+       "faz": "expressao",
+       "para": "neutro",
+       "dur": 0.2
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_aq",
+     "x": 0.3704,
+     "y": 0.9844,
+     "escala": 0.9231,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "robo",
+     "tipo": "robo_cocega",
+     "x": 0.3796,
+     "y": 0.9255,
+     "escala": 0.7647,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.42,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop",
+       "dur": 0.25,
+       "volume": 0.4
+      },
+      {
+       "em": 12.22,
+       "faz": "muda",
+       "prop": "alavanca",
+       "para": 1.0,
+       "dur": 0.25,
+       "curva": "rapido",
+       "som": "tique",
+       "volume": 0.4
+      },
+      {
+       "em": 12.770000000000001,
+       "faz": "muda",
+       "prop": "pena",
+       "para": 0.45,
+       "dur": 0.5
+      }
+     ],
+     "sombra": false,
+     "alavanca": 0.0,
+     "pena": 0.0
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_aq",
+     "x": 0.2407,
+     "y": 0.9073,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.22,
+       "faz": "muda",
+       "prop": "hora",
+       "para": 10.06,
+       "dur": 0.8,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "relogio de mesa sobre o tampo (circulo apoiado)",
+     "sombra": false,
+     "hora": 10.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8348,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "boina_pintor"
+    },
+    {
+     "id": "t_delay",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.4413,
+     "texto": {
+      "en": "+0.2 SEC DELAY",
+      "pt": "+0,2 s DE ATRASO"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.22,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 10.16,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 3.7300000000000004
+    },
+    {
+     "em": 10.16,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.66
+     ],
+     "dur": 3.7300000000000004
+    }
+   ]
+  },
+  {
+   "em": 13.89,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T5 A fifth of a second late, and their own touch got ticklish again (a pena toca atrasada; Jake DOBRA de rir; Pipo infla e ESTOURA em pipoca em 'ticklish')",
+   "zoom": 1.6,
+   "cx": 0.56,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.34,
+       "faz": "expressao",
+       "para": "gargalhada",
+       "dur": 0.2
+      },
+      {
+       "em": 14.34,
+       "faz": "treme",
+       "dur": 2.2,
+       "forca": 0.01
+      },
+      {
+       "em": 14.34,
+       "faz": "olha",
+       "para": "cima",
+       "dur": 0.3
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_aq",
+     "x": 0.3704,
+     "y": 0.9844,
+     "escala": 0.9231,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "robo",
+     "tipo": "robo_cocega",
+     "x": 0.3796,
+     "y": 0.9255,
+     "escala": 0.7647,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.89,
+       "faz": "muda",
+       "prop": "pena",
+       "para": 1.0,
+       "dur": 0.45
+      }
+     ],
+     "sombra": false,
+     "alavanca": 1.0,
+     "pena": 0.45
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_aq",
+     "x": 0.2407,
+     "y": 0.9073,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "relogio de mesa sobre o tampo (circulo apoiado)",
+     "sombra": false,
+     "hora": 10.06
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8348,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.71,
+       "faz": "estoura",
+       "som": "estouro"
+      },
+      {
+       "em": 16.76,
+       "faz": "pula",
+       "altura": 0.05,
+       "som": null
+      }
+     ],
+     "acessorio": "boina_pintor"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.89,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 3.759999999999998
+    },
+    {
+     "em": 13.89,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.615
+     ],
+     "dur": 3.759999999999998
+    }
+   ]
+  },
+  {
+   "em": 17.65,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "apto: sala com janela da cidade a direita, estante a esquerda, piso de madeira, tapete coral, fim de tarde",
+   "liga_com": "T6 A friend's touch is never on schedule, and that's why (corte seco para o quadro 0: Jake de dedos nas costelas, robo de volta na estante; Pipo pipoca tenta, nada, encolhe os ombros; pergunta na tela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.615,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "robo",
+     "tipo": "robo_cocega",
+     "x": 0.2083,
+     "y": 0.5844,
+     "escala": 0.3647,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "pena": 0.0
+    },
+    {
+     "id": "jake",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.7876,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.65,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.006
+      },
+      {
+       "em": 18.05,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 18.31,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 18.57,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 18.83,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 19.09,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 19.35,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 19.61,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 19.87,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      },
+      {
+       "em": 20.13,
+       "faz": "treme",
+       "dur": 0.2,
+       "forca": 0.006
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#D9A441",
+     "calca": "#3A4F7A",
+     "sapato": "#2B2B3A",
+     "capuz": true
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_aq",
+     "x": 0.5,
+     "y": 0.9583,
+     "escala": 0.7212,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8315,
+     "y": 0.8437,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.55,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      },
+      {
+       "em": 19.25,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      },
+      {
+       "em": 19.75,
+       "faz": "olha",
+       "para": "camera",
+       "dur": 0.2
+      }
+     ],
+     "acessorio": "boina_pintor",
+     "forma": "pipoca"
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3458,
+     "texto": {
+      "en": "Did it work on you?",
+      "pt": "Funcionou em você?"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 19.09,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.61,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   6.86,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   10.04,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   13.77,
+   0.22
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.53,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   7.24,
+   0.25
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   17.31,
+   0.25
+  ]
+ ],
+ "estilo": "aquarela"
+}

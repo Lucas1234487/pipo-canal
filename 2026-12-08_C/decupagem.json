@@ -1,0 +1,708 @@
+{
+ "pilar": "C",
+ "duracao_s": 20.84,
+ "estilo": "aquarela",
+ "nota_tempo": "Tempos reancorados no timing.json EN real (produtor, 08/12).",
+ "legenda_cores": {
+  "ativa": "#FF7AD9",
+  "base": "#FFFFFF",
+  "contorno": "#1B2440"
+ },
+ "legenda_motivo": "aquarela pastel (verde-água do sofá, azul da janela, coral do tapete): palavra ativa rosa-magenta forte destaca do pastel e não some no amarelo/creme do papel; contorno azul-marinho escuro",
+ "cast": [
+  {
+   "id": "jake",
+   "nome": "Jake (the friend on the couch)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "moletom com capuz mostarda #D9A441, calça jeans #3A4F7A, meias listradas; cabelo castanho bagunçado",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T5, pipoca depois) + boina_pintor",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "objetos_novos": [
+  "robo (robozinho de lata com alavanca e pena; único objeto novo, desenhar em aquarela)"
+ ],
+ "objetos_existentes": [
+  "sofa_aq (aquarela_lugares)",
+  "balao_cerebro (sala_vo)",
+  "lugar apto (aquarela_lugares)"
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.73,
+   "fala": "You can't tickle yourself. It's not your skin, it's your brain.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante de livros do apto (cenário), à esquerda"
+    },
+    {
+     "id": "robo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.42
+     },
+     "estado": "ROBOZINHO de lata com braço de alavanca segurando uma PENA, parado na prateleira do meio da estante (detalhe de rever: pequeno, ninguém fala dele ainda)"
+    },
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado no sofá, dedos das duas mãos fazendo cócegas nas próprias costelas",
+     "expressao": "confuso, cara de nada (zero reação)",
+     "olhar": "propria_mao"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "em pé no braço direito do sofá, imitando: folha fazendo cócegas na própria espiga",
+     "expressao": "séria, sem reação",
+     "olhar": "jake"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT YOUR SKIN",
+      "pt": "NÃO É A PELE"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tique_ambiente",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T6 volta aqui, corte seco)",
+   "foco_espectador": "a cara de nada do Jake fazendo cócegas em si mesmo (rever: o robozinho com pena na estante)",
+   "pipo": {
+    "onde": "no braço direito do sofá, longe do corpo do Jake",
+    "reacao": "imita o Jake, sem reação"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia acima da cabeça do Jake, abaixo da pílula; robô fica abaixo, em 0,42"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.73,
+   "fim": 6.98,
+   "fala": "So try it right now, on your ribs. Nothing, right?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.55,
+     "y": 0.6
+    }
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante de livros do apto (cenário), à esquerda"
+    },
+    {
+     "id": "robo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.42
+     },
+     "estado": "parado na estante, pena caída"
+    },
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado, cócegas com as duas mãos mais rápido, depois para e olha a câmera",
+     "expressao": "impassível, sobrancelha levantada (deadpan)",
+     "olhar": "camera"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "esfrega a folha na espiga com força, para e encolhe os ombros",
+     "expressao": "entediada",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TRY IT NOW",
+      "pt": "TESTA AGORA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "riscar",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "mesma sala e posições do T1; a câmera fecha devagar no Jake",
+   "foco_espectador": "o 'nada' do Jake olhando para quem assiste (o espectador testa junto)",
+   "pipo": {
+    "onde": "braço direito do sofá",
+    "reacao": "tenta com força e encolhe os ombros"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T3",
+   "inicio": 6.98,
+   "fim": 10.16,
+   "fala": "Your cerebellum sees the touch coming and cancels it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.5,
+    "x": 0.55,
+    "y": 0.6
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado, mãos paradas nas costelas",
+     "expressao": "pensativo",
+     "olhar": "alto"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "balao_cerebro",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.5
+     },
+     "estado": "balão de pensamento (desenha_balao_cerebro de sala_vo, traço aquarela) à esquerda da cabeça: o CEREBELO (parte de trás, embaixo) acende; uma seta 'toque chegando' bate num carimbo vermelho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "de braços cruzados, balança a cabeça que sim",
+     "expressao": "convencida",
+     "olhar": "balao_cerebro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CEREBELLUM: CANCELED",
+      "pt": "CEREBELO: CANCELADO"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 0.3
+    },
+    {
+     "som": "toque",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "corte para o mesmo quadro; o balão surge da cabeça do Jake",
+   "foco_espectador": "o cerebelo acendendo e o carimbo CANCELED",
+   "pipo": {
+    "onde": "braço direito do sofá",
+    "reacao": "braços cruzados, faz que sim"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima do balão e da cabeça do Jake"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 10.16,
+   "fim": 13.89,
+   "fala": "But London scientists added a tiny delay with a tickle robot.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.68
+    }
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado, inclinado para frente, a mão direita puxa a alavanca do robô",
+     "expressao": "curioso",
+     "olhar": "robo"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.99
+     },
+     "estado": "mesinha de centro baixa em aquarela na frente do sofá, tampo vazio"
+    },
+    {
+     "id": "robo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "estado": "o MESMO robozinho da estante, agora em cima da mesinha; alavanca puxada, a pena ainda NÃO se mexeu (atraso); relógio de ponteiro pequeno ao lado marca 'tic'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "inclinada para ver o robô, mão na cintura",
+     "expressao": "desconfiada",
+     "olhar": "robo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "+0.2 SEC DELAY",
+      "pt": "+0,2 s DE ATRASO"
+     },
+     "em": 0.5,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 0.6
+    },
+    {
+     "som": "tique",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "o robô que estava na estante desde o T1 aparece na mesinha (paga o detalhe de rever)",
+   "foco_espectador": "a pena atrasada em relação à alavanca",
+   "pipo": {
+    "onde": "braço direito do sofá, longe do Jake",
+    "reacao": "mão na cintura, desconfiada"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima da cabeça do Jake; robô e mesinha no terço de baixo"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 13.89,
+   "fim": 17.65,
+   "fala": "A fifth of a second late, and their own touch got ticklish again.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.68
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado, a pena encosta na palma atrasada e ele DOBRA de rir, joga a cabeça para trás",
+     "expressao": "gargalhada",
+     "olhar": "robo"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.99
+     },
+     "estado": "mesinha de centro"
+    },
+    {
+     "id": "robo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "estado": "pena encostando na palma do Jake um instante depois da alavanca"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "incha e ESTOURA em pipoca em 'ticklish again' (forma pipoca daqui em diante)",
+     "expressao": "olhos arregalados, depois explode",
+     "olhar": "jake"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "risada_curta",
+     "em": 1.0
+    },
+    {
+     "som": "pop",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "a câmera abre de volta ao enquadramento do T1 enquanto o Jake ri",
+   "foco_espectador": "o Jake rindo da PRÓPRIA mão (com atraso) e a Pipo estourando",
+   "pipo": {
+    "onde": "braço direito do sofá",
+    "reacao": "infla e estoura em pipoca no pico da virada"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima da cabeça do Jake, que vai para trás ao rir (fica abaixo de 0,35)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 17.65,
+   "fim": 20.84,
+   "fala": "A friend's touch is never on schedule, and that's why",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela): sala com janela da cidade à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "fim de tarde, luz quente pela janela",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante de livros do apto (cenário), à esquerda"
+    },
+    {
+     "id": "robo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.42
+     },
+     "estado": "de volta à prateleira do meio, com a pena (igual ao T1)"
+    },
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "sentado, dedos nas costelas de novo",
+     "expressao": "confuso, cara de nada",
+     "olhar": "propria_mao"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "sofá verde-água sofa_aq em 1º plano (encosto e braços); Jake sentado atrás, visto da cintura para cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.84
+     },
+     "pose": "pipoca tenta fazer cócegas em si com a folha, nada; arregala os olhos, tenta de novo e encolhe os ombros para a câmera",
+     "expressao": "olhos arregalados, depois ombros encolhidos",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did it work on you?",
+      "pt": "Funcionou em você?"
+     },
+     "em": 1.95,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.8
+    }
+   ],
+   "liga_com": "corte de volta ao quadro do T1: mesmo enquadramento, Jake e robô nos mesmos lugares",
+   "foco_espectador": "o gesto da Pipo (tenta, nada, encolhe os ombros) e a pergunta na tela",
+   "pipo": {
+    "onde": "braço direito do sofá",
+    "reacao": "tenta em si mesma, nada",
+    "gesto_final": "faz cócegas na própria espiga com a folha, nada acontece, arregala os olhos, tenta de novo e encolhe os ombros para a câmera (sem apontar para botões)"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima da cabeça do Jake, abaixo da pílula da pergunta"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'and that's why' emenda em 'You can't tickle yourself'; Jake volta aos dedos nas costelas e o robô está na estante, quadro idêntico ao T1"
+   }
+  }
+ ]
+}

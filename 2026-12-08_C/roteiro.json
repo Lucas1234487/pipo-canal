@@ -1,0 +1,167 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "voz_motivo": "Brian (casual friend telling you 'bro, try this') fits a try-it-now body test and varies from today's M (Ava) and yesterday's C (Emma); Thalita (light, everyday curiosity) varies from today's M (Francisca); no foreign words in the PT line.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "You can't tickle yourself: the cerebellum predicts your own touch and cancels it; add a fifth of a second of delay (tickle robot, UCL 1999) and your own touch tickles again",
+ "titulo": "Why can't you tickle yourself? It's your brain",
+ "titulo_pt": "Por que você não se faz cócegas? É o cérebro",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#YourBodyIsWeird",
+  "#Tickle",
+  "#Brain"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#CorpoHumano",
+  "#Cocegas",
+  "#Cerebro"
+ ],
+ "angulo": "First body-test short of the channel: the viewer tries it on their own ribs mid-video, and the twist is a lab robot that 'fixes' it with a 0.2 s delay.",
+ "pauta": {
+  "tema": "You can't tickle yourself: the cerebellum cancels the touch it predicts; a 0.2 s delay (Blakemore, Wolpert & Frith tickle robot) brings the tickle back",
+  "genero": "your-body-is-weird",
+  "tendencia": {
+   "fonte": "docs/diretor/ciclos/2026-12-08/pesquisa.md (C opcao 1): repeated recent coverage in Discover Magazine, StudyFinds, ScienceInsights, SpaceDaily (first search results on 08/12; dates not confirmed); classic search question 'why can't you tickle yourself' (Britannica, Scientific American explainers)",
+   "sinal": "evergreen high-search question with fresh pop-science coverage; model hook already in the genre card and never done on the channel"
+  },
+  "opcoes": [
+   "C1 can't tickle yourself (chosen)",
+   "C2 brown fat burns to keep you warm (weak try-it-now, risk of diet advice)",
+   "C3 your brain deletes your blinks (classic, weak trend signal)"
+  ],
+  "escolha_motivo": "C1 is the only one with a safe test the viewer does right now, a real lab twist (the delay robot) and 3 solid sources; C2 drifts toward health advice; C3 is the weakest signal.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "your-body-is-weird",
+  "modificador": null,
+  "pra_quem_manda": "the friend on the couch next to you who swears they're not ticklish ('bro, try this')",
+  "pedido_pipo": "Pipo tries to tickle her own husk with her leaf, nothing happens, her eyes go wide and she tries again, then shrugs at the camera; screen: 'Did it work on you?'",
+  "detalhe_rever": "in frame 0 the little tickle robot with a feather is already sitting on the bookshelf behind the guy, before anyone mentions it"
+ },
+ "loop": [
+  "A friend's touch is never on schedule, and that's why",
+  "You can't tickle yourself. It's not your skin, it's your brain."
+ ],
+ "tela_final": {
+  "en": "Did it work on you?",
+  "pt": "Funcionou em você?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "NOT YOUR SKIN",
+   "pt": "NÃO É A PELE"
+  },
+  {
+   "quando": "linha 1, teste",
+   "en": "TRY IT NOW",
+   "pt": "TESTA AGORA"
+  },
+  {
+   "quando": "linha 2",
+   "en": "CEREBELLUM: CANCELED",
+   "pt": "CEREBELO: CANCELADO"
+  },
+  {
+   "quando": "linha 3-4, robô",
+   "en": "+0.2 SEC DELAY",
+   "pt": "+0,2 s DE ATRASO"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Did it work on you?",
+   "pt": "Funcionou em você?"
+  }
+ ],
+ "estilo": "aquarela",
+ "estilos_candidatos": [
+  "neon_cinema",
+  "aquarela"
+ ],
+ "estilo_motivo": "Watercolor living room (existing 'apto' place with sofa_aq): a soft, cozy couch scene where a friend tests on himself reads instantly and keeps the test intimate; the lab beat is a small robot on the same coffee table, so no new place is needed. Losing candidate: neon_cinema. Blind pick via kit2d/estilos/escolher.py.",
+ "acessorio_pipo": "boina_pintor (the aquarela signature beret; a painter's beret on a corn cob reading her own body is the quiet joke)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "apto (aquarela): couch, window with city, bookshelf",
+   "acao": "FRAME 0: a young guy on the couch (~40% of height) wiggling his own fingers on his ribs with a CONFUSED, blank face; on the bookshelf behind him a tiny robot holding a feather (rewatch detail); Pipo (espiga) on the couch arm copying him. 'NOT YOUR SKIN' until 0.3 s. Hard cut."
+  },
+  {
+   "linha": 1,
+   "lugar": "apto, closer",
+   "acao": "the guy tries harder, both hands, still nothing, he looks at camera deadpan; Pipo tries on her husk, nothing; 'TRY IT NOW'."
+  },
+  {
+   "linha": 2,
+   "lugar": "apto, cutaway bubble over the guy's head",
+   "acao": "a watercolor brain with the cerebellum glowing: an arrow 'touch coming' hits a red stamp; 'CEREBELLUM: CANCELED'; Pipo nods, arms crossed."
+  },
+  {
+   "linha": 3,
+   "lugar": "apto, coffee table",
+   "acao": "the little robot from the bookshelf is now on the coffee table; the guy pushes a lever, the feather moves a beat late (visible clock hand ticking); '+0.2 SEC DELAY' (no conversion needed: seconds)."
+  },
+  {
+   "linha": 4,
+   "lugar": "apto",
+   "acao": "the feather touches his palm late and he BURSTS out laughing; Pipo inflates and POPS into popcorn on 'tickled again'."
+  },
+  {
+   "linha": 5,
+   "lugar": "back to frame 0 framing",
+   "acao": "popcorn Pipo tries to tickle herself again, nothing, eyes wide, shrugs at camera; screen 'Did it work on you?' in the last ~1.5 s; hard cut to frame 0. No fade, no end card."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You can't tickle yourself. It's not your skin, it's your brain.",
+   "pause": 0.12,
+   "shot": "FRAME 0: guy on the couch, fingers on his own ribs, blank confused face; robot with feather on the shelf; 'NOT YOUR SKIN'."
+  },
+  {
+   "text": "So try it right now, on your ribs. Nothing, right?",
+   "pause": 0.12,
+   "shot": "guy tries harder, deadpan; Pipo tries on her husk; 'TRY IT NOW'."
+  },
+  {
+   "text": "Your cerebellum sees the touch coming and cancels it.",
+   "pause": 0.1,
+   "shot": "watercolor brain bubble, cerebellum glows, red stamp; 'CEREBELLUM: CANCELED'."
+  },
+  {
+   "text": "But London scientists added a tiny delay with a tickle robot.",
+   "pause": 0.1,
+   "shot": "robot on the coffee table, lever, feather moves a beat late; '+0.2 SEC DELAY'."
+  },
+  {
+   "text": "A fifth of a second late, and their own touch got ticklish again.",
+   "pause": 0.1,
+   "shot": "feather lands late, guy bursts out laughing; Pipo inflates and POPS on 'ticklish again'."
+  },
+  {
+   "text": "A friend's touch is never on schedule, and that's why",
+   "pause": 0.0,
+   "shot": "frame 0 framing; popcorn Pipo tries again, nothing, eyes wide, shrugs; 'Did it work on you?'; hard cut to frame 0."
+  }
+ ]
+}
