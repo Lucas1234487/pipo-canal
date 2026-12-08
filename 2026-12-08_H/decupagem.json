@@ -1,0 +1,1560 @@
+{
+ "pilar": "H",
+ "duracao_s": 60.86,
+ "estilo": "papel_recortado",
+ "nota_tempo": "Reancorado no timing.json EN real (08/12, produtor); composicao inalterada.",
+ "lugar_novo": "polo (platô polar de papel; variações: noite de setembro, amanhecer, dia de outubro, painel ártico dourado, ponto do Polo com barraca e bandeira). Reaproveitados: 'cidade' (T8), cachorro (kit2d/cachorro.py, recolorido cinza/branco como cão de trenó), medidor, calendario, manto.",
+ "objetos_novos": [
+  "treno",
+  "termometro",
+  "barraca",
+  "bandeira",
+  "cabana (pode ser silhueta simples)"
+ ],
+ "legenda_cores": {
+  "ativa": "#FF8A1E",
+  "base": "#FFFFFF",
+  "contorno": "#14213D"
+ },
+ "legenda_cores_motivo": "vídeo branco/azul-gelo: laranja quente na palavra ativa contrasta com a neve e com o céu; contorno azul-marinho",
+ "cast": [
+  {
+   "id": "explorador",
+   "nome": "Explorer ('you')",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "parka de lã cinza-azulada #5E6F8C, cachecol vermelho #C8323C (com crosta de suor congelado no T1/T7/T14), barba com gelo, óculos de neve; do T11 ao T13 parka de pele de rena folgada #B98A5A",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "amundsen",
+   "nome": "Roald Amundsen",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "parka de pele de rena folgada #B98A5A, capuz de pele limpo, nariz grande, barba curta",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "amundsen_jovem",
+   "nome": "Young Amundsen (Arctic memory)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "casaco de lã escuro #3B3F55, sem barba",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "netsilik",
+   "nome": "Netsilik Inuit man",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "parka de pele de rena folgada #A9774A com bordas claras, botas de pele; desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "cara_academia",
+   "nome": "Gym guy (Chicago)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "moletom cinza #8A8F98 ensopado, shorts, tênis",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "caes",
+   "nome": "Sled dogs (group)",
+   "especie": "bicho",
+   "escala_base": 0.3,
+   "roupa": "cachorro do kit2d recolorido cinza e branco, sem coleira vermelha; arreio de corda",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga até o estouro no T12, pipoca depois; gorro_lofi (gorro de tricô); manto de pele de rena no T14",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.69,
+   "fala": "The cold won't get you out here. Your sweat will.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "dia claro, sol baixo à esquerda, sombras azuis longas",
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "estado": "trenó de madeira carregado de caixas e lona, parado"
+    },
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.8
+     },
+     "pose": "deitados em fila, enrolados",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe, queixo para baixo, puxando o cachecol com as duas luvas para ver",
+     "expressao": "chocado (olhos arregalados, boca aberta)",
+     "olhar": "cachecol",
+     "estado_roupa": "parka de lã cinza-azulada #5E6F8C, CACHECOL DE LÃ vermelho #C8323C com CROSTA BRANCA de suor congelado sob o queixo (DETALHE DE REVER), barba com gelo, óculos de neve na testa"
+    },
+    {
+     "id": "amundsen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.8
+     },
+     "pose": "em_pe, de lado, ajeitando o capuz",
+     "expressao": "calmo",
+     "olhar": "horizonte",
+     "estado_roupa": "parka de pele de rena FOLGADA marrom-clara #B98A5A, capuz de pele LIMPO, sem gelo (contraste do detalhe de rever)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "pose": "encolhida em cima da lona do trenó, abraçando o próprio corpo, tremendo",
+     "expressao": "assustada",
+     "olhar": "explorador"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT THE COLD",
+      "pt": "NÃO É O FRIO"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "DEC 14, 1911",
+      "pt": "14/12/1911"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.41
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_forte",
+     "em": 0.0
+    },
+    {
+     "som": "papel",
+     "em": 0.05
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T15 volta exatamente a este enquadramento, corte seco)",
+   "foco_espectador": "a cara chocada do explorador olhando o próprio cachecol; para quem rever: a crosta branca de suor congelado no cachecol x o capuz de pele limpo do Amundsen ao fundo",
+   "pipo": {
+    "onde": "em cima da lona do trenó, à direita, longe do corpo do explorador",
+    "reacao": "treme, bate os dentes e arregala os olhos para o cachecol"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.69,
+   "fim": 9.98,
+   "fala": "So it's nineteen eleven, and you're skiing to the South Pole with Amundsen: four sleds, fifty-two dogs.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.5
+    }
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "dia claro, céu azul-gelo",
+   "elementos": [
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.72
+     },
+     "pose": "puxando o trenó, correndo em fila (13 cães por trenó; desenhar 6-7 visíveis)",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.72
+     },
+     "estado": "puxado pelos cães, deslizando"
+    },
+    {
+     "id": "trenos_fundo",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.62
+     },
+     "estado": "mais 3 trenós pequenos em fila no horizonte, com cães"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "esquiando, bastões para trás",
+     "expressao": "determinado",
+     "olhar": "frente",
+     "estado_roupa": "mesma do T1 (cachecol vermelho ainda sem crosta)",
+     "movimento": {
+      "de": {
+       "x": 0.62,
+       "y": 0.86
+      },
+      "para": {
+       "x": 0.74,
+       "y": 0.86
+      },
+      "velocidade": "media",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "amundsen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.86
+     },
+     "pose": "esquiando na frente, braço apontando o sul",
+     "expressao": "confiante",
+     "olhar": "horizonte"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.6
+     },
+     "pose": "sentada no trenó do meio segurando o gorro com as duas mãos",
+     "expressao": "animada",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "52 DOGS · 4 SLEDS",
+      "pt": "52 CÃES · 4 TRENÓS"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "latido_curto",
+     "em": 0.2
+    },
+    {
+     "som": "esqui_neve",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "mesmo platô do T1, câmera abre e corre com a caravana",
+   "foco_espectador": "a fila de trenós e cães (a escala da viagem)",
+   "pipo": {
+    "onde": "sentada no trenó do meio, longe dos dois homens",
+    "reacao": "segura o gorro contra o vento e sorri para a câmera"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 9.98,
+   "fim": 16.17,
+   "fala": "But it's his second try. In September it hit sixty below, and his men got frostbitten feet.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "lugar": "polo: o mesmo platô à NOITE de setembro, papel azul-escuro #22305E, neve soprando em tiras de papel",
+   "luz": "noite, vento forte, sem lua",
+   "elementos": [
+    {
+     "id": "termometro",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.8
+     },
+     "estado": "termômetro de papel fincado na neve; o mercúrio CAI até o fundo durante o trecho"
+    },
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.82
+     },
+     "pose": "enrolados em bolinha, focinho no rabo, tremendo",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "agachado, esfregando as botas com as luvas",
+     "expressao": "sofrendo (olhos apertados, dentes cerrados)",
+     "olhar": "botas",
+     "estado_roupa": "parka de lã + cachecol; neve grudada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.92
+     },
+     "pose": "abraçada ao termômetro, dentes batendo",
+     "expressao": "assustada",
+     "olhar": "termometro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "-60°F",
+      "pt": "-51°C"
+     },
+     "em": 0.8,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "-51°C",
+      "pt": ""
+     }
+    },
+    {
+     "texto": {
+      "en": "SEPT 1911",
+      "pt": "SET 1911"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.41
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_forte",
+     "em": 0.0
+    },
+    {
+     "som": "dentes_batendo",
+     "em": 2.0
+    }
+   ],
+   "liga_com": "mesmo platô, mas corta para a noite de setembro (a 1ª tentativa)",
+   "foco_espectador": "o termômetro despencando e os cães encolhidos (sofrem, nenhum ferido)",
+   "pipo": {
+    "onde": "no chão à direita, agarrada ao termômetro, longe do explorador",
+    "reacao": "dentes batendo, se encolhe a cada rajada"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 16.17,
+   "fim": 18.53,
+   "fala": "So they turned back and waited for spring.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    }
+   },
+   "lugar": "polo: o mesmo platô ao amanhecer frio, céu lilás-claro",
+   "luz": "amanhecer frio",
+   "elementos": [
+    {
+     "id": "cabana",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.62
+     },
+     "estado": "cabana de madeira pequena no horizonte (a base, Framheim), chaminé com fumaça"
+    },
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "virando de volta para a cabana, cães puxando"
+    },
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.8
+     },
+     "pose": "trotando de volta, rabos abanando",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.465,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.62
+     },
+     "estado": "calendário de papel no ar, folhas voando: SET -> OUT"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.92
+     },
+     "pose": "acenando tchau para o platô, de costas para a câmera, depois olha o calendário",
+     "expressao": "aliviada",
+     "olhar": "calendario"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.6
+    },
+    {
+     "som": "papel",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "o trenó do T3 vira e volta; o calendário faz a passagem de tempo",
+   "foco_espectador": "o grupo voltando para a cabana e as folhas do calendário voando",
+   "pipo": {
+    "onde": "no chão, à direita, na frente do trenó, longe dele",
+    "reacao": "acena tchau e vê as folhas do calendário voarem"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T5",
+   "inicio": 18.53,
+   "fim": 24.19,
+   "fala": "Now it's October. You ski, you push the sled, and you start to feel warm.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "acompanha",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.55
+    },
+    "alvo": "explorador"
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima (subida suave)",
+   "luz": "dia claro de outubro, sol mais alto",
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "carregado, sendo empurrado ladeira acima"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "empurrando o trenó com o ombro, inclinado",
+     "expressao": "esforço, bochechas ficando rosadas",
+     "olhar": "treno",
+     "estado_roupa": "parka de lã fechada até o queixo; rabiscos de calor de papel (linhas onduladas) saindo dele"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "empurrando o trenó pelo outro lado com as mãozinhas",
+     "expressao": "esforço, ficando rosa",
+     "olhar": "treno"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "OCT 1911 · HOUR 1",
+      "pt": "OUT 1911 · HORA 1"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.41
+     }
+    },
+    {
+     "texto": {
+      "en": "HOUR 3",
+      "pt": "HORA 3"
+     },
+     "em": 2.6,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.41
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "esqui_neve",
+     "em": 0.2
+    },
+    {
+     "som": "relogio_tique",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "corta do calendário (T4) para outubro, mesmo platô de dia",
+   "foco_espectador": "o relógio subindo de hora e os rabiscos de calor aparecendo",
+   "pipo": {
+    "onde": "no chão, atrás do trenó, à direita, longe do explorador",
+    "reacao": "empurra junto e vai ficando rosa"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel acima das cabeças; alinhado ao T6 para a pílula de texto do T6 não bater na legenda do T5"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 24.19,
+   "fim": 29.95,
+   "fala": "But warm is the trap. Warm means sweat, and sweat soaks your clothes from the inside.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.45,
+     "y": 0.6
+    }
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "dia claro",
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "parado, ofegante, mão na lombar",
+     "expressao": "cansado, suado",
+     "olhar": "camera",
+     "estado_roupa": "camada 'raio-X' de papel recortado sobre o tronco: a lã aparece por dentro com GOTAS AZUIS de suor encharcando de dentro para fora"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.92
+     },
+     "pose": "chega perto do pé do explorador, cheira o ar e recua tapando o nariz",
+     "expressao": "nojinho engraçado",
+     "olhar": "explorador"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WARM = SWEAT",
+      "pt": "CALOR = SUOR"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "HOUR 4",
+      "pt": "HORA 4"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.41
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "gota",
+     "em": 1.0
+    },
+    {
+     "som": "gota",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesmo explorador do T5, câmera fecha no tronco",
+   "foco_espectador": "as gotas azuis encharcando a lã por dentro",
+   "pipo": {
+    "onde": "no chão, à direita do pé dele, sem encostar",
+    "reacao": "cheira e recua tapando o nariz"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 29.95,
+   "fim": 33.45,
+   "fala": "So the second you stop, that wet layer starts to freeze.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.8
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima, sol encoberto",
+   "luz": "nuvem cobre o sol: luz fica azul e fria de repente",
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "estado": "parado"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "parado, braços colados ao corpo, ombros subindo",
+     "expressao": "assustado, tremendo",
+     "olhar": "cachecol",
+     "estado_roupa": "raio-X: as gotas azuis viram CRISTAIS BRANCOS que se espalham pela camada de lã; o gelo sobe até o cachecol e forma a CROSTA do T1"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "pose": "em cima do trenó; o gorro dela endurece de gelo e fica em pé, reto",
+     "expressao": "surpresa",
+     "olhar": "explorador"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FREEZING ON YOUR SKIN",
+      "pt": "CONGELANDO NA PELE"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "cristal_gelo",
+     "em": 0.4
+    },
+    {
+     "som": "vento",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T6; a luz muda quando ele para",
+   "foco_espectador": "a crosta do cachecol se formando (é o detalhe do quadro 0 sendo explicado)",
+   "pipo": {
+    "onde": "em cima do trenó, à direita, longe do explorador",
+    "reacao": "o gorro congela duro; ela olha para cima, vesga"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 33.45,
+   "fim": 38.77,
+   "fala": "Like leaving the gym in a soaked hoodie in a Chicago January. Times a hundred.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cidade: rua americana genérica de papel recortado em JANEIRO (lugar existente 'cidade', com neve de papel por cima e porta de academia sem logo), moldura de painel de papel",
+   "luz": "fim de tarde de inverno, poste aceso",
+   "elementos": [
+    {
+     "id": "porta_academia",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "estado": "porta de vidro de academia aberta, luz quente lá dentro, sem logo"
+    },
+    {
+     "id": "cara_academia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "saindo da porta e congelando no meio do passo, ombros até as orelhas",
+     "expressao": "chocado (boca em O)",
+     "olhar": "camera",
+     "estado_roupa": "moletom cinza #8A8F98 ENSOPADO (manchas escuras), shorts, tênis"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "na calçada, rindo e tremendo ao mesmo tempo",
+     "expressao": "rindo",
+     "olhar": "cara_academia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "x100",
+      "pt": "x100"
+     },
+     "em": 1.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "porta",
+     "em": 0.0
+    },
+    {
+     "som": "vento",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "corte seco do platô para um painel de papel com a cidade (paralelo americano); volta ao platô no T9",
+   "foco_espectador": "o moletom ensopado congelando na neve",
+   "pipo": {
+    "onde": "na calçada, à direita, longe do rapaz",
+    "reacao": "ri e treme ao mesmo tempo"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 38.77,
+   "fim": 41.94,
+   "fala": "Because wet clothes lose heat almost like wearing nothing.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "luz azul e fria",
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "abraçando o próprio corpo",
+     "expressao": "triste, tremendo",
+     "olhar": "medidor",
+     "estado_roupa": "lã com crosta; pedaços de papel da lã se descolam e voam (como se a roupa sumisse)"
+    },
+    {
+     "id": "medidor",
+     "tipo": "objeto",
+     "escala": 0.115,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.4
+     },
+     "estado": "medidor de calor de papel (termômetro redondo) flutuando ao lado do peito dele, ponteiro caindo até VAZIO"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.92
+     },
+     "pose": "murcha um pouco, ombros caídos",
+     "expressao": "triste",
+     "olhar": "explorador"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WET = NO INSULATION",
+      "pt": "MOLHADO = SEM PROTEÇÃO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "volta do painel da academia para o mesmo platô do T7",
+   "foco_espectador": "o medidor de calor esvaziando",
+   "pipo": {
+    "onde": "no chão, à direita, longe dele",
+    "reacao": "murcha devagar"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 41.94,
+   "fim": 45.91,
+   "fala": "But Amundsen had learned a trick from the Netsilik Inuit, years earlier.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.55
+    }
+   },
+   "lugar": "polo: variação ÁRTICA do mesmo platô (painel de lembrança, papel com borda dourada), luz dourada, casas de neve ao fundo em papel branco simples",
+   "luz": "fim de tarde dourado no Ártico, anos antes",
+   "elementos": [
+    {
+     "id": "netsilik",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "mostrando a própria parka, abrindo a gola com a mão para mostrar como ela fica FOLGADA",
+     "expressao": "sorridente, paciente",
+     "olhar": "amundsen_jovem",
+     "estado_roupa": "parka de pele de rena folgada, marrom-clara #A9774A com bordas claras; desenho respeitoso, sem caricatura"
+    },
+    {
+     "id": "amundsen_jovem",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.86
+     },
+     "pose": "em_pe, inclinado para olhar, segurando um caderninho",
+     "expressao": "curioso, atento",
+     "olhar": "netsilik",
+     "estado_roupa": "casaco de lã escuro #3B3F55, sem barba, mais jovem"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.92
+     },
+     "pose": "anotando num caderninho igual, balançando a cabeça",
+     "expressao": "concentrada",
+     "olhar": "netsilik"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte seco: o painel de lembrança abre por cima do platô (borda dourada de papel)",
+   "foco_espectador": "o homem netsilik mostrando a gola folgada (a chave da virada)",
+   "pipo": {
+    "onde": "no chão, à direita, longe dos dois",
+    "reacao": "anota e concorda com a cabeça"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T11",
+   "inicio": 45.91,
+   "fim": 49.37,
+   "fala": "Loose reindeer fur. It holds the heat in,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.58
+    }
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "sol volta a sair, luz quente",
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "vestindo a parka de pele de rena folgada, braços abertos",
+     "expressao": "aliviado, começando a sorrir",
+     "olhar": "camera",
+     "estado_roupa": "AGORA parka de pele de rena folgada #B98A5A; raio-X: ar quente laranja preso nos pelos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.92
+     },
+     "pose": "INFLA (espiga estufando)",
+     "expressao": "olhos arregalados, bochechas cheias",
+     "olhar": "explorador"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "inflar",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "mesmo platô; o explorador volta com a roupa nova",
+   "foco_espectador": "o ar quente preso na pele de rena (laranja no raio-X)",
+   "pipo": {
+    "onde": "no chão, à direita, longe dele",
+    "reacao": "infla, prestes a estourar"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T12",
+   "inicio": 49.37,
+   "fim": 51.74,
+   "fala": "but it lets the sweat out before it freezes.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.5
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "luz quente, confete de neve de papel",
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "abre a gola com a mão: SOPROS DE VAPOR saem pela gola e viram cristais NO AR, longe da pele",
+     "expressao": "feliz, aliviado",
+     "olhar": "vapor",
+     "estado_roupa": "parka de pele de rena folgada; raio-X sem gotas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.92
+     },
+     "pose": "ESTOURA em 'lets the sweat out' (espiga -> pipoca), confete de neve de papel",
+     "expressao": "eufórica",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LOOSE FUR LETS IT OUT",
+      "pt": "PELE FOLGADA DEIXA SAIR"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.5
+    },
+    {
+     "som": "papel",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "continua o T11 sem corte de lugar",
+   "foco_espectador": "o vapor saindo pela gola antes de congelar (a resposta do gancho)",
+   "pipo": {
+    "onde": "no chão, à direita, longe dele",
+    "reacao": "ESTOURA e vira pipoca no pico"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 51.74,
+   "fim": 58.07,
+   "fala": "So on December fourteenth, nineteen eleven, at three p.m., his team planted a flag at the South Pole.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "polo: o mesmo platô, plano e liso, com BARRACA pequena e BANDEIRA",
+   "luz": "tarde clara, 3 da tarde, sol baixo",
+   "elementos": [
+    {
+     "id": "barraca",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "barraca cônica pequena de lona clara, montada"
+    },
+    {
+     "id": "bandeira",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.84
+     },
+     "estado": "bandeira lisa em mastro, sendo fincada; desenho genérico em vermelho/azul/branco"
+    },
+    {
+     "id": "amundsen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.86
+     },
+     "pose": "fincando o mastro com as duas mãos",
+     "expressao": "orgulhoso",
+     "olhar": "bandeira"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.86
+     },
+     "pose": "ao lado, braços para o alto",
+     "expressao": "eufórico",
+     "olhar": "bandeira",
+     "estado_roupa": "parka de pele de rena folgada"
+    },
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.82
+     },
+     "pose": "deitados, satisfeitos, línguas para fora",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.93
+     },
+     "pose": "pipoca pulando de alegria no chão",
+     "expressao": "feliz",
+     "olhar": "bandeira"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 14, 1911 · 3 PM",
+      "pt": "14/12/1911 · 15h"
+     },
+     "em": 0.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_leve",
+     "em": 0.0
+    },
+    {
+     "som": "papel",
+     "em": 0.8
+    }
+   ],
+   "liga_com": "mesmo platô, agora no ponto do Polo; dezembro",
+   "foco_espectador": "a bandeira fincada às 3 da tarde (sem rival, sem tristeza)",
+   "pipo": {
+    "onde": "no chão, à direita, ao lado dos cães, longe dos homens",
+    "reacao": "pula de alegria"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   }
+  },
+  {
+   "id": "T14",
+   "inicio": 58.07,
+   "fim": 60.86,
+   "fala": "How long would you last? Hint:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "polo: platô polar de papel recortado (LUGAR NOVO, único): camadas de papel branco e azul-gelo, sastrugi (cristas de neve) em festão, horizonte baixo em y ~0,60, céu amplo vazio em cima",
+   "luz": "dia claro, sol baixo à esquerda (igual ao T1)",
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "objeto",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "estado": "trenó de madeira carregado, parado (mesma posição do T1)"
+    },
+    {
+     "id": "caes",
+     "tipo": "personagem",
+     "especie": "bicho",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.8
+     },
+     "pose": "deitados em fila (como no T1)",
+     "expressao": "alerta",
+     "olhar": "frente"
+    },
+    {
+     "id": "explorador",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe, de volta à pose do T1, olhando o cachecol",
+     "expressao": "chocado",
+     "olhar": "cachecol",
+     "estado_roupa": "volta ao figurino do T1 (cachecol vermelho com crosta), para o corte casar com o quadro 0"
+    },
+    {
+     "id": "amundsen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.8
+     },
+     "pose": "em_pe, de lado, ajeitando o capuz",
+     "expressao": "calmo",
+     "olhar": "horizonte",
+     "estado_roupa": "parka de pele de rena folgada, capuz limpo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "pose": "pipoca em cima da lona do trenó, enrolada num MANTO de pele de rena folgado",
+     "expressao": "aliviada",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "How long would you last?",
+      "pt": "Quanto tempo você aguentaria?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.3
+    },
+    {
+     "som": "vapor",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "volta ao enquadramento exato do T1",
+   "foco_espectador": "a Pipo afrouxando o manto e o vapor saindo (repete a virada) + a crosta no cachecol de novo",
+   "pipo": {
+    "onde": "em cima da lona do trenó, à direita, longe do explorador (mesmo ponto do T1)",
+    "reacao": "afrouxa o manto no pescoço, solta o ar",
+    "gesto_final": "afrouxa o manto de pele no pescoço, sai um sopro de vapor, ela treme de alívio e dá de ombros para a câmera (som 'hmm'); nos últimos ~1,5 s a pergunta na tela"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio de papel, abaixo da pílula de texto e acima das cabeças (topo das cabeças ~0,50)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'How long would you last? Hint:' emenda em 'The cold won't get you out here...'; explorador, trenó, cães, Amundsen e Pipo nas mesmas posições do T1; corte seco, a Pipo volta a ser espiga no T1 (como em todo loop do canal)"
+   }
+  }
+ ]
+}

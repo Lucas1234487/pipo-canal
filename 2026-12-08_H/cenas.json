@@ -1,0 +1,3263 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: dia - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (sol baixo à esquerda)",
+   "liga_com": "T1 The cold won't get you out here. Your sweat will. (QUADRO 0: explorador de parka cinza-azulada puxa o cachecol vermelho e ve a CROSTA BRANCA de suor congelado sob o queixo; Amundsen de parka de rena limpa ao fundo; trenó e caes; Pipo tremendo na lona)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.6538,
+     "y": 0.7769,
+     "escala": 0.9053,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.7808,
+     "y": 0.6791,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.8346,
+     "y": 0.6791,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "amundsen",
+     "tipo": "humano",
+     "x": 0.2231,
+     "y": 0.6252,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#6B5440",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cavanhaque",
+     "nariz": "adunco"
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.4385,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 0.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 1.1,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 1.5,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 1.9,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 2.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      },
+      {
+       "em": 2.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.004
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "baixo",
+     "mao_e": [
+      -38,
+      10
+     ],
+     "mao_d": [
+      38,
+      10
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "cachecol",
+     "tipo": "cachecol_gelo",
+     "x": 0.4385,
+     "y": 0.5936,
+     "escala": 0.6717,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "cachecol no pescoço do explorador",
+     "gelo": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6538,
+     "y": 0.6587,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 0.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 0.64,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 0.86,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 1.08,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 1.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 1.52,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 1.74,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 1.96,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 2.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 2.4,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 2.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 2.84,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      },
+      {
+       "em": 3.06,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "flutua": "em cima da lona do trenó",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_frio",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "NOT THE COLD",
+      "pt": "NÃO É O FRIO"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t_data",
+     "tipo": "texto",
+     "x": 0.3154,
+     "y": 0.4308,
+     "texto": {
+      "en": "DEC 14, 1911",
+      "pt": "14/12/1911"
+     },
+     "tam": 34,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.69,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: dia - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (céu azul-gelo)",
+   "liga_com": "T2 So it's nineteen eleven, you're skiing to the South Pole with Amundsen: four sleds, fifty-two dogs. (platô: Amundsen na frente apontando o sul, o explorador esquia atras, cães puxando o trenó, 3 trenós pequenos no horizonte; Pipo no trenó segurando o gorro)",
+   "zoom": 1.0,
+   "cx": 0.4,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "treno_f1",
+     "tipo": "treno",
+     "x": 0.7,
+     "y": 0.62,
+     "escala": 0.4526,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "trenó distante no horizonte",
+     "sombra": false
+    },
+    {
+     "id": "treno_f2",
+     "tipo": "treno",
+     "x": 0.82,
+     "y": 0.615,
+     "escala": 0.4526,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "trenó distante no horizonte",
+     "sombra": false
+    },
+    {
+     "id": "treno_f3",
+     "tipo": "treno",
+     "x": 0.94,
+     "y": 0.61,
+     "escala": 0.4526,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "trenó distante no horizonte",
+     "sombra": false
+    },
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.17,
+     "y": 0.6883,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.22,
+     "y": 0.6883,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "cao2",
+     "tipo": "bicho",
+     "x": 0.27,
+     "y": 0.6883,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "cao3",
+     "tipo": "bicho",
+     "x": 0.32,
+     "y": 0.6883,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "cao4",
+     "tipo": "bicho",
+     "x": 0.37,
+     "y": 0.6883,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.56,
+     "y": 0.78,
+     "escala": 0.6789,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "amundsen",
+     "tipo": "humano",
+     "x": 0.0,
+     "y": 0.7192,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.69,
+       "faz": "move",
+       "para": [
+        0.05,
+        0.86
+       ],
+       "dur": 6.29,
+       "curva": "linear"
+      }
+     ],
+     "pose": "apontando",
+     "aponta_para": [
+      -0.9,
+      -0.05
+     ],
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#6B5440",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cavanhaque",
+     "nariz": "adunco"
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.7,
+     "y": 0.7192,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.69,
+       "faz": "move",
+       "para": [
+        0.78,
+        0.86
+       ],
+       "dur": 6.29,
+       "curva": "linear"
+      }
+     ],
+     "pose": "correndo",
+     "expressao": "esforco",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.56,
+     "y": 0.6452,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.9,
+     "boca": "sorriso",
+     "flutua": "sentada no trenó do meio",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_52",
+     "tipo": "texto",
+     "x": 0.5048,
+     "y": 0.15,
+     "texto": {
+      "en": "52 DOGS · 4 SLEDS",
+      "pt": "52 CÃES · 4 TRENÓS"
+     },
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.9899999999999998,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.69,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.5
+     ],
+     "dur": 6.29
+    }
+   ]
+  },
+  {
+   "em": 9.98,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: noite - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (neve soprando, sem lua)",
+   "liga_com": "T3 But it's his second try. In September it hit sixty below, and his men got frostbitten feet. (noite de setembro azul-escuro, tiras de neve ao vento; o explorador esfrega as botas tremendo, cães enrolados; termômetro de papel com o mercúrio caindo; Pipo abraçada ao termômetro)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.2692,
+     "y": 0.7319,
+     "escala": 0.6452,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.2,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.64,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.86,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.08,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.52,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.74,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.96,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.4,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.84,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.06,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.28,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.5,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.72,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.94,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.16,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.6,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.04,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.26,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.48,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.92,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      }
+     ],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.3462,
+     "y": 0.7473,
+     "escala": 0.6452,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.08,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.52,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.74,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.96,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.4,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.84,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.06,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.28,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.5,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.72,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.94,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.16,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.6,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.04,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.26,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.48,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.92,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.14,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.36,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.8,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      }
+     ],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "termo",
+     "tipo": "termometro",
+     "x": 0.7462,
+     "y": 0.8008,
+     "escala": 0.84,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.96,
+       "faz": "muda",
+       "prop": "nivel",
+       "para": 0.04,
+       "dur": 1.6,
+       "curva": "suave"
+      }
+     ],
+     "nivel": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.7061,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 10.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 11.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 12.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 13.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 14.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.18,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 15.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "esforco",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7308,
+     "y": 0.8633,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 10.16,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 10.34,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 10.52,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 10.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 10.88,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.06,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.24,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.6,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 11.96,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 12.14,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 12.32,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 12.5,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 12.68,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 12.86,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.04,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.22,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.4,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.58,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.76,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 13.94,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 14.12,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 14.3,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 14.48,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 14.66,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 14.84,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.02,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.2,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.38,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.56,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.74,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 15.92,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_60",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3456,
+     "texto": {
+      "en": "-60°F",
+      "pt": "-51°C"
+     },
+     "tam": 61,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "-51°C",
+      "pt": ""
+     }
+    },
+    {
+     "id": "t_set",
+     "tipo": "texto",
+     "x": 0.3222,
+     "y": 0.5183,
+     "texto": {
+      "en": "SEPT 1911",
+      "pt": "SET 1911"
+     },
+     "tam": 33,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.98,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.98,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 6.19
+    },
+    {
+     "em": 9.98,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.6
+     ],
+     "dur": 6.19
+    }
+   ]
+  },
+  {
+   "em": 16.17,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: amanhecer - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (céu lilás-claro)",
+   "liga_com": "T4 So they turned back and waited for spring. (amanhecer frio lilás: trenó e cães voltam para a cabana ao fundo, fumaça na chaminé; calendário de papel com as folhas voando SET -> OUT; Pipo acena tchau)",
+   "zoom": 1.0,
+   "cx": 0.6,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cabana",
+     "tipo": "cabana",
+     "x": 0.28,
+     "y": 0.62,
+     "escala": 0.8065,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.5,
+     "y": 0.7483,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.44,
+     "y": 0.7483,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "parado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8",
+     "anda": true
+    },
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.65,
+     "y": 0.8,
+     "escala": 0.6789,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "calendario",
+     "tipo": "calendario_polo",
+     "x": 0.92,
+     "y": 0.62,
+     "escala": 0.7353,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.67,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.7,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "calendário de papel no ar",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8,
+     "y": 0.8902,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.57,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.4,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.17,
+     "faz": "pan",
+     "para": [
+      0.4,
+      0.5
+     ],
+     "dur": 2.36
+    }
+   ],
+   "personagem_vazio": "o trecho é de paisagem: o rosto humano esta nos trechos vizinhos"
+  },
+  {
+   "em": 18.53,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: outubro - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (subida suave, sol mais alto)",
+   "liga_com": "T5 Now it's October. You ski, you push the sled, and you start to feel warm. (outubro, sol alto: o explorador empurra o trenó com o ombro, bochechas rosadas; Pipo empurra do outro lado e fica rosa)",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.5885,
+     "y": 0.8269,
+     "escala": 0.9053,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.3885,
+     "y": 0.6861,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.53,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "esforco",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "dir",
+     "inclina": 0.22,
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7423,
+     "y": 0.8433,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.03,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 10,
+       "dur": 0.5
+      }
+     ],
+     "sobrancelha": 0.4,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_h1",
+     "tipo": "texto",
+     "x": 0.3154,
+     "y": 0.4808,
+     "texto": {
+      "en": "OCT 1911 · HOUR 1",
+      "pt": "OUT 1911 · HORA 1"
+     },
+     "tam": 34,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 18.53,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 21.130000000000003,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t_h3",
+     "tipo": "texto",
+     "x": 0.3384,
+     "y": 0.4808,
+     "texto": {
+      "en": "HOUR 3",
+      "pt": "HORA 3"
+     },
+     "tam": 34,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 21.130000000000003,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 18.53,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.55
+     ],
+     "dur": 5.66
+    }
+   ]
+  },
+  {
+   "em": 24.19,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: outubro - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (dia claro)",
+   "liga_com": "T6 But warm is the trap. Warm means sweat, and sweat soaks your clothes from the inside. (close: o explorador ofegante, suado, mão na lombar; Pipo cheira o pé dele e recua tapando o nariz)",
+   "zoom": 1.5,
+   "cx": 0.45,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.3967,
+     "y": 0.6759,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.490000000000002,
+       "faz": "muda",
+       "prop": "suor",
+       "para": true,
+       "dur": 0.1
+      }
+     ],
+     "pose": "mao_na_cintura",
+     "expressao": "ofegante",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6833,
+     "y": 0.8135,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.39,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.3,
+     "boca": "triste",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_warm",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.3401,
+     "texto": {
+      "en": "WARM = SWEAT",
+      "pt": "CALOR = SUOR"
+     },
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 24.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t_h4",
+     "tipo": "texto",
+     "x": 0.2976,
+     "y": 0.4979,
+     "texto": {
+      "en": "HOUR 4",
+      "pt": "HORA 4"
+     },
+     "tam": 28,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 24.19,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 24.19,
+     "faz": "zoom",
+     "para": 1.65,
+     "dur": 5.76
+    },
+    {
+     "em": 24.19,
+     "faz": "pan",
+     "para": [
+      0.45,
+      0.56
+     ],
+     "dur": 5.76
+    }
+   ]
+  },
+  {
+   "em": 29.95,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: nublado - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (nuvem cobre o sol, luz azul fria)",
+   "liga_com": "T7 So the second you stop, that wet layer starts to freeze. (nuvem cobre o sol, luz azul e fria; o explorador parado, ombros subindo, cachecol com crosta de gelo crescendo; Pipo no trenó olhando para cima)",
+   "zoom": 1.8,
+   "cx": 0.45,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.6167,
+     "y": 0.8,
+     "escala": 0.9053,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.4056,
+     "y": 0.6814,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 29.95,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 30.15,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 30.35,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 30.55,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 30.75,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 30.95,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 31.15,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 31.35,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 31.55,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 31.75,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 31.95,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 32.15,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 32.35,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 32.55,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 32.75,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 32.95,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      },
+      {
+       "em": 33.15,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.006
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "cachecol",
+     "tipo": "cachecol_gelo",
+     "x": 0.4056,
+     "y": 0.6389,
+     "escala": 0.6717,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 30.349999999999998,
+       "faz": "muda",
+       "prop": "gelo",
+       "para": 1.0,
+       "dur": 2.2,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "cachecol no pescoço",
+     "gelo": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6167,
+     "y": 0.6813,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 30.55,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "cima",
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "flutua": "em cima do trenó",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_frz",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.4056,
+     "texto": {
+      "en": "FREEZING ON YOUR SKIN",
+      "pt": "CONGELANDO NA PELE"
+     },
+     "tam": 29,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 30.25,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 33.45,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: rua americana de inverno de papel recortado, janeiro, neve, poste aceso, porta de academia sem logo",
+   "liga_com": "T8 Like leaving the gym in a soaked hoodie in a Chicago January. Times a hundred. (painel: rua americana de inverno em papel, porta de academia aberta com luz quente; o rapaz de moletom ensopado sai e congela no meio do passo, ombros até as orelhas; Pipo ri e treme na calçada)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "porta_academia",
+     "x": 0.3077,
+     "y": 0.7769,
+     "escala": 1.003,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "cara_academia",
+     "tipo": "humano",
+     "x": 0.5385,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 34.150000000000006,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "surpreso",
+       "dur": 0.2
+      },
+      {
+       "em": 34.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 34.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 34.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 34.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 35.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 35.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 35.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 35.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 35.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 36.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 36.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 36.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 36.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 36.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 37.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 37.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 37.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 37.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 37.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 38.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 38.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      },
+      {
+       "em": 38.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.007
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "morena",
+     "roupa": "#8A8F98",
+     "calca": "#2B3350",
+     "sapato": "#E8E8EE",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7923,
+     "y": 0.7933,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 34.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 34.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 34.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 34.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 35.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 35.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 35.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 35.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 35.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 36.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 36.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 36.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 36.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 36.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 37.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 37.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 37.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 37.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 37.85,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 38.05,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 38.25,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 38.45,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_x100",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "x100",
+      "pt": "x100"
+     },
+     "tam": 65,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 35.050000000000004,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "cenario_painel": "rua"
+  },
+  {
+   "em": 38.77,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: polo - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (luz azul e fria)",
+   "liga_com": "T9 Because wet clothes lose heat almost like wearing nothing. (luz azul fria: o explorador abraça o próprio corpo, triste; medidor de calor de papel ao lado do peito com o ponteiro caindo até VAZIO; Pipo murcha)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.4385,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 38.77,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 38.99,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 39.21,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 39.43,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 39.65,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 39.87,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 40.09,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 40.31,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 40.53,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 40.75,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 40.97,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 41.19,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 41.41,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      },
+      {
+       "em": 41.63,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.005
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "triste",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "medidor",
+     "tipo": "medidor_polo",
+     "x": 0.6231,
+     "y": 0.5,
+     "escala": 0.9488,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 39.17,
+       "faz": "muda",
+       "prop": "nivel",
+       "para": 0.0,
+       "dur": 2.2699999999999947,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "medidor de calor de papel no ar ao lado do peito",
+     "nivel": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7462,
+     "y": 0.7933,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 39.27,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 1.5
+      }
+     ],
+     "sobrancelha": 0.1,
+     "boca": "triste",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_wet",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "WET = NO INSULATION",
+      "pt": "MOLHADO = SEM PROTEÇÃO"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 38.970000000000006,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 41.94,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: artico - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (painel de lembrança, luz dourada)",
+   "liga_com": "T10 But Amundsen had learned a trick from the Netsilik Inuit, years earlier. (painel de lembrança com borda dourada, luz dourada, casas de neve ao fundo: o homem netsilik mostra a parka FOLGADA abrindo a gola; o jovem Amundsen anota num caderninho; Pipo anota também)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "netsilik",
+     "tipo": "humano",
+     "x": 0.3462,
+     "y": 0.6861,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "mao_na_cintura",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#A9774A",
+     "calca": "#7A5A3A",
+     "sapato": "#4A3626",
+     "manga": "longa"
+    },
+    {
+     "id": "amundsen_jovem",
+     "tipo": "humano",
+     "x": 0.6154,
+     "y": 0.6861,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#3B3F55",
+     "calca": "#2B2F40",
+     "sapato": "#2B2B3A",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8077,
+     "y": 0.8433,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.5,
+     "boca": "sorriso",
+     "segura": "lapis",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    }
+   ]
+  },
+  {
+   "em": 45.91,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: outubro - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (sol volta a sair, luz quente)",
+   "liga_com": "T11 Loose reindeer fur. It holds the heat in, (sol volta, luz quente: o explorador veste a parka de pele de rena folgada, braços abertos, começa a sorrir; Pipo INFLA, prestes a estourar)",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.3885,
+     "y": 0.6861,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6962,
+     "y": 0.8433,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 45.91,
+       "faz": "escala",
+       "para": 0.2513,
+       "dur": 3.460000000000001,
+       "curva": "suave"
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 45.91,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 3.46
+    },
+    {
+     "em": 45.91,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.58
+     ],
+     "dur": 3.46
+    }
+   ]
+  },
+  {
+   "em": 49.37,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: outubro - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (luz quente, confete de neve de papel)",
+   "liga_com": "T12 but it lets the sweat out before it freezes. (PICO: o explorador abre a gola e sopros de vapor saem e viram cristais no ar, longe da pele; a Pipo ESTOURA espiga -> pipoca com confete de neve)",
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.4467,
+     "y": 0.6792,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "mao_d": [
+      34,
+      -6
+     ],
+     "mao_tipo": "segura",
+     "expressao": "feliz",
+     "olhar": "baixo",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "vapor",
+     "tipo": "vapor_gola",
+     "x": 0.4467,
+     "y": 0.645,
+     "escala": 0.8269,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 49.330000000000005,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.6
+      }
+     ],
+     "flutua": "vapor saindo pela gola",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7133,
+     "y": 0.8302,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 49.730000000000004,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_out",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3467,
+     "texto": {
+      "en": "LOOSE FUR LETS IT OUT",
+      "pt": "PELE FOLGADA DEIXA SAIR"
+     },
+     "tam": 32,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 49.57,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 51.74,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: polo - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (plano e liso, tarde clara, sol baixo)",
+   "liga_com": "T13 So on December fourteenth, nineteen eleven, at three p.m., his team planted a flag at the South Pole. (platô liso, barraca e bandeira: Amundsen finca o mastro, o explorador de braços para o alto, cães deitados; Pipo pipoca pulando de alegria)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "barraca",
+     "tipo": "barraca",
+     "x": 0.62,
+     "y": 0.78,
+     "escala": 0.7393,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.8,
+     "y": 0.7683,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.88,
+     "y": 0.7683,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "bandeira",
+     "tipo": "bandeira",
+     "x": 0.38,
+     "y": 0.84,
+     "escala": 0.9304,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "ondula": 1.0
+    },
+    {
+     "id": "amundsen",
+     "tipo": "humano",
+     "x": 0.27,
+     "y": 0.7192,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_e": [
+      105,
+      10
+     ],
+     "mao_d": [
+      112,
+      60
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#6B5440",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cavanhaque",
+     "nariz": "adunco"
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.52,
+     "y": 0.7192,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.78,
+     "y": 0.9091,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 52.14,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      },
+      {
+       "em": 52.84,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      },
+      {
+       "em": 53.54,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      },
+      {
+       "em": 54.24,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      },
+      {
+       "em": 54.94,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      },
+      {
+       "em": 55.64,
+       "faz": "pula",
+       "altura": 0.035,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "t_dec",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.23,
+     "texto": {
+      "en": "DEC 14, 1911 · 3 PM",
+      "pt": "14/12/1911 · 15h"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 52.34,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 51.74,
+     "faz": "zoom",
+     "para": 1.2,
+     "dur": 6.33
+    },
+    {
+     "em": 51.74,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 6.33
+    }
+   ]
+  },
+  {
+   "em": 58.07,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "polo: dia - platô polar de papel recortado, camadas branco e azul-gelo, sastrugi em festão, horizonte baixo (sol baixo à esquerda, igual ao T1)",
+   "liga_com": "T14 How long would you last? Hint: (volta ao quadro 0 igual: explorador olhando o cachecol com crosta, Amundsen limpo, trenó e cães; a Pipo pipoca na lona afrouxa o pescoço e dá de ombros; pergunta na tela; corte seco para o T1)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "treno",
+     "tipo": "treno",
+     "x": 0.6538,
+     "y": 0.7769,
+     "escala": 0.9053,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "cao0",
+     "tipo": "bicho",
+     "x": 0.7808,
+     "y": 0.6791,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "cao1",
+     "tipo": "bicho",
+     "x": 0.8346,
+     "y": 0.6791,
+     "escala": 0.484,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "cachorro",
+     "pose": "sentado",
+     "cor": "#9AA3AF",
+     "cor2": "#F1F4F8"
+    },
+    {
+     "id": "amundsen",
+     "tipo": "humano",
+     "x": 0.2231,
+     "y": 0.6252,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#B98A5A",
+     "calca": "#6B5440",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cavanhaque",
+     "nariz": "adunco"
+    },
+    {
+     "id": "explorador",
+     "tipo": "humano",
+     "x": 0.4385,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "baixo",
+     "mao_e": [
+      -38,
+      10
+     ],
+     "mao_d": [
+      38,
+      10
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#5E6F8C",
+     "calca": "#3A4254",
+     "sapato": "#2B2B3A",
+     "manga": "longa",
+     "barba": "cheia"
+    },
+    {
+     "id": "cachecol",
+     "tipo": "cachecol_gelo",
+     "x": 0.4385,
+     "y": 0.5936,
+     "escala": 0.6717,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "cachecol no pescoço do explorador",
+     "gelo": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6538,
+     "y": 0.6587,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 58.37,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "o",
+       "dur": 0.1
+      }
+     ],
+     "sobrancelha": 0.6,
+     "boca": "o",
+     "flutua": "em cima da lona do trenó",
+     "sombra_larg": 2.3,
+     "acessorio": "gorro_lofi",
+     "forma": "pipoca"
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "How long would you last?",
+      "pt": "Quanto tempo você aguentaria?"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 58.27,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.57,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.86,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   16.05,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   18.41,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   24.07,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   29.83,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   33.33,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   38.65,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   41.82,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   45.79,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   49.25,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   51.62,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   57.95,
+   0.18
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   0.0,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   3.99,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   24.59,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   30.25,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   38.97,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   49.57,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   52.34,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   58.27,
+   0.22
+  ]
+ ],
+ "estilo": "papel_recortado"
+}

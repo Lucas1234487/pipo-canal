@@ -1,0 +1,264 @@
+{
+ "lang": "en",
+ "pilar": "H",
+ "abertura": "A2",
+ "voz": "en-US-ChristopherNeural",
+ "rate": "+5%",
+ "pitch": "-2Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Christopher is the firm 'serious what-if / warning' voice: survival needs authority, and it varies from today's M (Ava), today's C (Brian) and yesterday's H (Andrew). PT: Antonio (serious, history); Thalita is on today's C.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Could you survive the 1911 race to the South Pole? The cold isn't what gets you: your own sweat freezes inside your clothes; Amundsen's loose Inuit-style reindeer fur let it out",
+ "titulo": "Could you survive the South Pole in 1911?",
+ "titulo_pt": "Você sobreviveria ao Polo Sul em 1911?",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#SouthPole",
+  "#CouldYouSurvive",
+  "#History"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#PoloSul",
+  "#sobrevivencia",
+  "#historia"
+ ],
+ "angulo": "First could-you-survive on the channel: the twist is physical and personal (your own sweat, not the wind), the hero's edge is a lesson from the Netsilik Inuit, and the 115th anniversary (Dec 14) anchors it. No deaths, no rival, no dogs harmed on screen.",
+ "aposta": "ousado",
+ "pauta": {
+  "tema": "Amundsen's South Pole journey (arrived Dec 14, 1911, 3 p.m.): the September false start at about -60F, and the real danger of sweat freezing in clothing; loose reindeer fur learned from the Netsilik Inuit",
+  "genero": "could-you-survive",
+  "tendencia": {
+   "fonte": "docs/diretor/ciclos/2026-12-08/pesquisa.md (H option 1): 115th anniversary on Dec 14, 2026; Live Science 'Science history' piece on Dec 14, 1911; AGU press release on Antarctic weather in the race; winter-survival videos trending on US YouTube (RV/blizzard survival)",
+   "sinal": "dated anniversary inside the posting week + steady US appetite for cold-survival content as winter starts; Gemini search was 429, research by WebSearch/WebFetch"
+  },
+  "opcoes": [
+   "South Pole 1911: the sweat that freezes (chosen)",
+   "24 hours in a -76F blizzard in an RV (saturated, no 2-source fact)",
+   "60 seconds on the Moon without a suit (Apollo 17 anniversary; too close to death, terror off)"
+  ],
+  "escolha_motivo": "South Pole has a date anchor this week, sources from AMNH, National Geographic, Live Science and cold-safety pages (PBS NOVA, Alaska Dept. of Labor), a counterintuitive twist (sweat, not wind) and a hero who survives; the blizzard has no checkable fact; the Moon one flirts with asphyxia.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "could-you-survive",
+  "modificador": null,
+  "pra_quem_manda": "the tough-guy friend who wears shorts in January and swears he'd last a day at the South Pole",
+  "pedido_pipo": "Pipo (popcorn, knit beanie, wrapped in a loose reindeer-fur cloak) loosens the cloak at her neck, a puff of steam escapes, she shivers with relief and shrugs at the camera; narrator asks 'How long would you last?' and the screen shows the same question",
+  "detalhe_rever": "in frame 0 the explorer's wool scarf has a white crust of frozen sweat right under his chin, while the Inuit-style fur hood next to him has none: the whole twist is visible before it is explained"
+ },
+ "loop": [
+  "How long would you last? Hint:",
+  "The cold won't get you out here. Your sweat will."
+ ],
+ "tela_final": {
+  "en": "How long would you last?",
+  "pt": "Quanto tempo você aguentaria?"
+ },
+ "relogio": "clock/date stamp in a corner the whole video: 'DEC 14, 1911' in frame 0 -> 'SEPT 1911' (lines 2-3) -> 'OCT 1911 · HOUR 1 ... HOUR 6' ticking fast during the sweat beats (lines 4-8) -> 'DEC 14, 1911 · 3:00 PM' at the pole (line 11) -> back to frame-0 stamp",
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "NOT THE COLD",
+   "pt": "NÃO É O FRIO"
+  },
+  {
+   "quando": "linha 1",
+   "en": "52 DOGS · 4 SLEDS",
+   "pt": "52 CÃES · 4 TRENÓS"
+  },
+  {
+   "quando": "linha 2",
+   "en": "-60°F",
+   "sub": {
+    "en": "-51°C",
+    "pt": "-51°C"
+   },
+   "pt": "-51°C",
+   "nota": "na versão PT o destaque vira -51°C e o sub some"
+  },
+  {
+   "quando": "linha 5",
+   "en": "WARM = SWEAT",
+   "pt": "CALOR = SUOR"
+  },
+  {
+   "quando": "linha 6",
+   "en": "FREEZING ON YOUR SKIN",
+   "pt": "CONGELANDO NA PELE"
+  },
+  {
+   "quando": "linha 8",
+   "en": "WET = NO INSULATION",
+   "pt": "MOLHADO = SEM PROTEÇÃO"
+  },
+  {
+   "quando": "linha 10, no estouro",
+   "en": "LOOSE FUR LETS IT OUT",
+   "pt": "PELE FOLGADA DEIXA SAIR"
+  },
+  {
+   "quando": "linha 11",
+   "en": "DEC 14, 1911 · 3 PM",
+   "pt": "14/12/1911 · 15h"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "How long would you last?",
+   "pt": "Quanto tempo você aguentaria?"
+  }
+ ],
+ "estilo": "papel_recortado",
+ "estilos_candidatos": [
+  "papel_recortado",
+  "hq_quadrinho"
+ ],
+ "estilo_motivo": "Cut paper: layered white and blue paper sheets make an icy plateau, blowing snow and sastrugi read instantly, and a story of endurance (superação) fits the style. Blind pick via kit2d/estilos/escolher.py over hq_quadrinho. Avoids mapa_antigo (yesterday's H) and today's aquarela (C) and isometrico_lofi (M). ONE new place only: the polar plateau (variations: night storm in September, bright October day, the pole with tent and flag), plus the tent interior as a close framing of the same place.",
+ "acessorio_pipo": "gorro_lofi (an existing knit beanie reads as 'cold' at a glance; the reindeer-fur cloak she gets in the twist is a prop, not the accessory)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "polar plateau, bright white day, low sun, sled with dogs behind",
+   "acao": "FRAME 0: a polar explorer (adult man, beard with frost, wool scarf, goggles pushed up) stares at his scarf in SHOCK: a white crust of frozen sweat under his chin; next to him a fur hood on a second explorer is clean (rewatch detail). Pipo (corn cob, knit beanie) shivers on top of the sled, eyes wide. Corner stamp 'DEC 14, 1911'. 'NOT THE COLD' until 0.3 s. Hard cut."
+  },
+  {
+   "linha": 1,
+   "lugar": "polar plateau, wide",
+   "acao": "four sleds in a line, dogs pulling (13 each), five men on skis; Pipo rides the lead sled holding on to her beanie; '52 DOGS · 4 SLEDS'."
+  },
+  {
+   "linha": 2,
+   "lugar": "polar plateau, September night, wind and blowing snow",
+   "acao": "thermometer drops to '-60°F' (sub -51°C); dogs curl up tight in the snow; a man rubs his boots; Pipo hugs herself, teeth chattering; stamp 'SEPT 1911'."
+  },
+  {
+   "linha": 3,
+   "lugar": "polar plateau, the line of sleds turning around",
+   "acao": "the sleds swing back toward a tiny wooden hut on the horizon (base); Pipo waves goodbye to the plateau; calendar pages flip to spring."
+  },
+  {
+   "linha": 4,
+   "lugar": "polar plateau, bright October day",
+   "acao": "you (the explorer from frame 0) skis uphill pushing the sled; clock 'HOUR 1 -> HOUR 3' ticks; heat waves drawn as paper squiggles around him; Pipo pushes the sled with him, getting pink."
+  },
+  {
+   "linha": 5,
+   "lugar": "polar plateau, close on the explorer",
+   "acao": "cutaway 'X-ray' paper layer of his clothes: little blue sweat drops soak the wool from the inside; 'WARM = SWEAT'; Pipo sniffs his sleeve and recoils."
+  },
+  {
+   "linha": 6,
+   "lugar": "polar plateau, the sled stopped",
+   "acao": "he stops; the blue drops turn into white ice crystals that spread across the wool layer; frost climbs to the scarf (the frame-0 crust forms); 'FREEZING ON YOUR SKIN'; Pipo's beanie freezes stiff."
+  },
+  {
+   "linha": 7,
+   "lugar": "inset paper panel: a modern US city street in January (generic, no logo), gym door",
+   "acao": "a guy walks out of a gym in a soaked hoodie into snow, freezes mid-step, shoulders up to his ears; 'x100' stamp; Pipo laughs-shivers. Back to the plateau on the cut."
+  },
+  {
+   "linha": 8,
+   "lugar": "polar plateau",
+   "acao": "a warmth meter on his chest drains to empty, paper flakes peel off his wool like it's not there; 'WET = NO INSULATION'; Pipo deflates a little."
+  },
+  {
+   "linha": 9,
+   "lugar": "Arctic memory panel (same paper style, warmer light): snow houses, an Inuit family in loose fur parkas",
+   "acao": "a younger Amundsen (adult man, no beard) learns from a Netsilik Inuit man (adult, smiling, loose fur parka) who shows how the parka hangs loose; respectful, no caricature; Pipo nods, taking notes."
+  },
+  {
+   "linha": 10,
+   "lugar": "polar plateau, the explorer now in a loose reindeer-fur parka",
+   "acao": "PEAK: cutaway shows warm air held in the fur while little sweat puffs escape at the open collar before turning to ice; Pipo INFLATES on 'holds the heat in' and POPS on 'lets the sweat out' (corn -> popcorn), paper-snow confetti; 'LOOSE FUR LETS IT OUT'."
+  },
+  {
+   "linha": 11,
+   "lugar": "the pole: polar plateau with a small tent and a flag",
+   "acao": "five men plant a flag beside a small tent; clock 'DEC 14, 1911 · 3:00 PM'; dogs lie down happy; popcorn Pipo hops on the sled; no rival, no sadness."
+  },
+  {
+   "linha": 12,
+   "lugar": "polar plateau, same framing as frame 0",
+   "acao": "explorer and sled back in frame-0 positions; popcorn Pipo wrapped in a loose reindeer-fur cloak loosens it at the neck, steam puffs out, she shivers with relief and shrugs at the camera; screen 'How long would you last?' in the last ~1.5 s; hard cut to frame 0. No fade, no end card."
+  }
+ ],
+ "lines": [
+  {
+   "text": "The cold won't get you out here. Your sweat will.",
+   "pause": 0.15,
+   "shot": "FRAME 0: shocked explorer, frozen sweat crust on his scarf; Pipo shivering on the sled; 'NOT THE COLD'."
+  },
+  {
+   "text": "So it's nineteen eleven, and you're skiing to the South Pole with Amundsen: four sleds, fifty-two dogs.",
+   "pause": 0.1,
+   "shot": "four sleds, dogs, five skiers; '52 DOGS · 4 SLEDS'."
+  },
+  {
+   "text": "But it's his second try. In September it hit sixty below, and his men got frostbitten feet.",
+   "pause": 0.1,
+   "shot": "September night storm; '-60°F' (sub -51°C); Pipo teeth chattering."
+  },
+  {
+   "text": "So they turned back and waited for spring.",
+   "pause": 0.15,
+   "shot": "sleds turn back to the hut; calendar flips."
+  },
+  {
+   "text": "Now it's October. You ski, you push the sled, and you start to feel warm.",
+   "pause": 0.1,
+   "shot": "uphill push; clock ticks; paper heat squiggles."
+  },
+  {
+   "text": "But warm is the trap. Warm means sweat, and sweat soaks your clothes from the inside.",
+   "pause": 0.1,
+   "shot": "X-ray layer: blue drops soak the wool; 'WARM = SWEAT'."
+  },
+  {
+   "text": "So the second you stop, that wet layer starts to freeze.",
+   "pause": 0.1,
+   "shot": "drops turn to ice crystals; frost climbs the scarf; 'FREEZING ON YOUR SKIN'."
+  },
+  {
+   "text": "Like leaving the gym in a soaked hoodie in a Chicago January. Times a hundred.",
+   "pause": 0.1,
+   "shot": "inset: gym guy freezes in the snow; 'x100'."
+  },
+  {
+   "text": "Because wet clothes lose heat almost like wearing nothing.",
+   "pause": 0.15,
+   "shot": "warmth meter drains; 'WET = NO INSULATION'."
+  },
+  {
+   "text": "But Amundsen had learned a trick from the Netsilik Inuit, years earlier.",
+   "pause": 0.1,
+   "shot": "Arctic memory panel: Netsilik man shows the loose parka."
+  },
+  {
+   "text": "Loose reindeer fur. It holds the heat in, but it lets the sweat out before it freezes.",
+   "pause": 0.15,
+   "shot": "PEAK: sweat puffs escape the open collar; Pipo POPS on 'lets the sweat out'; 'LOOSE FUR LETS IT OUT'."
+  },
+  {
+   "text": "So on December fourteenth, nineteen eleven, at three p.m., his team planted a flag at the South Pole.",
+   "pause": 0.1,
+   "shot": "flag and tent at the pole; 'DEC 14, 1911 · 3 PM'."
+  },
+  {
+   "text": "How long would you last? Hint:",
+   "pause": 0.0,
+   "shot": "back to frame-0 framing; Pipo loosens her fur cloak, steam puffs, shrugs at camera; screen question; hard cut to frame 0."
+  }
+ ]
+}
