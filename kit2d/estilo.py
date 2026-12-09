@@ -3,6 +3,7 @@ Tudo em pycairo. Unidades em pixels de um quadro 1080x1920."""
 import math, os, random, shutil, subprocess
 import cairo
 import numpy as np
+from formato import TW, TH   # tela de saída (16:9 nos longos); W, H seguem sendo a COLUNA 1080x1920 dos cenários antigos
 
 W, H, FPS = 1080, 1920, 30
 # Estilo visual (03/12, escolha do Lucas): "misto" = estética chapada do flat (paleta creme/marinho/teal/amarelo/coral, sem tremido,
@@ -204,7 +205,7 @@ def medir(ctx, s, tam):
 # ---------- textura de papel e grão (pré-calculada uma vez por processo)
 def textura(seed=5):
     rng = np.random.default_rng(seed)
-    big = (H + 64, W + 64)
+    big = (TH + 64, TW + 64)
     # manchas de papel (baixa frequência) + fibras + grão fino
     low = rng.normal(0, 1, (big[0] // 48 + 2, big[1] // 48 + 2))
     low = np.kron(low, np.ones((48, 48)))[:big[0], :big[1]]

@@ -6,7 +6,7 @@ para não brigar com texto e personagem. Opções lidas da cena: `energia` (0..1
 """
 import math, random, zlib
 import cairo
-from estilo import W, H, INK, BRANCO, VERMELHO, VERDE, hexc, mix, escurece, clareia, jitter, traco, clamp, ease_in_out
+from estilo import W, H, TW, TH, INK, BRANCO, VERMELHO, VERDE, hexc, mix, escurece, clareia, jitter, traco, clamp, ease_in_out
 
 M = 90                       # folga fora da tela (câmera, tremida, zoom < 1)
 X0, Y0, X1, Y1 = -M, -M, W + M, H + M
@@ -617,15 +617,15 @@ def transicao(ctx, nome, prev, u, pal, seed=1):
     ctx.save(); ctx.identity_matrix()
     if nome == "wipe_diagonal":
         e = ease_in_out(u); bw = 110; k = 0.55
-        L = -20 + e * (W + k * H + bw + 60)
-        ctx.move_to(L, 0); ctx.line_to(W + 400, 0); ctx.line_to(W + 400, H); ctx.line_to(L - k * H, H); ctx.close_path()
+        L = -20 + e * (TW + k * TH + bw + 60)
+        ctx.move_to(L, 0); ctx.line_to(TW + 400, 0); ctx.line_to(TW + 400, TH); ctx.line_to(L - k * TH, TH); ctx.close_path()
         ctx.save(); ctx.clip(); ctx.set_source_surface(prev, 0, 0); ctx.paint(); ctx.restore()
         for (d0, d1, cor) in ((0, bw * 0.62, a1), (bw * 0.62, bw, a2)):
-            ctx.move_to(L - d0, 0); ctx.line_to(L - d0 - k * H, H); ctx.line_to(L - d1 - k * H, H); ctx.line_to(L - d1, 0); ctx.close_path()
+            ctx.move_to(L - d0, 0); ctx.line_to(L - d0 - k * TH, TH); ctx.line_to(L - d1 - k * TH, TH); ctx.line_to(L - d1, 0); ctx.close_path()
             ctx.set_source_rgb(*cor); ctx.fill_preserve(); ctx.set_line_width(6); ctx.set_source_rgb(*INK); ctx.stroke()
     elif nome == "flash_cor":
         ctx.set_source_surface(prev, 0, 0); ctx.paint_with_alpha(clamp(1 - u * 2.2))
-        g = cairo.RadialGradient(W / 2, H * 0.4, 0, W / 2, H * 0.4, 1300)
+        g = cairo.RadialGradient(TW / 2, TH * 0.4, 0, TW / 2, TH * 0.4, 1300)
         a = 0.95 * (1 - u) ** 1.6
         g.add_color_stop_rgba(0, *clareia(a1, 0.5), a); g.add_color_stop_rgba(1, *a1, a)
         ctx.set_source(g); ctx.paint()
@@ -633,21 +633,21 @@ def transicao(ctx, nome, prev, u, pal, seed=1):
         e = ease_in_out(u)
         for i in range(4):
             s = 1 + e * 0.9 * (1 + i * 0.12)
-            ctx.save(); ctx.translate(W / 2, H * 0.42); ctx.scale(s, s); ctx.translate(-W / 2, -H * 0.42)
+            ctx.save(); ctx.translate(TW / 2, TH * 0.42); ctx.scale(s, s); ctx.translate(-TW / 2, -TH * 0.42)
             ctx.set_source_surface(prev, 0, 0); ctx.paint_with_alpha((1 - e) * (0.55 if i else 1.0) / (1 + i * 0.6))
             ctx.restore()
     elif nome == "papel":
         e = u * u
         borda = _rasgo(seed + 7, 0)
-        pts = [(W / 2 + d, H * i / (len(borda) - 1)) for i, (_, d) in enumerate(borda)]
+        pts = [(TW / 2 + d, TH * i / (len(borda) - 1)) for i, (_, d) in enumerate(borda)]
         for lado in (-1, 1):
             ctx.save()
-            ctx.translate(W / 2 + lado * e * W * 0.75, H * 0.5 + e * 260); ctx.rotate(lado * e * 0.35); ctx.translate(-W / 2, -H * 0.5)
+            ctx.translate(TW / 2 + lado * e * TW * 0.75, TH * 0.5 + e * 260); ctx.rotate(lado * e * 0.35); ctx.translate(-TW / 2, -TH * 0.5)
             def metade(dx=0):
-                ctx.move_to(-200 if lado < 0 else W + 200, -50)
+                ctx.move_to(-200 if lado < 0 else TW + 200, -50)
                 for x, y in pts:
                     ctx.line_to(x + dx, y)
-                ctx.line_to(-200 if lado < 0 else W + 200, H + 50); ctx.close_path()
+                ctx.line_to(-200 if lado < 0 else TW + 200, TH + 50); ctx.close_path()
             ctx.save(); ctx.translate(lado * 10, 16); metade(-lado * 16); ctx.set_source_rgba(*INK, 0.35); ctx.fill(); ctx.restore()
             metade(-lado * 16); ctx.set_source_rgb(*BRANCO); ctx.fill_preserve(); ctx.set_line_width(3); ctx.set_source_rgba(*INK, 0.6); ctx.stroke()
             metade(); ctx.save(); ctx.clip(); ctx.set_source_surface(prev, 0, 0); ctx.paint(); ctx.restore()
@@ -779,11 +779,13 @@ def _kb(o, u):
     return [de[i] + (para[i] - de[i]) * e for i in range(3)], de
 
 
-def _pinta_camada(ctx, surf, iw, ih, z, fx, fy):
-    s = max((X1 - X0) / iw, (Y1 - Y0) / ih) * z
-    hw, hh = (X1 - X0) / 2 / s, (Y1 - Y0) / 2 / s
+def _pinta_camada(ctx, surf, iw, ih, z, fx, fy, dims=None):
+    vw, vh = (X1 - X0, Y1 - Y0) if dims is None else (dims[0] + 2 * M, dims[1] + 2 * M)    # dims: (largura, altura) do mundo da cena (16:9 "largo"); padrão = a coluna
+    cw, ch = (W, H) if dims is None else dims
+    s = max(vw / iw, vh / ih) * z
+    hw, hh = vw / 2 / s, vh / 2 / s
     px = min(max(fx * iw, hw), iw - hw); py = min(max(fy * ih, hh), ih - hh)
-    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(s, s); ctx.translate(-px, -py)
+    ctx.save(); ctx.translate(cw / 2, ch / 2); ctx.scale(s, s); ctx.translate(-px, -py)
     pat = cairo.SurfacePattern(surf); pat.set_filter(cairo.FILTER_GOOD if s < 1.5 else cairo.FILTER_BILINEAR)
     ctx.set_source(pat); ctx.rectangle(0, 0, iw, ih); ctx.fill(); ctx.restore()
 
@@ -800,15 +802,16 @@ def foto(ctx, pal, t, o, seed=1):
     para = o.get("kb_para", [1.18, 0.5, 0.45])
     foco = ((de[1] + para[1]) / 2, (de[2] + para[2]) / 2)
     (tras, _), (frente, _), (iw, ih) = _foto_camadas(arq, estilo, pal, foco)
+    dims = o.get("_mundo_dims")      # 16:9 "largo" (render2d grava em cada cena); sem ele = coluna, como sempre
     ctx.save(); ctx.new_path()
     if o.get("parallax", True):
         dx, dy = fx - de[1], fy - de[2]
-        _pinta_camada(ctx, tras, iw, ih, z * 0.97, de[1] + dx * 0.5, de[2] + dy * 0.5)       # fundo devagar
-        _pinta_camada(ctx, frente, iw, ih, z * 1.08, fx + dx * 0.5 + 0.004 * math.sin(t * 0.7), fy + dy * 0.5)   # frente mais rápida
+        _pinta_camada(ctx, tras, iw, ih, z * 0.97, de[1] + dx * 0.5, de[2] + dy * 0.5, dims)       # fundo devagar
+        _pinta_camada(ctx, frente, iw, ih, z * 1.08, fx + dx * 0.5 + 0.004 * math.sin(t * 0.7), fy + dy * 0.5, dims)   # frente mais rápida
     else:
-        _pinta_camada(ctx, tras, iw, ih, z, fx, fy)
+        _pinta_camada(ctx, tras, iw, ih, z, fx, fy, dims)
     k = o.get("vinheta", 0.45)
-    if k > 0:
+    if k > 0 and dims is None:
         ch = ("vinheta", round(k, 3))
         if ch not in _CACHE:
             s, c = _lo(False, chave=ch)
@@ -816,6 +819,11 @@ def foto(ctx, pal, t, o, seed=1):
             g.add_color_stop_rgba(0, *INK, 0); g.add_color_stop_rgba(1, *INK, k)
             c.set_source(g); c.paint(); s.flush()
         _cola(ctx, _CACHE[ch])
+    elif k > 0:      # mundo largo: vinheta radial direta (sem o cache de baixa resolução da coluna)
+        cw, chh = dims
+        g = cairo.RadialGradient(cw / 2, chh * 0.5, chh * 0.30, cw / 2, chh * 0.5, chh * 0.85)
+        g.add_color_stop_rgba(0, *INK, 0); g.add_color_stop_rgba(1, *INK, k)
+        ctx.set_source(g); ctx.rectangle(0, 0, cw, chh); ctx.fill()
     ctx.restore()
 
 
@@ -828,7 +836,7 @@ _transicao_simples = transicao
 def _copia_alvo(ctx):
     s = _CACHE.get("snap")
     if s is None:
-        s = _CACHE["snap"] = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        s = _CACHE["snap"] = cairo.ImageSurface(cairo.FORMAT_ARGB32, TW, TH)
     c = cairo.Context(s); c.set_source_surface(ctx.get_target(), 0, 0); c.set_operator(cairo.OPERATOR_SOURCE); c.paint(); s.flush()
     return s
 
@@ -850,8 +858,8 @@ def transicao(ctx, nome, prev, u, pal, seed=1, opts=None):
         return _transicao_simples(ctx, nome, prev, u, pal, seed)
     opts = opts or {}
     bg, bg2, a1, a2, a3 = pal
-    px, py = opts.get("mergulho_em", [0.5, 0.4]); px *= W; py *= H
-    diag = math.hypot(max(px, W - px), max(py, H - py)) + 60
+    px, py = opts.get("mergulho_em", [0.5, 0.4]); px *= TW; py *= TH
+    diag = math.hypot(max(px, TW - px), max(py, TH - py)) + 60
     ctx.save(); ctx.identity_matrix()
     novo = _copia_alvo(ctx)
     if nome == "mergulho":

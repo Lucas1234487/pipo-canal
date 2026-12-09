@@ -29,13 +29,20 @@ LANG = (sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else MESTRE).lower()
 lang = "" if LANG == MESTRE else LANG
 suf = "_" + lang if lang else ""
 OUT = sys.argv[3] if len(sys.argv) > 3 else f"{WORK}/final_{LANG}.mp4"
-OW, OH, FPS = 1080, 1920, 30
+FPS = 30
 T = json.load(open(f"{WORK}/timing{suf}.json", encoding="utf-8"))
 FRAMES_LANG = f"{WORK}/frames_{lang}" if lang and os.path.isdir(f"{WORK}/frames_{lang}") else None
 E = json.load(open(f"{WORK}/events.json"))
 N = E["N"]
+# Formato (09/12): o render2d grava "formato" e "tela" no events.json só no 16:9; sem eles tudo é 1080x1920 como sempre.
+FORMATO = E.get("formato", "9:16")
+OW, OH = E.get("tela", [1080, 1920])
+if FORMATO == "16:9":   # zonas do motor_16x9.md: legenda y 0,80-0,93 (centro 0,865), fonte 64, largura máx 0,70; pílula em y 0,10
+    TAM, LARG, YF16, PIL_Y = 64, 0.70, 0.865, 0.10
+else:
+    TAM, LARG, YF16, PIL_Y = LEG.TAM, LEG.LARG_MAX, None, 0.155
 FONT = KIT + "/Fredoka-700.ttf"
-fcap = ImageFont.truetype(FONT, LEG.TAM)   # 60 px desde 07/12 (era 84; o Lucas achou grande demais)
+fcap = ImageFont.truetype(FONT, TAM)   # 60 px desde 07/12 (era 84; o Lucas achou grande demais)
 DARK = (26, 8, 36)
 YEL = (255, 214, 30)
 # Legenda dinâmica (07/12, kit/legenda.py): posição POR TRECHO e cores POR VÍDEO vêm do WORK/decupagem.json (sem ele: "baixo",
@@ -51,9 +58,9 @@ for l in T["lines"]:
         disp = toks[i] if i < len(toks) and len(toks) == len(l["words"]) else w
         words.append(dict(w=disp, s=s, e=s + du, end_line=(i == len(l["words"]) - 1)))
 chunks, cur = [], []
-_larg = lambda ws: sum(fcap.getlength(w["w"].upper()) + 4 * len(w["w"]) * LEG.TAM / 84 for w in ws) + 20 * (len(ws) - 1)
+_larg = lambda ws: sum(fcap.getlength(w["w"].upper()) + 4 * len(w["w"]) * TAM / 84 for w in ws) + 20 * (len(ws) - 1)
 for w in words:
-    if cur and _larg(cur + [w]) > OW * LEG.LARG_MAX:   # bloco largo demais: quebra em vez de encolher a legenda
+    if cur and _larg(cur + [w]) > OW * LARG:   # bloco largo demais: quebra em vez de encolher a legenda
         chunks.append(cur); cur = []
     cur.append(w)
     if len(cur) == 3 or w["w"][-1] in ".,!?:…" or w["end_line"]:
@@ -81,18 +88,21 @@ def draw_caption(img, t, fr=None):
     toks = [clean(w["w"]) for w in c]
     active = max([i for i, w in enumerate(c) if w["s"] <= t] or [0])
     sp = 20
-    TR = 4 * LEG.TAM / 84   # tracking: o "I" fino colava no T e no V ("TIVESSE" saia "TVESSE", ep019)
-    tl = lambda x, f: sum(f.getlength(ch) + TR * f.size / LEG.TAM for ch in x) - TR * f.size / LEG.TAM
+    TR = 4 * TAM / 84   # tracking: o "I" fino colava no T e no V ("TIVESSE" saia "TVESSE", ep019)
+    tl = lambda x, f: sum(f.getlength(ch) + TR * f.size / TAM for ch in x) - TR * f.size / TAM
     widths = [tl(x, fcap) for x in toks]
     total = sum(widths) + sp * (len(toks) - 1)
     font = fcap
-    if total > OW * LEG.LARG_MAX:   # encolhe se nao couber na zona segura
-        k = OW * LEG.LARG_MAX / total
-        font = ImageFont.truetype(FONT, int(LEG.TAM * k)); widths = [w * k for w in widths]; total *= k; sp *= k
-    yf = LEG.y_em(DECUP, c[0]["cs"])   # posição do trecho em que o BLOCO começa (o bloco não pula no meio)
-    if yf - LEG.MEIA < LEG.PILULA_FIM and any(a <= t < b for a, b, *_ in pills):
-        yf = LEG.TOPO                   # pílula no ar: a legenda desce para logo abaixo dela
-    cx = OW * LEG.x_centro(yf)
+    if total > OW * LARG:   # encolhe se nao couber na zona segura
+        k = OW * LARG / total
+        font = ImageFont.truetype(FONT, int(TAM * k)); widths = [w * k for w in widths]; total *= k; sp *= k
+    if YF16 is not None:               # 16:9: faixa fixa embaixo, centrada (a pílula fica em cima, sem colisão)
+        yf = YF16; cx = OW * 0.5
+    else:
+        yf = LEG.y_em(DECUP, c[0]["cs"])   # posição do trecho em que o BLOCO começa (o bloco não pula no meio)
+        if yf - LEG.MEIA < LEG.PILULA_FIM and any(a <= t < b for a, b, *_ in pills):
+            yf = LEG.TOPO                   # pílula no ar: a legenda desce para logo abaixo dela
+        cx = OW * LEG.x_centro(yf)
     x = cx - total / 2
     y = int(OH * yf)
     ST = LEG.CONTORNO
@@ -101,7 +111,7 @@ def draw_caption(img, t, fr=None):
         xx = x
         for ch in tk:
             letras.append((xx, ch, CORES["ativa"] if i == active else CORES["base"]))
-            xx += font.getlength(ch) + TR * font.size / LEG.TAM
+            xx += font.getlength(ch) + TR * font.size / TAM
         x += widths[i] + sp
     for xx, ch, _ in letras:      # todo o contorno antes do preenchimento (o contorno da letra seguinte riscava a anterior)
         d.text((xx, y), ch, font=font, fill=CORES["contorno"], stroke_width=ST, stroke_fill=CORES["contorno"], anchor="lm")
@@ -133,7 +143,7 @@ def draw_pill(img, t, fr=None):
             fsub = ImageFont.truetype(FONT, int(34 * sc)) if sub else None
             ws = d.textlength(sub, font=fsub) + 16 * sc if sub else 0   # unidade convertida: menor, ao lado, apagada
             h = int(92 * sc)
-            cx, cy = OW // 2, int(OH * 0.155)
+            cx, cy = OW // 2, int(OH * PIL_Y)
             box = (cx - (w + ws) / 2 - 36 * sc, cy - h / 2, cx + (w + ws) / 2 + 36 * sc, cy + h / 2)
             d.rounded_rectangle((box[0] + 7, box[1] + 9, box[2] + 7, box[3] + 9), radius=h // 2, fill=DARK)
             d.rounded_rectangle(box, radius=h // 2, fill=tuple(bg), outline=DARK, width=6)
@@ -221,11 +231,18 @@ w.writeframes((out * 32767).astype(np.int16).tobytes()); w.close()
 J = int(os.environ.get("PIPO_JOBS", str(max(1, os.cpu_count() or 1))))
 size = (N + J - 1) // J
 ranges = [(1 + i * size, min(N, (i + 1) * size)) for i in range(J) if 1 + i * size <= N]
+PARTES = "--partes" in sys.argv   # longo (09/12): um bloco por CAPÍTULO (WORK/capitulos.json), guardado como parte_capNN.mp4; áudio = uma mixagem só
+if PARTES:
+    caps = json.load(open(f"{WORK}/capitulos.json", encoding="utf-8"))
+    caps = caps["capitulos"] if isinstance(caps, dict) else caps
+    ini = [max(1, int(round(float(c["inicio"]) * FPS)) + 1) for c in caps]
+    ranges = [(a, (ini[i + 1] - 1) if i + 1 < len(ini) else N) for i, a in enumerate(ini)]
+    ranges = [(a, b) for a, b in ranges if a <= b]
 
 
 def encode_chunk(rg):
     a, b = rg
-    part = f"{WORK}/part{suf}_{a:04d}.mp4"
+    part = f"{WORK}/part{suf}_{a:04d}.mp4" if not PARTES else f"{WORK}/parte{suf}_cap{[x[0] for x in ranges].index(a):02d}.mp4"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-threads", "1", part], stdin=subprocess.PIPE)
     lay = {}
@@ -245,7 +262,7 @@ def encode_chunk(rg):
 
 
 from multiprocessing import Pool
-with Pool(len(ranges)) as pool:
+with Pool(min(J, len(ranges))) as pool:
     res = pool.map(encode_chunk, ranges)
 layout = {}
 lst = f"{WORK}/parts{suf}.txt"
@@ -261,8 +278,9 @@ r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", mixp, "-map"
                     "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", tmp])
 if r.returncode == 0:
     os.replace(tmp, OUT)
-    for part, _ in res:
-        os.remove(part)
+    if not PARTES:      # com --partes os parte_capNN.mp4 ficam (retomada e corte por capítulo)
+        for part, _ in res:
+            os.remove(part)
     print("OK", OUT)
 else:
     raise SystemExit("ffmpeg falhou na mixagem final")

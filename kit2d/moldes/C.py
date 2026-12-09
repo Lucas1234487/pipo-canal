@@ -21,12 +21,14 @@ import json, math, os, sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "kit"))
 import legenda as LEG  # noqa: E402  posição da legenda por trecho (07/12)
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import formato as FM  # noqa: E402  formato 9:16 (padrão) ou 16:9 (09/12)
 
 H = 1920.0
 W = 1080.0
 # Faixa da legenda: desde 07/12 a posição vem POR TRECHO do decupagem.json (kit/legenda.py). FAIXA_LEGENDA é só a do PADRÃO
 # ("baixo", y 0,76), para quem não tem decupagem; as checagens usam Molde.faixas_legenda(i), a faixa REAL de cada cena.
-FAIXA_LEGENDA = LEG.faixa(LEG.Y_PADRAO)          # y de tela onde não pode haver texto nem rosto
+FAIXA_LEGENDA = LEG.faixa(LEG.Y_PADRAO) if FM.FORMATO == "9:16" else (FM.ZONA["legenda"]["y0"], FM.ZONA["legenda"]["y1"])          # y de tela onde não pode haver texto nem rosto
 MARGEM_TETO = 0.06                    # nada pendurado acima disso (nem no teto)
 
 # ---------------------------------------------------------------- lugares prontos

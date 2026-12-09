@@ -13,11 +13,14 @@ import json, math, os, sys, time, unicodedata
 from multiprocessing import Pool
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import formato as FM
+if len(sys.argv) > 1 and os.path.isdir(sys.argv[1]):
+    FM.ativa_de_work(sys.argv[1])    # 16:9 nos longos (campo "formato" do cenas.json); sem o campo tudo fica como sempre
 import cairo
 import numpy as np
 from PIL import Image
 import estilo as E
-from estilo import W, H, FPS, clamp, ease_out_back, ease_in_back, ease_out, ease_in_out, hexc
+from estilo import W, H, TW, TH, FPS, clamp, ease_out_back, ease_in_back, ease_out, ease_in_out, hexc
 import biblioteca as B
 import cenarios2 as C2
 import fundos as F
@@ -242,10 +245,10 @@ class Elemento:
                 self.tr_get("_pop").base = 2.4; self.tr_get("_pop").add(t0, d * 0.5, 1, lambda x: x * x)
                 self.efeitos.append(("treme_cam", t0 + d * 0.5, {"dur": 0.25, "forca": 14}))
             elif j in ("desliza_esq", "desliza_dir"):
-                self.tr_get("_dx").base = -W * 1.1 if j == "desliza_esq" else W * 1.1
+                self.tr_get("_dx").base = -self.cena.cw * 1.1 if j == "desliza_esq" else self.cena.cw * 1.1
                 self.tr_get("_dx").add(t0, d, 0, lambda x: ease_out_back(x, 1.2))
             elif j in ("sobe", "desce", "cai"):
-                self.tr_get("_dy").base = H * 0.7 if j == "sobe" else -H * 0.7
+                self.tr_get("_dy").base = self.cena.ch * 0.7 if j == "sobe" else -self.cena.ch * 0.7
                 self.tr_get("_dy").add(t0, d, 0, (lambda x: 1 - abs(math.cos(x * math.pi * 1.5)) * (1 - x)) if j == "cai" else (lambda x: ease_out_back(x, 1.3)))
             elif j == "aparece":
                 self.tr_get("alpha").base = 0; self.tr_get("alpha").add(t0, d, 1)
@@ -254,7 +257,7 @@ class Elemento:
             if j == "pop":
                 self.tr_get("_pop").add(t0, d, 0, ease_in_back)
             elif j in ("desliza_esq", "desliza_dir"):
-                self.tr_get("_dx").add(t0, d, -W * 1.2 if j == "desliza_esq" else W * 1.2, lambda x: x * x)
+                self.tr_get("_dx").add(t0, d, -self.cena.cw * 1.2 if j == "desliza_esq" else self.cena.cw * 1.2, lambda x: x * x)
             else:
                 self.tr_get("alpha").add(t0, d, 0)
             self.tr_get("_vis").add(t0 + d, 1e-3, 0)
@@ -296,6 +299,9 @@ class Elemento:
 class Cena:
     def __init__(self, d, rel, desde, idx):
         self.d = d; self.idx = idx
+        self.mundo = FM.mundo_da_cena(d); self.cw, self.ch = FM.mundo_dims(self.mundo); self.base = FM.escala_base(self.mundo)
+        if self.mundo != "coluna":
+            d["_mundo_dims"] = (self.cw, self.ch)    # o fundo_foto (fundos.py) cobre o mundo largo, não a coluna
         self.t0 = rel.t(d.get("em", 0), desde)
         self.pal = E.paleta(d.get("paleta"))
         self.cam = {k: Trilha(v) for k, v in (("zoom", d.get("zoom", 1.0)), ("cx", d.get("cx", 0.5)), ("cy", d.get("cy", 0.5)), ("rot", 0.0), ("brilho", d.get("brilho", 1.0)))}
@@ -355,9 +361,9 @@ class Cena:
             if el is None:
                 raise SystemExit(f"cena {idx}: reação '{est}': alvo '{alvo}' não é id de elemento desta cena")
             st = el.estado(t0)
-            px, py = st["x"] + st["_dx"] / W, st["y"] + st["_dy"] / H
+            px, py = st["x"] + st["_dx"] / self.cw, st["y"] + st["_dy"] / self.ch
             if el.tipo in PERSONAGENS:   # mira no rosto, não na barriga
-                py -= {"pipo": 145, "humano": 255, "bicho": 90}[el.tipo] * st.get("escala", 1) / H
+                py -= {"pipo": 145, "humano": 255, "bicho": 90}[el.tipo] * st.get("escala", 1) / self.ch
         else:
             px, py = alvo
         r = {"estilo": est, "t0": t0, "dur": dur, "alvo": (px, py), "el": el.id if el else None,
@@ -445,6 +451,12 @@ def reacao_cam(r, u):
     return zm, w, sx, sy, fl
 
 
+def visivel(c, z):
+    """Fração do mundo da cena que a câmera mostra (largura, altura) com o zoom z. No 9:16 é 1/z nos dois eixos, como sempre."""
+    k = z * c.base
+    return min(1.0, TW / (k * c.cw)), min(1.0, TH / (k * c.ch))
+
+
 def camera(c, t, tr=None):
     tr = t if tr is None else tr
     z = c.cam["zoom"](t) * (1 + c.d.get("deriva", 0.025) * clamp((t - c.t0) / 4))
@@ -454,7 +466,8 @@ def camera(c, t, tr=None):
     if r:
         zm, w, dx, dy, flash = reacao_cam(r, u)
         z *= zm
-        px = clamp(r["alvo"][0], 0.5 / z, 1 - 0.5 / z); py = clamp(r["alvo"][1], 0.5 / z, 1 - 0.5 / z)   # não mostra fora do cenário
+        vx, vy = visivel(c, z)
+        px = clamp(r["alvo"][0], vx / 2, 1 - vx / 2); py = clamp(r["alvo"][1], vy / 2, 1 - vy / 2)   # não mostra fora do cenário
         cx += (px - cx) * w; cy += (py - cy) * w
     for tipo, t0, p in c.efeitos + [e for el in c.els for e in el.efeitos if e[0] == "treme_cam"]:
         u = t - t0
@@ -529,11 +542,11 @@ class Filme:
     def _cam_ctx(self, ctx, c, t, ox=0, oy=0):
         z, cx, cy, rot, sdx, sdy, _ = camera(c, t, t)
         ctx.identity_matrix(); ctx.translate(-ox, -oy)
-        ctx.translate(W / 2 + sdx, H / 2 + sdy); ctx.scale(z, z); ctx.rotate(math.radians(rot)); ctx.translate(-cx * W, -cy * H)
+        ctx.translate(TW / 2 + sdx, TH / 2 + sdy); ctx.scale(z * c.base, z * c.base); ctx.rotate(math.radians(rot)); ctx.translate(-cx * c.cw, -cy * c.ch)
 
     def _rosto_cena(self, c, t, limite):
         E.set_boil(int(t * FPS))
-        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, TW, TH); ctx = cairo.Context(surf)
         ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
         self._cam_ctx(ctx, c, t)
         self._rea = reacao_ativa(c, t)
@@ -553,8 +566,8 @@ class Filme:
             fb = boxes.get(B.id, {}).get("rosto")
             if not fb:
                 continue
-            x0, y0, x1, y1 = fb[0] * W, fb[1] * H, fb[2] * W, fb[3] * H
-            ix0, iy0, ix1, iy1 = max(0, int(x0)), max(0, int(y0)), min(W, int(x1) + 1), min(H, int(y1) + 1)
+            x0, y0, x1, y1 = fb[0] * TW, fb[1] * TH, fb[2] * TW, fb[3] * TH
+            ix0, iy0, ix1, iy1 = max(0, int(x0)), max(0, int(y0)), min(TW, int(x1) + 1), min(TH, int(y1) + 1)
             if ix1 - ix0 < 4 or iy1 - iy0 < 4:
                 continue
             gx, gy = np.meshgrid(np.arange(ix0, ix1) + 0.5, np.arange(iy0, iy1) + 0.5)
@@ -578,7 +591,7 @@ class Filme:
                         continue
                     bb = boxes.get(L.id)
                     if bb:                     # filtro barato: a caixa do elemento nem encosta no rosto
-                        if not any(v and v[0] * W < x1 and v[2] * W > x0 and v[1] * H < y1 and v[3] * H > y0 for v in bb.values()):
+                        if not any(v and v[0] * TW < x1 and v[2] * TW > x0 and v[1] * TH < y1 and v[3] * TH > y0 for v in bb.values()):
                             continue
                 lc.save(); lc.set_operator(cairo.OPERATOR_CLEAR); lc.paint(); lc.restore()
                 self._cam_ctx(lc, c, t, ix0, iy0)
@@ -630,8 +643,8 @@ class Filme:
             el = next((e for e in c.els if e.id == ref), None)
             if el is None:
                 raise SystemExit(f"fluxo: elemento '{ref}' não existe nesta cena")
-            st = el.estado(t); return st["x"] * W + st["_dx"], st["y"] * H + st["_dy"]
-        return ref[0] * W, ref[1] * H
+            st = el.estado(t); return st["x"] * c.cw + st["_dx"], st["y"] * c.ch + st["_dy"]
+        return ref[0] * c.cw, ref[1] * c.ch
 
     def quadro(self, fr, ctx, tex):
         t, frozen = self.tempo(fr)
@@ -658,7 +671,7 @@ class Filme:
     def ultimo_quadro(self, idx, t):
         """Último quadro da cena anterior (sem textura), guardado para a transição do corte."""
         if getattr(self, "_prev", (None,))[0] != idx:
-            surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cp = cairo.Context(surf)
+            surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, TW, TH); cp = cairo.Context(surf)
             cp.set_line_cap(cairo.LINE_CAP_ROUND); cp.set_line_join(cairo.LINE_JOIN_ROUND)
             E.set_boil(int(t * FPS))
             self.desenha_cena(cp, self.cenas[idx], t, t); surf.flush()
@@ -669,7 +682,7 @@ class Filme:
         z, cx, cy, rot, sdx, sdy, flash = camera(c, t, treal)
         rea, ru = reacao_ativa(c, treal)
         ctx.identity_matrix()
-        ctx.translate(W / 2 + sdx, H / 2 + sdy); ctx.scale(z, z); ctx.rotate(math.radians(rot)); ctx.translate(-cx * W, -cy * H)
+        ctx.translate(TW / 2 + sdx, TH / 2 + sdy); ctx.scale(z * c.base, z * c.base); ctx.rotate(math.radians(rot)); ctx.translate(-cx * c.cw, -cy * c.ch)
         caixas = {}
         self._rea = (rea, ru)
         self.camadas(ctx, c, t, caixas)
@@ -756,7 +769,7 @@ class Filme:
             if el.tipo == "fluxo":
                 self.fluxo(ctx, el, st, t, c); return
             if el.tipo == "bicho" and "x" in el.tr:   # velocidade (px/s) para o bicho andar sozinho quando se move
-                st["_vel"] = (el.tr["x"](t) - el.tr["x"](t - 0.05)) * W / 0.05
+                st["_vel"] = (el.tr["x"](t) - el.tr["x"](t - 0.05)) * c.cw / 0.05
             sx, sy, dx, dy, alpha, extra = efeitos_el(el, t)
             st.update(extra)
             rea, ru = getattr(self, "_rea", (None, 0))
@@ -767,7 +780,7 @@ class Filme:
                 return
             self.sombra_contato(ctx, el, st, a, dx, dy)
             ctx.save()
-            ctx.translate(st["x"] * W + st["_dx"] + dx, st["y"] * H + st["_dy"] + dy)
+            ctx.translate(st["x"] * c.cw + st["_dx"] + dx, st["y"] * c.ch + st["_dy"] + dy)
             ctx.rotate(math.radians(st.get("rot", 0)))
             s = st.get("escala", 1) * st["_pop"]
             if el.tipo in PERSONAGENS and st.get("respira", True):
@@ -824,7 +837,7 @@ class Filme:
         alt = max(0.0, -dy)                       # quanto pulou: a sombra encolhe e clareia
         enc = 1.0 / (1.0 + alt / 160.0)
         ctx.save()
-        ctx.translate(st["x"] * W + st["_dx"] + dx, st["y"] * H + st["_dy"])
+        ctx.translate(st["x"] * el.cena.cw + st["_dx"] + dx, st["y"] * el.cena.ch + st["_dy"])
         ctx.rotate(ang)
         ctx.scale(abs(s), abs(s))
         ctx.translate(hw * 0 + (st.get("_sombra_dx", 0)), by + el.d.get("sombra_dy", 0))
@@ -887,7 +900,7 @@ def halo_elemento(ctx, corpo, k, cor, t):
 
 
 def _vinheta(ctx, a, cor=(0, 0, 0)):
-    g = cairo.RadialGradient(W / 2, H * 0.45, H * 0.28, W / 2, H * 0.45, H * 0.78)
+    g = cairo.RadialGradient(TW / 2, TH * 0.45, TH * 0.28, TW / 2, TH * 0.45, TH * 0.78)
     g.add_color_stop_rgba(0, *cor, 0); g.add_color_stop_rgba(1, *cor, a)
     ctx.set_source(g); ctx.paint()
 
@@ -909,12 +922,12 @@ def reacao_tela(ctx, r, u, tr):
         _vinheta(ctx, 0.35 * k)
         if r["texto"] and u > 0.1:
             p = ease_out_back(clamp((u - 0.1) / 0.18), 2.0)
-            ctx.save(); ctx.translate(W / 2, H * r["texto_y"]); ctx.rotate(math.radians(-3)); ctx.scale(max(1e-3, p), max(1e-3, p))
+            ctx.save(); ctx.translate(TW / 2, TH * r["texto_y"]); ctx.rotate(math.radians(-3)); ctx.scale(max(1e-3, p), max(1e-3, p))
             ctx.select_font_face(E.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(88)
-            tw = min(ctx.text_extents(r["texto"])[2], W * 0.78)
+            tw = min(ctx.text_extents(r["texto"])[2], TW * 0.78)
             pts = E.pts_ret(-tw / 2 - 44, -78, tw + 88, 156, r=40)   # tarja escura: lê por cima de qualquer coisa
             E.forma(ctx, pts, E.INK, sombra=True, seed=7)
-            E.texto(ctx, r["texto"], 0, 0, 88, contorno=None, sombra=False, max_w=W * 0.78); ctx.restore()
+            E.texto(ctx, r["texto"], 0, 0, 88, contorno=None, sombra=False, max_w=TW * 0.78); ctx.restore()
     elif e == "triste":
         k = clamp(u / 0.3)
         _tinge(ctx, cairo.OPERATOR_HSL_SATURATION, (0.5, 0.5, 0.5), 0.8 * k)
@@ -937,11 +950,11 @@ def _linhas_impacto(ctx, k, semente):
     """Linhas de mangá vindo das bordas para o centro (o miolo fica livre). Trocam a cada 2 quadros."""
     import random
     rnd = random.Random(semente)
-    cx, cy = W / 2, H * 0.42
+    cx, cy = TW / 2, TH * 0.42
     n = 46
     for i in range(n):
         a = 2 * math.pi * (i + rnd.uniform(-0.35, 0.35)) / n
-        r0 = H * rnd.uniform(0.27, 0.36); r1 = H * 0.9; lg = rnd.uniform(8, 22)
+        r0 = TH * rnd.uniform(0.27, 0.36); r1 = TH * 0.9; lg = rnd.uniform(8, 22)
         ux, uy = math.cos(a), math.sin(a); nx, ny = -uy, ux
         ctx.move_to(cx + ux * r0, cy + uy * r0)
         ctx.line_to(cx + ux * r1 + nx * lg, cy + uy * r1 + ny * lg)
@@ -954,7 +967,7 @@ def _linhas_impacto(ctx, k, semente):
 def dev_box(ctx, b):
     pts = [ctx.user_to_device(x, y) for x, y in ((b[0], b[1]), (b[2], b[1]), (b[0], b[3]), (b[2], b[3]))]
     xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-    return [round(min(xs) / W, 4), round(min(ys) / H, 4), round(max(xs) / W, 4), round(max(ys) / H, 4)]
+    return [round(min(xs) / TW, 4), round(min(ys) / TH, 4), round(max(xs) / TW, 4), round(max(ys) / TH, 4)]
 
 
 # ======================= render =======================
@@ -965,7 +978,7 @@ def _init(work):
     E.garante_fonte()
     _F["filme"] = Filme(work)
     _F["tex"], _F["tex_buf"] = E.textura()
-    _F["surf"] = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    _F["surf"] = cairo.ImageSurface(cairo.FORMAT_ARGB32, TW, TH)
 
 
 def _render(args):
@@ -974,7 +987,7 @@ def _render(args):
     ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
     caixas = _F["filme"].quadro(fr, ctx, _F["tex"])
     surf.flush()
-    a = np.ndarray((H, W, 4), np.uint8, surf.get_data())
+    a = np.ndarray((TH, TW, 4), np.uint8, surf.get_data())
     Image.fromarray(a[..., 2::-1].copy()).save(destino % fr if "%" in destino else destino, compress_level=1)
     return fr, {"|".join(map(str, k[:2])): [v, k[2], k[3], k[4]] for k, v in caixas.items()}
 
@@ -984,6 +997,7 @@ def qa_cena(filme, boxes):
     "baixo" 0,72-0,80), fora da zona segura, textos sobrepostos. O compose fixa a posição pelo INÍCIO do bloco de palavras, que
     pode ter começado até ~1,2 s antes: protege as faixas de [t - 1,2, t]."""
     issues, out = [], {}
+    ZL, ZT = FM.ZONA["legenda"], FM.ZONA["texto"]; avisou = set()
     decup = LEG.carrega(getattr(filme, "work", None))
     janelas = [(r["t0"], r["t0"] + r["dur"]) for c in filme.cenas for r in c.reacoes]
     em_reacao = lambda fr: any(a <= (fr - 1) / FPS < b for a, b in janelas)
@@ -991,7 +1005,12 @@ def qa_cena(filme, boxes):
         out[fr] = {}
         textos = []
         t = (fr - 1) / FPS
-        fx = LEG.faixas_no_intervalo(decup, t - 1.2, t)
+        fx = LEG.faixas_no_intervalo(decup, t - 1.2, t) if FM.FORMATO == "9:16" else [(ZL["y0"], ZL["y1"])]   # 16:9: faixa fixa 0,80 a 0,93
+        if FM.FORMATO == "16:9":
+            cz = filme.cena_em(t)
+            if camera(cz, t, t)[0] < 0.999 and cz.idx not in avisou:
+                avisou.add(cz.idx)
+                issues.append({"tipo": "camera_fora_do_mundo", "alvo": f"cena{cz.idx}", "frame": fr, "msg": "zoom < 1 no 16:9 mostra fora do mundo (laterais vazias): proibido o plano geral em cenário vertical"})
         for nome, (b, tipo, entrou, pode) in bx.items():
             el, parte = nome.split("|")
             if parte == "rosto":
@@ -1005,7 +1024,7 @@ def qa_cena(filme, boxes):
                 vis_y = max([min(b[3], y1) - max(b[1], y0) for y0, y1 in fx] or [0])
                 if vis_y > 0.005:
                     issues.append({"tipo": "texto_na_faixa_legenda", "alvo": el, "frame": fr})
-                if b[0] < 0.03 or b[2] > 0.97 or b[1] < 0.07 or b[3] > 0.84:
+                if b[0] < ZT["x0"] or b[2] > ZT["x1"] or b[1] < ZT["y0"] or b[3] > ZT["y1"]:
                     issues.append({"tipo": "fora_zona_segura", "alvo": el, "frame": fr})
             elif parte == "corpo":
                 out[fr][el] = b
@@ -1030,6 +1049,8 @@ def eventos(filme):
     mus = filme.cfg.get("musica") or (filme.estilo.TRILHA if filme.estilo else "percussao")   # com estilo: musica ambiente do estilo
     ev = {"N": filme.N, "fps": FPS, "shots": shots, "cortes": shots, "sfx": sorted(sfx, key=lambda s: s[1]),
           "music": som(mus) if isinstance(mus, str) else mus, "pills": [], "motor": "kit2d"}
+    if FM.FORMATO != "9:16":     # o compose lê daqui o tamanho da tela e as zonas (9:16 não grava nada: events.json idêntico ao de sempre)
+        ev["formato"] = FM.FORMATO; ev["tela"] = [TW, TH]
     if filme.estilo and not filme.cfg.get("musica"):
         ev["music_ambiente"] = True    # ganho ambiente: -28 dB sob a voz, -22 dB sem voz (kit/audio_estilo.py)
     if filme.cfg.get("musica_inicio"):
@@ -1045,12 +1066,63 @@ def eventos(filme):
 
 
 def folha(paths, out, cols=8):
-    ims = [Image.open(p).resize((216, 384)) for p in paths]
+    fw, fh = (216, 384) if FM.FORMATO == "9:16" else (384, 216)
+    ims = [Image.open(p).resize((fw, fh)) for p in paths]
     rows = (len(ims) + cols - 1) // cols
-    sh = Image.new("RGB", (cols * 216, rows * 384))
+    sh = Image.new("RGB", (cols * fw, rows * fh))
     for i, im in enumerate(ims):
-        sh.paste(im, ((i % cols) * 216, (i // cols) * 384))
+        sh.paste(im, ((i % cols) * fw, (i // cols) * fh))
     sh.save(out, quality=85)
+
+
+def _arg(nome, padrao=None):
+    return sys.argv[sys.argv.index(nome) + 1] if nome in sys.argv else padrao
+
+
+def render_trecho(filme, work, J, t_ini):
+    """`render2d.py WORK --de T0 --ate T1 [--refaz]`: renderiza só os quadros do capítulo [T0, T1) (s), com a numeração GLOBAL do filme.
+    Pula o PNG que já existe (retomável se a cota de 5 h estourar). Grava o QA do trecho em WORK/qa/parte_A_B.json; `--fecha` junta tudo."""
+    de = float(_arg("--de", 0)); ate = float(_arg("--ate", filme.N / FPS))
+    a = int(round(de * FPS)) + 1; b = min(filme.N, int(round(ate * FPS)))
+    os.makedirs(f"{work}/frames", exist_ok=True); os.makedirs(f"{work}/qa", exist_ok=True)
+    todos = list(range(a, b + 1))
+    frs = [f for f in todos if "--refaz" in sys.argv or not os.path.exists(f"{work}/frames/f{f:04d}.png")]
+    boxes = {}
+    with Pool(J, _init, (work,)) as p:
+        for fr, bx in p.imap_unordered(_render, [(f, f"{work}/frames/f%04d.png") for f in frs], chunksize=8):
+            boxes[fr] = bx
+    ja = f"{work}/qa/parte_{a}_{b}.json"
+    if boxes or not os.path.exists(ja):      # trecho já renderizado antes: mantém o QA gravado
+        qa = qa_cena(filme, dict(sorted(boxes.items())))
+        json.dump(qa, open(ja, "w"))
+    print(f"OK trecho {de:g}-{ate:g} s: {len(frs)} quadros novos de {len(todos)} (quadros {a}-{b}) em {time.time() - t_ini:.1f} s, {J} processos")
+
+
+def fecha(filme, work, t_ini):
+    """`render2d.py WORK --fecha`: confere que todos os quadros existem, junta os QA dos trechos em qa_scene.json (+ rosto coberto por pixel) e grava o events.json."""
+    falta = [f for f in range(1, filme.N + 1) if not os.path.exists(f"{work}/frames/f{f:04d}.png")]
+    if falta:
+        raise SystemExit(f"faltam {len(falta)} quadros (ex.: {falta[:5]}): rode --de/--ate para os capítulos que faltam")
+    qa = {"motor": "kit2d", "issues": [], "boxes": {}}
+    for fn in sorted(os.listdir(f"{work}/qa")):
+        if fn.startswith("parte_") and fn.endswith(".json"):
+            q = json.load(open(f"{work}/qa/{fn}"))
+            qa["issues"] += q["issues"]; qa["boxes"].update(q["boxes"])
+    json.dump(eventos(filme), open(f"{work}/events.json", "w"), indent=1, ensure_ascii=False)
+    try:
+        qa["rosto_pixel"] = filme.rosto_coberto()
+        for r in qa["rosto_pixel"]:
+            qa["issues"].append({"tipo": "rosto_coberto", "alvo": f"{r['cobre']}>{r['rosto']}", "frame": int(round(r["t"] * FPS)) + 1, "frac": round(r["frac"], 3),
+                                 "grave": r["frac"] >= LIMITE_ROSTO_ERRO, "msg": f"cena {r['cena']}: '{r['cobre']}' cobre {r['frac']:.0%} do rosto de '{r['rosto']}'"})
+    except Exception as e:
+        qa["issues"].append({"tipo": "checagem_rosto_falhou", "alvo": f"{type(e).__name__}: {e}"[:120], "frame": 1})
+    json.dump(qa, open(f"{work}/qa_scene.json", "w"))
+    tipos = {}
+    for i in qa["issues"]:
+        tipos[(i["tipo"], i["alvo"])] = tipos.get((i["tipo"], i["alvo"]), 0) + 1
+    print(f"OK fechado: {filme.N} quadros ({filme.N / FPS:.1f} s), {len(qa.get('rosto_pixel', []))} rosto(s) coberto(s) em {time.time() - t_ini:.1f} s")
+    for (tp, al), n in sorted(tipos.items()):
+        print(f"  QA: {tp} {al}: {n} quadros")
 
 
 def main():
@@ -1093,6 +1165,12 @@ def main():
             for _ in p.imap_unordered(_render, [(f, f"{dest}/f%04d.png") for f in sorted(frs)], chunksize=8):
                 pass
         print(f"OK {len(frs)} de {filme.N} quadros em {lg} ({dest}) em {time.time() - t_ini:.1f} s")
+        return
+    if "--de" in sys.argv or "--ate" in sys.argv:
+        render_trecho(filme, work, J, t_ini)     # longo (09/12): só os quadros de [de, ate) em s, retomável; depois `--fecha`
+        return
+    if "--fecha" in sys.argv:
+        fecha(filme, work, t_ini)
         return
     os.makedirs(f"{work}/frames", exist_ok=True)
     for f in os.listdir(f"{work}/frames"):

@@ -10,6 +10,7 @@ Uso:
   python3 kit/dados.py video <pasta_da_fila>          registra/atualiza as características
   python3 kit/dados.py post <pasta> <rede> <id> <iso> <caminho>
   python3 kit/dados.py metrica <pasta> <rede> <janela> '<json com métricas>'
+  python3 kit/dados.py backfill                       preenche lang_audio, tema e compilados nas linhas antigas (09/12)
   python3 kit/dados.py tabela [saida.csv]              junta tudo numa tabela (1 linha por vídeo x rede x janela)
   python3 kit/dados.py analise                          comparação por característica (rodar na semanal; regressão na mensal)
 Métricas padrão (preencher as que a rede der): views, alcance, curtidas, comentarios, compartilhamentos,
@@ -44,6 +45,44 @@ def _upsert(nome, chave, novo):
     L = [l for l in _ler(nome) if not all(l.get(k) == novo.get(k) for k in chave)]
     L.append(novo)
     _escrever(nome, L)
+
+
+def _eh_longo(pasta):
+    return bool(re.search(r"_L[HCK]$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+
+
+def _n_capitulos(pasta):
+    try:
+        return len(json.load(open(os.path.join(pasta, "capitulos.json"), encoding="utf-8")).get("capitulos", [])) or None
+    except Exception:
+        return None
+
+
+def backfill():
+    """Preenche lang_audio, tema e compilados nas linhas antigas de videos.jsonl (09/12): lang_audio = en se a data é >= 08/12 ou o roteiro diz, senão pt;
+    tema = meta/roteiro da pasta da fila quando existir. Não mexe no que já tem valor. Devolve quantas linhas mudou."""
+    fila = os.path.join(RAIZ, "..", "fila")
+    L = _ler("videos.jsonl"); n = 0
+    for v in L:
+        antes = json.dumps(v, sort_keys=True)
+        pasta = os.path.join(fila, v["video"])
+        meta = rot = {}
+        for nome, alvo in (("meta.json", "meta"), ("roteiro.json", "rot")):
+            try:
+                x = json.load(open(os.path.join(pasta, nome), encoding="utf-8"))
+            except Exception:
+                x = {}
+            if alvo == "meta": meta = x
+            else: rot = x
+        if not v.get("lang_audio"):
+            v["lang_audio"] = "en" if idioma.nasce_en(pasta, meta, rot) else "pt"
+        if not v.get("tema"):
+            v["tema"] = meta.get("tema") or rot.get("tema") or (rot.get("pauta") or {}).get("tema") or v.get("titulo")
+        v.setdefault("compilados", [])
+        if json.dumps(v, sort_keys=True) != antes:
+            n += 1
+    _escrever("videos.jsonl", L)
+    return n
 
 
 def caracteristicas(pasta):
@@ -84,7 +123,9 @@ def caracteristicas(pasta):
         "voz_pt": rot.get("voz_pt"),
         "genero": (rot.get("contrato") or {}).get("genero"),
         "braco_horario": braco,
-        "formato": meta.get("formato", "short"),
+        "formato": meta.get("formato") or ("longo" if _eh_longo(pasta) else "short"),
+        "tipo_longo": (re.search(r"_(L[HCK])$", nome) or [None, None])[1],       # LH original história, LC original ciência, LK compilado (09/12)
+        "capitulos": _n_capitulos(pasta),
         "data": nome[:10],
         "pilar": m.group(1) if m else meta.get("pilar"),
         "aposta": meta.get("aposta") or rot.get("aposta"),
@@ -99,7 +140,7 @@ def caracteristicas(pasta):
         "duracao_s": dur,
         "horario": meta.get("horario_sugerido") or meta.get("horario"),
         "gancho": rot.get("gancho") or (rot.get("falas") or [{}])[0].get("texto") if isinstance(rot.get("falas"), list) else rot.get("gancho"),
-        "tema": meta.get("tema") or rot.get("tema"),
+        "tema": meta.get("tema") or rot.get("tema") or (rot.get("pauta") or {}).get("tema"),   # base do `compilado.py candidatos` (por tema)
         "emocao": meta.get("emocao") or rot.get("emocao"),
         "reconhecivel": meta.get("reconhecivel") or rot.get("reconhecivel"),
         "estilo_animacao": meta.get("estilo_animacao", "2D kit2d"),
@@ -155,7 +196,12 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
     if a[0] == "video":
-        c = caracteristicas(a[1]); _upsert("videos.jsonl", ["video"], c); print(json.dumps(c, ensure_ascii=False)[:400])
+        c = caracteristicas(a[1])
+        ant = next((v for v in _ler("videos.jsonl") if v.get("video") == c["video"]), {})
+        c["compilados"] = ant.get("compilados", [])     # em quais compilados o short entrou (kit/compilado.py)
+        _upsert("videos.jsonl", ["video"], c); print(json.dumps(c, ensure_ascii=False)[:400])
+    elif a[0] == "backfill":
+        print(backfill(), "linha(s) preenchida(s) (lang_audio, tema, compilados)")
     elif a[0] == "post":
         _upsert("posts.jsonl", ["video", "rede"], {"video": a[1].rstrip("/").split("/")[-1], "rede": a[2], "id": a[3], "publicado": a[4], "caminho": a[5]})
     elif a[0] == "metrica":

@@ -15,6 +15,7 @@ import json, os, re, subprocess, sys
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glob  # noqa: E402
 import idioma  # noqa: E402  virada para o inglês (07/12)
 
 LIMITES = {
@@ -249,7 +250,7 @@ def checa_idioma_en(R, pasta, m):
         else:
             R.falha(chave, f"sem {arq}: {como}, ou grave '{motivo}' no meta.json")
     up, upt = os.path.join(pasta, "upload.mp4"), os.path.join(pasta, "upload_pt.mp4")
-    if os.path.exists(up) and os.path.exists(upt):
+    if os.path.exists(up) and os.path.exists(upt) and str(m.get("formato", "short")) == "short":    # longo: checa_longo
         try:
             i1, i2 = ffprobe(up), ffprobe(upt)
             d1, d2 = float(i1.get("format", {}).get("duration", 0)), float(i2.get("format", {}).get("duration", 0))
@@ -267,9 +268,175 @@ def checa_idioma_en(R, pasta, m):
             R.aviso("upload_pt_tecnico", f"não conferi: {e}")
 
 
+# ---------------------------------------------------------------- LONGO (09/12; docs/sistema/longos/README.md)
+LIMITES_LONGO = {"duracao": (480.0, 720.0), "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
+                 "tela": {"LH": (1920, 1080), "LC": (1920, 1080), "LK": (1080, 1920)}, "titulo_max": 100, "titulo_ideal": 70,
+                 "capitulos": (4, 6), "fontes_min": 4}
+
+
+def eh_longo(pasta):
+    """Pasta de longo: AAAA-MM-DD_LH / _LC / _LK (original história, original ciência, compilado) ou com capitulos.json."""
+    return bool(re.search(r"_L[HCK]$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+
+
+def _tipo_longo(pasta):
+    m = re.search(r"_(L[HCK])$", os.path.basename(os.path.normpath(pasta)))
+    return m.group(1) if m else "LH"
+
+
+def checa_longo(pasta, R=None):
+    """Portão do longo. Mesmo espírito do `checa` dos shorts (veto, arquivos, vídeo, meta, fontes, idioma), com os números do longo:
+    16:9 1920x1080 (compilado 1080x1920), 8 a 12 min, <= 95 MB, 4 a 6 capítulos, licenças da mídia pronta validadas, decupagem de longo válida."""
+    R = R or Res()
+    tipo = _tipo_longo(pasta); L = LIMITES_LONGO
+    if os.path.exists(os.path.join(pasta, "segurar.json")):
+        R.falha("veto", "segurar.json presente: o Lucas vetou, não agendar")
+    for f in ["upload.mp4", "upload_pt.mp4", "meta.json", "fatos.md", "qa_claude.md", "capitulos.json"]:
+        ok = os.path.exists(os.path.join(pasta, f))
+        (R.ok if ok else R.falha)(f"arquivo:{f}", "" if ok else "faltando")
+    (R.ok if os.path.exists(os.path.join(pasta, "avaliacao_gemini.md")) else R.aviso)(
+        "arquivo:avaliacao_gemini.md", "" if os.path.exists(os.path.join(pasta, "avaliacao_gemini.md")) else "sem relatório do Gemini (cota/429?): vale só o QA-Claude, registre no handover")
+    tw, th = L["tela"].get(tipo, (1920, 1080))
+    durs = {}
+    for arq in ("upload.mp4", "upload_pt.mp4"):
+        pa = os.path.join(pasta, arq)
+        if not os.path.exists(pa):
+            continue
+        mb = os.path.getsize(pa) / 1e6
+        (R.ok if mb <= L["tamanho_max_mb"] else R.falha)(f"tamanho:{arq}", f"{mb:.1f} MB (máx {L['tamanho_max_mb']}: o GitHub recusa > 100 MB)")
+        info = ffprobe(pa)
+        v = [x for x in info.get("streams", []) if x.get("codec_type") == "video"]
+        a = [x for x in info.get("streams", []) if x.get("codec_type") == "audio"]
+        got = (v[0].get("width"), v[0].get("height")) if v else None
+        (R.ok if got == (tw, th) else R.falha)(f"resolucao:{arq}", f"{got} (esperado {tw}x{th})" if got != (tw, th) else f"{tw}x{th}")
+        (R.ok if a else R.falha)(f"audio:{arq}", "tem trilha" if a else "sem áudio")
+        dur = float(info.get("format", {}).get("duration", 0)); durs[arq] = dur
+        lo, hi = L["duracao"]
+        (R.ok if lo <= dur <= hi else R.falha)(f"duracao:{arq}", f"{dur:.0f} s ({dur / 60:.1f} min; longo = {lo / 60:.0f} a {hi / 60:.0f} min)")
+        if arq == "upload.mp4" and a:
+            lufs, pk = loudness(pa)
+            if lufs is not None:
+                (R.ok if abs(lufs - LIMITES["lufs_alvo"]) <= LIMITES["lufs_tol"] else R.aviso)("lufs", f"{lufs:.1f} LUFS (alvo {LIMITES['lufs_alvo']})")
+    if len(durs) == 2 and abs(durs["upload.mp4"] - durs["upload_pt.mp4"]) > 2.0:
+        R.falha("duracao_pt", f"EN {durs['upload.mp4']:.1f} s x PT {durs['upload_pt.mp4']:.1f} s: a versão PT tem que ter a mesma duração (±2 s)")
+    # inalterado depois de agendado (mesma regra dos shorts)
+    ag, up = os.path.join(pasta, "agendado.json"), os.path.join(pasta, "upload.mp4")
+    if os.path.exists(ag) and os.path.exists(up):
+        try:
+            h0 = json.load(open(ag, encoding="utf-8")).get("upload_sha256")
+        except Exception:
+            h0 = None
+        if h0:
+            (R.ok if h0 == sha256(up) else R.falha)("upload_inalterado", "igual ao agendado" if h0 == sha256(up) else "upload.mp4 mudou depois de agendado")
+    # meta
+    meta = {}
+    try:
+        meta = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
+    except Exception as e:
+        R.falha("meta.json", f"ilegível: {e}")
+    tit, desc, com = meta.get("titulo", ""), meta.get("descricao", ""), meta.get("comentario_fixado", "")
+    if not tit:
+        R.falha("titulo", "vazio")
+    elif len(tit) > L["titulo_max"]:
+        R.falha("titulo", f"{len(tit)} caracteres (máx {L['titulo_max']})")
+    else:
+        (R.ok if len(tit) <= L["titulo_ideal"] else R.aviso)("titulo", f"{len(tit)} caracteres")
+    (R.ok if com else R.falha)("comentario_fixado", com or "vazio")
+    tags = [t if t.startswith("#") else "#" + t for t in (meta.get("hashtags") or re.findall(r"#\w+", desc))]
+    if not any(t.lower() == "#pipopop" for t in tags):
+        R.falha("hashtags", "sem #PipoPop")
+    elif not (3 <= len(tags) <= 5):
+        R.aviso("hashtags", f"{len(tags)} hashtags (use 3-5)")
+    else:
+        R.ok("hashtags", " ".join(tags))
+    texto = " ".join([tit, desc, com]).lower()
+    for g in GENERICOS:
+        if g in texto:
+            R.aviso("interacao", f"pedido genérico '{g}' (GUARDRAILS §3.5)")
+    for pat in PROIBIDAS:
+        if re.search(pat, texto):
+            R.falha("tema_proibido", f"bate em '{pat}' (GUARDRAILS §1)")
+    (R.ok if str(meta.get("melhoria_aplicada", "")).strip() else R.falha)("melhoria_aplicada", "ok" if str(meta.get("melhoria_aplicada", "")).strip() else "meta.json sem 'melhoria_aplicada'")
+    if str(meta.get("formato", "")) not in ("longo", "long"):
+        R.falha("formato", "meta.json sem \"formato\": \"longo\" (separa as métricas de longo e de short)")
+    if idioma.nasce_en(pasta, meta):
+        checa_idioma_en(R, pasta, meta)
+    # horário: slot do longo da grade (terça 11:00 LC, sexta 13:00 LH, domingo 11:00 LK; 1 h antes no horário de verão dos EUA)
+    h = meta.get("horario_sugerido") or meta.get("horario")
+    if h:
+        try:
+            dt = datetime.fromisoformat(str(h).replace("Z", "+00:00"))
+            lg = slot_longo(dt)
+            hm = dt.strftime("%H:%M")
+            ok_h = bool(lg and lg[0] == hm and {"original_C": "LC", "original_H": "LH", "compilado": "LK"}.get(lg[1]) == tipo)
+            (R.ok if ok_h else R.falha)("horario", f"{hm} ({'slot do longo ' + tipo if ok_h else 'fora da grade dos longos (guardrails.LONGOS): ' + str(lg)})")
+        except Exception:
+            R.aviso("horario", f"não entendi '{h}'")
+    else:
+        R.falha("horario", "sem horário no meta.json (o longo tem slot fixo)")
+    # fontes (H e C: não ficção; 2 por fato central, mínimo geral)
+    fp = os.path.join(pasta, "fatos.md")
+    if os.path.exists(fp):
+        n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp, encoding="utf-8").read())))
+        (R.ok if n >= L["fontes_min"] else R.falha)("fontes", f"{n} links em fatos.md (mín {L['fontes_min']} no longo)")
+    # decupagem de longo (capítulos 4 a 6, colados, 8 a 12 min, cast, Pipo com arco, cortes marcados)
+    try:
+        import decupagem as _dc
+        df, dw, do = _dc.valida_longo(pasta)
+        for x in df:
+            R.falha("decupagem_longo", x[:200])
+        for x in dw:
+            R.aviso("decupagem_longo", x[:200])
+        if not df:
+            R.ok("decupagem_longo", f"{len(do)} checagem(ns) ok")
+    except Exception as e:
+        R.falha("decupagem_longo", f"não consegui validar: {type(e).__name__}: {e}")
+    # licenças da mídia pronta (09/12: validar ligado ao portão): decupagem com `midia` exige licencas.json válido
+    try:
+        import licencas as _lic
+        usa_midia = False
+        for dj in sorted(glob.glob(os.path.join(pasta, "decupagem_cap*.json"))):
+            if '"midia"' in open(dj, encoding="utf-8").read() or '"licenca_id"' in open(dj, encoding="utf-8").read():
+                usa_midia = True
+        existe = os.path.exists(os.path.join(pasta, "licencas.json"))
+        if existe:
+            erros = _lic.valida(_lic.carrega(pasta))
+            for e in erros:
+                R.falha("licencas", e)
+            if not erros:
+                R.ok("licencas", f"{len(_lic.carrega(pasta))} item(ns) com licença permitida")
+                cred = _lic.bloco_creditos(_lic.carrega(pasta))
+                if any(_lic.normaliza(i.get("licenca") or "").startswith("CC-BY") for i in _lic.carrega(pasta)) and "Credits:" not in desc:
+                    R.falha("licencas_credito", "há item CC BY mas a descrição do meta.json não tem o bloco 'Credits:' (python3 kit/licencas.py creditos <pasta>)")
+        elif usa_midia:
+            R.falha("licencas", "a decupagem usa `midia` mas não há licencas.json (kit/licencas.py adicionar)")
+        else:
+            R.ok("licencas", "sem mídia pronta (só animação do kit)")
+    except Exception as e:
+        R.falha("licencas", f"não consegui validar: {type(e).__name__}: {e}")
+    # roteiro: contrato_longo (gênero, narrador, sem loop, sem verbo de pedido)
+    rp = os.path.join(pasta, "roteiro.json")
+    if os.path.exists(rp):
+        try:
+            import contrato_roteiro as _cr
+            R_ = json.load(open(rp, encoding="utf-8"))
+            cf, cw, co = _cr.checa(R_, None, tipo[-1], "en")
+            for x in cf:
+                R.falha("contrato_longo", x[:200])
+            for x in cw:
+                R.aviso("contrato_longo", x[:200])
+            if not cf:
+                R.ok("contrato_longo", "ok")
+        except Exception as e:
+            R.aviso("contrato_longo", f"não consegui validar: {type(e).__name__}: {e}")
+    return R
+
+
 def checa(pasta, pilar=None):
     R = Res()
     nome = os.path.basename(os.path.normpath(pasta))
+    if eh_longo(pasta):
+        return checa_longo(pasta, R)       # portão do longo (09/12): 16:9, 8 a 12 min, licenças, capítulos
     if pilar is None:
         m = re.search(r"_([MHC])$", nome)
         pilar = m.group(1) if m else "_"

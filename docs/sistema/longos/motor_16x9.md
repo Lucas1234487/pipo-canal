@@ -1,5 +1,7 @@
 # Motor 16:9 no kit2d (item 1 do A FAZER dos longos)
 
+**STATUS 09/12: IMPLEMENTADO** (`kit2d/formato.py`, `render2d.py`, `fundos.py`, `estilo.py`, `kit/compose.py`, `kit/qa_check.py`; testes `kit/testes/test_formato.py`). Diferença do projeto abaixo: o mundo é POR CENA, não um só. `coluna` (1080x1920, todos os cenários antigos, zoom 1 = largura cheia, faixa de 607 px) e `largo` (3413x1920, mídia pronta em tela cheia), em vez de ampliar o mundo inteiro; assim os cenários/estilos/moldes antigos funcionam sem redesenho. Tipo C (cenário largo novo) segue pendente. Moldes C/M/H: só `FAIXA_LEGENDA` e `at()` conhecem o 16:9; o `valida()` deles continua vertical (no longo vale o QA do render2d). Regressão dos shorts: 8 shorts x 3 quadros (render2d) e 1 short inteiro (compose: vídeo, mix e layout) idênticos antes e depois do patch. Uso em `kit2d/CENAS.md`, "16:9".
+
 Projeto de 07/12. Base: `README.md` desta pasta, `nucleo_longo.md` (LX1, LN2, LM1-LM3), `juiz_longo.md` (decupagem por capítulo), `05_sonnet_operacao_pipeline.md` §2-3 e a leitura do motor (`kit2d/render2d.py`, `kit2d/estilo.py`, `kit2d/fundos.py`, `kit2d/moldes/`, `kit/compose.py`).
 
 ## Decisão

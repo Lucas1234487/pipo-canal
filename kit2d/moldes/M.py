@@ -14,7 +14,7 @@ Teste: python3 kit2d/testes/molde_M/teste_molde.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from moldes import C as _C
-from moldes.C import Molde, H, W, FAIXA_LEGENDA, LEG
+from moldes.C import Molde, H, W, FAIXA_LEGENDA, LEG, FM
 
 PX, PY = 1080.0, 1920.0
 BALCAO_TOPO = 1100          # y de mundo (px) do tampo do balcão
@@ -67,7 +67,7 @@ class MoldeM(Molde):
         return self.cam(z, cx, round(BALCAO_TOPO / PY - (topo - 0.5) / z, 4))
 
     def at(self, c, wx, wy):
-        return 0.5 + (wx / PX - c.cx) * c.z, 0.5 + (wy / PY - c.cy) * c.z
+        return 0.5 + (wx / PX - c.cx) * c.z, 0.5 + (wy / PY - c.cy) * c.z * FM.ky()
 
     def O(self, c, id, tipo, wx, wy, s=1.0, **kw):
         """Objeto com o APOIO em (wx, wy) em px de MUNDO (ou o centro, com parede=True); s = escala de mundo."""

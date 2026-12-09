@@ -11,6 +11,12 @@ WORK = sys.argv[1]
 lang = sys.argv[2] if len(sys.argv) > 2 else "pt"
 MP4 = f"{WORK}/final_{lang}.mp4"
 FAIL, WARN = [], []
+try:   # formato (09/12): o render2d grava "formato"/"tela" no events.json só no 16:9; sem eles é o vertical de sempre
+    _ev = json.load(open(f"{WORK}/events.json"))
+except (OSError, ValueError):
+    _ev = {}
+FORMATO = _ev.get("formato", "9:16"); TELA = tuple(_ev.get("tela", (1080, 1920)))
+H16 = FORMATO == "16:9"
 
 
 def inter(a, b):
@@ -67,11 +73,13 @@ for fr, L in lay.items():
     for p in pills:
         if cap and inter(cap, p) > 0:
             bad_overlap.append(int(fr))
-    for bx in [cap] + pills:
-        if bx and (bx[0] < 0.05 or bx[2] > 0.95 or bx[1] < 0.10 or bx[3] > 0.80):
+    for bx in ([cap] + pills) if not H16 else pills:   # 16:9: a legenda mora na faixa 0,80-0,93 (não é "zona segura de texto"); só as pílulas
+        if bx and (bx[0] < 0.05 or bx[2] > 0.95 or bx[1] < (0.05 if H16 else 0.10) or bx[3] > (0.78 if H16 else 0.80)):
             bad_safe.append(int(fr))
+    if H16 and cap and (cap[1] < 0.78 or cap[3] > 0.95 or cap[0] < 0.10 or cap[2] > 0.90):
+        bad_safe.append(int(fr))
     # legenda na coluna de botões dos Shorts (curtir/comentar/compartilhar): o compose desloca o bloco; se cair lá, reprova
-    if cap and cap[3] > LEG.BOTOES_Y and cap[2] > LEG.BOTOES_X:
+    if cap and not H16 and cap[3] > LEG.BOTOES_Y and cap[2] > LEG.BOTOES_X:
         bad_botoes.append(int(fr))
     # legenda em cima do rosto da Pipo (pega o quadro QA mais proximo)
     if cap and boxes3d:
@@ -127,8 +135,8 @@ if os.path.exists(MP4):
     pr = subprocess.run(["ffprobe", "-v", "0", "-show_entries", "stream=codec_type,width,height", "-show_entries", "format=duration", "-of", "json", MP4], capture_output=True, text=True)
     info = json.loads(pr.stdout)
     vs = [s for s in info["streams"] if s["codec_type"] == "video"]
-    if not vs or (vs[0]["width"], vs[0]["height"]) != (1080, 1920):
-        FAIL.append("resolucao diferente de 1080x1920")
+    if not vs or (vs[0]["width"], vs[0]["height"]) != TELA:
+        FAIL.append(f"resolucao diferente de {TELA[0]}x{TELA[1]}")
     if not any(s["codec_type"] == "audio" for s in info["streams"]):
         FAIL.append("sem audio")
     dur = float(info["format"]["duration"])
@@ -142,19 +150,21 @@ if os.path.exists(MP4):
     if "black_start" in bl:
         FAIL.append("trecho preto detectado")
     # folha de contato: 1 quadro a cada 1,5 s
-    n = max(1, int(dur / 1.5))
+    passo = max(1.5, dur / 100)      # longo (10 min): no máximo ~100 miniaturas
+    tw, th = (216, 384) if not H16 else (384, 216)
+    n = max(1, int(dur / passo))
     thumbs = []
     for i in range(n):
-        t = 0.2 + i * 1.5
+        t = 0.2 + i * passo
         out = f"/tmp/qa_{i}.jpg"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", MP4, "-frames:v", "1", "-vf", "scale=216:384", out])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", MP4, "-frames:v", "1", "-vf", f"scale={tw}:{th}", out])
         if os.path.exists(out):
             im = Image.open(out); ImageDraw.Draw(im).text((6, 6), f"{t:.1f}s", fill=(255, 255, 0)); thumbs.append(im)
-    cols = 8
+    cols = 8 if not H16 else 5
     rows = (len(thumbs) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * 216, rows * 384), (0, 0, 0))
+    sheet = Image.new("RGB", (cols * tw, rows * th), (0, 0, 0))
     for i, im in enumerate(thumbs):
-        sheet.paste(im, ((i % cols) * 216, (i // cols) * 384))
+        sheet.paste(im, ((i % cols) * tw, (i // cols) * th))
     sheet.save(f"{WORK}/qa_sheet_{lang}.jpg", quality=85)
 else:
     FAIL.append(f"{MP4} nao existe")

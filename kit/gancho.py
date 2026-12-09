@@ -83,7 +83,76 @@ def _falas(r):
     return out
 
 
+PALAVRAS_LONGO = (1000, 2100)     # 8 a 12 min a ~2,5 a 2,9 palavras/s (a calibrar com o 1º longo, README dos longos)
+ABERTURA_LONGO_S = 10             # a promessa vem até 0:10 (LX1): ~28 palavras no máximo na 1ª fala + 2ª
+
+
+def eh_longo(pasta):
+    """AAAA-MM-DD_LH | _LC | _LK, ou pasta com capitulos.json (09/12). Os shorts nunca passam por aqui."""
+    return bool(re.search(r"_L[HCK]$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+
+
+def checa_longo(pasta):
+    """Portão do roteiro de LONGO (nucleo_longo.md): contrato_longo, gancho de 10 s, voz EN/PT, tamanho do texto, pauta, decupagem de longo e licenças.
+    Sem a regra de 2 s dos shorts (A2) nem o loop. (falhas, avisos, oks)"""
+    falhas, avisos, oks = [], [], []
+    rp = os.path.join(pasta, "roteiro.json")
+    if not os.path.exists(rp):
+        return ["sem roteiro.json"], [], []
+    r = json.load(open(rp, encoding="utf-8"))
+    tipo = (re.search(r"_(L[HCK])$", os.path.basename(os.path.normpath(pasta))) or [None, "LH"])[1]
+    lang = "en" if idioma.nasce_en(pasta, {}, r) else "pt"
+    RG = REGRAS[lang]
+    falas = _falas(r)
+    if not falas:
+        return ["roteiro.json sem lines"], [], []
+    oks.append(f"longo {tipo}, idioma do roteiro: {lang}")
+    cp = os.path.join(pasta, "cenas.json")
+    cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
+    cf, cw, co = contrato_roteiro.checa(r, cenas, tipo[-1], lang)      # com contrato_longo desvia para checa_longo
+    falhas += cf; avisos += cw; oks += co
+    f0 = falas[0].strip()
+    if f0.lower().startswith(RG["proibido_inicio"]):
+        falhas.append(f"1ª fala começa com abertura morta ('{f0[:20]}...'): a promessa vem até 0:10")
+    prom = len(" ".join(falas[:2]).split())
+    (avisos if prom > 40 else oks).append(f"promessa nas 2 primeiras falas: {prom} palavras (~{prom / 2.8:.0f} s; a promessa tem que caber em {ABERTURA_LONGO_S} s)")
+    tot = sum(len(x.split()) for x in falas)
+    lo, hi = PALAVRAS_LONGO
+    (oks if lo <= tot <= hi else falhas).append(f"{tot} palavras na fala ({lo} a {hi} para 8 a 12 min)")
+    if any(m in falas[-1].lower() for m in RG["fecho_morto"]):
+        falhas.append("fecho morto na última fala (subscribe/bye): a tela final aponta o próximo vídeo")
+    if lang == "en":
+        for campo, lg in (("voz", "en"), ("voz_pt", "pt")):
+            v = r.get(campo) or (r.get("voice") if campo == "voz" else None)
+            if not v:
+                falhas.append(f'roteiro.json sem "{campo}" (kit/idioma.py VOZES {lg})')
+            elif not idioma.voz_valida(v, lg):
+                falhas.append(f'"{campo}" = {v} fora da lista de vozes {lg}')
+            else:
+                oks.append(f"{campo}: {v}")
+    import pauta as _pauta
+    pf, pw, po = _pauta.checa_roteiro(r, tipo[-1] if tipo[-1] in "HC" else "H")
+    falhas += pf; avisos += pw; oks += po
+    if os.path.exists(os.path.join(pasta, "capitulos.json")):
+        df, dw, do = decupagem.checa_pasta(pasta)
+        falhas += [f"decupagem: {x}" for x in df]; avisos += [f"decupagem: {x}" for x in dw]; oks += [f"decupagem: {x}" for x in do]
+        import glob as _g, licencas as _lic
+        usa = any('"licenca_id"' in open(d, encoding="utf-8").read() for d in _g.glob(os.path.join(pasta, "decupagem_cap*.json")))
+        if os.path.exists(os.path.join(pasta, "licencas.json")):
+            er = _lic.valida(_lic.carrega(pasta))
+            falhas += [f"licencas: {x}" for x in er]
+            if not er:
+                oks.append("licencas.json válido")
+        elif usa:
+            falhas.append("licencas: a decupagem usa mídia pronta mas não há licencas.json")
+    else:
+        avisos.append("sem capitulos.json ainda: o roteirista entrega a decupagem por capítulo na 2ª passada (juiz_longo.md)")
+    return falhas, avisos, oks
+
+
 def checa(pasta, pilar=None):
+    if eh_longo(pasta):
+        return checa_longo(pasta)
     falhas, avisos, oks = [], [], []
     rp = os.path.join(pasta, "roteiro.json")
     if not os.path.exists(rp):

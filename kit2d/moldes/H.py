@@ -60,7 +60,7 @@ class MoldeH(Molde):
         return self.pipo(cam, sx, sy, s, acoes=acoes, forma=forma, olhar=olhar, sobre=sobre, sombra_larg=1.2, **kw)
 
     def at(self, c, wx, wy):
-        return 0.5 + (wx / 1080.0 - c.cx) * c.z, 0.5 + (wy / 1920.0 - c.cy) * c.z
+        return 0.5 + (wx / 1080.0 - c.cx) * c.z, 0.5 + (wy / 1920.0 - c.cy) * c.z * _C.FM.ky()
 
     def camw(self, z, wx, wy):
         """Câmera centrada no ponto de MUNDO (wx, wy)."""
