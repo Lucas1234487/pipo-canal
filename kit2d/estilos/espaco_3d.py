@@ -79,6 +79,12 @@ def _cratera(ctx, x, y, rx, cores):
 
 def fundo(ctx, t, cena):
     lugar = (cena.get("lugar") or "lua")
+    if str(lugar).startswith("quarto"):      # C 09/12 (Voyager): quarto a noite com janela de estrelas (estilos/espaco_quarto.py)
+        import estilos.espaco_quarto as EQ
+        return EQ.fundo_quarto(ctx, t, cena)
+    if str(lugar).startswith("espaco"):      # vacuo profundo, sem chao
+        import estilos.espaco_quarto as EQ
+        return EQ.fundo_espaco(ctx, t, cena)
     solo = _SOLO.get(lugar if lugar in _SOLO else "lua")
     K.gradiente_v(ctx, -MARG, H + MARG, "#04051A", "#1C1450")
     _nebulosa(ctx, t); _estrelas(ctx, t)
@@ -140,3 +146,9 @@ def foguete_retro(ctx, st, t, pal, seed):
 
 OBJETOS = {"foguete_retro": foguete_retro}
 BASE_SOMBRA = {"foguete_retro": (0, 150)}
+
+
+# objetos e lugares `quarto`/`espaco` do C 09/12 (Voyager 1 a um dia-luz)
+import estilos.espaco_quarto as _EQ
+OBJETOS.update(_EQ.OBJETOS)
+BASE_SOMBRA.update(_EQ.BASE_SOMBRA)
