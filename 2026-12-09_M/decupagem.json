@@ -1,0 +1,1055 @@
+{
+ "pilar": "M",
+ "duracao_s": 23.06,
+ "estilo": "hq_quadrinho",
+ "legenda_cores": {
+  "ativa": "#5CE1FF",
+  "base": "#FFFFFF",
+  "contorno": "#14102E"
+ },
+ "legenda_cores_motivo": "HQ em vermelho/amarelo: ativa ciano contrasta com a paleta quente",
+ "cast": [
+  {
+   "id": "mae",
+   "nome": "Mom (Brazilian mom)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "blusa verde-água #3FB8A8, saia azul-marinho #2B3A67, avental vermelho #D7263D, cabelo preso",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, chapéu de detetive (chapeu_detetive); vira pipoca no T7",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.95,
+   "fala": "Your mom's money really multiplied.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.72
+     },
+     "estado": "arvorezinha de Natal acesa no canto, pisca-pisca"
+    },
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "punhos para cima, comemorando",
+     "expressao": "eufórica, boca aberta de alegria",
+     "olhar": "camera"
+    },
+    {
+     "id": "cedulas",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.42
+     },
+     "estado": "3 notas de papel voando acima das mãos dela (genéricas, sem marca)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "espiando por trás do pé da mesa",
+     "expressao": "desconfiada",
+     "olhar": "mae",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "IT WORKED?!",
+      "pt": "DEU CERTO?!"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "painel",
+     "em": 0.0
+    },
+    {
+     "som": "ding",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T10 volta aqui, corte seco)",
+   "foco_espectador": "a cara eufórica da mãe (para quem rever: o cadeado na última linha do cartaz da geladeira)",
+   "pipo": {
+    "onde": "no chão, à direita, longe do corpo da mãe",
+    "reacao": "semicerra os olhos, desconfiada"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede vazia abaixo da pílula de texto e acima da cabeça da mãe; Pipo no piso"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.95,
+   "fim": 4.94,
+   "fala": "It's not luck, it's a trap.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.5
+    }
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "punhos ainda para cima",
+     "expressao": "sorriso enorme",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "em_pe, braços cruzados",
+     "expressao": "séria",
+     "olhar": "mae",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "thump",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "mesma cozinha; a câmera fecha na mãe",
+   "foco_espectador": "o sorriso da mãe enquanto a voz diz 'trap'",
+   "pipo": {
+    "onde": "no chão, à direita",
+    "reacao": "cruza os braços e balança a cabeça 'não'"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia acima da cabeça da mãe; Pipo no piso e rosto da mãe no meio da tela"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 4.94,
+   "fim": 7.63,
+   "fala": "So a Christmas Pix table goes around Brazil:",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "post_tabela",
+     "tipo": "objeto",
+     "escala": 0.65,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "cartaz/post gigante flutuando como outdoor de HQ, gorro de Papai Noel no canto, linhas de setas brilhando (sem logo, sem marca, sem nome de banco)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.88
+     },
+     "pose": "inclinada para frente",
+     "expressao": "olhos brilhando",
+     "olhar": "post_tabela"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "sobrancelha levantada",
+     "olhar": "post_tabela",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 3.84
+    },
+    {
+     "som": "pagina",
+     "em": 3.9
+    }
+   ],
+   "liga_com": "painel novo: o post entra voando na mesma cozinha",
+   "foco_espectador": "o post com gorro de Natal",
+   "pipo": {
+    "onde": "no chão, à direita do post",
+    "reacao": "levanta uma sobrancelha"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "faixa vazia acima do post"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 7.63,
+   "fim": 9.51,
+   "fala": "send ten, get a hundred.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "post_tabela",
+     "tipo": "objeto",
+     "escala": 0.65,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "cartaz/post gigante flutuando como outdoor de HQ, gorro de Papai Noel no canto, linhas de setas brilhando (sem logo, sem marca, sem nome de banco)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.88
+     },
+     "pose": "mão no queixo, tentada",
+     "expressao": "tentada",
+     "olhar": "post_tabela"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "preocupada",
+     "olhar": "mae",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SEND 10 → GET 100",
+      "pt": "MANDA R$10 → RECEBE R$100"
+     },
+     "em": 6.35,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "in reais (R$)",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "painel",
+     "em": 6.3
+    }
+   ],
+   "liga_com": "mesmo painel do T3, câmera mais perto",
+   "foco_espectador": "a promessa 10 → 100",
+   "pipo": {
+    "onde": "no chão, à direita",
+    "reacao": "olha da mãe para o post, aflita"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "abaixo da pílula de texto e acima do post"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 9.51,
+   "fim": 11.87,
+   "fala": "Pix is Brazil's instant-payment system,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.88
+     },
+     "pose": "braço estendido, enviando",
+     "expressao": "animada",
+     "olhar": "moeda_10"
+    },
+    {
+     "id": "moeda_10",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.5
+     },
+     "estado": "moeda grande de HQ escrita '10'",
+     "movimento": {
+      "de": {
+       "x": 0.35,
+       "y": 0.5
+      },
+      "para": {
+       "x": 1.1,
+       "y": 0.3
+      },
+      "velocidade": "rapida",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "tensa",
+     "olhar": "moeda_10",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PIX = BRAZIL'S INSTANT-PAYMENT SYSTEM",
+      "pt": "PIX CAIU NA HORA"
+     },
+     "em": 8.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 8.7
+    }
+   ],
+   "liga_com": "volta à cozinha do T1",
+   "foco_espectador": "a moeda '10' saindo voando",
+   "pipo": {
+    "onde": "no chão, à direita",
+    "reacao": "acompanha a moeda com a cabeça"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede vazia abaixo da pílula e acima do rosto da mãe"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 11.87,
+   "fim": 13.52,
+   "fala": "and the hundred really lands.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.88
+     },
+     "pose": "dançando, mãos para cima",
+     "expressao": "radiante",
+     "olhar": "moeda_100"
+    },
+    {
+     "id": "moeda_100",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.45
+     },
+     "estado": "moeda maior escrita '100', brilhando",
+     "movimento": {
+      "de": {
+       "x": 1.1,
+       "y": 0.3
+      },
+      "para": {
+       "x": 0.38,
+       "y": 0.45
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "inchando (espiga estufada)",
+     "expressao": "preocupada",
+     "olhar": "moeda_100",
+     "estado": "forma espiga, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 10.9
+    }
+   ],
+   "liga_com": "mesma cozinha, a moeda volta maior",
+   "foco_espectador": "a moeda '100' chegando de verdade",
+   "pipo": {
+    "onde": "no chão, à direita",
+    "reacao": "começa a estufar, vai estourar"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia acima da cabeça da mãe; Pipo no piso e rosto da mãe no meio da tela"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 13.52,
+   "fim": 15.7,
+   "fala": "But that payout is bait.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.55,
+     "y": 0.55
+    }
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "painel de ação: fundo vermelho com raios de HQ",
+   "elementos": [
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "braços parados no meio da dança",
+     "expressao": "confusa",
+     "olhar": "anzol"
+    },
+    {
+     "id": "anzol",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.4
+     },
+     "estado": "anzol de pesca com a moeda '100' presa, sendo puxado para cima por uma linha",
+     "movimento": {
+      "de": {
+       "x": 0.45,
+       "y": 0.4
+      },
+      "para": {
+       "x": 0.45,
+       "y": -0.1
+      },
+      "velocidade": "rapida",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.92
+     },
+     "pose": "ESTOURA: vira pipoca no pico",
+     "expressao": "olhos arregalados",
+     "olhar": "anzol",
+     "estado": "forma espiga→pipoca, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BAIT!",
+      "pt": "ISCA!"
+     },
+     "em": 12.9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.35
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 12.9
+    },
+    {
+     "som": "pow",
+     "em": 12.95
+    }
+   ],
+   "liga_com": "painel escurece (fundo vermelho com raios); mesmo lugar",
+   "foco_espectador": "o anzol puxando a moeda: era isca",
+   "pipo": {
+    "onde": "no chão, à direita",
+    "reacao": "ESTOURA em pipoca no 'bait'"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "acima do balão BAIT! e da cabeça da mãe"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 15.7,
+   "fim": 18.46,
+   "fala": "Next she sends a thousand, and gets blocked.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "porta_aco",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "estado": "porta de aço de cofre fechando com tudo, cadeado gigante",
+     "movimento": {
+      "de": {
+       "x": 0.7,
+       "y": 0.2
+      },
+      "para": {
+       "x": 0.7,
+       "y": 0.8
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.88
+     },
+     "pose": "mãos na cabeça",
+     "expressao": "chocada, cara caindo",
+     "olhar": "porta_aco"
+    },
+    {
+     "id": "pilha_1000",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.6
+     },
+     "estado": "pilha gorda de notas com etiqueta '1,000'",
+     "movimento": {
+      "de": {
+       "x": 0.35,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.7,
+       "y": 0.5
+      },
+      "velocidade": "media",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.92
+     },
+     "pose": "pipoca, cobrindo os olhos",
+     "expressao": "aflita",
+     "olhar": "porta_aco",
+     "estado": "forma pipoca, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BLOCKED!",
+      "pt": "BLOQUEADA!"
+     },
+     "em": 16.2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.33
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 14.3
+    },
+    {
+     "som": "crash",
+     "em": 16.2
+    }
+   ],
+   "liga_com": "mesmo lugar, a porta de aço desce do alto",
+   "foco_espectador": "a porta batendo com o cadeado (eco do cadeado do cartaz)",
+   "pipo": {
+    "onde": "no chão, à direita, longe da porta e da mãe",
+    "reacao": "tapa os olhos com as mãos"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia acima da cabeça da mãe; Pipo no piso e rosto da mãe no meio da tela"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 18.46,
+   "fim": 22.02,
+   "fala": "So the sign: money that multiplies in minutes.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.65,
+     "y": 0.55
+    }
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.72
+     },
+     "estado": "arvorezinha de Natal acesa no canto, pisca-pisca"
+    },
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever); agora o cadeado brilha"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "em pé, mão no peito",
+     "expressao": "aliviada mas pensativa",
+     "olhar": "geladeira"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "apontando para o cartaz na geladeira",
+     "expressao": "esperta",
+     "olhar": "geladeira",
+     "estado": "forma pipoca, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MULTIPLIES IN MINUTES = SCAM",
+      "pt": "MULTIPLICA EM MINUTOS = GOLPE"
+     },
+     "em": 17.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 17.0
+    }
+   ],
+   "liga_com": "volta à cozinha do T1, mesmo enquadramento; câmera desliza para a geladeira",
+   "foco_espectador": "o cadeado na última linha do cartaz",
+   "pipo": {
+    "onde": "no chão, à direita da geladeira",
+    "reacao": "aponta o cadeado"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede vazia abaixo da pílula de texto e acima da cabeça da mãe; Pipo no piso"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 22.02,
+   "fim": 23.06,
+   "fala": "And that's why",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha brasileira em HQ (hq_quadrinho, painel tipo 'quarto' = interior quente; único lugar novo do vídeo)",
+   "luz": "noite de dezembro, luz amarela de cozinha, retícula de HQ",
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.72
+     },
+     "estado": "arvorezinha de Natal acesa no canto, pisca-pisca"
+    },
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "estado": "branca; branca; COLADO NELA o cartaz da 'tabela' (setas 10→100, 100→1.000...), a última linha (1,000 → 10,000) coberta por um CADEADO pequenininho (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "punhos voltando para cima (pose do T1)",
+     "expressao": "eufórica de novo",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "passa a mão no ar varrendo o post para fora, depois toca a aba do chapéu",
+     "expressao": "aliviada",
+     "olhar": "camera",
+     "estado": "forma pipoca, chapéu de detetive"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Would your mom spot it?",
+      "pt": "Sua mãe perceberia?"
+     },
+     "em": 19.45,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 19.5
+    },
+    {
+     "som": "pop",
+     "em": 20.2
+    }
+   ],
+   "liga_com": "mesmo quadro do T1 (corte seco para o T1)",
+   "foco_espectador": "a pergunta na tela e o gesto da Pipo",
+   "pipo": {
+    "onde": "no chão, à direita, igual ao T1",
+    "reacao": "suspiro aliviado ('phew', som próprio)",
+    "gesto_final": "varre o post para fora com a mão, solta um 'phew' e toca a aba do chapéu de detetive olhando a câmera (sem apontar botões)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede vazia abaixo da pílula de texto e acima da cabeça da mãe; Pipo no piso"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'And that's why' emenda em 'Your mom's money really multiplied'; mesma cozinha, mesmo enquadramento e a mãe já com os punhos para cima do T1"
+   }
+  }
+ ]
+}

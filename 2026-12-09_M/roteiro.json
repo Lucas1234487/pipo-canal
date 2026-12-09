@@ -1,0 +1,169 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-ChristopherNeural",
+ "rate": "+5%",
+ "pitch": "-2Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Christopher (firm, 'alert' tone) fits a scam warning and was not used on any M this week (Brian 07/12, Ava 08/12); Antonio (serious, PT-only) varies from yesterday's Francisca and reads 'Pix' safely.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Brazil's Christmas 'Pix table' scam: send 10, get 100 back. The first payout is real, and that's the bait for the big transfer.",
+ "titulo": "Her money really multiplied. It's a trap",
+ "titulo_pt": "O dinheiro dela multiplicou mesmo. Esse é o golpe",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#ScamAlert",
+  "#Brazil",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Golpe",
+  "#Pix",
+  "#Natal"
+ ],
+ "angulo": "First scam-alert where the money really arrives: the 'win' itself is the trap (bait payout), told as a comic-book con with the BLOCKED! panel.",
+ "aposta": "ousado",
+ "pauta": {
+  "tema": "Christmas 'Pix table' (tabela do Pix / Pix de Natal) money-multiplying scam in Brazil: R$10 -> R$100 bait, then R$1,000 and blocked",
+  "genero": "scam-alert",
+  "tendencia": {
+   "fonte": "Band 22/12/2025 'Entenda o golpe do Pix de Natal e os perigos das tabelas de investimento' (recurring end-of-year scam); InfinitePay blog 'Tabela do Pix' updated 07/10/2026; Santander blog 'Tabela do Pix: o golpe do momento'",
+   "sinal": "seasonal: the 'Pix de Natal' table reappears every December with the 13th salary in people's accounts (temas_0912 M2); medium signal, strong seasonality"
+  },
+  "opcoes": [
+   "M1 fake 12.12 sale store (too close to the 12.12 shopping M of 06/12)",
+   "M2 Christmas Pix table, send 10 get 100 (chosen)",
+   "M3 AI-cloned relative voice asking for Pix (already done on 01/12)"
+  ],
+  "escolha_motivo": "M2 is the only fresh one: M1 repeats the 12.12 theme of 06/12 and M3 repeats the voice-clone scam of 01/12. M2 has a real twist (the first payout is genuine, which is why people trust it) confirmed by Santander and InfinitePay, and it translates for Americans as a 'money flipping' scam.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "scam-alert",
+  "modificador": null,
+  "pra_quem_manda": "the mom, dad or grandma who believes anything a nice-looking post promises (and has the year-end bonus in the account)",
+  "pedido_pipo": "Pipo, in her detective hat, swipes the 'table' post away, lets out a relieved 'phew' sound and taps her hat brim toward the mom; screen: 'Would your mom spot it?'",
+  "detalhe_rever": "in frame 0 the 'table' poster on the fridge behind the cheering mom already has its last row (1,000 -> 10,000) covered by a tiny padlock: the block was there from the first second"
+ },
+ "loop": [
+  "So the sign: money that multiplies in minutes. And that's why",
+  "Your mom's money really multiplied. It's not luck, it's a trap."
+ ],
+ "tela_final": {
+  "en": "Would your mom spot it?",
+  "pt": "Sua mãe perceberia?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "IT WORKED?!",
+   "pt": "DEU CERTO?!"
+  },
+  {
+   "quando": "linha 2, o post da tabela",
+   "en": "SEND 10 → GET 100",
+   "sub": "in reais (R$)",
+   "pt": "MANDA R$10 → RECEBE R$100"
+  },
+  {
+   "quando": "linha 3",
+   "en": "PIX = BRAZIL'S INSTANT-PAYMENT SYSTEM",
+   "pt": "PIX CAIU NA HORA"
+  },
+  {
+   "quando": "linha 4, no estouro",
+   "en": "BAIT!",
+   "pt": "ISCA!"
+  },
+  {
+   "quando": "linha 4, fim",
+   "en": "BLOCKED!",
+   "pt": "BLOQUEADA!"
+  },
+  {
+   "quando": "linha 5",
+   "en": "MULTIPLIES IN MINUTES = SCAM",
+   "pt": "MULTIPLICA EM MINUTOS = GOLPE"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Would your mom spot it?",
+   "pt": "Sua mãe perceberia?"
+  }
+ ],
+ "estilo": "hq_quadrinho",
+ "estilos_candidatos": [
+  "hq_quadrinho",
+  "pipopop"
+ ],
+ "estilo_motivo": "Comic book: the con plays as panels with onomatopoeia ('BAIT!', 'BLOCKED!' in burst balloons), the mom's joy-to-shock reads instantly on mute, and it is new this week (recent M: papel_recortado, isometrico_lofi). Losing candidate: pipopop.",
+ "acessorio_pipo": "chapeu_detetive (detective hat: she is the one who spots the sign)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "Brazilian home kitchen at evening, Christmas tree in the corner, comic-book panel",
+   "acao": "FRAME 0: a mom (~40% of height) CHEERING with both fists up, a few paper bills fluttering; behind her, the 'table' poster taped to the fridge, last row hidden by a tiny padlock (rewatch detail). Pipo (espiga, detective hat) peeks from behind the fruit bowl, suspicious. 'IT WORKED?!' until 0.3 s. Hard cut. No phone screen in frame 0."
+  },
+  {
+   "linha": 1,
+   "lugar": "comic panel: a big flashy social post floating like a billboard, Santa hat on the post",
+   "acao": "the 'Christmas Pix table' with rows of arrows; 'SEND 10 → GET 100' big, 'in reais (R$)' small and faded; the mom leans in, eyes sparkling; Pipo raises an eyebrow."
+  },
+  {
+   "linha": 2,
+   "lugar": "same kitchen, split panel",
+   "acao": "a coin '10' zips out, a bigger '100' zips back with a 'DING!'; 'PIX = BRAZIL'S INSTANT-PAYMENT SYSTEM'; the mom dances; Pipo starts swelling, worried."
+  },
+  {
+   "linha": 3,
+   "lugar": "comic panel close-up, darker colors",
+   "acao": "a fishing hook pulls the '100' coin back like a lure; Pipo POPS on 'bait' (popcorn burst, 'BAIT!' balloon); the mom sends a fat '1,000' stack; a steel door slams with 'BLOCKED!'; her face drops."
+  },
+  {
+   "linha": 4,
+   "lugar": "back to the kitchen of frame 0, same framing",
+   "acao": "the poster on the fridge, Pipo (popcorn) points at the padlocked row; 'MULTIPLIES IN MINUTES = SCAM'; in the last ~1.5 s Pipo swipes the post away, 'phew', taps her hat brim; screen question; hard cut to frame 0. No fade, no end card."
+  }
+ ],
+ "lines": [
+  {
+   "text": "Your mom's money really multiplied. It's not luck, it's a trap.",
+   "pause": 0.12,
+   "shot": "FRAME 0: mom cheering in the kitchen, poster on the fridge with padlocked last row; 'IT WORKED?!'."
+  },
+  {
+   "text": "So a Christmas Pix table goes around Brazil: send ten, get a hundred.",
+   "pause": 0.1,
+   "shot": "flashy post with the table; 'SEND 10 → GET 100' + 'in reais (R$)' faded."
+  },
+  {
+   "text": "Pix is Brazil's instant-payment system, and the hundred really lands.",
+   "pause": 0.1,
+   "shot": "coin 10 out, coin 100 back with DING; mom dances; Pipo swelling."
+  },
+  {
+   "text": "But that payout is bait. Next she sends a thousand, and gets blocked.",
+   "pause": 0.1,
+   "shot": "hook pulls the 100 back; Pipo POPS on 'bait'; 1,000 stack goes; steel door 'BLOCKED!'."
+  },
+  {
+   "text": "So the sign: money that multiplies in minutes. And that's why",
+   "pause": 0.0,
+   "shot": "frame 0 framing; Pipo points at padlocked row, swipes the post away, 'phew'; 'Would your mom spot it?'; hard cut to frame 0."
+  }
+ ]
+}

@@ -1,0 +1,1314 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T1 Your mom's money really multiplied. (QUADRO 0: mae euforica de punhos para cima na cozinha, 3 notas voando; geladeira com o cartaz da tabela e o cadeadinho na ultima linha; arvorezinha acesa; Pipo detetive desconfiada no piso)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "arvore_natal",
+     "x": 0.1389,
+     "y": 0.7422,
+     "escala": 0.432,
+     "camada": "meio",
+     "acoes": [],
+     "altura": 560,
+     "luzes": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 0.6000000000000001,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 1.0,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 1.4000000000000001,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "cedulas",
+     "tipo": "cedulas_hq",
+     "x": 0.4231,
+     "y": 0.4167,
+     "escala": 0.8222,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.4231,
+        0.3854
+       ],
+       "dur": 2.95,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "notas voando acima das maos dela",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_deu",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "IT REALLY WORKED?!",
+      "pt": "DEU MESMO CERTO?!"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#D7263D"
+    }
+   ]
+  },
+  {
+   "em": 2.95,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T2 It's not luck, it's a trap. (zoom lento no rosto da mae sorridente; Pipo seria, balanca a cabeca 'nao')",
+   "zoom": 1.3,
+   "cx": 0.55,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.0500000000000003,
+       "faz": "pula",
+       "altura": 0.008
+      },
+      {
+       "em": 3.45,
+       "faz": "pula",
+       "altura": 0.008
+      },
+      {
+       "em": 3.8500000000000005,
+       "faz": "pula",
+       "altura": 0.008
+      },
+      {
+       "em": 4.25,
+       "faz": "pula",
+       "altura": 0.008
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.5500000000000003,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -4,
+       "dur": 0.3
+      },
+      {
+       "em": 3.95,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 4,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.1,
+     "boca": "reta",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.95,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 1.99
+    },
+    {
+     "em": 2.95,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.5
+     ],
+     "dur": 1.99
+    }
+   ]
+  },
+  {
+   "em": 4.94,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T3 So a Christmas Pix table goes around Brazil: (geral: post/cartaz gigante da tabela flutua como outdoor; a mae olha de olhos brilhando, Pipo levanta uma sobrancelha)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "post_tabela",
+     "tipo": "cartaz_post",
+     "x": 0.5185,
+     "y": 0.5365,
+     "escala": 0.5698,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.94,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "post gigante flutuando como outdoor de HQ",
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.2694,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.340000000000001,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 8,
+       "dur": 0.5
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "apaixonado",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 1.1,
+     "boca": "reta",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 4.94,
+     "faz": "zoom",
+     "para": 1.1,
+     "dur": 2.69
+    }
+   ]
+  },
+  {
+   "em": 7.63,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T4 send ten, get a hundred. (a mae com a mao no queixo, tentada, olhando o post; Pipo olha da mae para o post, aflita)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "post_tabela",
+     "tipo": "cartaz_post",
+     "x": 0.5185,
+     "y": 0.5365,
+     "escala": 0.5697,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "post gigante flutuando como outdoor de HQ",
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.2694,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "charmoso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.43,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.2,
+     "boca": "triste",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_10",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "SEND 10, GET 100",
+      "pt": "MANDA R$10, RECEBE R$100"
+     },
+     "tam": 49,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.75,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "in reais (R$)",
+      "pt": ""
+     },
+     "fundo": "#D7263D"
+    }
+   ]
+  },
+  {
+   "em": 9.51,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T5 Pix is Brazil's instant-payment system, (a mae de braco estendido envia a moeda '10' que voa para fora; Pipo acompanha com a cabeca)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3241,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D",
+     "aponta_para": [
+      0.5,
+      -0.12
+     ]
+    },
+    {
+     "id": "moeda_10",
+     "tipo": "moeda_hq",
+     "x": 0.5065,
+     "y": 0.5417,
+     "escala": 0.8065,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.51,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 10.67,
+       "faz": "move",
+       "para": [
+        1.3889,
+        0.4167
+       ],
+       "dur": 0.7,
+       "curva": "rapido"
+      }
+     ],
+     "flutua": "moeda de HQ saindo da mao dela",
+     "texto": "10",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7963,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.709999999999999,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_pix",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "PIX = BRAZIL'S\nINSTANT-PAYMENT SYSTEM",
+      "pt": "PIX CAIU NA HORA"
+     },
+     "tam": 45,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.55,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#D7263D"
+    }
+   ]
+  },
+  {
+   "em": 11.87,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T6 and the hundred really lands. (a moeda maior '100' brilha chegando na mao dela; a mae dança de alegria; Pipo estufa)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3796,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.33,
+       "faz": "pula",
+       "altura": 0.014
+      },
+      {
+       "em": 12.68,
+       "faz": "pula",
+       "altura": 0.014
+      },
+      {
+       "em": 13.03,
+       "faz": "pula",
+       "altura": 0.014
+      },
+      {
+       "em": 13.379999999999999,
+       "faz": "pula",
+       "altura": 0.014
+      },
+      {
+       "em": 13.73,
+       "faz": "pula",
+       "altura": 0.014
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "cima",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "moeda_100",
+     "tipo": "moeda_hq",
+     "x": 1.3889,
+     "y": 0.4167,
+     "escala": 1.0215,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.780000000000001,
+       "faz": "move",
+       "para": [
+        0.2778,
+        0.4115
+       ],
+       "dur": 0.5,
+       "curva": "rapido"
+      }
+     ],
+     "flutua": "moeda maior de HQ chegando de fora da tela",
+     "texto": "100",
+     "brilha": true,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.069999999999999,
+       "faz": "soco",
+       "forca": 0.04
+      },
+      {
+       "em": 12.349999999999998,
+       "faz": "soco",
+       "forca": 0.065
+      },
+      {
+       "em": 12.629999999999999,
+       "faz": "soco",
+       "forca": 0.09
+      },
+      {
+       "em": 12.909999999999998,
+       "faz": "soco",
+       "forca": 0.11500000000000002
+      },
+      {
+       "em": 13.189999999999998,
+       "faz": "soco",
+       "forca": 0.14
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    }
+   ]
+  },
+  {
+   "em": 13.52,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T7 But that payout is bait. (close: um anzol puxa a moeda '100' para cima por uma linha; a mae confusa de bracos parados; Pipo estoura em pipoca no pico)",
+   "zoom": 1.3,
+   "cx": 0.55,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.7,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "surpreso",
+       "dur": 0.2
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "cima",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "anzol",
+     "tipo": "anzol_hq",
+     "x": 0.6481,
+     "y": 0.5208,
+     "escala": 1.1373,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.5,
+       "faz": "move",
+       "para": [
+        0.6481,
+        -0.2604
+       ],
+       "dur": 0.8,
+       "curva": "rapido"
+      }
+     ],
+     "flutua": "anzol com a moeda '100' puxado por uma linha",
+     "texto": "100",
+     "linha": 2400,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7685,
+     "y": 0.7697,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.6,
+       "faz": "estoura"
+      }
+     ],
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_bait",
+     "tipo": "texto",
+     "x": 0.7038,
+     "y": 0.4346,
+     "texto": {
+      "en": "BAIT!",
+      "pt": "ISCA!"
+     },
+     "tam": 69,
+     "cor": "#D7263D",
+     "acoes": [
+      {
+       "em": 14.6,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#FFE14A"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.52,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 2.18
+    },
+    {
+     "em": 13.52,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.55
+     ],
+     "dur": 2.18
+    }
+   ]
+  },
+  {
+   "em": 15.7,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T8 Next she sends a thousand, and gets blocked. (porta de aco de cofre com cadeado gigante fecha com tudo; a mae de maos na cabeca; pilha de notas '1K' voa para a porta; Pipo pipoca tapa os olhos)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta_aco",
+     "tipo": "porta_aco_hq",
+     "x": 0.7037,
+     "y": 0.7214,
+     "escala": 0.9333,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.759999999999998,
+       "faz": "muda",
+       "prop": "alpha",
+       "para": 1.0,
+       "dur": 0.12
+      },
+      {
+       "em": 17.77,
+       "faz": "treme",
+       "dur": 0.45,
+       "forca": 18
+      }
+     ],
+     "sombra": false,
+     "alpha": 0.0
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.2685,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.83,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "neutro",
+       "dur": 0.2
+      },
+      {
+       "em": 17.77,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "maos_na_cabeca",
+       "dur": 0.1
+      },
+      {
+       "em": 17.77,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "surpreso",
+       "dur": 0.1
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "pilha_1000",
+     "tipo": "pilha_notas_hq",
+     "x": 0.3889,
+     "y": 0.7812,
+     "escala": 0.9954,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.43,
+       "faz": "move",
+       "para": [
+        0.5926,
+        0.7812
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "texto": "1K",
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8102,
+     "y": 0.7786,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.77,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.012
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_blk",
+     "tipo": "texto",
+     "x": 0.6538,
+     "y": 0.3692,
+     "texto": {
+      "en": "BLOCKED!",
+      "pt": "BLOQUEADA!"
+     },
+     "tam": 69,
+     "cor": "#D7263D",
+     "acoes": [
+      {
+       "em": 17.77,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#FFE14A"
+    }
+   ]
+  },
+  {
+   "em": 18.46,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T9 So the sign: money that multiplies in minutes. (a mae em pe, mao no peito, aliviada mas pensativa; o cadeadinho do cartaz na geladeira brilha; Pipo pipoca aponta o cadeado)",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "arvore_natal",
+     "x": 0.1389,
+     "y": 0.7422,
+     "escala": 0.432,
+     "camada": "meio",
+     "acoes": [],
+     "altura": 560,
+     "luzes": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.76,
+       "faz": "muda",
+       "prop": "u_cadeado",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.7786,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.66,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "apontando",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "sorriso",
+     "aponta_para": [
+      -0.9,
+      -0.55
+     ],
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_sinal",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.2907,
+     "texto": {
+      "en": "MULTIPLIES IN\nMINUTES = SCAM",
+      "pt": "MULTIPLICA EM\nMINUTOS = GOLPE"
+     },
+     "tam": 44,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 18.61,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#D7263D"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 18.46,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 3.56
+    },
+    {
+     "em": 18.46,
+     "faz": "pan",
+     "para": [
+      0.65,
+      0.55
+     ],
+     "dur": 3.56
+    }
+   ]
+  },
+  {
+   "em": 22.02,
+   "cenario": "cozinha",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "cozinha: cozinha brasileira em HQ (hq_quadrinho), noite de dezembro, luz amarela, janela escura, luzinhas de Natal, azulejo e piso de madeira",
+   "liga_com": "T10 And that's why (volta ao quadro 0: mesma cozinha e enquadramento, a mae ja de punhos para cima; Pipo pipoca aliviada olha a camera; pergunta na tela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore_natal",
+     "tipo": "arvore_natal",
+     "x": 0.1389,
+     "y": 0.7422,
+     "escala": 0.432,
+     "camada": "meio",
+     "acoes": [],
+     "altura": 560,
+     "luzes": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "geladeira",
+     "tipo": "geladeira_hq",
+     "x": 0.687,
+     "y": 0.7214,
+     "escala": 0.693,
+     "camada": "meio",
+     "acoes": [],
+     "u_cadeado": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.22,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#3FB8A8",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B38",
+     "avental": "#D7263D"
+    },
+    {
+     "id": "cedulas",
+     "tipo": "cedulas_hq",
+     "x": 0.4231,
+     "y": 0.4167,
+     "escala": 0.8222,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "notas voando acima das maos dela",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.7786,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 22.32,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.5,
+     "boca": "sorriso",
+     "sombra_larg": 2.2,
+     "acessorio": "chapeu_detetive"
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "Would your mom spot it?",
+      "pt": "Sua mãe perceberia?"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 22.12,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#D7263D"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "painel",
+   0.0,
+   0.5
+  ],
+  [
+   "ding",
+   0.3,
+   0.4
+  ],
+  [
+   "thump",
+   3.6500000000000004,
+   0.5
+  ],
+  [
+   "whoosh",
+   4.94,
+   0.4
+  ],
+  [
+   "pagina",
+   5.0,
+   0.4
+  ],
+  [
+   "painel",
+   7.63,
+   0.4
+  ],
+  [
+   "whoosh",
+   10.709999999999999,
+   0.4
+  ],
+  [
+   "ding",
+   12.13,
+   0.45
+  ],
+  [
+   "pop",
+   14.6,
+   0.5
+  ],
+  [
+   "pow",
+   14.65,
+   0.5
+  ],
+  [
+   "whoosh",
+   16.43,
+   0.4
+  ],
+  [
+   "crash",
+   17.77,
+   0.6
+  ],
+  [
+   "revela",
+   18.46,
+   0.4
+  ],
+  [
+   "whoosh",
+   22.02,
+   0.4
+  ],
+  [
+   "pop",
+   22.72,
+   0.4
+  ]
+ ],
+ "estilo": "hq_quadrinho"
+}

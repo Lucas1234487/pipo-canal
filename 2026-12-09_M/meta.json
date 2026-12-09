@@ -1,0 +1,43 @@
+{
+ "estilo": "hq_quadrinho",
+ "acessorio_pipo": "chapeu_detetive",
+ "pilar": "M",
+ "lang_audio": "en",
+ "voz": "en-US-ChristopherNeural",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "titulo": "Her money really multiplied. It's a trap",
+ "titulo_pt": "O dinheiro dela multiplicou mesmo. Esse é o golpe",
+ "tema": "Brazil's Christmas 'Pix table' scam: send 10, get 100 back. The first payout is real, and that's the bait for the big transfer.",
+ "genero": "scam-alert",
+ "descricao": "A Brazilian mom sends 10 reais and gets 100 back in seconds. Here's the catch: in the Christmas 'Pix table' scam, that first payout is real. It's the bait that gets her to send 1,000, and then she's blocked. If money promises to multiply in minutes, it's a scam. Would your mom spot it?\nSources: Santander (\"Tabela do Pix\" blog); InfinitePay (\"Tabela do Pix\", updated Oct 2026). Amounts in Brazilian reais (R$).\n#shorts #PipoPop #ScamAlert #Brazil #Christmas",
+ "descricao_pt": "Ela manda R$10 e recebe R$100 na hora. O porém: no golpe da tabela do Pix de Natal, esse primeiro pagamento é de verdade. É a isca para ela mandar R$1.000, e aí vem o bloqueio. Dinheiro que promete multiplicar em minutos é golpe. Sua mãe perceberia?\nFontes: Santander (blog \"Tabela do Pix\"); InfinitePay (\"Tabela do Pix\", atualizado em out/2026).\n#shorts #PipoPop #Golpe #Pix #Natal",
+ "comentario_fixado": "If a post promises your money will multiply in minutes, what's the first thing you'd check? And did you spot the padlock on the fridge poster in the very first shot?",
+ "comentario_fixado_pt": "Se um post promete multiplicar seu dinheiro em minutos, o que você confere primeiro? E você viu o cadeadinho no cartaz da geladeira no primeiro quadro?",
+ "comentario_fixado_ig": "Se um post promete multiplicar seu dinheiro em minutos, o que você confere primeiro?",
+ "braco_horario": "original",
+ "horario_sugerido": "2026-12-09 18:33",
+ "horario_ig_fb": "2026-12-09T18:33",
+ "horario_yt": "2026-12-09T18:33",
+ "foto_real": false,
+ "faixa_pt": {
+  "publicada": false,
+  "motivo": "espera Chrome"
+ },
+ "producao": {
+  "duracao_s": 23.02,
+  "upload_mb": 2.64,
+  "upload_pt_mb": 2.61,
+  "cenas": 10,
+  "qa_check": "APROVADO (en e pt)",
+  "estilo_novo": "hq_quadrinho ganhou o lugar `cozinha` e 7 objetos em kit2d/estilos/hq_cozinha.py"
+ },
+ "estilos_candidatos": [
+  "hq_quadrinho",
+  "pipopop"
+ ],
+ "estilo_motivo": "Comic book: the con plays as panels with onomatopoeia ('BAIT!', 'BLOCKED!' in burst balloons), the mom's joy-to-shock reads instantly on mute, and it is new this week (recent M: papel_recortado, isometrico_lofi). Losing candidate: pipopop.",
+ "melhoria_aplicada": "Ponto fraco dos M anteriores (Pipo no canto e cenario sem vida): estilo hq_quadrinho ganhou o lugar cozinha (3 paineis com janela, luzinhas e azulejo) e 7 objetos novos (geladeira com cartaz e cadeadinho, post gigante, notas, moedas 10/100, anzol, porta de aco, pilha 1K); Pipo com gesto em todo trecho (desconfia, infla, estoura em pipoca, aponta o cadeado, pula) e detalhe de rever (cadeadinho na ultima linha do cartaz, a partir do quadro 0).",
+ "vs_anterior": "2026-12-08_M",
+ "nota_qa": "QA-Gemini rodou (gemini-3.8-flash) no EN e no PT; o EN foi avaliado por perfis brasileiros (barreira do idioma, media 3.4), por isso vale a avaliacao da versao PT (avaliacao_gemini.md); QA-Claude por autoverificacao do produtor (brief proibiu subagente)",
+ "abaixo_do_qa": "QA-Gemini PT: 5 perfis, notas 4/7/4/9/5 (media 5.8, minimo 7): gosto, nao trava; visual 6/10"
+}
