@@ -1,0 +1,2088 @@
+{
+ "pilar": "H",
+ "duracao_s": 55.02,
+ "estilo": "massinha",
+ "nota_tempo": "tempos ESTIMADOS (2,8 palavras/s, lead 0,15); o produtor reancora no timing.json EN real sem mudar a composição.",
+ "lugar_novo": "campo_trigo_1932 (único): trigal de massinha + terra vermelha + cerca de arame; variações: varanda da casa, estrada de terra, açude, acampamento/barraca. Objetos: caminhão do exército 1932, metralhadora de tripé, caixas de munição, feno, barraca, calendário, prancheta, lampião, mesa, pote de moedas, chave inglesa.",
+ "elenco_novo": "emu: derivar de kit2d/raptor_peru.py (sem braços, sem garra, sem papada; pescoço longo azul-acinzentado, corpo de penas desgrenhadas); poses parado/anda/corre/bicando/olhando. Bandos = o mesmo emu repetido.",
+ "poses_pipo": "só em_pe, apontando (aponta_para), acenando e o estouro; continência = aponta_para [0.2,-1] (braço à aba do chapéu). Sem sentada, sem braços cruzados.",
+ "legenda_cores": {
+  "ativa": "#1EC8FF",
+  "base": "#FFFFFF",
+  "contorno": "#2A1206"
+ },
+ "legenda_cores_motivo": "vídeo amarelo-trigo, terra vermelha e cáqui: ciano na palavra ativa contrasta com o trigo; contorno marrom-escuro de massinha",
+ "cast": [
+  {
+   "id": "major",
+   "nome": "Major Meredith (genérico, não retrato)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "farda cáqui #A08B5B, quepe com aba, bigode, botas marrons",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "sargento",
+   "nome": "Sergeant",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "farda cáqui #A08B5B, chapéu de aba virada verde-oliva",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "artilheiro",
+   "nome": "Gunner",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "farda cáqui clara #B9A574, quepe, sem bigode",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "fazendeiro",
+   "nome": "Farmer",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "macacão azul desbotado #4E6A8F, camisa bege, chapéu de palha",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "esposa",
+   "nome": "Farmer's wife",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "vestido verde-claro #8DB58A, avental branco",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emu1",
+   "nome": "Emu (principal)",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas cinza-marrom #7A6A58",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emu2",
+   "nome": "Emu 2",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas marrom claro #8C7C68",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emu_capo",
+   "nome": "Emu on the truck hood (rewatch detail)",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas marrom escuro #5E5040",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emus_crista",
+   "nome": "Emu flock on the ridge (repeated)",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas alternadas",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emus_bando",
+   "nome": "Emu flock at the water hole",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas alternadas",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emus_corrida",
+   "nome": "Three running emus",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas alternadas",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "emu_poste",
+   "nome": "Emu on the fence post",
+   "especie": "bicho",
+   "escala_base": 1.0,
+   "roupa": "EMU NOVO derivado de kit2d/raptor_peru.py: corpo de penas desgrenhadas tipo esfregão, pescoço longo nu azul-acinzentado #8FA3B5, cabeça pequena, olhos grandes, bico curto, SEM braços/garra/papada, pernas longas cinza com 3 dedos; poses parado, anda, corre, bicando, olhando; penas marrom escuro #5E5040",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga até o estouro no T12, pipoca depois; chapeu_papel (jornal dobrado de lado, como bicorne de general de brinquedo)",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.35,
+   "fala": "You'd bet on the army. Not against these birds.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932 (LUGAR NOVO, único): trigal de massinha amarelo-ralo sobre terra vermelha seca, cerca de arame com mourões de madeira, horizonte baixo em y ~0,55, céu azul de massinha vazio em cima",
+   "luz": "dia claro, sol alto, sombras curtas",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "trigal de dia"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.6
+     },
+     "estado": "caminhão do exército de 1932, cáqui, parado no trigal, capô para a esquerda"
+    },
+    {
+     "id": "emu_capo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.47
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "especie": "bicho",
+     "acao": "EM PÉ, calmo, em cima do capô do caminhão (DETALHE DE REVER)"
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "metralhadora de tripé de massinha, parada, cano para o céu"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "chocado (queixo caído, olhos arregalados)",
+     "olhar": "emu2"
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "especie": "bicho",
+     "anda": true,
+     "movimento": {
+      "de": {
+       "x": 0.05,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "emu2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.8
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "especie": "bicho",
+     "anda": true,
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.72,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "surpresa (olhos arregalados)",
+     "olhar": "emu2",
+     "forma": "espiga",
+     "acao": "espia do meio do trigo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT THESE BIRDS",
+      "pt": "ESSAS AVES, NÃO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "squish",
+     "em": 0.0
+    },
+    {
+     "som": "tum",
+     "em": 1.56
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (mesmo enquadramento do T14)",
+   "foco_espectador": "o major pasmo com os emus passando; no fundo, o emu em cima do capô do caminhão (detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, à direita do major, no trigo (longe do corpo dele)",
+    "reacao": "espia do trigo com chapéu de papel de general, arregala os olhos"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.35,
+   "fim": 9.52,
+   "fala": "Because in nineteen thirty-two, Western Australia's wheat farmers, many of them war veterans, were barely getting by.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.45,
+     "y": 0.62
+    }
+   },
+   "lugar": "campo_trigo_1932: varanda de madeira da casa da fazenda na beira do trigal (mesmo lugar, outro ângulo)",
+   "luz": "dia, luz quente e cansada",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "varanda da casa da fazenda, trigo ralo à frente"
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "preocupado",
+     "olhar": "trigo",
+     "acao": "chapéu na mão, olha o trigo ralo"
+    },
+    {
+     "id": "esposa",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "preocupada",
+     "olhar": "fazendeiro"
+    },
+    {
+     "id": "caixote",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.86
+     },
+     "estado": "caixote de madeira, de apoio"
+    },
+    {
+     "id": "pote_moedas",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.73
+     },
+     "estado": "pote de vidro quase vazio, duas moedas, em cima do caixote"
+    },
+    {
+     "id": "medalha",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.42
+     },
+     "estado": "medalha da 1ª Guerra pendurada num prego da parede, balançando de leve"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "pote_moedas",
+     "forma": "espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WESTERN AUSTRALIA, 1932",
+      "pt": "OESTE DA AUSTRÁLIA, 1932"
+     },
+     "em": 3.52,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 3.42
+    }
+   ],
+   "liga_com": "corte seco do campo para a varanda da mesma fazenda",
+   "foco_espectador": "o pote quase vazio e a medalha: gente honesta em aperto (tom de carinho, nunca de piada)",
+   "pipo": {
+    "onde": "no chão, à direita do caixote",
+    "reacao": "olha o pote de moedas e murcha um pouco"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 9.52,
+   "fim": 14.12,
+   "fala": "But then about twenty thousand emus marched in from the dry outback and ate the wheat.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.6
+    }
+   },
+   "lugar": "campo_trigo_1932 (LUGAR NOVO, único): trigal de massinha amarelo-ralo sobre terra vermelha seca, cerca de arame com mourões de madeira, horizonte baixo em y ~0,55, céu azul de massinha vazio em cima",
+   "luz": "fim de tarde, céu laranja de massinha",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "trigal no fim de tarde, cerca de arame na crista"
+    },
+    {
+     "id": "emus_crista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.58
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "especie": "bicho",
+     "acao": "dezenas de emus (repetidos) despontam na crista e descem passando pela cerca",
+     "anda": true
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.8
+     },
+     "pose": "bicando",
+     "expressao": "feliz",
+     "olhar": "baixo",
+     "especie": "bicho",
+     "acao": "bica o trigo"
+    },
+    {
+     "id": "emu2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "bicando",
+     "expressao": "feliz",
+     "olhar": "baixo",
+     "especie": "bicho"
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.86
+     },
+     "pose": "maos_na_cabeca",
+     "expressao": "chocado",
+     "olhar": "emus_crista",
+     "acao": "o chapéu voa da cabeça"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.92
+     },
+     "pose": "apontando",
+     "expressao": "assustada",
+     "olhar": "emus_crista",
+     "forma": "espiga",
+     "aponta_para": [
+      -0.6,
+      -0.6
+     ]
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "~20,000 EMUS",
+      "pt": "~20 MIL EMUS"
+     },
+     "em": 9.81,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "boing",
+     "em": 9.65
+    },
+    {
+     "som": "tum",
+     "em": 11.78
+    }
+   ],
+   "liga_com": "mesmo trigal do T1, agora invadido",
+   "foco_espectador": "a crista cheia de emus e o trigo sendo comido",
+   "pipo": {
+    "onde": "no chão, canto direito, longe do emu2",
+    "reacao": "aponta a crista cheia de emus, boca aberta"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 14.12,
+   "fim": 20.14,
+   "fala": "So the farmers asked for help. The army sent three soldiers, two machine guns and ten thousand rounds.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932: estrada de terra na beira do trigal",
+   "luz": "dia claro",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "estrada de terra, trigal ao fundo, crista cheia de emus no horizonte"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.62
+     },
+     "estado": "caminhão do exército parado, caçamba aberta"
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiado",
+     "olhar": "major",
+     "acao": "olha o trio pequeno, depois a crista"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "confiante",
+     "olhar": "camera"
+    },
+    {
+     "id": "sargento",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "confiante",
+     "olhar": "camera",
+     "acao": "metralhadora no ombro"
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.8
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "acao": "segura caixa de munição"
+    },
+    {
+     "id": "caixas_municao",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "duas caixas de munição fechadas no chão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "confiante",
+     "olhar": "caixas_municao",
+     "forma": "espiga",
+     "acao": "empurra a caixa de munição (fica ao lado dela, nunca em corpo)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3 SOLDIERS · 2 GUNS · 10,000 ROUNDS",
+      "pt": "3 SOLDADOS · 2 METRALHADORAS · 10 MIL BALAS"
+     },
+     "em": 16.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 16.1
+    },
+    {
+     "som": "click",
+     "em": 17.02
+    },
+    {
+     "som": "click",
+     "em": 18.31
+    }
+   ],
+   "liga_com": "a ajuda chega pela estrada do mesmo trigal",
+   "foco_espectador": "só TRÊS soldados contra a crista cheia de emus",
+   "pipo": {
+    "onde": "no chão, à direita das caixas",
+    "reacao": "empurra a caixa e estufa o peito"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 20.14,
+   "fim": 25.44,
+   "fala": "But on day three, a thousand emus walked right into an ambush, and the gun jammed.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.65
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.65
+    }
+   },
+   "lugar": "campo_trigo_1932: bebedouro (açude de massinha) na beira do trigal",
+   "luz": "dia, luz dura",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "açude raso, fardo de feno na frente"
+    },
+    {
+     "id": "emus_bando",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "especie": "bicho",
+     "acao": "bando enorme chega ao açude; quando a arma trava, se espalha para todo lado, ileso"
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "agachado",
+     "expressao": "frustrado",
+     "olhar": "metralhadora",
+     "acao": "sacode a arma"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "pose": "maos_na_cabeca",
+     "expressao": "incrédulo",
+     "olhar": "emus_bando"
+    },
+    {
+     "id": "feno",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.92
+     },
+     "estado": "fardo de feno, esconderijo"
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.82
+     },
+     "estado": "metralhadora no tripé sobre o feno; solta UMA nuvem de massinha e TRAVA (fumacinha, mola saltando)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "nervosa",
+     "olhar": "metralhadora",
+     "forma": "espiga",
+     "acao": "cobre os olhos e espia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GUN JAMMED",
+      "pt": "A ARMA TRAVOU"
+     },
+     "em": 23.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tum",
+     "em": 23.26
+    },
+    {
+     "som": "click",
+     "em": 23.62
+    },
+    {
+     "som": "boing",
+     "em": 23.99
+    }
+   ],
+   "liga_com": "mesma tropa do T4, agora escondida",
+   "foco_espectador": "a nuvem única de massinha e os emus fugindo ilesos (nenhuma ave ferida)",
+   "pipo": {
+    "onde": "no chão, à direita do major, longe do corpo dele",
+    "reacao": "cobre os olhos e espia"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 25.44,
+   "fim": 28.62,
+   "fala": "So Major Meredith bolted a gun onto a truck.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.2
+   },
+   "lugar": "campo_trigo_1932: estrada de terra",
+   "luz": "dia",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "estrada de terra"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "estado": "metralhadora sendo parafusada na caçamba"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.86
+     },
+     "pose": "apontando",
+     "expressao": "orgulhoso",
+     "olhar": "caminhao",
+     "aponta_para": [
+      1,
+      -0.2
+     ]
+    },
+    {
+     "id": "chave_inglesa",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "estado": "chave inglesa grande de massinha no chão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "animada",
+     "olhar": "caminhao",
+     "forma": "espiga"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 26.05
+    },
+    {
+     "som": "click",
+     "em": 26.82
+    },
+    {
+     "som": "tum",
+     "em": 27.85
+    }
+   ],
+   "liga_com": "mesma estrada do T4",
+   "foco_espectador": "a arma presa no caminhão",
+   "pipo": {
+    "onde": "no chão à direita do caminhão",
+    "reacao": "bate palminha"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 28.62,
+   "fim": 32.22,
+   "fala": "But the emus outran it, and the ride was too bumpy to aim.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "acompanha",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.6
+    },
+    "alvo": "caminhao"
+   },
+   "lugar": "campo_trigo_1932: estrada de terra esburacada",
+   "luz": "dia, poeira vermelha",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "estrada esburacada, poeira"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.82
+     },
+     "estado": "sacolejando para cima e para baixo, poeira; metralhadora na caçamba apontando para todo lado"
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.7
+     },
+     "pose": "em_pe",
+     "expressao": "enjoado",
+     "olhar": "emus_corrida",
+     "acao": "em pé na caçamba (atrás), pulando a cada buraco, não consegue mirar"
+    },
+    {
+     "id": "emus_corrida",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.84
+     },
+     "pose": "corre",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "especie": "bicho",
+     "acao": "três emus correm ao lado e passam o caminhão com folga",
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.84
+      },
+      "para": {
+       "x": 0.95,
+       "y": 0.84
+      },
+      "velocidade": "rapida",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.58
+     },
+     "pose": "em_pe",
+     "expressao": "assustada",
+     "olhar": "emus_corrida",
+     "forma": "espiga",
+     "acao": "agarrada no teto da cabine (frente do caminhão; o artilheiro está na caçamba, atrás)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TOO SLOW",
+      "pt": "LENTO DEMAIS"
+     },
+     "em": 29.89,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "boing",
+     "em": 29.04
+    },
+    {
+     "som": "boing",
+     "em": 30.06
+    },
+    {
+     "som": "boing",
+     "em": 31.08
+    }
+   ],
+   "liga_com": "o caminhão do T6 sai em perseguição",
+   "foco_espectador": "os emus passando o caminhão",
+   "pipo": {
+    "onde": "no teto da cabine do caminhão (um móvel, não um corpo)",
+    "reacao": "se segura, o chapéu de papel pula"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio abaixo da pílula; a Pipo e o artilheiro estão abaixo de y ~0,45"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 32.22,
+   "fim": 34.6,
+   "fala": "So after six days, the army pulled out.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932: acampamento do exército na beira do trigal",
+   "luz": "fim de tarde",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "barraca de lona cáqui"
+    },
+    {
+     "id": "barraca",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.8
+     },
+     "estado": "sendo desmontada, lona caindo"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.62
+     },
+     "estado": "calendário de massinha num poste, folha virando para o 6"
+    },
+    {
+     "id": "sargento",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "desanimado",
+     "olhar": "barraca",
+     "acao": "enrola a lona"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "calendario",
+     "forma": "espiga",
+     "acao": "cabisbaixa, segura o chapéu de papel"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "RETREAT: DAY 6",
+      "pt": "RECUO: DIA 6"
+     },
+     "em": 32.58,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 32.42
+    }
+   ],
+   "liga_com": "a tropa desiste depois da perseguição",
+   "foco_espectador": "o calendário no 6",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "cabisbaixa"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 34.6,
+   "fim": 38.18,
+   "fala": "But the farmers wanted them back, so they returned for another month.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932: varanda da casa da fazenda (mesmo ângulo do T2)",
+   "luz": "dia",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "varanda da casa da fazenda"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.8
+     },
+     "estado": "entra de ré no quadro",
+     "movimento": {
+      "de": {
+       "x": 1.2,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.75,
+       "y": 0.8
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "acenando",
+     "expressao": "esperançoso",
+     "olhar": "caminhao",
+     "acao": "acena com uma carta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.92
+     },
+     "pose": "apontando",
+     "expressao": "animada",
+     "olhar": "caminhao",
+     "forma": "espiga",
+     "aponta_para": [
+      1,
+      -0.3
+     ]
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ROUND 2",
+      "pt": "SEGUNDO ROUND"
+     },
+     "em": 36.06,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 35.98
+    },
+    {
+     "som": "tum",
+     "em": 36.47
+    }
+   ],
+   "liga_com": "volta à varanda do T2: os mesmos fazendeiros pedem a volta",
+   "foco_espectador": "o caminhão voltando de ré",
+   "pipo": {
+    "onde": "no chão entre o fazendeiro e o caminhão",
+    "reacao": "aponta o caminhão chegando"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 38.18,
+   "fim": 42.62,
+   "fala": "So the major claimed nine hundred eighty-six emus. Ten rounds each.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932: dentro da barraca, à noite",
+   "luz": "noite, lampião quente",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "interior da barraca de lona"
+    },
+    {
+     "id": "caixas_vazias",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.8
+     },
+     "estado": "pilha de caixas de munição vazias"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "satisfeito",
+     "olhar": "prancheta",
+     "acao": "escreve o relatório"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.9
+     },
+     "estado": "mesa de campanha, tampo em y ~0,66"
+    },
+    {
+     "id": "prancheta",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.66
+     },
+     "estado": "prancheta com marcas de contagem (risquinhos) sobre a mesa, nenhuma ave desenhada"
+    },
+    {
+     "id": "lampiao",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.66
+     },
+     "estado": "aceso, sobre a mesa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiada",
+     "olhar": "prancheta",
+     "forma": "espiga",
+     "acao": "em cima da mesa, à direita do lampião, longe do major"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "986 CLAIMED · 10 ROUNDS EACH",
+      "pt": "986 ALEGADOS · 10 BALAS CADA"
+     },
+     "em": 39.09,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 39.09
+    }
+   ],
+   "liga_com": "fim do segundo mês, de noite",
+   "foco_espectador": "as marcas de contagem e a pilha de caixas vazias",
+   "pipo": {
+    "onde": "em cima da mesa (um móvel)",
+    "reacao": "sobrancelha levantada para os números"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T11",
+   "inicio": 42.62,
+   "fim": 45.88,
+   "fala": "But his verdict? These birds could face machine guns",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "campo_trigo_1932 (LUGAR NOVO, único): trigal de massinha amarelo-ralo sobre terra vermelha seca, cerca de arame com mourões de madeira, horizonte baixo em y ~0,55, céu azul de massinha vazio em cima",
+   "luz": "dia dourado",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "trigal dourado"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "respeitoso",
+     "olhar": "emu1",
+     "acao": "baixa a prancheta e encara o emu"
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "pose": "olhando",
+     "expressao": "julgando",
+     "olhar": "major",
+     "especie": "bicho",
+     "acao": "encara o major de volta, cabeça inclinada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "tensa",
+     "olhar": "emu1",
+     "forma": "espiga",
+     "acao": "INFLA (espiga estufando) em 'machine guns'"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tum",
+     "em": 44.1
+    }
+   ],
+   "liga_com": "do relatório para o campo: o major diante de um emu",
+   "foco_espectador": "o olho-no-olho entre o major e o emu",
+   "pipo": {
+    "onde": "no chão à direita do emu",
+    "reacao": "infla"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T12",
+   "inicio": 45.88,
+   "fim": 47.88,
+   "fala": "with the invulnerability of tanks.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.5
+   },
+   "lugar": "campo_trigo_1932 (LUGAR NOVO, único): trigal de massinha amarelo-ralo sobre terra vermelha seca, cerca de arame com mourões de madeira, horizonte baixo em y ~0,55, céu azul de massinha vazio em cima",
+   "luz": "dia dourado",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "trigal dourado"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "respeitoso",
+     "olhar": "emu1",
+     "acao": "acena com a cabeça, respeito"
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "pose": "parado",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "especie": "bicho",
+     "acao": "peito estufado; balão de pensamento com um TANQUE de massinha acima da cabeça"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "explodindo",
+     "olhar": "emu1",
+     "forma": "pipoca",
+     "acao": "ESTOURA em 'tanks' (espiga -> pipoca), confete de trigo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "\"THE INVULNERABILITY OF TANKS\"",
+      "pt": "\"INVULNERÁVEIS COMO TANQUES\""
+     },
+     "em": 46.04,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 46.04
+    },
+    {
+     "som": "pop",
+     "em": 47.15
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T11",
+   "foco_espectador": "o balão com o tanque e o estouro da Pipo",
+   "pipo": {
+    "onde": "no chão à direita do emu",
+    "reacao": "ESTOURA em 'tanks'"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T13",
+   "inicio": 47.88,
+   "fim": 51.98,
+   "fala": "So on December tenth, the army went home. The emus stayed.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.6
+    }
+   },
+   "lugar": "campo_trigo_1932: estrada de terra ao pôr do sol",
+   "luz": "pôr do sol laranja",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "estrada ao pôr do sol, cerca com mourões"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.6
+     },
+     "estado": "indo embora, poeira",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.1,
+       "y": 0.6
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "emu_poste",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.84
+     },
+     "pose": "parado",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "especie": "bicho",
+     "acao": "em cima de um mourão da cerca, peito estufado"
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "pose": "parado",
+     "expressao": "feliz",
+     "olhar": "caminhao",
+     "especie": "bicho"
+    },
+    {
+     "id": "emu2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "pose": "parado",
+     "expressao": "feliz",
+     "olhar": "caminhao",
+     "especie": "bicho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.92
+     },
+     "pose": "acenando",
+     "expressao": "rindo",
+     "olhar": "caminhao",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 10, 1932: ARMY OUT",
+      "pt": "10/12/1932: EXÉRCITO FORA"
+     },
+     "em": 48.56,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "squish",
+     "em": 50.56
+    }
+   ],
+   "liga_com": "a tropa vai embora pela mesma estrada",
+   "foco_espectador": "os emus ficando, um em cima do mourão",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "dá tchau para o caminhão"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu laranja vazio, abaixo da pílula e acima das cabeças dos emus"
+   }
+  },
+  {
+   "id": "T14",
+   "inicio": 51.98,
+   "fim": 55.02,
+   "fala": "So next time someone tells you firepower always wins,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "campo_trigo_1932 (LUGAR NOVO, único): trigal de massinha amarelo-ralo sobre terra vermelha seca, cerca de arame com mourões de madeira, horizonte baixo em y ~0,55, céu azul de massinha vazio em cima",
+   "luz": "dia claro, sol alto, sombras curtas (igual ao T1)",
+   "elementos": [
+    {
+     "id": "campo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     },
+     "estado": "trigal de dia"
+    },
+    {
+     "id": "caminhao",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.6
+     },
+     "estado": "caminhão do exército de 1932, cáqui, parado no trigal, capô para a esquerda"
+    },
+    {
+     "id": "emu_capo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.47
+     },
+     "pose": "parado",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "especie": "bicho",
+     "acao": "EM PÉ, calmo, em cima do capô do caminhão (DETALHE DE REVER)"
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "metralhadora de tripé de massinha, parada, cano para o céu"
+    },
+    {
+     "id": "major",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "chocado (queixo caído, olhos arregalados)",
+     "olhar": "emu2"
+    },
+    {
+     "id": "emu1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "especie": "bicho",
+     "anda": true,
+     "movimento": {
+      "de": {
+       "x": 0.05,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "emu2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.8
+     },
+     "pose": "anda",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "especie": "bicho",
+     "anda": true,
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.72,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.92
+     },
+     "pose": "apontando",
+     "expressao": "marota",
+     "olhar": "emu_capo",
+     "forma": "pipoca",
+     "aponta_para": [
+      0.2,
+      -1.0
+     ],
+     "acao": "vira para o emu do capô e faz CONTINÊNCIA (braço à aba do chapéu de papel); depois encara a câmera, sobrancelha levantada, sorriso torto"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the emu on the truck?",
+      "pt": "Você viu o emu no caminhão?"
+     },
+     "em": 53.64,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 52.62
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1, mesmo cenário e posições",
+   "foco_espectador": "o emu em cima do capô, agora apontado pela continência da Pipo",
+   "pipo": {
+    "onde": "no chão, à direita do major, no trigo",
+    "reacao": "continência para o emu do capô",
+    "gesto_final": "continência rígida para o emu do capô, depois sobrancelha levantada e sorriso torto para a câmera (sem fala, sem apontar para botões)"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu vazio de massinha, abaixo das pílulas e acima das cabeças (topo das cabeças ~0,48)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'firepower always wins,' emenda em 'You'd bet on the army.'; mesmo trigal, major, metralhadora e emu no capô do T1; corte seco, sem fade"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2997 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: dia - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (sol alto)",
+   "liga_com": "T1 You'd bet on the army. Not against these birds. (QUADRO 0: major chocado ao lado da metralhadora, emus passando, o emu no capo do caminhao ao fundo, Pipo espiando)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.5462,
+     "y": 0.5769,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [],
+     "espelha": true,
+     "sombra": true
+    },
+    {
+     "id": "emu_capo",
+     "tipo": "bicho",
+     "x": 0.7847,
+     "y": 0.4405,
+     "escala": 0.4033,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#5E5040",
+     "cor2": "#8A7A66",
+     "olhar": "camera",
+     "expressao": "neutro"
+    },
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.1923,
+     "y": 0.62,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.2538,
+        0.62
+       ],
+       "dur": 3.3,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir"
+    },
+    {
+     "id": "emu2",
+     "tipo": "bicho",
+     "x": 0.7308,
+     "y": 0.6354,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.8077,
+        0.6354
+       ],
+       "dur": 3.3,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir"
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.4692,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "metralhadora",
+     "x": 0.7077,
+     "y": 0.7923,
+     "escala": 1.1519,
+     "camada": "topo",
+     "acoes": [],
+     "angulo": -0.2,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8077,
+     "y": 0.801,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_not",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "NOT THESE BIRDS",
+      "pt": "ESSAS AVES, NÃO"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.35,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: varanda - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (varanda da casa, luz quente e cansada)",
+   "liga_com": "T2 Western Australia's wheat farmers, many of them war veterans, were barely getting by. (varanda de madeira, fazendeiro e esposa preocupados, pote de moedas quase vazio, medalha no prego)",
+   "zoom": 1.2,
+   "cx": 0.45,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "medalha",
+     "tipo": "medalha",
+     "x": 0.3667,
+     "y": 0.57,
+     "escala": 0.5378,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "medalha num prego da parede",
+     "sombra": false
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "humano",
+     "x": 0.2833,
+     "y": 0.7792,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.35,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#4E6A8F",
+     "calca": "#4E6A8F",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "rala",
+     "bone": "#D9C28A"
+    },
+    {
+     "id": "esposa",
+     "tipo": "humano",
+     "x": 0.4667,
+     "y": 0.7792,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#8DB58A",
+     "calca": "#8DB58A",
+     "sapato": "#4A3626",
+     "manga": "curta",
+     "avental": true
+    },
+    {
+     "id": "caixote",
+     "tipo": "caixote",
+     "x": 0.675,
+     "y": 0.92,
+     "escala": 1.3442,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "pote",
+     "tipo": "pote_moedas",
+     "x": 0.675,
+     "y": 0.8377,
+     "escala": 0.968,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7833,
+     "y": 0.9485,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.1,
+     "boca": "triste",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_wa",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.3404,
+     "texto": {
+      "en": "WESTERN AUSTRALIA, 1932",
+      "pt": "OESTE DA AUSTRÁLIA, 1932"
+     },
+     "tam": 50,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.5500000000000003,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.35,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 6.17
+    }
+   ]
+  },
+  {
+   "em": 9.52,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: tarde - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (fim de tarde, ceu laranja)",
+   "liga_com": "T3 About twenty thousand emus marched in from the dry outback and ate the wheat. (por do sol laranja; dezenas de emus despontam na crista e descem pela cerca; dois bicam o trigo; fazendeiro de maos na cabeca)",
+   "zoom": 1.0,
+   "cx": 0.4,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "crista0",
+     "tipo": "bicho",
+     "x": 0.0,
+     "y": 0.6742,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.82,
+       "faz": "move",
+       "para": [
+        -0.05,
+        0.7142
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista1",
+     "tipo": "bicho",
+     "x": 0.06,
+     "y": 0.6862,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.97,
+       "faz": "move",
+       "para": [
+        0.01,
+        0.7262
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista2",
+     "tipo": "bicho",
+     "x": 0.12,
+     "y": 0.6982,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.12,
+       "faz": "move",
+       "para": [
+        0.07,
+        0.7382
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista3",
+     "tipo": "bicho",
+     "x": 0.18,
+     "y": 0.6742,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.27,
+       "faz": "move",
+       "para": [
+        0.13,
+        0.7142
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista4",
+     "tipo": "bicho",
+     "x": 0.24,
+     "y": 0.6862,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.42,
+       "faz": "move",
+       "para": [
+        0.19,
+        0.7262
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista5",
+     "tipo": "bicho",
+     "x": 0.3,
+     "y": 0.6982,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.57,
+       "faz": "move",
+       "para": [
+        0.25,
+        0.7382
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista6",
+     "tipo": "bicho",
+     "x": 0.36,
+     "y": 0.6742,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.72,
+       "faz": "move",
+       "para": [
+        0.31,
+        0.7142
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista7",
+     "tipo": "bicho",
+     "x": 0.42,
+     "y": 0.6862,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.87,
+       "faz": "move",
+       "para": [
+        0.37,
+        0.7262
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista8",
+     "tipo": "bicho",
+     "x": 0.48,
+     "y": 0.6982,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.02,
+       "faz": "move",
+       "para": [
+        0.43,
+        0.7382
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista9",
+     "tipo": "bicho",
+     "x": 0.54,
+     "y": 0.6742,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.17,
+       "faz": "move",
+       "para": [
+        0.49,
+        0.7142
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista10",
+     "tipo": "bicho",
+     "x": 0.6,
+     "y": 0.6862,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.32,
+       "faz": "move",
+       "para": [
+        0.55,
+        0.7262
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista11",
+     "tipo": "bicho",
+     "x": 0.66,
+     "y": 0.6982,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.47,
+       "faz": "move",
+       "para": [
+        0.61,
+        0.7382
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista12",
+     "tipo": "bicho",
+     "x": 0.72,
+     "y": 0.6742,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.62,
+       "faz": "move",
+       "para": [
+        0.67,
+        0.7142
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista13",
+     "tipo": "bicho",
+     "x": 0.78,
+     "y": 0.6862,
+     "escala": 0.242,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.77,
+       "faz": "move",
+       "para": [
+        0.73,
+        0.7262
+       ],
+       "dur": 4.5,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.28,
+     "y": 0.8408,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "bicando",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "expressao": "feliz",
+     "olhar": "baixo"
+    },
+    {
+     "id": "emu2",
+     "tipo": "bicho",
+     "x": 0.58,
+     "y": 0.8608,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "bicando",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "expressao": "feliz",
+     "olhar": "baixo"
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "humano",
+     "x": 0.07,
+     "y": 0.8192,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.12,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "surpreso",
+       "dur": 0.2
+      }
+     ],
+     "pose": "maos_na_cabeca",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#4E6A8F",
+     "calca": "#4E6A8F",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "rala",
+     "bone": "#D9C28A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.78,
+     "y": 1.0002,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "aponta_para": [
+      -0.6,
+      -0.6
+     ],
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_20",
+     "tipo": "texto",
+     "x": 0.5109,
+     "y": 0.25,
+     "texto": {
+      "en": "~20,000 EMUS",
+      "pt": "~20 MIL EMUS"
+     },
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.02,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.52,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.6
+     ],
+     "dur": 4.6
+    }
+   ]
+  },
+  {
+   "em": 14.12,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: estrada - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (estrada de terra, dia claro)",
+   "liga_com": "T4 The army sent three soldiers, two machine guns and ten thousand rounds. (estrada de terra, caminhao parado, o major, o sargento e o artilheiro, so tres; caixas de municao; crista cheia de emus no horizonte)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.7154,
+     "y": 0.7277,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [],
+     "espelha": true,
+     "sombra": true
+    },
+    {
+     "id": "crista0",
+     "tipo": "bicho",
+     "x": 0.1769,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista1",
+     "tipo": "bicho",
+     "x": 0.2538,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista2",
+     "tipo": "bicho",
+     "x": 0.3308,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista3",
+     "tipo": "bicho",
+     "x": 0.4077,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista4",
+     "tipo": "bicho",
+     "x": 0.4846,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista5",
+     "tipo": "bicho",
+     "x": 0.5615,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista6",
+     "tipo": "bicho",
+     "x": 0.6385,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crista7",
+     "tipo": "bicho",
+     "x": 0.7154,
+     "y": 0.637,
+     "escala": 0.2015,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "humano",
+     "x": 0.1923,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.119999999999997,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#4E6A8F",
+     "calca": "#4E6A8F",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "rala",
+     "bone": "#D9C28A"
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.3462,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "charmoso",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "sargento",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "charmoso",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "bone": "#6F7A4A"
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "humano",
+     "x": 0.6462,
+     "y": 0.7759,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#B9A574",
+     "calca": "#8A7A54",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "bone": "#B9A574"
+    },
+    {
+     "id": "caixas",
+     "tipo": "caixas_municao",
+     "x": 0.7615,
+     "y": 0.9277,
+     "escala": 1.3682,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8385,
+     "y": 0.921,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.6,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_3",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3508,
+     "texto": {
+      "en": "3 SOLDIERS · 2 GUNS\n10,000 ROUNDS",
+      "pt": "3 SOLDADOS · 2 METRALHADORAS\n10 MIL BALAS"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.119999999999997,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.14,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: acude - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (acude raso, luz dura)",
+   "liga_com": "T5 on day three, a thousand emus walked right into an ambush, and the gun jammed. (acude; bando enorme chega; a arma sobre o feno solta UMA nuvem de massinha e trava; os emus se espalham ilesos; artilheiro sacode a arma)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.65,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "bando0",
+     "tipo": "bicho",
+     "x": 0.4333,
+     "y": 0.7677,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        1.0,
+        0.7677
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando1",
+     "tipo": "bicho",
+     "x": 0.5417,
+     "y": 0.7927,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        0.0,
+        0.7927
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando2",
+     "tipo": "bicho",
+     "x": 0.65,
+     "y": 0.7677,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        1.0,
+        0.7677
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando3",
+     "tipo": "bicho",
+     "x": 0.7583,
+     "y": 0.7927,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        0.0,
+        0.7927
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando4",
+     "tipo": "bicho",
+     "x": 0.4333,
+     "y": 0.7677,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        1.0,
+        0.7677
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando5",
+     "tipo": "bicho",
+     "x": 0.5417,
+     "y": 0.7927,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        0.0,
+        0.7927
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": true,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "bando6",
+     "tipo": "bicho",
+     "x": 0.65,
+     "y": 0.7677,
+     "escala": 0.3025,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.97,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "corre",
+       "dur": 0.1
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        1.0,
+        0.7677
+       ],
+       "dur": 1.9,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": false,
+     "olhar": "dir",
+     "espelha": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "humano",
+     "x": 0.2667,
+     "y": 0.8092,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.02,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "esforco",
+       "dur": 0.2
+      },
+      {
+       "em": 25.12,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.01
+      }
+     ],
+     "pose": "mao_na_cintura",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#B9A574",
+     "calca": "#8A7A54",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "bone": "#B9A574"
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.6667,
+     "y": 0.8092,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.02,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "maos_na_cabeca",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "feno",
+     "tipo": "feno",
+     "x": 0.4583,
+     "y": 1.0083,
+     "escala": 1.792,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "metralhadora",
+     "x": 0.4583,
+     "y": 0.8823,
+     "escala": 1.0238,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.32,
+       "faz": "muda",
+       "prop": "trava",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "angulo": -0.3,
+     "trava": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.85,
+     "y": 0.9785,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.22,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 1.1,
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.6,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_jam",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3796,
+     "texto": {
+      "en": "GUN JAMMED",
+      "pt": "A ARMA TRAVOU"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 24.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 20.14,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 5.3
+    }
+   ]
+  },
+  {
+   "em": 25.44,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: estrada - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (dia)",
+   "liga_com": "T6 So Major Meredith bolted a gun onto a truck. (estrada de terra; o major aponta orgulhoso; metralhadora sendo parafusada na cacamba; chave inglesa no chao)",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.6,
+     "y": 0.87,
+     "escala": 1.344,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 26.44,
+       "faz": "muda",
+       "prop": "parafuso",
+       "para": 1.0,
+       "dur": 0.2
+      }
+     ],
+     "espelha": true,
+     "arma": 1,
+     "parafuso": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.2333,
+     "y": 0.7792,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      -0.2
+     ],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "chave",
+     "tipo": "chave_inglesa",
+     "x": 0.4,
+     "y": 0.9533,
+     "escala": 1.7917,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.85,
+     "y": 0.9485,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.8,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    }
+   ]
+  },
+  {
+   "em": 28.62,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: estrada - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (poeira vermelha)",
+   "liga_com": "T7 But the emus outran it, and the ride was too bumpy to aim. (estrada esburacada; caminhao sacolejando; artilheiro na cacamba nao consegue mirar; tres emus passam correndo; Pipo agarrada ao teto da cabine)",
+   "zoom": 1.0,
+   "cx": 0.45,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.37,
+     "y": 0.92,
+     "escala": 1.4783,
+     "camada": "meio",
+     "acoes": [],
+     "espelha": true,
+     "arma": 1,
+     "sacode": true,
+     "sombra": true
+    },
+    {
+     "id": "artilheiro",
+     "tipo": "humano",
+     "x": 0.19,
+     "y": 0.7344,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 28.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 28.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.02,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.22,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.02,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.22,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.02,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.22,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.82,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#B9A574",
+     "calca": "#8A7A54",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "bone": "#B9A574"
+    },
+    {
+     "id": "corre0",
+     "tipo": "bicho",
+     "x": 0.4,
+     "y": 0.8808,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 28.82,
+       "faz": "move",
+       "para": [
+        0.95,
+        0.8808
+       ],
+       "dur": 2.6,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "corre",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "olhar": "dir",
+     "expressao": "feliz",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "corre1",
+     "tipo": "bicho",
+     "x": 0.52,
+     "y": 0.8658,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 28.82,
+       "faz": "move",
+       "para": [
+        1.05,
+        0.8658
+       ],
+       "dur": 2.3,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "corre",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "olhar": "dir",
+     "expressao": "feliz",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "corre2",
+     "tipo": "bicho",
+     "x": 0.64,
+     "y": 0.8508,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 28.82,
+       "faz": "move",
+       "para": [
+        1.15,
+        0.8508
+       ],
+       "dur": 2.0,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "corre",
+     "cor": "#5E5040",
+     "cor2": "#8A7A66",
+     "olhar": "dir",
+     "expressao": "feliz",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.6902,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 28.62,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 28.8,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 28.98,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.16,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.34,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.52,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.7,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 29.88,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.06,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.24,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.42,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.6,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.78,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 30.96,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.14,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.32,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.5,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.68,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      },
+      {
+       "em": 31.86,
+       "faz": "treme",
+       "dur": 0.16,
+       "forca": 0.012
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "flutua": "no teto da cabine do caminhao",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_slow",
+     "tipo": "texto",
+     "x": 0.5139,
+     "y": 0.27,
+     "texto": {
+      "en": "TOO SLOW",
+      "pt": "LENTO DEMAIS"
+     },
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 29.62,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 28.62,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.6
+     ],
+     "dur": 3.6
+    }
+   ]
+  },
+  {
+   "em": 32.22,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: acampa - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (fim de tarde)",
+   "liga_com": "T8 after six days, the army pulled out. (acampamento ao fim da tarde; barraca sendo desmontada; calendario no poste virando a folha; sargento desanimado; Pipo cabisbaixa)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "barraca",
+     "tipo": "barraca_lona",
+     "x": 0.6385,
+     "y": 0.8508,
+     "escala": 1.0753,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 32.52,
+       "faz": "muda",
+       "prop": "cai",
+       "para": 1.0,
+       "dur": 1.8
+      }
+     ],
+     "cai": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "calendario",
+     "tipo": "calendario_massa",
+     "x": 0.2692,
+     "y": 0.6585,
+     "escala": 0.907,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 32.82,
+       "faz": "muda",
+       "prop": "folha",
+       "para": 1.0,
+       "dur": 1.0
+      }
+     ],
+     "flutua": "calendario num poste",
+     "folha": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "sargento",
+     "tipo": "humano",
+     "x": 0.4385,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "media",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "bone": "#6F7A4A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8077,
+     "y": 0.921,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.1,
+     "boca": "triste",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_day6",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3508,
+     "texto": {
+      "en": "RETREAT: DAY 6",
+      "pt": "RECUO: DIA 6"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 32.62,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 34.6,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: varanda - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (dia)",
+   "liga_com": "T9 the farmers wanted them back, so they returned for another month. (varanda da casa; fazendeiro acena com uma carta; o caminhao entra de re; Pipo aponta o caminhao)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.9615,
+     "y": 0.8508,
+     "escala": 1.344,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 34.9,
+       "faz": "move",
+       "para": [
+        0.7154,
+        0.7432
+       ],
+       "dur": 2.2,
+       "curva": "suave"
+      }
+     ],
+     "espelha": true,
+     "sombra": true
+    },
+    {
+     "id": "fazendeiro",
+     "tipo": "humano",
+     "x": 0.3077,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "acenando",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#4E6A8F",
+     "calca": "#4E6A8F",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "rala",
+     "bone": "#D9C28A"
+    },
+    {
+     "id": "carta",
+     "tipo": "carta",
+     "x": 0.4077,
+     "y": 0.6354,
+     "escala": 1.076,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carta na mao do fazendeiro",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5,
+     "y": 0.921,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.9,
+     "boca": "sorriso",
+     "aponta_para": [
+      1,
+      -0.3
+     ],
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_r2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3508,
+     "texto": {
+      "en": "ROUND 2",
+      "pt": "SEGUNDO ROUND"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 35.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 38.18,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: barraca - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (interior da barraca, noite)",
+   "liga_com": "T10 the major claimed nine hundred eighty-six emus. Ten rounds each. (dentro da barraca a noite, luz de lampiao; o major satisfeito; prancheta com risquinhos de contagem sobre a mesa; caixas de municao vazias; Pipo desconfiada em cima da mesa)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vazias",
+     "tipo": "caixas_municao",
+     "x": 0.7769,
+     "y": 0.8662,
+     "escala": 1.2827,
+     "camada": "meio",
+     "acoes": [],
+     "empilha": true,
+     "sombra": true
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.2692,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "mesa",
+     "tipo": "mesa_campanha",
+     "x": 0.5615,
+     "y": 0.9277,
+     "escala": 0.9804,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "prancheta",
+     "tipo": "prancheta_massa",
+     "x": 0.4692,
+     "y": 0.8039,
+     "escala": 1.5357,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "lampiao",
+     "tipo": "lampiao",
+     "x": 0.6231,
+     "y": 0.8039,
+     "escala": 0.9858,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7,
+     "y": 0.7779,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_986",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3431,
+     "texto": {
+      "en": "986 CLAIMED\n10 ROUNDS EACH",
+      "pt": "986 ALEGADOS\n10 BALAS CADA"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 38.68,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 42.62,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: dourado - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (dia dourado)",
+   "liga_com": "T11 But his verdict? These birds could face machine guns (trigal dourado; o major baixa a prancheta e encara o emu, que o encara de volta de cabeca inclinada; Pipo INFLA)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.6077,
+     "y": 0.7701,
+     "escala": 0.756,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "olhando",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "espelha": true,
+     "expressao": "julgando",
+     "olhar": "esq"
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.2846,
+     "y": 0.7561,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8077,
+     "y": 0.921,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.82,
+       "faz": "escala",
+       "para": 0.2513,
+       "dur": 2.060000000000005,
+       "curva": "suave"
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 42.62,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 3.26
+    }
+   ]
+  },
+  {
+   "em": 45.88,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: dourado - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (dia dourado)",
+   "liga_com": "T12 with the invulnerability of tanks. (PICO: o major acena respeitoso; o emu de peito estufado com balao de pensamento de TANQUE de massinha; Pipo ESTOURA em tanks)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.6,
+     "y": 0.7536,
+     "escala": 0.756,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "peito": 1.0
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.3,
+     "y": 0.7363,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 46.38,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.2
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "balao",
+     "tipo": "balao_tanque",
+     "x": 0.6143,
+     "y": 0.5486,
+     "escala": 0.8269,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 45.98,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.5,
+       "curva": "rapido"
+      }
+     ],
+     "flutua": "balao de pensamento acima da cabeca do emu",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7857,
+     "y": 0.8973,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 47.24,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_tank",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3629,
+     "texto": {
+      "en": "\"THE INVULNERABILITY\nOF TANKS\"",
+      "pt": "\"INVULNERÁVEIS\nCOMO TANQUES\""
+     },
+     "tam": 44,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 46.080000000000005,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 47.88,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: sol - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (por do sol laranja)",
+   "liga_com": "T13 on December tenth, the army went home. The emus stayed. (estrada ao por do sol; o caminhao vai embora; um emu de peito estufado em cima de um mourao, dois ao lado; Pipo pipoca se despede)",
+   "zoom": 1.0,
+   "cx": 0.4,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.4,
+     "y": 0.74,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.08,
+       "faz": "move",
+       "para": [
+        0.02,
+        0.6503
+       ],
+       "dur": 3.4,
+       "curva": "linear"
+      }
+     ],
+     "sombra": true
+    },
+    {
+     "id": "mourao",
+     "tipo": "mourao",
+     "x": 0.12,
+     "y": 0.94,
+     "escala": 1.2218,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "emu_poste",
+     "tipo": "bicho",
+     "x": 0.12,
+     "y": 0.7436,
+     "escala": 0.5545,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#5E5040",
+     "cor2": "#8A7A66",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "peito": 1.0
+    },
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.4,
+     "y": 0.8554,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "espelha": true,
+     "expressao": "feliz",
+     "olhar": "esq",
+     "peito": 0.6
+    },
+    {
+     "id": "emu2",
+     "tipo": "bicho",
+     "x": 0.62,
+     "y": 0.8754,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "espelha": true,
+     "expressao": "feliz",
+     "olhar": "esq",
+     "peito": 0.6
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8,
+     "y": 1.0091,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 48.28,
+       "faz": "muda",
+       "prop": "aponta_para",
+       "para": [
+        -0.8,
+        -0.5
+       ],
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "sorriso",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_dec",
+     "tipo": "texto",
+     "x": 0.4933,
+     "y": 0.25,
+     "texto": {
+      "en": "DEC 10, 1932: ARMY OUT",
+      "pt": "10/12/1932: EXÉRCITO FORA"
+     },
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 48.88,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 47.88,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.6
+     ],
+     "dur": 4.1
+    }
+   ]
+  },
+  {
+   "em": 51.98,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "trigo: dia - trigal ralo de massinha amarela sobre terra vermelha, cerca de arame, ceu de feltro (sol alto, igual ao T1)",
+   "liga_com": "T14 So next time someone tells you firepower always wins, (volta ao quadro 0 igual; a Pipo pipoca vira para o emu do capo e faz continencia, depois encara a camera; pergunta na tela; corte seco para o T1)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caminhao",
+     "tipo": "caminhao",
+     "x": 0.5462,
+     "y": 0.5769,
+     "escala": 1.12,
+     "camada": "meio",
+     "acoes": [],
+     "espelha": true,
+     "sombra": true
+    },
+    {
+     "id": "emu_capo",
+     "tipo": "bicho",
+     "x": 0.7847,
+     "y": 0.4405,
+     "escala": 0.4033,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#5E5040",
+     "cor2": "#8A7A66",
+     "olhar": "camera",
+     "expressao": "neutro"
+    },
+    {
+     "id": "emu1",
+     "tipo": "bicho",
+     "x": 0.1923,
+     "y": 0.62,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 51.98,
+       "faz": "move",
+       "para": [
+        0.2538,
+        0.62
+       ],
+       "dur": 3.3,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#7A6A58",
+     "cor2": "#A39482",
+     "anda": true,
+     "olhar": "dir"
+    },
+    {
+     "id": "emu2",
+     "tipo": "bicho",
+     "x": 0.7308,
+     "y": 0.6354,
+     "escala": 0.6048,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 51.98,
+       "faz": "move",
+       "para": [
+        0.8077,
+        0.6354
+       ],
+       "dur": 3.3,
+       "curva": "linear"
+      }
+     ],
+     "especie": "emu",
+     "vista": "perfil",
+     "pose": "parado",
+     "cor": "#8C7C68",
+     "cor2": "#B5A690",
+     "anda": true,
+     "olhar": "dir"
+    },
+    {
+     "id": "major",
+     "tipo": "humano",
+     "x": 0.4692,
+     "y": 0.6361,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#A08B5B",
+     "calca": "#7A6A44",
+     "sapato": "#4A3626",
+     "manga": "longa",
+     "barba": "bigode",
+     "bone": "#8F7C4C"
+    },
+    {
+     "id": "metralhadora",
+     "tipo": "metralhadora",
+     "x": 0.7077,
+     "y": 0.7923,
+     "escala": 1.1519,
+     "camada": "topo",
+     "acoes": [],
+     "angulo": -0.2,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8077,
+     "y": 0.8099,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 53.78,
+       "faz": "muda",
+       "prop": "aponta_para",
+       "para": [
+        0.2,
+        -1.0
+       ],
+       "dur": 0.2
+      },
+      {
+       "em": 54.38,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "camera",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "sorriso_torto",
+     "sombra_larg": 2.3,
+     "acessorio": "chapeu_papel"
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "Did you spot the\nemu on the truck?",
+      "pt": "Você viu o emu\nno caminhão?"
+     },
+     "tam": 48,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 52.379999999999995,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.23,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.4,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.0,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   20.02,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   25.32,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   28.5,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   32.1,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   34.48,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   38.06,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   42.5,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   45.76,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   47.76,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   51.86,
+   0.18
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   0.1,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   3.55,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   10.02,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   17.12,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   24.82,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   29.62,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   35.1,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   46.08,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   48.88,
+   0.22
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   52.38,
+   0.22
+  ]
+ ],
+ "estilo": "massinha"
+}
