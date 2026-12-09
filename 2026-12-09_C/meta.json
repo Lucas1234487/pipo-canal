@@ -1,0 +1,43 @@
+{
+ "estilo": "espaco_3d",
+ "acessorio_pipo": "capacete_astronauta",
+ "pilar": "C",
+ "lang_audio": "en",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "titulo": "Your friend replies slow? NASA waits 2 days",
+ "titulo_pt": "Seu amigo demora pra responder? A NASA espera 2 dias",
+ "tema": "Voyager 1 just crossed one light-day from Earth (Nov 18, 2026): light reaches the Moon in ~1 s and the Sun in ~8 min, but a hello to Voyager takes a whole day, and the reply another day",
+ "genero": "scale-comparison",
+ "descricao": "You think your friend replies slow? Voyager 1, launched in 1977, just reached one light-day from Earth (about 16.1 billion miles). Light needs about a second to reach the Moon and about eight minutes to reach the Sun. A hello to Voyager takes a full day to arrive, and the reply takes another day. Would you wait that long for a text back?\nSources: NASA news release (Nov 18, 2026); EarthSky; Smithsonian NASM. Distances in miles (km in smaller type).\n#shorts #PipoPop #Voyager1 #NASA #Space",
+ "descricao_pt": "Acha que seu amigo demora para responder? A Voyager 1, lançada em 1977, acabou de chegar a um dia-luz da Terra (quase 26 bilhões de km). A luz leva cerca de 1 segundo até a Lua e uns 8 minutos até o Sol. Um oi para a Voyager leva um dia inteiro para chegar, e a resposta leva outro. Você esperaria tanto por uma mensagem?\nFontes: comunicado da NASA (18/11/2026); EarthSky; Smithsonian NASM.\n#shorts #PipoPop #Voyager1 #NASA #Espaco",
+ "comentario_fixado": "Be honest: how long is the longest you've waited for a text back? And did you spot the golden disc on the bedroom wall in the very first shot? It rides on Voyager too.",
+ "comentario_fixado_pt": "Sendo sincero: qual foi o maior tempo que você já esperou por uma resposta? E você viu o disco dourado na parede do quarto no primeiro quadro? Ele viaja na Voyager também.",
+ "comentario_fixado_ig": "Qual foi o maior tempo que você já esperou por uma resposta?",
+ "braco_horario": "original",
+ "horario_sugerido": "2026-12-09 12:07",
+ "horario_ig_fb": "2026-12-09T12:07",
+ "horario_yt": "2026-12-09T12:07",
+ "foto_real": false,
+ "faixa_pt": {
+  "publicada": false,
+  "motivo": "espera Chrome"
+ },
+ "producao": {
+  "duracao_s": 22.37,
+  "upload_mb": 2.27,
+  "upload_pt_mb": 2.27,
+  "cenas": 7,
+  "qa_check": "APROVADO (en e pt)",
+  "estilo_novo": "espaco_3d ganhou os lugares `quarto` e `espaco` e 8 objetos em kit2d/estilos/espaco_quarto.py"
+ },
+ "estilos_candidatos": [
+  "espaco_3d",
+  "giz_lousa"
+ ],
+ "estilo_motivo": "espaco_3d is the style built for science/scale/universe (starfield parallax, Moon surface, 'orbita'); not used this week (M today is hq_quadrinho, C yesterday aquarela). Places reused: lua, orbita; ONE new place: 'quarto' (night bedroom with a big starry window) for frame 0 and the loop. Losing candidate: giz_lousa.",
+ "nota_qa": "QA-Gemini (gemini-3.8-flash) no EN e no PT; o EN foi avaliado por perfis brasileiros (barreira do idioma), vale a versao PT; QA-Claude fica com o Diretor (brief proibiu subagente)",
+ "abaixo_do_qa": "QA-Gemini PT: notas 9/8/7/4/8 (media 7.2); a mae de 46 deu 4: gosto, nao trava",
+ "melhoria_aplicada": "Ponto fraco dos C anteriores (Pipo minuscula/parada e cenario vazio): espaco_3d ganhou o lugar quarto (janela de estrelas, cama, peitoril) e o espaco profundo com 8 objetos novos (disco dourado, sonda, feixe, regua, Terra, Sol, Lua, cama); escala de tempo desenhada (feixe, relogio 24H, balao hi/... pela regua); Pipo com gesto em todo trecho e detalhe de rever (disco dourado na parede do quadro 0 = o da sonda); quadro 0 com texto de conflito de 4 palavras.",
+ "hashtags_pt_nota": "#NASA e #Voyager1 sao nomes proprios"
+}

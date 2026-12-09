@@ -1,0 +1,77 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Andrew (warm documentary, science) fits a NASA distance record and varies from today's M (Christopher) and yesterday's C (Brian); Francisca (clear, PT-only, safe for names) varies from today's M (Antonio) and reads 'Voyager' and 'NASA' safely.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Voyager 1 just crossed one light-day from Earth (Nov 18, 2026): light reaches the Moon in ~1 s and the Sun in ~8 min, but a hello to Voyager takes a whole day, and the reply another day",
+ "titulo": "Your friend replies slow? NASA waits 2 days",
+ "titulo_pt": "Seu amigo demora pra responder? A NASA espera 2 dias",
+ "hashtags": ["#shorts", "#PipoPop", "#Voyager1", "#NASA", "#Space"],
+ "hashtags_pt": ["#shorts", "#PipoPop", "#Voyager1", "#NASA", "#Espaco"],
+ "angulo": "Scale through TIME, not size: the distance is drawn as how long a 'hello' takes (Moon 1 s, Sun 8 min, Voyager 1 a full day each way), framed by the most relatable wait there is, a slow text reply.",
+ "pauta": {
+  "tema": "Voyager 1 reached one light-day from Earth on Nov 18, 2026 (about 16.1 billion miles): signals take 24 h each way",
+  "genero": "scale-comparison",
+  "tendencia": {
+   "fonte": "/tmp/rod/temas_0912.md (C1) + NASA news release 'NASA's Voyager 1 makes history reaching one light-day from Earth' (Nov 18, 2026) + EarthSky, IFLScience, ABC7, PopSci, AccuWeather coverage",
+   "sinal": "milestone hit 3 weeks ago (Nov 18, 2026) with wide US mainstream coverage; first-ever human object at one light-day; never done on the channel"
+  },
+  "opcoes": [
+   "C1 Voyager 1 at one light-day (chosen)",
+   "C2 Geminids peak Dec 13-14 (speed figure unchecked, weak scale image)",
+   "C3 Earth closest to the Sun in US winter (reads as myth-busting, not scale)"
+  ],
+  "escolha_motivo": "C1 has the freshest US news hook, a date confirmed by NASA and EarthSky, and a scale that becomes instantly personal through the 'slow reply' frame; C2 lacks a verified number, C3 belongs to another genre card.",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 2, "bar": 1, "virada": 2}
+ },
+ "contrato": {
+  "genero": "scale-comparison",
+  "modificador": null,
+  "pra_quem_manda": "the friend who takes hours to text back ('you're not even Voyager')",
+  "pedido_pipo": "back in the frame-0 bedroom, tiny Pipo in her astronaut helmet sits on the windowsill, taps an imaginary watch on her wrist and shrugs at the camera; screen: 'Still think they reply slow?'",
+  "detalhe_rever": "in frame 0 a small golden disc (Voyager's Golden Record) is already pinned on the bedroom wall next to the window; the same gold disc shines on the probe in the deep-space shot"
+ },
+ "loop": [
+  "and a whole day to answer. Every single time. So when",
+  "You think your friend replies slow. NASA waits two days."
+ ],
+ "tela_final": {"en": "Still think they reply slow?", "pt": "Ainda acha que ele demora?"},
+ "textos_tela": [
+  {"quando": "quadro 0, até 0,3 s", "en": "SLOW?", "pt": "DEMORA?"},
+  {"quando": "linha 2, Lua", "en": "MOON: 1 SEC", "pt": "LUA: 1 s"},
+  {"quando": "linha 3, Sol", "en": "SUN: 8 MIN", "pt": "SOL: 8 min"},
+  {"quando": "linha 4, Voyager", "en": "1 LIGHT-DAY", "pt": "1 DIA-LUZ"},
+  {"quando": "linha 5", "en": "16.1 BILLION MILES", "pt": "25,9 BILHÕES DE km", "sub": {"en": "25.9 billion km", "pt": ""}},
+  {"quando": "linha 5-6, relógio", "en": "24 H + 24 H", "pt": "24 h + 24 h"},
+  {"quando": "últimos ~1,5 s", "en": "Still think they reply slow?", "pt": "Ainda acha que ele demora?"}
+ ],
+ "estilo": "espaco_3d",
+ "estilos_candidatos": ["espaco_3d", "giz_lousa"],
+ "estilo_motivo": "espaco_3d is the style built for science/scale/universe (starfield parallax, Moon surface, 'orbita'); not used this week (M today is hq_quadrinho, C yesterday aquarela). Places reused: lua, orbita; ONE new place: 'quarto' (night bedroom with a big starry window) for frame 0 and the loop. Losing candidate: giz_lousa.",
+ "acessorio_pipo": "capacete_astronauta (the espaco_3d signature; a corn cob in a space helmet waiting for a reply is the joke)",
+ "ideia_visual": [
+  {"linha": 0, "lugar": "quarto (NEW, espaco_3d palette): night bedroom, big window full of stars, Golden Record pinned on the wall", "acao": "FRAME 0: a young adult (late 20s) sitting on the bed (~40% of height) holding a phone (back of the phone to the camera), IMPATIENT face, foot tapping; tiny Pipo in her helmet on the windowsill copying the impatient look. 'SLOW?' until 0.3 s. Hard cut."},
+  {"linha": 1, "lugar": "lua", "acao": "zoom through the window to the Moon surface: a light beam (glowing dot) leaves a small Earth on the horizon and lands next to Pipo in ~1 s; Pipo catches it like a ball; 'MOON: 1 SEC'."},
+  {"linha": 2, "lugar": "orbita (glowing Sun big on the left)", "acao": "the beam crawls from the Sun toward a tiny Earth while an 8-minute clock spins; Pipo sits and waits, chin on hand; 'SUN: 8 MIN'."},
+  {"linha": 3, "lugar": "deep space (orbita, camera pulls back, Earth and Sun shrink to dots)", "acao": "ZOOM-OUT: the Sun becomes one bright dot, then a tiny probe with a dish and a GOLD disc appears far away; Pipo inflates and POPS into popcorn on 'one light-day'; '1 LIGHT-DAY'."},
+  {"linha": 4, "lugar": "deep space, long ruler from Earth dot to the probe", "acao": "a measuring line stretches across the whole frame; '16.1 BILLION MILES' big, '25.9 billion km' small and faded beside it; a 'hi' speech bubble starts the trip with a 24 h clock."},
+  {"linha": 5, "lugar": "deep space -> back to quarto, frame 0 framing", "acao": "the bubble finally arrives (24 H), a reply bubble starts back (+ 24 H); cut to the bedroom: popcorn Pipo on the windowsill taps her wrist and shrugs at the camera; screen 'Still think they reply slow?' in the last ~1.5 s; hard cut to frame 0. No fade, no end card."}
+ ],
+ "lines": [
+  {"text": "You think your friend replies slow. NASA waits two days.", "pause": 0.12, "shot": "FRAME 0: young adult on the bed, impatient face, phone back to camera; Golden Record on the wall; Pipo on the windowsill; 'SLOW?'."},
+  {"text": "So picture it: light hits the Moon in about a second.", "pause": 0.1, "shot": "Moon surface, beam from Earth lands in ~1 s, Pipo catches it; 'MOON: 1 SEC'."},
+  {"text": "The Sun? About eight minutes.", "pause": 0.1, "shot": "Sun to Earth, beam crawling, clock spinning, Pipo waiting; 'SUN: 8 MIN'."},
+  {"text": "But Voyager 1, launched in 1977, just passed one light-day away.", "pause": 0.1, "shot": "zoom-out, Sun becomes a dot, the probe with the gold disc appears; Pipo POPS; '1 LIGHT-DAY'."},
+  {"text": "Sixteen billion miles. A hello takes a whole day to arrive,", "pause": 0.05, "shot": "ruler across the frame, '16.1 BILLION MILES' + small '25.9 billion km'; 'hi' bubble starts, 24 h clock."},
+  {"text": "and a whole day to answer. Every single time. So when", "pause": 0.0, "shot": "reply bubble returns '+24 H'; bedroom frame-0 framing, popcorn Pipo taps wrist and shrugs; 'Still think they reply slow?'; hard cut to frame 0."}
+ ]
+}

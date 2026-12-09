@@ -1,0 +1,873 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite (espaco_3d), parede azul-escura, janela grande de estrelas a direita, cama a esquerda, peitoril largo",
+   "liga_com": "T1 You think your friend replies slow. (QUADRO 0: quarto a noite, Sam sentado na cama impaciente no celular, disco dourado na parede, Pipo de capacete no peitril de bracos no ar)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cama",
+     "tipo": "cama_q",
+     "x": 0.2778,
+     "y": 0.7708,
+     "escala": 0.8846,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "disco_parede",
+     "tipo": "disco_dourado",
+     "x": 0.213,
+     "y": 0.4844,
+     "escala": 1.0256,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "disco pendurado na parede",
+     "sombra": false
+    },
+    {
+     "id": "sam",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6389,
+     "escala": 0.7199,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 0.8,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 1.3,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 1.8,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 2.3,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 2.8,
+       "faz": "pula",
+       "altura": 0.006
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "bravo",
+     "olhar": "celular",
+     "segura": "celular",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#4A5A7A",
+     "calca": "#23305A",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7083,
+     "y": 0.5833,
+     "escala": 0.2109,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.9,
+     "boca": "reta",
+     "pose": "apontando",
+     "aponta_para": [
+      -0.2,
+      0.5
+     ]
+    },
+    {
+     "id": "t_slow",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2731,
+     "texto": {
+      "en": "NO REPLY YET? SLOW?",
+      "pt": "SEM RESPOSTA? DEMORA?"
+     },
+     "tam": 49,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.54,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "espaco: espaco profundo (espaco_3d), estrelas e nebulosa, sem chao",
+   "liga_com": "T2 light hits the Moon in about a second. (espaco: Terra pequena, feixe de luz cruza ate a Lua; Pipo flutua e aponta)",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.47,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "terra",
+     "tipo": "terra_q",
+     "x": 0.213,
+     "y": 0.3646,
+     "escala": 1.5,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Terra no espaco",
+     "sombra": false
+    },
+    {
+     "id": "lua",
+     "tipo": "lua_q",
+     "x": 0.7685,
+     "y": 0.5521,
+     "escala": 0.8929,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Lua no espaco",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5926,
+     "y": 0.8125,
+     "escala": 0.2109,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.6,
+     "boca": "o",
+     "pose": "apontando",
+     "aponta_para": [
+      0.6,
+      -0.5
+     ],
+     "flutua": "Pipo flutua no vacuo",
+     "sombra": false
+    },
+    {
+     "id": "feixe",
+     "tipo": "feixe",
+     "x": 0.2778,
+     "y": 0.3958,
+     "escala": 0.7143,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.78,
+       "faz": "move",
+       "para": [
+        0.7222,
+        0.526
+       ],
+       "dur": 0.75,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "ponto de luz",
+     "rastro": 300,
+     "sombra": false
+    },
+    {
+     "id": "t_moon",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.47,
+     "texto": {
+      "en": "MOON: 1 SEC",
+      "pt": "LUA: 1 s"
+     },
+     "tam": 79,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 5.23,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.54,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 3.09
+    },
+    {
+     "em": 3.54,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 3.09
+    }
+   ]
+  },
+  {
+   "em": 6.63,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "espaco: espaco profundo (espaco_3d), estrelas e nebulosa, sem chao",
+   "liga_com": "T3 The Sun? About eight minutes. (Sol enorme a esquerda, feixe lento, despertador; Pipo entediada)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "sol_q",
+     "x": 0.0278,
+     "y": 0.4062,
+     "escala": 4.5833,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Sol enorme cortado pela borda",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.787,
+     "y": 0.8281,
+     "escala": 0.2109,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.1,
+     "boca": "reta",
+     "flutua": "Pipo flutua no vacuo",
+     "sombra": false
+    },
+    {
+     "id": "feixe",
+     "tipo": "feixe",
+     "x": 0.2778,
+     "y": 0.4271,
+     "escala": 0.9333,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.83,
+       "faz": "move",
+       "para": [
+        0.7037,
+        0.4271
+       ],
+       "dur": 1.84,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "ponto de luz lento",
+     "rastro": 180,
+     "sombra": false
+    },
+    {
+     "id": "despertador",
+     "tipo": "despertador",
+     "x": 0.5,
+     "y": 0.724,
+     "escala": 1.3333,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "despertador no espaco",
+     "hora": "8:00",
+     "sombra": false
+    },
+    {
+     "id": "t_sun",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.5,
+     "texto": {
+      "en": "SUN: 8 MIN",
+      "pt": "SOL: 8 min"
+     },
+     "tam": 96,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.48,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.63,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.5
+     ],
+     "dur": 2.04
+    }
+   ]
+  },
+  {
+   "em": 8.67,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "espaco: espaco profundo (espaco_3d), estrelas e nebulosa, sem chao",
+   "liga_com": "T4 But Voyager 1 just passed one light-day away. (zoom-out, Sol vira ponto, sonda com o disco dourado entra; Pipo pula de susto e estoura em pipoca)",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "sol_q",
+     "x": 0.1574,
+     "y": 0.3958,
+     "escala": 0.2885,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Sol vira ponto",
+     "sombra": false
+    },
+    {
+     "id": "sonda",
+     "tipo": "sonda",
+     "x": 1.2037,
+     "y": 0.4271,
+     "escala": 0.8205,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.67,
+       "faz": "move",
+       "para": [
+        0.7407,
+        0.4271
+       ],
+       "dur": 4.95,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "sonda no espaco",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.802,
+     "escala": 0.2109,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.229999999999999,
+       "faz": "pula",
+       "altura": 0.03
+      },
+      {
+       "em": 13.32,
+       "faz": "estoura"
+      }
+     ],
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "flutua": "Pipo flutua no vacuo",
+     "sombra": false
+    },
+    {
+     "id": "t_ld",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.5615,
+     "texto": {
+      "en": "1 LIGHT-DAY",
+      "pt": "1 DIA-LUZ"
+     },
+     "tam": 92,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 13.22,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.67,
+     "faz": "zoom",
+     "para": 0.85,
+     "dur": 5.7
+    },
+    {
+     "em": 8.67,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 5.7
+    }
+   ]
+  },
+  {
+   "em": 14.37,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "espaco: espaco profundo (espaco_3d), estrelas e nebulosa, sem chao",
+   "liga_com": "T5 Sixteen billion miles. A hello takes a whole day. (regua Terra-sonda atravessa a tela; balao 'hi' viaja; despertador 24H; Pipo pipoca olha o balao)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "terra",
+     "tipo": "terra_q",
+     "x": 0.1296,
+     "y": 0.599,
+     "escala": 0.45,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Terra = pontinho",
+     "sombra": false
+    },
+    {
+     "id": "regua",
+     "tipo": "regua",
+     "x": 0.1296,
+     "y": 0.599,
+     "escala": 0.3333,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "regua tracejada",
+     "larg": 800,
+     "sombra": false
+    },
+    {
+     "id": "sonda",
+     "tipo": "sonda",
+     "x": 0.8611,
+     "y": 0.599,
+     "escala": 0.7333,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sonda distante",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.213,
+     "y": 0.8634,
+     "escala": 0.2109,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "flutua": "Pipo flutua no vacuo",
+     "sombra": false
+    },
+    {
+     "id": "balao_hi",
+     "tipo": "balao_msg",
+     "x": 0.1667,
+     "y": 0.5521,
+     "escala": 1.3077,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.41,
+       "faz": "move",
+       "para": [
+        0.8148,
+        0.5521
+       ],
+       "dur": 2.28,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "balao viajando",
+     "texto": "hi",
+     "tam": 54,
+     "lado": "e",
+     "sombra": false
+    },
+    {
+     "id": "despertador",
+     "tipo": "despertador",
+     "x": 0.5,
+     "y": 0.7396,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "despertador no espaco",
+     "hora": "24H",
+     "sombra": false
+    },
+    {
+     "id": "t_mi",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.4,
+     "texto": {
+      "en": "16.1 BILLION MILES",
+      "pt": "25,9 BILHÕES DE km"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 14.41,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "25.9 billion km",
+      "pt": ""
+     }
+    }
+   ]
+  },
+  {
+   "em": 18.59,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "espaco: espaco profundo (espaco_3d), estrelas e nebulosa, sem chao",
+   "liga_com": "T6 and a whole day to answer. (balao de resposta '...' volta pela regua; +24 H; Pipo pipoca)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "terra",
+     "tipo": "terra_q",
+     "x": 0.1296,
+     "y": 0.599,
+     "escala": 0.45,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "Terra = pontinho",
+     "sombra": false
+    },
+    {
+     "id": "regua",
+     "tipo": "regua",
+     "x": 0.1296,
+     "y": 0.599,
+     "escala": 0.3333,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "regua tracejada",
+     "larg": 800,
+     "sombra": false
+    },
+    {
+     "id": "sonda",
+     "tipo": "sonda",
+     "x": 0.8611,
+     "y": 0.599,
+     "escala": 0.7333,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sonda distante",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.213,
+     "y": 0.8634,
+     "escala": 0.2109,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "flutua": "Pipo flutua no vacuo",
+     "sombra": false
+    },
+    {
+     "id": "balao_resposta",
+     "tipo": "balao_msg",
+     "x": 0.8148,
+     "y": 0.5521,
+     "escala": 1.3077,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.59,
+       "faz": "move",
+       "para": [
+        0.1667,
+        0.5521
+       ],
+       "dur": 1.54,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "balao de resposta voltando",
+     "texto": "...",
+     "tam": 54,
+     "lado": "d",
+     "sombra": false
+    },
+    {
+     "id": "despertador",
+     "tipo": "despertador",
+     "x": 0.5,
+     "y": 0.7396,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "despertador no espaco",
+     "hora": "24H",
+     "sombra": false
+    },
+    {
+     "id": "t_24",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.45,
+     "texto": {
+      "en": "+24 H",
+      "pt": "+24 h"
+     },
+     "tam": 84,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 18.89,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.13,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "quarto: quarto a noite (espaco_3d), parede azul-escura, janela grande de estrelas a direita, cama a esquerda, peitoril largo",
+   "liga_com": "T7 So when (volta ao quadro 0: mesmo quarto e enquadramento; Pipo pipoca no peitoril olha a camera e bate no pulso; pergunta na tela)",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cama",
+     "tipo": "cama_q",
+     "x": 0.2778,
+     "y": 0.7708,
+     "escala": 0.8846,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "disco_parede",
+     "tipo": "disco_dourado",
+     "x": 0.213,
+     "y": 0.4844,
+     "escala": 1.0256,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "disco pendurado na parede",
+     "sombra": false
+    },
+    {
+     "id": "sam",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6389,
+     "escala": 0.7199,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.43,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 20.93,
+       "faz": "pula",
+       "altura": 0.006
+      },
+      {
+       "em": 21.43,
+       "faz": "pula",
+       "altura": 0.006
+      }
+     ],
+     "pose": "sentado",
+     "expressao": "bravo",
+     "olhar": "celular",
+     "segura": "celular",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#4A5A7A",
+     "calca": "#23305A",
+     "sapato": "#FFFFFF"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7083,
+     "y": 0.5926,
+     "escala": 0.2109,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.63,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "sorriso",
+     "pose": "apontando",
+     "aponta_para": [
+      -0.2,
+      0.5
+     ]
+    },
+    {
+     "id": "t_fim",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2731,
+     "texto": {
+      "en": "Still think they reply slow?",
+      "pt": "Ainda acha que ele demora?"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.23,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   4.74,
+   0.35
+  ],
+  [
+   "ding",
+   5.33,
+   0.4
+  ],
+  [
+   "whoosh",
+   6.93,
+   0.3
+  ],
+  [
+   "riser",
+   12.2,
+   0.4
+  ],
+  [
+   "pop",
+   13.32,
+   0.5
+  ],
+  [
+   "ding",
+   16.41,
+   0.4
+  ],
+  [
+   "whoosh",
+   18.59,
+   0.3
+  ],
+  [
+   "whoosh",
+   20.13,
+   0.35
+  ],
+  [
+   "pop",
+   20.63,
+   0.4
+  ]
+ ],
+ "estilo": "espaco_3d"
+}

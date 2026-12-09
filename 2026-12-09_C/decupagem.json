@@ -1,0 +1,763 @@
+{
+ "pilar": "C",
+ "duracao_s": 22.24,
+ "estilo": "espaco_3d",
+ "nota_tempo": "Tempos estimados (2,8 palavras/s + pausas, sem timing.json ainda); o produtor reancora no timing.json EN real mantendo a ordem e as falas.",
+ "legenda_cores": {
+  "ativa": "#2EE86B",
+  "base": "#FFFFFF",
+  "contorno": "#05061A"
+ },
+ "legenda_motivo": "espaço escuro roxo/azul com Sol, anel e disco dourados: palavra ativa verde-neon (cor que não existe na paleta do espaco_3d, não some no dourado nem no roxo); contorno quase preto do próprio céu",
+ "cast": [
+  {
+   "id": "sam",
+   "nome": "Sam (the one waiting for a reply)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "adulto jovem (fim dos 20 anos), moletom cinza-azulado #4A5A7A, calça de pijama xadrez azul-marinho #23305A, meias brancas; cabelo preto curto",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T5, pipoca depois) + capacete_astronauta",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "lugar_novo": "quarto (espaco_3d): quarto à noite, parede azul-escura #1B1650, janela grande à direita cheia de estrelas (reusa _estrelas do estilo), cama à esquerda, peitoril largo; único lugar novo",
+ "objetos_existentes": [
+  "lua / orbita (espaco_3d)",
+  "cama (cenarios2/humano2)",
+  "despertador (objetos_quarto)",
+  "estrelas (objetos_quarto)",
+  "balão de fala (kit2d)"
+ ],
+ "objetos_simples": [
+  "disco_dourado (círculo dourado com 2 aros e furo no meio: Golden Record genérico, desenho próprio)",
+  "sonda (prato branco + corpo-caixa + 2 hastes + disco_dourado; formas básicas)",
+  "feixe (ponto de luz com rastro)",
+  "regua (linha reta tracejada com 2 marcas)"
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.54,
+   "fala": "You think your friend replies slow. NASA waits two days.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quarto",
+   "luz": "noite; luz fria das estrelas pela janela + brilho azul do celular no rosto",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 1.2,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.58
+     },
+     "estado": "janela grande aberta para o céu estrelado, peitoril largo na base (y 0,58)"
+    },
+    {
+     "id": "disco_dourado",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.36
+     },
+     "estado": "disco dourado pendurado na parede, à esquerda da janela, brilha de leve (detalhe de rever)"
+    },
+    {
+     "id": "cama",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.9
+     },
+     "estado": "cama arrumada, cobertor azul"
+    },
+    {
+     "id": "sam",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.86
+     },
+     "pose": "sentado na beira da cama, celular nas duas mãos (verso do celular para a câmera), pé batendo",
+     "expressao": "impaciente, sobrancelha franzida, bufando",
+     "olhar": "celular"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.58
+     },
+     "pose": "em_pe, braços cruzados",
+     "expressao": "impaciente (copia o Sam)",
+     "olhar": "sam"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SLOW?",
+      "pt": "DEMORA?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 0.2
+    },
+    {
+     "som": "tum",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('So when' + 'you think...')",
+   "foco_espectador": "o rosto impaciente do Sam; o disco dourado na parede (detalhe de rever, ninguém fala dele)",
+   "pipo": {
+    "onde": "em pé no peitoril da janela, à direita, longe do Sam",
+    "reacao": "bate o pé junto com o Sam, braços cruzados"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede/céu da janela acima do rosto do Sam e da Pipo, abaixo da pílula de texto"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.54,
+   "fim": 6.63,
+   "fala": "So picture it: light hits the Moon in about a second.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "lua",
+   "luz": "luz dura do Sol vindo da esquerda, sombras pretas",
+   "elementos": [
+    {
+     "id": "terra",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.35
+     },
+     "estado": "Terra pequena azul e branca no céu"
+    },
+    {
+     "id": "feixe",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "estado": "ponto de luz com rastro",
+     "movimento": {
+      "de": {
+       "x": 0.22,
+       "y": 0.36
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.8
+      },
+      "velocidade": "rapida",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "bracos_abertos (pega o feixe como bola)",
+     "expressao": "surpreso, feliz",
+     "olhar": "feixe"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MOON: 1 SEC",
+      "pt": "LUA: 1 s"
+     },
+     "em": 5.5,
+     "posicao": {
+      "x": "centro",
+      "y": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 3.9
+    },
+    {
+     "som": "ding",
+     "em": 5.8
+    }
+   ],
+   "liga_com": "a câmera atravessa a janela do T1 e cai na superfície da Lua",
+   "foco_espectador": "o feixe chegando em ~1 s",
+   "pipo": {
+    "onde": "no chão da Lua, à direita",
+    "reacao": "agarra o feixe e balança"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T3",
+   "inicio": 6.63,
+   "fim": 8.67,
+   "fala": "The Sun? About eight minutes.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "orbita",
+   "luz": "Sol grande e brilhante à esquerda",
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.0,
+      "y": 0.45
+     },
+     "estado": "Sol enorme cortado pela borda esquerda, aceso"
+    },
+    {
+     "id": "feixe",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "ponto de luz lento",
+     "movimento": {
+      "de": {
+       "x": 0.2,
+       "y": 0.4
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.4
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "despertador",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "ponteiros girando rápido"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.92
+     },
+     "pose": "sentada, queixo na mão",
+     "expressao": "entediada",
+     "olhar": "despertador"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SUN: 8 MIN",
+      "pt": "SOL: 8 min"
+     },
+     "em": 7.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.55
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 8.0
+    }
+   ],
+   "liga_com": "mesmo feixe, agora lento; a Pipo senta",
+   "foco_espectador": "o relógio girando enquanto o feixe mal anda",
+   "pipo": {
+    "onde": "no gelo da órbita, à direita do relógio",
+    "reacao": "suspira e bate os dedos"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T4",
+   "inicio": 8.67,
+   "fim": 14.37,
+   "fala": "But Voyager 1, launched in 1977, just passed one light-day away.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 0.8,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "orbita (zoom-out para o espaço profundo; o chão de gelo desce e some)",
+   "luz": "só estrelas; o Sol vira um ponto",
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.4
+     },
+     "estado": "Sol virou um ponto brilhante"
+    },
+    {
+     "id": "sonda",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.42
+     },
+     "estado": "sonda com prato branco, hastes e o MESMO disco dourado do quarto brilhando",
+     "movimento": {
+      "de": {
+       "x": 0.95,
+       "y": 0.42
+      },
+      "para": {
+       "x": 0.72,
+       "y": 0.42
+      },
+      "velocidade": "lenta",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "pulo de susto",
+     "expressao": "chocada",
+     "olhar": "sonda",
+     "estado": "infla e ESTOURA em pipoca em 'one light-day'"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1 LIGHT-DAY",
+      "pt": "1 DIA-LUZ"
+     },
+     "em": 13.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.6
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "riser",
+     "em": 10.0
+    },
+    {
+     "som": "pop",
+     "em": 12.4
+    }
+   ],
+   "liga_com": "a câmera recua do T3; o Sol encolhe até virar ponto",
+   "foco_espectador": "a sonda com o disco dourado (casa com a parede do T1)",
+   "pipo": {
+    "onde": "no gelo, à esquerda, antes de o chão sumir",
+    "reacao": "estoura em pipoca no pico"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T5",
+   "inicio": 14.37,
+   "fim": 18.59,
+   "fala": "Sixteen billion miles. A hello takes a whole day to arrive,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "orbita (espaço profundo)",
+   "luz": "estrelas",
+   "elementos": [
+    {
+     "id": "terra",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.5
+     },
+     "estado": "Terra = pontinho azul à esquerda"
+    },
+    {
+     "id": "regua",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "linha tracejada da Terra até a sonda, atravessa a tela"
+    },
+    {
+     "id": "sonda",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.5
+     },
+     "estado": "sonda pequena à direita, disco dourado"
+    },
+    {
+     "id": "balao_hi",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.47
+     },
+     "estado": "balão de fala 'hi' viajando pela régua",
+     "movimento": {
+      "de": {
+       "x": 0.1,
+       "y": 0.47
+      },
+      "para": {
+       "x": 0.85,
+       "y": 0.47
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "despertador",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.74
+     },
+     "estado": "marca 24 h, ponteiro dá voltas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "pose": "sentada (pipoca), olhando o balão",
+     "expressao": "boquiaberta",
+     "olhar": "balao_hi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "16.1 BILLION MILES",
+      "pt": "25,9 BILHÕES DE km"
+     },
+     "sub": {
+      "en": "25.9 billion km",
+      "pt": ""
+     },
+     "em": 14.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.36
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 15.2
+    }
+   ],
+   "liga_com": "mesmo espaço do fim do T4, câmera parada para medir",
+   "foco_espectador": "a régua atravessando a tela inteira e o 'hi' andando devagar",
+   "pipo": {
+    "onde": "num pedaço de gelo flutuante embaixo à esquerda",
+    "reacao": "segue o balão com a cabeça, boca aberta"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T6",
+   "inicio": 18.59,
+   "fim": 22.24,
+   "fala": "and a whole day to answer. Every single time. So when",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "orbita (17,75-19,4: balão volta) -> quarto (19,4-21,6, mesmo enquadramento do T1)",
+   "luz": "estrelas; no quarto, a mesma noite do T1",
+   "elementos": [
+    {
+     "id": "balao_resposta",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.47
+     },
+     "estado": "balão de resposta '...' voltando (só até 19,4 s)",
+     "movimento": {
+      "de": {
+       "x": 0.85,
+       "y": 0.47
+      },
+      "para": {
+       "x": 0.1,
+       "y": 0.47
+      },
+      "velocidade": "media",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 1.2,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.58
+     },
+     "estado": "a mesma janela estrelada do T1 (a partir de 19,4 s)"
+    },
+    {
+     "id": "disco_dourado",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.36
+     },
+     "estado": "o disco dourado na parede, igual ao T1"
+    },
+    {
+     "id": "cama",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.9
+     },
+     "estado": "igual ao T1"
+    },
+    {
+     "id": "sam",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.86
+     },
+     "pose": "sentado na beira da cama com o celular, igual ao T1",
+     "expressao": "impaciente",
+     "olhar": "celular"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.58
+     },
+     "pose": "sentada no peitoril (pipoca, capacete)",
+     "expressao": "maroto",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "+24 H",
+      "pt": "+24 h"
+     },
+     "em": 19.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.45
+     }
+    },
+    {
+     "texto": {
+      "en": "Still think they reply slow?",
+      "pt": "Ainda acha que ele demora?"
+     },
+     "em": 20.03,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 19.4
+    },
+    {
+     "som": "pop",
+     "em": 20.4
+    }
+   ],
+   "liga_com": "o balão de resposta 'cai' pela janela do quarto: corte seco para o enquadramento do T1",
+   "foco_espectador": "o disco dourado na parede, agora reconhecível como o da sonda",
+   "pipo": {
+    "onde": "sentada no peitoril da janela, à direita, longe do Sam",
+    "reacao": "olha para a câmera",
+    "gesto_final": "bate no pulso como num relógio invisível e dá de ombros para a câmera (últimos ~1,5 s)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede/céu da janela acima do rosto do Sam e da Pipo, abaixo da pílula de texto"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'So when' emenda em 'You think your friend replies slow'; o quarto, o Sam impaciente e a Pipo no peitoril repetem o quadro 0"
+   }
+  }
+ ]
+}
