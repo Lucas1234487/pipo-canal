@@ -97,6 +97,9 @@ def _ceu(tipo):
 
 
 def fundo(ctx, t, cena):
+    if str(cena.get("lugar") or "").startswith("cozinha"):   # M 09/12: cozinha brasileira de Natal (estilos/hq_cozinha.py)
+        import estilos.hq_cozinha as HC
+        return HC.fundo(ctx, t, cena)
     tipo = _tipo(cena.get("lugar") or "cidade")
     # pagina de papel de HQ (creme amarelado) com a sarjeta visivel
     ctx.rectangle(-MARG, -MARG, W + 2 * MARG, H + 2 * MARG); ctx.set_source_rgb(*hexc("#F7EFD8")); ctx.fill()
@@ -184,3 +187,9 @@ def hidrante_hq(ctx, st, t, pal, seed):
 
 OBJETOS = {"hidrante_hq": hidrante_hq}
 BASE_SOMBRA = {"hidrante_hq": (0, 100)}
+
+
+# objetos e lugar `cozinha` do M 09/12 (golpe da tabela do Pix)
+import estilos.hq_cozinha as _HC
+OBJETOS.update(_HC.OBJETOS)
+BASE_SOMBRA.update(_HC.BASE_SOMBRA)

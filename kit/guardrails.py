@@ -226,15 +226,16 @@ def checa_idioma_en(R, pasta, m):
     elif desc:
         R.ok("hashtag_shorts", "#shorts")
     hig = m.get("horario_ig_fb")
+    _dia = os.path.basename(os.path.normpath(pasta))[:10]   # a grade original depende do dia da semana (bug 09/12: slot_ig_fb(None, ...) quebrava)
     pil = (m.get("pilar") or os.path.basename(os.path.normpath(pasta))[-1:]).upper()
-    if hig and slot_ig_fb(None, pil):
+    if hig and slot_ig_fb(_dia, pil):
         try:
             hm = datetime.fromisoformat(str(hig).replace("Z", "+00:00")).strftime("%H:%M")
-            (R.ok if hm == slot_ig_fb(None, pil) else R.aviso)("horario_ig_fb", f"{hm}" + ("" if hm == slot_ig_fb(None, pil) else f" (IG/FB PT: noite do Brasil, {slot_ig_fb(None, pil)} para o {pil})"))
+            (R.ok if hm == slot_ig_fb(_dia, pil) else R.aviso)("horario_ig_fb", f"{hm}" + ("" if hm == slot_ig_fb(_dia, pil) else f" (IG/FB PT: noite do Brasil, {slot_ig_fb(_dia, pil)} para o {pil})"))
         except Exception:
             R.aviso("horario_ig_fb", f"não entendi '{hig}'")
     else:
-        R.aviso("horario_ig_fb", f"meta.json sem 'horario_ig_fb' (versão PT: noite do Brasil, {slot_ig_fb(None, pil) or '20:00/21:00/22:00'})")
+        R.aviso("horario_ig_fb", f"meta.json sem 'horario_ig_fb' (versão PT: noite do Brasil, {slot_ig_fb(_dia, pil) or '20:00/21:00/22:00'})")
     lg = str(m.get("lang_audio") or "").lower()
     (R.ok if lg == "en" else R.aviso)("lang_audio", "en" if lg == "en" else "meta.json sem 'lang_audio': \"en\" (dados.py separa as métricas por idioma)")
     for arq, chave, motivo, como in (
