@@ -72,7 +72,7 @@ def agendar(rede, quando, texto, video=None, imagem=None, titulo=None, comentari
         meta["facebook"] = {"type": tipo or "reel"}
     elif rede == "youtube":
         meta["youtube"] = {"type": tipo or "short", "title": (titulo or texto)[:100], "privacy": "public",
-                           "madeForKids": False, "isAiGenerated": False, "notifySubscribers": True}
+                           "madeForKids": False, "isAiGenerated": False, "notifySubscribers": True, "categoryId": "24"}
     inp = {"channelId": cid, "schedulingType": "automatic", "mode": "customScheduled", "dueAt": quando,
            "text": texto, "assets": assets, "metadata": meta, "needsApproval": False, "source": "pipopop-diretor"}
     q = """mutation($input: CreatePostInput!){ createPost(input:$input){
