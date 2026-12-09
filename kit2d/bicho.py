@@ -25,6 +25,7 @@ ESPECIES = {
     "coelho":  dict(cor="#C8BFC9", cor2="#F7F1F3", nariz="#F07B9C", interno="#F5B2C4", campo=360),
     "cachorro": dict(cor="#DC9A44", cor2="#F6D79B", campo=250),   # vira-lata caramelo (kit2d/cachorro.py)
     "rena": dict(cor="#8C7A66", cor2="#E8DCC8", casco="#2E2530", campo=330),   # rena de galhada (kit2d/rena.py, C 08/12), derivada do cavalo
+    "emu": dict(cor="#7A6A58", cor2="#A39482", campo=300),   # emu australiano (kit2d/emu.py, H 09/12), derivado do raptor_peru
     "raptor_peru": dict(cor="#9B6B3D", cor2="#F1DDB0", campo=130),   # Velociraptor de verdade: peru emplumado de garra (kit2d/raptor_peru.py, C 06/12)
 }
 AVES = ("pombo", "galinha")
@@ -872,6 +873,9 @@ def desenha_bicho(ctx, st, t, pal, seed):
     elif S["nome"] == "raptor_peru":
         import raptor_peru
         bx = raptor_peru.desenha(ctx, S, P, st, vista)
+    elif S["nome"] == "emu":
+        import emu
+        bx = emu.desenha(ctx, S, P, st, vista)
     elif S["nome"] == "rena":
         import rena
         bx = rena.desenha(ctx, S, P, st, vista)

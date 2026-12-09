@@ -117,6 +117,11 @@ def catalogo_bicho(so_especie=None):
                 continue                                  # catálogo próprio (raptor_peru.py)
             import raptor_peru
             out += list(raptor_peru.POSES); continue
+        if esp == "emu":
+            if not so_especie:
+                continue                                  # catálogo próprio (emu.py)
+            import emu
+            out += list(emu.POSES); continue
         if esp == "rena":
             if not so_especie:
                 continue                                  # catálogo próprio (rena.py)

@@ -70,6 +70,8 @@ def _capsula(x0, y0, x1, y1, w):
 
 def fundo(ctx, t, cena):
     lugar = (cena.get("lugar") or "campo"); q = _q(t)
+    if MT.tipo(lugar):          # trigo (H 09/12, Guerra dos Emus): massinha_trigo.py
+        return MT.FUNDOS["trigo"][0](ctx, t, cena)
     lugar = lugar if lugar in ("noite", "cidade") else "campo"
     ceu = {"noite": ("#2E3A78", "#3E4C94"), "cidade": ("#8EC9E8", "#B9E0F0")}.get(lugar, ("#7FC4E6", "#A9DCEF"))
     feltro(ctx, ceu[0], ceu[1], -MARG, CHAO_Y)
@@ -113,6 +115,8 @@ def fundo(ctx, t, cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    if MT.tipo((cena or {}).get("lugar")):
+        return MT.FUNDOS["trigo"][1](ctx, t, camada, cena)
     if camada == "fundo":
         K.vinheta(ctx, 0.26, (0.05, 0.05, 0.1))
     elif camada == "primeiro_plano":    # fileira de bolinhas de massa verde na frente (tapa o pe de quem esta atras e da profundidade)
@@ -145,3 +149,6 @@ def boneco_massinha(ctx, st, t, pal, seed):
 
 OBJETOS = {"boneco_massinha": boneco_massinha}
 BASE_SOMBRA = {"boneco_massinha": (110, 130)}
+from estilos import massinha_trigo as MT   # noqa: E402  (depois das definicoes: o modulo usa massinha.massa/_blob na hora de desenhar)
+OBJETOS.update(MT.OBJETOS)
+BASE_SOMBRA.update(MT.BASE_SOMBRA)
