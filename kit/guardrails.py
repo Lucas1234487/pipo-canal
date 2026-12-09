@@ -31,17 +31,19 @@ LIMITES = {
     "lufs_alvo": -14.0, "lufs_tol": 2.5,
     "pico_max_db": -0.5,
 }
-# HORÁRIOS (07/12, decisão do Lucas; Brasília). O canal nasce em inglês para os EUA: Shorts à noite no horário de lá
-# (M 18h, C 19h, H 20h ET = 20h, 21h, 22h em Brasília até 13/03/2027), TODOS os dias. Ordem das listas: PILARES (M, C, H).
-# A grade anterior (12:07/18:33/21:17 seg-qui...; 05/12) foi encerrada.
+# HORÁRIOS (08/12, Lucas, repetindo: "segue o script original"): grade ORIGINAL de 26/11 (commit 539c820), Brasília,
+# todos os pilares e TODAS as redes (YouTube, IG, FB). A grade dos EUA de 07/12 (20/21/22h + braço TARDE) foi CANCELADA.
+# Não trocar esta grade sem o Lucas pedir com as palavras dele. Ordem das listas: PILARES (M, C, H).
 PILARES = "MCH"
-NOITE = ["20:00", "21:00", "22:00"]          # M, C, H
-TARDE = ["15:00", "17:00", "18:00"]          # braço TARDE do teste de horário (M 13h, C 15h, H 16h ET)
-SLOTS = {d: list(NOITE) for d in range(7)}   # padrão por dia da semana (seg=0); use slots_do_dia(data) para o teste e o horário de verão
-# Teste de horário (moderador_r1 §2b): 14 dias a partir de 08/12/2026, alternando: dia PAR do mês = NOITE (controle),
-# dia ÍMPAR = TARDE. 7 observações por braço e por pilar; métrica: views e engaged views em 72 h, cada pilar contra ele mesmo.
-# O braço vai no meta.json ("braco_horario": "noite"|"tarde") e no dados.py. TARDE só vira padrão se >= 20% acima em 2 de 3 pilares.
-TESTE_HORARIO = ("2026-12-08", 14)
+ORIGINAL = {  # seg-qui: C 12h07, M 18h33, H 21h17; sex: C 11h37, M 17h04, H 20h43; sáb: C 10h41, M 15h52, H 19h06; dom: C 11h13, M 15h38, H 19h09
+    0: ["18:33", "12:07", "21:17"], 1: ["18:33", "12:07", "21:17"],
+    2: ["18:33", "12:07", "21:17"], 3: ["18:33", "12:07", "21:17"],
+    4: ["17:04", "11:37", "20:43"], 5: ["15:52", "10:41", "19:06"],
+    6: ["15:38", "11:13", "19:09"],
+}
+SLOTS = {d: list(v) for d, v in ORIGINAL.items()}
+NOITE = TARDE = None      # teste de horário de 07/12 cancelado em 08/12
+TESTE_HORARIO = ("2026-12-08", 0)
 # Longos (16:9; não entram no teste): terça 11:00 (original vindo do C), sexta 13:00 (original vindo do H), domingo 11:00 (compilado)
 LONGOS = {1: ("11:00", "original_C"), 4: ("13:00", "original_H"), 6: ("11:00", "compilado")}
 # Horário de verão dos EUA (Brasília = ET+1 em vez de ET+2): tudo 1 h mais cedo em Brasília nesse intervalo
@@ -73,10 +75,7 @@ def braco_horario(d):
 def slots_do_dia(d):
     """Horários dos Shorts no dia, na ordem M, C, H (Brasília), já com o braço do teste e o horário de verão dos EUA."""
     d = _data(d)
-    base = list(TARDE) if braco_horario(d) == "tarde" else list(SLOTS[d.weekday()])
-    if any(a <= d.isoformat() < b for a, b in VERAO_EUA):
-        base = [_menos_1h(x) for x in base]
-    return base
+    return list(SLOTS[d.weekday()])    # grade original, sem teste e sem ajuste do horário de verão dos EUA
 
 
 def slot_pilar(d, pilar):
@@ -84,9 +83,8 @@ def slot_pilar(d, pilar):
 
 
 def slot_ig_fb(d, pilar):
-    """Versão PT no Instagram/Facebook (sabatina 07/12): horário do Brasil À NOITE, sempre o do braço NOITE
-    (M 20:00, C 21:00, H 22:00), também nos dias TARDE do teste e sem o ajuste do horário de verão dos EUA."""
-    return NOITE[PILARES.index(pilar)] if pilar in PILARES and len(pilar) == 1 else None
+    """IG/FB no MESMO horário do YouTube (grade original)."""
+    return slot_pilar(d, pilar) if pilar in PILARES and len(pilar) == 1 else None
 
 
 def slot_longo(d):
