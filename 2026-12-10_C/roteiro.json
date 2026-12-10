@@ -1,0 +1,178 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Brian (casual friend daring you) fits a perception dare and varies from today's M (Emma) and yesterday's C (Andrew); Antonio varies from today's M (Thalita) and yesterday's C (Francisca); the PT lines avoid foreign words except 'Munker', which he reads fine.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Confetti illusion (Novick & Kitaoka, extension of Munker 1970) on Christmas ornaments: three ornaments look red, green and blue, but the ball paint is the same beige; thin colored stripes on top make the brain blend the color in",
+ "titulo": "Red, green, blue? It's one color.",
+ "titulo_pt": "Vermelho, verde e azul? É uma cor só.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#OpticalIllusion",
+  "#BrainTeaser",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#IlusaoDeOtica",
+  "#Desafio",
+  "#Natal"
+ ],
+ "angulo": "First perception-test on the channel where the viewer is fooled by the video itself, live, and the proof happens on screen (stripes slide off, the paint is identical); Christmas ornaments make it seasonal without a tree scene (today's M already has the tree).",
+ "pauta": {
+  "tema": "Confetti/Munker illusion on Christmas ornaments: same beige ball, three apparent colors",
+  "genero": "perception-test",
+  "tendencia": {
+   "fonte": "/tmp/brief/temas.md (C2) + Live Science 'This optical illusion tricks you into seeing different colors' + UTEP Novick confetti page",
+   "sinal": "confetti illusion keeps resurfacing as a viral US image (first wave 2018, Live Science explainer); peak ornament week before Christmas; never done on the channel. Gemini search gave 429; no Trends spike measured this week"
+  },
+  "opcoes": [
+   "C2 confetti/Munker ornaments (chosen)",
+   "C1 averted vision + Geminids (2D only simulates; the real test is in the sky)",
+   "C3 Troxler fading on Santa (varies by person and screen)"
+  ],
+  "escolha_motivo": "C2 is the only one that really happens on a phone screen with the motor's flat colors (tested: balls #E9D2B0 crossed by 5 px stripes every 9 px read red/green/blue at phone size, plain beige without stripes); C1 cannot be tested on screen, C3 is unreliable.",
+  "atencao": {
+   "aposta": 1,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "perception-test",
+  "modificador": "visual",
+  "pra_quem_manda": "the friend who brags about a perfect eye for color (the designer, the paint-swatch picker)",
+  "pedido_pipo": "back in the frame-0 reading room, Pipo in her straw boater holds a plain beige ornament next to the striped red one, squints at both and shrugs at the camera; screen: 'Still seeing three colors?'",
+  "detalhe_rever": "in frame 0 a fourth ornament with no stripes already sits on the table by the lamp: plain beige, the true color of all three, visible from the first second"
+ },
+ "loop": [
+  "Put the stripes back on, and even knowing that,",
+  "You see red, green and blue. It's actually one color."
+ ],
+ "tela_final": {
+  "en": "Still seeing three colors?",
+  "pt": "Ainda vê três cores?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "ONLY ONE COLOR?",
+   "pt": "SÓ UMA COR?"
+  },
+  {
+   "quando": "linha 2",
+   "en": "RED? GREEN? BLUE?",
+   "pt": "VERMELHO? VERDE? AZUL?"
+  },
+  {
+   "quando": "linha 3, listras saem",
+   "en": "SAME BEIGE",
+   "pt": "MESMO BEGE"
+  },
+  {
+   "quando": "linha 5",
+   "en": "CONFETTI ILLUSION",
+   "pt": "ILUSÃO DO CONFETE"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Still seeing three colors?",
+   "pt": "Ainda vê três cores?"
+  }
+ ],
+ "ilusao_tecnica": {
+  "verificado": "render de teste com pycairo em 10/12 visto em escala de celular (360x640): ilusão acontece",
+  "bola": "#E9D2B0 (bege, igual nas 3 e na 4ª sem listras)",
+  "listras": {
+   "vermelha": "#E0283C",
+   "verde": "#22A04A",
+   "azul": "#2C5BD8"
+  },
+  "geometria": "listras horizontais de 5 px a cada 9 px (em 1080x1920), só POR CIMA da bola (clip no círculo); raio da bola ~200 px; fundo qualquer (o fundo não muda o efeito)",
+  "cuidados": "câmera PARADA no close (zoom/movimento em listra fina gera moiré); sem brilho/tinta de luz por cima das bolas (abajur_verde longe do close); sombreamento da bola só um brilho branco pequeno; o close fica no lugar 'cartaz' (sem luz de abajur)"
+ },
+ "estilo": "infografico_vintage",
+ "estilos_candidatos": [
+  "giz_lousa",
+  "infografico_vintage"
+ ],
+ "estilo_motivo": "infografico_vintage (1950s science poster, 'comparação') won the blind pick over giz_lousa; both draw objects clean (grain only on the background), so the stripe colors are not tinted. Places reused: 'leitura' (reading room, mesa_leitura, abajur_verde) for frame 0 and the loop, 'cartaz' (poster with title band) for the close-up. ONE new element: enfeites_listrados (3 beige ornaments with removable red/green/blue stripes + 1 plain beige one).",
+ "acessorio_pipo": "canotier (the style's straw boater: a 1950s science-fair host)",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "leitura",
+   "acao": "FRAME 0: adult (~40% of height) at the reading table, eyes wide, holding up a red-looking striped ornament; green and blue ones on a small stand; plain beige 4th ornament by the lamp (rever). Pipo on the table copies the stare. 'ONE COLOR?' until 0.3 s. Hard cut."
+  },
+  {
+   "linha": 1,
+   "lugar": "cartaz",
+   "acao": "poster close-up, camera STILL: the 3 striped ornaments big in a row; Pipo taps each one, a label pops under each: RED? GREEN? BLUE?"
+  },
+  {
+   "linha": 2,
+   "lugar": "cartaz",
+   "acao": "Pipo pulls a tab and the stripes slide off sideways like threads: three identical beige balls; Pipo POPS into popcorn; 'SAME BEIGE' stamp."
+  },
+  {
+   "linha": 3,
+   "lugar": "cartaz",
+   "acao": "half of one ball with stripes, half without, an arrow shows color 'leaking' into the gaps; tiny brain icon blends two swatches."
+  },
+  {
+   "linha": 4,
+   "lugar": "cartaz",
+   "acao": "title band 'CONFETTI ILLUSION'; small 'Munker, 1970' note."
+  },
+  {
+   "linha": 5,
+   "lugar": "leitura",
+   "acao": "stripes slide back on (still camera), cut to frame-0 framing: popcorn Pipo holds the plain beige ornament next to the red-looking one, squints, shrugs; 'Still seeing three colors?'; hard cut to frame 0."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You see red, green and blue. It's actually one color.",
+   "pause": 0.12,
+   "shot": "FRAME 0, reading room, adult holding striped ornament; 'ONE COLOR?'"
+  },
+  {
+   "text": "So check them: three ornaments, three paint jobs, right?",
+   "pause": 0.1,
+   "shot": "poster close-up, Pipo taps each; 'RED? GREEN? BLUE?'"
+  },
+  {
+   "text": "But pull the thin stripes off, and every ball is the same plain beige.",
+   "pause": 0.1,
+   "shot": "stripes slide off, Pipo POPS; 'SAME BEIGE'"
+  },
+  {
+   "text": "Each stripe leaks its color into the ball. Your brain blends them.",
+   "pause": 0.1,
+   "shot": "half striped/half plain ball, arrow, brain icon"
+  },
+  {
+   "text": "Scientists call it the confetti illusion.",
+   "pause": 0.1,
+   "shot": "'CONFETTI ILLUSION' band, 'Munker, 1970'"
+  },
+  {
+   "text": "Put the stripes back on, and even knowing that,",
+   "pause": 0.0,
+   "shot": "stripes back; frame-0 framing; Pipo shrug; 'Still seeing three colors?'; hard cut"
+  }
+ ]
+}

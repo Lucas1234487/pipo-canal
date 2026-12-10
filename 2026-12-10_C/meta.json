@@ -1,0 +1,41 @@
+{
+ "estilo": "infografico_vintage",
+ "estilos_candidatos": [
+  "giz_lousa",
+  "infografico_vintage"
+ ],
+ "acessorio_pipo": "canotier",
+ "pilar": "C",
+ "lang_audio": "en",
+ "voz": "en-US-BrianMultilingualNeural",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "titulo": "Red, green, blue? It's one color.",
+ "titulo_pt": "Vermelho, verde e azul? É uma cor só.",
+ "tema": "Confetti illusion (Novick & Kitaoka, extension of Munker 1970) on Christmas ornaments: three ornaments look red, green and blue, but the ball paint is the same beige; thin colored stripes on top make the brain blend the color in",
+ "genero": "perception-test",
+ "descricao": "Three ornaments look red, green and blue, but the ball under the stripes is the same plain beige. Pull the thin stripes off and see. Each stripe leaks its color into the ball and your brain blends them: the confetti illusion, an extension of Munker's 1970 effect. Still seeing three colors?\nSources: Live Science, \"This optical illusion tricks you into seeing different colors\"; Novick & Kitaoka, \"Confetti illusions\" (Journal of Illusion, 2021).\n#shorts #PipoPop #OpticalIllusion #BrainTeaser #Christmas",
+ "descricao_pt": "Três enfeites parecem vermelho, verde e azul, mas a bola embaixo das listras é o mesmo bege. Tire as listrinhas e veja. Cada listra vaza a cor para a bola e o cérebro mistura: é a ilusão do confete, uma extensão do efeito de Munker (1970). Ainda vê três cores?\nFontes: Live Science, \"This optical illusion tricks you into seeing different colors\"; Novick & Kitaoka, \"Confetti illusions\" (Journal of Illusion, 2021).\n#shorts #PipoPop #IlusaoDeOtica #Desafio #Natal",
+ "comentario_fixado": "Be honest: did the three balls still look different after you knew? And did you spot the plain beige ornament on the table in the very first shot?",
+ "comentario_fixado_pt": "Sendo sincero: mesmo sabendo, as três bolas continuaram diferentes? E você viu o enfeite bege liso na mesa no primeiro quadro?",
+ "comentario_fixado_ig": "Mesmo sabendo do truque, você continua vendo três cores?",
+ "braco_horario": "original",
+ "horario_sugerido": "2026-12-10 12:07",
+ "horario_ig_fb": "2026-12-10T12:07",
+ "horario_yt": "2026-12-10T12:07",
+ "foto_real": false,
+ "faixa_pt": {
+  "publicada": false,
+  "motivo": "espera Chrome"
+ },
+ "producao": {
+  "duracao_s": 20.33,
+  "upload_mb": 2.12,
+  "upload_pt_mb": 2.12,
+  "cenas": 7,
+  "qa_check": "APROVADO (en e pt)",
+  "estilo_novo": "kit2d/estilos/enfeites_listrados.py (bolas listradas, suporte, seta, cerebro); infografico_vintage ganhou cartaz 'limpo'"
+ },
+ "estilo_motivo": "infografico_vintage (1950s science poster, 'comparação') won the blind pick over giz_lousa; both draw objects clean (grain only on the background), so the stripe colors are not tinted. Places reused: 'leitura' (reading room, mesa_leitura, abajur_verde) for frame 0 and the loop, 'cartaz' (poster with title band) for the close-up. ONE new element: enfeites_listrados (3 beige ornaments with removable red/green/blue stripes + 1 plain beige one).",
+ "nota_qa": "QA-Gemini (gemini-3.6-flash, versao PT, antes do ultimo ajuste da bola do quadro final): notas 9/9/9/9/8 (media 8,8), visual 9/10; QA-Claude pendente (Diretor)",
+ "melhoria_aplicada": "Primeiro perception-test em que o espectador e' enganado ao vivo e a prova acontece na tela; detalhe de rever (4o enfeite liso no quadro 0) e loop."
+}

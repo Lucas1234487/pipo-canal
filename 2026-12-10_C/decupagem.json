@@ -1,0 +1,786 @@
+{
+ "pilar": "C",
+ "duracao_s": 20.23,
+ "estilo": "infografico_vintage",
+ "legenda_cores": {
+  "ativa": "#FFA62B",
+  "base": "#FFFFFF",
+  "contorno": "#231942"
+ },
+ "legenda_cores_motivo": "cartaz creme/vermelho/azul desbotado e bolas vermelha/verde/azul: laranja âmbar na palavra ativa não compete com as 3 cores do teste",
+ "cast": [
+  {
+   "id": "leitora",
+   "nome": "Reader",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "cardigã mostarda #C9A23A sobre camisa creme, saia/calça azul desbotada #3B5B8C, óculos redondos",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, canotier (chapéu de palha do estilo); vira pipoca no T3",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.91,
+   "fala": "You see red, green and blue. It's actually one color.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "leitura (infografico_vintage: sala de leitura de cartaz de 1950, estante ao fundo, mesa_leitura, abajur_verde)",
+   "luz": "noite de abajur, sala creme",
+   "elementos": [
+    {
+     "id": "leitora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.84
+     },
+     "pose": "em pé atrás da mesa, braço erguido segurando pelo cordão um enfeite listrado de vermelho na altura do ombro",
+     "expressao": "olhos arregalados, boca aberta",
+     "olhar": "enfeite_vermelho"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.94
+     },
+     "estado": "mesa_leitura com tampo de madeira; em cima: suporte com 2 enfeites listrados (verde e azul) à esquerda e o abajur_verde à direita"
+    },
+    {
+     "id": "suporte",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.77
+     },
+     "estado": "suporte de arame no tampo com 2 enfeites pendurados: listras verdes #22A04A e azuis #2C5BD8 sobre bege #E9D2B0 (pequenos, escala de enfeite real 0,05 cada)"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6.1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.77
+     },
+     "estado": "abajur_verde aceso, luz SÓ no tampo à direita (não toca nos enfeites listrados)"
+    },
+    {
+     "id": "enfeite_liso",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.77
+     },
+     "estado": "4º enfeite, bege liso #E9D2B0 SEM listras, deitado no tampo ao pé do abajur: a cor verdadeira dos 3 (detalhe de rever)"
+    },
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "estado": "enfeite listrado de vermelho #E0283C sobre bege #E9D2B0, pendurado na mão da leitora, ao lado do ombro (nunca na frente do rosto)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.77
+     },
+     "pose": "em pé no tampo da mesa, à direita do abajur",
+     "expressao": "olhos arregalados, copiando a leitora",
+     "olhar": "enfeite_vermelho",
+     "estado": "espiga com canotier, no tampo (móvel), longe do corpo da leitora"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ONLY ONE COLOR?",
+      "pt": "SÓ UMA COR?"
+     },
+     "em": 0.06,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 0.06
+    }
+   ],
+   "legenda": {
+    "y": 0.32,
+    "motivo": "faixa vazia entre a pílula de texto do topo e o topo das bolas/cabeça da leitora (parede/papel creme)"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop (T7) emenda",
+   "foco_espectador": "os 3 enfeites que parecem vermelho, verde e azul; o 4º, bege liso, já está no tampo ao pé do abajur (detalhe de rever)",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita do abajur",
+    "reacao": "arregala os olhos e copia a pose de espanto"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.91,
+   "fim": 7.26,
+   "fala": "So check them: three ornaments, three paint jobs, right?",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cartaz (infografico_vintage: papel creme, faixa de título, moldura dupla; barras do fundo discretas)",
+   "luz": "chapada, sem luz colorida (papel creme)",
+   "elementos": [
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.56
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A; listras horizontais vermelhas #E0283C de 5 px a cada 9 px (tela 1080x1920) SÓ por cima da bola (clip no círculo); parece vermelhas no celular; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "enfeite_verde",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.56
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A; listras horizontais verdes #22A04A de 5 px a cada 9 px (tela 1080x1920) SÓ por cima da bola (clip no círculo); parece verdes no celular; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "enfeite_azul",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.2,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.56
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A; listras horizontais azuis #2C5BD8 de 5 px a cada 9 px (tela 1080x1920) SÓ por cima da bola (clip no círculo); parece azuis no celular; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "no rodapé do cartaz, dá um toquinho em cada bola com a folha (sem encostar nas listras de perto da câmera)",
+     "expressao": "curiosa",
+     "olhar": "enfeites",
+     "estado": "espiga com canotier, no piso do cartaz, à direita"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "RED?",
+      "pt": "VERMELHO?"
+     },
+     "em": 4.93,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.64
+     }
+    },
+    {
+     "texto": {
+      "en": "GREEN?",
+      "pt": "VERDE?"
+     },
+     "em": 5.53,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.64
+     }
+    },
+    {
+     "texto": {
+      "en": "BLUE?",
+      "pt": "AZUL?"
+     },
+     "em": 6.14,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.64
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 4.93
+    },
+    {
+     "som": "click",
+     "em": 5.53
+    },
+    {
+     "som": "click",
+     "em": 6.14
+    }
+   ],
+   "legenda": "topo",
+   "liga_com": "corte seco para o close do cartaz; os 3 enfeites agora grandes, lado a lado",
+   "foco_espectador": "as 3 bolas lendo vermelha, verde e azul; câmera PARADA (listra fina com zoom gera moiré)",
+   "pipo": {
+    "onde": "no rodapé do cartaz, à direita",
+    "reacao": "toca cada bola e olha a câmera"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.26,
+   "fim": 11.01,
+   "fala": "But pull the thin stripes off, and every ball is the same plain beige.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cartaz (infografico_vintage: papel creme, faixa de título, moldura dupla; barras do fundo discretas)",
+   "luz": "chapada, sem luz colorida",
+   "elementos": [
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.56
+     },
+     "estado": "as listras vermelhas DESLIZAM para a esquerda e saem da bola (como linhas puxadas) entre 8,0 e 9,0 s; depois bege liso #E9D2B0"
+    },
+    {
+     "id": "enfeite_verde",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.56
+     },
+     "estado": "as listras verdes deslizam e saem entre 8,0 e 9,0 s; depois bege liso #E9D2B0"
+    },
+    {
+     "id": "enfeite_azul",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.2,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.56
+     },
+     "estado": "as listras azuis deslizam e saem entre 8,0 e 9,0 s; depois bege liso #E9D2B0"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "puxa uma alça/aba lateral do cartaz e vira pipoca quando as bolas ficam iguais",
+     "expressao": "choque e depois risada",
+     "olhar": "enfeites",
+     "estado": "ESTOURA em pipoca (com canotier) às 9,1 s, no piso do cartaz"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SAME BEIGE",
+      "pt": "MESMO BEGE"
+     },
+     "em": 9.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 8.22
+    },
+    {
+     "som": "pop",
+     "em": 9.02
+    },
+    {
+     "som": "carimbo",
+     "em": 9.1
+    }
+   ],
+   "legenda": {
+    "y": 0.32,
+    "motivo": "faixa vazia entre a pílula de texto do topo e o topo das bolas/cabeça da leitora (parede/papel creme)"
+   },
+   "liga_com": "mesmo cartaz, mesma câmera parada; só as listras saem",
+   "foco_espectador": "as 3 bolas ficando idênticas, bege #E9D2B0",
+   "pipo": {
+    "onde": "no piso do cartaz, à direita",
+    "reacao": "puxa a aba e ESTOURA em pipoca"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 11.01,
+   "fim": 15.17,
+   "fala": "Each stripe leaks its color into the ball. Your brain blends them.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cartaz (infografico_vintage: papel creme, faixa de título, moldura dupla; barras do fundo discretas)",
+   "luz": "chapada",
+   "elementos": [
+    {
+     "id": "enfeite_demo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "UMA bola grande bege #E9D2B0: metade esquerda COM listras vermelhas #E0283C (5 px a cada 9), metade direita lisa; capinha dourada"
+    },
+    {
+     "id": "seta",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.36
+     },
+     "estado": "seta vermelha desbotada do estilo apontando a metade listrada, entra às 12,2 s"
+    },
+    {
+     "id": "cerebro",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 5.1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "estado": "ícone de cérebro de cartaz misturando duas amostras (bege + vermelho = rosado), entra às 14,0 s"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.93
+     },
+     "pose": "pipoca sentada no piso do cartaz",
+     "expressao": "franze a testa, intrigada",
+     "olhar": "enfeite_demo",
+     "estado": "pipoca com canotier, à direita, longe da bola"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 11.39
+    },
+    {
+     "som": "ding",
+     "em": 13.09
+    }
+   ],
+   "legenda": "topo",
+   "liga_com": "mesmo cartaz; corte para uma bola só, maior",
+   "foco_espectador": "a metade listrada parece rosada/vermelha e a lisa é bege",
+   "pipo": {
+    "onde": "no piso do cartaz, à direita",
+    "reacao": "intrigada, coça a cabeça"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 15.17,
+   "fim": 17.64,
+   "fala": "Scientists call it the confetti illusion.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cartaz (infografico_vintage: papel creme, faixa de título, moldura dupla; barras do fundo discretas)",
+   "luz": "chapada",
+   "elementos": [
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.6
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A, SEM listras: bege liso; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "enfeite_verde",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A, SEM listras: bege liso; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "enfeite_azul",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.2,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.6
+     },
+     "estado": "bola bege #E9D2B0 com capinha dourada #C9A23A, SEM listras: bege liso; ilustração do cartaz (tamanho de pôster, não real); sem brilho/tinta de luz por cima, só 1 reflexo branco pequeno"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "pipoca de pé, braços abertos apresentando o título",
+     "expressao": "orgulhosa",
+     "olhar": "camera",
+     "estado": "pipoca com canotier, no piso do cartaz"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CONFETTI ILLUSION",
+      "pt": "ILUSÃO DO CONFETE"
+     },
+     "em": 15.28,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "Munker, 1970",
+      "pt": "Munker, 1970"
+     },
+     "em": 15.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.7
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 15.28
+    }
+   ],
+   "legenda": {
+    "y": 0.32,
+    "motivo": "faixa vazia entre a pílula de texto do topo e o topo das bolas/cabeça da leitora (parede/papel creme)"
+   },
+   "liga_com": "volta às 3 bolas lisas do T3",
+   "foco_espectador": "a faixa de título do cartaz",
+   "pipo": {
+    "onde": "no piso do cartaz, à direita",
+    "reacao": "apresenta o título"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 17.64,
+   "fim": 18.92,
+   "fala": "Put the stripes back on,",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cartaz (infografico_vintage: papel creme, faixa de título, moldura dupla; barras do fundo discretas)",
+   "luz": "chapada",
+   "elementos": [
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.6
+     },
+     "estado": "as listras vermelhas ENTRAM deslizando da esquerda e cobrem a bola de novo (18,5-19,2 s); volta a parecer vermelha"
+    },
+    {
+     "id": "enfeite_verde",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "listras verdes voltam (18,5-19,2 s)"
+    },
+    {
+     "id": "enfeite_azul",
+     "tipo": "objeto",
+     "escala": 0.74,
+     "plano": "frente",
+     "camada": 4.2,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.6
+     },
+     "estado": "listras azuis voltam (18,5-19,2 s)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "pipoca empurra a aba do cartaz de volta",
+     "expressao": "marota",
+     "olhar": "enfeites",
+     "estado": "pipoca com canotier, no piso do cartaz"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 17.73
+    }
+   ],
+   "legenda": "topo",
+   "liga_com": "mesmo cartaz e câmera parada; as listras voltam",
+   "foco_espectador": "mesmo sabendo, as bolas voltam a parecer de 3 cores",
+   "pipo": {
+    "onde": "no piso do cartaz, à direita",
+    "reacao": "empurra a aba de volta"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 18.92,
+   "fim": 20.23,
+   "fala": "and even knowing that,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "leitura (infografico_vintage: sala de leitura de cartaz de 1950, estante ao fundo, mesa_leitura, abajur_verde)",
+   "luz": "noite de abajur, sala creme (mesmo do T1)",
+   "elementos": [
+    {
+     "id": "leitora",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.84
+     },
+     "pose": "em pé atrás da mesa, braço erguido segurando o enfeite listrado de vermelho, igual ao T1",
+     "expressao": "olhos arregalados, boca aberta",
+     "olhar": "enfeite_vermelho"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.94
+     },
+     "estado": "mesa_leitura com tampo de madeira; em cima: suporte com 2 enfeites listrados (verde e azul) à esquerda e o abajur_verde à direita"
+    },
+    {
+     "id": "suporte",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.77
+     },
+     "estado": "suporte de arame no tampo com 2 enfeites pendurados: listras verdes #22A04A e azuis #2C5BD8 sobre bege #E9D2B0 (pequenos, escala de enfeite real 0,05 cada)"
+    },
+    {
+     "id": "abajur",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6.1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.77
+     },
+     "estado": "abajur_verde aceso, luz SÓ no tampo à direita (não toca nos enfeites listrados)"
+    },
+    {
+     "id": "enfeite_vermelho",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "estado": "enfeite listrado de vermelho, na mão da leitora, ao lado do ombro (igual ao T1)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.77
+     },
+     "pose": "pipoca no tampo, segura com as duas folhas o enfeite bege liso (o 4º) erguido ao lado do vermelho, aperta os olhos e dá de ombros",
+     "expressao": "olhos apertados, depois ombros pra cima",
+     "olhar": "camera",
+     "estado": "pipoca com canotier no tampo da mesa (móvel), longe do corpo da leitora; o enfeite_liso agora está nas mãos dela"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Still seeing three colors?",
+      "pt": "Ainda vê três cores?"
+     },
+     "em": 19.14,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 19.72
+    }
+   ],
+   "legenda": {
+    "y": 0.32,
+    "motivo": "faixa vazia entre a pílula de texto do topo e o topo das bolas/cabeça da leitora (parede/papel creme)"
+   },
+   "liga_com": "corte seco de volta ao enquadramento do T1 (mesma sala, mesma câmera)",
+   "foco_espectador": "a Pipo comparando o bege liso com a bola 'vermelha'",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita do abajur",
+    "reacao": "aperta os olhos comparando os dois enfeites",
+    "gesto_final": "ergue o enfeite bege liso ao lado do vermelho, aperta os olhos e dá de ombros para a câmera (não fala)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'and even knowing that,' emenda em 'You see red, green and blue.'; mesma sala, mesma câmera e mesma pose da leitora do T1; a Pipo volta à espiga no recomeço"
+   }
+  }
+ ]
+}
