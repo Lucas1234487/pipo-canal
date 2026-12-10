@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 10/12 05:16; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 10/12 16:42; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 27
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 29
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -62,7 +62,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (2026-12-09.md)
+## Último handover (2026-12-10.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -83,6 +83,7 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 08/12: produtor não consegue disparar subagentes; o Diretor roda o QA-Claude (sonnet, ~70k) depois de cada produtor e decide se paga a rodada de correção (guardrail aceita CORRIGE sem regra dura só com nota de decisão no qa_claude.md). Agente de roteiro retomado para a decupagem custou pouco; produtor sempre novo.
 - 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de 55 s gerou 4 de ~108 MB). Pesquisador sem Gemini/Trends: WebSearch devolve só títulos; o roteirista confere fatos com 2 fontes (funcionou, corrigiu 93->94 anos).
 - 10/12: estilo só entra pelo escolher.py ANTES da produção, com 2 estilos que têm o lugar da cena; senão o guardrails bloqueia depois do render. Troca de estilo é barata (só re-render), dá para testar em /tmp.
+- 10/12 (longo): conferir o quadro corrigido no arquivo final antes de dar por feito; o compose do longo exige lang e saída antes de --partes; usar nohup e esperar em blocos < 10 min.
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

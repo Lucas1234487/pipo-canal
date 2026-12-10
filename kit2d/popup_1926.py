@@ -61,14 +61,17 @@ def carro_1926(ctx, st, t, pal, seed):
         _l(ctx, [(x, -165), (x, -330)], TINTA, 11)
     _p(ctx, [(-185, -318), (-160, -352), (40, -356), (78, -322), (70, -308), (-180, -304)], CREME, seed)
     # motorista (busto), so quando dirige
-    if st.get("motorista"):
-        _p(ctx, [(-92, -140), (-86, -196), (-52, -214), (-8, -196), (2, -140)], "#8A8F99", seed + 1)
-        _p(ctx, pts_elipse(-46, -240, 38, 42, 24), "#F6C9A0", seed + 2)
-        _p(ctx, [(-92, -248), (-86, -284), (-48, -300), (-8, -286), (2, -250), (-22, -262), (-60, -262)], NAVY, seed + 3)
-        for ex in (-40, -18):
-            _p(ctx, pts_elipse(ex, -237, 4, 5, 10), TINTA, seed, 0, a=0.0)
-        _l(ctx, [(-34, -218), (-18, -218)], "#A8453E", 4)
-        _l(ctx, [(4, -196), (44, -172)], TINTA, 12)
+    if st.get("motorista"):          # mulher dos anos 1920: cabelo curto ondulado e chapeu cloche (10/12, QA do longo)
+        _p(ctx, pts_elipse(-48, -236, 50, 50, 22), "#6B3F22", seed + 18)
+        _p(ctx, [(-92, -140), (-84, -194), (-50, -208), (-12, -194), (2, -140)], "#9C5A6B", seed + 1)
+        _p(ctx, pts_elipse(-42, -234, 33, 38, 24), "#F6C9A0", seed + 2)
+        _p(ctx, [(-94, -232), (-92, -270), (-70, -296), (-40, -302), (-12, -290), (2, -256), (-14, -262), (-40, -268), (-66, -258), (-72, -232)], "#B0453F", seed + 3)
+        _l(ctx, [(-90, -258), (-4, -268)], "#2B1D16", 7)
+        for ex in (-34, -14):
+            _p(ctx, pts_elipse(ex, -232, 4, 5, 10), TINTA, seed, 0, a=0.0)
+            _l(ctx, [(ex + 2, -238), (ex + 9, -243)], TINTA, 3)
+        _p(ctx, pts_elipse(-22, -213, 9, 5, 10), "#B8333F", seed + 19, 2, a=0.0)
+        _l(ctx, [(4, -192), (44, -172)], TINTA, 12)
         _l(ctx, [(34, -200), (52, -160)], TINTA, 9)
     # casaco de pele dobrado sobre o banco: corpo liso, mangas, gola felpuda e botoes (10/12: antes parecia um ourico)
     if st.get("casaco"):
@@ -80,6 +83,16 @@ def carro_1926(ctx, st, t, pal, seed):
         _l(ctx, [(-58, -232), (-58, -170)], "#5C3A22", 4)
         for by_ in (-218, -198, -178):
             _p(ctx, pts_elipse(-47, by_, 6, 6, 10), "#2B1D16", seed + 17, 2, a=0.0)
+    if st.get("mala"):                # mala e carteira de motorista que ficaram no carro
+        _r(ctx, -372, -96, 118, 92, "#8C5A32", seed + 20)
+        _l(ctx, [(-338, -96), (-336, -118), (-290, -118), (-288, -96)], "#4A2E1A", 8)
+        _l(ctx, [(-346, -96), (-346, -4)], "#4A2E1A", 6); _l(ctx, [(-282, -96), (-282, -4)], "#4A2E1A", 6)
+        ctx.save(); ctx.translate(-236, -44); ctx.rotate(-0.15)
+        _r(ctx, 0, 0, 74, 50, "#F4EBD0", seed + 21, 3)
+        _p(ctx, pts_elipse(17, 22, 10, 12, 10), "#8A8F99", seed + 22, 2, a=0.0)
+        for yy in (14, 26, 38):
+            _l(ctx, [(34, yy), (64, yy)], TINTA, 3)
+        ctx.restore()
     # cabine/porta e capo quadrado
     _p(ctx, [(-230, -62), (-232, -150), (-196, -172), (40, -172), (62, -150), (62, -62)], cor, seed + 5)
     _p(ctx, [(62, -62), (62, -150), (206, -142), (206, -62)], cor, seed + 6)
@@ -191,7 +204,7 @@ def folha_dia11(ctx, st, t, pal, seed):
     """Folha de calendario com o numero do dia (origem na base). 170 x 200."""
     _r(ctx, -85, -200, 170, 200, "#FFF8E4", seed)
     _r(ctx, -85, -200, 170, 52, VERM, seed + 1)
-    _t(ctx, "1926", 0, -161, 38, "#FFF8E4")
+    _t(ctx, st.get("ano", "1926"), 0, -161, 38, "#FFF8E4")
     _t(ctx, st.get("numero", "11"), 0, -34, 112, TINTA)
     return {"corpo": (-85, -200, 85, 0)}
 
@@ -275,8 +288,75 @@ def nota_musical(ctx, st, t, pal, seed):
     return {"corpo": (-52, -62, 52, 40)}
 
 
-OBJETOS = {"nota_musical": nota_musical, "lupa_1926": lupa_1926, "balcao_hotel": balcao_hotel, "carro_1926": carro_1926, "jornal_1926": jornal_1926, "pilha_jornais_1926": pilha_jornais_1926, "piano_1926": piano_1926,
+def carta_1926(ctx, st, t, pal, seed):
+    """Tres envelopes (n mostra quantos; `aberta` abre o do meio com o texto). 520 x 250, base no chao."""
+    n = int(st.get("n", 3)); aberta = st.get("aberta"); brilho = st.get("brilho_carta", -1)
+    for i in range(n):
+        x = (i - (n - 1) / 2) * 175; w = 150
+        if aberta is not None and i == int(aberta):
+            _r(ctx, x - 90, -262, 180, 190, "#FFF8E4", seed + 20 + i)
+            for k, s in enumerate(str(st.get("texto", "...")).split("|")):
+                _t(ctx, s, x, -214 + k * 42, 30, "#1E2A5A", larg=164, italico=True)
+        if i == brilho:
+            g = cairo.RadialGradient(x, -55, 20, x, -55, 140)
+            g.add_color_stop_rgba(0, 1, 0.9, 0.4, 0.9); g.add_color_stop_rgba(1, 1, 0.9, 0.4, 0)
+            ctx.new_path(); ctx.arc(x, -55, 140, 0, math.tau); ctx.set_source(g); ctx.fill()
+        _r(ctx, x - w / 2, -108, w, 108, "#F4EBD0", seed + i)
+        _l(ctx, [(x - w / 2, -108), (x, -50), (x + w / 2, -108)], TINTA, 4)
+        if not (aberta is not None and i == int(aberta)):
+            _p(ctx, pts_elipse(x, -52, 16, 16, 14), VERM, seed + 9 + i, 3, a=0.0)
+    return {"corpo": (-262, -262, 262, 0)}
+
+
+def arquivo_caso(ctx, st, t, pal, seed):
+    """Pasta do caso com ate 3 abas (rotulos a/b/c) que sobem (`u` 0..3); `incl` inclina uma aba (0..2). 440 x 330."""
+    u = st.get("u", 3.0); incl = st.get("incl", -1)
+    for i, k in enumerate(("a", "b", "c")):
+        f = clamp(u - i)
+        if f <= 0 or not st.get(k):
+            continue
+        ctx.save(); ctx.translate(-142 + i * 142, -176)
+        if incl in (i, 9):
+            ctx.rotate(0.22 if i < 2 else -0.22)
+        ctx.scale(1, f)
+        _r(ctx, -68, -136, 136, 150, ("#F7C65A", "#8FD0E8", "#EFA3B5")[i], seed + i)
+        for j, s in enumerate(str(st.get(k)).split("|")):
+            _t(ctx, s, 0, -98 + j * 30, 26, TINTA, larg=124)
+        ctx.restore()
+    _p(ctx, [(-230, 0), (-230, -196), (-90, -196), (-66, -172), (230, -172), (230, 0)], "#C9A15A", seed + 5)
+    _r(ctx, -120, -122, 240, 66, "#FFF8E4", seed + 6, 3, off=(0, 0))
+    _t(ctx, st.get("rotulo", "CASE FILE"), 0, -76, 38, VERM, larg=224)
+    return {"corpo": (-230, -312, 230, 0)}
+
+
+def placa_1926(ctx, st, t, pal, seed):
+    """Placa/carimbo de papel com texto. 360 x 110, base no centro de baixo."""
+    cor = st.get("cor", NAVY)
+    _r(ctx, -180, -110, 360, 110, cor, seed, 5)
+    _r(ctx, -166, -98, 332, 86, "#FFF8E4", seed + 1, 3, off=(0, 0))
+    _t(ctx, st.get("nome", "SWAN HYDRO"), 0, -38, 52, cor, larg=314)
+    return {"corpo": (-180, -110, 180, 0)}
+
+
+def mesa_1926(ctx, st, t, pal, seed):
+    """Mesa de madeira de papel (tampo em y -150). 900 de largura."""
+    for x in (-410, 380):
+        _r(ctx, x, -130, 30, 130, MADE, seed + 1)
+    _r(ctx, -450, -158, 900, 40, MAD, seed)
+    return {"corpo": (-450, -158, 450, 0)}
+
+
+def pedestal_1926(ctx, st, t, pal, seed):
+    """Pilha de livros onde a Pipo sobe. 190 x 200 (topo em y -200)."""
+    for k, cor in enumerate((VERM, NAVY, "#4F9E5B", DOURADO)):
+        w = 200 - (k % 2) * 22
+        _r(ctx, -w / 2 + (k % 2) * 8, -50 * (k + 1), w, 50, cor, seed + k)
+        _l(ctx, [(-w / 2 + 16, -50 * k - 25), (w / 2 - 24, -50 * k - 25)], "#FFF8E4", 5, 0.8)
+    return {"corpo": (-100, -200, 100, 0)}
+
+
+OBJETOS = {"carta_1926": carta_1926, "arquivo_caso": arquivo_caso, "placa_1926": placa_1926, "mesa_1926": mesa_1926, "pedestal_1926": pedestal_1926, "nota_musical": nota_musical, "lupa_1926": lupa_1926, "balcao_hotel": balcao_hotel, "carro_1926": carro_1926, "jornal_1926": jornal_1926, "pilha_jornais_1926": pilha_jornais_1926, "piano_1926": piano_1926,
            "banjo_1926": banjo_1926, "retrato_nome": retrato_nome, "registro_hotel": registro_hotel, "folha_dia11": folha_dia11,
            "interrogacao_papel": interrogacao_papel, "livro_branco": livro_branco, "rota_norte": rota_norte, "prancheta_1926": prancheta_1926}
-BASE_SOMBRA = {"balcao_hotel": (0, 160), "banjo_1926": (76, 80), "carro_1926": (0, 250), "jornal_1926": (0, 140), "pilha_jornais_1926": (0, 170), "piano_1926": (0, 200), "retrato_nome": (0, 90),
+BASE_SOMBRA = {"carta_1926": (0, 260), "arquivo_caso": (0, 230), "placa_1926": (0, 180), "mesa_1926": (0, 440), "pedestal_1926": (0, 110), "balcao_hotel": (0, 160), "banjo_1926": (76, 80), "carro_1926": (0, 250), "jornal_1926": (0, 140), "pilha_jornais_1926": (0, 170), "piano_1926": (0, 200), "retrato_nome": (0, 90),
                "registro_hotel": (0, 170), "folha_dia11": (0, 80), "livro_branco": (0, 240)}
