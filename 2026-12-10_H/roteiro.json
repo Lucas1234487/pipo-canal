@@ -1,0 +1,208 @@
+{
+ "lang": "en",
+ "pilar": "H",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Andrew (warm documentary, made for real mystery) differs from today's M (Emma) and C (Brian); Francisca (clear, Portuguese only) reads 'Agatha Christie', 'Archie' and 'Neele' safely and differs from today's M (Thalita) and C (Antonio).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Agatha Christie's 11-day disappearance (Dec 3-14, 1926): car found at Newlands Corner, thousands search, she is at the Swan Hydro in Harrogate signed in as Teresa Neele; 100 years this week",
+ "titulo": "Missing for 11 days. She was at a spa hotel.",
+ "titulo_pt": "Sumida por 11 dias. Ela estava num hotel-spa.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#AgathaChristie",
+  "#History",
+  "#Mystery"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#AgathaChristie",
+  "#historia",
+  "#misterio"
+ ],
+ "angulo": "First H about a real person's open mystery told as a pop-up storybook: the 'answer' (where she was) is in frame 0, and the twist is the name in the register, which sits open on the reception desk from the very first frame.",
+ "aposta": "seguro",
+ "pauta": {
+  "tema": "The 11-day disappearance of Agatha Christie, Dec 3-14, 1926 (centenary this week)",
+  "genero": "real-mystery",
+  "tendencia": {
+   "fonte": "Centenary coverage: Smithsonian (Dec 2026, 'Agatha Christie disappeared for 11 days in December 1926'), National Archives blog, National Geographic theories piece; /tmp/brief/temas.md H1",
+   "sinal": "100th anniversary falls this week (Dec 3-14), fresh US features from Smithsonian and NatGeo; evergreen 'unsolved real mystery' topic; Gemini search 429, checked with WebSearch/WebFetch"
+  },
+  "opcoes": [
+   "H1 Agatha Christie's 11-day disappearance, 1926 (chosen)",
+   "H2 H. L. Mencken bathtub hoax, 1917",
+   "H3 nature-doc parody, shipping deadline day"
+  ],
+  "escolha_motivo": "Director set real-mystery + H1; it is the only option with a live anniversary this week, a twist with a name (Neele), and a mystery that stays honestly open; H2's date hook is weak and H3 is not real-mystery.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "real-mystery",
+  "modificador": null,
+  "pra_quem_manda": "the light-true-crime podcast friend who swears every case gets solved",
+  "pedido_pipo": "Pipo (popcorn, detective hat) holds the magnifier over the hotel register, looks at the camera and taps the name; screen: 'Did you spot the name on the register?'",
+  "detalhe_rever": "in frame 0 the hotel register already lies open on the reception desk behind the reading woman, showing 'T. NEELE', before the name is ever said (line 8 pays it off)"
+ },
+ "loop": [
+  "So why did she go? A century later, nobody knows. One thing's for sure:",
+  "You'd think she vanished. She was actually reading about it."
+ ],
+ "tela_final": {
+  "en": "Did you spot the name on the register?",
+  "pt": "Você viu o nome no livro de hóspedes?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "MISSING? NOT QUITE",
+   "pt": "SUMIDA? NEM TANTO"
+  },
+  {
+   "quando": "linha 1",
+   "en": "DEC 3, 1926",
+   "pt": "3/12/1926"
+  },
+  {
+   "quando": "linha 2",
+   "en": "LIGHTS ON · NO DRIVER",
+   "pt": "FARÓIS ACESOS · SEM MOTORISTA"
+  },
+  {
+   "quando": "linha 3",
+   "en": "THOUSANDS SEARCHING",
+   "pt": "MILHARES PROCURANDO"
+  },
+  {
+   "quando": "linha 4",
+   "en": "NANCY NEELE",
+   "pt": "NANCY NEELE"
+  },
+  {
+   "quando": "linha 5",
+   "en": "FRONT PAGE NEWS",
+   "pt": "CAPA DE JORNAL"
+  },
+  {
+   "quando": "linha 6",
+   "en": "200+ MILES NORTH",
+   "pt": "320+ KM AO NORTE",
+   "sub": {
+    "en": "320+ km",
+    "pt": ""
+   }
+  },
+  {
+   "quando": "linha 7",
+   "en": "DAY 11",
+   "pt": "DIA 11"
+  },
+  {
+   "quando": "linha 8, no estouro",
+   "en": "MRS TERESA NEELE",
+   "pt": "SRA. TERESA NEELE"
+  },
+  {
+   "quando": "linha 9",
+   "en": "LOSS OF MEMORY?",
+   "pt": "PERDA DE MEMÓRIA?"
+  },
+  {
+   "quando": "linha 10",
+   "en": "NOT A WORD",
+   "pt": "NEM UMA PALAVRA"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Did you spot the name on the register?",
+   "pt": "Você viu o nome no livro de hóspedes?"
+  }
+ ],
+ "estilo": "livro_popup",
+ "estilos_candidatos": [
+  "mapa_antigo",
+  "livro_popup"
+ ],
+ "estilo_motivo": "Pop-up storybook (blind pick by escolher.py between mapa_antigo and livro_popup) keeps a real person's story light and non-scary, and its places cover the scene: vila (her home, newsstand), floresta (the hillside and the search on the hills), castelo (the grand Swan Hydro hotel). teatro_sombras was refused (in polishing). Not used in the last 3 days.",
+ "acessorio_pipo": "chapeu_detetive (exists in kit2d/estilos/acessorios.py) + magnifier prop lupa_inv reused from investigacao_lugares (card: 'Pipo de lupa'); the style's chapeu_conto would read as fairy tale, not investigation",
+ "elenco_novo": "ONE new element: a small 1920s car (boxy two-seater with round headlights, cream paper with ink outline) as a pop-up piece. Everything else reused: woman in cloche hat and coat, husband in suit, banjo player, policeman, two doctors, searchers (humano2/elenco generic adults, scale 1,0; NOT portraits of the real people); newspaper, piano, register/desk (balcao, caderno_aberto), framed photo from existing objects. Hotel lounge = interior on the page in front of the castelo pop-up.",
+ "pipo": "espiga in a detective hat with a magnifier, peeking from behind the piano in frame 0; joins the searchers on the hills; INFLATES on 'Teresa' and POPS on 'Neele' (line 8); popcorn afterwards; final tap on the register. Never on anyone's body; never speaks (only pop and 'hmm').",
+ "cuidados": "Light mystery, no scare. No suicide or self-harm hint, no stated cause (family's memory-loss account only, attributed). Only the person and historical facts: no character, title or plot from her books. Characters are generic drawings, not likenesses.",
+ "lines": [
+  {
+   "text": "You'd think she vanished. She was actually reading about it.",
+   "pause": 0.15,
+   "shot": "FRAME 0: Swan Hydro hotel lounge pop-up, Dec 1926: a calm woman (cloche hat) reads a newspaper with her own face under 'MISSING'; behind her the banjo player freezes, eyes wide, mouth open; on the reception desk the register lies open ('T. NEELE'). Pipo (espiga, detective hat, magnifier) peeks from behind the piano. 'MISSING? NOT QUITE'."
+  },
+  {
+   "text": "Because in December nineteen twenty-six, mystery writer Agatha Christie drove away from home.",
+   "pause": 0.1,
+   "shot": "village page at night: her house pops up, a small 1920s car pulls out, headlights on; 'DEC 3, 1926'."
+  },
+  {
+   "text": "But next morning, her car turned up on a hillside, lights on, fur coat inside.",
+   "pause": 0.1,
+   "shot": "hillside page (floresta), morning mist: the empty car on a grassy slope, nose in the bushes, headlights still glowing, fur coat on the seat; a policeman lifts his cap, puzzled."
+  },
+  {
+   "text": "So thousands of volunteers combed the hills for her.",
+   "pause": 0.1,
+   "shot": "hills page: rows of tiny paper searchers with walking sticks pop up line by line; Pipo with the magnifier joins the line; 'THOUSANDS SEARCHING'."
+  },
+  {
+   "text": "But at home, her husband Archie had asked for a divorce. He loved a woman named Nancy Neele.",
+   "pause": 0.1,
+   "shot": "village page, house cutaway: a man in a suit (Archie, generic) turns away by the door; a small framed photo pops up beside him labelled 'NANCY NEELE'; tone quiet, no drama."
+  },
+  {
+   "text": "So her face made every front page.",
+   "pause": 0.1,
+   "shot": "village page: newspapers fly out of a newsstand and stack up, each with her face and 'MISSING'; 'FRONT PAGE NEWS'."
+  },
+  {
+   "text": "But over two hundred miles north, in a Harrogate spa hotel, a cheerful guest sang at the piano and read every story.",
+   "pause": 0.1,
+   "shot": "route line draws north across the page to the castle-like hotel pop-up; inside, the woman sings at the piano, then reads a newspaper with a smile; '200+ MILES' (sub 320+ km)."
+  },
+  {
+   "text": "But on day eleven, the hotel's banjo player recognized her.",
+   "pause": 0.1,
+   "shot": "hotel lounge: the banjo player looks from the newspaper photo to the woman and back, jaw drops; calendar page 'DAY 11'."
+  },
+  {
+   "text": "But look at the name she signed in with: Teresa Neele. Same last name as her husband's love.",
+   "pause": 0.15,
+   "shot": "PEAK: close on the open register, 'Mrs Teresa Neele' (from South Africa); the framed 'NANCY NEELE' photo pops up next to it; Pipo INFLATES on 'Teresa' and POPS on 'Neele' (espiga -> pipoca), paper confetti."
+  },
+  {
+   "text": "So her family said she'd lost her memory. Doctors agreed.",
+   "pause": 0.1,
+   "shot": "hotel lounge: two doctors (generic, coats) nod with clipboards; a paper question mark floats over the woman's head; 'LOSS OF MEMORY?'."
+  },
+  {
+   "text": "But her autobiography skips those eleven days completely.",
+   "pause": 0.1,
+   "shot": "a book pops up on the page and flips: page '1926' blank; 'NOT A WORD'."
+  },
+  {
+   "text": "So why did she go? A century later, nobody knows. One thing's for sure:",
+   "pause": 0.0,
+   "shot": "back to the frame-0 hotel lounge, same framing; popcorn Pipo holds the magnifier over the register, then looks at camera and taps the page; screen question in the last ~1.5 s; hard cut to frame 0."
+  }
+ ]
+}

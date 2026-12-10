@@ -1,0 +1,1540 @@
+{
+ "pilar": "H",
+ "duracao_s": 54.25,
+ "estilo": "livro_popup",
+ "nota_tempo": "reancorada no timing.json EN real (10/12)",
+ "lugares": "só os do livro_popup: castelo (= Swan Hydro, saguão na página da frente), vila (casa, banca), floresta (encosta e morros). Chão = página (y >= 0,42).",
+ "elenco_novo": "único elemento novo: carro anos 1920 de papel (pop-up). Resto reaproveitado: humanos genéricos de humano2/elenco, piano, balcão, livro (caderno_aberto), jornal, porta-retrato, lupa_inv. Câmera simples: parada, 2 pans, 2 zooms.",
+ "legenda_cores": {
+  "ativa": "#FF8A1F",
+  "base": "#FFFFFF",
+  "contorno": "#14213D"
+ },
+ "legenda_cores_motivo": "livro pastel (azul-céu, creme, verde): laranja na palavra ativa contrasta com a paleta fria; contorno azul-marinho",
+ "cast": [
+  {
+   "id": "agatha",
+   "nome": "Escritora (genérica, não retrato)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "chapéu cloche azul-escuro #2B3A67, casaco cinza #8A8F99, colar de pérolas",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "banjo",
+   "nome": "Banjoísta do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "smoking preto, gravata borboleta vermelha #C0504D",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "policial",
+   "nome": "Policial 1926",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "farda azul-marinho, capacete inglês",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "archie",
+   "nome": "Marido (genérico)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "terno marrom #7A4B3A, chapéu",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "jornaleiro",
+   "nome": "Jornaleiro",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "boina, colete verde #4F9E5B",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "medico1",
+   "nome": "Médico 1",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "jaleco branco, gravata",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "medico2",
+   "nome": "Médico 2",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "terno escuro, óculos",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "voluntario1",
+   "nome": "Buscador",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "sobretudo bege, cachecol",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "voluntario2",
+   "nome": "Buscador",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "sobretudo verde, boné",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "voluntario3",
+   "nome": "Buscadora",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "casaco vermelho #C0504D, chapéu",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, chapeu_detetive, lupa (lupa_inv); pipoca depois do estouro do T9",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "fala": "You'd think she vanished. She was actually reading about it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "pop-up do Swan Hydro (castelo do estilo, lido como hotel grande) levantado ao fundo; saguão na página da frente"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "estado": "balcão da recepção, de papel"
+    },
+    {
+     "id": "livro_hospedes",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.555
+     },
+     "estado": "livro de hóspedes ABERTO no balcão, legível 'T. NEELE' (DETALHE DE REVER)"
+    },
+    {
+     "id": "piano",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.74
+     },
+     "estado": "piano de cauda de papel, tampa aberta"
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "sentada lendo",
+     "expressao": "calma, meio sorriso",
+     "olhar": "jornal",
+     "acao": "lê o jornal aberto"
+    },
+    {
+     "id": "jornal",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "jornal aberto: rosto desenhado da mulher + 'MISSING'"
+    },
+    {
+     "id": "banjo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "em_pe segurando banjo",
+     "expressao": "chocado, boca aberta, olhos arregalados",
+     "olhar": "agatha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.9
+     },
+     "pose": "espiando atrás do piano",
+     "expressao": "curiosa",
+     "olhar": "agatha",
+     "acao": "segura a lupa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MISSING? NOT QUITE",
+      "pt": "SUMIDA? NEM TANTO"
+     },
+     "em": 0.05,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (corte seco, sem fade)",
+   "foco_espectador": "a mulher calma lendo o próprio rosto no jornal; o banjoísta chocado; o livro de hóspedes aberto 'T. NEELE' no balcão",
+   "pipo": {
+    "onde": "no chão da página, atrás do piano, à esquerda",
+    "reacao": "espia com a lupa, 'hmm'"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 0.0,
+   "fim": 3.07
+  },
+  {
+   "id": "T2",
+   "fala": "Because in December nineteen twenty-six, mystery writer Agatha Christie drove away from home.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.5
+    }
+   },
+   "lugar": "vila",
+   "luz": "noite fria, poste aceso",
+   "elementos": [
+    {
+     "id": "pagina_vila",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "pop-up da vila sobe: casinhas e poste; a casa dela à direita"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.84
+     },
+     "estado": "carro anos 1920 de papel (ELEMENTO NOVO), faróis acesos, saindo",
+     "movimento": {
+      "de": {
+       "x": 0.35,
+       "y": 0.84
+      },
+      "para": {
+       "x": 0.95,
+       "y": 0.84
+      },
+      "velocidade": "media",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "pose": "sentada dirigindo",
+     "expressao": "séria",
+     "olhar": "frente",
+     "acao": "dentro do carro, só cabeça e ombros"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "intrigada",
+     "olhar": "carro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 3, 1926",
+      "pt": "3/12/1926"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "levanta",
+     "em": 0.0
+    },
+    {
+     "som": "carrinho",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "virada de página: do hotel para a casa dela, 8 dias antes",
+   "foco_espectador": "o carro saindo de casa à noite",
+   "pipo": {
+    "onde": "no chão da página, à esquerda",
+    "reacao": "segue o carro com o olhar"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 3.07,
+   "fim": 8.38
+  },
+  {
+   "id": "T3",
+   "fala": "But next morning, her car turned up on a hillside, lights on, fur coat inside.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.7
+    }
+   },
+   "lugar": "floresta",
+   "luz": "manhã de neblina, luz fria",
+   "elementos": [
+    {
+     "id": "pagina_floresta",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "pop-up da encosta com pinheiros e neblina"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.82
+     },
+     "estado": "vazio, nariz no mato, faróis acesos, casaco de pele no banco"
+    },
+    {
+     "id": "policial",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.88
+     },
+     "pose": "coçando a cabeça",
+     "expressao": "intrigado",
+     "olhar": "carro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "surpresa",
+     "olhar": "carro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LIGHTS ON · NO DRIVER",
+      "pt": "FARÓIS ACESOS · SEM MOTORISTA"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "mesmo carro do T2, agora parado na encosta de manhã",
+   "foco_espectador": "faróis acesos e o casaco de pele no banco vazio",
+   "pipo": {
+    "onde": "no chão, à direita do carro",
+    "reacao": "arregala os olhos"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 8.38,
+   "fim": 13.34
+  },
+  {
+   "id": "T4",
+   "fala": "So thousands of volunteers combed the hills for her.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "floresta",
+   "luz": "manhã de neblina, luz fria",
+   "elementos": [
+    {
+     "id": "pagina_floresta",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "encosta com morros"
+    },
+    {
+     "id": "voluntario1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "andando com bengala",
+     "expressao": "concentrado",
+     "olhar": "chao"
+    },
+    {
+     "id": "voluntario2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "pose": "andando com bengala",
+     "expressao": "concentrado",
+     "olhar": "chao",
+     "acao": "fila de buscadores (repetidos) atravessa a página"
+    },
+    {
+     "id": "voluntario3",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "andando com bengala",
+     "expressao": "concentrado",
+     "olhar": "chao"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "determinada",
+     "olhar": "chao",
+     "acao": "anda na fila com a lupa",
+     "movimento": {
+      "de": {
+       "x": 0.95,
+       "y": 0.92
+      },
+      "para": {
+       "x": 0.85,
+       "y": 0.92
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THOUSANDS SEARCHING",
+      "pt": "MILHARES PROCURANDO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "levanta",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "mesma encosta, câmera abre; buscadores sobem da página em fila",
+   "foco_espectador": "a fila de gente procurando",
+   "pipo": {
+    "onde": "no chão, no fim da fila, à direita",
+    "reacao": "procura com a lupa"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 13.34,
+   "fim": 16.32
+  },
+  {
+   "id": "T5",
+   "fala": "But at home, her husband Archie had asked for a divorce. He loved a woman named Nancy Neele.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "vila",
+   "luz": "noite fria, poste aceso",
+   "elementos": [
+    {
+     "id": "pagina_vila",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "casa dela em pop-up, porta aberta"
+    },
+    {
+     "id": "archie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.88
+     },
+     "pose": "de costas virando para a porta",
+     "expressao": "sério, distante",
+     "olhar": "porta"
+    },
+    {
+     "id": "retrato",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.66
+     },
+     "estado": "porta-retrato de papel que levanta: 'NANCY NEELE' (silhueta, sem rosto real)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "archie"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NANCY NEELE",
+      "pt": "NANCY NEELE"
+     },
+     "em": 1.5,
+     "posicao": {
+      "x": "esq",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 1.5
+    }
+   ],
+   "liga_com": "volta à vila; dentro da casa, à noite",
+   "foco_espectador": "o nome NEELE no porta-retrato (planta a virada)",
+   "pipo": {
+    "onde": "no chão, à esquerda",
+    "reacao": "abaixa as folhas, triste"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 16.32,
+   "fim": 22.21
+  },
+  {
+   "id": "T6",
+   "fala": "So her face made every front page.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "vila",
+   "luz": "noite fria, poste aceso",
+   "elementos": [
+    {
+     "id": "pagina_vila",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "banca de jornal em pop-up"
+    },
+    {
+     "id": "pilha_jornais",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "estado": "jornais voando e empilhando, todos com o rosto dela e 'MISSING'"
+    },
+    {
+     "id": "jornaleiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.88
+     },
+     "pose": "acenando com jornal",
+     "expressao": "animado",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "espantada",
+     "olhar": "pilha_jornais"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FRONT PAGE NEWS",
+      "pt": "CAPA DE JORNAL"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 0.0
+    },
+    {
+     "som": "papel",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "mesma vila, de dia",
+   "foco_espectador": "o mesmo rosto em todas as capas",
+   "pipo": {
+    "onde": "no chão, à esquerda da pilha",
+    "reacao": "desvia de um jornal voando"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 22.21,
+   "fim": 24.84
+  },
+  {
+   "id": "T7",
+   "fala": "But over two hundred miles north, in a Harrogate spa hotel, a cheerful guest sang at the piano and read every story.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.3,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.65
+    }
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "pop-up do Swan Hydro (castelo do estilo, lido como hotel grande) levantado ao fundo; saguão na página da frente"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "estado": "balcão da recepção, de papel"
+    },
+    {
+     "id": "livro_hospedes",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.555
+     },
+     "estado": "livro de hóspedes ABERTO no balcão, legível 'T. NEELE' (DETALHE DE REVER)"
+    },
+    {
+     "id": "piano",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.74
+     },
+     "estado": "piano de cauda de papel, tampa aberta"
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "sentada ao piano cantando",
+     "expressao": "alegre",
+     "olhar": "piano"
+    },
+    {
+     "id": "rota",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.3
+     },
+     "estado": "linha pontilhada que se desenha para o norte, da vila ao hotel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.92
+     },
+     "pose": "em_pe",
+     "expressao": "confusa",
+     "olhar": "agatha"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "200+ MILES NORTH",
+      "pt": "320+ KM AO NORTE"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "320+ km",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "levanta",
+     "em": 0.0
+    },
+    {
+     "som": "ding",
+     "em": 2.5
+    }
+   ],
+   "liga_com": "a rota sobe a página até o hotel; volta o saguão do quadro 0",
+   "foco_espectador": "ela cantando, tranquila, enquanto o país procura",
+   "pipo": {
+    "onde": "no chão, à direita do balcão",
+    "reacao": "inclina a cabeça, 'hmm'"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 24.84,
+   "fim": 33.07
+  },
+  {
+   "id": "T8",
+   "fala": "But on day eleven, the hotel's banjo player recognized her.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "saguão do hotel"
+    },
+    {
+     "id": "banjo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.88
+     },
+     "pose": "segurando banjo e jornal",
+     "expressao": "chocado, queixo caído",
+     "olhar": "agatha"
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "sentada lendo",
+     "expressao": "calma",
+     "olhar": "jornal"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.6
+     },
+     "estado": "folha 'DAY 11' caindo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.93
+     },
+     "pose": "em_pe",
+     "expressao": "boca aberta",
+     "olhar": "banjo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DAY 11",
+      "pt": "DIA 11"
+     },
+     "em": 0.5,
+     "posicao": {
+      "x": "dir",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "toc",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "saguão do quadro 0, mais perto",
+   "foco_espectador": "o banjoísta comparando o jornal com a mulher",
+   "pipo": {
+    "onde": "no chão, entre os dois",
+    "reacao": "olha de um para o outro"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 33.07,
+   "fim": 36.59
+  },
+  {
+   "id": "T9",
+   "fala": "But look at the name she signed in with: Teresa Neele. Same last name as her husband's love.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.75,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.75,
+     "y": 0.62
+    }
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "saguão, balcão"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.85
+     },
+     "estado": "balcão da recepção"
+    },
+    {
+     "id": "livro_hospedes",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.72
+     },
+     "estado": "aberto: 'Mrs Teresa Neele' em destaque"
+    },
+    {
+     "id": "retrato",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.72
+     },
+     "estado": "porta-retrato 'NANCY NEELE' levanta ao lado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.95
+     },
+     "pose": "inflando e ESTOURA",
+     "expressao": "choque",
+     "olhar": "livro_hospedes",
+     "acao": "infla em 'Teresa', estoura em 'Neele' (espiga -> pipoca), confete de papel"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MRS TERESA NEELE",
+      "pt": "SRA. TERESA NEELE"
+     },
+     "em": 1.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 2.6
+    },
+    {
+     "som": "revela",
+     "em": 2.4
+    }
+   ],
+   "liga_com": "zoom do saguão para o livro no balcão (o mesmo do quadro 0)",
+   "foco_espectador": "'Teresa Neele' ao lado de 'NANCY NEELE'",
+   "pipo": {
+    "onde": "no chão, à esquerda do balcão",
+    "reacao": "ESTOURA no 'Neele'"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 36.59,
+   "fim": 41.95
+  },
+  {
+   "id": "T10",
+   "fala": "So her family said she'd lost her memory. Doctors agreed.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "saguão"
+    },
+    {
+     "id": "medico1",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.88
+     },
+     "pose": "segurando prancheta",
+     "expressao": "sério, concordando",
+     "olhar": "agatha"
+    },
+    {
+     "id": "medico2",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.88
+     },
+     "pose": "segurando prancheta",
+     "expressao": "sério, concordando",
+     "olhar": "agatha"
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "sentada",
+     "expressao": "confusa",
+     "olhar": "camera",
+     "acao": "um ponto de interrogação de papel flutua acima dela"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.93
+     },
+     "pose": "em_pe pipoca",
+     "expressao": "pensativa",
+     "olhar": "agatha"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LOSS OF MEMORY?",
+      "pt": "PERDA DE MEMÓRIA?"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "mesmo saguão; entram os médicos",
+   "foco_espectador": "o ponto de interrogação sobre ela",
+   "pipo": {
+    "onde": "no chão, entre ela e os médicos",
+    "reacao": "coça a cabeça, 'hmm'"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 41.95,
+   "fim": 45.47
+  },
+  {
+   "id": "T11",
+   "fala": "But her autobiography skips those eleven days completely.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "saguão"
+    },
+    {
+     "id": "autobiografia",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "livro pop-up abre na página '1926' EM BRANCO"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.93
+     },
+     "pose": "em_pe pipoca",
+     "expressao": "surpresa",
+     "olhar": "autobiografia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT A WORD",
+      "pt": "NEM UMA PALAVRA"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 0.1
+    }
+   ],
+   "liga_com": "um livro levanta da página do saguão",
+   "foco_espectador": "a página de 1926 em branco",
+   "pipo": {
+    "onde": "no chão, à direita do livro",
+    "reacao": "folheia e vira para a câmera, ombros erguidos"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "inicio": 45.47,
+   "fim": 49.62
+  },
+  {
+   "id": "T12",
+   "fala": "So why did she go? A century later, nobody knows. One thing's for sure:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "castelo",
+   "luz": "noite de inverno 1926, abajures quentes do saguão do hotel",
+   "elementos": [
+    {
+     "id": "pagina_castelo",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     },
+     "estado": "pop-up do Swan Hydro (castelo do estilo, lido como hotel grande) levantado ao fundo; saguão na página da frente"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.7
+     },
+     "estado": "balcão da recepção, de papel"
+    },
+    {
+     "id": "livro_hospedes",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.555
+     },
+     "estado": "livro de hóspedes ABERTO no balcão, legível 'T. NEELE' (DETALHE DE REVER)"
+    },
+    {
+     "id": "piano",
+     "tipo": "objeto",
+     "escala": 0.62,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.74
+     },
+     "estado": "piano de cauda de papel, tampa aberta"
+    },
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "sentada lendo",
+     "expressao": "calma, meio sorriso",
+     "olhar": "jornal",
+     "acao": "lê o jornal aberto"
+    },
+    {
+     "id": "jornal",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "jornal aberto: rosto desenhado da mulher + 'MISSING'"
+    },
+    {
+     "id": "banjo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "em_pe segurando banjo",
+     "expressao": "chocado, boca aberta, olhos arregalados",
+     "olhar": "agatha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.93
+     },
+     "pose": "apontando o livro de hóspedes com a lupa",
+     "expressao": "maroto",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the name on the register?",
+      "pt": "Você viu o nome no livro de hóspedes?"
+     },
+     "em": 3.5,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "volta exatamente ao enquadramento e às posições do T1 (mesmo saguão, mesmo zoom)",
+   "foco_espectador": "o livro de hóspedes aberto 'T. NEELE' no balcão (detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, à direita do balcão (fora do corpo de todos)",
+    "reacao": "olha para a câmera",
+    "gesto_final": "ergue a lupa para o livro de hóspedes, olha para a câmera e dá dois toquinhos no ar na direção do nome (sem falar)"
+   },
+   "legenda": {
+    "y": 0.31,
+    "motivo": "faixa de céu/pop-up acima das cabeças e abaixo da pílula de texto; ninguém tem rosto ali"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'One thing's for sure:' emenda em 'You'd think she vanished...'; mesmo saguão, mesmo zoom 1,3, mesmas posições do T1"
+   },
+   "inicio": 49.62,
+   "fim": 54.25
+  }
+ ]
+}
