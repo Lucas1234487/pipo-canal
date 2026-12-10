@@ -1,0 +1,688 @@
+{
+ "lang": "en",
+ "formato": "16:9",
+ "tipo_longo": "oH",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Andrew = documentary default (LN1) and the same narrator as the short of origin, so the 'Related video' hand-off sounds continuous; not Emma or Brian (Director). Francisca reads Agatha Christie, Archie, Neele, Harrogate and Sunningdale safely (proved in 2026-12-10_H).",
+ "lead": 0.15,
+ "trim": true,
+ "tema": "Agatha Christie's 11 missing days (Dec 3-14, 1926), clue by clue, theory by theory; centenary week",
+ "titulo": "Why Did Agatha Christie Vanish for 11 Days?",
+ "titulo_pt": "Por que Agatha Christie sumiu por 11 dias?",
+ "titulo_motivo": "Question with the name people search; frame 0 (her reading about herself in the hotel) and the thumbnail (the hotel register with 'NEELE', Pipo small with a magnifier) match the first 10 s.",
+ "miniatura": "hotel register open with 'Mrs Teresa Neele' big and legible, the drawn woman's newspaper 'MISSING' behind; Pipo small, detective hat, peeking; text 'WHY?'",
+ "hashtags": [
+  "#PipoPop",
+  "#AgathaChristie",
+  "#History",
+  "#Mystery"
+ ],
+ "hashtags_pt": [
+  "#PipoPop",
+  "#AgathaChristie",
+  "#historia",
+  "#misterio"
+ ],
+ "estilo": "livro_popup",
+ "estilo_motivo": "Same pop-up storybook of the short of origin: popup_1926 pieces (carro_1926, jornal, pilha_jornais, piano, banjo, retrato_nome, registro_hotel, folha, interrogacao, livro_branco, rota_norte, prancheta, balcao, lupa, nota_musical) and the vila/floresta/castelo pages are reused. All scenes type B (close/medium over the vertical page), no wide shot, no downloaded media.",
+ "acessorio_pipo": "chapeu_detetive + lupa_1926 (the magnifier is the mini-arc: missing until the payoff)",
+ "elenco_novo": "MAX 2 new objects: carta_1926 (three envelopes, one opens to a short line 'YORKSHIRE ... SPA') and arquivo_caso (case-file folder with 3 pop-up tabs). Reused: woman in cloche hat, man in suit, small girl, policemen, searchers, two guests, banjo player, two doctors, reporters, MP at lectern (humano2/elenco generic adults, scale 1.0, never portraits); bloodhound from kit2d/cachorro.py.",
+ "midia_pronta": "none (shell does not download; licencas.json not needed)",
+ "cuidados": "Light mystery, terror off: no quarry/chalk pit, no Silent Pool dredging, no suicide or self-harm hint (1928 Daily Mail interview NOT used), no cause stated as fact (theories tested and left honestly open), no character, title or plot of her books, Conan Doyle's medium out. Archie only as the papers' question, answered 'completely wrong'.",
+ "pauta": {
+  "tema": "Agatha Christie's 11-day disappearance, Dec 3-14, 1926 (centenary this week), as a clue-by-clue long",
+  "genero": "unsolved-mysteries",
+  "tendencia": {
+   "fonte": "Centenary coverage: Smithsonian (Dec 2026), National Geographic theories piece, National Archives blog, History.com; short of origin 2026-12-10_H",
+   "sinal": "100th anniversary falls this week (Dec 3-14, 1926); fresh US features; evergreen 'unsolved real mystery' search term; the long is published on Dec 11, inside the 11-day window"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  }
+ },
+ "contrato_longo": {
+  "genero": "unsolved-mysteries",
+  "tipo": "oH",
+  "capitulos_ligados": false,
+  "short_origem": "2026-12-10_H",
+  "promessa_0_10": "the most searched-for woman in England is sitting in a hotel lounge, reading about her own disappearance, under a name that points at her husband's secret",
+  "loop_grande": "Why did Agatha Christie vanish for eleven days, and which explanation survives every clue?",
+  "pipo_trama": "Pipo the detective has lost her own magnifier in the cold open, hunts for it through the car, the search lines and the hotel, pops at the Yorkshire-spa clue, and finds it hanging from her own hat string at the payoff, then closes the case file",
+  "narrador": "en-US-AndrewMultilingualNeural",
+  "proximo_longo": "How did a con man sell the Eiffel Tower to a scrap dealer?"
+ },
+ "tela_final": {
+  "en": "NEXT: THE MAN WHO SOLD THE EIFFEL TOWER",
+  "pt": "A SEGUIR: O HOMEM QUE VENDEU A TORRE EIFFEL"
+ },
+ "textos_tela": [
+  {
+   "quando": "C0, quadro 0",
+   "en": "MISSING? NOT QUITE",
+   "pt": "SUMIDA? NEM TANTO"
+  },
+  {
+   "quando": "C0, fala 3",
+   "en": "DEC 4, 1926",
+   "pt": "4/12/1926"
+  },
+  {
+   "quando": "C0, fala 5 (abas da pasta)",
+   "en": "MEMORY LOSS · STUNT · REVENGE",
+   "pt": "PERDA DE MEMÓRIA · GOLPE · VINGANÇA"
+  },
+  {
+   "quando": "C1, mãe",
+   "en": "APRIL 1926",
+   "pt": "ABRIL DE 1926"
+  },
+  {
+   "quando": "C1, Nancy",
+   "en": "NANCY NEELE",
+   "pt": "NANCY NEELE"
+  },
+  {
+   "quando": "C1, cartas",
+   "en": "3 LETTERS",
+   "pt": "3 CARTAS"
+  },
+  {
+   "quando": "C1, Newlands Corner",
+   "en": "15 MILES AWAY",
+   "pt": "24 KM DALI",
+   "sub": {
+    "en": "24 km",
+    "pt": ""
+   }
+  },
+  {
+   "quando": "C1, faróis",
+   "en": "LIGHTS ON · NO DRIVER",
+   "pt": "FARÓIS ACESOS · SEM MOTORISTA"
+  },
+  {
+   "quando": "C2, capas",
+   "en": "FRONT PAGE NEWS",
+   "pt": "CAPA DE JORNAL"
+  },
+  {
+   "quando": "C2, recompensa",
+   "en": "£100 REWARD",
+   "pt": "100 LIBRAS DE RECOMPENSA"
+  },
+  {
+   "quando": "C2, domingo",
+   "en": "DEC 12 · 15,000 VOLUNTEERS",
+   "pt": "12/12 · 15 MIL VOLUNTÁRIOS"
+  },
+  {
+   "quando": "C2, norte",
+   "en": "200+ MILES NORTH",
+   "pt": "320+ KM AO NORTE",
+   "sub": {
+    "en": "320+ km",
+    "pt": ""
+   }
+  },
+  {
+   "quando": "C3, registro",
+   "en": "MRS TERESA NEELE",
+   "pt": "SRA. TERESA NEELE"
+  },
+  {
+   "quando": "C3, Cape Town",
+   "en": "\"FROM CAPE TOWN\"",
+   "pt": "\"DA CIDADE DO CABO\""
+  },
+  {
+   "quando": "C4, chegada",
+   "en": "DAY 11",
+   "pt": "DIA 11"
+  },
+  {
+   "quando": "C4, médicos",
+   "en": "LOSS OF MEMORY?",
+   "pt": "PERDA DE MEMÓRIA?"
+  },
+  {
+   "quando": "C4, estouro",
+   "en": "YORKSHIRE · SPA",
+   "pt": "YORKSHIRE · SPA"
+  },
+  {
+   "quando": "C5, autobiografia",
+   "en": "NOT A WORD",
+   "pt": "NEM UMA PALAVRA"
+  },
+  {
+   "quando": "C5, divórcio",
+   "en": "1928",
+   "pt": "1928"
+  },
+  {
+   "quando": "C5, tela final",
+   "en": "NEXT: THE MAN WHO SOLD THE EIFFEL TOWER",
+   "pt": "A SEGUIR: O HOMEM QUE VENDEU A TORRE EIFFEL"
+  }
+ ],
+ "duracao_estimada_s": 513.7,
+ "lines": [
+  {
+   "text": "December fourteenth, nineteen twenty-six. The most searched-for woman in England is sitting in a hotel lounge, reading about her own disappearance.",
+   "pause": 0.15,
+   "cap": 0,
+   "shot": "B close: Swan Hydro lounge pop-up (castelo page interior); a calm woman (cloche hat, generic) reads a newspaper with her own drawn face under MISSING.",
+   "pipo": "peeks from behind the piano, pats her hat: her magnifier is gone (arc: starts)"
+  },
+  {
+   "text": "Her name is Agatha Christie. And the name she signed in with points straight at her husband's secret.",
+   "pause": 0.15,
+   "cap": 0,
+   "shot": "B medium: the open register on the reception desk, 'T. NEELE' half hidden under the pen; slow push-in.",
+   "pipo": "looks around the desk for her magnifier, puzzled 'hmm'"
+  },
+  {
+   "text": "Eleven days earlier, her car had turned up empty on a hillside, headlights still burning.",
+   "pause": 0.15,
+   "cap": 0,
+   "shot": "B medium: hillside page (floresta), morning mist; carro_1926 on the slope, headlights glowing. Screen 'DEC 4, 1926'."
+  },
+  {
+   "text": "So here's the plan: we go back to that night and follow the clues in order. Every explanation people have offered for a hundred years gets tested against them.",
+   "pause": 0.15,
+   "cap": 0,
+   "shot": "B medium: a case-file folder (arquivo_caso, NEW) opens on a desk; three tabs slide out.",
+   "pipo": "opens the folder with both hands, determined"
+  },
+  {
+   "text": "Memory loss. A publicity stunt. Revenge. By the end, we'll know which one survives every clue, and which clue breaks the others.",
+   "pause": 0.15,
+   "cap": 0,
+   "shot": "B close: the three tabs labelled MEMORY LOSS / STUNT / REVENGE pop up one by one."
+  },
+  {
+   "text": "To understand that hotel lounge, we have to start with the year nineteen twenty-six, the hardest year of Agatha Christie's life.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: village page (vila), her house pops up; calendar leaf '1926'."
+  },
+  {
+   "text": "She was a mystery writer on the rise, living in a house in Sunningdale, west of London, with her husband Archie and their young daughter.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: house cutaway: woman at a desk with a typewriter-free stack of paper, man in suit by the door, a small girl with a toy (generic)."
+  },
+  {
+   "text": "But that April, her mother died.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: a framed silhouette portrait (retrato_nome, label 'MOTHER') on a shelf; soft light dims."
+  },
+  {
+   "text": "In a few months, she had lost her mother, and she was about to lose her marriage too.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: the woman at the window, rain on the paper glass."
+  },
+  {
+   "text": "Then, late that year, Archie told her he had fallen in love with another woman, named Nancy Neele, and he asked for a divorce.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: the man turns away by the door; a framed silhouette 'NANCY NEELE' pops up beside him. Quiet, no drama."
+  },
+  {
+   "text": "Remember that name. Neele. It is going to come back.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: the 'NEELE' label alone, a paper star pops beside it.",
+   "pipo": "glances at the label, taps her chin 'hmm' (arc: notes a clue)"
+  },
+  {
+   "text": "On Friday, December third, the couple argued, and Archie left for the weekend.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: village at dusk; the man walks out with a small bag; door closes."
+  },
+  {
+   "text": "Later that evening, Agatha kissed her daughter goodnight and went out to her car, a Morris Cowley.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: night, house window lit; woman walks to carro_1926 in the drive."
+  },
+  {
+   "text": "She took a small suitcase and her driver's license. And she left behind three letters.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: three envelopes (carta_1926, NEW) pop up on the hall table."
+  },
+  {
+   "text": "Keep those letters in mind. One of them will matter more than anything else in this story.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: one envelope glows slightly, then the scene slides away."
+  },
+  {
+   "text": "The car's headlights pulled out into the dark, and Agatha Christie was not seen at home again for eleven days.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: carro_1926 drives off the page, headlights cutting the night."
+  },
+  {
+   "text": "Next morning, about fifteen miles away, at a beauty spot called Newlands Corner, someone found her car.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: hillside page, morning mist; a policeman (generic) walks up to carro_1926. Screen '15 MILES' sub '24 km'."
+  },
+  {
+   "text": "It had rolled partway down a grassy slope, its nose buried in the bushes, its headlights still on.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: the car's nose in paper bushes, headlights glowing. Screen 'LIGHTS ON'.",
+   "pipo": "climbs onto the bumper and peers into a headlight (arc: searching)"
+  },
+  {
+   "text": "Inside were her fur coat, her suitcase, and her license. Everything except Agatha.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: car interior: fur coat on the seat, suitcase, license card."
+  },
+  {
+   "text": "Who walks off into an English December night and leaves the warm coat behind?",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B close: policeman lifts his cap, scratches his head."
+  },
+  {
+   "text": "So the first idea was an accident. Maybe she had crashed, hit her head, and wandered off, confused, somewhere on those hills.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: hillside page, a dotted wandering line drawn across the hills (rota_norte reused, short)."
+  },
+  {
+   "text": "If that was true, she could not be far. And so the police started to search.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: two policemen with lanterns walk into the paper woods."
+  },
+  {
+   "text": "But by Monday, the hills were still empty, and the newspapers had found the story of the year.",
+   "pause": 0.15,
+   "cap": 1,
+   "shot": "B medium: village newsstand; a stack of papers pops up (pilha_jornais_1926)."
+  },
+  {
+   "text": "Within days, Agatha Christie's face was on front pages all over Britain.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: newspapers fly out of the newsstand, each with her drawn face and MISSING. Screen 'FRONT PAGE NEWS'."
+  },
+  {
+   "text": "One paper, the Daily News, offered a reward of one hundred pounds for news of her, a small fortune at the time.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: newspaper headline '£100 REWARD'. Screen '£100 REWARD'."
+  },
+  {
+   "text": "And some newspapers began to wonder, out loud, whether her husband knew more than he was saying.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: man in suit at his door, a cloud of tiny paper question marks around his hat (no handcuffs, no police)."
+  },
+  {
+   "text": "That was the second idea: foul play. It sold a lot of papers. It would also turn out to be completely wrong.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: a paper stamp 'WRONG' lands softly on a headline."
+  },
+  {
+   "text": "Every day brought a new theory, and every theory sold more papers.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: newsstand, headlines flip like cards."
+  },
+  {
+   "text": "Because the search kept growing.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: hillside page, more paper searchers pop up."
+  },
+  {
+   "text": "On Sunday, December twelfth, it became one of the largest manhunts England had ever seen.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: calendar leaf 'DEC 12'; rows of searchers."
+  },
+  {
+   "text": "As many as fifteen thousand volunteers walked the hills and woods around Newlands Corner, in long lines, side by side.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium (slow pan along the coluna): rows of tiny paper searchers with walking sticks. Screen '15,000 VOLUNTEERS'.",
+   "pipo": "marches in the line with a stick, still without her magnifier (arc: searching)"
+  },
+  {
+   "text": "Bloodhounds worked the fields, noses to the ground.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: a bloodhound (cachorro.py reused) sniffing across the paper grass.",
+   "pipo": "sniffs the ground beside the dog, copying it"
+  },
+  {
+   "text": "Even another famous mystery writer, Dorothy L. Sayers, came out to help with the search.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: a woman in a long coat and hat (generic) studies a paper map with a policeman."
+  },
+  {
+   "text": "Picture it: thousands of people in heavy coats, crossing muddy December fields, all looking for one woman.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: wide-feel pan inside the coluna, searchers fading into mist."
+  },
+  {
+   "text": "And they found nothing.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: empty field, a single paper leaf drifts down."
+  },
+  {
+   "text": "So, a quick recap. A famous writer drives off at night. Her car turns up empty with the lights on. And the biggest search anyone can remember finds no trace of her.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: the case folder; three pop-up cards in a row: car, headlights, searchers.",
+   "pipo": "lines up the three cards on the folder, frowning"
+  },
+  {
+   "text": "Which leaves one question that nobody on those hills was asking.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: a paper question mark rises over the hills."
+  },
+  {
+   "text": "What if she was never on the hills at all?",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: the question mark tips over and points north."
+  },
+  {
+   "text": "Because more than two hundred miles to the north, in a spa town in Yorkshire, a pleasant guest at a grand hotel was reading the very same newspapers.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B medium: rota_norte draws north to the hotel pop-up (castelo page). Screen '200+ MILES NORTH' sub '320+ km'."
+  },
+  {
+   "text": "And she did not look worried at all.",
+   "pause": 0.15,
+   "cap": 2,
+   "shot": "B close: the woman in the lounge turns a page, calm, small smile."
+  },
+  {
+   "text": "The town was Harrogate, famous for its healing waters. The hotel was the Swan Hydropathic, a big spa hotel where guests came to rest.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: the castelo page reads as a grand hotel: sign 'SWAN HYDRO'."
+  },
+  {
+   "text": "She had checked in under a different name: Mrs. Teresa Neele.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: registro_hotel, pen writes 'Mrs Teresa Neele'."
+  },
+  {
+   "text": "Mrs. Neele told people she was visiting from Cape Town, in South Africa.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: the woman chats with two guests (generic) by the fireplace; a tiny paper ship floats past a window."
+  },
+  {
+   "text": "And for a missing woman, Mrs. Neele kept remarkably busy.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: hotel lounge, warm light."
+  },
+  {
+   "text": "She sang at the piano in the hotel lounge. She even danced the Charleston.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: the woman at piano_1926, nota_musical floating; then a quick dance step.",
+   "pipo": "taps her foot to the music from behind the piano, forgets her search for a second"
+  },
+  {
+   "text": "And she read the papers, which were full of the missing Agatha Christie, the famous author nobody could find.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: woman reads jornal_1926 with her own drawn face on it."
+  },
+  {
+   "text": "Some of the other guests noticed that Mrs. Neele looked a lot like the face in those papers.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: two guests glance from the newspaper to the woman and back."
+  },
+  {
+   "text": "Nobody at the hotel had any reason to connect a cheerful visitor from South Africa with a missing writer from the south of England.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: lounge, guests play cards, the woman laughs with them."
+  },
+  {
+   "text": "And it is one thing to think a guest looks familiar. It is another to tell the police she is the most wanted woman in England.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: a guest raises a finger, then lowers it, unsure.",
+   "pipo": "peeks from under the piano, looking for her magnifier among the guests' feet"
+  },
+  {
+   "text": "The one who finally spoke up was a musician, a banjo player in the hotel band named Bob Tappin.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: banjo player (banjo_1926) freezes mid-chord, eyes wide."
+  },
+  {
+   "text": "On Sunday, December twelfth, the same day fifteen thousand people were combing the hills, two men from the hotel told the police where they thought she was.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B medium: split by a paper fold: searchers on the hills / two men at a police desk."
+  },
+  {
+   "text": "So now the police had a hotel, a guest, and a name.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: the case folder gets three new cards: hotel, guest, register."
+  },
+  {
+   "text": "Teresa Neele.",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: the register name, slow push-in."
+  },
+  {
+   "text": "Neele. Where have we heard that name before?",
+   "pause": 0.15,
+   "cap": 3,
+   "shot": "B close: the framed 'NANCY NEELE' silhouette pops up next to the register.",
+   "pipo": "freezes, looks from the register to the frame, starts to inflate a little"
+  },
+  {
+   "text": "On Tuesday, December fourteenth, eleven days after she vanished, Archie Christie went north to Harrogate.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: rota_norte again, small paper train-free figure of the man arriving at the hotel. Screen 'DAY 11'."
+  },
+  {
+   "text": "That evening, he waited for her in the hotel.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: the man sits in the lounge, hat on his knee."
+  },
+  {
+   "text": "She came downstairs, saw her husband, and, by every account, did not seem to know who he was.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: woman stops on the stairs, polite blank look; man half rises."
+  },
+  {
+   "text": "The hotel manager said she treated him like an acquaintance whose name she could not quite place.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: a polite handshake; small paper question mark over her hat."
+  },
+  {
+   "text": "They sat down to an awkward dinner, while reporters in the room took notes.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: dinner table; two reporters (generic) with notepads at the next table."
+  },
+  {
+   "text": "For the newspapers, it was the perfect ending. For everyone else, it raised a bigger question.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: a headline 'FOUND' stamps onto the paper stack."
+  },
+  {
+   "text": "Archie told the press his wife had suffered the most complete loss of memory.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: man speaks to a reporter by the door."
+  },
+  {
+   "text": "Two doctors agreed. Their verdict: a genuine loss of memory.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: two doctors (generic) with prancheta_1926 nod. Screen 'LOSS OF MEMORY'."
+  },
+  {
+   "text": "So that is the official answer. Case closed?",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: the case folder starts to shut.",
+   "pipo": "holds the folder open with both arms, shakes her head"
+  },
+  {
+   "text": "Not quite. Because now we go back to the very beginning, to the three letters she left behind that Friday night.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: the three envelopes (carta_1926) pop back up on the hall table."
+  },
+  {
+   "text": "One went to her secretary. Another went to Archie's brother. The one for Archie, he never showed anyone.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: two envelopes open; the third stays sealed."
+  },
+  {
+   "text": "And in those letters, written before she ever left home, she said she was heading to Yorkshire, and one of them mentioned a spa.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: letter text 'YORKSHIRE ... SPA' underlined in ink."
+  },
+  {
+   "text": "A spa. In Yorkshire. Exactly where she was found.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "PEAK: the letter and the hotel sign 'SWAN HYDRO' side by side. Screen 'YORKSHIRE SPA'.",
+   "pipo": "INFLATES on 'spa' and POPS on 'found' (espiga -> pipoca), paper confetti (arc: big turn)"
+  },
+  {
+   "text": "The police had read that letter early on. They reportedly did not take it seriously.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: a policeman shrugs and files the letter in a drawer."
+  },
+  {
+   "text": "So the smallest clue from the very first night changes everything. Whatever happened on that hillside, her destination may have been chosen before she ever left home.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: rota_norte redraws from the house straight to the hotel, skipping the hill."
+  },
+  {
+   "text": "And of all the names in the world, she signed in as Neele, the surname of the woman her husband loved.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B close: register 'Teresa Neele' next to the frame 'NANCY NEELE'."
+  },
+  {
+   "text": "So here is where we stand: a destination planned in advance, a name that points at her husband, and two doctors who say she remembered none of it.",
+   "pause": 0.15,
+   "cap": 4,
+   "shot": "B medium: case folder with three cards: letter, register, clipboard.",
+   "pipo": "popcorn Pipo arranges the three cards, nodding (arc: recap)"
+  },
+  {
+   "text": "Now let's test the three explanations against every clue.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: the three tabs MEMORY LOSS / STUNT / REVENGE."
+  },
+  {
+   "text": "Memory loss fits the doctors, and the year she had lived through. But it struggles with that letter about a Yorkshire spa, written before she left.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: MEMORY LOSS tab; the letter card slides against it, tab tilts."
+  },
+  {
+   "text": "Back in London, a member of Parliament called the whole affair a cruel hoax, and asked what the search had cost.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B medium: a man at a lectern (generic, no real likeness) waving a paper."
+  },
+  {
+   "text": "A publicity stunt fits the headlines. But she never used it. Her autobiography skips those eleven days completely.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: STUNT tab; livro_branco opens on a blank '1926' page."
+  },
+  {
+   "text": "Revenge fits the name. Some biographers think she wanted to embarrass Archie in front of the whole country.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: REVENGE tab; register name card slides against it."
+  },
+  {
+   "text": "But it did not keep him. They divorced in nineteen twenty-eight, and Archie married Nancy Neele.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: two silhouette frames side by side; calendar leaf '1928'."
+  },
+  {
+   "text": "So which explanation survives every clue? Honestly, none of them on its own.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B medium: all three tabs tilt; the folder stays open."
+  },
+  {
+   "text": "The likeliest answer may be a mix: a real crisis after the hardest year of her life, and a destination she had chosen in advance. Even that is a careful guess.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B medium: the letter card and the MEMORY LOSS tab clip together."
+  },
+  {
+   "text": "What we know for sure is what came next. In nineteen thirty, she married an archaeologist, Max Mallowan, and kept writing for decades.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B medium: village page by day: the woman walks off with a man carrying a trowel; stack of paper grows on a desk."
+  },
+  {
+   "text": "And about those eleven days, she kept her own counsel. A century later, the secret is still hers.",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B close: the hotel lounge again, same framing as frame 0, empty chair, newspaper folded.",
+   "pipo": "finds the magnifier hanging on her own hat string all along, laughs, closes the case file (arc: resolved)"
+  },
+  {
+   "text": "Next: how did a con man sell the Eiffel Tower to a scrap dealer?",
+   "pause": 0.15,
+   "cap": 5,
+   "shot": "B medium: end screen: the case file sits on the desk; the end-screen video slot on the right side.",
+   "pipo": "pushes the closed case file toward the end-screen video element (gesto_final)"
+  }
+ ]
+}

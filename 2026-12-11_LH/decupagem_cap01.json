@@ -1,0 +1,957 @@
+{
+ "formato": "16:9",
+ "pilar": "LH",
+ "capitulo": 1,
+ "titulo": "The empty car",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; nenhum rosto na faixa (Pipo com pés em y <= 0,74 na tela, gente com rosto acima de 0,70)"
+ },
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "tipo B só (cenário vertical em faixa, mundo coluna, zoom 1,0 a 1,5); câmera parada ou zoom/pan lento; sem mídia pronta; cenários: vila, floresta, castelo do livro_popup; peças de kit2d/popup_1926.py + 2 novas (carta_1926, arquivo_caso)",
+ "cast": [
+  {
+   "id": "agatha",
+   "nome": "Agatha (desenho genérico, não retrato)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "chapéu cloche vinho #7A2E3A, casaco creme #F4EBD0, saia azul-marinho #2B3A67",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "archie",
+   "nome": "Archie (genérico)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "terno cinza-chumbo #4A4A55, chapéu-coco preto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "filha",
+   "nome": "filha pequena (genérica)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.55,
+   "roupa": "vestido amarelo #E2B13C, laço branco",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "policial",
+   "nome": "policial de 1926",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "farda azul-escura #1F2A4A, capacete de bobby",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "sayers",
+   "nome": "escritora com mapa (genérica)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.98,
+   "roupa": "casaco longo verde-musgo #4F6B3A, chapéu de feltro",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "banjoista",
+   "nome": "banjoísta da banda do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "smoking preto, gravata-borboleta vermelha #C0504D",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "hospede",
+   "nome": "hóspede do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.97,
+   "roupa": "vestido lilás #8E6FA8, colar de pérolas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "medico",
+   "nome": "médico (genérico)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "sobretudo marrom #5A3826, prancheta",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "reporter",
+   "nome": "repórter",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "colete xadrez, boné, bloco de notas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "deputado",
+   "nome": "deputado (genérico, sem semelhança)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "fraque preto, colarinho alto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "cao",
+   "nome": "cão farejador",
+   "especie": "bicho",
+   "escala_base": 0.42,
+   "roupa": "bloodhound caramelo #A86B3C, orelhas longas",
+   "folha_poses": "kit2d/cachorro.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, chapeu_detetive marrom; vira pipoca no estouro do C4",
+   "folha_poses": "kit2d/poses.py (pipo)"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 39.33,
+   "fim": 47.0,
+   "fala": "To understand that hotel lounge, we have to start with the",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "folha_dia11",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "abre o capítulo: virada de página do livro pop-up",
+   "foco_espectador": "village page (vila), her house pops up; calendar leaf '1926'.",
+   "shots": [
+    "B medium: village page (vila), her house pops up; calendar leaf '1926'."
+   ]
+  },
+  {
+   "id": "C1T2",
+   "inicio": 47.0,
+   "fim": 54.91,
+   "fala": "She was a mystery writer on the rise, living in a house in",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "archie",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "filha",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "pilha_jornais_1926",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "house cutaway: woman at a desk with a typewriter-free stack of paper, man in suit by the door, a small girl with a toy (generic).",
+   "shots": [
+    "B medium: house cutaway: woman at a desk with a typewriter-free stack of paper, man in suit by the door, a small girl with a toy (generic)."
+   ]
+  },
+  {
+   "id": "C1T3",
+   "inicio": 54.91,
+   "fim": 62.01,
+   "fala": "But that April, her mother",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "retrato_nome",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "APRIL 1926",
+      "pt": "ABRIL DE 1926"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "a framed silhouette portrait (retrato_nome, label 'MOTHER') on a shelf; soft light dims.",
+   "shots": [
+    "B close: a framed silhouette portrait (retrato_nome, label 'MOTHER') on a shelf; soft light dims.",
+    "B close: the woman at the window, rain on the paper glass."
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 62.01,
+   "fim": 70.34,
+   "fala": "Then, late that year, Archie told her he had fallen in love",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "archie",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "retrato_nome",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NANCY NEELE",
+      "pt": "NANCY NEELE"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the man turns away by the door; a framed silhouette 'NANCY NEELE' pops up beside him. Quiet, no drama.",
+   "shots": [
+    "B medium: the man turns away by the door; a framed silhouette 'NANCY NEELE' pops up beside him. Quiet, no drama."
+   ]
+  },
+  {
+   "id": "C1T5",
+   "inicio": 70.34,
+   "fim": 79.09,
+   "fala": "Remember that name. Neele. It is going to come",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "archie",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "agatha",
+     "acao": "glances at the label, taps her chin 'hmm'"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the 'NEELE' label alone, a paper star pops beside it.",
+   "shots": [
+    "B close: the 'NEELE' label alone, a paper star pops beside it.",
+    "B medium: village at dusk; the man walks out with a small bag; door closes."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "glances at the label, taps her chin 'hmm'",
+    "arco": "notes a clue"
+   }
+  },
+  {
+   "id": "C1T6",
+   "inicio": 79.09,
+   "fim": 84.42,
+   "fala": "Later that evening, Agatha kissed her daughter goodnight",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "noite",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "night, house window lit; woman walks to carro_1926 in the drive.",
+   "shots": [
+    "B medium: night, house window lit; woman walks to carro_1926 in the drive."
+   ]
+  },
+  {
+   "id": "C1T7",
+   "inicio": 84.42,
+   "fim": 89.97,
+   "fala": "She took a small suitcase and her driver's license. And she",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (interior: mesa do arquivo do caso)",
+   "luz": "luz de abajur",
+   "elementos": [
+    {
+     "id": "carta_1926",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    },
+    {
+     "id": "balcao_hotel",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3 LETTERS",
+      "pt": "3 CARTAS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "three envelopes (carta_1926, NEW) pop up on the hall table.",
+   "shots": [
+    "B close: three envelopes (carta_1926, NEW) pop up on the hall table."
+   ]
+  },
+  {
+   "id": "C1T8",
+   "inicio": 89.97,
+   "fim": 94.8,
+   "fala": "Keep those letters in mind. One of them will matter more",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (interior: mesa do arquivo do caso)",
+   "luz": "luz de abajur",
+   "elementos": [
+    {
+     "id": "carta_1926",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "one envelope glows slightly, then the scene slides away.",
+   "shots": [
+    "B close: one envelope glows slightly, then the scene slides away."
+   ]
+  },
+  {
+   "id": "C1T9",
+   "inicio": 94.8,
+   "fim": 101.59,
+   "fala": "The car's headlights pulled out into the dark, and Agatha",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "noite",
+   "elementos": [
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "carro_1926 drives off the page, headlights cutting the night.",
+   "shots": [
+    "B medium: carro_1926 drives off the page, headlights cutting the night."
+   ]
+  },
+  {
+   "id": "C1T10",
+   "inicio": 101.59,
+   "fim": 108.03,
+   "fala": "Next morning, about fifteen miles away, at a beauty spot",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "policial",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "15 MILES AWAY",
+      "pt": "24 KM DALI"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     },
+     "sub": {
+      "en": "24 km",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "hillside page, morning mist; a policeman (generic) walks up to carro_1926. Screen '15 MILES' sub '24 km'.",
+   "shots": [
+    "B medium: hillside page, morning mist; a policeman (generic) walks up to carro_1926. Screen '15 MILES' sub '24 km'."
+   ]
+  },
+  {
+   "id": "C1T11",
+   "inicio": 108.03,
+   "fim": 114.66,
+   "fala": "It had rolled partway down a grassy slope, its nose buried",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "carro_1926",
+     "acao": "climbs onto the bumper and peers into a headlight"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LIGHTS ON · NO DRIVER",
+      "pt": "FARÓIS ACESOS · SEM MOTORISTA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the car's nose in paper bushes, headlights glowing. Screen 'LIGHTS ON'.",
+   "shots": [
+    "B close: the car's nose in paper bushes, headlights glowing. Screen 'LIGHTS ON'."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "climbs onto the bumper and peers into a headlight",
+    "arco": "searching"
+   }
+  },
+  {
+   "id": "C1T12",
+   "inicio": 114.66,
+   "fim": 125.03,
+   "fala": "Inside were her fur coat, her suitcase, and her license.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "policial",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "car interior: fur coat on the seat, suitcase, license card.",
+   "shots": [
+    "B close: car interior: fur coat on the seat, suitcase, license card.",
+    "B close: policeman lifts his cap, scratches his head."
+   ]
+  },
+  {
+   "id": "C1T13",
+   "inicio": 125.03,
+   "fim": 133.34,
+   "fala": "So the first idea was an accident. Maybe she had crashed,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "rota_norte",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.55
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "hillside page, a dotted wandering line drawn across the hills (rota_norte reused, short).",
+   "shots": [
+    "B medium: hillside page, a dotted wandering line drawn across the hills (rota_norte reused, short)."
+   ]
+  },
+  {
+   "id": "C1T14",
+   "inicio": 133.34,
+   "fim": 137.92,
+   "fala": "If that was true, she could not be far. And so the police",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "policial",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "two policemen with lanterns walk into the paper woods.",
+   "shots": [
+    "B medium: two policemen with lanterns walk into the paper woods."
+   ]
+  },
+  {
+   "id": "C1T15",
+   "inicio": 137.92,
+   "fim": 143.72,
+   "fala": "But by Monday, the hills were still empty, and the",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "jornal_1926",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "pilha_jornais_1926",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "village newsstand; a stack of papers pops up (pilha_jornais_1926).",
+   "shots": [
+    "B medium: village newsstand; a stack of papers pops up (pilha_jornais_1926)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "formato": "16:9",
+ "pilar": "LH",
+ "capitulo": 3,
+ "titulo": "Mrs. Teresa Neele",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; nenhum rosto na faixa (Pipo com pés em y <= 0,74 na tela, gente com rosto acima de 0,70)"
+ },
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "tipo B só (cenário vertical em faixa, mundo coluna, zoom 1,0 a 1,5); câmera parada ou zoom/pan lento; sem mídia pronta; cenários: vila, floresta, castelo do livro_popup; peças de kit2d/popup_1926.py + 2 novas (carta_1926, arquivo_caso)",
+ "cast": [
+  {
+   "id": "agatha",
+   "nome": "Agatha (desenho genérico, não retrato)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "chapéu cloche vinho #7A2E3A, casaco creme #F4EBD0, saia azul-marinho #2B3A67",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "archie",
+   "nome": "Archie (genérico)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "terno cinza-chumbo #4A4A55, chapéu-coco preto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "filha",
+   "nome": "filha pequena (genérica)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.55,
+   "roupa": "vestido amarelo #E2B13C, laço branco",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "policial",
+   "nome": "policial de 1926",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "farda azul-escura #1F2A4A, capacete de bobby",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "sayers",
+   "nome": "escritora com mapa (genérica)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.98,
+   "roupa": "casaco longo verde-musgo #4F6B3A, chapéu de feltro",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "banjoista",
+   "nome": "banjoísta da banda do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "smoking preto, gravata-borboleta vermelha #C0504D",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "hospede",
+   "nome": "hóspede do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.97,
+   "roupa": "vestido lilás #8E6FA8, colar de pérolas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "medico",
+   "nome": "médico (genérico)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "sobretudo marrom #5A3826, prancheta",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "reporter",
+   "nome": "repórter",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "colete xadrez, boné, bloco de notas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "deputado",
+   "nome": "deputado (genérico, sem semelhança)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "fraque preto, colarinho alto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "cao",
+   "nome": "cão farejador",
+   "especie": "bicho",
+   "escala_base": 0.42,
+   "roupa": "bloodhound caramelo #A86B3C, orelhas longas",
+   "folha_poses": "kit2d/cachorro.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, chapeu_detetive marrom; vira pipoca no estouro do C4",
+   "folha_poses": "kit2d/poses.py (pipo)"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 231.55,
+   "fim": 241.12,
+   "fala": "The town was Harrogate, famous for its healing waters. The",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "balcao_hotel",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "abre o capítulo: virada de página do livro pop-up",
+   "foco_espectador": "the castelo page reads as a grand hotel: sign 'SWAN HYDRO'.",
+   "shots": [
+    "B medium: the castelo page reads as a grand hotel: sign 'SWAN HYDRO'."
+   ]
+  },
+  {
+   "id": "C3T2",
+   "inicio": 241.12,
+   "fim": 249.71,
+   "fala": "She had checked in under a different name: Mrs. Teresa",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "hospede",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MRS TERESA NEELE",
+      "pt": "SRA. TERESA NEELE"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    },
+    {
+     "texto": {
+      "en": "\"FROM CAPE TOWN\"",
+      "pt": "\"DA CIDADE DO CABO\""
+     },
+     "em": 4.31,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "registro_hotel, pen writes 'Mrs Teresa Neele'.",
+   "shots": [
+    "B close: registro_hotel, pen writes 'Mrs Teresa Neele'.",
+    "B medium: the woman chats with two guests (generic) by the fireplace; a tiny paper ship floats past a window."
+   ]
+  },
+  {
+   "id": "C3T3",
+   "inicio": 249.71,
+   "fim": 258.04,
+   "fala": "And for a missing woman, Mrs. Neele kept remarkably",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "piano_1926",
+     "tipo": "objeto",
+     "escala": 0.75,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "piano_1926",
+     "acao": "taps her foot to the music from behind the piano, forgets her search for a second"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "hotel lounge, warm light.",
+   "shots": [
+    "B medium: hotel lounge, warm light.",
+    "B medium: the woman at piano_1926, nota_musical floating; then a quick dance step."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "taps her foot to the music from behind the piano, forgets her search for a second",
+    "arco": "procurando a lupa"
+   }
+  },
+  {
+   "id": "C3T4",
+   "inicio": 258.04,
+   "fim": 265.1,
+   "fala": "And she read the papers, which were full of the missing",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (casa em Sunningdale e banca de jornal)",
+   "luz": "dia nublado",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "woman reads jornal_1926 with her own drawn face on it.",
+   "shots": [
+    "B close: woman reads jornal_1926 with her own drawn face on it."
+   ]
+  },
+  {
+   "id": "C3T5",
+   "inicio": 265.1,
+   "fim": 270.64,
+   "fala": "Some of the other guests noticed that Mrs. Neele looked a",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "hospede",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "jornal_1926",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "two guests glance from the newspaper to the woman and back.",
+   "shots": [
+    "B medium: two guests glance from the newspaper to the woman and back."
+   ]
+  },
+  {
+   "id": "C3T6",
+   "inicio": 270.64,
+   "fim": 278.46,
+   "fala": "Nobody at the hotel had any reason to connect a cheerful",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "hospede",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "arquivo_caso",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "lounge, guests play cards, the woman laughs with them.",
+   "shots": [
+    "B medium: lounge, guests play cards, the woman laughs with them."
+   ]
+  },
+  {
+   "id": "C3T7",
+   "inicio": 278.46,
+   "fim": 285.39,
+   "fala": "And it is one thing to think a guest looks familiar. It is",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "hospede",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "agatha",
+     "acao": "peeks from under the piano, looking for her magnifier among the guests' feet"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "a guest raises a finger, then lowers it, unsure.",
+   "shots": [
+    "B close: a guest raises a finger, then lowers it, unsure."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "peeks from under the piano, looking for her magnifier among the guests' feet",
+    "arco": "procurando a lupa"
+   }
+  },
+  {
+   "id": "C3T8",
+   "inicio": 285.39,
+   "fim": 291.15,
+   "fala": "The one who finally spoke up was a musician, a banjo player",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "banjoista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "banjo player (banjo_1926) freezes mid-chord, eyes wide.",
+   "shots": [
+    "B medium: banjo player (banjo_1926) freezes mid-chord, eyes wide."
+   ]
+  },
+  {
+   "id": "C3T9",
+   "inicio": 291.15,
+   "fim": 300.57,
+   "fala": "On Sunday, December twelfth, the same day fifteen thousand",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "policial",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "fila_buscadores",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.55
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "split by a paper fold: searchers on the hills / two men at a police desk.",
+   "shots": [
+    "B medium: split by a paper fold: searchers on the hills / two men at a police desk."
+   ]
+  },
+  {
+   "id": "C3T10",
+   "inicio": 300.57,
+   "fim": 307.46,
+   "fala": "So now the police had a hotel, a guest, and a",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "hospede",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "intrigado",
+     "olhar": "agatha"
+    },
+    {
+     "id": "registro_hotel",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "retrato_nome",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "arquivo_caso",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "registro_hotel",
+     "acao": "freezes, looks from the register to the frame, starts to inflate a little"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the case folder gets three new cards: hotel, guest, register.",
+   "shots": [
+    "B close: the case folder gets three new cards: hotel, guest, register.",
+    "B close: the register name, slow push-in.",
+    "B close: the framed 'NANCY NEELE' silhouette pops up next to the register."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "freezes, looks from the register to the frame, starts to inflate a little",
+    "arco": "procurando a lupa"
+   }
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "formato": "16:9",
+ "pilar": "LH",
+ "capitulo": 0,
+ "titulo": "Cold open",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; nenhum rosto na faixa (Pipo com pés em y <= 0,74 na tela, gente com rosto acima de 0,70)"
+ },
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "tipo B só (cenário vertical em faixa, mundo coluna, zoom 1,0 a 1,5); câmera parada ou zoom/pan lento; sem mídia pronta; cenários: vila, floresta, castelo do livro_popup; peças de kit2d/popup_1926.py + 2 novas (carta_1926, arquivo_caso)",
+ "cast": [
+  {
+   "id": "agatha",
+   "nome": "Agatha (desenho genérico, não retrato)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "chapéu cloche vinho #7A2E3A, casaco creme #F4EBD0, saia azul-marinho #2B3A67",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "archie",
+   "nome": "Archie (genérico)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "terno cinza-chumbo #4A4A55, chapéu-coco preto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "filha",
+   "nome": "filha pequena (genérica)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.55,
+   "roupa": "vestido amarelo #E2B13C, laço branco",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "policial",
+   "nome": "policial de 1926",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "farda azul-escura #1F2A4A, capacete de bobby",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "sayers",
+   "nome": "escritora com mapa (genérica)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.98,
+   "roupa": "casaco longo verde-musgo #4F6B3A, chapéu de feltro",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "banjoista",
+   "nome": "banjoísta da banda do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "smoking preto, gravata-borboleta vermelha #C0504D",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "hospede",
+   "nome": "hóspede do hotel",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.97,
+   "roupa": "vestido lilás #8E6FA8, colar de pérolas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "medico",
+   "nome": "médico (genérico)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "sobretudo marrom #5A3826, prancheta",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "reporter",
+   "nome": "repórter",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "colete xadrez, boné, bloco de notas",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "deputado",
+   "nome": "deputado (genérico, sem semelhança)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 1.0,
+   "roupa": "fraque preto, colarinho alto",
+   "folha_poses": "kit2d/poses.py (humano2, folha de poses genérica)"
+  },
+  {
+   "id": "cao",
+   "nome": "cão farejador",
+   "especie": "bicho",
+   "escala_base": 0.42,
+   "roupa": "bloodhound caramelo #A86B3C, orelhas longas",
+   "folha_poses": "kit2d/cachorro.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, chapeu_detetive marrom; vira pipoca no estouro do C4",
+   "folha_poses": "kit2d/poses.py (pipo)"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 9.31,
+   "fala": "December fourteenth, nineteen twenty-six. The most",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "agatha",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.97
+     },
+     "pose": "em_pe",
+     "acao": "ver o shot do roteiro",
+     "expressao": "calma",
+     "olhar": "jornal_1926"
+    },
+    {
+     "id": "jornal_1926",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "jornal_1926",
+     "acao": "peeks from behind the piano, pats her hat: her magnifier is gone"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MISSING? NOT QUITE",
+      "pt": "SUMIDA? NEM TANTO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "abre o longo (quadro 0 = miniatura)",
+   "foco_espectador": "Swan Hydro lounge pop-up (castelo page interior); a calm woman (cloche hat, generic) reads a newspaper with her own drawn face under MISSING.",
+   "shots": [
+    "B close: Swan Hydro lounge pop-up (castelo page interior); a calm woman (cloche hat, generic) reads a newspaper with her own drawn face under MISSING."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "peeks from behind the piano, pats her hat: her magnifier is gone",
+    "arco": "starts"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 9.31,
+   "fim": 15.06,
+   "fala": "Her name is Agatha Christie. And the name she signed in",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/castelo (interior: saguão do Swan Hydro)",
+   "luz": "noite de lustre, luz âmbar",
+   "elementos": [
+    {
+     "id": "registro_hotel",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "balcao_hotel",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; como descrito no shot"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "registro_hotel",
+     "acao": "looks around the desk for her magnifier, puzzled 'hmm'"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the open register on the reception desk, 'T. NEELE' half hidden under the pen; slow push-in.",
+   "shots": [
+    "B medium: the open register on the reception desk, 'T. NEELE' half hidden under the pen; slow push-in."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "looks around the desk for her magnifier, puzzled 'hmm'",
+    "arco": "procurando a lupa"
+   }
+  },
+  {
+   "id": "C0T3",
+   "inicio": 15.06,
+   "fim": 20.76,
+   "fala": "Eleven days earlier, her car had turned up empty on a",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/floresta (página do morro de Newlands Corner)",
+   "luz": "névoa da manhã",
+   "elementos": [
+    {
+     "id": "carro_1926",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "reaproveitado de kit2d/popup_1926.py; faróis acesos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 4, 1926",
+      "pt": "4/12/1926"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "hillside page (floresta), morning mist; carro_1926 on the slope, headlights glowing. Screen 'DEC 4, 1926'.",
+   "shots": [
+    "B medium: hillside page (floresta), morning mist; carro_1926 on the slope, headlights glowing. Screen 'DEC 4, 1926'."
+   ]
+  },
+  {
+   "id": "C0T4",
+   "inicio": 20.76,
+   "fim": 29.71,
+   "fala": "So here's the plan: we go back to that night and follow the",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (interior: mesa do arquivo do caso)",
+   "luz": "luz de abajur",
+   "elementos": [
+    {
+     "id": "arquivo_caso",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "arquivo_caso",
+     "acao": "opens the folder with both hands, determined"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "a case-file folder (arquivo_caso, NEW) opens on a desk; three tabs slide out.",
+   "shots": [
+    "B medium: a case-file folder (arquivo_caso, NEW) opens on a desk; three tabs slide out."
+   ],
+   "pipo": {
+    "onde": "na borda direita, em cima de um móvel/pedra de papel (pés em y 0,74; rosto acima da faixa da legenda)",
+    "reacao": "opens the folder with both hands, determined",
+    "arco": "procurando a lupa"
+   }
+  },
+  {
+   "id": "C0T5",
+   "inicio": 29.71,
+   "fim": 39.33,
+   "fala": "Memory loss. A publicity stunt. Revenge. By the end, we'll",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "mundo": "coluna",
+   "lugar": "livro_popup/vila (interior: mesa do arquivo do caso)",
+   "luz": "luz de abajur",
+   "elementos": [
+    {
+     "id": "arquivo_caso",
+     "tipo": "objeto",
+     "escala": 0.15,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "estado": "NOVO (2 objetos novos do longo); como descrito no shot"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MEMORY LOSS · STUNT · REVENGE",
+      "pt": "PERDA DE MEMÓRIA · GOLPE · VINGANÇA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.1
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma página do trecho anterior, corte seco ou página vira",
+   "foco_espectador": "the three tabs labelled MEMORY LOSS / STUNT / REVENGE pop up one by one.",
+   "shots": [
+    "B close: the three tabs labelled MEMORY LOSS / STUNT / REVENGE pop up one by one."
+   ]
+  }
+ ]
+}
