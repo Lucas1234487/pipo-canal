@@ -1513,6 +1513,12 @@ def _bone(ctx, P, cor, seed):
     forma(ctx, aba, escurece(cor, 0.2), sombra=False, seed=seed + 3, amp=0.5)
 
 
+def _cloche(ctx, P, cor, seed):
+    cupula = _arco(P, 180, 360, 1.2, 14) + [_hp(P, 1.28, -0.2), _hp(P, 0.7, -0.4), _hp(P, 0, -0.46), _hp(P, -0.7, -0.4), _hp(P, -1.28, -0.2)]
+    forma(ctx, cupula, cor, sombra=False, sombreado=0.12, seed=seed, amp=0.6)
+    _linha(ctx, [_hp(P, -1.1, -0.5), _hp(P, -0.5, -0.66), _hp(P, 0.5, -0.66), _hp(P, 1.1, -0.5)], 14, escurece(cor, 0.35))
+
+
 def _fone(ctx, P, cor, seed):
     rx, ry, hc = P["rx"], P["ry"], P["hc"]
     arco = _arco(P, 190, 350, 1.2, 10)
@@ -1973,6 +1979,8 @@ def desenha_humano2(ctx, st, t, seed):
         _oculos(ctx, P, _cor(st.get("oculos_cor") or oculos, "#2B2233"), st.get("oculos_tipo", "redondo"))
     if bone:
         _bone(ctx, P, _cor(bone, "#E8352A"), seed + 180)
+    if st.get("cloche"):   # chapeu cloche anos 1920 (H 10/12)
+        _cloche(ctx, P, _cor(st.get("cloche"), "#2B3A67"), seed + 182)
     if st.get("fone"):
         _fone(ctx, P, _cor(st.get("fone"), "#2B2233"), seed + 190)
     if st.get("brincos"):

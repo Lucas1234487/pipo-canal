@@ -114,27 +114,34 @@ def fundo(ctx, t, cena):
         pass
     else:
         lugar = "cartaz"
+    limpo = bool(cena.get("limpo"))     # cartaz sem barras, numero, seta e carimbo (10/12: close de ilusao de cor)
     K.gradiente_v(ctx, -MARG, H + MARG, "#F3E9CC", "#E8D8AE")
     _reticula(ctx, 90, 230, 330, 30, VERM, 0.20); _reticula(ctx, W - 80, 760, 300, 30, AZUL, 0.18)    # reticulas de grafica nos cantos
-    _barras(ctx, lugar)
-    _txt(ctx, str(cena.get("numero", "R$ 5")), 540, 560, 330, AZUL, alpha=0.22)                          # numero enorme desbotado
+    if not limpo:
+        _barras(ctx, lugar)
+    _txt(ctx, "" if limpo else str(cena.get("numero", "R$ 5")), 540, 560, 330, AZUL, alpha=0.22)                          # numero enorme desbotado
     # faixa de titulo (fita vermelha com pontas em V) e fios duplos de moldura
     _poly(ctx, [(60, 140), (1020, 140), (1000, 200), (1020, 260), (60, 260), (80, 200)], VERM, 0.93, TINTA, 4)
     _poly(ctx, [(60, 140), (1020, 140), (1020, 150), (60, 150)], CREME, 0.35)
-    _txt(ctx, str(cena.get("titulo", "QUANTO CUSTA?")).upper(), 540, 203, 96, CREME)
-    _txt(ctx, "CURIOSIDADE EM NÚMEROS  -  EDIÇÃO ESPECIAL", 540, 308, 30, AZUL, alpha=0.8)
+    tt = str(cena.get("titulo", "QUANTO CUSTA?")).upper()
+    _txt(ctx, tt, 540, 203, min(96, int(96 * 14 / max(len(tt), 1))), CREME)
+    _txt(ctx, str(cena.get("sub", "CURIOSIDADE EM NÚMEROS  -  EDIÇÃO ESPECIAL")), 540, 308, 30, AZUL, alpha=0.8)
     ctx.rectangle(34, 34, W - 68, H - 68); ctx.set_source_rgba(*hexc(AZUL), 0.85); ctx.set_line_width(7); ctx.stroke()
     ctx.rectangle(52, 52, W - 104, H - 104); ctx.set_source_rgba(*hexc(VERM), 0.75); ctx.set_line_width(3); ctx.stroke()
     # seta de chamada apontando do titulo para o numero
-    _seta(ctx, [(880, 360), (960, 460), (930, 560), (840, 640)], VERM)
+    if not limpo:
+        _seta(ctx, [(880, 360), (960, 460), (930, 560), (840, 640)], VERM)
+    chao = int(cena.get("chao", CHAO_Y))
     # plataforma azul do cartaz (onde todo mundo pisa): topo claro, listras de impressao
-    _poly(ctx, [(-MARG, CHAO_Y), (W + MARG, CHAO_Y), (W + MARG, H + MARG), (-MARG, H + MARG)], AZUL, 0.92)
-    _poly(ctx, [(-MARG, CHAO_Y), (W + MARG, CHAO_Y), (W + MARG, CHAO_Y + 16), (-MARG, CHAO_Y + 16)], CREME, 0.35)
-    ctx.rectangle(-MARG, CHAO_Y, W + 2 * MARG, 6); ctx.set_source_rgba(*hexc(TINTA), 0.9); ctx.fill()
+    _poly(ctx, [(-MARG, chao), (W + MARG, chao), (W + MARG, H + MARG), (-MARG, H + MARG)], AZUL, 0.92)
+    _poly(ctx, [(-MARG, chao), (W + MARG, chao), (W + MARG, chao + 16), (-MARG, chao + 16)], CREME, 0.35)
+    ctx.rectangle(-MARG, chao, W + 2 * MARG, 6); ctx.set_source_rgba(*hexc(TINTA), 0.9); ctx.fill()
     for k in range(1, 9):
-        y = CHAO_Y + 16 + (k ** 1.35) * 26
+        y = chao + 16 + (k ** 1.35) * 26
         ctx.move_to(-MARG, y); ctx.line_to(W + MARG, y); ctx.set_source_rgba(*hexc(CREME), 0.18); ctx.set_line_width(3 + k * 0.6); ctx.stroke()
     # carimbo no chao, torto e falhado
+    if limpo:
+        return
     ctx.save(); ctx.translate(340, 1520); ctx.rotate(-0.21)
     sel = str(cena.get("carimbo", "APROVADO")).upper()
     ctx.rectangle(-240, -62, 480, 124); ctx.set_source_rgba(*hexc("#E8D5B0"), 0.75); ctx.set_line_width(10); ctx.stroke()
@@ -183,3 +190,6 @@ BASE_SOMBRA = {"pilha_moedas": (110, 150)}
 from estilos import infografico_lugares as LG      # noqa: E402 (depois das funcoes que ele importa)
 OBJETOS.update(LG.OBJETOS)
 BASE_SOMBRA.update(LG.BASE_SOMBRA)
+from estilos import enfeites_listrados as EL   # noqa: E402  (10/12: enfeites da ilusao do confete)
+OBJETOS.update(EL.OBJETOS)
+BASE_SOMBRA.update(EL.BASE_SOMBRA)

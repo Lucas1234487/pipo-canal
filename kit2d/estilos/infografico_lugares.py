@@ -84,6 +84,8 @@ def fita_e_bordas(ctx, cena):
 def carimbo_piso(ctx, cena, y):
     ctx.save(); ctx.translate(780, y); ctx.rotate(-0.12)
     sel = str(cena.get("carimbo", "ARQUIVO")).upper()
+    if not sel:
+        ctx.restore(); return
     ctx.rectangle(-230, -52, 460, 104); ctx.set_source_rgba(*hexc("#E8D5B0"), 0.8); ctx.set_line_width(8); ctx.stroke()
     _txt(ctx, sel, 0, 2, min(62, int(62 * 11 / max(len(sel), 1))), "#E8D5B0", alpha=0.85); ctx.restore()
     n = str(cena.get("numero", ""))

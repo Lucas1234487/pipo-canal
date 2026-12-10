@@ -202,5 +202,7 @@ def popup_cogumelo(ctx, st, t, pal, seed):
     return {"corpo": (-135, -260, 135, 0)}
 
 
-OBJETOS = {"popup_cogumelo": popup_cogumelo}
-BASE_SOMBRA = {"popup_cogumelo": (0, 90)}
+import popup_1926 as _P26   # pecas de 1926 (H 10/12: carro_1926 e aderecos)
+
+OBJETOS = {"popup_cogumelo": popup_cogumelo, **_P26.OBJETOS}
+BASE_SOMBRA = {"popup_cogumelo": (0, 90), **_P26.BASE_SOMBRA}
