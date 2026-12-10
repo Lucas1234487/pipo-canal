@@ -1,0 +1,43 @@
+{
+ "estilo": "papel_recortado",
+ "acessorio_pipo": "chapeu do estilo papel_recortado",
+ "pilar": "M",
+ "lang_audio": "en",
+ "voz": "en-US-EmmaMultilingualNeural",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "titulo": "It's not your tree. It's your cat's tower",
+ "titulo_pt": "Não é sua árvore. É a torre do seu gato",
+ "tema": "Cats vs. the Christmas tree: almost one in three cat owners report a climber, but to the cat it isn't mischief, it's the tallest new lookout in her territory.",
+ "genero": "pet-humor",
+ "descricao": "Almost one in three cat owners say their Christmas tree gets climbed. To your cat it isn't mischief: it's a brand-new lookout, and up high she can see everything and feel safe. The best seat in the house isn't the couch. Is yours up there too?\nSources: Chewy, \"Holiday Trend Report\" (2026); dvm360, \"Why do cats love Christmas trees?\"; Best Friends Animal Society.\n#shorts #PipoPop #CatsOfYouTube #ChristmasTree #CatLife",
+ "descricao_pt": "Quase um em cada três donos de gato diz que o gato escala a árvore de Natal. Para o gato não é bagunça: é a novidade mais alta da casa, e lá de cima dá para ver tudo e se sentir seguro. O melhor lugar não é o sofá. O seu também sobe?\nFontes: Chewy, \"Holiday Trend Report\" (2026); dvm360, \"Why do cats love Christmas trees?\"; Best Friends Animal Society.\n#shorts #PipoPop #Gatos #ArvoreDeNatal #Natal",
+ "comentario_fixado": "Where does your cat end up when the tree goes up? And did you spot the two green eyes in the very first shot?",
+ "comentario_fixado_pt": "Onde o seu gato vai parar quando a árvore é montada? E você viu os dois olhinhos verdes no primeiro quadro?",
+ "comentario_fixado_ig": "Onde o seu gato vai parar quando a árvore é montada?",
+ "braco_horario": "original",
+ "horario_sugerido": "2026-12-10 18:33",
+ "horario_ig_fb": "2026-12-10T18:33",
+ "horario_yt": "2026-12-10T18:33",
+ "foto_real": false,
+ "faixa_pt": {
+  "publicada": false,
+  "motivo": "espera Chrome"
+ },
+ "estilos_candidatos": [
+  "pipopop",
+  "papel_recortado"
+ ],
+ "estilo_motivo": "Sala de Natal de papel (papel_natal) conta bem o gato na árvore; sorteio pipopop x papel_recortado pelo escolher.py. O par original (com livro_popup, que não tem sala) não foi usado.",
+ "producao": {
+  "duracao_s": 20.67,
+  "upload_mb": 2.24,
+  "upload_pt_mb": 2.23,
+  "cenas": 7,
+  "qa_check": "APROVADO (en e pt); alerta nao bloqueante rosto_na_faixa_legenda gata",
+  "estilo_novo": "kit2d/gato_arvore.py (olhos verdes, rabo, bolinha, galhos, patas, sala vista de cima)"
+ },
+ "nota_qa": "QA-Gemini (gemini-3.7-flash, versao PT, antes da correcao das falas PT): media 5.8 (notas 4/8/3/9/5), visual 7/10; QA-Claude pendente (Diretor)",
+ "abaixo_do_qa": "QA-Gemini PT media 5.8 (minimo 7): gosto, nao trava",
+ "melhoria_aplicada": "Detalhe de rever no quadro 0 (dois olhos verdes no topo antes de a gata aparecer) e loop que volta ao quadro 0; primeiro M de pet-humor: arvore que inclina, gata empoleirada e visao do alto (kit2d/gato_arvore.py).",
+ "vs_anterior": "2026-12-09_M"
+}

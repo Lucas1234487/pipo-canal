@@ -1,0 +1,609 @@
+{
+ "pilar": "M",
+ "duracao_s": 23.5,
+ "estilo": "pipopop",
+ "legenda_cores": {
+  "ativa": "#7FD8FF",
+  "base": "#FFFFFF",
+  "contorno": "#0E1A3A"
+ },
+ "legenda_cores_motivo": "sala de Natal em vermelho/verde/amarelo quente: ativa azul-gelo contrasta e não some no pisca-pisca",
+ "cast": [
+  {
+   "id": "dono",
+   "nome": "Owner (cat owner)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal vermelho #C8452E com faixa branca, calça cinza #4A4F5C, meias listradas",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "gata",
+   "nome": "The cat",
+   "especie": "bicho",
+   "escala_base": 0.25,
+   "roupa": "gata laranja listrada (bicho 'gato' do kit, cor #F29A3A, listras #C2621B, íris verde #A6CE39)",
+   "folha_poses": "kit2d/bicho.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, sem acessório; vira pipoca no T3",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.49,
+   "fala": "It's not your tree anymore. It's your cat's climbing wall.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (pipopop: sala com árvore de Natal enfeitada à esquerda, sofá, janela, presentes)",
+   "luz": "noite, pisca-pisca aceso na árvore, abajur quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.74
+     },
+     "estado": "árvore de Natal acesa, estrela no topo, levemente inclinada para a direita; entre os galhos do topo, logo abaixo da estrela, DOIS OLHINHOS VERDES brilhando (detalhe de rever)"
+    },
+    {
+     "id": "caixa_enfeites",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.62
+     },
+     "estado": "caixa de enfeites aberta, nas mãos do dono"
+    },
+    {
+     "id": "dono",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.88
+     },
+     "pose": "parado no meio do passo, segurando a caixa de enfeites",
+     "expressao": "boca aberta, chocado",
+     "olhar": "arvore"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.93
+     },
+     "pose": "abraçada no tronco, fazendo força, pés escorregando",
+     "expressao": "esforço, bochechas infladas",
+     "olhar": "arvore",
+     "estado": "forma espiga, abraçando o TRONCO da árvore (no vaso, nunca no corpo de ninguém)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TREE? OR TOWER?",
+      "pt": "ÁRVORE? OU TORRE?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "rangido_galho",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T5 volta aqui, corte seco)",
+   "foco_espectador": "o dono chocado e a árvore torta (para quem rever: os dois olhinhos verdes no topo, a gata já está lá)",
+   "pipo": {
+    "onde": "no chão, na base da árvore, longe do dono",
+    "reacao": "segura o tronco com toda a força"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da cabeça do dono e à direita da ponta da árvore; Pipo no piso"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.49,
+   "fim": 6.42,
+   "fala": "Almost one in three cat owners say theirs gets climbed.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.3,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala_natal (pipopop: sala com árvore de Natal enfeitada à esquerda, sofá, janela, presentes)",
+   "luz": "noite, pisca-pisca aceso na árvore, abajur quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.74
+     },
+     "estado": "árvore de Natal acesa, estrela no topo, balançando; entre os galhos do topo, logo abaixo da estrela, DOIS OLHINHOS VERDES brilhando (detalhe de rever)"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.7
+     },
+     "estado": "3 bolinhas caindo uma a uma dos galhos",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.5
+      },
+      "para": {
+       "x": 0.34,
+       "y": 0.8
+      },
+      "velocidade": "media",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "rabo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.5
+     },
+     "estado": "rabo laranja listrado da gata balançando para fora dos galhos (só o rabo aparece)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.93
+     },
+     "pose": "abraçada no tronco, desviando de uma bolinha",
+     "expressao": "olhos arregalados",
+     "olhar": "bolas",
+     "estado": "forma espiga, abraçando o TRONCO da árvore (no vaso, nunca no corpo de ninguém)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ALMOST 1 IN 3 CAT OWNERS",
+      "pt": "QUASE 1 EM 3 DONOS DE GATO"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tilim",
+     "em": 4.6
+    },
+    {
+     "som": "tilim",
+     "em": 5.4
+    },
+    {
+     "som": "tilim",
+     "em": 6.2
+    }
+   ],
+   "liga_com": "mesma sala; o zoom sai do dono e fecha na árvore",
+   "foco_espectador": "o rabo listrado saindo dos galhos",
+   "pipo": {
+    "onde": "no chão, na base do tronco",
+    "reacao": "desvia das bolinhas sem soltar o tronco"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede vazia à direita da árvore, abaixo da pílula de texto; Pipo no piso"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.42,
+   "fim": 10.04,
+   "fala": "But to her, it's not a toy. It's the tallest new thing around.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.6,
+     "x": 0.3,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal (pipopop: sala com árvore de Natal enfeitada à esquerda, sofá, janela, presentes)",
+   "luz": "noite, pisca-pisca aceso na árvore, abajur quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.74
+     },
+     "estado": "árvore de Natal acesa, estrela no topo, inclinando bem para a direita e voltando; entre os galhos do topo, logo abaixo da estrela, DOIS OLHINHOS VERDES brilhando (detalhe de rever)"
+    },
+    {
+     "id": "gata",
+     "tipo": "personagem",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.42
+     },
+     "pose": "aparece no topo, sentada, peito estufado",
+     "expressao": "orgulhosa, olhos semicerrados",
+     "olhar": "camera",
+     "estado": "empoleirado no topo, entre os galhos, logo abaixo da estrela"
+    },
+    {
+     "id": "seta_altura",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.74
+     },
+     "estado": "seta vertical desenhada ao lado da árvore, do vaso até a estrela"
+    },
+    {
+     "id": "dono",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "caixa caída no chão, mãos na cabeça",
+     "expressao": "incrédulo",
+     "olhar": "gata"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.93
+     },
+     "pose": "ESTOURA de espiga para pipoca no 'tallest', sem soltar o tronco",
+     "expressao": "atordoada",
+     "olhar": "gata",
+     "estado": "forma espiga -> pipoca, abraçando o TRONCO da árvore (no vaso, nunca no corpo de ninguém)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TALLEST NEW THING",
+      "pt": "A COISA NOVA MAIS ALTA"
+     },
+     "em": 9.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rangido_galho",
+     "em": 7.8
+    },
+    {
+     "som": "pop",
+     "em": 10.2
+    }
+   ],
+   "liga_com": "câmera abre do close para a sala inteira e revela a gata",
+   "foco_espectador": "a gata no topo, orgulhosa, com a árvore inclinando",
+   "pipo": {
+    "onde": "no chão, na base do tronco",
+    "reacao": "estoura em pipoca no pico da virada"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia à direita da gata e acima do dono"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 10.04,
+   "fim": 13.27,
+   "fala": "Vets say up high, cats see everything and feel safe.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala_natal vista de cima (visão da gata do topo da árvore): piso, sofá, presentes e dono pequenos lá embaixo",
+   "luz": "noite, pisca-pisca aceso na árvore, abajur quente",
+   "elementos": [
+    {
+     "id": "sala_de_cima",
+     "tipo": "cenario",
+     "escala": 6.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "a sala inteira vista do alto, em leve plongée"
+    },
+    {
+     "id": "dono",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "olhando para cima, mãos na cintura",
+     "expressao": "bravo, mas rindo",
+     "olhar": "camera"
+    },
+    {
+     "id": "galho_frente",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "galhos verdes e as patinhas da gata em primeiro plano, embaixo do quadro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "HEIGHT = SAFE",
+      "pt": "ALTURA = SEGURANÇA"
+     },
+     "em": 12.5,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ronronar",
+     "em": 13.0
+    }
+   ],
+   "liga_com": "corte para o ponto de vista da gata: é ela que olha para baixo",
+   "foco_espectador": "como tudo fica pequeno e sob controle lá de cima",
+   "pipo": {
+    "onde": "fora do quadro (lá embaixo, na base do tronco)",
+    "reacao": "não aparece neste trecho"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "piso vazio da sala vista de cima, abaixo da pílula e acima do dono pequeno"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 13.27,
+   "fim": 20.55,
+   "fala": "So the best seat isn't the couch. It's the top.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (pipopop: sala com árvore de Natal enfeitada à esquerda, sofá, janela, presentes)",
+   "luz": "noite, pisca-pisca aceso na árvore, abajur quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.74
+     },
+     "estado": "árvore de Natal acesa, estrela no topo, levemente inclinada para a direita; entre os galhos do topo, logo abaixo da estrela, DOIS OLHINHOS VERDES brilhando (detalhe de rever)"
+    },
+    {
+     "id": "gata",
+     "tipo": "personagem",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.42
+     },
+     "pose": "deitada no topo, enrolada, depois só os OLHOS verdes brilham entre os galhos",
+     "expressao": "sonolenta, satisfeita",
+     "olhar": "dono",
+     "estado": "no topo; no último 1,5 s some entre os galhos e ficam só os dois olhinhos verdes, como no T1"
+    },
+    {
+     "id": "dono",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.88
+     },
+     "pose": "aponta o sofá (convite); depois volta à pose do T1, parado no meio do passo com a caixa de enfeites",
+     "expressao": "pedindo, depois chocado",
+     "olhar": "gata"
+    },
+    {
+     "id": "caixa_enfeites",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.62
+     },
+     "estado": "de volta nas mãos do dono no último 1,5 s, igual ao T1"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.93
+     },
+     "pose": "abraçada no tronco; no fim desiste, solta os braços e inclina a cabeça para o topo",
+     "expressao": "resignada",
+     "olhar": "gata",
+     "estado": "forma pipoca, na base do tronco (nunca no corpo de ninguém)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BEST SEAT IN THE HOUSE",
+      "pt": "MELHOR LUGAR DA CASA"
+     },
+     "em": 16.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "Is yours up there too?",
+      "pt": "O seu também sobe?"
+     },
+     "em": 22.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 22.0
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1; a gata se acomoda e o dono retoma a pose de choque",
+   "foco_espectador": "a gata dona do topo ignorando o sofá; no fim, os olhinhos verdes",
+   "pipo": {
+    "onde": "no chão, na base do tronco, longe do dono",
+    "reacao": "tenta segurar mais um pouco e desiste",
+    "gesto_final": "solta o tronco, faz um 'hmm' curto e inclina a cabeça para os dois olhinhos verdes no topo (pergunta na tela: 'Is yours up there too?')"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'And that's why' emenda em 'It's not your tree anymore'; mesmo enquadramento do T1, dono com a caixa, olhinhos verdes no topo; corte seco (a Pipo pipoca vira espiga no recomeço, aceito como no padrão da casa)"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima do dono e à direita da árvore; Pipo no piso"
+   }
+  }
+ ]
+}
