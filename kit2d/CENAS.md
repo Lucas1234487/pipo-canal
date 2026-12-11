@@ -485,3 +485,5 @@ Para um longo horizontal, o `cenas.json` ganha `"formato": "16:9"` no topo (ou o
 - Cenário largo novo (tipo C) ainda não existe: só o plano geral em foto.
 Zonas do 16:9 (frações da tela): legenda y 0,80 a 0,93 (fonte 64, largura máx 0,70; o compose a coloca sozinho, centrada); texto e pílulas x 0,05 a 0,95, y 0,06 a 0,78 (pílula de título em y 0,10); rosto e corpo da Pipo fora da faixa da legenda. O render2d usa essas zonas no QA (`fora_zona_segura`, `rosto_na_faixa_legenda`).
 Render por capítulo: `render2d.py WORK --de T0 --ate T1` (s, numeração global dos quadros, pula o PNG que já existe: retomável) para cada capítulo, depois `render2d.py WORK --fecha` (confere os quadros, junta o QA e grava events.json); `compose.py WORK en OUT --partes` monta um bloco por capítulo (`parte_capNN.mp4`) e UMA mixagem de áudio. Cada cena de longo grava `"trecho": "CnTk"` (o `kit/cortes.py gera` usa para o corte vertical).
+
+`luz_foco` (cena, 11/12): `{"x", "y", "raio", "forca", "cor"}` em fração da tela; clareia o foco do espectador e escurece as bordas em tom quente. Texto de tela dentro da área clara ou forca <= 0.35. Ver docs/sistema/estilos_polimento.md.

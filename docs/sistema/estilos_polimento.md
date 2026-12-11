@@ -14,7 +14,8 @@ aprendemos, escritas por nós. A Pipo continua o mesmo modelo em todo estilo (10
 4. **Som**: cada movimento que entra tem o seu som (O3).
 
 ## Fila de melhoria do motor (1 por dia, antes do polimento de estilos; teste em kit2d/testes/)
-1. **luz_foco** por cena (`"luz_foco": {"x", "y", "raio", "forca"}`): gradiente radial que clareia o foco e escurece as
+1. **luz_foco** por cena (FEITO em 11/12, kit2d/render2d.py `luz_foco`, teste kit2d/testes/test_luz_foco.py; 3 rodadas medidas no C de 11/12: cantos -17 a -32%, foco +18%; amostra teste-iteracao/luz_comparacao3.jpg). Uso: `"luz_foco": {"x": 0.33, "y": 0.55, "raio": 0.26, "forca": 0.5}` na cena; texto de tela fica DENTRO da área clara, ou use forca <= 0.35 (o efeito escurece o que estiver na sombra, inclusive texto).
+   Especificação original: (`"luz_foco": {"x", "y", "raio", "forca"}`): gradiente radial que clareia o foco e escurece as
    bordas (vinheta quente, puxando para marrom nos estilos quentes e nunca para cinza), por cima do cenário e por baixo
    da legenda e dos textos. Sem a chave: igual a hoje.
 2. **continuação** (pêndulo amortecido): partes soltas marcadas no personagem (antena/folhas da Pipo, cabelo, cauda)

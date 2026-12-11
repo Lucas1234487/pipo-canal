@@ -661,6 +661,8 @@ class Filme:
         E.set_boil(int(t * FPS))
         caixas, flash, rea, ru = self.desenha_cena(ctx, c, t, treal)
         ctx.identity_matrix()
+        if c.d.get("luz_foco"):   # 11/12: ponto de luz no foco do espectador (docs/sistema/estilos_polimento.md)
+            luz_foco(ctx, c.d["luz_foco"])
         if prev is not None:
             F.transicao(ctx, trn, prev, u, c.pal, seed=c.idx * 13 + 1, opts=c.d)
         if rea:
@@ -905,6 +907,22 @@ def _vinheta(ctx, a, cor=(0, 0, 0)):
     g = cairo.RadialGradient(TW / 2, TH * 0.45, TH * 0.28, TW / 2, TH * 0.45, TH * 0.78)
     g.add_color_stop_rgba(0, *cor, 0); g.add_color_stop_rgba(1, *cor, a)
     ctx.set_source(g); ctx.paint()
+
+
+def luz_foco(ctx, lf):
+    """Luz no foco (11/12, fila do motor; reel @pedrobarros.ia + plateia do C de 12/12: 'o olho não tem para onde ir').
+    lf = {"x": 0-1, "y": 0-1, "raio": fração da altura (padrão 0.22), "forca": 0-1 escurecimento das bordas (padrão 0.28),
+          "cor": [r,g,b] da sombra (padrão marrom quente; nunca cinza)}. Clareia levemente o centro e escurece o resto."""
+    x, y = float(lf.get("x", 0.5)) * TW, float(lf.get("y", 0.45)) * TH
+    r = float(lf.get("raio", 0.22)) * TH; a = clamp(float(lf.get("forca", 0.28)))
+    cor = tuple(lf.get("cor", (0.10, 0.05, 0.03)))
+    g = cairo.RadialGradient(x, y, r * 0.6, x, y, max(TW, TH) * 0.62)   # it.2: alcance menor (antes a sombra nem chegava aos cantos)
+    g.add_color_stop_rgba(0, *cor, 0); g.add_color_stop_rgba(0.4, *cor, a * 0.6); g.add_color_stop_rgba(0.8, *cor, a); g.add_color_stop_rgba(1, *cor, a)
+    ctx.set_source(g); ctx.paint()
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_ADD)
+    h = cairo.RadialGradient(x, y, 0, x, y, r)
+    h.add_color_stop_rgba(0, 1, 0.95, 0.85, a * 0.22); h.add_color_stop_rgba(1, 1, 0.95, 0.85, 0)
+    ctx.set_source(h); ctx.paint(); ctx.restore()
 
 
 def _tinge(ctx, op, cor, a):
