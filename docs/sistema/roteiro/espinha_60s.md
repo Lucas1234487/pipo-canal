@@ -27,3 +27,4 @@ Cada lacuna (L1, L2...) é um loop de 4 batidas. Grave no roteiro.json `"story_l
   resultado antes do processo · descarta A e B, deixa C no ar · mito e desmentido logo depois · "existe um jeito ainda melhor" · "nada disso funciona sem uma coisa" (revelada no fim) (@carlosphyll) ·
   nova revelação + contraste com a crença + urgência com número + prova da fonte (Illusion of Novelty, @quinn.tests.ai, a partir do Kallaway) ·
   enigma "de quantos você precisa?" com o palpite óbvio errado (@mathomaly, cartão logic-puzzle).
+- **Ordem de escrita** (@giogarcia, 2,8 mil curtidas, "meus roteiros mais virais foram escritos de trás pra frente"): título -> pagamento e loop final -> virada/finta -> gancho POR ÚLTIMO. O gancho fica fácil quando se sabe o que ele promete.
