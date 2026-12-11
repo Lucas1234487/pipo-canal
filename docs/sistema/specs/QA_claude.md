@@ -30,3 +30,6 @@ Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gos
 14. SPOT-THE-CLUE: a pista é física (nunca a aparência)? O suspeito que "parece culpado" é o de outra etnia sem motivo? A solução se acha revendo o vídeo? Qualquer NÃO = REGRA DURA.
 15. TÍTULO: a fala cumpre o `meta.titulo` (sem prometer o que não entrega)?
 16. PRONÚNCIA: há WORK/pronuncia.json (e pronuncia_pt.json)? Sobrou palavra suspeita sem explicação no bilhete? Ouça o trecho: erro audível = CORRIGE com o segundo e a palavra.
+17. TODO CORRIGE tem caso concreto (11/12, gstack/Ponytail): o segundo, o que a pessoa vê ou ouve e o resultado errado. Sem caso, não é achado (vira "gosto").
+18. Depois da rodada de correção, classifique cada item: **verificado** (reconferido no vídeo novo), **parcial** (melhorou, não sumiu) ou **revertido** (piorou: volta o anterior e o item vai para "MOTOR:" ou para o handover). Mais de 2 revertidos no mesmo vídeo: pare e anote, não tente de novo.
+19. SOM DE IA: o mesmo whoosh/ding em todo corte soa "AI slop" (comentário com curtidas no reel de @carlosphyll, 11/12). Mesmo efeito de transição mais de 2 vezes em 10 s = CORRIGE (varie ou troque por um som ligado ao objeto, Earshot).

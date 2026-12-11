@@ -22,6 +22,9 @@ Roda em contexto separado, sem as skills de geração. Recebe o roteiro (ou os c
 17. A cena aparece ANTES da explicação (mostra, depois diz)? Frase que explica algo que ainda não apareceu na tela = NÃO.
 18. **Corte de 20%:** tente cortar o último quinto da fala. Se o vídeo continua pagando a lacuna sem ele, NÃO (o trecho sobra e sai).
 19. O título do meta.json foi escrito antes da fala, e a fala cumpre o título (sem prometer o que não entrega)?
+20. **Frase a frase:** cada fala responde a anterior e abre uma pergunta nova? Aponte a fala que só fecha (ponto de saída).
+21. Há um pico (contraste, opinião contrária ou número chocante) até 10 s?
+22. O corpo tem 2 ou mais detalhes concretos (número, nome, lugar, data) e frases de tamanhos diferentes? (kit/texto_humano.py avisa)
 
 A checagem automática (`python kit/gancho.py <WORK>`) cobre parte dos itens 2, 10, 11 e 13; o juiz não pula esses itens por isso.
 

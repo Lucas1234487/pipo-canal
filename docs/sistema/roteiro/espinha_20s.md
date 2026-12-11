@@ -11,3 +11,6 @@
 
 ## Story Loop compacto (11/12, opcional no C/M)
 Um loop só, sobre os 4 tempos: Ki = em jogo + grande pergunta (dois lados plausíveis, perto de 50/50); Ten = finta; Ketsu = paga e o novo gancho é a frase-ponte do loop. Se usar, grave `"story_loop": [{...}]` (1 item) no roteiro.json; o juiz cobra o item 15 só quando o campo existe.
+
+## Lote 2 (11/12)
+No C/M, o pico de 90 vem no Ten, até 10 s; e vale a regra do frase a frase (cada fala responde a anterior e abre a próxima). Registre `"motor_gancho"` (lista em espinha_60s.md).

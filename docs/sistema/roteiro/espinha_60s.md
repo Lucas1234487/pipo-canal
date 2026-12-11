@@ -19,3 +19,11 @@ Cada lacuna (L1, L2...) é um loop de 4 batidas. Grave no roteiro.json `"story_l
 3. **Finta:** o público espera A, a história vai para B. Não exige esconder o resultado (spoiler não estraga, Leavitt 2011): a finta pode estar no COMO.
 4. **Novo gancho:** o próximo loop abre no instante em que o anterior fecha. O último novo gancho é o L' que emenda no cold open.
 **Chamada de volta:** um objeto ou frase plantado nos primeiros 5 s ("hold that card") volta no pagamento; é o `detalhe_rever` do contrato.
+
+## Lote 2 dos reels (11/12): picos, frase a frase e motores de gancho
+- **Pico até 10 s** (Kallaway, fonte primária: vídeo dele de 11/12): o vídeo abre a 70 de 100 (no meio da ação) e sobe a 90 entre 5 e 10 s com UM de: contraste, opinião contrária ou número chocante. Depois alterna alívio e novo pico (mini-picos empilhados); nada de "clímax só no fim".
+- **Frase a frase** (@sudaisclaude, @seo.bros): cada fala responde a pergunta da anterior e abre uma nova. Uma fala que só fecha (sem abrir nada) é ponto de saída: reescreva ou corte.
+- **Motores de gancho testáveis** (cada vídeo registra o usado em `"motor_gancho"` no roteiro.json, para o G6 comparar):
+  resultado antes do processo · descarta A e B, deixa C no ar · mito e desmentido logo depois · "existe um jeito ainda melhor" · "nada disso funciona sem uma coisa" (revelada no fim) (@carlosphyll) ·
+  nova revelação + contraste com a crença + urgência com número + prova da fonte (Illusion of Novelty, @quinn.tests.ai, a partir do Kallaway) ·
+  enigma "de quantos você precisa?" com o palpite óbvio errado (@mathomaly, cartão logic-puzzle).

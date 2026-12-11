@@ -62,3 +62,11 @@ contradizem esses. Cada linha diz o que o estudo MOSTRA, o que NÃO mostra e o q
 - "Mesma psicologia dos cassinos" como promessa de vício: é exagero de marketing. Fiorillo mede neurônio de macaco em
   tarefa de recompensa, não "vício em vídeo".
 - Nota de viralidade de 0 a 100 antes de postar: nenhum estudo público valida ferramenta comercial desse tipo.
+
+## 7. Segurança de skills (lote 2, 11/12)
+- **Snyk, "ToxicSkills" (fev/2026):** 3.984 skills de agentes (ClawHub e skills.sh): 13,4% com problema crítico de segurança, 36,8% com pelo menos uma falha, 76 cargas maliciosas confirmadas (roubo de credencial, backdoor, envio de dados). Basta um SKILL.md e uma conta nova do GitHub para publicar. https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/
+  - **No PipoPop**: justifica a quarentena (kit/quarentena.sh): nunca instalar skill de fora sem ler; copiar a ideia, reescrita.
+
+## 8. "Estourou" é relativo à conta
+- Views divididas pela mediana recente da própria conta: acima de 3x é sinal; abaixo de 1,5x é o normal da conta (método do ig-viral, Jakeschincariol/instagram-agent-skill). Coerente com Tong et al. 2020: o que importa é o comportamento real do público, não o tamanho do número.
+

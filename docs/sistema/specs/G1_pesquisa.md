@@ -30,3 +30,10 @@ Desenvolvedores Gemini (com --busca): dev-tendências (semana e 4 semanas à fre
 
 ## Modelos de título (11/12, aprovado pelo Lucas; técnica do reel de @follow.curious)
 No semanal, o dev-concorrentes também traz **3 títulos fora da curva** de Shorts dos EUA (views muito acima da média do próprio canal), de qualquer nicho. Para cada um: quebre o título num modelo reutilizável (partes trocáveis entre colchetes: "The [person] who [did impossible thing]") e acrescente em `dados/templates_titulo.jsonl` uma linha `{"id", "modelo", "exemplo" (até 50 caracteres, já com um tema nosso), "origem" (título original + canal + views + link), "usos": 0}`. Modelo repetido não entra. O roteirista mistura o modelo com um tema que JÁ tem procura (o tema da tendência), nunca o contrário.
+
+## Fora da curva de verdade (11/12, lote 2 dos reels; método do ig-viral de @nicola.om e do last30days, lidos na quarentena)
+- **View bruta não é evidência.** Um vídeo conta como "estourou" quando as views dividido pela MEDIANA recente da própria conta passam de **3x**; abaixo de 1,5x é o dia normal da conta e não ensina nada. Ex.: o "Caso 06" de @apistaestaaqui fez 455 mil contra mediana ~13 mil (35x).
+- **Quais contas olhar** (no semanal, pelo Chrome do Lucas, lendo como gente, nunca raspando em volume): 4 diretas (mesmo nicho, um pouco à frente), 4 vizinhas (outro nicho, mesmo público dos EUA: é daí que vêm os formatos novos), 2 a 4 bem maiores (só para formato). De preferência até 10x o nosso tamanho. A pasta de "Salvos" do Lucas e o que ele manda na DM da Pipo valem como lista pronta.
+- **Tendência só vale com 2 plataformas** (ex.: Reddit + YouTube, ou TikTok + Google Trends). Uma fonte só = "evidência fraca" no bloco `tendencia` (`"sinal"` diz quais plataformas e o número de cada uma).
+- **Fala do público:** traga até 6 frases reais de comentários sobre o tema (com link). O roteirista usa a linguagem delas na 1ª fala e no título.
+- Copie a FÓRMULA (forma do gancho, estrutura, duração, tipo de imagem), nunca o vídeo.

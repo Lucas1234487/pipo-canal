@@ -17,3 +17,7 @@ Bilhete em WORK/bilhetes/O3.md. 1 lição no caderno.
 - Alto-falante de celular quase não toca grave: um "boom" só de grave some. Todo efeito precisa de corpo entre 200 Hz e 3 kHz.
 - Antes de usar um som novo, rode `python3 kit/checa_sons.py assets/sfx/<pasta>`: ele simula o celular e acusa o que some. Som acusado é consertado (saturação + passa-alta + realce de médios) ou trocado.
 - O Lucas gosta de MUITO efeito sonoro (o ep006, com vidro quebrando e impactos, é a referência): som em toda entrada, corte e virada.
+
+## Som que não parece IA e música na batida (11/12, lote 2)
+- O público já reconhece o "som de transição de vídeo de IA" (whoosh/ding genérico em todo corte). Regra: no máximo 2 vezes o mesmo efeito em 10 s; prefira o som do objeto que entra (vidro, papel, porta) gerado no Earshot com variação (`earshot make "..." -o x.wav` gera takes diferentes).
+- Cortes caindo na batida: quando houver cama musical, alinhe os cortes ao tempo dela (o reel de @castilho.ia, 112 mil curtidas, corta na batida de uma "montagem" lenta de ~115 BPM). Música de terceiros com direitos (como a dele) NÃO entra no nosso arquivo; ver experimento E-MUSICA.

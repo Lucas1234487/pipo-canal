@@ -29,3 +29,4 @@ Arquivo morto da lista brasileira: ../cartoes_br/.
 | real-mystery | Real mystery (no gore) | C, H | quem curte true crime leve |
 | could-you-survive | Could you survive...? | C, H | o amigo que se acha durão |
 | spot-the-clue | Spot the clue (cozy whodunit, 2 partes) | H, C | o amigo que se acha detetive |
+| logic-puzzle | Logic puzzle (gut answer is wrong) | C, H | o amigo que se acha bom de lógica |

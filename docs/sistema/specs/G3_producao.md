@@ -76,3 +76,9 @@ Faltou um som em assets/sfx? Antes de procurar CC0 fora, gere: `earshot make "<d
 
 ## Plateia do QA-Gemini por idioma (11/12)
 upload.mp4 (EN) com `docs/sistema/specs/prompt_plateia_en.txt` (5 perfis dos EUA); upload_pt.mp4 com `prompt_plateia.txt` (perfis brasileiros). A plateia brasileira julgando o vídeo EN penalizava o idioma (notas 2-3 "pelo inglês").
+
+## Código e economia (11/12, lote 2: Ponytail e gstack lidos na quarentena)
+- **Menor mudança completa:** antes de escrever código para um vídeo, use o que já existe no kit (moldes, estilos, biblioteca). Módulo novo só se faltar de verdade, e então ele vai para o `main` com 1 teste em kit2d/testes/ no MESMO dia. Em 12/12 o `lofi_geminidas.py` ficou só na nuvem e o vídeo não pode mais ser renderizado de novo a partir do repositório.
+- `gen_cenas.py` por vídeo fica na pasta do vídeo (como hoje), mas não define estilo, objeto nem cenário novo: isso é kit.
+- **Atalho declarado:** limitação conhecida vira comentário `atalho: <o limite>, <quando melhorar>` e linha no bilhete.
+- **Fim do bilhete:** 1 ou 2 linhas "não conferi:" e "risco:" (o que ficou sem checar e o que pode dar errado).

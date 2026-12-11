@@ -210,6 +210,12 @@ def checa(pasta, pilar=None):
     import story_loop as _sl
     sf, sw, so = _sl.checa(r, pilar, meta)
     falhas += sf; avisos += sw; oks += so
+    # texto com cara de gente (11/12, kit/texto_humano.py): trava vocabulário/marcas de IA; avisa especificidade e ritmo
+    import texto_humano as _th
+    if lang == "en":
+        for rot, txt in (("fala", " ".join(_falas(r))), ("meta", " ".join(str(meta.get(k) or "") for k in ("titulo", "descricao", "comentario_fixado")))):
+            tf, tw, _ = _th.checa(txt, rot)
+            falhas += tf; avisos += tw
     # virada para o inglês (07/12): vozes escolhidas pelo roteirista; texto de tela com as duas línguas
     if lang == "en":
         for campo, lg in (("voz", "en"), ("voz_pt", "pt")):
