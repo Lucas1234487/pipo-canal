@@ -23,3 +23,12 @@ def test_aplica_grava_cenas_e_meta():
     c = json.load(open(os.path.join(d, "cenas.json")))
     m = json.load(open(os.path.join(d, "meta.json")))
     assert n == 2 and c["musica"] == "procedural:batida_115" and m["e_musica"]["ig"] == "em_alta" and depois <= antes
+
+
+def test_estilo_leve():
+    d = tempfile.mkdtemp()
+    json.dump({"cenas": [{"em": 0}, {"em": 2.0}]}, open(os.path.join(d, "cenas.json"), "w"))
+    B.aplica(d, None, "leve")
+    c = json.load(open(os.path.join(d, "cenas.json")))
+    assert c["musica"] == "procedural:trilha_leve_96"
+

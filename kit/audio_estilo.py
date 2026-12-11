@@ -29,7 +29,10 @@ def procedural(nome, dur=None):
         if AQUI not in sys.path:
             sys.path.insert(0, AQUI)
         import sfx_procedural as S
-        if nome.startswith("batida"):   # "batida" ou "batida_<bpm>" (E-MUSICA, 11/12)
+        if nome.startswith("trilha_"):   # "trilha_<leve|serio>_<bpm>" (E-MUSICA, 11/12: estilo pelo clima do vídeo)
+            _, clima, bpm = (nome.split("_") + ["96"])[:3]
+            x = S.trilha(int(bpm), 8, 0 if clima == "leve" else -3, clima)
+        elif nome.startswith("batida"):   # "batida" ou "batida_<bpm>" (E-MUSICA, 11/12)
             x = S.batida(int(nome.split("_")[1]) if "_" in nome else 115)
         elif nome.startswith("ambiente"):
             x = S.trilha(96, 8, 0, nome if "_" in nome else "ambiente_leve")

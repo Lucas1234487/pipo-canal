@@ -1,7 +1,9 @@
 """E-MUSICA (11/12, decisão do Lucas): YouTube com cama ORIGINAL na batida; Instagram/Facebook com o áudio em alta posto no
 próprio app (Meta Business Suite pelo Chrome do Lucas), então a versão PT sai SEM cama (voz + efeitos).
 
-  python3 kit/batida.py WORK [--bpm 115]
+  python3 kit/batida.py WORK [--estilo montagem|leve|serio] [--bpm N]
+    Estilo pelo CLIMA do vídeo (Lucas, 11/12: "qualquer estilo, desde que viral e condizente"): montagem (phonk/funk lento,
+    mistério e tecnologia, 115 BPM), leve (alegre, cotidiano e humor, 96 BPM), serio (tenso, história e suspense, 84 BPM).
     - grava no cenas.json: "musica": "procedural:batida_<bpm>" e "musica_inicio" = deslocamento que faz as batidas
       caírem nos cortes (início de cada cena), e no meta.json: "e_musica": {"yt": "batida_<bpm>", "ig": "em_alta"}
     - imprime o erro médio cortes x batida antes/depois (ms)
@@ -35,18 +37,24 @@ def melhor_offset(cortes, bpm, passo=0.005):
     return melhor[1], melhor[0]
 
 
-def aplica(work, bpm=115):
+ESTILOS = {"montagem": ("batida_{bpm}", 115), "leve": ("trilha_leve_{bpm}", 96), "serio": ("trilha_serio_{bpm}", 84)}
+
+
+def aplica(work, bpm=None, estilo="montagem"):
+    modelo, padrao = ESTILOS[estilo]
+    bpm = bpm or padrao
     cp = os.path.join(work, "cenas.json")
     c = json.load(open(cp, encoding="utf-8"))
     cortes = [float(cn.get("em", 0)) for cn in c.get("cenas", [])][1:]   # o 1º corte é o 0, não conta
     antes = erro_medio(cortes, bpm, float(c.get("musica_inicio") or 0))
     off, depois = melhor_offset(cortes, bpm)
-    c["musica"] = f"procedural:batida_{bpm}"
+    nome = modelo.format(bpm=bpm)
+    c["musica"] = f"procedural:{nome}"
     c["musica_inicio"] = off
     json.dump(c, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     mp = os.path.join(work, "meta.json")
     meta = json.load(open(mp, encoding="utf-8")) if os.path.exists(mp) else {}
-    meta["e_musica"] = {"yt": f"batida_{bpm}", "ig": "em_alta"}
+    meta["e_musica"] = {"yt": nome, "estilo": estilo, "ig": "em_alta"}
     json.dump(meta, open(mp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return len(cortes), antes, off, depois
 
@@ -54,8 +62,10 @@ def aplica(work, bpm=115):
 def main(a):
     if not a:
         print(__doc__); return 2
-    bpm = int(a[a.index("--bpm") + 1]) if "--bpm" in a else 115
-    n, antes, off, depois = aplica(a[0], bpm)
+    bpm = int(a[a.index("--bpm") + 1]) if "--bpm" in a else None
+    estilo = a[a.index("--estilo") + 1] if "--estilo" in a else "montagem"
+    n, antes, off, depois = aplica(a[0], bpm, estilo)
+    bpm = bpm or ESTILOS[estilo][1]
     print(f"{n} cortes; erro médio até a batida: {antes*1000:.0f} ms -> {depois*1000:.0f} ms (musica_inicio {off} s, {bpm} BPM)")
     return 0
 
