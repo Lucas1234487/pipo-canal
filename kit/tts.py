@@ -72,7 +72,9 @@ async def go():
         if R.get("trim") and ws:   # corta o silencio que o edge-tts deixa no fim de cada frase
             cut = ["-t", f"{ws[-1][1] + ws[-1][2] + R.get('trim_tail', 0.12):.3f}", "-af", "afade=t=out:st=%.3f:d=0.06" % (ws[-1][1] + ws[-1][2] + R.get('trim_tail', 0.12) - 0.06)]
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{AD}/l{i}.mp3", "-ar", "48000", "-ac", "1"] + cut + [f"{AD}/l{i}.wav"], check=True)
-        d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", f"{AD}/l{i}.wav"], capture_output=True, text=True).stdout)
+        import wave as _wave   # duração do wav pelo próprio Python (11/12: igual ao ffprobe, roda também no PC sem ffprobe)
+        with _wave.open(f"{AD}/l{i}.wav", "rb") as _w:
+            d = _w.getnframes() / float(_w.getframerate())
         out.append(dict(i=i, text=ln["text"], start=t0, dur=d, words=[(w, t0 + o, du) for w, o, du in ws]))
         t0 += d + ln.get("pause", 0.3)
     json.dump(dict(lines=out, total=t0, aud=AD, voz=VOICE, lang=_lg), open(f"{WORK}/timing{suf}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -73,3 +73,6 @@ Backlog FEITO na dev-back (24/11): brilho de cena, chuva em qualquer cenário, s
 
 ## Efeitos novos com o Earshot (11/12, aprovado pelo Lucas)
 Faltou um som em assets/sfx? Antes de procurar CC0 fora, gere: `earshot make "<descrição em inglês>" -o assets/sfx/earshot/<nome>.wav` (ex.: "a glass breaking", "a soft success sound", "three knocks"). O som é gerado por código no computador (catálogo de 922 desenhos, os realistas aprendidos de gravações em domínio público), sem rede, e é nosso. Rode `python3 kit/checa_sons.py assets/sfx/earshot` e registre em assets/LICENCAS.md ("earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros"). Só a instalação básica (sem a parte de escutar, que puxa torch). A parte do Gemini do Earshot fica desligada: não exporte GEMINI_API_KEY para ele.
+
+## Plateia do QA-Gemini por idioma (11/12)
+upload.mp4 (EN) com `docs/sistema/specs/prompt_plateia_en.txt` (5 perfis dos EUA); upload_pt.mp4 com `prompt_plateia.txt` (perfis brasileiros). A plateia brasileira julgando o vídeo EN penalizava o idioma (notas 2-3 "pelo inglês").

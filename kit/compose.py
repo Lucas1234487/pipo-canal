@@ -261,9 +261,12 @@ def encode_chunk(rg):
     return part, {str(k): v for k, v in lay.items()}
 
 
-from multiprocessing import Pool
-with Pool(min(J, len(ranges))) as pool:
-    res = pool.map(encode_chunk, ranges)
+if J <= 1 or len(ranges) <= 1:   # 11/12: sem Pool com 1 job (no Windows o Pool sem __main__ reexecuta o script e trava)
+    res = [encode_chunk(rg) for rg in ranges]
+else:
+    from multiprocessing import Pool
+    with Pool(min(J, len(ranges))) as pool:
+        res = pool.map(encode_chunk, ranges)
 layout = {}
 lst = f"{WORK}/parts{suf}.txt"
 with open(lst, "w") as fh:
