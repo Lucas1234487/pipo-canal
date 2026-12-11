@@ -39,6 +39,7 @@ Continua valendo: ABERTURA A2 (é o G1-G4 do núcleo), PAUTA DO BANCO, CURTO EM 
 - **Juiz**: itens 15 a 19 (Story Loop, vilão claro, cena antes de explicar, corte de 20%, título cumprido).
 - **Série de mistério**: o cartão `spot-the-clue` (H + C) é série de 2 partes; a parte 2 é produzida no mesmo dia e entra na fila antes da parte 1 ser publicada.
 - **Refazer o vencedor**: pauta de v2 vinda do semanal (G6) traz `"refaz"` e `"muda"` no meta.json.
+- **E-FUNIL** (a partir de 13/12): o meta.json traz o bloco `"funil"` do braço do dia (textos_por_rede.md; `python3 kit/funil.py WORK` = 0). No braço mimo, escreva já o `texto_dm_pt`.
 
 ## DECUPAGEM: 2ª PASSADA DO ROTEIRISTA (06/12, pedido do Lucas)
 Depois que o juiz aprova a história, o MESMO roteirista (Opus) escreve `WORK/decupagem.json` com a história fechada, sem mudar fala: por trecho de tempo (não necessariamente "cena"), tudo o que compõe a tela (enquadramento, câmera de->para, lugar e luz, cada elemento com escala na RÉGUA ÚNICA adulto = 1,0, plano frente/meio/fundo, camada, posição, pose, expressão, olhar, movimento, estado dos objetos; texto de tela, sfx, liga_com, foco_espectador, onde está a Pipo e o gesto final dela no loop). Cast no topo com escala base, roupa/cor e folha de poses. Formato, regras e exemplo: **docs/sistema/roteiro/decupagem.md**.

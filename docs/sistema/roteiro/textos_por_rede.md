@@ -22,9 +22,12 @@ Decisão do Lucas (06/12): o vídeo é idêntico nas 3 redes (pedido da Pipo pel
 
 O Diretor confere se a cadeia Metricool → Buffer publica o texto certo em cada rede (campos por rede no meta.json).
 
-## E-FUNIL: palavra-código no Instagram (11/12, aprovado pelo Lucas "principalmente para teste"; docs/diretor/EXPERIMENTOS.md)
-Técnica de 10 dos 14 reels que o Lucas mandou: "comenta PALAVRA que eu te mando X na DM". **Fase 1, só fora do vídeo e só no Instagram:** em 1 reel por dia (alternando com reel sem funil), a 1ª linha da legenda PT e o comentário fixado trazem "Comenta PIPO que eu te mando <mimo> no direct 🌽". A palavra é sempre curta, em maiúsculas e ligada ao vídeo quando der (SOM, PISTA, PIPO). meta.json: `"funil": {"palavra": "...", "mimo": "..."}`. O vídeo NÃO muda nesta fase (a regra do núcleo F4 continua). A fase 2 (pedido na tela, versão IG) só depois do julgamento.
-**Mimo:** PENDENTE do Lucas (ver EXPERIMENTOS, E-FUNIL). Enquanto não houver, o funil não roda.
+## E-FUNIL: pedir comentário no Instagram (decidido pelo Lucas em 11/12; kit/funil.py)
+O roteirista escreve no meta.json o bloco `"funil"` do BRAÇO DO DIA de publicação (`python3 kit/funil.py WORK` diz o braço e valida):
+- **nenhum:** como hoje (só a pergunta aberta).
+- **participacao** (sem mimo): 1ª linha da legenda PT e comentário fixado com UMA pergunta de palpite ligada ao vídeo: "Comenta o que a Pipo deveria fazer agora 👇", "O que você faria no lugar do Ben?", "Comenta o que você acha que é 👇". Nada vai por direct.
+- **mimo:** "Comenta PALAVRA que eu te mando ___ no direct 🌽". Mimo, nesta ordem de preferência: 1) **resposta ou explicação extra do próprio vídeo** (perfeito em spot-the-clue, logic-puzzle, perception-test); 2) **fato bônus** que não coube, com a fonte; 3) **wallpaper** (quadro limpo do vídeo, `mimo_wallpaper.png` na pasta). O roteirista já escreve `texto_dm_pt` (a mensagem pronta da Pipo, curta, na voz dela, sem link encurtado).
+O pedido nunca entra no vídeo (núcleo F4). YouTube segue as regras dele (pedido em inglês no comentário fixado, sem o direct).
 
 ## E-MUSICA: Instagram e Facebook com áudio em alta (a partir de 13/12)
 Vídeo com `e_musica.ig = "em_alta"` NÃO vai para o IG/FB pelo Buffer: a nuvem agenda só o YouTube e grava no agendado.json `"ig_fb": {"publicado": false, "motivo": "E-MUSICA: espera Chrome"}`. O publicador local (Chrome do Lucas) sobe o upload_pt.mp4 no Meta Business Suite (Reel, IG + FB), escolhe na aba Áudio uma faixa em alta de QUALQUER gênero (não precisa ser funk: Lucas, 11/12) que combine com o clima e o ritmo do vídeo (registrar nome e artista em `"audio_ig"` no meta.json), volume baixo sob a voz, agenda no horario_ig_fb. Faixa que o MBS não deixa agendar: publicar na hora certa ou trocar por outra.

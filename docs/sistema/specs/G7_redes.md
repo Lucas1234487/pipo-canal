@@ -36,7 +36,7 @@ As 3 redes andam no mesmo passo: Instagram e Facebook usam SÓ os horários do Y
 - Quando passar de ~15 comentários novos por dia (somando as 3 redes) por 3 dias seguidos: vira rotina DIÁRIA no vigia. Registrar a mudança em EXPERIMENTOS.md.
 - Quando ficar impossível responder todos: o Diretor leva a proposta ao Lucas (DECISOES_LUCAS.md) com números; até lá, responde todos.
 ### E-FUNIL: entregar a palavra-código por DM (11/12, aprovado pelo Lucas)
-Nos reels com `"funil"` no meta.json, o comentarista, além de responder, manda por direct o mimo para cada pessoa que comentou a palavra (1 vez por pessoa, só para quem comentou, texto curto na voz da Pipo com o link do mimo). Registra em docs/diretor/redes/funil.jsonl `{data, reel, usuario, entregue}` para o semanal contar. Nunca DM para quem não pediu; nunca pedir dado pessoal.
+Nos reels com `"funil": {"tipo": "mimo"}`, o comentarista, além de responder, manda por direct o `texto_dm_pt` do meta.json para cada pessoa que comentou a PALAVRA (1 vez por pessoa, só para quem comentou; wallpaper: a imagem `mimo_wallpaper.png`). No braço `participacao`, nada de direct: responda os palpites no comentário, na voz da Pipo, e curta os melhores. Registra em docs/diretor/redes/funil.jsonl `{data, reel, usuario, entregue}` para o semanal contar. Nunca DM para quem não pediu; nunca pedir dado pessoal.
 
 ### Voz nas respostas (não pode parecer IA)
 - Curto, de gente, como a Pipo falaria: gíria leve, uma piada quando cabe, nada de frase de atendimento ("Obrigado pelo seu comentário!" é proibido). Varia o jeito; nunca duas respostas iguais seguidas.
