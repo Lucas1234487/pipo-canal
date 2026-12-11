@@ -1,0 +1,146 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Ava (warm, close, a friend in the kitchen) fits a holiday-cooking tip and varies from yesterday's C (Brian), M (Emma) and H (Andrew); Francisca (clear, Portuguese only) reads the PT safely; Antonio was yesterday's C and Thalita swaps phonetics on foreign words like 'cranberry'.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Why fresh cranberries bounce: four air pockets inside; soft berries don't bounce; the story of John 'Peg Leg' Webb pouring berries down the stairs led to the bounce-board separator; packers still sort by bounce",
+ "titulo": "Don't squeeze cranberries. Drop them.",
+ "titulo_pt": "Não aperte o cranberry. Deixe cair.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Cranberry",
+  "#KitchenHacks",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Cranberry",
+  "#DicaDeCozinha",
+  "#Natal"
+ ],
+ "angulo": "Food secret the viewer can test tonight at the holiday table: the bounce is the freshness test, and the reason (air pockets) plus the stair legend pays the hook; seasonal (cranberry sauce week).",
+ "pauta": {
+  "tema": "Fresh cranberries bounce (four air pockets); the bounce test and the bounce board",
+  "genero": "food-secrets",
+  "tendencia": {
+   "fonte": "docs/diretor/pesquisa_1112.md (C2) + PopSci 'cranberries bounce and float'",
+   "sinal": "seasonal: December holiday dinners (cranberry sauce); no Trends volume measured this week (Gemini 429)"
+  },
+  "opcoes": [
+   "C1 loose tape-measure hook (everyday-secrets, evergreen, no signal)",
+   "C2 cranberry bounce (food-secrets, seasonal) (chosen)",
+   "C3 stapler second mode (2nd source weak, not every model)"
+  ],
+  "escolha_motivo": "C2 is the only one with a seasonal signal, the hook is testable at home tonight, and the bounce is pure motion for the 2D motor; C3 has a weak source and fails on many staplers; C1 is evergreen and can wait.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "food-secrets",
+  "modificador": null,
+  "pra_quem_manda": "the friend who is making the cranberry sauce for the holiday dinner this year",
+  "pedido_pipo": "back in the frame-0 kitchen, Pipo in her wool beanie picks the dark squashed berry out of the bowl, sniffs it, grimaces and raises an eyebrow at the camera; screen: 'Spot the dud in the bowl?'",
+  "detalhe_rever": "in frame 0 the bowl on the table already holds one dark, squashed berry among the bright red ones: the dud that would never bounce"
+ },
+ "loop": [
+  "Packers still sort by bounce. So tonight, before the sauce,",
+  "You don't squeeze a cranberry. You drop it."
+ ],
+ "tela_final": {
+  "en": "Spot the dud in the bowl?",
+  "pt": "Viu o estragado na tigela?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "DROP TEST?",
+   "pt": "TESTE DA QUEDA?"
+  },
+  {
+   "quando": "linha 3",
+   "en": "FRESH = BOUNCE",
+   "pt": "FRESCO = QUICA"
+  },
+  {
+   "quando": "linha 4",
+   "en": "4 AIR POCKETS",
+   "pt": "4 BOLSAS DE AR"
+  },
+  {
+   "quando": "linha 5",
+   "en": "NEW JERSEY, 1800s",
+   "pt": "NOVA JERSEY, SÉC. 19"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Spot the dud in the bowl?",
+   "pt": "Viu o estragado na tigela?"
+  }
+ ],
+ "unidades": "sem medida no vídeo (nada de pés/°F/US$): nenhuma conversão necessária",
+ "estilo": "isometrico_lofi",
+ "estilos_candidatos": [
+  "maquete",
+  "isometrico_lofi"
+ ],
+ "estilo_motivo": "isometrico_lofi won the blind pick over maquete; both have a kitchen. Reuses the lofi 'cozinha' (midnight, oven lit, table with red tablecloth: holiday dinner prep) for frame 0, the floor/cutaway beats and the loop. ONE new place: 'escada' (1840s farmhouse attic stairs, lamp light) for the Webb legend. New objects: cranberry (bouncing, fresh/soft), cranberry cut in half with 4 air pockets, small barrel, cookbook stack, sauce pot.",
+ "acessorio_pipo": "gorro_lofi (the style's wool beanie: cozy winter kitchen)",
+ "cast_previsto": [
+  "maya (adult home cook, kitchen)",
+  "webb (adult, 1840s farmer with a wooden leg, stairs)",
+  "pipo"
+ ],
+ "lines": [
+  {
+   "text": "You don't squeeze a cranberry. You drop it.",
+   "pause": 0.12,
+   "shot": "FRAME 0, lofi kitchen at midnight (existing 'cozinha'): Maya crouched by the table, eyes wide, as a cranberry rebounds from the floor past her nose; bowl of berries on the red tablecloth (one dark, squashed berry in it = rever); Pipo on the floor ducking; 'DROP TEST?'"
+  },
+  {
+   "text": "So drop one: fresh ones bounce like a ball.",
+   "pause": 0.1,
+   "shot": "same kitchen, medium: Maya drops a bright red berry, it bounces 3 times on the floor tiles (boing), Pipo follows it with her head"
+  },
+  {
+   "text": "A soft one just goes thud.",
+   "pause": 0.1,
+   "shot": "close on the floor: a soft dark berry lands flat and stays; Pipo pokes it, disgusted; 'FRESH = BOUNCE'"
+  },
+  {
+   "text": "But why? Inside, four tiny pockets of air.",
+   "pause": 0.1,
+   "shot": "cutaway card on the kitchen table: berry sliced in half, 4 air chambers glow; Pipo POPS into popcorn at the reveal; '4 AIR POCKETS'"
+  },
+  {
+   "text": "So, the story goes, a farmer with a wooden leg dumped his berries down the stairs,",
+   "pause": 0.0,
+   "shot": "NEW PLACE 'escada' (1840s New Jersey farmhouse stairs, lamp light): Webb with a peg leg tips a barrel at the top step; berries spill down; 'NEW JERSEY, 1800s'"
+  },
+  {
+   "text": "and only the firm ones bounced to the bottom.",
+   "pause": 0.1,
+   "shot": "same stairs: red berries bounce step to step to the floor, soft ones stop on the first steps; Pipo at the bottom catches one"
+  },
+  {
+   "text": "Packers still sort by bounce. So tonight, before the sauce,",
+   "pause": 0.0,
+   "shot": "back to the frame-0 kitchen framing: a small stack of cookbooks as stairs on the table, berries bounce down into the sauce pot; Pipo picks the dark squashed berry from the bowl, sniffs, grimaces, raises an eyebrow at the camera; screen 'Spot the dud in the bowl?'; hard cut to frame 0"
+  }
+ ]
+}

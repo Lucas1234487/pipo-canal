@@ -1,0 +1,990 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha a meia-noite, forno aceso, mesa com toalha vermelha",
+   "liga_com": "T1 You don't squeeze a cranberry. You drop it (quadro 0: o cranberry quica do piso e passa pelo nariz da Maya; na tigela, um escuro e amassado)",
+   "zoom": 1.3,
+   "cx": 0.6268518518518519,
+   "cy": 0.5197916666666667,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tigela",
+     "tipo": "cr_tigela",
+     "x": 0.8315,
+     "y": 0.55,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado em tigela",
+     "sombra": false
+    },
+    {
+     "id": "maya",
+     "tipo": "humano",
+     "x": 0.5046,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      194,
+      -99
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2F6B4F",
+     "calca": "#3B5A8C",
+     "sapato": "#4A3A2A",
+     "avental": "#FFF1D6",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.7317,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.05,
+       "faz": "squash",
+       "forca": 0.25
+      },
+      {
+       "em": 0.7,
+       "faz": "squash",
+       "forca": 0.2
+      },
+      {
+       "em": 2.07,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o"
+    },
+    {
+     "id": "cranberry_quique",
+     "tipo": "cr_quique",
+     "x": 0.6389,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberry_quique",
+     "sombra": false,
+     "r": 24,
+     "pontos": [
+      [
+       -0.1,
+       -25,
+       250
+      ],
+      [
+       0.3,
+       -5,
+       445
+      ],
+      [
+       0.75,
+       8,
+       0,
+       260
+      ],
+      [
+       1.55,
+       25,
+       0,
+       170
+      ],
+      [
+       2.25,
+       40,
+       0,
+       100
+      ],
+      [
+       2.83,
+       52,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "t_drop",
+     "tipo": "texto",
+     "x": 0.6269,
+     "y": 0.2506,
+     "texto": {
+      "en": "SQUEEZE OR DROP?",
+      "pt": "APERTAR OU SOLTAR?"
+     },
+     "tam": 57,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.83,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha a meia-noite, forno aceso, mesa com toalha vermelha",
+   "liga_com": "T2 So drop one: fresh ones bounce like a ball (Maya solta um vermelho da mao e ele quica tres vezes no ladrilho; Pipo acompanha)",
+   "zoom": 1.3,
+   "cx": 0.6268518518518519,
+   "cy": 0.5197916666666667,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tigela",
+     "tipo": "cr_tigela",
+     "x": 0.8315,
+     "y": 0.55,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado em tigela",
+     "sombra": false
+    },
+    {
+     "id": "maya",
+     "tipo": "humano",
+     "x": 0.5046,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      181,
+      -81
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2F6B4F",
+     "calca": "#3B5A8C",
+     "sapato": "#4A3A2A",
+     "avental": "#FFF1D6",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.7317,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.88,
+       "faz": "pula",
+       "altura": 0.018,
+       "som": null
+      },
+      {
+       "em": 4.57,
+       "faz": "pula",
+       "altura": 0.018,
+       "som": null
+      },
+      {
+       "em": 5.29,
+       "faz": "pula",
+       "altura": 0.018,
+       "som": null
+      }
+     ],
+     "sobrancelha": 0.9,
+     "boca": "sorriso"
+    },
+    {
+     "id": "cranberry_fresco",
+     "tipo": "cr_quique",
+     "x": 0.6481,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberry_fresco",
+     "sombra": false,
+     "r": 24,
+     "pontos": [
+      [
+       2.83,
+       0,
+       312
+      ],
+      [
+       3.43,
+       0,
+       312
+      ],
+      [
+       3.88,
+       10,
+       0,
+       230
+      ],
+      [
+       4.57,
+       40,
+       0,
+       150
+      ],
+      [
+       5.29,
+       62,
+       0,
+       75
+      ],
+      [
+       5.68,
+       78,
+       0,
+       22
+      ],
+      [
+       5.93,
+       84,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "em": 6.19,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha a meia-noite, forno aceso, mesa com toalha vermelha",
+   "liga_com": "T3 A soft one just goes thud (close no ladrilho: um escuro e murcho cai, achata e fica; a Pipo cutuca com nojo)",
+   "zoom": 1.62,
+   "cx": 0.8148148148148148,
+   "cy": 0.65625,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.838,
+     "y": 0.7317,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.51,
+       "faz": "muda",
+       "prop": "aponta_para",
+       "para": [
+        -1,
+        0.55
+       ],
+       "dur": 0.01
+      },
+      {
+       "em": 7.76,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 0.008
+      }
+     ],
+     "sobrancelha": 0.5,
+     "boca": "triste",
+     "palpebra": 0.45
+    },
+    {
+     "id": "cranberry_mole",
+     "tipo": "cr_baga",
+     "x": 0.7796,
+     "y": 0.3594,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.7,
+       "faz": "move",
+       "para": [
+        0.7796,
+        0.7646
+       ],
+       "dur": 0.66,
+       "curva": "linear"
+      },
+      {
+       "em": 7.36,
+       "faz": "muda",
+       "prop": "achata",
+       "para": 1.0,
+       "dur": 0.08
+      }
+     ],
+     "flutua": "apoiado em cranberry_mole",
+     "sombra": false,
+     "r": 26,
+     "mole": true,
+     "achata": 0.0
+    },
+    {
+     "id": "t_fresh",
+     "tipo": "texto",
+     "x": 0.8148,
+     "y": 0.4525,
+     "texto": {
+      "en": "FRESH = BOUNCE",
+      "pt": "FRESCO = QUICA"
+     },
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.13,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.19,
+     "faz": "zoom",
+     "para": 1.8,
+     "dur": 1.67
+    }
+   ]
+  },
+  {
+   "em": 7.86,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha a meia-noite, forno aceso, mesa com toalha vermelha",
+   "liga_com": "T4 But why? Inside, four tiny pockets of air (meio cranberry gigante na mesa, 4 bolsas acendem uma a uma; a Pipo estoura)",
+   "zoom": 1.8,
+   "cx": 0.7222222222222222,
+   "cy": 0.4947916666666667,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8407,
+     "y": 0.5369,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.98,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "palpebra": 0.0
+    },
+    {
+     "id": "cranberry_corte",
+     "tipo": "cr_gigante",
+     "x": 0.6833,
+     "y": 0.5667,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberry_corte",
+     "sombra": false,
+     "r": 108,
+     "luz": [
+      9.7,
+      9.85,
+      10.29,
+      10.86
+     ]
+    },
+    {
+     "id": "t_pockets",
+     "tipo": "texto",
+     "x": 0.7222,
+     "y": 0.3115,
+     "texto": {
+      "en": "4 AIR POCKETS",
+      "pt": "4 BOLSAS DE AR"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.7,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 11.34,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "escada: escada de sotao de casa de fazenda de Nova Jersey, 1840, lampiao",
+   "liga_com": "T5 a farmer with a wooden leg dumped his berries down the stairs (Webb de perna de pau tomba o barril no alto; as frutas descem; Pipo embaixo)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.46979166666666666,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "webb",
+     "tipo": "humano",
+     "x": 0.2222,
+     "y": 0.2954,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "esforco",
+     "olhar": "dir",
+     "mao_d": [
+      158,
+      121
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#E8D6B0",
+     "calca": "#5A4636",
+     "sapato": "#3A2A20",
+     "jaqueta": "#6B4526",
+     "chapeu_aba": "#4A3524",
+     "barba": "curta",
+     "perna_pau": -1,
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8963,
+     "y": 0.8708,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.9,
+     "boca": "o"
+    },
+    {
+     "id": "barril",
+     "tipo": "cr_barril",
+     "x": 0.3565,
+     "y": 0.4021,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.91,
+       "faz": "muda",
+       "prop": "tomba",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "apoiado em barril",
+     "sombra": false,
+     "tomba": 0.0
+    },
+    {
+     "id": "cranberries_caindo",
+     "tipo": "cr_cascata",
+     "x": 0.5,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberries_caindo",
+     "sombra": false,
+     "t0": 15.16,
+     "n": 11,
+     "passo": 0.12,
+     "atraso_moles": 0.6
+    },
+    {
+     "id": "t_nj",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.0998,
+     "texto": {
+      "en": "NEW JERSEY, 1800s",
+      "pt": "NOVA JERSEY, SÉC. 19"
+     },
+     "tam": 68,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.64,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 11.34,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.497
+     ],
+     "dur": 5.399999999999999
+    }
+   ]
+  },
+  {
+   "em": 16.74,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "escada: escada de sotao de casa de fazenda de Nova Jersey, 1840, lampiao",
+   "liga_com": "T6 and only the firm ones bounced to the bottom (os vermelhos pulam degrau a degrau ate o chao, os moles ficam no alto; a Pipo apanha um)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5197916666666667,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "webb",
+     "tipo": "humano",
+     "x": 0.2222,
+     "y": 0.2954,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      158,
+      155
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#E8D6B0",
+     "calca": "#5A4636",
+     "sapato": "#3A2A20",
+     "jaqueta": "#6B4526",
+     "chapeu_aba": "#4A3524",
+     "barba": "curta",
+     "perna_pau": -1,
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8963,
+     "y": 0.8708,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.29,
+       "faz": "pula",
+       "altura": 0.006,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "sorriso",
+     "aponta_para": [
+      -1,
+      -0.25
+     ]
+    },
+    {
+     "id": "barril",
+     "tipo": "cr_barril",
+     "x": 0.3565,
+     "y": 0.4021,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em barril",
+     "sombra": false,
+     "tomba": 1.0
+    },
+    {
+     "id": "cranberries_moles",
+     "tipo": "cr_cascata",
+     "x": 0.5,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberries_moles",
+     "sombra": false,
+     "t0": -9.0,
+     "n": 0
+    },
+    {
+     "id": "cranberries_firmes",
+     "tipo": "cr_cascata",
+     "x": 0.5,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberries_firmes",
+     "sombra": false,
+     "t0": 16.49,
+     "n": 9,
+     "passo": 0.14,
+     "atraso_moles": 99,
+     "pega": [
+      18.29,
+      905,
+      1668
+     ]
+    }
+   ]
+  },
+  {
+   "em": 18.99,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "cozinha: cozinha a meia-noite, forno aceso, mesa com toalha vermelha",
+   "liga_com": "T7 Packers still sort by bounce. So tonight, before the sauce (cranberries descem os livros ate a panela; a Pipo segura o escuro da tigela, careta, sobrancelha)",
+   "zoom": 1.3,
+   "cx": 0.6268518518518519,
+   "cy": 0.5197916666666667,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tigela",
+     "tipo": "cr_tigela",
+     "x": 0.8315,
+     "y": 0.55,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado em tigela",
+     "sombra": false,
+     "estragado": false
+    },
+    {
+     "id": "maya",
+     "tipo": "humano",
+     "x": 0.5046,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      154,
+      -331
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2F6B4F",
+     "calca": "#3B5A8C",
+     "sapato": "#4A3A2A",
+     "avental": "#FFF1D6",
+     "manga": "longa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8148,
+     "y": 0.7406,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.51,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 1.2,
+       "dur": 0.2
+      },
+      {
+       "em": 21.51,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "triste",
+       "dur": 0.1
+      },
+      {
+       "em": 21.51,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.006
+      },
+      {
+       "em": 22.28,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.45,
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.3,
+     "boca": "reta",
+     "aponta_para": [
+      -1,
+      -0.55
+     ],
+     "mao_fechada": true
+    },
+    {
+     "id": "livros",
+     "tipo": "cr_livros",
+     "x": 0.6685,
+     "y": 0.5687,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em livros",
+     "sombra": false
+    },
+    {
+     "id": "panela",
+     "tipo": "cr_panela",
+     "x": 0.7648,
+     "y": 0.5875,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em panela",
+     "sombra": false
+    },
+    {
+     "id": "cranberries_despejo",
+     "tipo": "cr_despejo",
+     "x": 0.5,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberries_despejo",
+     "sombra": false,
+     "t0": 19.04,
+     "n": 16,
+     "passo": 0.22,
+     "rota": [
+      [
+       672,
+       968
+      ],
+      [
+       677,
+       991
+      ],
+      [
+       722,
+       1021
+      ],
+      [
+       777,
+       1054
+      ],
+      [
+       826,
+       1064
+      ]
+     ]
+    },
+    {
+     "id": "cranberry_estragado",
+     "tipo": "cr_baga",
+     "x": 0.762,
+     "y": 0.726,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado em cranberry_estragado",
+     "sombra": false,
+     "r": 19,
+     "mole": true,
+     "achata": 0.2
+    },
+    {
+     "id": "t_dud",
+     "tipo": "texto",
+     "x": 0.6269,
+     "y": 0.2583,
+     "texto": {
+      "en": "Spot the dud\nin the bowl?",
+      "pt": "Viu o estragado\nna tigela?"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.51,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "boing",
+   0.75,
+   0.45
+  ],
+  [
+   "boing",
+   1.55,
+   0.3
+  ],
+  [
+   "boing",
+   2.25,
+   0.18
+  ],
+  [
+   "boing",
+   3.88,
+   0.45
+  ],
+  [
+   "boing",
+   4.57,
+   0.35
+  ],
+  [
+   "boing",
+   5.29,
+   0.28
+  ],
+  [
+   "tum",
+   7.36,
+   0.8
+  ],
+  [
+   "ding",
+   9.7,
+   0.3
+  ],
+  [
+   "ding",
+   10.86,
+   0.4
+  ],
+  [
+   "madeira",
+   14.91,
+   0.5
+  ],
+  [
+   "click",
+   15.46,
+   0.4
+  ],
+  [
+   "click",
+   15.76,
+   0.35
+  ],
+  [
+   "boing",
+   17.04,
+   0.25
+  ],
+  [
+   "click",
+   17.34,
+   0.4
+  ],
+  [
+   "click",
+   17.69,
+   0.4
+  ],
+  [
+   "pop",
+   18.29,
+   0.5
+  ],
+  [
+   "click",
+   19.29,
+   0.35
+  ],
+  [
+   "click",
+   19.74,
+   0.35
+  ],
+  [
+   "click",
+   20.19,
+   0.35
+  ],
+  [
+   "pop",
+   21.51,
+   0.45
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}
