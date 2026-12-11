@@ -211,7 +211,13 @@ for l in T["lines"]:
     s = int(l["start"] * SR)
     voice[s:s + len(a)] += a[:len(voice) - s]
 mus = rd_cut(E.get("music", "procedural:ambiente_leve"))   # sem "music": ambiente leve (sem bateria) em vez de nada
-out += AE.cama(mus, voice, len(out), E) + voice   # events["music_ambiente"]: -28 dB sob a voz, -22 dB sem voz; musica_gain/offset/gaps como antes
+_em = {}
+if os.path.exists(f"{WORK}/meta.json"):
+    _em = (json.load(open(f"{WORK}/meta.json", encoding="utf-8")).get("e_musica") or {})
+if lang and _em.get("ig") == "em_alta":   # E-MUSICA (11/12): IG/FB recebe o áudio em alta no app; a versão PT sai sem cama
+    out += voice
+else:
+    out += AE.cama(mus, voice, len(out), E) + voice   # events["music_ambiente"]: -28 dB sob a voz, -22 dB sem voz; musica_gain/offset/gaps como antes
 pop_t = f2t(E["f_pop"]) if E.get("f_pop") else -9
 SW = E.get("shot_whoosh", "whoosh.wav")      # null = sem whoosh automatico nos cortes
 if SW:

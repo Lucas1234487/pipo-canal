@@ -220,6 +220,52 @@ def pagina_pop():
     """Pop duplo e curtinho para balao de mensagem."""
     tt=t(0.16); f=700*np.exp(-tt*28)+260
     return norm(np.sin(2*np.pi*np.cumsum(f)/SR)*env(len(tt),0.001,0.04)*1.0,0.8)
+def batida(bpm=115,compassos=8,tom=-2,semente=11):
+    """Cama original no clima das 'montagens' em alta (11/12, E-MUSICA, YouTube): 808 grave e longo, palma no 2 e no 4,
+    chimbal em semicolcheia com rolo, cowbell de 2 notas em tom menor e sub acompanhando o bumbo. 100% nossa, sem amostra
+    de terceiros. Loop sem emenda de 'compassos' compassos. O cowbell (700-1200 Hz) garante presença no alto-falante do celular."""
+    r=np.random.default_rng(semente); beat=60/bpm; bar=4*beat; n=int(SR*bar*compassos); out=np.zeros(n)
+    base=261.63*2**(tom/12); esc=[0,3,5,7,10,12]
+    def put(a,s,g=1.0):
+        s=int(s); e=min(n,s+len(a))
+        if s<n: out[s:e]+=a[:e-s]*g
+    def k808(f0):
+        tt=t(beat*1.6); f=f0*(1+2.5*np.exp(-tt*40))
+        return np.tanh(1.15*np.sin(2*np.pi*np.cumsum(f)/SR))*np.exp(-tt*2.6)   # it.2: menos saturação (Gemini: 'frito')
+    def clap():
+        x=lp(r.standard_normal(int(SR*0.12)),0.5)*env(int(SR*0.12),0.001,0.05)
+        return np.diff(np.r_[0,x])*3
+    def hat(d=0.03):
+        return np.diff(r.standard_normal(int(SR*d)+1))*env(int(SR*d),0.0005,d/3)
+    def cow(f):
+        tt=t(beat*0.45)   # it.2: seno + 3º harmônico fraco no lugar da onda quadrada ('MIDI caseiro')
+        w=np.sin(2*np.pi*f*tt)+0.6*np.sin(2*np.pi*f*1.48*tt)+0.12*np.sin(2*np.pi*3*f*tt)
+        return w*env(len(tt),0.002,beat*0.3)
+    for b in range(compassos):                    # it.2: pad quente (acorde menor, ataque lento) por baixo
+        tt=t(bar); s0=int(SR*b*bar); raiz=base/2*2**(esc[[0,0,3,0,5,3,7,5][b%8]%len(esc)]/12)
+        pad=sum(np.sin(2*np.pi*raiz*2**(k/12)*tt+0.3*np.sin(2*np.pi*0.5*tt)) for k in (0,3,7,12))
+        put(lp(pad,0.2)*np.minimum(1,tt/0.6)*np.minimum(1,(bar-tt)/0.4),s0,0.05)
+    padrao=[0,0,3,0,5,3,7,5]   # graus da escala por compasso (riff de 2 notas por tempo)
+    for b in range(compassos):
+        s=SR*b*bar; raiz=base/4*2**(esc[padrao[b%8]%len(esc)]/12)
+        quebra=(b%8==7)                               # it.3: compasso 8 = quebra (só o 1), contra a repetição mecânica
+        for q in ((0,) if quebra else (0,2.5,3)):     # bumbo 808: 1, contratempo do 3 e 4
+            put(k808(raiz),s+SR*q*beat,0.55)
+            put(np.sin(2*np.pi*raiz/2*t(beat*1.2))*np.exp(-t(beat*1.2)*2.0),s+SR*q*beat,0.30)   # it.3: sub limpo uma oitava abaixo
+        for q in (1,3):
+            put(clap(),s+SR*q*beat,0.35)
+        for q in range(16):                           # chimbal em semicolcheias; rolo em tercina no fim de cada 2 compassos
+            put(hat(),s+SR*q*beat/4,0.10 if q%2 else 0.16)
+        if b%2: 
+            for q in range(6):
+                put(hat(0.02),s+SR*(3*beat+q*beat/6),0.12)
+        for q in range(8):                            # cowbell em colcheias, 2 notas alternando
+            g=esc[(padrao[b%8]+(0 if q%2==0 else (2 if b<compassos//2 else 4)))%len(esc)]   # it.3: riff muda na 2ª metade
+            if r.random()<0.85:
+                put(cow(base*2*2**(g/12)),s+SR*q*beat/2,0.16)
+    return norm(np.tanh(out*1.3),0.85)
+
+
 if __name__=="__main__" and len(sys.argv)>2 and sys.argv[1]=="--escritorio":
     o=sys.argv[2]; os.makedirs(o,exist_ok=True)
     for nome,f in [("folha",folha),("riscar",riscar),("tum",tum),("msg",pagina_pop)]:

@@ -82,3 +82,6 @@ upload.mp4 (EN) com `docs/sistema/specs/prompt_plateia_en.txt` (5 perfis dos EUA
 - `gen_cenas.py` por vídeo fica na pasta do vídeo (como hoje), mas não define estilo, objeto nem cenário novo: isso é kit.
 - **Atalho declarado:** limitação conhecida vira comentário `atalho: <o limite>, <quando melhorar>` e linha no bilhete.
 - **Fim do bilhete:** 1 ou 2 linhas "não conferi:" e "risco:" (o que ficou sem checar e o que pode dar errado).
+
+## E-MUSICA (a partir de 13/12, decisão do Lucas)
+Depois do cenas.json e ANTES do render: `python3 kit/batida.py WORK` (põe a cama original `procedural:batida_115` com as batidas alinhadas aos cortes e grava `"e_musica": {"yt": "batida_115", "ig": "em_alta"}` no meta.json). O compose PT sai sem cama sozinho. Não use outra música no YouTube.
