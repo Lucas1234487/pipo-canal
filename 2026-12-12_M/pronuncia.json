@@ -1,0 +1,48 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You think Secret Santa ends with the gift. Not in Brazil.",
+   "ouvido": "You think Secret Santa ends with a gift, not in Brazil.",
+   "suspeitas": [
+    {
+     "palavra": "the",
+     "ouvido": "a"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "So at the party, the giver stands up and gives a speech.",
+   "ouvido": "So at the party, the giver stands up and gives a speech.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "No names. Just clues: 'My secret friend snores at every party.'",
+   "ouvido": "No names. Just clues. My secret friend snores at every party.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "So the whole family shouts guesses, and everyone guesses wrong.",
+   "ouvido": "So the whole family shouts guesses, and everyone guesses wrong.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "But whoever finally gets the gift has to stand up next.",
+   "ouvido": "But whoever finally gets the gift has to stand up next.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "So it goes around the room, speech after speech, and",
+   "ouvido": "So it goes around the room, speech after speech, and...",
+   "suspeitas": []
+  }
+ ]
+}

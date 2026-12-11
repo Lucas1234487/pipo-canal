@@ -1,0 +1,1853 @@
+{
+ "pilar": "M",
+ "duracao_s": 21.29,
+ "estilo": "papel_recortado",
+ "nota_tempo": "reancorado no timing.json EN (21,29 s)",
+ "pipo_apresentadora": true,
+ "experimento": "E-APRES",
+ "braco": "apresentadora",
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "legenda_motivo": "sala de papel quente (vermelho, verde, amarelo, tijolo): palavra ativa ciano, cor que não aparece na paleta",
+ "lugar_nota": "ajuste barato aprovado: flag 'verao' na 'sala' do papel_natal (janela de céu azul com sol, sem neve; lareira sem fogo). Ninguém senta: a sala de papel não tem sofá nem poltrona; todos em pé.",
+ "cast": [
+  {
+   "id": "tia",
+   "nome": "Aunt (the speaker)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "preset elenco 'tia_do_zap' sem o celular: cacheado ruivo, óculos de ponta rosa #C8318A, blusa verde havaiana #16A57A",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "tio",
+   "nome": "Uncle (the secret friend)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "preset elenco 'tiozao_do_churrasco': bigode, boné creme #FFF3E0, camisa azul #1F5FD1, avental vermelho #E8452C, pochete",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "vovo",
+   "nome": "Grandma",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.92,
+   "roupa": "preset elenco 'vovo_turbo': coque branco, óculos escuros, faixa rosa #FF5A8A, regata azul #2747C9",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "crianca",
+   "nome": "Kid",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.62,
+   "roupa": "preset elenco 'crianca_terrivel': ruiva, sardas, banguela, camiseta amarela listrada #FFC21A",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T9, pipoca depois) + chapeu_papel",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0,
+   "fim": 2.59,
+   "fala": "You think Secret Santa ends with the gift.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.56
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.57
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "acao": "segura o presente junto ao peito com as duas mãos, olhos arregalados, boca aberta no meio do discurso",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.6
+     },
+     "estado": "presente_papel existente nas mãos da tia, junto ao peito (embrulho vermelho, laço amarelo)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "tia",
+     "acao": "arregala os olhos para a tia",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT IN BRAZIL",
+      "pt": "NO BRASIL, NÃO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "Zzz",
+      "pt": "Zzz"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "entra",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T11 volta aqui com corte seco)",
+   "foco_espectador": "a cara de espanto da tia com o presente; para quem rever: o tio cochilando em pé na lareira, com o 'Zzz' (é ele o amigo secreto)",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "arregala os olhos para o presente da tia"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede de papel de parede vazia abaixo da pílula e acima das cabeças (topo do rosto da tia ~0,45)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.59,
+   "fim": 3.58,
+   "fala": "Not in Brazil.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.57
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.56
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "acao": "ergue o presente com uma mão e balança o indicador da outra (não, não)",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.5
+     },
+     "estado": "presente_papel erguido acima do ombro da tia"
+    },
+    {
+     "id": "faixa",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.3
+     },
+     "estado": "bandeirinha_papel existente desdobrando na parede de cima (sem texto desenhado; o nome vai na pílula)",
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.22
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.3
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "acao": "balança a cabeça de um lado para o outro (não, não), imitando a tia",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "AMIGO SECRETO",
+      "pt": "AMIGO SECRETO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.1
+    }
+   ],
+   "liga_com": "mesma sala e mesmas posições do T1; a câmera desliza um pouco para a direita",
+   "foco_espectador": "o nome do costume na pílula e o 'não, não' da tia",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "balança a cabeça (não, não) junto com a tia"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede vazia abaixo da faixa de bandeirinhas e acima da cabeça da tia (o presente erguido fica à direita, x 0,56)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 3.58,
+   "fim": 5.65,
+   "fala": "So at the party, the giver stands up",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.52
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "tia",
+     "acao": "vira o corpo para a tia",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "tia",
+     "acao": "vira para a tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "acenando",
+     "expressao": "feliz",
+     "olhar": "vovo",
+     "acao": "levanta o copo e bate nele com a colher, queixo para cima como apresentadora",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "copo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.55
+     },
+     "estado": "copo de refri na mão erguida da tia, colher batendo"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "presente_papel preso debaixo do braço da tia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "tia",
+     "acao": "endireita o corpo e fica na ponta dos pés",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 0.2
+    },
+    {
+     "som": "ding",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "a câmera abre para mostrar a sala toda; a família se vira para a tia",
+   "foco_espectador": "toda a família se virando para a tia (menos o tio, que continua cochilando)",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "fica na ponta dos pés, atenta"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima das cabeças em plano geral; sem pílula no ar"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 5.65,
+   "fim": 6.81,
+   "fala": "and gives a speech.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.35,
+     "x": 0.52,
+     "y": 0.57
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "apontando",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "acao": "mão aberta no ar, discursando para a sala, rindo",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "presente_papel preso debaixo do braço da tia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "acao": "bate palminhas",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "entra",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "push-in de volta para o enquadramento médio do T1",
+   "foco_espectador": "a tia discursando, toda teatral",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "bate palminhas para a oradora"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da cabeça da tia; sem pílula no ar"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 6.81,
+   "fim": 9.07,
+   "fala": "No names. Just clues:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.35,
+     "x": 0.52,
+     "y": 0.57
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.48,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "acao": "indicador em pé na frente da boca (nada de nome), olhar maroto",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "presente_papel preso debaixo do braço da tia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "apontando",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "acao": "dedinho na frente da boca (shh)",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NO NAMES. JUST CLUES",
+      "pt": "SEM NOME. SÓ PISTA"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risco",
+     "em": 0.1
+    }
+   ],
+   "liga_com": "mesmo enquadramento; a câmera fecha um pouco na tia",
+   "foco_espectador": "o 'shh' da tia e da Pipo ao mesmo tempo",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "faz 'shh' com o dedinho na boca"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia logo abaixo da pílula, acima da cabeça da tia (topo ~0,4 com zoom 1,5 e câmera baixa)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 9.07,
+   "fim": 11.21,
+   "fala": "My secret friend snores at every party.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.48,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.4,
+     "y": 0.58
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas e o ronco aumenta (o corpo sobe e desce mais)",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "tia",
+     "acao": "começa um bocejo",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tia",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "camera",
+     "acao": "encosta a bochecha nas mãos juntas e imita um ronco, de olhos meio fechados",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.66
+     },
+     "estado": "presente_papel equilibrado no braço da tia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "apontando",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "acao": "levanta 1 dedo: conta a pista",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Zzz",
+      "pt": "Zzz"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "boing",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "a câmera desliza para a esquerda, deixando o tio cochilando mais à vista ao fundo",
+   "foco_espectador": "a pista do ronco e, ao fundo, o tio roncando de verdade (detalhe de rever)",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "conta a pista no dedinho"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia acima das cabeças da tia e do tio; o 'Zzz' fica em x 0,36 y 0,40, mais baixo"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 11.21,
+   "fim": 13.07,
+   "fala": "So the whole family shouts guesses,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.52
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "crianca",
+     "acao": "congela no meio do bocejo e cruza os braços, ofendida",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "apontando",
+     "expressao": "gargalhada",
+     "olhar": "vovo",
+     "acao": "aponta a vó",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "em_pe",
+     "expressao": "gargalhada",
+     "olhar": "vovo",
+     "acao": "ri com a mão na barriga",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "presente_papel preso debaixo do braço da tia"
+    },
+    {
+     "id": "cartao_vo",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.32
+     },
+     "estado": "cartão de papel recortado acima da vó (texto pela pílula, sem texto desenhado no objeto)",
+     "movimento": {
+      "de": {
+       "x": 0.8,
+       "y": 0.4
+      },
+      "para": {
+       "x": 0.8,
+       "y": 0.32
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "vovo",
+     "acao": "olha da vó para a câmera, boca de 'oh'",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GRANDMA?",
+      "pt": "A VÓ?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.3
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "entra",
+     "em": 0.1
+    }
+   ],
+   "liga_com": "corte para o geral: a família inteira aparece; a câmera puxa para a direita, para a vó",
+   "foco_espectador": "a vó ofendida no meio do bocejo",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "boca de 'oh' para a vó"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede alta, à esquerda do cartão 'GRANDMA?' (x 0,78 y 0,30); cabeças em plano geral abaixo de 0,45"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 13.07,
+   "fim": 14.67,
+   "fala": "and everyone guesses wrong.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.42,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "cochila EM PÉ, encostado de lado no mantel da lareira apagada, cabeça caída para a frente, balançando devagar (respira); pálpebras quase fechadas",
+     "estado": "preset tiozao_do_churrasco (bigode, boné creme, camisa azul, avental vermelho); mãos vazias"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "camera",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "pipo",
+     "acao": "vira e aponta a Pipo lá no canto",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "em_pe",
+     "expressao": "gargalhada",
+     "olhar": "crianca",
+     "acao": "balança a cabeça, rindo: errado",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "presente_papel preso debaixo do braço da tia"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "caido",
+     "expressao": "nervoso",
+     "olhar": "crianca",
+     "acao": "se abaixa rente ao chão, escondendo-se, mãos sobre o chapéu de papel",
+     "estado": "forma espiga, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PIPO?",
+      "pt": "A PIPO?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": 0.3,
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "boing",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "a câmera atravessa a sala da vó para a esquerda, seguindo o dedo da criança até a Pipo",
+   "foco_espectador": "a Pipo se abaixando no canto; o tio continua dormindo bem acima dela, na lareira",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele) (abaixa no mesmo ponto)",
+    "reacao": "se abaixa para não ser escolhida"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede vazia abaixo da pílula 'PIPO?', acima das cabeças"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 14.67,
+   "fim": 16.57,
+   "fala": "But whoever finally gets the gift",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.15,
+     "x": 0.42,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.35,
+     "x": 0.36,
+     "y": 0.57
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "presente",
+     "acao": "acorda num pulo quando o presente cai nas mãos dele, boné torto",
+     "estado": "preset tiozao_do_churrasco; agora segura o presente"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "tio",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "tio",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.87
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tio",
+     "acao": "anda até o tio e põe o presente nas mãos dele",
+     "movimento": {
+      "de": {
+       "x": 0.52,
+       "y": 0.87
+      },
+      "para": {
+       "x": 0.42,
+       "y": 0.87
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     },
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.58
+     },
+     "estado": "presente_papel passando das mãos da tia para as do tio",
+     "movimento": {
+      "de": {
+       "x": 0.48,
+       "y": 0.62
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.58
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "confete",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 8,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.45
+     },
+     "estado": "confete_papel existente estourando em volta do tio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "comemorando",
+     "expressao": "surpreso",
+     "olhar": "tio",
+     "acao": "ESTOURA de espiga para pipoca no posto, no instante em que o tio acorda",
+     "estado": "forma espiga -> pipoca (estouro), chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.9
+    },
+    {
+     "som": "papel",
+     "em": 1.0
+    }
+   ],
+   "liga_com": "a tia sai do centro e vai até a lareira; a câmera acompanha para a esquerda",
+   "foco_espectador": "o tio acordando com o presente: o amigo secreto era ele",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele) (estoura sem sair do posto)",
+    "reacao": "estoura em pipoca no susto do tio"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede acima das cabeças; o confete fica em volta do tio (y 0,45)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 16.57,
+   "fim": 17.83,
+   "fala": "has to stand up next.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.35,
+     "x": 0.36,
+     "y": 0.57
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.32,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "acao": "segura o presente e o cartão 'YOUR TURN', engolindo seco",
+     "estado": "preset tiozao_do_churrasco; segura o presente"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.58
+     },
+     "estado": "presente_papel nas mãos do tio"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.87
+     },
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "tio",
+     "acao": "aplaude o tio",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "cartao_vez",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "meio",
+     "camada": 8,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.36
+     },
+     "estado": "cartão de papel recortado caindo e parando acima do tio (texto pela pílula)",
+     "movimento": {
+      "de": {
+       "x": 0.42,
+       "y": 0.2
+      },
+      "para": {
+       "x": 0.42,
+       "y": 0.36
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "tio",
+     "acao": "bate palmas, já em forma de pipoca",
+     "estado": "forma pipoca, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "YOUR TURN",
+      "pt": "SUA VEZ"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": 0.42,
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "entra",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "a câmera fecha no tio, que vira o próximo orador",
+   "foco_espectador": "a cara de pânico do tio recém-acordado: agora é a vez dele",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "aplaude o próximo orador"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "parede logo abaixo da pílula 'YOUR TURN'; câmera baixa (y 0,60) deixa o rosto do tio abaixo de ~0,38"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 17.83,
+   "fim": 21.29,
+   "fala": "So it goes around the room, speech after speech, and",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.56
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.57
+    }
+   },
+   "lugar": "sala: verao (papel_natal 'sala' existente, flag barata de verão: janela com céu azul e sol de papel, sem neve; lareira APAGADA, sem fogo; meias e festão ficam)",
+   "luz": "tarde de verão de dezembro, luz clara e quente pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.7
+     },
+     "estado": "arvore_papel existente: árvore de papel com bolas, atrás da vó, cobrindo só a borda direita da janela"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.87
+     },
+     "pose": "apontando",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "acao": "no centro, no lugar da tia no T1, segurando o presente dele junto ao peito, boca aberta no meio do discurso",
+     "estado": "preset tiozao_do_churrasco; o mesmo enquadramento e a mesma posição da tia no quadro 0"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.6
+     },
+     "estado": "presente_papel (outro, azul com laço verde) nas mãos do tio"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "acao": "encostada no mantel da lareira, no lugar onde o tio cochilava, começando a cochilar",
+     "estado": "preset tia_do_zap SEM o celular (cacheado ruivo, óculos de ponta rosa, blusa verde havaiana)"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tio",
+     "estado": "preset vovo_turbo (coque branco, óculos escuros, faixa rosa)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "tio",
+     "estado": "preset crianca_terrivel (ruiva, sardas, banguela, camiseta listrada amarela)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.91
+     },
+     "pose": "apontando",
+     "expressao": "neutro",
+     "olhar": "camera",
+     "acao": "põe a mão em concha na orelha virada para a lareira, estufa as bochechas num ronco exagerado e levanta a sobrancelha para a câmera",
+     "estado": "forma pipoca, chapeu_papel; posto de apresentadora (canto inferior esquerdo, no piso, longe de todos)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot him before the clue?",
+      "pt": "Você achou ele antes da pista?"
+     },
+     "em": 1.7,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 1.8
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesma sala, mesmo zoom 1,3 -> 1,4, alguém no centro com um presente no peito): a roda girou",
+   "foco_espectador": "o tio virou orador; a pergunta final manda rever o 1º segundo",
+   "pipo": {
+    "onde": "posto fixo de apresentadora: canto inferior esquerdo, no piso, à esquerda e na frente do tio (nunca no corpo dele)",
+    "reacao": "imita o ronco com a mão na orelha",
+    "gesto_final": "mão em concha na orelha virada para a lareira, bochechas estufadas num ronco, sobrancelha erguida para a câmera (sem falar)"
+   },
+   "legenda": {
+    "y": 0.22,
+    "motivo": "faixa alta logo abaixo da pílula final, acima das cabeças do tio (centro) e da tia (lareira, plano meio)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...speech after speech, and' emenda em 'You think Secret Santa ends with the gift.'; mesmo enquadramento e mesma sala do T1, uma pessoa no centro com um presente no peito; corte seco"
+   }
+  }
+ ]
+}

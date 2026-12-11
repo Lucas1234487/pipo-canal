@@ -1,0 +1,2872 @@
+{
+ "paleta": "pessego",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T1 You think Secret Santa ends with the gift.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.15,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 1.3,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 2.45,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.9,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 1.9,
+       "faz": "squash",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "boca": "o",
+     "sobrancelha": 1.0,
+     "mao_d": [
+      48,
+      20
+     ],
+     "mao_e": [
+      -48,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.5278,
+     "y": 0.7102,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2231,
+     "y": 0.8387,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.5,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2831,
+     "texto": {
+      "en": "NOT IN BRAZIL",
+      "pt": "NO BRASIL, NÃO"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.3129
+       ],
+       "dur": 2.59
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#C8322B"
+    },
+    {
+     "id": "zzz",
+     "tipo": "texto",
+     "x": 0.4213,
+     "y": 0.5,
+     "texto": {
+      "en": "Zzz",
+      "pt": "Zzz"
+     },
+     "tam": 46,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.8,
+       "faz": "move",
+       "para": [
+        0.4413,
+        0.475
+       ],
+       "dur": 1.2
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 2.59
+    },
+    {
+     "em": 0,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.57
+     ],
+     "dur": 2.59
+    }
+   ]
+  },
+  {
+   "em": 2.59,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T2 Not in Brazil.",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "varal",
+     "tipo": "varal_papel",
+     "x": 0.5,
+     "y": 0.4167,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.69,
+       "faz": "entra",
+       "jeito": "cai"
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.74,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      130,
+      -110
+     ],
+     "mao_e": [
+      -105,
+      -110
+     ],
+     "vai_e": [
+      34,
+      0,
+      2.2
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.6278,
+     "y": 0.6456,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2429,
+     "y": 0.8262,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.79,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.25
+      },
+      {
+       "em": 3.09,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.25
+      },
+      {
+       "em": 3.39,
+       "faz": "gira",
+       "para": 9,
+       "dur": 0.25
+      },
+      {
+       "em": 3.69,
+       "faz": "gira",
+       "para": -9,
+       "dur": 0.25
+      },
+      {
+       "em": 3.38,
+       "faz": "gira",
+       "para": 0,
+       "dur": 0.15
+      }
+     ],
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t2_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3129,
+     "texto": {
+      "en": "AMIGO SECRETO",
+      "pt": "AMIGO SECRETO"
+     },
+     "tam": 54,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 2.79,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 2.59,
+       "faz": "move",
+       "para": [
+        0.55,
+        0.2831
+       ],
+       "dur": 0.99
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F7A4D"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.59,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 0.99
+    },
+    {
+     "em": 2.59,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.56
+     ],
+     "dur": 0.99
+    }
+   ]
+  },
+  {
+   "em": 3.58,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T3 So at the party, the giver stands up",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.88,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.73,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 4.88,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.83,
+       "faz": "pula",
+       "altura": 0.007,
+       "som": null
+      },
+      {
+       "em": 4.53,
+       "faz": "pula",
+       "altura": 0.007,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      112,
+      -105
+     ],
+     "mao_e": [
+      -70,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.13,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "copo",
+     "tipo": "copo_colher_papel",
+     "x": 0.6181,
+     "y": 0.656,
+     "escala": 0.75,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.14,
+     "y": 0.8733,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.88,
+       "faz": "pula",
+       "altura": 0.022,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 2.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.58,
+     "faz": "zoom",
+     "para": 1.12,
+     "dur": 2.07
+    },
+    {
+     "em": 3.58,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.52
+     ],
+     "dur": 2.07
+    }
+   ]
+  },
+  {
+   "em": 5.65,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T4 and gives a speech.",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.52,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.8,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "apontando",
+     "expressao": "gargalhada",
+     "olhar": "camera",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      135,
+      -90
+     ],
+     "vai_d": [
+      10,
+      22,
+      1.4
+     ],
+     "mao_e": [
+      -70,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1786,
+     "y": 0.8494,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.75,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      },
+      {
+       "em": 6.1,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      },
+      {
+       "em": 6.45,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      }
+     ],
+     "boca": "sorriso",
+     "sombra_larg": 2.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.65,
+     "faz": "zoom",
+     "para": 1.35,
+     "dur": 1.16
+    },
+    {
+     "em": 5.65,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.57
+     ],
+     "dur": 1.16
+    }
+   ]
+  },
+  {
+   "em": 6.81,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T5 No names. Just clues:",
+   "zoom": 1.35,
+   "cx": 0.52,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.96,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 8.11,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.409999999999999,
+       "faz": "squash",
+       "dur": 0.3
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      14,
+      -112
+     ],
+     "mao_e": [
+      -70,
+      20
+     ],
+     "boca": "o",
+     "sobrancelha": 1.1,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2533,
+     "y": 0.837,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.51,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "aponta_para": [
+      -0.55,
+      -0.55
+     ],
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t5_0",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.3033,
+     "texto": {
+      "en": "NO NAMES. JUST CLUES",
+      "pt": "SEM NOME. SÓ PISTA"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 6.91,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.81,
+       "faz": "move",
+       "para": [
+        0.48,
+        0.36
+       ],
+       "dur": 2.26
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.81,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 2.26
+    },
+    {
+     "em": 6.81,
+     "faz": "pan",
+     "para": [
+      0.48,
+      0.6
+     ],
+     "dur": 2.26
+    }
+   ]
+  },
+  {
+   "em": 9.07,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T6 My secret friend snores at every party.",
+   "zoom": 1.5,
+   "cx": 0.48,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.17,
+       "faz": "squash",
+       "dur": 0.6
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "boca": "o",
+     "palpebra": 0.6,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.22,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 9.97,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 10.72,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.22,
+       "faz": "squash",
+       "dur": 0.4
+      },
+      {
+       "em": 10.02,
+       "faz": "squash",
+       "dur": 0.4
+      },
+      {
+       "em": 10.82,
+       "faz": "squash",
+       "dur": 0.4
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "camera",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      85,
+      -128
+     ],
+     "mao_e": [
+      40,
+      -115
+     ],
+     "rot": 7,
+     "palpebra": 0.75,
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.4537,
+     "y": 0.7123,
+     "escala": 0.65,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.24,
+     "y": 0.8366,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.17,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      }
+     ],
+     "aponta_para": [
+      0.15,
+      -1.0
+     ],
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "zzz",
+     "tipo": "texto",
+     "x": 0.4213,
+     "y": 0.5,
+     "texto": {
+      "en": "Zzz",
+      "pt": "Zzz"
+     },
+     "tam": 40,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.27,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.77,
+       "faz": "move",
+       "para": [
+        0.4413,
+        0.475
+       ],
+       "dur": 1.2
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.07,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 2.14
+    },
+    {
+     "em": 9.07,
+     "faz": "pan",
+     "para": [
+      0.4,
+      0.58
+     ],
+     "dur": 2.14
+    }
+   ]
+  },
+  {
+   "em": 11.21,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T7 So the whole family shouts guesses,",
+   "zoom": 1.0,
+   "cx": 0.55,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.360000000000001,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.006
+      }
+     ],
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.36,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 12.51,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.41,
+       "faz": "pula",
+       "altura": 0.007,
+       "som": null
+      },
+      {
+       "em": 11.86,
+       "faz": "pula",
+       "altura": 0.007,
+       "som": null
+      },
+      {
+       "em": 12.31,
+       "faz": "pula",
+       "altura": 0.007,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "gargalhada",
+     "olhar": "dir",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_d": [
+      40,
+      40
+     ],
+     "mao_e": [
+      -70,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.31,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 11.81,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 12.31,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "apontando",
+     "expressao": "gargalhada",
+     "olhar": "dir",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "aponta_para": [
+      0.25,
+      -1.0
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.19,
+     "y": 0.8733,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.010000000000002,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      }
+     ],
+     "boca": "o",
+     "sobrancelha": 1.1,
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t7_0",
+     "tipo": "texto",
+     "x": 0.7407,
+     "y": 0.4531,
+     "texto": {
+      "en": "GRANDMA?",
+      "pt": "A VÓ?"
+     },
+     "tam": 58,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 11.31,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 11.21,
+       "faz": "move",
+       "para": [
+        0.7734,
+        0.4774
+       ],
+       "dur": 1.86
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#7A3FA0"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 11.21,
+     "faz": "zoom",
+     "para": 1.1,
+     "dur": 1.86
+    },
+    {
+     "em": 11.21,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.52
+     ],
+     "dur": 1.86
+    }
+   ]
+  },
+  {
+   "em": 13.07,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T8 and everyone guesses wrong.",
+   "zoom": 1.1,
+   "cx": 0.6,
+   "cy": 0.52,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "camera",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.22,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 14.37,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.27,
+       "faz": "gira",
+       "para": 5,
+       "dur": 0.22
+      },
+      {
+       "em": 13.55,
+       "faz": "gira",
+       "para": -5,
+       "dur": 0.22
+      },
+      {
+       "em": 13.83,
+       "faz": "gira",
+       "para": 5,
+       "dur": 0.22
+      },
+      {
+       "em": 14.11,
+       "faz": "gira",
+       "para": -5,
+       "dur": 0.22
+      },
+      {
+       "em": 14.39,
+       "faz": "gira",
+       "para": 5,
+       "dur": 0.22
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "gargalhada",
+     "olhar": "dir",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_e": [
+      -70,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.27,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      },
+      {
+       "em": 13.77,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "aponta_para": [
+      -1.0,
+      0.05
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.72,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2727,
+     "y": 0.856,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.57,
+       "faz": "gira",
+       "para": -24,
+       "dur": 0.3
+      },
+      {
+       "em": 13.870000000000001,
+       "faz": "treme",
+       "dur": 0.9,
+       "forca": 0.008
+      }
+     ],
+     "boca": "triste",
+     "sobrancelha": 1.2,
+     "aponta_para": [
+      -0.35,
+      -1.0
+     ],
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t8_0",
+     "tipo": "texto",
+     "x": 0.4182,
+     "y": 0.1927,
+     "texto": {
+      "en": "PIPO?",
+      "pt": "A PIPO?"
+     },
+     "tam": 64,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 13.27,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 13.07,
+       "faz": "move",
+       "para": [
+        0.2461,
+        0.2369
+       ],
+       "dur": 1.6
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E8742C"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.07,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 1.6
+    },
+    {
+     "em": 13.07,
+     "faz": "pan",
+     "para": [
+      0.42,
+      0.55
+     ],
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "em": 14.67,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T9 But whoever finally gets the gift",
+   "zoom": 1.15,
+   "cx": 0.42,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.57,
+       "faz": "muda",
+       "prop": "rot",
+       "para": 0,
+       "dur": 0.12
+      },
+      {
+       "em": 15.57,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.0,
+       "dur": 0.1
+      },
+      {
+       "em": 15.57,
+       "faz": "expressao",
+       "para": "surpreso"
+      },
+      {
+       "em": 15.57,
+       "faz": "olha",
+       "para": "camera"
+      },
+      {
+       "em": 15.57,
+       "faz": "pula",
+       "altura": 0.025,
+       "som": null
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "palpebra": 0.92,
+     "rot": -11,
+     "mao_d": [
+      48,
+      20
+     ],
+     "mao_e": [
+      -48,
+      20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.77,
+       "faz": "move",
+       "para": [
+        0.4954,
+        0.6873
+       ],
+       "dur": 0.8
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "mao_e": [
+      -125,
+      -20
+     ],
+     "mao_d": [
+      50,
+      40
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.57,
+       "faz": "pula",
+       "altura": 0.016,
+       "som": null
+      },
+      {
+       "em": 16.02,
+       "faz": "pula",
+       "altura": 0.016,
+       "som": null
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "confete",
+     "tipo": "confete_papel",
+     "x": 0.3056,
+     "y": 0.4844,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.57,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.1
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.47,
+     "y": 0.7102,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.92,
+       "faz": "move",
+       "para": [
+        0.2963,
+        0.6178
+       ],
+       "dur": 0.65
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.107,
+     "y": 0.8698,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.57,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.0
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.67,
+     "faz": "zoom",
+     "para": 1.35,
+     "dur": 1.9
+    },
+    {
+     "em": 14.67,
+     "faz": "pan",
+     "para": [
+      0.36,
+      0.57
+     ],
+     "dur": 1.9
+    }
+   ]
+  },
+  {
+   "em": 16.57,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T10 has to stand up next.",
+   "zoom": 1.35,
+   "cx": 0.36,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.87,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.006
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "mao_d": [
+      48,
+      20
+     ],
+     "mao_e": [
+      -48,
+      20
+     ],
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.67,
+       "faz": "pula",
+       "altura": 0.009,
+       "som": null
+      },
+      {
+       "em": 17.12,
+       "faz": "pula",
+       "altura": 0.009,
+       "som": null
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "esq",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.87,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "pose": "comemorando",
+     "expressao": "gargalhada",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.2963,
+     "y": 0.6178,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#C8323C",
+     "cor_laco": "#F2C14E"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.0933,
+     "y": 0.848,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.67,
+       "faz": "pula",
+       "altura": 0.016,
+       "som": null
+      },
+      {
+       "em": 17.02,
+       "faz": "pula",
+       "altura": 0.016,
+       "som": null
+      },
+      {
+       "em": 17.37,
+       "faz": "pula",
+       "altura": 0.016,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t_vez",
+     "tipo": "texto",
+     "x": 0.3748,
+     "y": 0.3107,
+     "texto": {
+      "en": "YOUR TURN",
+      "pt": "SUA VEZ"
+     },
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 16.77,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 16.57,
+       "faz": "move",
+       "para": [
+        0.3325,
+        0.3812
+       ],
+       "dur": 1.26
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.57,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 1.26
+    },
+    {
+     "em": 16.57,
+     "faz": "pan",
+     "para": [
+      0.32,
+      0.6
+     ],
+     "dur": 1.26
+    }
+   ]
+  },
+  {
+   "em": 17.83,
+   "cenario": "sala",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala: verao (sala de papel: janela de ceu azul com sol, lareira apagada com meias, festao, tapete)",
+   "liga_com": "T11 So it goes around the room, speech after speech, and",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_papel",
+     "x": 0.9028,
+     "y": 0.6823,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.7639,
+     "y": 0.6165,
+     "escala": 0.64,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "idoso",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "escura",
+     "oculos": true,
+     "oculos_tipo": "escuro",
+     "faixa": "#FF5A8A",
+     "manga": "regata",
+     "roupa": "#2747C9",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tia",
+     "tipo": "humano",
+     "x": 0.2963,
+     "y": 0.5972,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.88,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 20.03,
+       "faz": "squash",
+       "dur": 0.45
+      },
+      {
+       "em": 21.18,
+       "faz": "squash",
+       "dur": 0.45
+      }
+     ],
+     "pose": "em_pe",
+     "expressao": "cansado",
+     "olhar": "baixo",
+     "cabelo": "cacheado",
+     "cabelo_cor": "ruivo",
+     "pele": "media",
+     "cabeca": "pera",
+     "oculos": true,
+     "oculos_tipo": "ponta",
+     "oculos_cor": "#C8318A",
+     "pinta": "esq",
+     "roupa": "#16A57A",
+     "estampa": "havaiana",
+     "rot": -11,
+     "palpebra": 0.92,
+     "boca": "reta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.5278,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.03,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 19.03,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 20.03,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "pose": "apontando",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "corpo": "forte",
+     "cabeca": "pera",
+     "barba": "bigode",
+     "nariz": "batata",
+     "avental": "#E8452C",
+     "pochete": "#3A2E52",
+     "bone": "#FFF3E0",
+     "roupa": "#1F5FD1",
+     "boca": "o",
+     "mao_d": [
+      135,
+      -100
+     ],
+     "vai_d": [
+      8,
+      24,
+      1.3
+     ],
+     "mao_e": [
+      -45,
+      30
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.7535,
+     "escala": 0.528,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "idade": "crianca",
+     "cabelo": "arrepiado",
+     "cabelo_cor": "ruivo",
+     "pele": "clara",
+     "sardas": true,
+     "dentes": "banguela",
+     "orelhas": "abano",
+     "roupa": "#FFC21A",
+     "estampa": "listras",
+     "nariz": "arrebitado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "presente",
+     "tipo": "presente_papel",
+     "x": 0.4907,
+     "y": 0.7131,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "cor": "#2B5FC0",
+     "cor_laco": "#3FA55F"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2231,
+     "y": 0.8497,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.53,
+       "faz": "olha",
+       "para": "camera"
+      },
+      {
+       "em": 19.53,
+       "faz": "squash",
+       "dur": 0.55
+      },
+      {
+       "em": 20.18,
+       "faz": "squash",
+       "dur": 0.55
+      },
+      {
+       "em": 19.53,
+       "faz": "sobrancelha",
+       "para": 1.2
+      },
+      {
+       "em": 18.33,
+       "faz": "gira",
+       "para": -8,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "aponta_para": [
+      0.5,
+      -0.8
+     ],
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "t11_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2831,
+     "texto": {
+      "en": "Did you spot him before the clue?",
+      "pt": "Você achou ele antes da pista?"
+     },
+     "tam": 38,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 19.53,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 17.83,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.3129
+       ],
+       "dur": 3.46
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    },
+    {
+     "id": "zzz",
+     "tipo": "texto",
+     "x": 0.3923,
+     "y": 0.4831,
+     "texto": {
+      "en": "Zzz",
+      "pt": "Zzz"
+     },
+     "tam": 46,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 18.83,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 19.33,
+       "faz": "move",
+       "para": [
+        0.4123,
+        0.4581
+       ],
+       "dur": 1.2
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.83,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 3.46
+    },
+    {
+     "em": 17.83,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.57
+     ],
+     "dur": 3.46
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.0,
+   0.2
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   2.69,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_glass_02.ogg",
+   3.78,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_glass_02.ogg",
+   4.08,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   5.65,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   6.91,
+   0.3
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   10.27,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   11.31,
+   0.2
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   13.67,
+   0.2
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   15.67,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   16.77,
+   0.2
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   19.63,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/snore.ogg",
+   9.9,
+   0.12
+  ]
+ ],
+ "estilo": "papel_recortado"
+}

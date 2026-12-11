@@ -1,0 +1,161 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+9%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Emma (today's C), Ava, Brian and Christopher (yesterday) are taken; Ryan is only seasoning. Andrew, pushed to +9%, reads as a warm storyteller and makes the family clues land dry. Francisca varies from today's Antonio and only speaks Portuguese, so 'amigo secreto' is safe.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "experimento": "E-APRES",
+ "braco": "apresentadora",
+ "tema": "Brazil's amigo secreto (Secret Santa): names are drawn in secret weeks before; at the party the giver stands up and describes the person with clues and jokes, without the name, while the group shouts guesses; whoever is guessed receives the gift and becomes the next to describe their own secret friend, so the reveal goes around the room as a chain.",
+ "titulo": "Brazil's Secret Santa doesn't end with the gift",
+ "titulo_pt": "O amigo secreto não acaba no presente",
+ "template_titulo": "x-isnt-y",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#SecretSanta",
+  "#Brazil",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#AmigoSecreto",
+  "#Natal",
+  "#Familia"
+ ],
+ "angulo": "The first M of ours about a Brazilian party ritual: the reveal is a roast-style speech and the gift turns the receiver into the next speaker, a chain the video turns into its own loop; the secret friend (the uncle dozing on his feet by the fireplace) is visible from frame 0.",
+ "pauta": {
+  "tema": "Amigo secreto: before the gift, the giver gives a clue speech, the room guesses, and the receiver speaks next",
+  "genero": "american-customs",
+  "tendencia": {
+   "fonte": "/tmp/pesquisa_1212.md (M1): Do Follow analysis of Google Trends via bra1.com.br; CNDL/SPC via diariodopara.com.br; YouTube BR this week",
+   "sinal": "searches for 'sorteio amigo secreto whatsapp' +198,000% (Aug 31-Nov 29 vs the previous 90 days, largely seasonal); CNDL/SPC: 55.9 million Brazilians plan to take part; YouTube BR this week: 190k and 60k views on amigo secreto videos. Not in Google Trends 'trending now' (BR/US) today; no Reddit signal (blocked)."
+  },
+  "opcoes": [
+   "M1 amigo secreto clue speech (chosen)",
+   "M2 chocotone, the panettone for fruit pickers (evergreen until the 24th)",
+   "M3 13th salary, the extra December paycheck (hold for Fri 12/18, 2nd installment due)"
+  ],
+  "escolha_motivo": "M1 is the custom Brazilians are living this very weekend (office and family draws), it maps straight onto the US Secret Santa the viewer already knows, and the reveal is pure on-screen action (a speech, wrong guesses, a sleepy winner) that reads on mute; M3 has its own date (12/18) and touches law history; M2 has no signal this week.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "american-customs",
+  "modificador": null,
+  "pra_quem_manda": "the coworker who runs the office Secret Santa every December (and the Brazilian friend who has given this speech)",
+  "pedido_pipo": "back in the frame-0 framing, Pipo (popcorn, paper hat) at her fixed presenter spot in the bottom-left corner cups a hand to her ear toward the fireplace, puffs her cheeks in a big snore, then raises an eyebrow at the camera; screen: 'Did you spot him before the clue?'",
+  "detalhe_rever": "in frame 0, behind the aunt giving the speech, the uncle is already dozing on his feet against the (unlit) fireplace mantel with a small 'Zzz': he is the secret friend of the 'snores at every party' clue"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "who is the aunt's secret friend (and who gets the gift)",
+   "grande_pergunta": "Who snores at every party: Grandma, who is yawning, or the uncle dozing by the fireplace?",
+   "finta": "the whole room points at Grandma (and the kid points at Pipo); wrong",
+   "paga": "it's the uncle, asleep the whole time; he wakes up holding the gift",
+   "novo_gancho": "he now has to stand up and give the next speech, and the chain goes around again into frame 0"
+  }
+ ],
+ "loop": [
+  "So it goes around the room, speech after speech, and",
+  "You think Secret Santa ends with the gift. Not in Brazil."
+ ],
+ "tela_final": {
+  "en": "Did you spot him before the clue?",
+  "pt": "Você achou ele antes da pista?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "NOT IN BRAZIL",
+   "pt": "NO BRASIL, NÃO"
+  },
+  {
+   "quando": "linha 2",
+   "en": "AMIGO SECRETO",
+   "pt": "AMIGO SECRETO"
+  },
+  {
+   "quando": "linha 3",
+   "en": "NO NAMES. JUST CLUES",
+   "pt": "SEM NOME. SÓ PISTA"
+  },
+  {
+   "quando": "linha 4 (cartões de palpite)",
+   "en": "GRANDMA?",
+   "pt": "A VÓ?"
+  },
+  {
+   "quando": "linha 5",
+   "en": "YOUR TURN",
+   "pt": "SUA VEZ"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Did you spot him before the clue?",
+   "pt": "Você achou ele antes da pista?"
+  }
+ ],
+ "unidades": "nenhuma medida no vídeo",
+ "estilo": "papel_recortado",
+ "estilos_candidatos": [
+  "hq_quadrinho",
+  "papel_recortado"
+ ],
+ "estilo_motivo": "papel_recortado won the blind pick over hq_quadrinho (both have a ready Christmas interior: papel 'sala' from 08/12 and 10/12, hq 'cozinha' from 09/12). Uses ONLY the existing papel_natal 'sala' for every beat: no new place (the day's one went to the mystery series). It is a Brazilian party in December, so the decupagem should ask for the cheapest summer flag on the same room ('sala: verao': no snow in the window, blue sky/sun, fireplace unlit; approved by the Director). Reuses arvore_papel, presente_papel, confete_papel. Cast from the ready elenco presets (no new characters). Nobody sits: the paper room has no sofa or armchair.",
+ "acessorio_pipo": "chapeu_papel (papel_recortado's paper hat)",
+ "cast_previsto": [
+  "tia (elenco 'tia_do_zap': the aunt giving the speech, holding the gift; frame 0)",
+  "tio (elenco 'tiozao_do_churrasco': the uncle dozing on his feet by the fireplace; the secret friend, then the next speaker)",
+  "vovo (elenco 'vovo_turbo': the grandma everyone wrongly guesses, yawning)",
+  "crianca (elenco 'crianca_terrivel': the kid who points at Pipo)",
+  "pipo (E-APRES: fixed presenter in the bottom corner, never speaks)"
+ ],
+ "apresentadora_nota": "E-APRES (even day): Pipo stays in the bottom-left corner (outside the caption band and the button column) at the same scale in every beat, reacting to what enters the screen: shushes with a finger (no names), counts clues on her fingers, ducks when the kid points at her, POPS when the uncle wakes up, claps for the next speaker, then the snore gesture. She only leaves the post for the pop. She never speaks.",
+ "lines": [
+  {
+   "text": "You think Secret Santa ends with the gift. Not in Brazil.",
+   "pause": 0.12,
+   "shot": "FRAME 0, papel 'sala: verao': the aunt stands center holding a wrapped gift against her chest, eyes wide, mouth open mid-speech; behind her, the uncle dozes on his feet against the unlit fireplace with a small 'Zzz' (rever); Grandma and the kid stand right; Pipo at her bottom-left post, wide-eyed; 'NOT IN BRAZIL'"
+  },
+  {
+   "text": "So at the party, the giver stands up and gives a speech.",
+   "pause": 0.1,
+   "shot": "the aunt raises the gift and wags a finger (no, no); a paper bunting unfolds on the wall; 'AMIGO SECRETO'; she taps a glass with a spoon and the family turns to her; Pipo shakes her head along, then stands on tiptoe"
+  },
+  {
+   "text": "No names. Just clues: 'My secret friend snores at every party.'",
+   "pause": 0.1,
+   "shot": "the aunt shushes (no names), then rests her cheek on her hands and mimes a snore; 'NO NAMES. JUST CLUES'; behind her the uncle's snore grows (rever); Pipo shushes, then counts one clue on a finger"
+  },
+  {
+   "text": "So the whole family shouts guesses, and everyone guesses wrong.",
+   "pause": 0.1,
+   "shot": "the kid points at Grandma, who freezes mid-yawn and crosses her arms, offended ('GRANDMA?'); then the kid points at Pipo, who ducks in her corner ('PIPO?'); the aunt laughs: wrong"
+  },
+  {
+   "text": "But whoever finally gets the gift has to stand up next.",
+   "pause": 0.1,
+   "shot": "the aunt walks to the fireplace and puts the gift in the dozing uncle's hands; he jolts awake, paper confetti; Pipo POPS into popcorn at her post; 'YOUR TURN' card drops above him, his face goes panicked"
+  },
+  {
+   "text": "So it goes around the room, speech after speech, and",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: the uncle now stands center with his own gift, mid-speech; the aunt dozes against the mantel where he was; Pipo cups a hand to her ear toward the fireplace, mimes a snore, raises an eyebrow; screen 'Did you spot him before the clue?'; hard cut to frame 0"
+  }
+ ]
+}
