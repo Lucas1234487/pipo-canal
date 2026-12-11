@@ -1,0 +1,2247 @@
+{
+ "pilar": "H",
+ "duracao_s": 67.67,
+ "estilo": "mapa_antigo",
+ "acessorio_pipo": "canotier",
+ "lugar_novo": "ata (ilha 'Ata no pergaminho do mapa_antigo; variações: penhasco (topo com fogueira e manchas queimadas: T1, T8-T10, T14, T19), costa (pedras na linha d'água sob o paredão: T6, T17, T18), horta (fundo da cratera: T7, T11, T12, T15)). Reaproveitado: 'mar' do mapa_antigo (T2-T5, T13, T16). Enquadramentos repetidos: zoom 1,3 parado no penhasco (T1, T10, T19) e na costa (T17, T18).",
+ "objetos_novos": [
+  "fogueira",
+  "manchas_queimadas",
+  "troncos_ocos",
+  "barco_pesqueiro (convés simples)",
+  "tala de gravetos e folhas"
+ ],
+ "objetos_reaproveitados": [
+  "barquinho de mapa (mapa_antigo)",
+  "galinhas e bananeiras simples",
+  "relógio"
+ ],
+ "legenda_cores": {
+  "ativa": "#3FE0FF",
+  "base": "#FFFFFF",
+  "contorno": "#2A1A0D"
+ },
+ "legenda_cores_motivo": "o mapa é todo sépia/creme/marrom: ciano frio na palavra ativa contrasta com o pergaminho; contorno marrom-tinta do próprio estilo",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.3,
+   "roupa": "espiga até o estouro no T17, pipoca depois; canotier (chapéu de palha existente)",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m1",
+   "nome": "Tongan boy 1",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "regata creme #EADBB8 rasgada, bermuda azul desbotada #4A6A8A, cabelo comprido (o menino do quadro 0 e do fogo); MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m2",
+   "nome": "Tongan boy 2",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "camiseta verde-musgo #6B7F3A, bermuda bege #C9B48A, cabelo curto (o da perna quebrada); MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m3",
+   "nome": "Tongan boy 3",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "camiseta vermelha desbotada #B5452B, bermuda marrom #6B4A2B; MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m4",
+   "nome": "Tongan boy 4",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "camiseta azul-acinzentada #7C9A8E, bermuda creme; MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m5",
+   "nome": "Tongan boy 5",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "regata mostarda #D8A84A, bermuda azul-escura #2A3A55; MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "m6",
+   "nome": "Tongan boy 6",
+   "especie": "humano",
+   "idade": "adolescente",
+   "escala_base": 0.92,
+   "roupa": "camiseta branca gasta #F2EAD6, bermuda verde-escura #3E5A3A; MESMO modelo base para os seis (só cor, cabelo e regata/camiseta mudam), pele morena, descalços, magros, desenho respeitoso",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "warner",
+   "nome": "Captain Peter Warner",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa de trabalho azul-clara #A9C4D6 de manga dobrada, bermuda cáqui, boné, pele bronzeada; binóculo",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.15,
+   "fala": "You think stranded kids turn on each other. Not these.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever)",
+   "luz": "fim de tarde dourado, sol baixo à esquerda",
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "estado": "três manchas pretas de capim queimado no chão, atrás e à direita da fogueira"
+    },
+    {
+     "id": "fogueira",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "acesa, fumaça subindo em espiral de tinta"
+    },
+    {
+     "id": "barco_pesqueiro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.56
+     },
+     "estado": "barco de pesca pequeno no mar lá embaixo, longe"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.8
+     },
+     "pose": "correndo para a borda, braço para cima",
+     "expressao": "eufórico",
+     "olhar": "barco_pesqueiro"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "em_pe, os dois braços para cima acenando para o mar",
+     "expressao": "chocado e aliviado (olhos arregalados, boca aberta, lágrima)",
+     "olhar": "barco_pesqueiro",
+     "estado_roupa": "regata creme #EADBB8 rasgada, bermuda azul desbotada #4A6A8A, cabelo comprido, magro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.88
+     },
+     "pose": "pulando em cima de uma pedra ao lado da fogueira (espiga, canotier de palha)",
+     "expressao": "surpreso",
+     "olhar": "barco_pesqueiro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NO LORD OF THE FLIES",
+      "pt": "NINGUÉM VIROU BICHO"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "SEPT 1966",
+      "pt": "SET 1966"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "mar",
+     "em": 0.0
+    },
+    {
+     "som": "pergaminho",
+     "em": 0.05
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T19 volta exatamente a este enquadramento, corte seco)",
+   "foco_espectador": "a cara chocada e aliviada do menino acenando para o barco; para quem rever: as manchas pretas de capim queimado atrás da fogueira (é o que o capitão vê no T17)",
+   "pipo": {
+    "onde": "em cima de uma pedra ao lado da fogueira, à direita, longe do menino",
+    "reacao": "pula na pedra e arregala os olhos para o barco"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.15,
+   "fim": 9.83,
+   "fala": "Tonga, nineteen sixty-five. Six schoolboys take a small boat out to sea.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.35,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.5
+    }
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa)",
+   "luz": "pergaminho claro, dia",
+   "elementos": [
+    {
+     "id": "barquinho_6",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.55
+     },
+     "estado": "barquinho de mapa com vela e seis cabecinhas de tinta (seis meninos), saindo do porto de Tonga",
+     "movimento": {
+      "de": {
+       "x": 0.25,
+       "y": 0.58
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.5
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "rotulo_tonga",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.62
+     },
+     "estado": "ilhota marcada 'TONGA' em tinta, com porto"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.92
+     },
+     "pose": "em pé na areia do mapa, acenando tchau (espiga, canotier de palha)",
+     "expressao": "animado",
+     "olhar": "barquinho_6"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TONGA · 1965 · 6 BOYS",
+      "pt": "TONGA · 1965 · 6 MENINOS"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "JUNE 1965",
+      "pt": "JUN 1965"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tinta",
+     "em": 0.3
+    },
+    {
+     "som": "mar",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte do penhasco para o mapa: a história volta ao começo (L1 aberta)",
+   "foco_espectador": "a rota pontilhada nascendo em Tonga com o barquinho de seis cabecinhas",
+   "pipo": {
+    "onde": "na faixa de areia embaixo do mapa, à direita",
+    "reacao": "acena tchau para o barquinho"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 9.83,
+   "fim": 12.55,
+   "fala": "But a storm takes the sail, then the rudder.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa)",
+   "luz": "pergaminho escurecido, tempestade em traços de tinta",
+   "elementos": [
+    {
+     "id": "barquinho_6",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.5
+     },
+     "estado": "tempestade: a vela arranca e voa, depois o leme solta; o barquinho gira"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.42
+     },
+     "estado": "vela de pano voando para fora do quadro",
+     "movimento": {
+      "de": {
+       "x": 0.58,
+       "y": 0.46
+      },
+      "para": {
+       "x": 0.95,
+       "y": 0.3
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.92
+     },
+     "pose": "na areia, segurando o chapéu de palha com as duas mãos contra o vento (espiga, canotier de palha)",
+     "expressao": "assustado",
+     "olhar": "barquinho_6"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "vento",
+     "em": 0.0
+    },
+    {
+     "som": "rangido",
+     "em": 1.3
+    }
+   ],
+   "liga_com": "mesmo mapa e mesmo enquadramento do T2; o céu de tinta fecha",
+   "foco_espectador": "a vela e depois o leme voando",
+   "pipo": {
+    "onde": "na areia do mapa, à direita",
+    "reacao": "segura o chapéu contra o vento"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 12.55,
+   "fim": 14.24,
+   "fala": "So they drift eight days",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa)",
+   "luz": "pergaminho, sol e lua alternando no canto",
+   "elementos": [
+    {
+     "id": "barquinho_6",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "sem vela e sem leme, à deriva; a rota pontilhada vira zigue-zague",
+     "movimento": {
+      "de": {
+       "x": 0.45,
+       "y": 0.52
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.92
+     },
+     "pose": "sentada na areia, abanando-se com o chapéu (espiga, canotier de palha)",
+     "expressao": "cansado",
+     "olhar": "barquinho_6"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "8 DAYS ADRIFT",
+      "pt": "8 DIAS À DERIVA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "DAY 1 → DAY 8",
+      "pt": "DIA 1 → DIA 8"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "mar",
+     "em": 0.0
+    },
+    {
+     "som": "tinta",
+     "em": 0.4
+    }
+   ],
+   "liga_com": "mesmo mapa: o barquinho sem vela deriva",
+   "foco_espectador": "o contador DAY 1 → DAY 8 correndo no canto",
+   "pipo": {
+    "onde": "sentada na areia do mapa, à direita",
+    "reacao": "abana-se, com sede"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 14.24,
+   "fim": 16.92,
+   "fala": "to Ata: an island where nobody lives",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.48
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.66,
+     "y": 0.5
+    }
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa)",
+   "luz": "pergaminho, luz clara",
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.52
+     },
+     "estado": "contorno de ilha alta e rochosa sobe da borda do mapa, X vermelho de tinta em cima"
+    },
+    {
+     "id": "barquinho_6",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.55
+     },
+     "estado": "chega na ilha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.92
+     },
+     "pose": "na areia, apontando com o braço esticado para a ilha (espiga, canotier de palha)",
+     "expressao": "maravilhado",
+     "olhar": "ilha_ata"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "'ATA · NOBODY LIVES HERE",
+      "pt": "'ATA · NINGUÉM MORA AQUI"
+     },
+     "em": 0.15,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "x",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "o zoom do mapa fecha na ilha que aparece",
+   "foco_espectador": "a ilha 'Ata surgindo, vazia",
+   "pipo": {
+    "onde": "na areia do mapa, à direita, abaixo da ilha",
+    "reacao": "aponta a ilha"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 16.92,
+   "fim": 21.86,
+   "fala": "No grown-ups. No way home. Could you last a week?",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "ata:costa (variação do mesmo lugar novo): pedras escuras na linha d'água embaixo, paredão do penhasco subindo ao fundo, topo do penhasco com as manchas queimadas em y ~0,30, mar hachurado à direita",
+   "luz": "dia nublado, cinza de tinta",
+   "elementos": [
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.88
+     },
+     "pose": "em_pe, olhando para cima",
+     "expressao": "preocupado",
+     "olhar": "penhasco"
+    },
+    {
+     "id": "m2",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.86
+     },
+     "pose": "em_pe, mão na testa",
+     "expressao": "preocupado",
+     "olhar": "penhasco",
+     "estado_roupa": "camiseta verde-musgo #6B7F3A, bermuda bege"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "pose": "abraçando os braços",
+     "expressao": "assustado",
+     "olhar": "penhasco"
+    },
+    {
+     "id": "m4",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "em_pe, olhando o mar",
+     "expressao": "desanimado",
+     "olhar": "mar"
+    },
+    {
+     "id": "m5",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.8
+     },
+     "pose": "sentado numa pedra (atrás do m4)",
+     "expressao": "cansado",
+     "olhar": "chao"
+    },
+    {
+     "id": "m6",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "em_pe, braços caídos",
+     "expressao": "preocupado",
+     "olhar": "penhasco"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.9
+     },
+     "pose": "em cima de uma pedra na linha d'água, olhando esquerda e direita, depois dá de ombros (espiga, canotier de palha)",
+     "expressao": "confuso",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DAY 8",
+      "pt": "DIA 8"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "mar",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte do mapa para dentro da ilha: os seis na pedra embaixo do paredão",
+   "foco_espectador": "os seis pequenos diante do paredão; nenhum adulto",
+   "pipo": {
+    "onde": "pedra na linha d'água, canto direito, longe dos meninos",
+    "reacao": "olha para os lados e dá de ombros"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "paredão liso acima das cabeças"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 21.86,
+   "fim": 26.99,
+   "fala": "So they catch rain in hollow tree trunks, find wild chickens, and plant a garden.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.62,
+     "y": 0.5
+    }
+   },
+   "lugar": "ata:horta (variação do mesmo lugar novo): fundo da cratera, bananeiras jovens em fila, dois troncos ocos deitados como cisternas, galinheiro de gravetos, borda da cratera ao fundo",
+   "luz": "chuva fina, depois sol",
+   "elementos": [
+    {
+     "id": "troncos_ocos",
+     "tipo": "objeto",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.86
+     },
+     "estado": "dois troncos ocos deitados enchendo de água da chuva"
+    },
+    {
+     "id": "galinhas",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.9
+     },
+     "estado": "três galinhas soltas correndo",
+     "movimento": {
+      "de": {
+       "x": 0.45,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.9
+      },
+      "velocidade": "rapida",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "bananeiras",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "fila de mudas de bananeira recém-plantadas"
+    },
+    {
+     "id": "m4",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "agachado, correndo atrás de uma galinha",
+     "expressao": "rindo",
+     "olhar": "galinhas"
+    },
+    {
+     "id": "m5",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.84
+     },
+     "pose": "plantando uma muda",
+     "expressao": "concentrado",
+     "olhar": "bananeiras"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "pose": "na beira de um tronco oco, língua para fora pegando uma gota de chuva (espiga, canotier de palha)",
+     "expressao": "feliz",
+     "olhar": "ceu"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MONTH 1 → 3",
+      "pt": "MÊS 1 → 3"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "agua",
+     "em": 0.0
+    },
+    {
+     "som": "pop",
+     "em": 2.0
+    }
+   ],
+   "liga_com": "corte da costa para a cratera: eles se viram",
+   "foco_espectador": "a água da chuva enchendo os troncos ocos",
+   "pipo": {
+    "onde": "no chão, ao lado do tronco oco, à esquerda",
+    "reacao": "pega gota de chuva com a língua"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "borda da cratera e céu vazios em cima"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 26.99,
+   "fim": 28.68,
+   "fala": "But fire takes forever",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.8
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever)",
+   "luz": "fim de tarde, céu rosado de tinta",
+   "elementos": [
+    {
+     "id": "fogueira",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "só fumacinhas que somem (tentativas que falham)"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "pose": "ajoelhado, esfregando dois gravetos com força",
+     "expressao": "suado, frustrado",
+     "olhar": "fogueira",
+     "estado_roupa": "regata creme rasgada, bermuda azul (o menino do quadro 0)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "no chão, inclinada para a fogueira, mãos no rosto (espiga, canotier de palha)",
+     "expressao": "ansiosa",
+     "olhar": "fogueira"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "madeira",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "mesmo penhasco do quadro 0, câmera fechada na fogueira",
+   "foco_espectador": "as fumacinhas que não pegam",
+   "pipo": {
+    "onde": "no chão, à direita, longe do menino",
+    "reacao": "ansiosa"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 28.68,
+   "fim": 31.76,
+   "fala": "one boy rubs two sticks until it finally catches",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.8
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever)",
+   "luz": "fim de tarde, céu rosado de tinta",
+   "elementos": [
+    {
+     "id": "fogueira",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "uma chama pequena acende no fim"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "pose": "ajoelhado, esfregando dois gravetos com força",
+     "expressao": "concentrado, depois sorriso enorme",
+     "olhar": "fogueira",
+     "estado_roupa": "regata creme rasgada, bermuda azul (o menino do quadro 0)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "no chão, inclinada para a fogueira, mãos no rosto (espiga, canotier de palha)",
+     "expressao": "olhos arregalados, depois vibra",
+     "olhar": "fogueira"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "madeira",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "mesmo penhasco do quadro 0, câmera fechada na fogueira",
+   "foco_espectador": "a primeira chama",
+   "pipo": {
+    "onde": "no chão, à direita, longe do menino",
+    "reacao": "olhos arregalados, depois vibra"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 31.76,
+   "fim": 35.29,
+   "fala": "So they keep it burning. For over a year.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever)",
+   "luz": "time-lapse: noite azul de tinta e dia dourado alternando",
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "estado": "as manchas pretas de capim queimado APARECEM e crescem em volta da fogueira (origem do detalhe de rever)"
+    },
+    {
+     "id": "fogueira",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "acesa o tempo todo, dia e noite"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "em_pe, pondo lenha",
+     "expressao": "orgulhoso",
+     "olhar": "fogueira"
+    },
+    {
+     "id": "m6",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "trazendo um feixe de lenha (troca de turno)",
+     "expressao": "sério",
+     "olhar": "fogueira"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.88
+     },
+     "pose": "na mesma pedra do quadro 0, acordando e dormindo com o dia e a noite (espiga, canotier de palha)",
+     "expressao": "sonolento",
+     "olhar": "fogueira"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FIRE: LIT FOR 1+ YEAR",
+      "pt": "FOGO ACESO 1+ ANO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "MONTH 4 → 13",
+      "pt": "MÊS 4 → 13"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "madeira",
+     "em": 0.5
+    },
+    {
+     "som": "pergaminho",
+     "em": 1.5
+    }
+   ],
+   "liga_com": "abre do close da chama para o enquadramento do quadro 0",
+   "foco_espectador": "as manchas pretas surgindo no capim",
+   "pipo": {
+    "onde": "na pedra à direita da fogueira (lugar do quadro 0)",
+    "reacao": "cochila e acorda com o dia/noite"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 35.29,
+   "fim": 37.84,
+   "fala": "But the real danger is each other",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:horta (variação do mesmo lugar novo): fundo da cratera, bananeiras jovens em fila, dois troncos ocos deitados como cisternas, galinheiro de gravetos, borda da cratera ao fundo",
+   "luz": "dia quente",
+   "elementos": [
+    {
+     "id": "banana",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "uma banana disputada no meio dos dois"
+    },
+    {
+     "id": "m2",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.88
+     },
+     "pose": "nariz com nariz, segurando a banana",
+     "expressao": "bravo (cômico, sem violência)",
+     "olhar": "m3"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.88
+     },
+     "pose": "nariz com nariz, puxando a banana",
+     "expressao": "bravo (cômico, sem violência)",
+     "olhar": "m2"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.87,
+      "y": 0.92
+     },
+     "pose": "no chão, tapando os olhos com o chapéu (espiga, canotier de palha)",
+     "expressao": "nervoso",
+     "olhar": "m2"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tum",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "volta à horta da cratera: a ameaça agora é de dentro",
+   "foco_espectador": "os dois de cara fechada pela banana",
+   "pipo": {
+    "onde": "no chão, canto direito, longe dos dois",
+    "reacao": "espia por trás do chapéu"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu acima das cabeças"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 37.84,
+   "fim": 41.07,
+   "fala": "Six teens, one rock, zero privacy",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "ata:horta (variação do mesmo lugar novo): fundo da cratera, bananeiras jovens em fila, dois troncos ocos deitados como cisternas, galinheiro de gravetos, borda da cratera ao fundo",
+   "luz": "dia quente",
+   "elementos": [
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.86
+     },
+     "pose": "braços cruzados",
+     "expressao": "impaciente",
+     "olhar": "m2"
+    },
+    {
+     "id": "m2",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "segurando a banana",
+     "expressao": "bravo",
+     "olhar": "m3"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.86
+     },
+     "pose": "puxando a banana",
+     "expressao": "bravo",
+     "olhar": "m2"
+    },
+    {
+     "id": "m4",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.8
+     },
+     "pose": "em_pe, sobrancelha erguida",
+     "expressao": "desconfiado",
+     "olhar": "m2"
+    },
+    {
+     "id": "m5",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.8
+     },
+     "pose": "sentado",
+     "expressao": "entediado",
+     "olhar": "camera"
+    },
+    {
+     "id": "m6",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "em_pe, mãos na cabeça",
+     "expressao": "irritado",
+     "olhar": "m3"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.87,
+      "y": 0.92
+     },
+     "pose": "no chão, espremida no canto (espiga, canotier de palha)",
+     "expressao": "apertado",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "o zoom abre e mostra os seis apertados na cratera",
+   "foco_espectador": "seis pessoas num espaço pequeno",
+   "pipo": {
+    "onde": "chão, canto direito",
+    "reacao": "se espreme e olha para a câmera"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu acima das cabeças"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 41.07,
+   "fim": 46.67,
+   "fala": "So the rule: two boys fight, they go to opposite ends, then come back and say sorry.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa); zoom na ilha 'Ata vista de cima, como no mapa",
+   "luz": "pergaminho claro",
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.62
+     },
+     "estado": "ilha de cima em tinta; duas trilhas pontilhadas saem do centro para pontas opostas e depois voltam"
+    },
+    {
+     "id": "token_m2",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.5
+     },
+     "estado": "bonequinho de tinta (o menino 2) andando para a ponta oeste e voltando",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.5
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "token_m3",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "estado": "bonequinho de tinta (o menino 3) andando para a ponta leste e voltando",
+     "movimento": {
+      "de": {
+       "x": 0.52,
+       "y": 0.5
+      },
+      "para": {
+       "x": 0.75,
+       "y": 0.5
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "relogio",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "estado": "relógio de bolso desenhado girando algumas horas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "na areia do mapa, batendo palmas quando os dois voltam e apertam as mãos (espiga, canotier de palha)",
+     "expressao": "feliz",
+     "olhar": "ilha_ata"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FIGHT = SPLIT UP, THEN SORRY",
+      "pt": "BRIGOU = SEPARA, DEPOIS DESCULPA"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tinta",
+     "em": 0.5
+    },
+    {
+     "som": "tesouro",
+     "em": 4.8
+    }
+   ],
+   "liga_com": "do chão da cratera para a ilha vista de cima no mapa (mesmo mapa do T2-T5)",
+   "foco_espectador": "as duas trilhas indo para pontas opostas e voltando juntas",
+   "pipo": {
+    "onde": "na areia do mapa, à direita",
+    "reacao": "bate palmas"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T14",
+   "inicio": 46.67,
+   "fim": 50.36,
+   "fala": "But one day, a boy falls from a cliff and breaks his leg.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.68,
+     "y": 0.5
+    }
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever); câmera anda até a borda do penhasco",
+   "luz": "fim de tarde",
+   "elementos": [
+    {
+     "id": "m2",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.86
+     },
+     "pose": "escorrega na pedra solta e some pela borda (sem impacto mostrado, só nuvem de poeira)",
+     "expressao": "assustado",
+     "olhar": "chao",
+     "movimento": {
+      "de": {
+       "x": 0.66,
+       "y": 0.86
+      },
+      "para": {
+       "x": 0.8,
+       "y": 0.98
+      },
+      "velocidade": "rapida",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.88
+     },
+     "pose": "correndo para a borda",
+     "expressao": "assustado",
+     "olhar": "m2"
+    },
+    {
+     "id": "m4",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.8
+     },
+     "pose": "correndo para a borda",
+     "expressao": "assustado",
+     "olhar": "m2"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.92
+     },
+     "pose": "no chão, mãos na boca (espiga, canotier de palha)",
+     "expressao": "assustado",
+     "olhar": "m2"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "x",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "mesmo penhasco do quadro 0; a câmera anda até a borda",
+   "foco_espectador": "o menino escorregando (a queda sai de quadro)",
+   "pipo": {
+    "onde": "chão à esquerda, longe da borda",
+    "reacao": "leva as mãos à boca"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   }
+  },
+  {
+   "id": "T15",
+   "inicio": 50.36,
+   "fim": 53.87,
+   "fala": "So the others carry him up and splint it with sticks and leaves.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:horta (variação do mesmo lugar novo): fundo da cratera, bananeiras jovens em fila, dois troncos ocos deitados como cisternas, galinheiro de gravetos, borda da cratera ao fundo",
+   "luz": "fim de tarde",
+   "elementos": [
+    {
+     "id": "tala",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "estado": "dois gravetos e folhas grandes amarrados na perna"
+    },
+    {
+     "id": "m2",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "sentado num tronco, perna esticada com a tala",
+     "expressao": "dolorido, depois polegar para cima",
+     "olhar": "camera"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.88
+     },
+     "pose": "ajoelhado, amarrando a tala",
+     "expressao": "cuidadoso",
+     "olhar": "m2"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.84
+     },
+     "pose": "trazendo folhas grandes",
+     "expressao": "cuidadoso",
+     "olhar": "m2"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.87,
+      "y": 0.92
+     },
+     "pose": "no chão, oferecendo uma folha (espiga, canotier de palha)",
+     "expressao": "carinhoso",
+     "olhar": "m2"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "volta à horta: carregaram ele até aqui",
+   "foco_espectador": "gravetos e folhas na perna",
+   "pipo": {
+    "onde": "no chão, canto direito",
+    "reacao": "estende uma folha"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu acima das cabeças"
+   }
+  },
+  {
+   "id": "T16",
+   "inicio": 53.87,
+   "fim": 58.88,
+   "fala": "And that fire? Fifteen months in, a fishing captain",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "mar (EXISTENTE do mapa_antigo): pergaminho com mar em tracejado de tinta, ilhas, rosa dos ventos, rota pontilhada com barquinho; faixa de areia embaixo (onde a Pipo pisa)",
+   "luz": "pergaminho claro",
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.52
+     },
+     "estado": "ilha 'Ata com um fiozinho de fumaça"
+    },
+    {
+     "id": "barco_pesqueiro_mapa",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.55
+     },
+     "estado": "barco de pesca de mapa numa rota pontilhada nova passando perto da ilha",
+     "movimento": {
+      "de": {
+       "x": 0.85,
+       "y": 0.58
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.54
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.92
+     },
+     "pose": "na areia do mapa, ENCHENDO (espiga inchando) ao ver o barco (espiga, canotier de palha)",
+     "expressao": "esperançosa",
+     "olhar": "barco_pesqueiro_mapa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MONTH 15 · SEPT 1966",
+      "pt": "MÊS 15 · SET 1966"
+     },
+     "em": 1.6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "mar",
+     "em": 0.0
+    },
+    {
+     "som": "tinta",
+     "em": 1.8
+    }
+   ],
+   "liga_com": "corte da horta para o mapa: a fumaça da ilha liga o fogo ao resgate",
+   "foco_espectador": "a fumacinha na ilha e o barco chegando",
+   "pipo": {
+    "onde": "na areia do mapa, à direita",
+    "reacao": "começa a inchar de expectativa"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "pergaminho do mar vazio no alto do mapa, longe da rota e da Pipo na areia"
+   }
+  },
+  {
+   "id": "T17",
+   "inicio": 58.88,
+   "fim": 60.94,
+   "fala": "sees burned patches on the cliffs",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:costa (variação do mesmo lugar novo): pedras escuras na linha d'água embaixo, paredão do penhasco subindo ao fundo, topo do penhasco com as manchas queimadas em y ~0,30, mar hachurado à direita; o barco de pesca em primeiro plano à direita",
+   "luz": "fim de tarde dourado",
+   "elementos": [
+    {
+     "id": "barco_pesqueiro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.84
+     },
+     "estado": "convés de barco de pesca de madeira balançando, rede e cabine pequena"
+    },
+    {
+     "id": "warner",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "em pé no convés, binóculo nos olhos",
+     "expressao": "surpreso (boca aberta)",
+     "olhar": "manchas_queimadas"
+    },
+    {
+     "id": "manchas_queimadas",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.3
+     },
+     "estado": "manchas pretas no capim do topo do penhasco, com um anel de lupa/binóculo em volta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.92
+     },
+     "pose": "numa pedra na linha d'água: INCHA e ESTOURA em 'burned patches' (espiga → pipoca), confete de papel (espiga → pipoca, canotier de palha)",
+     "expressao": "eufórico",
+     "olhar": "manchas_queimadas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BURNED PATCHES = PEOPLE",
+      "pt": "MANCHA QUEIMADA = GENTE"
+     },
+     "em": 1.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 1.25
+    },
+    {
+     "som": "x",
+     "em": 1.3
+    }
+   ],
+   "liga_com": "do mapa para o nível do mar: o barco do mapa vira o barco de verdade",
+   "foco_espectador": "as manchas pretas no topo do penhasco (as mesmas do quadro 0)",
+   "pipo": {
+    "onde": "pedra na linha d'água, à esquerda, longe do barco e do capitão",
+    "reacao": "ESTOURA (pico do vídeo)"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "abaixo da pilula e acima do anel nas manchas queimadas (o foco do trecho)"
+   }
+  },
+  {
+   "id": "T18",
+   "inicio": 60.94,
+   "fim": 65.16,
+   "fala": "One boy swims out to his boat. All six are alive.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:costa (variação do mesmo lugar novo): pedras escuras na linha d'água embaixo, paredão do penhasco subindo ao fundo, topo do penhasco com as manchas queimadas em y ~0,30, mar hachurado à direita; mesmo enquadramento do T17",
+   "luz": "fim de tarde dourado",
+   "elementos": [
+    {
+     "id": "barco_pesqueiro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.84
+     },
+     "estado": "parado perto da costa"
+    },
+    {
+     "id": "warner",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "debruçado na borda do barco, estendendo a mão",
+     "expressao": "sorrindo, emocionado",
+     "olhar": "m1"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.47,
+      "y": 1.09
+     },
+     "pose": "nadando até o barco (só cabeça, ombros e braço fora d'água; o resto do corpo submerso)",
+     "expressao": "determinado",
+     "olhar": "warner",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 1.09
+      },
+      "para": {
+       "x": 0.47,
+       "y": 1.09
+      },
+      "velocidade": "media",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m4",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.3
+     },
+     "pose": "acenando no topo do penhasco",
+     "expressao": "feliz",
+     "olhar": "barco_pesqueiro"
+    },
+    {
+     "id": "m5",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.3
+     },
+     "pose": "acenando no topo do penhasco",
+     "expressao": "feliz",
+     "olhar": "barco_pesqueiro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "pose": "pipoca pulando na pedra (pipoca, canotier de palha)",
+     "expressao": "feliz",
+     "olhar": "m1"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ALL 6 ALIVE · SEPT 11, 1966",
+      "pt": "OS 6 VIVOS · 11/09/1966"
+     },
+     "em": 2.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "mar",
+     "em": 0.0
+    },
+    {
+     "som": "tesouro",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T17: agora um menino nada até o barco",
+   "foco_espectador": "o menino nadando e o capitão estendendo a mão",
+   "pipo": {
+    "onde": "pedra na linha d'água, à esquerda",
+    "reacao": "pula de alegria"
+   },
+   "legenda": {
+    "y": 0.66,
+    "motivo": "sobre o casco/peito do capitao, abaixo do rosto dele e acima da cabeca do menino que nada"
+   }
+  },
+  {
+   "id": "T19",
+   "inicio": 65.16,
+   "fim": 67.67,
+   "fala": "Surprised? Because",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "ata:penhasco (LUGAR NOVO, único do dia, no pergaminho do mapa_antigo): topo do penhasco de 'Ata com capim seco em tinta sépia, borda do penhasco à direita caindo no mar hachurado, horizonte em y ~0,50, céu de pergaminho vazio em cima; MANCHAS PRETAS de capim queimado em volta da fogueira (detalhe de rever)",
+   "luz": "fim de tarde dourado (igual ao T1)",
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "estado": "três manchas pretas de capim queimado no chão, atrás e à direita da fogueira"
+    },
+    {
+     "id": "fogueira",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "estado": "acesa, fumaça subindo em espiral de tinta"
+    },
+    {
+     "id": "barco_pesqueiro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.56
+     },
+     "estado": "barco de pesca pequeno no mar lá embaixo, longe"
+    },
+    {
+     "id": "m3",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.13,
+      "y": 0.8
+     },
+     "pose": "correndo para a borda, braço para cima",
+     "expressao": "eufórico",
+     "olhar": "barco_pesqueiro"
+    },
+    {
+     "id": "m1",
+     "tipo": "personagem",
+     "escala": 0.92,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.88
+     },
+     "pose": "em_pe, os dois braços para cima acenando para o mar",
+     "expressao": "chocado e aliviado (olhos arregalados, boca aberta, lágrima)",
+     "olhar": "barco_pesqueiro",
+     "estado_roupa": "regata creme #EADBB8 rasgada, bermuda azul desbotada #4A6A8A, cabelo comprido, magro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.88
+     },
+     "pose": "pipoca na pedra ao lado de uma mancha queimada, bate o pé nela (pipoca, canotier de palha)",
+     "expressao": "maroto, sobrancelha erguida",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot what the captain saw?",
+      "pt": "Viu o que o capitão viu?"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "SEPT 1966",
+      "pt": "SET 1966"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "volta ao enquadramento exato do T1 (mesmo menino, mesma pose, mesma fogueira e manchas)",
+   "foco_espectador": "a Pipo batendo o pé na mancha queimada (o detalhe de rever)",
+   "pipo": {
+    "onde": "na pedra ao lado da fogueira, à direita, longe do menino (mesmo ponto do T1)",
+    "reacao": "bate o pé na mancha e olha para a câmera",
+    "gesto_final": "pipoca, de canotier, bate o pé numa mancha preta de capim queimado e ergue a sobrancelha para a câmera (som 'hmm'); nos últimos ~1,5 s a pergunta na tela; corte seco para o T1"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu de pergaminho vazio, abaixo da pílula e acima das cabeças"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Surprised? Because' emenda em 'You think stranded kids turn on each other.'; mesmo penhasco, mesmo menino acenando, mesmo barco ao fundo"
+   }
+  }
+ ]
+}

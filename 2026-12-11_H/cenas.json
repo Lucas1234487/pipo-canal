@@ -1,0 +1,5395 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.0,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T1 You think stranded kids turn on each other. Not these. (quadro 0: o menino acena chocado para o barco; fogueira e manchas queimadas atras)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "barco",
+     "tipo": "ata_barco_longe",
+     "x": 0.7796,
+     "y": 0.5458,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "pts": [
+      [
+       0,
+       0,
+       1.0
+      ],
+      [
+       100,
+       -55,
+       0.8
+      ],
+      [
+       75,
+       40,
+       0.8
+      ],
+      [
+       -6,
+       152,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.2154,
+     "y": 0.6336,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.2615,
+        0.6336
+       ],
+       "dur": 2.6,
+       "curva": "suave"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "correndo",
+     "passo": true,
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      175,
+      -300
+     ],
+     "vai_d": [
+      22,
+      0,
+      2.6
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6627,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_e": [
+      -185,
+      -285
+     ],
+     "mao_d": [
+      185,
+      -285
+     ],
+     "vai_e": [
+      26,
+      6,
+      2.2
+     ],
+     "vai_d": [
+      -26,
+      6,
+      2.2
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "lagrima",
+     "tipo": "ata_lagrima",
+     "x": 0.3808,
+     "y": 0.5899,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7771,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 1.0
+    },
+    {
+     "id": "pedra",
+     "tipo": "ata_pedra",
+     "x": 0.7615,
+     "y": 0.7923,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7615,
+     "y": 0.7556,
+     "escala": 0.2471,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.5,
+       "faz": "pula",
+       "altura": 55
+      },
+      {
+       "em": 1.7,
+       "faz": "pula",
+       "altura": 45
+      },
+      {
+       "em": 2.9,
+       "faz": "pula",
+       "altura": 55
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "palpebra": 0.0
+    },
+    {
+     "id": "t_lord",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2346,
+     "texto": {
+      "en": "NO LORD OF THE FLIES",
+      "pt": "NINGUÉM VIROU BICHO"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "s66",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "SEPT 1966",
+      "pt": "SET 1966"
+     },
+     "tam": 35,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "tom": "dourado"
+  },
+  {
+   "em": 4.15,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T2 Tonga, 1965. Six schoolboys take a small boat out to sea. (rota nasce em Tonga com o barquinho de seis cabecinhas; Pipo acena da areia)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.35,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "tonga",
+     "tipo": "ata_ilhota_tonga",
+     "x": 0.1346,
+     "y": 0.5962,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "barquinho",
+     "tipo": "ata_barquinho6",
+     "x": 0.1654,
+     "y": 0.55,
+     "escala": 0.92,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.5,
+       "faz": "move",
+       "para": [
+        0.6308,
+        0.5038
+       ],
+       "dur": 5.28,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5808,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 0.7,
+     "boca": "sorriso",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -160,
+       150
+      ],
+      [
+       205,
+       -90
+      ]
+     ],
+     "vai_maos": [
+      22,
+      0,
+      2.4
+     ]
+    },
+    {
+     "id": "t_tonga",
+     "tipo": "texto",
+     "x": 0.35,
+     "y": 0.2346,
+     "texto": {
+      "en": "TONGA · 1965 · 6 BOYS",
+      "pt": "TONGA · 1965 · 6 MENINOS"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.45,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.15,
+       "faz": "move",
+       "para": [
+        0.6,
+        0.2346
+       ],
+       "dur": 5.68,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "s65",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.4115,
+     "texto": {
+      "en": "JUNE 1965",
+      "pt": "JUN 1965"
+     },
+     "tam": 35,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 4.15,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.15,
+       "faz": "move",
+       "para": [
+        0.8,
+        0.4115
+       ],
+       "dur": 5.68,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 4.15,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.5
+     ],
+     "dur": 5.68
+    }
+   ],
+   "rotas": [
+    [
+     [
+      [
+       178.632,
+       1056.0
+      ],
+      [
+       429.948,
+       1016.0
+      ],
+      [
+       681.264,
+       967.296
+      ]
+     ],
+     4.5,
+     5.279999999999999
+    ]
+   ]
+  },
+  {
+   "em": 9.83,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T3 But a storm takes the sail, then the rudder. (tracos de tinta; a vela e o leme voam; Pipo segura o chapeu)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "barquinho",
+     "tipo": "ata_barquinho6",
+     "x": 0.5154,
+     "y": 0.5308,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.04,
+       "faz": "muda",
+       "prop": "vela",
+       "para": 0.0,
+       "dur": 0.04
+      },
+      {
+       "em": 12.08,
+       "faz": "muda",
+       "prop": "leme",
+       "para": 0.0,
+       "dur": 0.04
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "gira": 1.0
+    },
+    {
+     "id": "vela",
+     "tipo": "ata_pano",
+     "x": 0.5339,
+     "y": 0.4527,
+     "escala": 1.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.83,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 11.04,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 11.04,
+       "faz": "move",
+       "para": [
+        0.8615,
+        0.3462
+       ],
+       "dur": 0.7,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "qual": "vela"
+    },
+    {
+     "id": "leme",
+     "tipo": "ata_pano",
+     "x": 0.4043,
+     "y": 0.5308,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.83,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 12.08,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 12.08,
+       "faz": "move",
+       "para": [
+        0.1385,
+        0.5923
+       ],
+       "dur": 0.5,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "qual": "leme"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7308,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 1.2,
+     "boca": "triste",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -172,
+       -205
+      ],
+      [
+       172,
+       -205
+      ]
+     ],
+     "vai_maos": [
+      6,
+      0,
+      6
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 11.04,
+     "faz": "treme",
+     "forca": 12,
+     "dur": 0.5
+    }
+   ],
+   "tom": "tempestade"
+  },
+  {
+   "em": 12.55,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T4 So they drift eight days (barquinho sem vela em zigue-zague; contador de dias; Pipo se abana com o chapeu)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "astro",
+     "tipo": "ata_astro",
+     "x": 0.2462,
+     "y": 0.4154,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "barquinho",
+     "tipo": "ata_barquinho6",
+     "x": 0.4385,
+     "y": 0.5231,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.55,
+       "faz": "move",
+       "para": [
+        0.5769,
+        0.5
+       ],
+       "dur": 1.69,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "vela": 0.0,
+     "leme": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7308,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": null,
+     "sobrancelha": 0.1,
+     "boca": "triste",
+     "palpebra": 0.5,
+     "maos": [
+      [
+       -165,
+       150
+      ],
+      [
+       205,
+       40
+      ]
+     ],
+     "vai_maos": [
+      0,
+      40,
+      2.6
+     ]
+    },
+    {
+     "id": "chapeu_leque",
+     "tipo": "ata_chapeu_mao",
+     "x": 0.78,
+     "y": 0.7877,
+     "escala": 0.1977,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "bal": [
+      50,
+      2.6
+     ]
+    },
+    {
+     "id": "t_8d",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2346,
+     "texto": {
+      "en": "8 DAYS ADRIFT",
+      "pt": "8 DIAS À DERIVA"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 12.75,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont0",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 1",
+      "pt": "DIA 1"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 12.55,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 12.74,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont1",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 2",
+      "pt": "DIA 2"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 12.74,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 12.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont2",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 3",
+      "pt": "DIA 3"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 12.94,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 13.13,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont3",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 4",
+      "pt": "DIA 4"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 13.13,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 13.32,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont4",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 5",
+      "pt": "DIA 5"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 13.32,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 13.51,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont5",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 6",
+      "pt": "DIA 6"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 13.51,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 13.71,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont6",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 7",
+      "pt": "DIA 7"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 13.71,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 13.9,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont7",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "DAY 8",
+      "pt": "DIA 8"
+     },
+     "tam": 40,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 13.9,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 1000.0,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "rotas": [
+    [
+     [
+      [
+       224.316,
+       1107.648
+      ],
+      [
+       307.368,
+       989.568
+      ],
+      [
+       373.896,
+       1078.08
+      ],
+      [
+       440.31600000000003,
+       974.7840000000001
+      ],
+      [
+       515.052,
+       1048.704
+      ],
+      [
+       589.8960000000001,
+       960.0
+      ],
+      [
+       623.052,
+       960.0
+      ]
+     ],
+     12.55,
+     1.6899999999999995
+    ]
+   ]
+  },
+  {
+   "em": 14.24,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T5 to Ata: an island where nobody lives (a ilha sobe do mapa com um X; o zoom fecha nela; Pipo aponta)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.48,
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "ata_ilha_alta",
+     "x": 0.7462,
+     "y": 0.4992,
+     "escala": 0.82,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.24,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.7
+      },
+      {
+       "em": 15.82,
+       "faz": "muda",
+       "prop": "x_",
+       "para": 1.0,
+       "dur": 0.3,
+       "som": "x"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "barquinho",
+     "tipo": "ata_barquinho6",
+     "x": 0.5538,
+     "y": 0.5454,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.24,
+       "faz": "move",
+       "para": [
+        0.6346,
+        0.5338
+       ],
+       "dur": 2.68,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "vela": 0.0,
+     "leme": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8269,
+     "y": 0.7164,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "palpebra": 0.0,
+     "aponta_para": [
+      -0.55,
+      -1.0
+     ]
+    },
+    {
+     "id": "t_ata",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2146,
+     "texto": {
+      "en": "'ATA · NOBODY LIVES HERE",
+      "pt": "'ATA · NINGUÉM MORA AQUI"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 15.29,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 14.24,
+       "faz": "move",
+       "para": [
+        0.66,
+        0.3083
+       ],
+       "dur": 2.68,
+       "curva": "suave"
+      },
+      {
+       "em": 14.24,
+       "faz": "escala",
+       "para": 0.7222,
+       "dur": 2.68,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.24,
+     "faz": "zoom",
+     "para": 1.8,
+     "dur": 2.68
+    },
+    {
+     "em": 14.24,
+     "faz": "pan",
+     "para": [
+      0.66,
+      0.5
+     ],
+     "dur": 2.68
+    }
+   ],
+   "limpo": true
+  },
+  {
+   "em": 16.92,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:costa (pedras na linha d'agua sob o paredao de 'Ata)",
+   "liga_com": "T6 No grown-ups. No way home. Could you last a week? (os seis pequenos diante do paredao; Pipo olha para os lados)",
+   "deriva": 0.0,
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "pedra_m5",
+     "tipo": "ata_pedra",
+     "x": 0.13,
+     "y": 0.7489,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "m6",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.6278,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "black_power",
+     "roupa": "#F2EAD6",
+     "calca": "#3E5A3A",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "cima"
+    },
+    {
+     "id": "m5",
+     "tipo": "humano",
+     "x": 0.13,
+     "y": 0.6928,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "arrepiado",
+     "roupa": "#D8A84A",
+     "calca": "#2A3A55",
+     "manga": "regata",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "cansado",
+     "olhar": "baixo"
+    },
+    {
+     "id": "m4",
+     "tipo": "humano",
+     "x": 0.71,
+     "y": 0.7028,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "raspado",
+     "roupa": "#7C9A8E",
+     "calca": "#E8DCBA",
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "dir"
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.59,
+     "y": 0.7078,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "bracos_cruzados",
+     "expressao": "nervoso",
+     "olhar": "cima"
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.43,
+     "y": 0.7304,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "cima",
+     "mao_d": [
+      45,
+      -300
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.275,
+     "y": 0.7554,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "cima"
+    },
+    {
+     "id": "pedra_pipo",
+     "tipo": "ata_pedra",
+     "x": 0.86,
+     "y": 0.915,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#6F6252"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.8783,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.27,
+       "faz": "pula",
+       "altura": 70
+      },
+      {
+       "em": 17.92,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 19.12,
+       "faz": "olha",
+       "para": "esq"
+      },
+      {
+       "em": 20.97,
+       "faz": "olha",
+       "para": "camera"
+      },
+      {
+       "em": 21.169999999999998,
+       "faz": "sobrancelha",
+       "para": 1.2
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.9,
+     "boca": "reta",
+     "palpebra": 0.15
+    },
+    {
+     "id": "s8",
+     "tipo": "texto",
+     "x": 0.76,
+     "y": 0.385,
+     "texto": {
+      "en": "DAY 8",
+      "pt": "DIA 8"
+     },
+     "tam": 50,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 16.92,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 16.92,
+       "faz": "move",
+       "para": [
+        0.7261,
+        0.45
+       ],
+       "dur": 4.94,
+       "curva": "suave"
+      },
+      {
+       "em": 16.92,
+       "faz": "escala",
+       "para": 0.8696,
+       "dur": 4.94,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.92,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 4.94
+    },
+    {
+     "em": 16.92,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 4.94
+    }
+   ],
+   "tom": "nublado"
+  },
+  {
+   "em": 21.86,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:horta (fundo da cratera: bananeiras, troncos ocos, galinheiro)",
+   "liga_com": "T7 So they catch rain in hollow tree trunks, find wild chickens, and plant a garden. (agua enchendo os troncos; galinhas; mudas de bananeira)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.46,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "chuva",
+     "tipo": "ata_chuva",
+     "x": 0.5,
+     "y": 0.7812,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.98,
+       "faz": "muda",
+       "prop": "u",
+       "para": 0.0,
+       "dur": 0.6
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "banan0",
+     "tipo": "ata_bananeira",
+     "x": 0.7731,
+     "y": 0.7292,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 200
+    },
+    {
+     "id": "banan1",
+     "tipo": "ata_bananeira",
+     "x": 0.8565,
+     "y": 0.7323,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 188
+    },
+    {
+     "id": "banan2",
+     "tipo": "ata_bananeira",
+     "x": 0.9398,
+     "y": 0.7292,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 200
+    },
+    {
+     "id": "m5",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6658,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "arrepiado",
+     "roupa": "#D8A84A",
+     "calca": "#2A3A55",
+     "manga": "regata",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "baixo",
+     "mao_e": [
+      94,
+      257
+     ],
+     "mao_d": [
+      163,
+      242
+     ],
+     "vai_d": [
+      0,
+      14,
+      1.6
+     ]
+    },
+    {
+     "id": "pernas5",
+     "tipo": "ata_pernas_joelho",
+     "x": 0.7315,
+     "y": 0.763,
+     "escala": 0.5519,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "calca": "#2A3A55"
+    },
+    {
+     "id": "muda",
+     "tipo": "ata_muda",
+     "x": 0.7981,
+     "y": 0.7656,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "troncos",
+     "tipo": "ata_troncos",
+     "x": 0.4213,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 22.69,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 2.2
+      },
+      {
+       "em": 25.98,
+       "faz": "muda",
+       "prop": "pingos",
+       "para": 0.0,
+       "dur": 0.6
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.1
+    },
+    {
+     "id": "m4",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.6579,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 24.26,
+       "faz": "move",
+       "para": [
+        0.6185,
+        0.6579
+       ],
+       "dur": 1.6,
+       "curva": "linear"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "raspado",
+     "roupa": "#7C9A8E",
+     "calca": "#E8DCBA",
+     "pose": "correndo",
+     "passo": true,
+     "expressao": "gargalhada",
+     "olhar": "dir",
+     "mao_d": [
+      175,
+      120
+     ],
+     "mao_e": [
+      30,
+      150
+     ],
+     "vai_d": [
+      0,
+      30,
+      3
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "galinha0",
+     "tipo": "ata_galinha",
+     "x": 0.5556,
+     "y": 0.8281,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.36,
+       "faz": "move",
+       "para": [
+        0.6574,
+        0.8281
+       ],
+       "dur": 1.7,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#F4EBD0"
+    },
+    {
+     "id": "galinha1",
+     "tipo": "ata_galinha",
+     "x": 0.6435,
+     "y": 0.8099,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.46,
+       "faz": "move",
+       "para": [
+        0.7454,
+        0.8099
+       ],
+       "dur": 1.7,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#C98A4B"
+    },
+    {
+     "id": "galinha2",
+     "tipo": "ata_galinha",
+     "x": 0.7176,
+     "y": 0.8385,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.56,
+       "faz": "move",
+       "para": [
+        0.8194,
+        0.8385
+       ],
+       "dur": 1.7,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#F4EBD0"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2446,
+     "y": 0.7902,
+     "escala": 0.2471,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 0.5,
+     "boca": "o",
+     "palpebra": 0.0
+    },
+    {
+     "id": "gota0",
+     "tipo": "ata_gota",
+     "x": 0.2446,
+     "y": 0.6311,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.86,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 22.79,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 22.79,
+       "faz": "move",
+       "para": [
+        0.2446,
+        0.7874
+       ],
+       "dur": 0.5,
+       "curva": "linear"
+      },
+      {
+       "em": 23.31,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "gota1",
+     "tipo": "ata_gota",
+     "x": 0.2446,
+     "y": 0.6311,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.86,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 23.54,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 23.54,
+       "faz": "move",
+       "para": [
+        0.2446,
+        0.7874
+       ],
+       "dur": 0.5,
+       "curva": "linear"
+      },
+      {
+       "em": 24.06,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "gota2",
+     "tipo": "ata_gota",
+     "x": 0.2446,
+     "y": 0.6311,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.86,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 24.29,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 24.29,
+       "faz": "move",
+       "para": [
+        0.2446,
+        0.7874
+       ],
+       "dur": 0.5,
+       "curva": "linear"
+      },
+      {
+       "em": 24.81,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "cont0",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 1",
+      "pt": "MÊS 1"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 21.86,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 22.99,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 21.86,
+       "faz": "move",
+       "para": [
+        0.74,
+        0.4115
+       ],
+       "dur": 5.13,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont1",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 2",
+      "pt": "MÊS 2"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 22.99,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 24.13,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 21.86,
+       "faz": "move",
+       "para": [
+        0.74,
+        0.4115
+       ],
+       "dur": 5.13,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont2",
+     "tipo": "texto",
+     "x": 0.66,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 3",
+      "pt": "MÊS 3"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 24.13,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 1000.0,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 21.86,
+       "faz": "move",
+       "para": [
+        0.74,
+        0.4115
+       ],
+       "dur": 5.13,
+       "curva": "suave"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 21.86,
+     "faz": "pan",
+     "para": [
+      0.54,
+      0.5
+     ],
+     "dur": 5.13
+    }
+   ],
+   "tom": "chuva",
+   "sol_em": 25.98
+  },
+  {
+   "em": 26.99,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T8 But fire takes forever (close: o menino esfrega dois gravetos, so fumacinha; Pipo ansiosa)",
+   "deriva": 0.0,
+   "zoom": 1.8,
+   "cx": 0.525,
+   "cy": 0.577,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7771,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 0.0,
+     "falha": 1.0
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.4676,
+     "y": 0.6704,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "dir",
+     "mao_e": [
+      83,
+      180
+     ],
+     "mao_d": [
+      118,
+      170
+     ],
+     "vai_e": [
+      24,
+      0,
+      5
+     ],
+     "vai_d": [
+      24,
+      0,
+      5
+     ],
+     "mao_tipo": "punho"
+    },
+    {
+     "id": "pernas1",
+     "tipo": "ata_pernas_joelho",
+     "x": 0.4676,
+     "y": 0.8,
+     "escala": 0.736,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "calca": "#4A6A8A"
+    },
+    {
+     "id": "suor",
+     "tipo": "ata_lagrima",
+     "x": 0.4029,
+     "y": 0.6167,
+     "escala": 0.65,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "gravetos",
+     "tipo": "ata_gravetos",
+     "x": 0.5537,
+     "y": 0.7656,
+     "escala": 0.66,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "hz": 5.0,
+     "amp": 26
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7306,
+     "y": 0.7709,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 1.1,
+     "boca": "triste",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -105,
+       -45
+      ],
+      [
+       105,
+       -45
+      ]
+     ],
+     "vai_maos": [
+      3,
+      0,
+      7
+     ]
+    }
+   ],
+   "tom": "rosa"
+  },
+  {
+   "em": 28.68,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T9 one boy rubs two sticks until it finally catches (a primeira chama; Pipo vibra)",
+   "deriva": 0.0,
+   "zoom": 1.8,
+   "cx": 0.525,
+   "cy": 0.577,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7771,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 30.98,
+       "faz": "muda",
+       "prop": "chama",
+       "para": 0.8,
+       "dur": 0.5,
+       "som": "tesouro"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 0.0,
+     "falha": 1.0
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.4676,
+     "y": 0.6704,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.080000000000002,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "dir",
+     "mao_e": [
+      83,
+      180
+     ],
+     "mao_d": [
+      118,
+      170
+     ],
+     "vai_e": [
+      24,
+      0,
+      5
+     ],
+     "vai_d": [
+      24,
+      0,
+      5
+     ],
+     "mao_tipo": "punho"
+    },
+    {
+     "id": "pernas1",
+     "tipo": "ata_pernas_joelho",
+     "x": 0.4676,
+     "y": 0.8,
+     "escala": 0.736,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "calca": "#4A6A8A"
+    },
+    {
+     "id": "suor",
+     "tipo": "ata_lagrima",
+     "x": 0.4029,
+     "y": 0.6167,
+     "escala": 0.65,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "gravetos",
+     "tipo": "ata_gravetos",
+     "x": 0.5537,
+     "y": 0.7656,
+     "escala": 0.66,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 30.08,
+       "faz": "muda",
+       "prop": "brasa",
+       "para": 1.0,
+       "dur": 0.7
+      },
+      {
+       "em": 31.18,
+       "faz": "muda",
+       "prop": "amp",
+       "para": 6,
+       "dur": 0.2
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "hz": 5.0,
+     "amp": 26
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7306,
+     "y": 0.7709,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.13,
+       "faz": "pula",
+       "altura": 55
+      },
+      {
+       "em": 31.58,
+       "faz": "pula",
+       "altura": 40
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -190,
+       -40
+      ],
+      [
+       190,
+       -40
+      ]
+     ],
+     "vai_maos": [
+      10,
+      18,
+      4
+     ]
+    }
+   ],
+   "tom": "rosa"
+  },
+  {
+   "em": 31.76,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T10 So they keep it burning. For over a year. (dia e noite; as manchas pretas surgem; Pipo cochila e acorda)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 32.26,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 2.53
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0,
+     "pts": [
+      [
+       0,
+       0,
+       1.0
+      ],
+      [
+       100,
+       -55,
+       0.8
+      ],
+      [
+       75,
+       40,
+       0.8
+      ],
+      [
+       -6,
+       152,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "m6",
+     "tipo": "humano",
+     "x": 0.2615,
+     "y": 0.6336,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.76,
+       "faz": "move",
+       "para": [
+        0.3171,
+        0.6336
+       ],
+       "dur": 3.53,
+       "curva": "suave"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "black_power",
+     "roupa": "#F2EAD6",
+     "calca": "#3E5A3A",
+     "pose": "em_pe",
+     "passo": true,
+     "expressao": "neutro",
+     "olhar": "dir",
+     "mao_e": [
+      -70,
+      40
+     ],
+     "mao_d": [
+      90,
+      40
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "lenha6",
+     "tipo": "ata_lenha",
+     "x": 0.2652,
+     "y": 0.6693,
+     "escala": 0.65,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.76,
+       "faz": "move",
+       "para": [
+        0.3208,
+        0.6693
+       ],
+       "dur": 3.53,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6627,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_e": [
+      72,
+      198
+     ],
+     "mao_d": [
+      174,
+      190
+     ],
+     "vai_d": [
+      0,
+      22,
+      1.2
+     ],
+     "vai_e": [
+      0,
+      22,
+      1.2
+     ]
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7771,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 1.0
+    },
+    {
+     "id": "lenha1",
+     "tipo": "ata_lenha",
+     "x": 0.5139,
+     "y": 0.7385,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "n": 2
+    },
+    {
+     "id": "pedra",
+     "tipo": "ata_pedra",
+     "x": 0.7615,
+     "y": 0.7923,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7615,
+     "y": 0.7556,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 32.14,
+       "faz": "palpebra",
+       "para": 1.0,
+       "dur": 0.15
+      },
+      {
+       "em": 32.61,
+       "faz": "palpebra",
+       "para": 0.1,
+       "dur": 0.15
+      },
+      {
+       "em": 33.31,
+       "faz": "palpebra",
+       "para": 1.0,
+       "dur": 0.15
+      },
+      {
+       "em": 33.78,
+       "faz": "palpebra",
+       "para": 0.1,
+       "dur": 0.15
+      },
+      {
+       "em": 34.49,
+       "faz": "palpebra",
+       "para": 1.0,
+       "dur": 0.15
+      },
+      {
+       "em": 34.96,
+       "faz": "palpebra",
+       "para": 0.1,
+       "dur": 0.15
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "palpebra": 0.1
+    },
+    {
+     "id": "t_fire",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2346,
+     "texto": {
+      "en": "FIRE: LIT FOR 1+ YEAR",
+      "pt": "FOGO ACESO 1+ ANO"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 31.96,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont0",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 4",
+      "pt": "MÊS 4"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 31.76,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 32.06,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont1",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 5",
+      "pt": "MÊS 5"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 32.06,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 32.37,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont2",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 6",
+      "pt": "MÊS 6"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 32.37,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 32.67,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont3",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 7",
+      "pt": "MÊS 7"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 32.67,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 32.97,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont4",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 8",
+      "pt": "MÊS 8"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 32.97,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 33.27,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont5",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 9",
+      "pt": "MÊS 9"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 33.27,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 33.58,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont6",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 10",
+      "pt": "MÊS 10"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 33.58,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 33.88,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont7",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 11",
+      "pt": "MÊS 11"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 33.88,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 34.18,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont8",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 12",
+      "pt": "MÊS 12"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 34.18,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 34.49,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "cont9",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "MONTH 13",
+      "pt": "MÊS 13"
+     },
+     "tam": 37,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 34.49,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 1000.0,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 32.05,
+     "faz": "brilho",
+     "para": 0.62,
+     "dur": 0.26
+    },
+    {
+     "em": 32.56,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.26
+    },
+    {
+     "em": 33.23,
+     "faz": "brilho",
+     "para": 0.62,
+     "dur": 0.26
+    },
+    {
+     "em": 33.74,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.26
+    },
+    {
+     "em": 34.41,
+     "faz": "brilho",
+     "para": 0.62,
+     "dur": 0.26
+    },
+    {
+     "em": 34.91,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.26
+    }
+   ],
+   "ciclo": [
+    31.76,
+    1.1766666666666659
+   ],
+   "tom": "dourado"
+  },
+  {
+   "em": 35.29,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:horta (fundo da cratera: bananeiras, troncos ocos, galinheiro)",
+   "liga_com": "T11 But the real danger is each other (dois nariz com nariz puxando uma banana; Pipo tapa os olhos com o chapeu e espia)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "banan0",
+     "tipo": "ata_bananeira",
+     "x": 0.7037,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "banan1",
+     "tipo": "ata_bananeira",
+     "x": 0.7963,
+     "y": 0.6958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 178
+    },
+    {
+     "id": "banan2",
+     "tipo": "ata_bananeira",
+     "x": 0.8843,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "troncos",
+     "tipo": "ata_troncos",
+     "x": 0.1898,
+     "y": 0.6927,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 1.0,
+     "pingos": 0.0
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.3538,
+     "y": 0.6627,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "dir",
+     "rot": 6,
+     "mao_d": [
+      140,
+      -6
+     ],
+     "vai_d": [
+      26,
+      0,
+      3
+     ],
+     "mao_e": [
+      -140,
+      70
+     ]
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.6462,
+     "y": 0.6627,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "esq",
+     "rot": -6,
+     "mao_e": [
+      -140,
+      -6
+     ],
+     "vai_e": [
+      26,
+      0,
+      3
+     ],
+     "mao_d": [
+      140,
+      70
+     ]
+    },
+    {
+     "id": "banana",
+     "tipo": "ata_banana",
+     "x": 0.5,
+     "y": 0.6573,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 35.59,
+       "faz": "move",
+       "para": [
+        0.4889,
+        0.6573
+       ],
+       "dur": 0.3,
+       "curva": "suave"
+      },
+      {
+       "em": 36.19,
+       "faz": "move",
+       "para": [
+        0.513,
+        0.6573
+       ],
+       "dur": 0.3,
+       "curva": "suave"
+      },
+      {
+       "em": 36.79,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.6573
+       ],
+       "dur": 0.3,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7846,
+     "y": 0.7941,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": null,
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -175,
+       -130
+      ],
+      [
+       175,
+       -130
+      ]
+     ]
+    },
+    {
+     "id": "chapeu_olhos",
+     "tipo": "ata_chapeu_mao",
+     "x": 0.7846,
+     "y": 0.7748,
+     "escala": 0.2471,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 36.79,
+       "faz": "move",
+       "para": [
+        0.7846,
+        0.7592
+       ],
+       "dur": 0.25,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    }
+   ]
+  },
+  {
+   "em": 37.84,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:horta (fundo da cratera: bananeiras, troncos ocos, galinheiro)",
+   "liga_com": "T12 Six teens, one rock, zero privacy (o zoom abre: seis apertados na cratera; Pipo espremida olha para a camera)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "elementos": [
+    {
+     "id": "banan0",
+     "tipo": "ata_bananeira",
+     "x": 0.7037,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "banan1",
+     "tipo": "ata_bananeira",
+     "x": 0.7963,
+     "y": 0.6958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 178
+    },
+    {
+     "id": "banan2",
+     "tipo": "ata_bananeira",
+     "x": 0.8843,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "troncos",
+     "tipo": "ata_troncos",
+     "x": 0.1898,
+     "y": 0.6927,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 1.0,
+     "pingos": 0.0
+    },
+    {
+     "id": "m6",
+     "tipo": "humano",
+     "x": 0.4269,
+     "y": 0.5797,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "black_power",
+     "roupa": "#F2EAD6",
+     "calca": "#3E5A3A",
+     "pose": "maos_na_cabeca",
+     "expressao": "nervoso",
+     "olhar": "camera"
+    },
+    {
+     "id": "tronco5",
+     "tipo": "ata_tronco_seco",
+     "x": 0.7308,
+     "y": 0.7808,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "m5",
+     "tipo": "humano",
+     "x": 0.7308,
+     "y": 0.6836,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "arrepiado",
+     "roupa": "#D8A84A",
+     "calca": "#2A3A55",
+     "manga": "regata",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "cansado",
+     "olhar": "camera"
+    },
+    {
+     "id": "m4",
+     "tipo": "humano",
+     "x": 0.6346,
+     "y": 0.6566,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "raspado",
+     "roupa": "#7C9A8E",
+     "calca": "#E8DCBA",
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "esq"
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.6973,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "esq",
+     "mao_e": [
+      -56,
+      5
+     ],
+     "vai_e": [
+      18,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.3538,
+     "y": 0.7012,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "dir",
+     "mao_d": [
+      56,
+      -5
+     ],
+     "vai_d": [
+      18,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.2154,
+     "y": 0.6973,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "banana",
+     "tipo": "ata_banana",
+     "x": 0.4269,
+     "y": 0.697,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7846,
+     "y": 0.8402,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 39.86,
+       "faz": "pula",
+       "altura": 30
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.3,
+     "boca": "reta",
+     "palpebra": 0.2,
+     "maos": [
+      [
+       -80,
+       120
+      ],
+      [
+       80,
+       120
+      ]
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 37.84,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 3.23
+    },
+    {
+     "em": 37.84,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 3.23
+    }
+   ]
+  },
+  {
+   "em": 41.07,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T13 So the rule: two boys fight, they go to opposite ends, then come back and say sorry. (ilha vista de cima; duas trilhas; relogio; aperto de maos)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "ata_ilha_cima",
+     "x": 0.5,
+     "y": 0.5938,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 43.14,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.7,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "token_m2",
+     "tipo": "ata_boneco",
+     "x": 0.463,
+     "y": 0.6172,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.14,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 43.14,
+       "faz": "muda",
+       "prop": "dir",
+       "para": -1,
+       "dur": 0.05
+      },
+      {
+       "em": 43.14,
+       "faz": "move",
+       "para": [
+        0.3102,
+        0.6172
+       ],
+       "dur": 1.7,
+       "curva": "suave"
+      },
+      {
+       "em": 44.84,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 0.0,
+       "dur": 0.1
+      },
+      {
+       "em": 45.02,
+       "faz": "muda",
+       "prop": "dir",
+       "para": 1,
+       "dur": 0.05
+      },
+      {
+       "em": 45.07,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 45.07,
+       "faz": "move",
+       "para": [
+        0.463,
+        0.6172
+       ],
+       "dur": 0.64,
+       "curva": "suave"
+      },
+      {
+       "em": 45.71,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 0.0,
+       "dur": 0.1
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#6B7F3A",
+     "dir": 1,
+     "anda": 0.0
+    },
+    {
+     "id": "token_m3",
+     "tipo": "ata_boneco",
+     "x": 0.5463,
+     "y": 0.6172,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.14,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 43.14,
+       "faz": "muda",
+       "prop": "dir",
+       "para": 1,
+       "dur": 0.05
+      },
+      {
+       "em": 43.14,
+       "faz": "move",
+       "para": [
+        0.6991,
+        0.6172
+       ],
+       "dur": 1.7,
+       "curva": "suave"
+      },
+      {
+       "em": 44.84,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 0.0,
+       "dur": 0.1
+      },
+      {
+       "em": 45.02,
+       "faz": "muda",
+       "prop": "dir",
+       "para": -1,
+       "dur": 0.05
+      },
+      {
+       "em": 45.07,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 1.0,
+       "dur": 0.1
+      },
+      {
+       "em": 45.07,
+       "faz": "move",
+       "para": [
+        0.5463,
+        0.6172
+       ],
+       "dur": 0.64,
+       "curva": "suave"
+      },
+      {
+       "em": 45.71,
+       "faz": "muda",
+       "prop": "anda",
+       "para": 0.0,
+       "dur": 0.1
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#B5452B",
+     "dir": -1,
+     "anda": 0.0
+    },
+    {
+     "id": "relogio",
+     "tipo": "ata_relogio",
+     "x": 0.2615,
+     "y": 0.7308,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.94,
+       "faz": "muda",
+       "prop": "horas",
+       "para": 4.0,
+       "dur": 1.13,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7731,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 45.93,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "palpebra": 0.0
+    },
+    {
+     "id": "pipo_palmas",
+     "tipo": "pipo",
+     "x": 0.7731,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 41.07,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 45.93,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 46.03,
+       "faz": "pula",
+       "altura": 45
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.9,
+     "boca": "sorriso",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -62,
+       45
+      ],
+      [
+       62,
+       45
+      ]
+     ],
+     "vai_maos": [
+      34,
+      0,
+      3.4
+     ]
+    },
+    {
+     "id": "t_rule",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2462,
+     "texto": {
+      "en": "FIGHT = SPLIT UP,\nTHEN SORRY",
+      "pt": "BRIGOU = SEPARA,\nDEPOIS DESCULPA"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 41.47,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "areia": 1420,
+   "limpo": true
+  },
+  {
+   "em": 46.67,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T14 But one day, a boy falls from a cliff and breaks his leg. (escorrega na borda e sai do quadro por baixo; so poeira)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7188,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 0.8
+    },
+    {
+     "id": "m4",
+     "tipo": "humano",
+     "x": 0.2269,
+     "y": 0.6336,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.43,
+       "faz": "move",
+       "para": [
+        0.5185,
+        0.6336
+       ],
+       "dur": 1.4,
+       "curva": "suave"
+      },
+      {
+       "em": 48.23,
+       "faz": "expressao",
+       "para": "nervoso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "raspado",
+     "roupa": "#7C9A8E",
+     "calca": "#E8DCBA",
+     "pose": "correndo",
+     "passo": true,
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.463,
+     "y": 0.6641,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 48.48,
+       "faz": "move",
+       "para": [
+        0.6944,
+        0.6641
+       ],
+       "dur": 1.5,
+       "curva": "suave"
+      },
+      {
+       "em": 48.23,
+       "faz": "expressao",
+       "para": "surpreso"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "correndo",
+     "passo": true,
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.6528,
+     "y": 0.6496,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 46.87,
+       "faz": "move",
+       "para": [
+        0.8565,
+        0.6621
+       ],
+       "dur": 1.31,
+       "curva": "linear"
+      },
+      {
+       "em": 48.18,
+       "faz": "expressao",
+       "para": "nervoso"
+      },
+      {
+       "em": 48.18,
+       "faz": "pose",
+       "para": "maos_na_cabeca"
+      },
+      {
+       "em": 48.18,
+       "faz": "gira",
+       "para": 28,
+       "dur": 0.35
+      },
+      {
+       "em": 48.18,
+       "faz": "move",
+       "para": [
+        0.9352,
+        0.7246
+       ],
+       "dur": 0.3,
+       "curva": "linear"
+      },
+      {
+       "em": 48.48,
+       "faz": "move",
+       "para": [
+        0.963,
+        1.1725
+       ],
+       "dur": 0.45,
+       "curva": "linear"
+      },
+      {
+       "em": 48.98,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "pose": "em_pe",
+     "passo": true,
+     "expressao": "feliz",
+     "olhar": "dir",
+     "flutua": "queda fora de quadro",
+     "sombra": false
+    },
+    {
+     "id": "poeira",
+     "tipo": "ata_poeira",
+     "x": 0.8796,
+     "y": 0.8021,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 48.33,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3231,
+     "y": 0.7902,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 48.28,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "palpebra": 0.1
+    },
+    {
+     "id": "pipo_susto",
+     "tipo": "pipo",
+     "x": 0.3231,
+     "y": 0.7902,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 46.67,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 48.28,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 48.33,
+       "faz": "pula",
+       "altura": 35
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "palpebra": 0.0,
+     "maos": [
+      [
+       -40,
+       -28
+      ],
+      [
+       40,
+       -28
+      ]
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "em": 46.67,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.5
+     ],
+     "dur": 2.11
+    }
+   ],
+   "tom": "rosa"
+  },
+  {
+   "em": 50.36,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:horta (fundo da cratera: bananeiras, troncos ocos, galinheiro)",
+   "liga_com": "T15 So the others carry him up and splint it with sticks and leaves. (gravetos e folhas amarrados na perna; polegar para cima; Pipo estende uma folha)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "banan0",
+     "tipo": "ata_bananeira",
+     "x": 0.7037,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "banan1",
+     "tipo": "ata_bananeira",
+     "x": 0.7963,
+     "y": 0.6958,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 178
+    },
+    {
+     "id": "banan2",
+     "tipo": "ata_bananeira",
+     "x": 0.8843,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "alt": 190
+    },
+    {
+     "id": "troncos",
+     "tipo": "ata_troncos",
+     "x": 0.1898,
+     "y": 0.6927,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 1.0,
+     "pingos": 0.0
+    },
+    {
+     "id": "tronco2",
+     "tipo": "ata_tronco_seco",
+     "x": 0.5046,
+     "y": 0.7802,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.6574,
+     "y": 0.6622,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "esq",
+     "mao_e": [
+      -170,
+      20
+     ],
+     "mao_d": [
+      60,
+      30
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "folha_a",
+     "tipo": "ata_folha",
+     "x": 0.6267,
+     "y": 0.6823,
+     "escala": 0.65,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "ang": -0.5
+    },
+    {
+     "id": "folha_b",
+     "tipo": "ata_folha",
+     "x": 0.6676,
+     "y": 0.6723,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "ang": 0.4
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.5046,
+     "y": 0.6506,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 53.36,
+       "faz": "expressao",
+       "para": "feliz"
+      },
+      {
+       "em": 53.46,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "camera",
+     "permite_sobre_rosto": true,
+     "mao_e": [
+      -150,
+      110
+     ],
+     "mao_d": [
+      130,
+      130
+     ]
+    },
+    {
+     "id": "m2_joinha",
+     "tipo": "humano",
+     "x": 0.5046,
+     "y": 0.6506,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 50.36,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 53.46,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "mao_e": [
+      -150,
+      110
+     ],
+     "mao_d": [
+      165,
+      -40
+     ],
+     "mao_tipo": "aponta",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.2704,
+     "y": 0.6673,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "dir",
+     "mao_e": [
+      113,
+      195
+     ],
+     "mao_d": [
+      181,
+      168
+     ],
+     "vai_d": [
+      14,
+      8,
+      2.2
+     ]
+    },
+    {
+     "id": "pernas1",
+     "tipo": "ata_pernas_joelho",
+     "x": 0.2704,
+     "y": 0.7969,
+     "escala": 0.736,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "calca": "#4A6A8A"
+    },
+    {
+     "id": "tala",
+     "tipo": "ata_pernas_tala",
+     "x": 0.5046,
+     "y": 0.7802,
+     "escala": 0.736,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 51.68,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0,
+       "som": "pergaminho"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "esp": -1,
+     "u": 0.0,
+     "calca": "#C9B48A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7885,
+     "y": 0.7902,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "acessorio": "canotier",
+     "sobrancelha": 0.6,
+     "boca": "sorriso",
+     "palpebra": 0.1,
+     "aponta_para": [
+      -1.0,
+      -0.15
+     ]
+    },
+    {
+     "id": "folha_pipo",
+     "tipo": "ata_folha",
+     "x": 0.7249,
+     "y": 0.7938,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "ang": -0.9
+    }
+   ]
+  },
+  {
+   "em": 53.87,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "mapa: mar de pergaminho com ilhas, rosa dos ventos e rota pontilhada",
+   "liga_com": "T16 And that fire? Fifteen months in, a fishing captain (fumaca na ilha; o barco de pesca chega pela rota; Pipo comeca a inchar)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "ilha_ata",
+     "tipo": "ata_ilha_alta",
+     "x": 0.4077,
+     "y": 0.5231,
+     "escala": 0.75,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "fumo": 1.0
+    },
+    {
+     "id": "barco_mapa",
+     "tipo": "ata_barco_mapa",
+     "x": 0.7769,
+     "y": 0.5654,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 54.07,
+       "faz": "move",
+       "para": [
+        0.6269,
+        0.5385
+       ],
+       "dur": 4.51,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7769,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 56.97,
+       "faz": "escala",
+       "para": 0.3163,
+       "dur": 1.81,
+       "curva": "suave"
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "palpebra": 0.0
+    },
+    {
+     "id": "s15",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4192,
+     "texto": {
+      "en": "MONTH 15\nSEPT 1966",
+      "pt": "MÊS 15\nSET 1966"
+     },
+     "tam": 35,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 55.47,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "rotas": [
+    [
+     [
+      [
+       947.052,
+       1137.2160000000001
+      ],
+      [
+       839.052,
+       1085.568
+      ],
+      [
+       677.052,
+       1033.92
+      ]
+     ],
+     53.269999999999996,
+     5.010000000000005
+    ]
+   ],
+   "limpo": true
+  },
+  {
+   "em": 58.88,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:costa (pedras na linha d'agua sob o paredao de 'Ata)",
+   "liga_com": "T17 sees burned patches on the cliffs (binoculo; anel nas manchas do alto; Pipo INCHA e ESTOURA)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.4185,
+     "y": 0.4198,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 59.07,
+       "faz": "muda",
+       "prop": "anel",
+       "para": 1.0,
+       "dur": 0.35,
+       "som": "x"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "anel": 0.0,
+     "raio": 140
+    },
+    {
+     "id": "cabine",
+     "tipo": "ata_barco_deck",
+     "x": 0.6538,
+     "y": 0.7308,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "parte": "cabine"
+    },
+    {
+     "id": "casco",
+     "tipo": "ata_barco_deck",
+     "x": 0.6538,
+     "y": 0.7308,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "parte": "casco"
+    },
+    {
+     "id": "warner",
+     "tipo": "humano",
+     "x": 0.6538,
+     "y": 0.59,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#A9C4D6",
+     "calca": "#B8A472",
+     "sapato": "#4A3626",
+     "manga": "curta",
+     "bone": "#2B3A67",
+     "bronzeado": true,
+     "bermuda": true,
+     "mao_e": [
+      -62,
+      -205
+     ],
+     "mao_d": [
+      62,
+      -205
+     ],
+     "mao_tipo": "segura"
+    },
+    {
+     "id": "binoculo",
+     "tipo": "ata_binoculo",
+     "x": 0.6538,
+     "y": 0.495,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pedra_pipo",
+     "tipo": "ata_pedra",
+     "x": 0.2308,
+     "y": 0.8231,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#6F6252"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2308,
+     "y": 0.7864,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 59.27,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "acessorio": "canotier",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "palpebra": 0.0
+    },
+    {
+     "id": "t_burn",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2346,
+     "texto": {
+      "en": "BURNED PATCHES = PEOPLE",
+      "pt": "MANCHA QUEIMADA = GENTE"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 59.27,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 59.27,
+     "faz": "treme",
+     "forca": 10,
+     "dur": 0.35
+    }
+   ],
+   "tom": "dourado"
+  },
+  {
+   "em": 60.94,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:costa (pedras na linha d'agua sob o paredao de 'Ata)",
+   "liga_com": "T18 One boy swims out to his boat. All six are alive. (um menino nada ate o barco; cinco acenam do alto; o capitao estende a mao)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.4185,
+     "y": 0.4323,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "m2",
+     "tipo": "humano",
+     "x": 0.2462,
+     "y": 0.356,
+     "escala": 0.368,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 61.14,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 63.64,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 60.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 61.12,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "curto",
+     "roupa": "#6B7F3A",
+     "calca": "#C9B48A",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      150,
+      -330
+     ],
+     "vai_d": [
+      45,
+      0,
+      2.2
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.3231,
+     "y": 0.3602,
+     "escala": 0.368,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 61.36,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 63.74,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 60.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 61.12,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      150,
+      -330
+     ],
+     "vai_d": [
+      45,
+      0,
+      2.35
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m4",
+     "tipo": "humano",
+     "x": 0.4038,
+     "y": 0.356,
+     "escala": 0.368,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 61.58,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 63.84,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 60.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 61.12,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "raspado",
+     "roupa": "#7C9A8E",
+     "calca": "#E8DCBA",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      150,
+      -330
+     ],
+     "vai_d": [
+      45,
+      0,
+      2.5
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m5",
+     "tipo": "humano",
+     "x": 0.4846,
+     "y": 0.3602,
+     "escala": 0.368,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 61.8,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 63.94,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 60.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 61.12,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "arrepiado",
+     "roupa": "#D8A84A",
+     "calca": "#2A3A55",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      150,
+      -330
+     ],
+     "vai_d": [
+      45,
+      0,
+      2.6500000000000004
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m6",
+     "tipo": "humano",
+     "x": 0.5654,
+     "y": 0.356,
+     "escala": 0.368,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 62.02,
+       "faz": "pula",
+       "altura": 24
+      },
+      {
+       "em": 64.04,
+       "faz": "pula",
+       "altura": 30
+      },
+      {
+       "em": 60.94,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.02
+      },
+      {
+       "em": 61.12,
+       "faz": "entra",
+       "jeito": "aparece",
+       "dur": 0.02
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "black_power",
+     "roupa": "#F2EAD6",
+     "calca": "#3E5A3A",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      150,
+      -330
+     ],
+     "vai_d": [
+      45,
+      0,
+      2.8000000000000003
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "cabine",
+     "tipo": "ata_barco_deck",
+     "x": 0.6538,
+     "y": 0.7308,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "parte": "cabine"
+    },
+    {
+     "id": "warner",
+     "tipo": "humano",
+     "x": 0.6538,
+     "y": 0.59,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "rot": -12,
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#A9C4D6",
+     "calca": "#B8A472",
+     "sapato": "#4A3626",
+     "manga": "curta",
+     "bone": "#2B3A67",
+     "bronzeado": true,
+     "bermuda": true,
+     "mao_e": [
+      -215,
+      150
+     ],
+     "mao_d": [
+      70,
+      150
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "casco",
+     "tipo": "ata_barco_deck",
+     "x": 0.6538,
+     "y": 0.7308,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "parte": "casco"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.3462,
+     "y": 0.8281,
+     "escala": 0.736,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 60.94,
+       "faz": "move",
+       "para": [
+        0.4769,
+        0.8281
+       ],
+       "dur": 2.6,
+       "curva": "suave"
+      },
+      {
+       "em": 63.04,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "dir",
+     "mao_d": [
+      95,
+      -330
+     ],
+     "mao_e": [
+      -205,
+      -120
+     ],
+     "vai_e": [
+      40,
+      50,
+      1.4
+     ],
+     "flutua": "nadando",
+     "sombra": false
+    },
+    {
+     "id": "agua",
+     "tipo": "ata_agua",
+     "x": 0.5185,
+     "y": 0.8156,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "w": 800,
+     "alt": 620
+    },
+    {
+     "id": "pedra_pipo",
+     "tipo": "ata_pedra",
+     "x": 0.2077,
+     "y": 0.8231,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "cor": "#6F6252"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2077,
+     "y": 0.7974,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 61.24,
+       "faz": "pula",
+       "altura": 60
+      },
+      {
+       "em": 62.34,
+       "faz": "pula",
+       "altura": 50
+      },
+      {
+       "em": 63.64,
+       "faz": "pula",
+       "altura": 70
+      },
+      {
+       "em": 64.24,
+       "faz": "pula",
+       "altura": 50
+      }
+     ],
+     "forma": "pipoca",
+     "acessorio": "canotier",
+     "sobrancelha": 0.9,
+     "boca": "sorriso",
+     "palpebra": 0.0
+    },
+    {
+     "id": "t_alive",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2308,
+     "texto": {
+      "en": "ALL 6 ALIVE · SEPT 11, 1966",
+      "pt": "OS 6 VIVOS · 11/09/1966"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 63.64,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "tesouro"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "tom": "dourado"
+  },
+  {
+   "em": 65.16,
+   "cenario": "chapado",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "ata:penhasco (topo do penhasco de 'Ata: capim seco, fogueira, manchas queimadas, borda caindo no mar)",
+   "liga_com": "T19 Surprised? Because (volta ao quadro 0; Pipo pipoca pisa numa mancha queimada e ergue a sobrancelha; pergunta na tela; corte seco para T1)",
+   "deriva": 0.0,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "elementos": [
+    {
+     "id": "barco",
+     "tipo": "ata_barco_longe",
+     "x": 0.7796,
+     "y": 0.5458,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "manchas_queimadas",
+     "tipo": "ata_manchas",
+     "x": 0.6537,
+     "y": 0.7307,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "pts": [
+      [
+       0,
+       0,
+       1.0
+      ],
+      [
+       100,
+       -55,
+       0.8
+      ],
+      [
+       75,
+       40,
+       0.8
+      ],
+      [
+       -6,
+       152,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "tipo": "humano",
+     "x": 0.2154,
+     "y": 0.6336,
+     "escala": 0.5519,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 65.16,
+       "faz": "move",
+       "para": [
+        0.2615,
+        0.6336
+       ],
+       "dur": 2.6,
+       "curva": "suave"
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "cacheado",
+     "roupa": "#B5452B",
+     "calca": "#6B4A2B",
+     "pose": "correndo",
+     "passo": true,
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_d": [
+      175,
+      -300
+     ],
+     "vai_d": [
+      22,
+      0,
+      2.6
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "m1",
+     "tipo": "humano",
+     "x": 0.4231,
+     "y": 0.6627,
+     "escala": 0.736,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "tronco_reto": true,
+     "pele": "morena",
+     "sapato": "#9E603A",
+     "bermuda": true,
+     "cabelo_cor": "preto",
+     "cabelo": "ondulado",
+     "roupa": "#EADBB8",
+     "calca": "#4A6A8A",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_e": [
+      -185,
+      -285
+     ],
+     "mao_d": [
+      185,
+      -285
+     ],
+     "vai_e": [
+      26,
+      6,
+      2.2
+     ],
+     "vai_d": [
+      -26,
+      6,
+      2.2
+     ],
+     "mao_tipo": "aberta"
+    },
+    {
+     "id": "lagrima",
+     "tipo": "ata_lagrima",
+     "x": 0.3808,
+     "y": 0.5899,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "fogueira",
+     "tipo": "ata_fogueira",
+     "x": 0.5926,
+     "y": 0.7771,
+     "escala": 0.78,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "chama": 1.0
+    },
+    {
+     "id": "pedra",
+     "tipo": "ata_pedra",
+     "x": 0.7615,
+     "y": 0.7923,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false
+    },
+    {
+     "id": "poeira",
+     "tipo": "ata_poeira",
+     "x": 0.6963,
+     "y": 0.8167,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 66.26,
+       "faz": "muda",
+       "prop": "u",
+       "para": 0.98,
+       "dur": 0.5,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "peca desenhada no mapa",
+     "sombra": false,
+     "u": 0.0
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7615,
+     "y": 0.7666,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 65.31,
+       "faz": "move",
+       "para": [
+        0.6963,
+        0.7909
+       ],
+       "dur": 0.3,
+       "curva": "suave"
+      },
+      {
+       "em": 65.31,
+       "faz": "pula",
+       "altura": 70
+      },
+      {
+       "em": 65.91,
+       "faz": "pula",
+       "altura": 40,
+       "som": "madeira"
+      },
+      {
+       "em": 66.41,
+       "faz": "pula",
+       "altura": 40,
+       "som": "madeira"
+      }
+     ],
+     "forma": "pipoca",
+     "acessorio": "canotier",
+     "sobrancelha": 1.2,
+     "boca": "sorriso_torto",
+     "palpebra": 0.0
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2462,
+     "texto": {
+      "en": "Did you spot what\nthe captain saw?",
+      "pt": "Viu o que o\ncapitão viu?"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 65.56,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "s66",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.4115,
+     "texto": {
+      "en": "SEPT 1966",
+      "pt": "SET 1966"
+     },
+     "tam": 35,
+     "cor": "#FFF3E0",
+     "acoes": [
+      {
+       "em": 65.16,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "tom": "dourado"
+  }
+ ],
+ "sfx": [
+  [
+   "pergaminho",
+   0.05,
+   0.3
+  ],
+  [
+   "mar",
+   0.0,
+   0.3
+  ],
+  [
+   "tinta",
+   4.45,
+   0.35
+  ],
+  [
+   "whoosh",
+   9.83,
+   0.3
+  ],
+  [
+   "rangido",
+   11.98,
+   0.35
+  ],
+  [
+   "tinta",
+   12.85,
+   0.3
+  ],
+  [
+   "mar",
+   16.92,
+   0.3
+  ],
+  [
+   "mar",
+   21.86,
+   0.2
+  ],
+  [
+   "pop",
+   24.66,
+   0.35
+  ],
+  [
+   "madeira",
+   27.19,
+   0.4
+  ],
+  [
+   "madeira",
+   28.88,
+   0.4
+  ],
+  [
+   "madeira",
+   32.26,
+   0.3
+  ],
+  [
+   "pergaminho",
+   33.36,
+   0.25
+  ],
+  [
+   "x",
+   35.59,
+   0.3
+  ],
+  [
+   "pop",
+   38.44,
+   0.3
+  ],
+  [
+   "tinta",
+   43.49,
+   0.35
+  ],
+  [
+   "tesouro",
+   45.93,
+   0.3
+  ],
+  [
+   "x",
+   48.38,
+   0.35
+  ],
+  [
+   "mar",
+   53.87,
+   0.3
+  ],
+  [
+   "tinta",
+   55.47,
+   0.3
+  ],
+  [
+   "mar",
+   60.94,
+   0.3
+  ],
+  [
+   "pop",
+   65.61,
+   0.3
+  ]
+ ],
+ "estilo": "mapa_antigo"
+}
