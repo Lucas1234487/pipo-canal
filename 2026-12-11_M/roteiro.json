@@ -1,0 +1,149 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "voz_motivo": "Brian (casual friend telling you something at home) fits a light holiday custom and varies from today's C (Ava); Emma was yesterday's M and Andrew is the usual H voice. Thalita (light, everyday) varies from today's C (Francisca); the PT lines carry no foreign word (no 'Poinsett', no 'poinsettia': in Brazil it is 'bico-de-papagaio'), so her phonetic swap is not a risk.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Poinsettia Day (December 12, tomorrow): the red 'petals' of the poinsettia are leaves (bracts); the real flowers are the tiny yellow dots in the center; wild in Mexico it is a shrub over 10 feet tall; Joel Poinsett, a US diplomat, sent it north in the 1820s; the plant got his name and Congress set December 12 (the day he died, 1851) as Poinsettia Day",
+ "titulo": "Those red 'petals'? They're not petals.",
+ "titulo_pt": "O vermelho do bico-de-papagaio não é flor",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Poinsettia",
+  "#PoinsettiaDay",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#BicoDePapagaio",
+  "#Natal",
+  "#Plantas"
+ ],
+ "angulo": "The one Christmas plant every American house has, seen up close: the 'flower' is a leaf, the real flower is the yellow dot nobody looks at, and the US custom of the day (Poinsettia Day, Dec 12) pays it off the day before the date; no other video of ours has a plant as the subject.",
+ "pauta": {
+  "tema": "Poinsettia Day (Dec 12): the red parts are leaves, the flower is the yellow center; named after Joel Poinsett",
+  "genero": "american-customs",
+  "tendencia": {
+   "fonte": "docs/diretor/pesquisa_1112.md (M1) + Illinois Extension 'History of the Poinsettia'",
+   "sinal": "dated: National Poinsettia Day is tomorrow, Sat Dec 12 (checked: Congress set Dec 12, Poinsett died Dec 12, 1851); the plant is in every US store this month; no Trends volume measured this week (Gemini 429)"
+  },
+  "opcoes": [
+   "M1 Poinsettia Day, 12/12 (chosen)",
+   "M2 ugly Christmas sweater party (hold for Fri 12/18, National Ugly Christmas Sweater Day)",
+   "M3 milk and cookies for Santa (seasonal, evergreen through the 24th)"
+  ],
+  "escolha_motivo": "M1 has a fixed date tomorrow (publishing the eve rides the searches that start the day before), a hook the viewer can check on the plant in their own living room, and a visual turn (the plant shooting up past 10 feet) that the 2D motor does well; M2 belongs to 12/18; M3 can run any day until the 24th.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "american-customs",
+  "modificador": "visual",
+  "pra_quem_manda": "the aunt (or mom) who buys a poinsettia every December and calls those red leaves 'my pretty flowers'",
+  "pedido_pipo": "back in the frame-0 living room, Pipo in her painter's beret hops onto the side table and taps the tiny yellow center of the poinsettia with one finger, then raises an eyebrow at the camera; screen: 'Did you spot the real flower?'",
+  "detalhe_rever": "in frame 0 the poinsettia already shows its tiny yellow center (the real flowers) while Jen is busy admiring the red leaves; Pipo taps that same center in the last 1.5 s"
+ },
+ "loop": [
+  "Now look at yours again, because",
+  "You call those red things petals. They're actually leaves."
+ ],
+ "tela_final": {
+  "en": "Did you spot the real flower?",
+  "pt": "Achou a flor de verdade?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "THOSE AREN'T PETALS",
+   "pt": "ISSO NÃO É PÉTALA"
+  },
+  {
+   "quando": "linha 2",
+   "en": "REAL FLOWERS",
+   "pt": "A FLOR DE VERDADE"
+  },
+  {
+   "quando": "linha 3",
+   "en": "10+ FT",
+   "sub": {
+    "en": "3+ m",
+    "pt": ""
+   },
+   "pt": "+ DE 3 M"
+  },
+  {
+   "quando": "linha 4",
+   "en": "FROM MEXICO, 1820s",
+   "pt": "DO MÉXICO, ANOS 1820"
+  },
+  {
+   "quando": "linha 5",
+   "en": "DEC 12: POINSETTIA DAY",
+   "pt": "12/12: DIA DA POINSÉTIA (EUA)"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Did you spot the real flower?",
+   "pt": "Achou a flor de verdade?"
+  }
+ ],
+ "unidades": "1 medida: 'over ten feet' na fala EN; tela '10+ FT' em destaque com '3+ m' menor e apagado (sub); fala PT 'mais de três metros', tela PT '+ DE 3 M'",
+ "estilo": "aquarela",
+ "estilos_candidatos": [
+  "aquarela",
+  "neon_cinema"
+ ],
+ "estilo_motivo": "aquarela won the blind pick over neon_cinema (both have a living room). Uses ONLY the existing aquarela 'apto' (living room: city window, bookshelf, wood floor, coral rug) for every beat: no new place today (the C already used the day's one). The Mexico beat happens in the same room: the potted plant shoots up past the ceiling line with a 10-foot ruler. Reuses sofa_aq, mesinha_aq, calendario_aq. New objects: the poinsettia in a pot (red bracts, tiny yellow center, can grow tall) and a small wooden shipping crate with a label.",
+ "acessorio_pipo": "boina_pintor (aquarela's painter's beret)",
+ "cast_previsto": [
+  "jen (adult, the one who calls them petals, living room)",
+  "pipo"
+ ],
+ "lines": [
+  {
+   "text": "You call those red things petals. They're actually leaves.",
+   "pause": 0.12,
+   "shot": "FRAME 0, aquarela 'apto' (December afternoon, snow on the city window): Jen, beaming, sets a potted poinsettia on the side table, then freezes mid-smile, eyebrows up, as one red 'petal' turns out to have leaf veins; the tiny yellow center is visible (rever); Pipo on the rug looking up; 'THOSE AREN'T PETALS'"
+  },
+  {
+   "text": "So where's the flower? Those tiny yellow dots in the middle.",
+   "pause": 0.1,
+   "shot": "close on the plant: camera pushes into the center; the yellow dots wobble; Jen leans in squinting; Pipo climbs the sofa arm to see; 'REAL FLOWERS' with an arrow to the center"
+  },
+  {
+   "text": "But in Mexico, it's no little houseplant. It grows wild, over ten feet tall.",
+   "pause": 0.1,
+   "shot": "same room, wide: the poinsettia shoots up out of its pot, past Jen (who stumbles back onto the sofa) to the top of the frame; a 10-foot ruler draws itself beside it; Pipo POPS into popcorn at the peak; '10+ FT' (sub '3+ m')"
+  },
+  {
+   "text": "So an American diplomat, Joel Poinsett, shipped it north in the 1820s.",
+   "pause": 0.1,
+   "shot": "same room: the plant shrinks back and drops into a small wooden crate on the rug; a label slaps on: 'FROM MEXICO, 1820s'; Pipo (popcorn) rides on the crate lid; small name tag on the crate: 'JOEL POINSETT'"
+  },
+  {
+   "text": "So it got his name, and Congress gave it a day: December twelfth.",
+   "pause": 0.1,
+   "shot": "same room, medium on the bookshelf: the wall calendar flips from DEC 11 to DEC 12 with a splash of red watercolor; Jen nods slowly, impressed; 'DEC 12: POINSETTIA DAY'"
+  },
+  {
+   "text": "Now look at yours again, because",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: plant on the side table, Jen in the same spot; Pipo hops onto the side table, taps the tiny yellow center, raises an eyebrow at the camera; screen 'Did you spot the real flower?'; hard cut to frame 0"
+  }
+ ]
+}

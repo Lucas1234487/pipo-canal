@@ -1,0 +1,879 @@
+{
+ "pilar": "M",
+ "duracao_s": 22.69,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "cast": [
+  {
+   "id": "jen",
+   "nome": "Jen (quem chama de pétala)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter verde-pinheiro #2F6B4F, calça creme #EFE3CC, meias vermelhas; cabelo castanho preso em coque",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.3,
+   "roupa": "modelo de sempre (espiga até o estouro no T4, pipoca depois) + boina_pintor",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.42,
+   "fala": "You call those red things petals. They're actually leaves.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.36
+     },
+     "estado": "calendario_aq na lateral da estante, folha DEC 11 / 11 DEZ"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.86
+     },
+     "pose": "acabou de pousar o vaso na mesinha, mão ainda no vaso; congela no meio do sorriso ao ver as nervuras de folha numa 'pétala'",
+     "expressao": "orgulhosa -> surpresa (sobrancelhas para cima)",
+     "olhar": "poinsettia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 0.24,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.71
+     },
+     "estado": "no vaso, brácteas vermelhas abertas, miolo de pontinhos amarelos visível"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "em pé no tapete, pescoço esticado para olhar a planta",
+     "expressao": "curiosa",
+     "olhar": "poinsettia",
+     "estado": "forma espiga, boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THOSE AREN'T PETALS",
+      "pt": "ISSO NÃO É PÉTALA"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pincel",
+     "em": 0.0
+    },
+    {
+     "som": "gota",
+     "em": 1.8
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T7 volta aqui, corte seco)",
+   "foco_espectador": "a cara de surpresa da Jen e a 'pétala' com nervura de folha (rever: o miolo amarelo já está lá)",
+   "pipo": {
+    "onde": "no tapete, à direita da mesinha, longe do corpo da Jen",
+    "reacao": "estica o pescoço para a planta"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da cabeça da Jen, abaixo da pílula do título"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.42,
+   "fim": 7.07,
+   "fala": "So where's the flower? Those tiny yellow dots in the middle.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.66,
+     "y": 0.66
+    }
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "inclinada para a planta, apertando os olhos",
+     "expressao": "desconfiada, curiosa",
+     "olhar": "poinsettia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 0.24,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.71
+     },
+     "estado": "miolo de pontinhos amarelos balança e brilha (as flores de verdade)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "pula e se pendura na borda da mesinha para ver o miolo",
+     "expressao": "fascinada",
+     "olhar": "poinsettia",
+     "estado": "forma espiga, boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "REAL FLOWERS",
+      "pt": "A FLOR DE VERDADE"
+     },
+     "em": 5.0,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "toque",
+     "em": 3.52
+    },
+    {
+     "som": "ding",
+     "em": 5.57
+    }
+   ],
+   "liga_com": "mesma sala e posições do T1; a câmera fecha no miolo da planta",
+   "foco_espectador": "os pontinhos amarelos no centro das folhas vermelhas, com a seta 'REAL FLOWERS'",
+   "pipo": {
+    "onde": "no tapete, pendurada na borda da mesinha (fora do corpo da Jen)",
+    "reacao": "olhos arregalados para o miolo"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T3",
+   "inicio": 7.07,
+   "fim": 9.72,
+   "fala": "But in Mexico, it's no little houseplant.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "dá um passo para trás, mãos no ar",
+     "expressao": "alarmada",
+     "olhar": "poinsettia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.71
+     },
+     "estado": "começa a crescer: caule estica para fora do vaso, folhas vermelhas se abrem",
+     "movimento": {
+      "de": {
+       "x": 0.68,
+       "y": 0.71
+      },
+      "para": {
+       "x": 0.68,
+       "y": 0.71
+      },
+      "velocidade": "media",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.93
+     },
+     "pose": "recua no tapete",
+     "expressao": "assustada",
+     "olhar": "poinsettia",
+     "estado": "forma espiga, boina_pintor"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 7.44
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1; a planta começa a crescer",
+   "foco_espectador": "a planta saindo do tamanho de vaso",
+   "pipo": {
+    "onde": "no tapete, à direita",
+    "reacao": "recua com medo da planta"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da Jen; a planta ainda está abaixo de 0,45"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.72,
+   "fim": 12.2,
+   "fala": "It grows wild, over ten feet tall.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "caiu sentada no chão de susto, olhando para cima",
+     "expressao": "boquiaberta",
+     "olhar": "poinsettia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 1.85,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.71
+     },
+     "estado": "ARBUSTO selvagem de mais de 3 m saindo do vaso, copa vermelha encostando no topo da tela"
+    },
+    {
+     "id": "regua",
+     "tipo": "objeto",
+     "escala": 1.85,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.86
+     },
+     "estado": "régua vertical de 10 pés desenhada a pincel ao lado da planta, marcas a cada pé"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.93
+     },
+     "pose": "ESTOURA de espiga para pipoca no pico do crescimento",
+     "expressao": "eufórica",
+     "olhar": "poinsettia",
+     "estado": "forma espiga -> pipoca (estouro em 11,2 s), boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "10+ FT",
+      "pt": "+ DE 3 M"
+     },
+     "sub": {
+      "en": "3+ m",
+      "pt": ""
+     },
+     "em": 10.9,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 9.72
+    },
+    {
+     "som": "pop",
+     "em": 11.15
+    }
+   ],
+   "liga_com": "mesma sala, câmera abre para caber a planta inteira",
+   "foco_espectador": "a planta gigante ao lado da régua de 10 pés e a Jen pequena no chão",
+   "pipo": {
+    "onde": "no tapete, à direita, entre a mesinha e a régua",
+    "reacao": "estoura em pipoca no pico"
+   },
+   "legenda": {
+    "y": 0.47,
+    "motivo": "acima da cabeca da Jen em pe no corte seguinte (legenda PT sobra 1 s no T5)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.2,
+   "fim": 16.95,
+   "fala": "So an American diplomat, Joel Poinsett, shipped it north in the 1820s.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "levanta do chão, limpa a calça",
+     "expressao": "aliviada",
+     "olhar": "caixote"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "caixote",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.92
+     },
+     "estado": "caixote de madeira no tapete, a planta (de novo pequena) cai dentro; etiqueta carimbada 'FROM MEXICO, 1820s' e plaquinha 'JOEL POINSETT'"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 0.24,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.88
+     },
+     "estado": "encolhe e cai dentro do caixote",
+     "movimento": {
+      "de": {
+       "x": 0.68,
+       "y": 0.71
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.88
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.93
+     },
+     "pose": "pipoca sentada perto do caixote, batendo continência",
+     "expressao": "orgulhosa",
+     "olhar": "caixote",
+     "estado": "forma pipoca, boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FROM MEXICO, 1820s",
+      "pt": "DO MÉXICO, ANOS 1820"
+     },
+     "em": 14.77,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 12.35
+    },
+    {
+     "som": "toque",
+     "em": 14.77
+    }
+   ],
+   "liga_com": "mesma sala do T1; a planta encolhe de volta",
+   "foco_espectador": "a etiqueta do caixote e o nome do diplomata",
+   "pipo": {
+    "onde": "no tapete, ao lado do caixote",
+    "reacao": "bate continência para o caixote"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da Jen, abaixo da pílula"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 16.95,
+   "fim": 20.84,
+   "fala": "So it got his name, and Congress gave it a day: December twelfth.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.45
+    }
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.36
+     },
+     "estado": "folha vira de DEC 11 para DEC 12 com um respingo de aquarela vermelha"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "olhando o calendário, mão no queixo, acena devagar",
+     "expressao": "impressionada",
+     "olhar": "calendario"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.93
+     },
+     "pose": "pipoca pulando no tapete, apontando o calendário",
+     "expressao": "animada",
+     "olhar": "calendario",
+     "estado": "forma pipoca, boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 12: POINSETTIA DAY",
+      "pt": "12/12: DIA DA POINSÉTIA (EUA)"
+     },
+     "em": 19.74,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 19.54
+    },
+    {
+     "som": "gota",
+     "em": 19.74
+    }
+   ],
+   "liga_com": "mesma sala; a câmera anda para a estante e o calendário",
+   "foco_espectador": "o calendário virando para 12 de dezembro",
+   "pipo": {
+    "onde": "no tapete, à direita da Jen",
+    "reacao": "pula apontando a data"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T7",
+   "inicio": 20.84,
+   "fim": 22.69,
+   "fala": "Now look at yours again, because",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "apto (aquarela existente): sala com janela da cidade com neve à direita, estante à esquerda, piso de madeira, tapete coral",
+   "luz": "tarde de dezembro, luz fria da janela com neve + luz quente do abajur",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.59
+     },
+     "estado": "estante do apto (cenário), à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.36
+     },
+     "estado": "calendario_aq na lateral da estante (mesma posição do T1)"
+    },
+    {
+     "id": "jen",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.86
+     },
+     "pose": "mão no vaso sobre a mesinha, igual ao T1",
+     "expressao": "sorriso",
+     "olhar": "poinsettia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.86
+     },
+     "estado": "mesinha_aq (existente) de madeira, tampo em y ~0,71"
+    },
+    {
+     "id": "poinsettia",
+     "tipo": "objeto",
+     "escala": 0.24,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.71
+     },
+     "estado": "no vaso, brácteas vermelhas abertas, miolo de pontinhos amarelos visível"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.71
+     },
+     "pose": "pula para o tampo da mesinha, à direita do vaso, toca o miolo amarelo com um dedo",
+     "expressao": "maroto, sobrancelha erguida",
+     "olhar": "camera",
+     "estado": "forma pipoca, boina_pintor"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the real flower?",
+      "pt": "Achou a flor de verdade?"
+     },
+     "em": 21.14,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "toque",
+     "em": 21.39
+    }
+   ],
+   "liga_com": "volta ao enquadramento exato do T1 (sala, mesinha, vaso, Jen); corte seco para o quadro 0",
+   "foco_espectador": "o dedo da Pipo no miolo amarelo (o detalhe de rever)",
+   "pipo": {
+    "onde": "no tampo da mesinha, à direita do vaso, longe do corpo da Jen",
+    "reacao": "olha a câmera",
+    "gesto_final": "toca o miolo amarelo da poinsettia com um dedo e ergue a sobrancelha para a câmera (sem fala)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Now look at yours again, because' emenda em 'You call those red things petals'; mesma sala, mesmo zoom 1,3, Jen com a mão no vaso como no quadro 0"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "parede vazia acima da Jen, abaixo da pílula da pergunta"
+   }
+  }
+ ]
+}
