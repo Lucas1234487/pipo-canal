@@ -21,3 +21,5 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 08/12: olhar se a ação central do vídeo aparece de fato (C cócegas: mãos nas costelas ocultas pelo sofá) e quadros isolados translúcidos (0,05 s); sem áudio, só quadros: dizer isso no relatório.
 - 09/12: o falso positivo do gancho ("quadro 0 chapado") vem do cenas.json; confira o cenário real antes de reprovar. Fato de país estrangeiro: "payment system", não "app".
 - 10/12: em teste de percepção, conferir se o efeito ACONTECE no quadro final a 360x640 (a ilusão do confete exige listras também no fundo), não só se as cores do código batem.
+
+- 11/12: descrição EN com "Send this to..." passa no guardrails mas conta como verbo de pedido; conferir os 4 textos (descrição e comentário, EN e PT).

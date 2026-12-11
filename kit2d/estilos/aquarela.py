@@ -196,3 +196,7 @@ def _frente_ar(ctx, t, cena):
 
 
 LA.frente = _frente_ar
+# bico-de-papagaio (M 11/12, Poinsettia Day): aquarela_poinsettia.py (usa o lugar apto)
+from estilos import aquarela_poinsettia as PO   # noqa: E402
+OBJETOS.update(PO.OBJETOS)
+BASE_SOMBRA.update(PO.BASE_SOMBRA)

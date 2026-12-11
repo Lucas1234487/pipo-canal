@@ -11,3 +11,5 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de 55 s gerou 4 de ~108 MB). Pesquisador sem Gemini/Trends: WebSearch devolve só títulos; o roteirista confere fatos com 2 fontes (funcionou, corrigiu 93->94 anos).
 - 10/12: estilo só entra pelo escolher.py ANTES da produção, com 2 estilos que têm o lugar da cena; senão o guardrails bloqueia depois do render. Troca de estilo é barata (só re-render), dá para testar em /tmp.
 - 10/12 (longo): conferir o quadro corrigido no arquivo final antes de dar por feito; o compose do longo exige lang e saída antes de --partes; usar nohup e esperar em blocos < 10 min.
+
+- 11/12: Buffer YouTube aceita só 3 posts/dia e o longo conta: em terça, sexta e domingo o 3º short não entra no YouTube. Script que publica lê a 1ª linha JSON do buffer.py (a última é o aviso do guardrails) e confere posts.jsonl depois.

@@ -10,7 +10,7 @@ from estilos.comum import W, H, MARG, hexc, mix, escurece, clareia
 import estilos.isometrico_lofi as I
 from estilos.isometrico_lofi import iso, poli, caixa, sombra_chao, tons, BX, BY, HW, HH, PAREDE
 
-LUGARES = ("quarto", "museu", "rua", "vitrine", "sala", "quintal", "duas_casas", "praca", "cozinha")
+LUGARES = ("quarto", "museu", "rua", "vitrine", "sala", "quintal", "duas_casas", "praca", "cozinha", "escada")
 
 
 def tipo(lugar):
@@ -678,6 +678,8 @@ FUNDOS = {"museu": fundo_museu, "rua": fundo_rua, "vitrine": fundo_vitrine, "sal
 
 
 def pos_camada(ctx, t, camada, cena, tag):
+    if tag == "escada":
+        return LC.pos_camada(ctx, t, camada, cena, tag)
     if tag in ("quintal", "duas_casas", "praca", "cozinha"):
         return LN.pos_camada(ctx, t, camada, cena, tag)
     """Luz quente + vinheta por lugar. Nunca por cima da Pipo (so camada fundo e vinheta leve no primeiro plano)."""
@@ -700,3 +702,9 @@ import estilos.lofi_natal as LN      # noqa: E402
 FUNDOS.update(LN.FUNDOS_NOVOS)
 OBJETOS.update(LN.OBJETOS_NOVOS)
 BASE_SOMBRA.update(LN.BASE_SOMBRA_NOVOS)
+
+
+# C 2026-12-11 (cranberry): lugar escada e objetos cr_* (lofi_cranberry.py)
+import estilos.lofi_cranberry as LC      # noqa: E402
+FUNDOS.update(LC.FUNDOS_NOVOS)
+OBJETOS.update(LC.OBJETOS_NOVOS)

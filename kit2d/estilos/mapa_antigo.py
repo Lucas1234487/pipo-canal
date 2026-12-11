@@ -8,6 +8,7 @@ import numpy as np
 from estilos import comum as K
 from estilos.comum import W, H, CHAO_Y, MARG, hexc, mix, escurece, clareia
 from estilo import texto, pts_elipse, path_suave, clamp, ease_out_back
+from estilos import mapa_ata as AT           # ilha 'Ata (H 11/12)
 from estilos import mapa_lugares as ML      # sala (mesa de cartografo) | quadro (mapa da viagem) | livraria | escritorio (H 07/12, Voynich)
 
 PALETA = ["#E8D3A0", "#C9A468", "#3B2A1A", "#B5452B", "#7C9A8E", "#D8C48A", "#6B4A2B", "#2A1A0D"]
@@ -133,6 +134,8 @@ def _x(ctx, x, y, k):
 
 def fundo(ctx, t, cena):
     lugar = cena.get("lugar") or "mar"
+    if AT.nosso(lugar):
+        return AT.fundo(ctx, t, cena)
     if ML.tipo(lugar):
         return ML.fundo(ctx, t, cena)
     ctx.save(); ctx.translate(-MARG, -MARG); ctx.scale((W + 2 * MARG) / 540, (H + 2 * MARG) / 960); ctx.set_source_surface(_pergaminho(), 0, 0); ctx.paint(); ctx.restore()
@@ -190,6 +193,8 @@ def fundo(ctx, t, cena):
 
 
 def pos_camada(ctx, t, camada, cena=None):
+    if AT.nosso((cena or {}).get("lugar")):
+        return AT.pos_camada(ctx, t, camada, cena)
     if ML.tipo((cena or {}).get("lugar")):
         return ML.pos_camada(ctx, t, camada, cena)
     if camada == "fundo":
@@ -248,4 +253,5 @@ def mapa_bau(ctx, st, t, pal, seed):
 OBJETOS = {"mapa_bau": mapa_bau}
 BASE_SOMBRA = {"mapa_bau": (0, 140)}
 OBJETOS.update(ML.OBJETOS)
+OBJETOS.update(AT.OBJETOS)
 BASE_SOMBRA.update(ML.BASE_SOMBRA)

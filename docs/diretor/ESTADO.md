@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 10/12 16:42; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 11/12 05:53; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 29
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 38
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-03_C | e se o oxigênio sumisse por 5 segundos: o ouvido reclama (ta | ousado | 6.2 | APROVA | sim |
-| 2026-12-03_H | Rei Midas e o toque de ouro, em 2 capítulos, sem conclusão,  | ousado | 8.4 | APROVA | sim |
-| 2026-12-03_M | uva-passa no arroz da ceia: recado de fartura (Roma antiga:  | seguro | - | APROVA | sim |
 | 2026-12-04_C | por que o gato não faz barulho: o mito nórdico da fita Gleip | ousado | 8.5 | APROVA | sim |
 | 2026-12-04_H | Mary Celeste (achado em 4/12/1872): o mistério real e a part | seguro | 9.0 | APROVA | sim |
 | 2026-12-04_M | pisca-pisca que dá nó sozinho: experimento do barbante na ca | seguro | 8.8 | APROVA | sim |
@@ -33,6 +30,9 @@
 | 2026-12-10_C | Confetti illusion (Novick & Kitaoka, extension of Munker 197 | - | 8.8 | APROVA | sim |
 | 2026-12-10_H | Agatha Christie's 11-day disappearance (Dec 3-14, 1926): car | - | 8.2 | APROVA | sim |
 | 2026-12-10_M | Cats vs. the Christmas tree: almost one in three cat owners  | - | 5.8 | APROVA | sim |
+| 2026-12-11_C | Why fresh cranberries bounce: four air pockets inside; soft  | - | 3.6 | APROVA | sim |
+| 2026-12-11_H | Could you survive 15 months stranded on 'Ata? Six Tongan sch | - | 8.0 | APROVA | sim |
+| 2026-12-11_M | Those red 'petals'? They're not petals. | - | 5.4 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 06/12 (Lucas, via Órion) para 07/12: H 07/12: A Loira do Banheiro no banheiro da firma (pauta h-lenda-loira do banco; gancho 'Na escola você ria dela. Na firma, ela respondeu.'; virada: ela só aparece pra quem deixa a torneira pingando e só quer que alguém feche). OK do Lucas em 06/12 ao vivo. ATUALIZADO 06/12 (Lucas): TERROR DESLIGADO até o canal ter estética e voz próprias; contar como MISTÉRIO/LENDA LEVE, sem susto pesado, sem estética VHS/analog horror e sem neon synthwave (o H do Papai Noel em neon_cinema foi apagado, nota 2); estilo de mistério já usado com sucesso (ex.: o do Mary Celeste). Final sem verbo de pedido (comenta/compartilha/marca/manda pra quem): só pergunta ligada ao conteúdo ou convite a rever um detalhe real; meta de interação = envio e rever. Antes do render completo, o produtor renderiza 1 quadro de teste e o QA-Claude confere estilo, proporções e camadas; personagem humano com folha de poses. Pipo nunca sobre o corpo de ninguém.
@@ -84,6 +84,8 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de 55 s gerou 4 de ~108 MB). Pesquisador sem Gemini/Trends: WebSearch devolve só títulos; o roteirista confere fatos com 2 fontes (funcionou, corrigiu 93->94 anos).
 - 10/12: estilo só entra pelo escolher.py ANTES da produção, com 2 estilos que têm o lugar da cena; senão o guardrails bloqueia depois do render. Troca de estilo é barata (só re-render), dá para testar em /tmp.
 - 10/12 (longo): conferir o quadro corrigido no arquivo final antes de dar por feito; o compose do longo exige lang e saída antes de --partes; usar nohup e esperar em blocos < 10 min.
+
+- 11/12: Buffer YouTube aceita só 3 posts/dia e o longo conta: em terça, sexta e domingo o 3º short não entra no YouTube. Script que publica lê a 1ª linha JSON do buffer.py (a última é o aviso do guardrails) e confere posts.jsonl depois.
 
 ## Sob demanda (não leia na posse)
 Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/

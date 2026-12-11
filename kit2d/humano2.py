@@ -1625,11 +1625,18 @@ def _pernas(ctx, P, ks, calca, sapato, seed, canela=None, passo=None):
     elif ks < 0.25:   # em pé: as duas pernas num traço só cada
         for (_, Hh, Kk, Aa) in ([] if MISTO else out):
             ctx.save(); ctx.translate(9, 11); _linha(ctx, [Hh, Kk, Aa], pw * 2 + 10, INK, 0.28); ctx.restore()
-        for (_, Hh, Kk, Aa) in out:
-            _linha(ctx, [Hh, Kk, Aa], pw * 2 + 10, INK)
+        for (s_, Hh, Kk, Aa) in out:
+            _linha(ctx, [Hh, Kk] if s_ == P.get("pau") else [Hh, Kk, Aa], pw * 2 + 10, INK)
         forma(ctx, pts_ret(-hw, hy - 30, 2 * hw, 60, 24), calca, sombra=False, lw=LW, seed=seed + 1, amp=0.6)
-        for (_, Hh, Kk, Aa) in out:
-            _linha(ctx, [Hh, Kk, Aa], pw * 2, calca)
+        for (s_, Hh, Kk, Aa) in out:
+            _linha(ctx, [Hh, Kk] if s_ == P.get("pau") else [Hh, Kk, Aa], pw * 2, calca)
+            if P.get("bermuda"):   # canela de fora + barra da bermuda
+                _linha(ctx, [(Kk[0], Kk[1] + 14), Aa], pw * 2, P["bermuda"])
+                _linha(ctx, [(Kk[0] - pw, Kk[1] + 12), (Kk[0] + pw, Kk[1] + 12)], 5, INK)
+            if s_ == P.get("pau"):   # perna de pau (C 11/12): do joelho ao chao, sem sapato
+                kx_, ky_ = Kk
+                forma(ctx, [(kx_ - pw * 0.8, ky_ - 4), (kx_ + pw * 0.8, ky_ - 4), (Aa[0] + 12, chao + 16), (Aa[0] - 12, chao + 16)], hexc("#C98A4B"), sombra=False, lw=6, seed=seed + 9, amp=0.3)
+                forma(ctx, pts_ret(kx_ - pw - 2, ky_ - 14, 2 * pw + 4, 26, 8), hexc("#4A2E1C"), sombra=False, lw=5, seed=seed + 10, amp=0.2)
     else:   # sentado: perna de trás primeiro; canela, depois coxa por cima
         forma(ctx, pts_ret(-hw, hy + dq - 30, 2 * hw, 60, 24), calca, sombra=False, lw=LW, seed=seed + 1, amp=0.6)
         for (sx, Hh, Kk, Aa) in out:
@@ -1638,6 +1645,8 @@ def _pernas(ctx, P, ks, calca, sapato, seed, canela=None, passo=None):
             _tubo(ctx, [Hh, Kk], pw * 2 + 4, calca, sombra=(sx > 0))
         return
     for sx, Hh, Kk, Aa in out:
+        if sx == P.get("pau"):
+            continue
         if P.get("chuteira"):
             for k in (-0.6, 0.0, 0.6):
                 ctx.rectangle(Aa[0] + sx * 10 + k * (pw + 6) - 4, chao + 14, 8, 12)
@@ -1798,6 +1807,8 @@ def _squash_cabeca(st, t):
 def desenha_humano2(ctx, st, t, seed):
     st = _aplica_preset(st)
     P = _proporcoes(st)
+    P["pau"] = st.get("perna_pau")
+    P["bermuda"] = _cor(st.get("pele"), PELES["media"]) if st.get("bermuda") else None   # canela de fora (H 11/12)
     idade = P["idade"]
     pele = _cor(st.get("pele"), PELES["media"])
     if st.get("bronzeado"):   # bronze de academia: puxa para o laranja (vale para qualquer tom de pele)
@@ -1892,7 +1903,7 @@ def desenha_humano2(ctx, st, t, seed):
     elif vestido:   # em pé: pernas de fora abaixo da barra; sentado: a saia cobre as coxas
         _pernas(ctx, P, ks, vestido if ks >= 0.25 else pele, sapato, seed + 60, canela=pele, passo=t if st.get("passo") else None)
     elif not jeans_alto:
-        _pernas(ctx, P, ks, calca, sapato, seed + 60)
+        _pernas(ctx, P, ks, calca, sapato, seed + 60, canela=P["bermuda"])
     ctx.restore()
     # 3. tronco, cabeça e rosto
     ctx.save(); ctx.set_matrix(sup)
@@ -1979,6 +1990,11 @@ def desenha_humano2(ctx, st, t, seed):
         _oculos(ctx, P, _cor(st.get("oculos_cor") or oculos, "#2B2233"), st.get("oculos_tipo", "redondo"))
     if bone:
         _bone(ctx, P, _cor(bone, "#E8352A"), seed + 180)
+    if st.get("chapeu_aba"):   # chapeu de aba larga (fazendeiro 1840, C 11/12)
+        ch_ = _cor(st.get("chapeu_aba"), "#5A3F2C"); hc_, rx_, ry_ = P["hc"], P["rx"], P["ry"]
+        forma(ctx, pts_ret(-rx_ * 0.78, hc_ - ry_ * 1.42, rx_ * 1.56, ry_ * 0.82, 34), ch_, sombra=True, sombra_off=(6, 6), lw=6, seed=seed + 183, amp=0.3)
+        forma(ctx, pts_ret(-rx_ * 0.8, hc_ - ry_ * 0.86, rx_ * 1.6, ry_ * 0.18, 8), hexc("#2A1E14"), sombra=False, lw=3, seed=seed + 184, amp=0.2)
+        forma(ctx, pts_elipse(0, hc_ - ry_ * 0.64, rx_ * 1.55, ry_ * 0.17, 24), ch_, sombra=False, lw=6, seed=seed + 185, amp=0.3)
     if st.get("cloche"):   # chapeu cloche anos 1920 (H 10/12)
         _cloche(ctx, P, _cor(st.get("cloche"), "#2B3A67"), seed + 182)
     if st.get("fone"):

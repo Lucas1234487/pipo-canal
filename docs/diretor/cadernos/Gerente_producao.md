@@ -10,3 +10,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 05/12: tema abstrato (Schrödinger) com enfeite que a fala não cita (árvore de Natal) perdeu para o de ontem; cenário só com o citado.
 - 08/12: objeto novo = módulo kit2d/estilos/<estilo>_<tema>.py registrado no estilo; prévia com render2d --quadros (1,5 s) antes do render cheio; texto ancorado no mundo sai da zona segura com zoom+pan; rodar em segundo plano com setsid nohup ... & disown; não passar cenario=apto ao aquarela (puxa o sala antigo).
 - 10/12: bitrate do upload depende da duração (60 s: ~430k para ficar abaixo de 3,8 MB). Objeto na mão precisa estar na mão no quadro, não perto.
+- 11/12: legenda que começa antes do corte sobra no trecho seguinte; escolha o y pensando no rosto das duas cenas. Sentar no chão: ajoelhado=1 + pernas desenhadas (o 'sentado' sem assento lê como agachado).
