@@ -5,7 +5,7 @@
   "via": "buffer",
   "id": "6b1a5fa0563a660e27a8060e",
   "horario": "2026-12-10T18:33:00-03:00",
-  "status": "agendado (buffer, categoria 24)",
+  "status": "erro: nao publicado (buffer, limite diario)",
   "obs": "comentario fixado EN pendente (Chrome)"
  },
  "ig_fb": {
@@ -21,5 +21,13 @@
   "publicada": false,
   "motivo": "espera Chrome"
  },
- "stories": "nao agendado (economia)"
+ "stories": "nao agendado (economia)",
+ "falhas": [
+  {
+   "rede": "youtube",
+   "erro": "Buffer: daily posting limit reached (post 6b1a5fa0563a660e27a8060e com status error em 10/12 18:33); YouTube nao publicado",
+   "em": "2026-12-11T10:35:00-03:00",
+   "obs": "proximo caminho da cadeia = Chrome (Studio); nao gastar vaga do Buffer dos videos novos"
+  }
+ ]
 }
