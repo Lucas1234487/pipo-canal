@@ -1,0 +1,1140 @@
+{
+ "pilar": "C",
+ "duracao_s": 20.86,
+ "estilo": "isometrico_lofi",
+ "nota_tempo": "Reancorado no timing.json EN real.",
+ "pipo_apresentadora": true,
+ "experimento": "E-APRES",
+ "braco": "apresentadora",
+ "legenda_cores": {
+  "ativa": "#FF8AD8",
+  "base": "#FFFFFF",
+  "contorno": "#140A2E"
+ },
+ "legenda_motivo": "tema azul-marinho de noite + Sol laranja e luzinhas amarelas: palavra ativa rosa-chiclete, cor que não aparece na paleta e contrasta com as duas",
+ "cast": [
+  {
+   "id": "riley",
+   "nome": "Riley (stargazer)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "casaco puffer azul-marinho #3B5A8C, gorro mostarda #E0A33A, calça jeans #2B3A67, botas marrons; cabelo castanho curto",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T5, pipoca depois) + gorro_lofi (gorro de lã com pompom)",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.06,
+   "fala": "You're not wishing on comet dust. It's rock.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quintal (isometrico_lofi, existente)",
+   "luz": "noite fria de dezembro; luzinhas do varal acesas, céu escuro",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita, varal de luzinhas"
+    },
+    {
+     "id": "manta",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.88
+     },
+     "estado": "manta xadrez vermelha estendida na grama, embaixo do Riley"
+    },
+    {
+     "id": "riley",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "olhos arregalados, boca aberta de encanto",
+     "olhar": "risco",
+     "acao": "mãos juntas no peito, fazendo um pedido"
+    },
+    {
+     "id": "risco",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.22
+     },
+     "estado": "estrela cadente: traço branco-azulado com cabeça brilhante (mesma do espaco_3d)",
+     "movimento": {
+      "de": {
+       "x": 0.85,
+       "y": 0.15
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.32
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "pedrinha",
+     "estado": "forma espiga, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "joga a pedrinha cinza para cima uma vez e pega"
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.17,
+      "y": 0.79
+     },
+     "estado": "pedrinha cinza minúscula na mão da Pipo (DETALHE DE REVER: antes de a fala dizer 'rock')"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WISHING ON A ROCK?",
+      "pt": "PEDIDO PRA UMA ROCHA?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.05
+    },
+    {
+     "som": "grilos_noite",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T8 volta aqui com corte seco)",
+   "foco_espectador": "a cara de encanto do Riley fazendo o pedido sob o risco; para quem rever, a pedrinha cinza já na mão da Pipo",
+   "pipo": {
+    "onde": "posto fixo: canto inferior esquerdo, na grama, longe do Riley",
+    "reacao": "joga a pedrinha para cima e pega, olhando para ela"
+   },
+   "legenda": {
+    "y": 0.36,
+    "motivo": "céu vazio entre a pílula e a cabeça do Riley (topo ~0,55); o risco passa mais alto (0,15-0,32)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.06,
+   "fim": 6.02,
+   "fala": "Most meteor showers are crumbs of icy comets.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    }
+   },
+   "lugar": "quintal (isometrico_lofi, existente)",
+   "luz": "noite; o céu vira um 'cartão' com o cometa",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita, varal de luzinhas"
+    },
+    {
+     "id": "manta",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.88
+     },
+     "estado": "manta xadrez vermelha estendida na grama, embaixo do Riley"
+    },
+    {
+     "id": "riley",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "encantado",
+     "olhar": "cometa",
+     "acao": "olha para cima, apontando de leve"
+    },
+    {
+     "id": "cometa",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.25
+     },
+     "estado": "cometa gelado azul-claro com cauda longa, soltando farelinhos brilhantes que viram riscos",
+     "movimento": {
+      "de": {
+       "x": 0.8,
+       "y": 0.2
+      },
+      "para": {
+       "x": 0.4,
+       "y": 0.27
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "nada impressionada",
+     "olhar": "cometa",
+     "estado": "forma espiga, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "assente com a cabeça, bocejando"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MOST SHOWERS = COMETS",
+      "pt": "QUASE TODAS = COMETAS"
+     },
+     "em": 3.16,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 3.46
+    }
+   ],
+   "liga_com": "mesmo quintal e posições do T1; a câmera sobe um pouco para o céu",
+   "foco_espectador": "o cometa gelado soltando farelo (a crença comum)",
+   "pipo": {
+    "onde": "posto fixo, canto inferior esquerdo",
+    "reacao": "assente sem graça, quase boceja: 'isso todo mundo sabe'"
+   },
+   "legenda": {
+    "y": 0.4,
+    "motivo": "céu vazio abaixo do cometa e acima da cabeça do Riley"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.02,
+   "fim": 9.73,
+   "fala": "But these come from Phaethon, a rock over three miles wide.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "espaco (LUGAR NOVO do isometrico_lofi)",
+   "luz": "espaço escuro, luz quente vindo do Sol",
+   "elementos": [
+    {
+     "id": "espaco",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "LUGAR NOVO 'espaco' no isometrico_lofi: diorama do sistema solar interno sobre a mesa do estilo, céu azul-marinho #16143F com estrelas (reaproveitar _ceu do lofi_lugares)"
+    },
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "Sol laranja-amarelo com halo (reaproveitar _halo), aceso"
+    },
+    {
+     "id": "orbita_mercurio",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "elipse tracejada pequena em volta do Sol, Mercúrio = bolinha cinza nela"
+    },
+    {
+     "id": "phaethon",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.62
+     },
+     "estado": "rocha cinza irregular, cheia de crateras, SEM cauda de gelo, inteira",
+     "movimento": {
+      "de": {
+       "x": 1.1,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.62
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "boquiaberta",
+     "olhar": "phaethon",
+     "estado": "forma espiga, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "olha da rocha para a pedrinha na mão e de volta"
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.17,
+      "y": 0.79
+     },
+     "estado": "a mesma pedrinha cinza na mão da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GEMINIDS: 3200 PHAETHON",
+      "pt": "GEMINÍDEAS: 3200 FAETONTE"
+     },
+     "em": 6.32,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "asteroid... or rock comet?",
+      "pt": "asteroide... ou cometa de rocha?"
+     },
+     "em": 6.82,
+     "posicao": {
+      "x": "centro",
+      "y": 0.21
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 6.02
+    },
+    {
+     "som": "tum",
+     "em": 6.92
+    }
+   ],
+   "liga_com": "corte: o cometa do T2 é varrido e o diorama do espaço entra; a rocha rola para dentro",
+   "foco_espectador": "a rocha cinza sem cauda (não é cometa de gelo)",
+   "pipo": {
+    "onde": "posto fixo, canto inferior esquerdo (mesma escala)",
+    "reacao": "arregala os olhos e compara a rocha com a pedrinha dela"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "vácuo acima do Sol, abaixo das duas pílulas"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.73,
+   "fim": 11.98,
+   "fala": "It dives closer to the Sun than Mercury,",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "lugar": "espaco (LUGAR NOVO)",
+   "luz": "o Sol fica mais forte conforme a rocha se aproxima",
+   "elementos": [
+    {
+     "id": "espaco",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "LUGAR NOVO 'espaco' no isometrico_lofi: diorama do sistema solar interno sobre a mesa do estilo, céu azul-marinho #16143F com estrelas (reaproveitar _ceu do lofi_lugares)"
+    },
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "Sol laranja-amarelo com halo (reaproveitar _halo), aceso"
+    },
+    {
+     "id": "orbita_mercurio",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "elipse tracejada pequena em volta do Sol, Mercúrio = bolinha cinza nela"
+    },
+    {
+     "id": "orbita_phaethon",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "meio",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "elipse tracejada longa e achatada que passa POR DENTRO da órbita de Mercúrio"
+    },
+    {
+     "id": "phaethon",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.46
+     },
+     "estado": "rocha cinza ficando vermelha-incandescente ao passar rente ao Sol",
+     "movimento": {
+      "de": {
+       "x": 0.62,
+       "y": 0.62
+      },
+      "para": {
+       "x": 0.56,
+       "y": 0.46
+      },
+      "velocidade": "rapida",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "assustada com o calor",
+     "olhar": "sol",
+     "estado": "forma espiga, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "protege os olhos com a mão e se abana"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CLOSER THAN MERCURY",
+      "pt": "MAIS PERTO QUE MERCÚRIO"
+     },
+     "em": 9.93,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "zumbido",
+     "em": 9.93
+    }
+   ],
+   "liga_com": "mesmo diorama do T3; a rocha mergulha pela órbita longa rente ao Sol",
+   "foco_espectador": "a rocha passando por dentro da órbita de Mercúrio",
+   "pipo": {
+    "onde": "posto fixo, canto inferior esquerdo",
+    "reacao": "tapa os olhos do brilho e se abana"
+   },
+   "legenda": {
+    "y": 0.72,
+    "motivo": "vácuo abaixo da órbita longa, à direita da Pipo (o bloco anda para a esquerda só até onde não pega o rosto dela; se pegar, o motor sobe)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.98,
+   "fim": 13.16,
+   "fala": "so it cracks,",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.55,
+     "y": 0.47
+    }
+   },
+   "lugar": "espaco (LUGAR NOVO)",
+   "luz": "clarão do Sol",
+   "elementos": [
+    {
+     "id": "espaco",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "LUGAR NOVO 'espaco' no isometrico_lofi: diorama do sistema solar interno sobre a mesa do estilo, céu azul-marinho #16143F com estrelas (reaproveitar _ceu do lofi_lugares)"
+    },
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "Sol laranja-amarelo com halo (reaproveitar _halo), aceso"
+    },
+    {
+     "id": "orbita_mercurio",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "elipse tracejada pequena em volta do Sol, Mercúrio = bolinha cinza nela"
+    },
+    {
+     "id": "phaethon",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.47
+     },
+     "estado": "rachaduras luminosas cortam a rocha e farelo cinza começa a sair"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "comemorando",
+     "expressao": "explodindo de surpresa",
+     "olhar": "phaethon",
+     "estado": "forma espiga -> pipoca (estouro), gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "ESTOURA: espiga vira pipoca com flash"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "crack",
+     "em": 12.08
+    },
+    {
+     "som": "pop",
+     "em": 12.23
+    }
+   ],
+   "liga_com": "zoom fecha na rocha no mesmo diorama",
+   "foco_espectador": "a rocha rachando (o pico da virada) e o estouro da Pipo ao mesmo tempo",
+   "pipo": {
+    "onde": "no posto (o estouro acontece ali, ela pula e volta)",
+    "reacao": "ESTOURA em pipoca no 'cracks'"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "vacuo acima do Sol; a Terra do T6 agora passa embaixo e o bloco PT que comeca no T5 ainda esta no ar"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 13.16,
+   "fim": 15.52,
+   "fala": "and Earth plows through its grit every December.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.47
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.4,
+     "y": 0.5
+    }
+   },
+   "lugar": "espaco (LUGAR NOVO)",
+   "luz": "espaço; a Terra azul brilha ao atravessar o rastro",
+   "elementos": [
+    {
+     "id": "espaco",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "LUGAR NOVO 'espaco' no isometrico_lofi: diorama do sistema solar interno sobre a mesa do estilo, céu azul-marinho #16143F com estrelas (reaproveitar _ceu do lofi_lugares)"
+    },
+    {
+     "id": "sol",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "Sol laranja-amarelo com halo (reaproveitar _halo), aceso"
+    },
+    {
+     "id": "orbita_mercurio",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "elipse tracejada pequena em volta do Sol, Mercúrio = bolinha cinza nela"
+    },
+    {
+     "id": "rastro",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.5
+     },
+     "estado": "faixa de farelo cinza brilhante ao longo da órbita da rocha"
+    },
+    {
+     "id": "terra",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.6
+     },
+     "estado": "Terra azul e verde; faíscas saem dela ao cruzar o rastro (com etiquetinha 'DEC' de calendário)",
+     "movimento": {
+      "de": {
+       "x": 0.26,
+       "y": 0.61
+      },
+      "para": {
+       "x": 0.64,
+       "y": 0.58
+      },
+      "velocidade": "media",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "empolgada",
+     "olhar": "terra",
+     "estado": "forma pipoca, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "de volta ao posto, já pipoca, acompanha a Terra com a cabeça e bate palminhas"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 13.76
+    }
+   ],
+   "liga_com": "a câmera abre do close da rocha rachada para o rastro e a Terra entrando nele",
+   "foco_espectador": "a Terra passando pelo farelo e soltando faíscas (os meteoros)",
+   "pipo": {
+    "onde": "posto fixo, canto inferior esquerdo, agora pipoca",
+    "reacao": "bate palminhas seguindo a Terra"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "vácuo acima do rastro e do Sol, sem pílula no ar"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 15.52,
+   "fim": 18.57,
+   "fala": "Sunday night it peaks, and the thin Moon sets early.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quintal (isometrico_lofi, existente)",
+   "luz": "noite; a Lua fina desce atrás da cerca e o céu escurece; riscos começam",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita, varal de luzinhas (céu um tom mais escuro)"
+    },
+    {
+     "id": "manta",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.88
+     },
+     "estado": "manta xadrez vermelha estendida na grama, embaixo do Riley"
+    },
+    {
+     "id": "riley",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "sorrindo",
+     "olhar": "céu",
+     "acao": "puxa a manta até o queixo"
+    },
+    {
+     "id": "lua",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.3
+     },
+     "estado": "Lua crescente fininha, descendo atrás da cerca",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.25
+      },
+      "para": {
+       "x": 0.22,
+       "y": 0.42
+      },
+      "velocidade": "lenta",
+      "easing": "entra"
+     }
+    },
+    {
+     "id": "risco",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.22
+     },
+     "estado": "estrela cadente: traço branco-azulado com cabeça brilhante (mesma do espaco_3d)",
+     "movimento": {
+      "de": {
+       "x": 0.85,
+       "y": 0.15
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.32
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.88
+     },
+     "pose": "apontando",
+     "expressao": "feliz",
+     "olhar": "lua",
+     "estado": "forma pipoca, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "aponta para a Lua indo embora"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GEMINIDS PEAK:\nSUN NIGHT, DEC 13-14",
+      "pt": "PICO DAS GEMINÍDEAS:\nDOMINGO À NOITE, 13-14/12"
+     },
+     "em": 15.72,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "grilos_noite",
+     "em": 15.52
+    },
+    {
+     "som": "whoosh",
+     "em": 17.72
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesmo quintal, Riley e manta no mesmo lugar)",
+   "foco_espectador": "a Lua fina sumindo e o céu ficando escuro para os riscos",
+   "pipo": {
+    "onde": "posto fixo, canto inferior esquerdo, pipoca",
+    "reacao": "aponta a Lua descendo e dá um joinha para o céu escuro"
+   },
+   "legenda": {
+    "y": 0.4,
+    "motivo": "céu à direita da Lua, acima da cabeça do Riley"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 18.57,
+   "fim": 20.86,
+   "fala": "So when a streak flies by and you wish,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quintal (isometrico_lofi, existente)",
+   "luz": "igual ao T1: noite fria, luzinhas acesas",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita, varal de luzinhas"
+    },
+    {
+     "id": "manta",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.88
+     },
+     "estado": "manta xadrez vermelha estendida na grama, embaixo do Riley"
+    },
+    {
+     "id": "riley",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "olhos arregalados, boca aberta de encanto",
+     "olhar": "risco",
+     "acao": "mãos juntas no peito, fazendo um pedido (igual ao T1)"
+    },
+    {
+     "id": "risco",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.22
+     },
+     "estado": "estrela cadente: traço branco-azulado com cabeça brilhante (mesma do espaco_3d)",
+     "movimento": {
+      "de": {
+       "x": 0.85,
+       "y": 0.15
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.32
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.88
+     },
+     "pose": "em_pe",
+     "expressao": "marota",
+     "olhar": "camera",
+     "estado": "forma pipoca, gorro_lofi; posto de apresentadora (canto inferior esquerdo)",
+     "acao": "sai do canto dois passinhos, ergue a pedrinha cinza ao lado do risco no céu e encolhe os ombros para a câmera",
+     "movimento": {
+      "de": {
+       "x": 0.14,
+       "y": 0.88
+      },
+      "para": {
+       "x": 0.24,
+       "y": 0.88
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.76
+     },
+     "estado": "a mesma pedrinha cinza do T1, erguida na mão da Pipo (chamada de volta)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Still think it's fake?",
+      "pt": "Ainda acha que é mentira?"
+     },
+     "em": 20.07,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 18.87
+    },
+    {
+     "som": "hmm_pipo",
+     "em": 20.17
+    }
+   ],
+   "liga_com": "mesmo quadro do T1 (corte seco para o T1 no fim)",
+   "foco_espectador": "a pedrinha erguida ao lado do risco: a mesma que estava na mão da Pipo no 1º quadro",
+   "pipo": {
+    "onde": "dois passos à direita do posto, ainda longe do Riley (x 0,24 x Riley 0,58)",
+    "reacao": "ergue a pedrinha e encolhe os ombros",
+    "gesto_final": "ergue a pedrinha cinza ao lado do risco e encolhe os ombros olhando a câmera; tela: 'Still think it's fake?'"
+   },
+   "legenda": {
+    "y": 0.36,
+    "motivo": "céu vazio entre a pílula e a cabeça do Riley, igual ao T1"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...and you wish,' emenda em 'You're not wishing on comet dust'; mesmo quintal, Riley sentado na manta fazendo o pedido e risco cruzando como no T1"
+   }
+  }
+ ]
+}

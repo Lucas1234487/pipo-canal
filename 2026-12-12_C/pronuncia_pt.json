@@ -1,0 +1,67 @@
+{
+ "lang": "pt",
+ "modelo": "medium",
+ "suspeitas": 4,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Seu pedido não é pra poeira de cometa. É rocha.",
+   "ouvido": "Seu pedido não é para poeira de cometa. É roxa.",
+   "suspeitas": [
+    {
+     "palavra": "pra",
+     "ouvido": "para"
+    },
+    {
+     "palavra": "rocha",
+     "ouvido": "roxa"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "Quase toda chuva de meteoros é farelo de cometa gelado.",
+   "ouvido": "Quase toda a chuva de meteoros é farelo de cometa gelado.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Já as Geminídeas vêm da rocha Faetonte, de mais de cinco quilômetros.",
+   "ouvido": "Já as Geminídeas vem da rocha faetonte, de mais de 5 km.",
+   "suspeitas": [
+    {
+     "palavra": "cinco",
+     "ouvido": "five km"
+    },
+    {
+     "palavra": "quilometros",
+     "ouvido": "five km"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "Ele passa mais perto do Sol do que Mercúrio,",
+   "ouvido": "Ele passa mais perto do Sol do que Mercúrio.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "então racha, e todo dezembro a Terra atravessa o farelo.",
+   "ouvido": "Então racha, e todo dezembro a terra atravessa o farelo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "O pico é domingo à noite, e a Lua fininha se põe cedo.",
+   "ouvido": "O pico é domingo à noite, e a lua fininha se põe cedo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Aí, quando passar um risco e você pedir,",
+   "ouvido": "Aí, quando passar um risco e você pedir?",
+   "suspeitas": []
+  }
+ ]
+}

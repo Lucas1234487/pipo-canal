@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "modelo": "small.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You're not wishing on comet dust. It's rock.",
+   "ouvido": "You're not wishing on comet dust. It's rock.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Most meteor showers are crumbs of icy comets.",
+   "ouvido": "Most meteor showers are crumbs of icy comets.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But these come from Faethon, a rock over three miles wide.",
+   "ouvido": "But these come from Phaethon, a rock over three miles wide.",
+   "suspeitas": [
+    {
+     "palavra": "faethon",
+     "ouvido": "phaethon"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "It dives closer to the Sun than Mercury,",
+   "ouvido": "It dives closer to the sun than Mercury.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "so it cracks, and Earth plows through its grit every December.",
+   "ouvido": "So it cracks, and Earth plows through its grit every December.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Sunday night it peaks, and the thin Moon sets early.",
+   "ouvido": "Sunday night it peaks, and the thin moon sets early.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "So when a streak flies by and you wish,",
+   "ouvido": "So when a streak flies by and you wish,",
+   "suspeitas": []
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-EmmaMultilingualNeural",
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Emma (light, animated, curiosity) fits a 'no way, it's real' sky fact and varies from yesterday's Ava/Brian/Christopher; Antonio (serious, science) reads the PT and only speaks Portuguese, so 'Faetonte' and 'Mercúrio' come out clean (Francisca was yesterday's C; Thalita swaps phonetics on foreign names).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "That shooting star isn't comet dust. It's rock.",
+ "titulo_pt": "Essa estrela cadente não é cometa. É rocha.",
+ "template_titulo": "x-isnt-y",
+ "tema": "The Geminids, which peak Sunday night Dec 13 into Monday Dec 14, 2026, come from 3200 Phaethon, a rocky asteroid (maybe a 'rock comet') over 3 miles wide, not from an icy comet like most showers; it passes closer to the Sun than Mercury, the heat cracks it, and Earth crosses its grit every December; a thin crescent Moon sets early on peak night",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Geminids",
+  "#MeteorShower",
+  "#ShootingStar"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Geminidas",
+  "#ChuvaDeMeteoros",
+  "#EstrelaCadente"
+ ],
+ "angulo": "Weird-but-true with a date: the wish you make this Sunday lands on a cracked rock, not a comet; the only C of the last 14 about the sky tonight (09/12 Voyager was distance), and the first with Pipo as fixed presenter (E-APRES).",
+ "experimento": "E-APRES",
+ "braco": "apresentadora",
+ "pauta": {
+  "tema": "Geminids come from an asteroid (3200 Phaethon), not a comet; peak night Sun Dec 13 into Mon Dec 14, 2026, thin Moon sets early",
+  "genero": "weird-but-true",
+  "tendencia": {
+   "fonte": "/tmp/pesquisa_1212.md (C1) + Forbes 10/12/2026 and NASA Watch the Skies 08/12/2026 guides",
+   "sinal": "peak lands the day after publication (Sun night); YouTube this week: 110k-view video in 1 day; autocomplete 'geminid meteor shower 2026 live'; Forbes and space.com publishing guides. No Google Trends 'trending now' hit, no Reddit signal (blocked)."
+  },
+  "opcoes": [
+   "C1 Geminids from an asteroid (weird-but-true, dated: peak Sun night) (chosen)",
+   "C2 winter isn't distance from the Sun (myth-busting, signal LOW)",
+   "C3 gingerbread house needed a building permit (weird-but-true, Gingerbread House Day = publication day, strong YouTube views)"
+  ],
+  "escolha_motivo": "Kept C1: it is the only option with a deadline the viewer can act on (peak the night after we publish, dark sky), the turn is real (rock, not comet) and the hook gives a 'no way' to a skeptic; C3 has bigger generic views but its key fact (permit) rests on 2013 articles and the record may be outdated; C2 has a weak signal.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "weird-but-true",
+  "modificador": null,
+  "pra_quem_manda": "the skeptic friend who'll say 'no way, shooting stars are comets' (or the one already planning to stay up Sunday to make a wish)",
+  "pedido_pipo": "back in the frame-0 backyard, Pipo in her wool beanie steps out of her corner, holds the little gray pebble up to the sky next to a passing streak and shrugs at the camera; screen: 'Still think it's fake?'",
+  "detalhe_rever": "in frame 0, before the word 'rock' is said, Pipo in her presenter corner is already holding a tiny gray pebble and tosses it once in her hand"
+ },
+ "loop": [
+  "So when a streak flies by and you wish,",
+  "You're not wishing on comet dust. It's rock."
+ ],
+ "tela_final": {
+  "en": "Still think it's fake?",
+  "pt": "Ainda acha que é mentira?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "WISHING ON A ROCK?",
+   "pt": "PEDIDO PRA UMA ROCHA?"
+  },
+  {
+   "quando": "linha 2",
+   "en": "MOST SHOWERS = COMETS",
+   "pt": "QUASE TODAS = COMETAS"
+  },
+  {
+   "quando": "linha 3",
+   "en": "3200 PHAETHON: 3+ MILES",
+   "pt": "3200 FAETONTE: 5+ KM",
+   "sub": {
+    "en": "5+ km",
+    "pt": ""
+   },
+   "nota": "small line under it: 'asteroid... or rock comet?' / 'asteroide... ou cometa de rocha?'"
+  },
+  {
+   "quando": "linha 4",
+   "en": "CLOSER THAN MERCURY",
+   "pt": "MAIS PERTO QUE MERCÚRIO"
+  },
+  {
+   "quando": "linha 6",
+   "en": "PEAK: SUN NIGHT, DEC 13-14",
+   "pt": "PICO: DOMINGO À NOITE, 13-14/12"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Still think it's fake?",
+   "pt": "Ainda acha que é mentira?"
+  }
+ ],
+ "unidades": "speech EN 'over three miles' (NASA 3.17 mi / Wikipedia 3.6 mi) -> screen '3+ MILES' with sub '5+ km'; PT speech 'mais de cinco quilômetros'. No other measure in the video.",
+ "estilo": "isometrico_lofi",
+ "estilos_candidatos": [
+  "espaco_3d",
+  "isometrico_lofi"
+ ],
+ "estilo_motivo": "isometrico_lofi won the blind pick over espaco_3d. Reuses the lofi 'quintal' (night sky, string lights, house wall; built for M 08/12) for frame 0, the peak-night beat and the loop. ONE new place: 'espaco' (lofi diorama of the inner solar system: Sun, Mercury's orbit, Phaethon's long orbit, Earth) for the Phaethon beats. New objects: Phaethon (lumpy gray rock with cracks and a faint grit trail), small gray pebble (Pipo's prop), picnic blanket, thin crescent Moon.",
+ "acessorio_pipo": "gorro_lofi (the style's wool beanie: a cold December night outside)",
+ "pipo_apresentadora": true,
+ "apresentadora_nota": "E-APRES (even day): Pipo stays in the bottom-right corner at the same scale through every explanatory beat, reacting to each new thing on screen (looks up at the streak, points at the 'comets' card, gasps at the rock, flinches at the Sun, POPS at 'cracks', nods at the Moon); she only leaves the post for the pop and the final gesture. She never speaks.",
+ "cast_previsto": [
+  "riley (adult stargazer in a puffer jacket, lying on a blanket in the backyard; new or reuse an existing adult from the lofi M 08/12)",
+  "pipo"
+ ],
+ "lines": [
+  {
+   "text": "You're not wishing on comet dust. It's rock.",
+   "pause": 0.1,
+   "shot": "FRAME 0, lofi 'quintal' at night (existing): Riley on a blanket on the grass, wrapped up, eyes wide and hands clasped in a wish as a bright streak crosses the sky; Pipo in her presenter corner (bottom right) in the wool beanie, already tossing a tiny gray pebble (rever); 'WISHING ON A ROCK?'"
+  },
+  {
+   "text": "Most meteor showers are crumbs of icy comets.",
+   "pause": 0.1,
+   "shot": "same backyard, the sky becomes a card: a fuzzy icy comet with a long tail drops sparkly crumbs that turn into streaks; Pipo in her corner nods, unimpressed; 'MOST SHOWERS = COMETS'"
+  },
+  {
+   "text": "But these come from Phaethon, a rock over three miles wide.",
+   "pause": 0.1,
+   "shot": "NEW PLACE 'espaco' (lofi diorama of the inner solar system): the comet is swept away and a lumpy gray rock (Phaethon) rolls in, no icy tail; Pipo in her corner gasps and looks from the rock to her pebble; '3200 PHAETHON: 3+ MILES' (sub '5+ km'), small: 'asteroid... or rock comet?'"
+  },
+  {
+   "text": "It dives closer to the Sun than Mercury,",
+   "pause": 0.0,
+   "shot": "same 'espaco': Phaethon swings on its long orbit inside Mercury's little orbit, right next to the Sun; it glows red-hot; Pipo shields her eyes and fans herself; 'CLOSER THAN MERCURY'"
+  },
+  {
+   "text": "so it cracks, and Earth plows through its grit every December.",
+   "pause": 0.1,
+   "shot": "same 'espaco': cracks split across Phaethon and grit spills into a trail; Pipo POPS into popcorn at 'cracks' (the peak); then Earth sweeps through the grit trail and sparks fly off it"
+  },
+  {
+   "text": "Sunday night it peaks, and the thin Moon sets early.",
+   "pause": 0.1,
+   "shot": "back to the frame-0 backyard framing: a thin crescent Moon sinks behind the fence, the sky goes darker and streaks start; Riley pulls the blanket up, grinning; Pipo (popcorn now) back in her corner points up; 'PEAK: SUN NIGHT, DEC 13-14'"
+  },
+  {
+   "text": "So when a streak flies by and you wish,",
+   "pause": 0.0,
+   "shot": "frame-0 framing again: a streak crosses, Riley clasps hands to wish; Pipo steps out of the corner, holds the gray pebble up next to the streak and shrugs at the camera; screen 'Still think it's fake?'; hard cut to frame 0"
+  }
+ ]
+}

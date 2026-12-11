@@ -1,0 +1,1028 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.08,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmquintal: quintal a noite com ceu aberto, cerca, casa com janela acesa, luzinhas e manta xadrez na grama",
+   "liga_com": "T1 You're not wishing on comet dust (Riley sentado na manta faz o pedido; a estrela cadente cruza; Pipo no canto joga a pedrinha)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "riley",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.6763,
+     "escala": 1.04,
+     "camada": "meio",
+     "acoes": [],
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "mao_d": [
+      16,
+      22
+     ],
+     "mao_e": [
+      -16,
+      22
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#C9B48A",
+     "jaqueta": "#3B5A8C",
+     "calca": "#2B3A67",
+     "sapato": "#6A4A2A",
+     "manga": "longa",
+     "gorro": "#E0A33A",
+     "sem_riscos": true
+    },
+    {
+     "id": "manta_colo",
+     "tipo": "gm_manta",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "sombra": false,
+     "flutua": "no colo do Riley",
+     "permite_sobre_rosto": true,
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.8414,
+     "escala": 0.2613,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "squash",
+       "forca": 0.15
+      },
+      {
+       "em": 1.15,
+       "faz": "squash",
+       "forca": 0.18
+      },
+      {
+       "em": 1.35,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "sorriso",
+       "dur": 0.1
+      }
+     ],
+     "sobrancelha": 0.8,
+     "boca": "o",
+     "aponta_para": [
+      0.9,
+      -0.5
+     ],
+     "mao_fechada": true
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "gm_pedra",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "desenhado em px de tela",
+     "sombra": false,
+     "r": 19,
+     "pontos": [
+      [
+       0.0,
+       220,
+       1590
+      ],
+      [
+       0.35,
+       220,
+       1590,
+       190
+      ],
+      [
+       1.15,
+       220,
+       1590
+      ]
+     ],
+     "brilha": [
+      1.2
+     ]
+    },
+    {
+     "id": "t_wish",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "WISHING ON A ROCK?",
+      "pt": "PEDIDO PRA UMA ROCHA?"
+     },
+     "tam": 74,
+     "cor": "#FFD23F",
+     "acoes": [],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "riscos": [
+     [
+      -0.2,
+      0.9
+     ],
+     [
+      1.7,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "em": 3.06,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmquintal: quintal a noite com ceu aberto, cerca, casa com janela acesa, luzinhas e manta xadrez na grama",
+   "liga_com": "T2 Most meteor showers are crumbs of icy comets (cartao no ceu: cometa de gelo soltando farelos; Pipo boceja)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "riley",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.6763,
+     "escala": 1.04,
+     "camada": "meio",
+     "acoes": [],
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "cima",
+     "mao_d": [
+      150,
+      -150
+     ],
+     "mao_e": [
+      -24,
+      60
+     ],
+     "mao_tipo": "aponta",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#C9B48A",
+     "jaqueta": "#3B5A8C",
+     "calca": "#2B3A67",
+     "sapato": "#6A4A2A",
+     "manga": "longa",
+     "gorro": "#E0A33A"
+    },
+    {
+     "id": "manta_colo",
+     "tipo": "gm_manta",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "sombra": false,
+     "flutua": "no colo do Riley",
+     "permite_sobre_rosto": true,
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.8414,
+     "escala": 0.2613,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.56,
+       "faz": "squash",
+       "forca": 0.2
+      },
+      {
+       "em": 4.26,
+       "faz": "squash",
+       "forca": 0.2
+      },
+      {
+       "em": 4.76,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "o",
+       "dur": 0.1
+      },
+      {
+       "em": 4.76,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.9,
+       "dur": 0.25
+      },
+      {
+       "em": 5.46,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "reta",
+       "dur": 0.1
+      },
+      {
+       "em": 5.46,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.45,
+       "dur": 0.2
+      }
+     ],
+     "sobrancelha": 0.0,
+     "boca": "reta",
+     "palpebra": 0.5
+    },
+    {
+     "id": "t_most",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "MOST SHOWERS = COMETS",
+      "pt": "QUASE TODAS = COMETAS"
+     },
+     "tam": 66,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.16,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "cometa": [
+     3.06,
+     6.02
+    ]
+   }
+  },
+  {
+   "em": 6.02,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmespaco: diorama do sistema solar interno sobre a mesa",
+   "liga_com": "T3 But these come from Phaethon, a rock (diorama: Sol, orbita de Mercurio; a rocha cinza sem cauda rola para dentro; Pipo compara com a pedrinha)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.8414,
+     "escala": 0.2613,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.0,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "baixo",
+       "dur": 0.15
+      },
+      {
+       "em": 8.3,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "cima",
+       "dur": 0.15
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "palpebra": 0.0,
+     "aponta_para": [
+      0.9,
+      -0.35
+     ],
+     "mao_fechada": true
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "gm_pedra",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "desenhado em px de tela",
+     "sombra": false,
+     "r": 19,
+     "pontos": [
+      [
+       6.02,
+       223,
+       1595
+      ]
+     ],
+     "brilha": [
+      8.1
+     ]
+    },
+    {
+     "id": "t_pha",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "GEMINIDS: 3200 PHAETHON",
+      "pt": "GEMINÍDEAS: 3200 FAETONTE"
+     },
+     "tam": 60,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.32,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t_ast",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.215,
+     "texto": {
+      "en": "asteroid... or rock comet?",
+      "pt": "asteroide... ou cometa de rocha?"
+     },
+     "tam": 48,
+     "cor": "#E4E0F0",
+     "acoes": [
+      {
+       "em": 6.82,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "modo": "entra",
+    "t0": 6.02,
+    "t1": 9.73,
+    "zoom": [
+     1.0,
+     1.1,
+     0.5,
+     0.5,
+     0.5,
+     0.47
+    ]
+   }
+  },
+  {
+   "em": 9.73,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmespaco: diorama do sistema solar interno sobre a mesa",
+   "liga_com": "T4 It dives closer to the Sun than Mercury (a rocha mergulha pela orbita longa, rente ao Sol, e fica em brasa; Pipo tapa os olhos)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.8414,
+     "escala": 0.2613,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.63,
+       "faz": "treme",
+       "dur": 1.2,
+       "forca": 0.006
+      }
+     ],
+     "sobrancelha": 0.2,
+     "boca": "triste",
+     "palpebra": 0.55,
+     "aponta_para": [
+      -0.5,
+      -0.87
+     ],
+     "mao_fechada": true
+    },
+    {
+     "id": "t_merc",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "CLOSER THAN MERCURY",
+      "pt": "MAIS PERTO QUE MERCÚRIO"
+     },
+     "tam": 68,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "modo": "mergulho",
+    "t0": 9.73,
+    "t1": 11.98,
+    "zoom": [
+     1.1,
+     1.2,
+     0.5,
+     0.5,
+     0.47,
+     0.45
+    ],
+    "rot_merc": {
+     "en": "Mercury",
+     "pt": "Mercúrio"
+    }
+   }
+  },
+  {
+   "em": 11.98,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmespaco: diorama do sistema solar interno sobre a mesa",
+   "liga_com": "T5 so it cracks (close: rachaduras luminosas, farelo saindo; a Pipo estoura)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.8414,
+     "escala": 0.2613,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.41,
+       "faz": "estoura",
+       "som": "estouro"
+      },
+      {
+       "em": 12.41,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.3,
+     "boca": "o",
+     "palpebra": 0.0
+    }
+   ],
+   "gm": {
+    "modo": "racha",
+    "t0": 11.98,
+    "t1": 13.16,
+    "tc": 12.41,
+    "zoom": [
+     1.2,
+     1.6,
+     0.5,
+     0.55,
+     0.45,
+     0.47
+    ]
+   }
+  },
+  {
+   "em": 13.16,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmespaco: diorama do sistema solar interno sobre a mesa",
+   "liga_com": "T6 and Earth plows through its grit every December (a Terra atravessa a faixa de farelo e solta faiscas; selo DEC)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.853,
+     "escala": 0.2613,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.56,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      },
+      {
+       "em": 14.11,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      },
+      {
+       "em": 14.66,
+       "faz": "pula",
+       "altura": 0.014,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "sorriso"
+    }
+   ],
+   "gm": {
+    "modo": "terra",
+    "t0": 13.16,
+    "t1": 15.52,
+    "zoom": [
+     1.3,
+     1.1,
+     0.55,
+     0.45,
+     0.47,
+     0.5
+    ],
+    "rot_mes": {
+     "en": "DEC",
+     "pt": "DEZ"
+    }
+   }
+  },
+  {
+   "em": 15.52,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmquintal: quintal a noite com ceu aberto, cerca, casa com janela acesa, luzinhas e manta xadrez na grama",
+   "liga_com": "T7 Sunday night it peaks, and the thin Moon sets early (mesmo quintal: a Lua fina desce atras da cerca, riscos comecam, Riley puxa a manta; Pipo aponta)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "riley",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.6763,
+     "escala": 1.04,
+     "camada": "meio",
+     "acoes": [],
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "mao_d": [
+      40,
+      90
+     ],
+     "mao_e": [
+      -40,
+      90
+     ],
+     "mao_tipo": "segura",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#C9B48A",
+     "jaqueta": "#3B5A8C",
+     "calca": "#2B3A67",
+     "sapato": "#6A4A2A",
+     "manga": "longa",
+     "gorro": "#E0A33A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.853,
+     "escala": 0.2613,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.97,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "sorriso",
+     "aponta_para": [
+      0.12,
+      -1
+     ]
+    },
+    {
+     "id": "manta_colo",
+     "tipo": "gm_manta",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.0,
+       "faz": "muda",
+       "prop": "sobe",
+       "para": 0.8,
+       "dur": 0.7
+      }
+     ],
+     "flutua": "desenhado em px de tela",
+     "sombra": false,
+     "sobe": 0.0,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t_peak",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "GEMINIDS PEAK:\nSUN NIGHT, DEC 13-14",
+      "pt": "PICO DAS GEMINÍDEAS:\nDOMINGO À NOITE, 13-14/12"
+     },
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 15.72,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "lua": [
+     15.52,
+     18.57
+    ],
+    "escuro": 1,
+    "riscos": [
+     [
+      17.52,
+      0.7
+     ]
+    ],
+    "riscos_extra": [
+     [
+      16.92,
+      0.6,
+      1000,
+      520,
+      760,
+      660
+     ],
+     [
+      18.02,
+      0.6,
+      640,
+      220,
+      400,
+      360
+     ]
+    ]
+   }
+  },
+  {
+   "em": 18.57,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "gmquintal: quintal a noite com ceu aberto, cerca, casa com janela acesa, luzinhas e manta xadrez na grama",
+   "liga_com": "T8 So when a streak flies by and you wish (quadro do T1; Pipo sai dois passos, ergue a pedrinha cinza e encolhe os ombros)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "riley",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.6763,
+     "escala": 1.04,
+     "camada": "meio",
+     "acoes": [],
+     "ajoelhado": 1,
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "mao_d": [
+      16,
+      22
+     ],
+     "mao_e": [
+      -16,
+      22
+     ],
+     "mao_tipo": "aberta",
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#C9B48A",
+     "jaqueta": "#3B5A8C",
+     "calca": "#2B3A67",
+     "sapato": "#6A4A2A",
+     "manga": "longa",
+     "gorro": "#E0A33A",
+     "sem_riscos": true
+    },
+    {
+     "id": "manta_colo",
+     "tipo": "gm_manta",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "sombra": false,
+     "flutua": "no colo do Riley",
+     "permite_sobre_rosto": true,
+     "acoes": []
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1398,
+     "y": 0.853,
+     "escala": 0.2613,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.57,
+       "faz": "move",
+       "para": [
+        0.2398,
+        0.8534
+       ],
+       "dur": 0.65,
+       "curva": "linear"
+      },
+      {
+       "em": 18.57,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 18.92,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 20.07,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 20.07,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 1.3,
+       "dur": 0.15
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "sorriso_torto",
+     "aponta_para": [
+      0.62,
+      -0.78
+     ],
+     "mao_fechada": true
+    },
+    {
+     "id": "pedrinha",
+     "tipo": "gm_pedra",
+     "x": 0.0,
+     "y": 0.0,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "desenhado em px de tela",
+     "sombra": false,
+     "r": 23,
+     "pontos": [
+      [
+       18.57,
+       224,
+       1587
+      ],
+      [
+       19.27,
+       332,
+       1587
+      ]
+     ],
+     "brilha": [
+      19.27,
+      19.97
+     ]
+    },
+    {
+     "id": "t_fake",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.15,
+     "texto": {
+      "en": "Still think it's fake?",
+      "pt": "Ainda acha que é mentira?"
+     },
+     "tam": 70,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 19.17,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "gm": {
+    "riscos": [
+     [
+      18.72,
+      0.9
+     ]
+    ]
+   }
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   0.05,
+   0.4
+  ],
+  [
+   [
+    "assets/sfx/earshot/grilos_noite.wav",
+    2.0,
+    3.0,
+    0.4
+   ],
+   0.0,
+   0.35
+  ],
+  [
+   "ding",
+   1.2,
+   0.22
+  ],
+  [
+   [
+    "assets/sfx/earshot/brilho.wav",
+    0,
+    0.78,
+    0.1
+   ],
+   3.46,
+   0.35
+  ],
+  [
+   "whoosh",
+   6.02,
+   0.45
+  ],
+  [
+   "tum",
+   6.92,
+   0.55
+  ],
+  [
+   "procedural:zumbido",
+   9.93,
+   0.3
+  ],
+  [
+   "assets/sfx/earshot/rocha_racha.wav",
+   12.26,
+   1.0
+  ],
+  [
+   "tum",
+   12.41,
+   0.5
+  ],
+  [
+   [
+    "assets/sfx/earshot/brilho.wav",
+    0,
+    0.78,
+    0.1
+   ],
+   13.76,
+   0.35
+  ],
+  [
+   [
+    "assets/sfx/earshot/grilos_noite.wav",
+    8.0,
+    3.0,
+    0.4
+   ],
+   15.52,
+   0.35
+  ],
+  [
+   "whoosh",
+   17.52,
+   0.35
+  ],
+  [
+   "whoosh",
+   18.77,
+   0.35
+  ],
+  [
+   "pop",
+   19.32,
+   0.35
+  ],
+  [
+   "boing",
+   20.07,
+   0.22
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}
