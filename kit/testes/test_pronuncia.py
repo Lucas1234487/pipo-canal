@@ -23,3 +23,15 @@ def test_palavra_sumiu():
 
 def test_acento_pt():
     assert p.suspeitas("Você não sabia", "voce nao sabia") == []
+
+
+def test_ano_por_extenso():
+    assert p.suspeitas("in nineteen twenty six", "in 1926") == []
+
+
+def test_grafia_de_nome():
+    assert p.suspeitas("Teresa Neele hid", "Theresa Neal hid") == []
+
+
+def test_troca_real_continua():
+    assert p.suspeitas("a fur coat", "a for code")

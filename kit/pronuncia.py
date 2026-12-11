@@ -27,26 +27,56 @@ def normaliza(texto):
     return [NUMEROS.get(p, p).strip("'") for p in palavras if p.strip("'")]
 
 
+NUM_PALAVRAS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                   "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand "
+                   "million billion first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth twentieth thirtieth hundredth and um dois tres quatro cinco seis sete oito nove dez cem mil".split())
+
+
+def _numero(w):
+    return w.isdigit() or w in NUM_PALAVRAS or bool(re.fullmatch(r"[0-9]+(st|nd|rd|th|s)?", w))
+
+
+def _parecida(a, b):
+    return difflib.SequenceMatcher(a=a, b=b).ratio() >= 0.6
+
+
 def suspeitas(roteiro_txt, ouvido_txt):
-    """Palavras do roteiro que não aparecem alinhadas na transcrição (lista de (palavra, ouvido_no_lugar))."""
-    a, b = normaliza(roteiro_txt), normaliza(ouvido_txt)
+    """Palavras do roteiro que não voltam na transcrição (lista de (palavra, ouvido_no_lugar)).
+    Ignora números (por extenso x algarismo), palavra quase igual (grafia de nome, plural) e artigo curto."""
+    a = [w for w in normaliza(roteiro_txt) if not _numero(w)]
+    b = [w for w in normaliza(ouvido_txt) if not _numero(w)]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     out = []
     for op, i1, i2, j1, j2 in sm.get_opcodes():
-        if op in ("replace", "delete"):
-            ouvido = " ".join(b[j1:j2]) if op == "replace" else ""
-            for w in a[i1:i2]:
-                if len(w) > 2 or not ouvido:   # artigo curto trocado não é pronúncia
-                    out.append((w, ouvido))
+        if op not in ("replace", "delete"):
+            continue
+        ouvidas = b[j1:j2] if op == "replace" else []
+        for k, w in enumerate(a[i1:i2]):
+            par = ouvidas[k] if k < len(ouvidas) else ""
+            if par and _parecida(w, par):
+                continue
+            if len(w) <= 2 and par:   # artigo curto trocado não é pronúncia
+                continue
+            out.append((w, " ".join(ouvidas)))
     return out
 
 
 def le_audio(caminho):
     """WAV -> float32 mono 16 kHz (sem o PyAV do faster-whisper, que quebra com algumas versões). mp3: deixa o whisper abrir."""
-    if not caminho.lower().endswith(".wav"):
-        return caminho
     import wave
     import numpy as np
+    if not caminho.lower().endswith(".wav"):
+        import shutil, subprocess
+        ff = shutil.which("ffmpeg")
+        if not ff:
+            try:
+                import imageio_ffmpeg
+                ff = imageio_ffmpeg.get_ffmpeg_exe()
+            except ImportError:
+                return caminho
+        raw = subprocess.run([ff, "-v", "error", "-i", caminho, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True).stdout
+        return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32767.0
     with wave.open(caminho, "rb") as w:
         sr, ch, sw, n = w.getframerate(), w.getnchannels(), w.getsampwidth(), w.getnframes()
         raw = w.readframes(n)
