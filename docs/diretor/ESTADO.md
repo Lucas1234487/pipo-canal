@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 11/12 05:53; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 11/12 09:43; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 38
+- produzir: ['2026-12-11_M', '2026-12-11_H'] · agendar: - · trava ativa: False · comentários pendentes: 35
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -30,11 +30,11 @@
 | 2026-12-10_C | Confetti illusion (Novick & Kitaoka, extension of Munker 197 | - | 8.8 | APROVA | sim |
 | 2026-12-10_H | Agatha Christie's 11-day disappearance (Dec 3-14, 1926): car | - | 8.2 | APROVA | sim |
 | 2026-12-10_M | Cats vs. the Christmas tree: almost one in three cat owners  | - | 5.8 | APROVA | sim |
-| 2026-12-11_C | Why fresh cranberries bounce: four air pockets inside; soft  | - | 3.6 | APROVA | sim |
-| 2026-12-11_H | Could you survive 15 months stranded on 'Ata? Six Tongan sch | - | 8.0 | APROVA | sim |
-| 2026-12-11_M | Those red 'petals'? They're not petals. | - | 5.4 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
+- 11/12 (Lucas): **experimento E-APRES a partir de 12/12** (docs/diretor/EXPERIMENTOS.md): nos C/M explicativos, dia PAR = Pipo apresentadora fixa (`"pipo_apresentadora": true` na decupagem, decupagem.md "Padrões de tela"), dia ÍMPAR = como hoje; meta.json `"experimento": "E-APRES"` e `"braco"`. E-FUNIL espera o Lucas dizer o mimo: não rodar antes.
+- 11/12 (Lucas, aprovado na conversa dos reels): **série "Spot the clue" (cartão spot-the-clue, H + C)**. Na próxima produção sem pedido mais urgente: parte 1 no H (3 suspeitos A/B/C, caso leve e doméstico, pista física no cenário, "Who's lying?") e parte 2 no C do MESMO dia, que fica na fila e é publicada no dia seguinte, no slot do C. Ep. 1 sugerido: "The missing pie" (Thanksgiving/Natal americano). Guarda dura: pista nunca é a aparência; culpado sorteado.
+- 11/12 (Lucas): **"The Pipo in 18 styles"** (M ou C, uma vez): o mesmo estouro da Pipo passando pelos 18 estilos, com a lista crescendo na tela e corte seco a cada estilo (docs/sistema/estilos_polimento.md). Gancho de exemplo: "You've seen her pop once. Never like this." Encaixar num dia sem tema forte de atualidade.
 - 06/12 (Lucas, via Órion) para 07/12: H 07/12: A Loira do Banheiro no banheiro da firma (pauta h-lenda-loira do banco; gancho 'Na escola você ria dela. Na firma, ela respondeu.'; virada: ela só aparece pra quem deixa a torneira pingando e só quer que alguém feche). OK do Lucas em 06/12 ao vivo. ATUALIZADO 06/12 (Lucas): TERROR DESLIGADO até o canal ter estética e voz próprias; contar como MISTÉRIO/LENDA LEVE, sem susto pesado, sem estética VHS/analog horror e sem neon synthwave (o H do Papai Noel em neon_cinema foi apagado, nota 2); estilo de mistério já usado com sucesso (ex.: o do Mary Celeste). Final sem verbo de pedido (comenta/compartilha/marca/manda pra quem): só pergunta ligada ao conteúdo ou convite a rever um detalhe real; meta de interação = envio e rever. Antes do render completo, o produtor renderiza 1 quadro de teste e o QA-Claude confere estilo, proporções e camadas; personagem humano com folha de poses. Pipo nunca sobre o corpo de ninguém.
   - H 05/12: história inspirada em Your Name (Kimi no Na wa), paráfrase com personagens e lugares próprios, sem nomes nem visual do filme. Primeira fala exata: "Qual o seu nome?", logo seguida de "Ele não lembrava o nome dela". No lugar da fita, um par de pulseiras, uma para cada um. Capricho na animação das pulseiras (brilho, cor, o momento em que as duas se encontram). O final não tem conclusão e emenda de volta na pergunta "Qual o seu nome?" do começo, fechando o loop, como no Midas.
 - 04/12 (Lucas): os horários intermediários de 03/12 (16h, 18h) valeram só naquele dia, porque a produção não tinha rodado. Agendar sempre nos slots padrão de guardrails.SLOTS. 05/12 (Lucas): a grade padrão voltou a ser a ORIGINAL de 26/11: seg-qui 12h07, 18h33, 21h17; sex 11h37, 17h04, 20h43; sáb 10h41, 15h52, 19h06; dom 11h13, 15h38, 19h09.

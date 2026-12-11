@@ -158,3 +158,10 @@ Exemplos (trechos resumidos):
 {"id": "T4", ..., "legenda": {"y": 0.45, "motivo": "parede vazia entre o rosto da mãe e o balcão"}}
 {"id": "T6", ...}                                                                        (sem a chave: "baixo", y 0,76)
 ```
+
+## Padrões de tela dos reels de 11/12 (aprovados pelo Lucas; usam campos que já existem)
+- **Pipo apresentadora (experimento E-APRES, docs/diretor/EXPERIMENTOS.md):** no braço "apresentadora", grave no topo `"pipo_apresentadora": true` e deixe a Pipo no MESMO ponto e na mesma escala em todos os trechos explicativos (canto inferior esquerdo ou direito, fora da faixa da legenda e da coluna de botões), com uma `pipo.reacao` diferente a cada trecho, ligada ao que entra na tela (olha para cima, aponta, arregala, ri, estoura na virada). Ela sai do posto só no estouro e no gesto final. No braço "cena", a Pipo vive dentro do mundo como hoje.
+- **Etiqueta de personagem:** na 1ª aparição de cada personagem do H, um `texto_tela` em tarja na cor do personagem com NOME + função curta ({"en": "NINA, the photographer", "pt": "NINA, a fotógrafa"}), perto dele, 1,5 a 2 s, sem cobrir rosto. Substitui fala de apresentação.
+- **Contador e barra de progresso:** em vídeo de lista ou passos (C), um `texto_tela` fixo no canto "#2/3" (ou "STEP 2/4") que muda a cada item, e, se fizer sentido, uma barra que enche ("saved: $40 → $137"). Mostra que falta pouco. Mesma posição em todos os trechos.
+- **Chamada de volta:** o objeto plantado nos primeiros 5 s (`detalhe_rever`) aparece de novo no trecho do pagamento, com o mesmo desenho, e entra no `foco_espectador` desse trecho.
+- **Cartões A/B/C (cartão spot-the-clue):** 3 cartões lado a lado com a cor e a letra de cada suspeito, no último trecho da parte 1 e no 1º da parte 2.

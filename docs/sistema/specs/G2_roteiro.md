@@ -33,6 +33,13 @@ Escreva o roteiro com **docs/sistema/roteiro/** (README.md diz como montar): `nu
 - Comentário fixado "puxa marcação": só no YouTube, e por `textos_por_rede.md`.
 Continua valendo: ABERTURA A2 (é o G1-G4 do núcleo), PAUTA DO BANCO, CURTO EM LOOP (duração e palavras do C/M), Voz e pronúncia, fatos com 2 fontes, Pipo estoura, ângulo único, hashtags, "aposta".
 
+## STORY LOOP, TÍTULO PRIMEIRO E MODELO DE TÍTULO (11/12, aprovado pelo Lucas; vem dos reels que ele mandou, base em docs/biblia/07_ciencia_retencao.md)
+- **Story Loop**: o H grava `"story_loop"` com 2+ loops em cascata (espinha_60s.md); no C/M é opcional (espinha_20s.md). A grande pergunta tem dois lados plausíveis. `kit/gancho.py` dá AVISO sem ele (kit/story_loop.py; vira FALHA no H depois da adoção).
+- **Título primeiro**: o roteirista escreve o `meta.titulo` ANTES da fala, a partir de um modelo de `dados/templates_titulo.jsonl` (campo `"template_titulo"` no meta.json, ou "nenhum"); a fala precisa cumprir o título. Some 1 em "usos" do modelo escolhido.
+- **Juiz**: itens 15 a 19 (Story Loop, vilão claro, cena antes de explicar, corte de 20%, título cumprido).
+- **Série de mistério**: o cartão `spot-the-clue` (H + C) é série de 2 partes; a parte 2 é produzida no mesmo dia e entra na fila antes da parte 1 ser publicada.
+- **Refazer o vencedor**: pauta de v2 vinda do semanal (G6) traz `"refaz"` e `"muda"` no meta.json.
+
 ## DECUPAGEM: 2ª PASSADA DO ROTEIRISTA (06/12, pedido do Lucas)
 Depois que o juiz aprova a história, o MESMO roteirista (Opus) escreve `WORK/decupagem.json` com a história fechada, sem mudar fala: por trecho de tempo (não necessariamente "cena"), tudo o que compõe a tela (enquadramento, câmera de->para, lugar e luz, cada elemento com escala na RÉGUA ÚNICA adulto = 1,0, plano frente/meio/fundo, camada, posição, pose, expressão, olhar, movimento, estado dos objetos; texto de tela, sfx, liga_com, foco_espectador, onde está a Pipo e o gesto final dela no loop). Cast no topo com escala base, roupa/cor e folha de poses. Formato, regras e exemplo: **docs/sistema/roteiro/decupagem.md**.
 `python -I kit/decupagem.py <WORK>` (0 = passa) e `kit/gancho.py` (AVISO sem o arquivo, FALHA se inválido): trechos cobrindo a fala inteira sem buraco nem sobreposição, escala plausível e igual à do cast, adulto nunca menor que criança, Pipo nunca no corpo de ninguém, folha de poses de todo o cast, último trecho com o gesto da Pipo e o loop emendando no 1º. O produtor não deduz mais as cenas: o `cenas.json` é derivado da decupagem.
@@ -95,7 +102,7 @@ Duração 45 a 65 s (Lucas, 24/11: aprofundar a história e o sentimento). Trans
 ## Voz e pronúncia (Lucas, 24/11)
 - A voz pt-BR-ThalitaMultilingualNeural troca de fonética em palavras que parecem estrangeiras (meme, TI, nomes, siglas). Padrão agora: pt-BR-FranciscaNeural (feminina) ou pt-BR-AntonioNeural (masculina), que só falam português.
 - Mesmo assim, escreva para o ouvido: siglas por extenso ("o cara da informática"), estrangeirismos aportuguesados ("mími" só se precisar), números por extenso.
-- O Gemini disse "nenhum problema" na pronúncia do ep007 e o Lucas ouviu erros: a checagem do Gemini é obrigatória, mas não basta. Evitar a palavra arriscada é a regra.
+- O Gemini disse "nenhum problema" na pronúncia do ep007 e o Lucas ouviu erros: a checagem do Gemini é obrigatória, mas não basta. Evitar a palavra arriscada é a regra. Desde 11/12 o produtor roda `kit/pronuncia.py` (transcrição de volta) depois do TTS.
 
 ## Retenção (Gemini no ep007 v2)
 - O ponto de saída foi o "Agora imagina um mundo com uma regra" (0:12) com a Pipo parada num fundo liso. A cena da regra precisa de ação (a regra acontecendo, não só o texto).

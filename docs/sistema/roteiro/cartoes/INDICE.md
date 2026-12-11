@@ -28,3 +28,4 @@ Arquivo morto da lista brasileira: ../cartoes_br/.
 | food-secrets | Food secrets | C | o foodie, o parceiro de jantar |
 | real-mystery | Real mystery (no gore) | C, H | quem curte true crime leve |
 | could-you-survive | Could you survive...? | C, H | o amigo que se acha durão |
+| spot-the-clue | Spot the clue (cozy whodunit, 2 partes) | H, C | o amigo que se acha detetive |

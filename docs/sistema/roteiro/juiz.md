@@ -17,6 +17,11 @@ Roda em contexto separado, sem as skills de geração. Recebe o roteiro (ou os c
 12. Segue os tempos da espinha do pilar (E20 ou E60)?
 13. Nenhum veto do cartão foi violado? Gênero e modificador batem com o bloco "contrato"?
 14. Voz limpa e segura: sem frase de IA, gíria forçada, fato batido, terror ou tema vetado? (V1-V3)
+15. **Story Loop** (H obrigatório; C/M se houver o campo): cada loop tem em jogo, grande pergunta com dois lados plausíveis, finta e novo gancho? No H, há pelo menos 2 loops em cascata?
+16. Há um obstáculo ou "vilão" claro (pessoa, regra, relógio, bicho) contra quem a história anda? (H; no C/M, a crença errada pode ser o vilão)
+17. A cena aparece ANTES da explicação (mostra, depois diz)? Frase que explica algo que ainda não apareceu na tela = NÃO.
+18. **Corte de 20%:** tente cortar o último quinto da fala. Se o vídeo continua pagando a lacuna sem ele, NÃO (o trecho sobra e sai).
+19. O título do meta.json foi escrito antes da fala, e a fala cumpre o título (sem prometer o que não entrega)?
 
 A checagem automática (`python kit/gancho.py <WORK>`) cobre parte dos itens 2, 10, 11 e 13; o juiz não pula esses itens por isso.
 

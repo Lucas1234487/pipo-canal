@@ -8,3 +8,6 @@
 4. **Ketsu, 18 s ao fim:** a resposta paga a lacuna (F1); nos últimos ~1,5 s, o pedido da Pipo: GESTO dela + pergunta do narrador ou da tela (a Pipo não fala; F3-F5).
 
 **Reconexão (L1, L2):** a última fala fica incompleta e a 1ª fala a completa (fim "...and that's why" + começo "your grandma can't smell her own house"). O pedido vem logo antes da frase-ponte ou como gesto sobre ela; o último quadro repete o quadro 0.
+
+## Story Loop compacto (11/12, opcional no C/M)
+Um loop só, sobre os 4 tempos: Ki = em jogo + grande pergunta (dois lados plausíveis, perto de 50/50); Ten = finta; Ketsu = paga e o novo gancho é a frase-ponte do loop. Se usar, grave `"story_loop": [{...}]` (1 item) no roteiro.json; o juiz cobra o item 15 só quando o campo existe.

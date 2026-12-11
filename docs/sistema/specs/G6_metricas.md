@@ -21,3 +21,7 @@ PLACAR.md atualizado e, no semanal, docs/diretor/ciclos/AAAA-MM-DD/metricas.md. 
 
 ## Métrica principal (pesquisa 24/11)
 "Visualizado vs. Deslizado" (Studio > Análise > Conteúdo > Shorts) vale mais que a view bruta, que desde 31/03/2025 conta no play/loop. Registre no PLACAR para cada vídeo. Nunca apague nem reposte um Short que foi mal nas primeiras horas: o YouTube testa em grupo pequeno antes de ampliar.
+
+## Refazer o vencedor (11/12, aprovado pelo Lucas; tática do reel de @iacomjota)
+No semanal, aponte **1 vídeo vencedor** dos últimos 14 dias (maior "visualizado x deslizado" no pilar, com 7 dias). O Diretor coloca em PAUTAS.md uma **versão 2** para a semana: mesmo tema ou mesma pergunta, com gancho novo, ângulo novo OU outra ordem, nunca o mesmo esqueleto de cena (regra do ângulo único, defesa contra "conteúdo inautêntico"). No meta.json da v2: `"refaz": "<pasta do original>"` e `"muda": "gancho"|"angulo"|"ordem"`; o semanal seguinte compara v1 x v2.
+Também compare, por `template_titulo` do meta.json, qual modelo de título rende mais (mínimo 3 vídeos por modelo antes de concluir).

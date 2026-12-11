@@ -27,3 +27,6 @@ Desenvolvedores Gemini (com --busca): dev-tendências (semana e 4 semanas à fre
 - Nenhum fato batido (lista da GUARDRAILS seção 4) e nenhum tema já usado nos últimos 20 vídeos.
 - Toda pauta tem destinatário concreto ("grupo da firma", "mãe", "amigo que nunca paga o Pix").
 - Pelo menos 1 pauta amarrada a uma data ou assunto da semana.
+
+## Modelos de título (11/12, aprovado pelo Lucas; técnica do reel de @follow.curious)
+No semanal, o dev-concorrentes também traz **3 títulos fora da curva** de Shorts dos EUA (views muito acima da média do próprio canal), de qualquer nicho. Para cada um: quebre o título num modelo reutilizável (partes trocáveis entre colchetes: "The [person] who [did impossible thing]") e acrescente em `dados/templates_titulo.jsonl` uma linha `{"id", "modelo", "exemplo" (até 50 caracteres, já com um tema nosso), "origem" (título original + canal + views + link), "usos": 0}`. Modelo repetido não entra. O roteirista mistura o modelo com um tema que JÁ tem procura (o tema da tendência), nunca o contrário.

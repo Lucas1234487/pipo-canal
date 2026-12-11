@@ -206,6 +206,10 @@ def checa(pasta, pilar=None):
     cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
     cf, cw, co = contrato_roteiro.checa(r, cenas, pilar, lang)
     falhas += cf; avisos += cw; oks += co
+    # Story Loop e modelo de título (11/12, aprovado pelo Lucas; espinha_60s.md, kit/story_loop.py)
+    import story_loop as _sl
+    sf, sw, so = _sl.checa(r, pilar, meta)
+    falhas += sf; avisos += sw; oks += so
     # virada para o inglês (07/12): vozes escolhidas pelo roteirista; texto de tela com as duas línguas
     if lang == "en":
         for campo, lg in (("voz", "en"), ("voz_pt", "pt")):

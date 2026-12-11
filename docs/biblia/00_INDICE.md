@@ -12,6 +12,7 @@ Toda sessão que mexe em roteiro, pauta, produção ou postagem lê pelo menos a
 | 03_formatos_ia_que_funcionam.md | 8 formatos de vídeo curto feitos com IA ou animação simples que já funcionam, destrinchados (gancho, cenas, o que prende, riscos), 10 adaptações para o PipoPop e 8 ideias de inovação |
 | 04_plano_do_diretor.md | o que o Diretor tira disso: nossos números contra a régua, o que adaptar, onde ser único, e a ordem dos testes |
 | 05_gemini.md | por que a busca do Gemini falha (cota zero nos 3.x no grátis), o que mudou no kit/gemini.py e o passo a passo |
+| 07_ciencia_retencao.md | estudos de curiosidade, dopamina e incerteza, previsão de audiência pelo cérebro, emoção que viraliza e spoiler; o que muda no PipoPop e o que é exagero de marketing (11/12, a partir dos reels que o Lucas mandou) |
 | 06_mudancas_e_pendencias.md | o que já mudou no repo, o que espera os testes em andamento e o que só o Lucas resolve |
 
 ## As leis (versão curta, cada uma com fonte no capítulo indicado)
@@ -27,6 +28,7 @@ Toda sessão que mexe em roteiro, pauta, produção ou postagem lê pelo menos a
 10. Testar gancho barato: Trial Reels no Instagram mostra só para quem não segue e libera sozinho se for bem em 72 h (01, achado 26).
 11. Personagem e universo seguram público (Fruit Love Island, Italian brainrot); formato que só repete estrutura satura (Hora da Creepy em queda) (03, formatos 3 e 6).
 12. Peter Jordan: nicho claro, promessa e suspense no começo (método PSA), retenção como métrica rainha, consistência com plano de 90 dias, cuidado com direito autoral. O material dele é de vídeo longo; para Shorts valem os princípios, não a receita (02).
+13. A pergunta do vídeo precisa ter dois lados plausíveis (perto de 50/50) e a lacuna tem que ser pequena e visível; contar o final antes não estraga, a tensão pode estar no como; o começo do vídeo prevê a audiência melhor do que a opinião de qualquer painel (07).
 
 ## Como manter esta pasta
 - Achado novo entra no capítulo certo com a URL lida e a marca [oficial], [analista] ou [blog]. Sem fonte lida, não entra.

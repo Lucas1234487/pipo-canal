@@ -21,3 +21,7 @@ Decisão do Lucas (06/12): o vídeo é idêntico nas 3 redes (pedido da Pipo pel
 - texto na tela x áudio.
 
 O Diretor confere se a cadeia Metricool → Buffer publica o texto certo em cada rede (campos por rede no meta.json).
+
+## E-FUNIL: palavra-código no Instagram (11/12, aprovado pelo Lucas "principalmente para teste"; docs/diretor/EXPERIMENTOS.md)
+Técnica de 10 dos 14 reels que o Lucas mandou: "comenta PALAVRA que eu te mando X na DM". **Fase 1, só fora do vídeo e só no Instagram:** em 1 reel por dia (alternando com reel sem funil), a 1ª linha da legenda PT e o comentário fixado trazem "Comenta PIPO que eu te mando <mimo> no direct 🌽". A palavra é sempre curta, em maiúsculas e ligada ao vídeo quando der (SOM, PISTA, PIPO). meta.json: `"funil": {"palavra": "...", "mimo": "..."}`. O vídeo NÃO muda nesta fase (a regra do núcleo F4 continua). A fase 2 (pedido na tela, versão IG) só depois do julgamento.
+**Mimo:** PENDENTE do Lucas (ver EXPERIMENTOS, E-FUNIL). Enquanto não houver, o funil não roda.
