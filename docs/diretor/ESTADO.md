@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 11/12 16:01; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 12/12 04:49; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 35
+- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 37
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-04_C | por que o gato não faz barulho: o mito nórdico da fita Gleip | ousado | 8.5 | APROVA | sim |
-| 2026-12-04_H | Mary Celeste (achado em 4/12/1872): o mistério real e a part | seguro | 9.0 | APROVA | sim |
-| 2026-12-04_M | pisca-pisca que dá nó sozinho: experimento do barbante na ca | seguro | 8.8 | APROVA | sim |
 | 2026-12-05_C | o gato de Schrödinger nunca existiu: era um experimento ment | ousado | 7.8 | APROVA | sim |
 | 2026-12-05_H | Duas pulseiras e um nome que some (pedido do Lucas, inspiraç | ousado | 6.2 | APROVA | sim |
 | 2026-12-05_M | GTA VI: curiosidades confirmadas (data, vendas do 1º dia seg | seguro | 5.4 | APROVA | sim |
@@ -35,6 +32,8 @@
 | 2026-12-11_M | Those red 'petals'? They're not petals. | - | 5.4 | APROVA | sim |
 | 2026-12-12_C | The Geminids, which peak Sunday night Dec 13 into Monday Dec | - | 6.0 | APROVA | sim |
 | 2026-12-12_M | Brazil's amigo secreto (Secret Santa): names are drawn in se | - | 5.2 | APROVA | sim |
+| 2026-12-13_H | Everyone blames the nervous one. Wrong? | - | 6.4 | CORRIGE | sim |
+| 2026-12-14_C | Who took the pie? The snow knows | - | 6.0 | CORRIGE | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 11/12 (Lucas: "tô com um limite pra gastar até sábado"): **ADIANTAR**. Até sábado 13/12, se o dia que a rodada ia produzir já estiver completo (C, M e H na fila), produza o PRIMEIRO dia seguinte que tiver pilar faltando (12/12 -> 13/12 -> 14/12), com as regras de hoje (lote 2 e E-MUSICA: `kit/batida.py` antes do render; IG/FB "espera Chrome"). Um dia por rodada.
@@ -69,7 +68,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 26/11 | Apagar a tarefa antiga "Pipo - publicação em lote (Studio)" de 24/11 (08:41) | o Lucas apagou por engano as novas; a semanal antiga foi reescrita pelo Claude; a de lote antiga não pôde ser reescrita | apagar no painel | o Vigia das 09:23 cobre o lote | FEITO (Lucas apagou, 26/11) |
 | 26/11 | Modo enxuto (o limite de uso de 5 h estourou 3x com cerca de 25 agentes/dia) | A) gerente + O1 principal + 1 organizador de produção leve + QAs; B) estrutura completa com 2 vídeos/dia; C) tudo como está, aceitando atrasos | A | a produção de 27/11 roda o A se ele não responder | APLICADO 28/11 com OK do Lucas (produção enxuta; vigia 1x/dia sonnet); lapidação na Fase B do Órion de Vídeo (branch orion-video) |
 
-## Último handover (2026-12-11.md)
+## Último handover (2026-12-12.md)
 
 ## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)
 | data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |
@@ -88,6 +87,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 06/12 (Órion): retomar 6 agentes em paralelo, cada um já com 150-200k de contexto, estourou o limite de 5 h (reincidência da lição de 26/11). Rodada nova de debate = agentes NOVOS e enxutos, no máximo 3 por vez; nunca retomar agente grande só para tarefa nova.
 - 07/12 (Lucas, bronca): o Diretor parou a produção dizendo que o TTS estava bloqueado, testando o edge_tts cru em vez do kit/tts.py que já funcionava. Regra: nunca declarar bloqueio por validação própria; use o caminho que já funcionou; só pare após 2 tentativas reais, com o erro exato.
 - 08/12: produtor não consegue disparar subagentes; o Diretor roda o QA-Claude (sonnet, ~70k) depois de cada produtor e decide se paga a rodada de correção (guardrail aceita CORRIGE sem regra dura só com nota de decisão no qa_claude.md). Agente de roteiro retomado para a decupagem custou pouco; produtor sempre novo.
-- 09/12: Buffer YouTube exige
+- 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de 55 s gerou 4 de
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]

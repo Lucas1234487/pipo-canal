@@ -23,3 +23,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 10/12: em teste de percepção, conferir se o efeito ACONTECE no quadro final a 360x640 (a ilusão do confete exige listras também no fundo), não só se as cores do código batem.
 
 - 11/12: descrição EN com "Send this to..." passa no guardrails mas conta como verbo de pedido; conferir os 4 textos (descrição e comentário, EN e PT).
+- 12/12: pista visual de mistério precisa de quadro lido a 360 px antes do render (banco de neve na borda parecia neve já tirada; flocos residuais davam álibi ao culpado).

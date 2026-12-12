@@ -13,3 +13,4 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 10/12 (longo): conferir o quadro corrigido no arquivo final antes de dar por feito; o compose do longo exige lang e saída antes de --partes; usar nohup e esperar em blocos < 10 min.
 
 - 11/12: Buffer YouTube aceita só 3 posts/dia e o longo conta: em terça, sexta e domingo o 3º short não entra no YouTube. Script que publica lê a 1ª linha JSON do buffer.py (a última é o aviso do guardrails) e confere posts.jsonl depois.
+- 12/12: o Buffer YouTube recusou o 3º post do dia ("maximum ... in a day (2)"): contar a fila por dia ANTES de produzir; agendar 2/dia e mandar o 3º ao Chrome.
