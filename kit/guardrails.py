@@ -78,11 +78,34 @@ def braco_horario(d):
     return "noite" if d.day % 2 == 0 else "tarde"
 
 
+# 12/12 (Lucas: "os H só tiveram rendimento pior pelo horário; alterar a ordem de H, C, M ao longo dos dias"):
+# RODÍZIO dos pilares pelos 3 horários a partir de 15/12 (13 e 14/12 já estavam agendados). Dia k (desde 15/12) % 3:
+#   0: C manhã, M meio-dia, H noite · 1: M manhã, H meio-dia, C noite · 2: H manhã, C meio-dia, M noite.
+# Os horários do dia continuam os da grade CEDO; só muda qual pilar ocupa cada um. Separa o efeito do horário do efeito do pilar.
+ROTACAO_DESDE = "2026-12-15"
+ORDEM_BASE = "CMH"   # ordem dos pilares pelos horários do dia (manhã, meio-dia, noite) no dia 0 do rodízio
+
+
+def rodizio(d):
+    """Pilares na ordem manhã, meio-dia, noite para o dia d (ex.: 'CMH'); sem rodízio antes de ROTACAO_DESDE."""
+    d = _data(d)
+    ini = _data(ROTACAO_DESDE)
+    if d < ini:
+        return ORDEM_BASE
+    k = (d - ini).days % 3
+    return ORDEM_BASE[k:] + ORDEM_BASE[:k]
+
+
 def slots_do_dia(d):
-    """Horários dos Shorts no dia, na ordem M, C, H (Brasília), já com o braço do teste e o horário de verão dos EUA."""
+    """Horários dos Shorts no dia, na ordem M, C, H (Brasília), já com o rodízio de pilares (desde 15/12)."""
     d = _data(d)
     grade = SLOTS if d >= _data(CEDO_DESDE) else ORIGINAL
-    return list(grade[d.weekday()])    # sem teste e sem ajuste do horário de verão dos EUA
+    base = list(grade[d.weekday()])    # ordem M, C, H
+    if d < _data(ROTACAO_DESDE):
+        return base
+    horas = sorted(base)                # manhã, meio-dia, noite
+    ordem = rodizio(d)
+    return [horas[ordem.index(p)] for p in PILARES]
 
 
 def slot_pilar(d, pilar):
