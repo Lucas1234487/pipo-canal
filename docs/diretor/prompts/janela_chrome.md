@@ -17,6 +17,10 @@ Chrome ou da API local, nesta ordem, e para às 12h55 mesmo que falte algo (o re
    em dados/ganchos_ab.jsonl qual teve mais views e retenção (vira lição para o roteirista).
 4c. **Facebook com 0 plays**: reel do FB com 0 a 5 plays depois de 6 h = publicação quebrada (aconteceu em 27/11, 29/11 e
    11/12). Republique o upload_pt.mp4 pelo Meta Business Suite e registre em "falhas" no agendado.json.
+4d. **Inscritos (meta do mês)**: (1) todo short público ganha no Studio o "Related video" apontando para o longo mais recente
+   (ou para o episódio anterior da mesma série, se for série); (2) playlists por série pela API (`Myth or true?`,
+   `Spot the clue`, `Long videos`): crie a playlist pública quando sair o 1º vídeo público da série e adicione cada
+   episódio novo; (3) confira se o comentário fixado tem o convite a se inscrever (textos_por_rede.md).
 5. **Stayed / retenção** do Studio dos shorts com 48 h ou mais, para dados/metricas (o G6 precisa).
 6. Uma linha no handover do dia: o que fez, o que ficou.
 

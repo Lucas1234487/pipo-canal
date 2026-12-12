@@ -38,6 +38,8 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 - **F2** Interação prioritária: **ENVIO + REVER**. Fica claro pra quem a pessoa manda (um tipo de pessoa) e há um detalhe real que recompensa rever.
 - **F3** Pedido da Pipo: um só, **dentro do loop, nos últimos ~1,5 s**: um **GESTO da Pipo** + (opcional) uma **pergunta dita pelo narrador ou escrita na tela**. Sem verbo de pedido.
 - **F4** Proibido no áudio e no texto da tela, nas duas línguas. EN: comment, like (this/it/if), share, tag, save, send this to, subscribe, follow (Pipo/me/for more), vote, "drop a…", "in the comments", "1 or 2", emoji. PT: comenta, curte, compartilha, marca, salva, manda (pra quem), vota, segue, se inscreve, "1 ou 2", emoji. Gesto nunca aponta para os botões.
+- **F6** (12/12, Lucas: "som + gesto fixo no fim") **ASSINATURA DA PIPO**: no último ~1 s de TODO vídeo (short e longo), a Pipo faz SEMPRE o mesmo gesto, `pula` seguido de `pisca`, com o som `estouro` (assets/sfx/3-pop-sounds/pop2.ogg), no mesmo canto da tela. Não varia por tema nem por estilo; é a marca que o público reconhece. Convive com F3 (a pergunta pode vir junto) e com o loop.
+- **F7** (12/12, meta do mês = INSCRITOS) **Próximo episódio**: em vídeo de série (Mito ou verdade?, Spot the clue), os últimos ~1,5 s mostram um cartão "NEXT MONDAY: <o próximo mito>" / "SEGUNDA: <o próximo mito>" junto da assinatura. É promessa de continuação, não pedido: sem verbo de pedido (F4 continua).
 - **F5** Permitido: pergunta de rever com detalhe que existe no vídeo ("Did you spot the kernel in the corner?"), pedido de conselho ("Help me: do I open it or not?"), desafio ("I knew. Did you?"), gesto sem fala.
 
 ## Loop
