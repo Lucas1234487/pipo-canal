@@ -58,10 +58,12 @@ def gerar(fila, agora=None):
     out += [linha_video(fila, n) for n in vids] + [""]
     pautas = ler("docs/sistema/PAUTAS.md")
     out += ["## Pedidos do Lucas (prioridade)", secao(pautas, "Pedidos do Lucas") or "-", ""]
-    usadas = secao(pautas, "Usadas").splitlines()[-12:]
-    out += ["## Pautas usadas (últimas 12)"] + usadas + [""]
+    # 12/12 (Lucas: "enxugar"): o ESTADO mostra só agora, fila, pedidos, decisões ABERTAS e o último handover.
+    # Pautas usadas, escada de melhoria e lições vivas ficam sob demanda (lista no fim).
     dec = ler("docs/diretor/DECISOES_LUCAS.md")
-    out += ["## Decisões do Lucas", re.sub(r"^#.*\n", "", dec).strip(), ""]
+    abertas = [l for l in dec.splitlines() if l.startswith("| ") and not l.startswith("| Data") and not l.startswith("|---")
+               and not re.search(r"\|\s*(FEITO|APLICADO|DESCARTADA|RESOLVIDO)", l)]
+    out += ["## Decisões abertas do Lucas", "\n".join(abertas) if abertas else "- nenhuma", ""]
     hs = sorted(glob.glob(os.path.join(RAIZ, "docs/diretor/handovers/*.md")))
     if hs:
         h = open(hs[-1], encoding="utf-8").read()
@@ -71,12 +73,11 @@ def gerar(fila, agora=None):
             if c:
                 out += [f"**{s}:**", c]
         out += [""]
-    esc = [l for l in ler("docs/diretor/ESCADA_DE_MELHORIA.md").splitlines() if l.startswith("| ") and not l.startswith("| data") ]
-    out += ["## Escada de melhoria (últimas 4; o próximo vídeo ataca o ponto mais fraco)", "| data | pasta | pilar | melhoria | melhor que o anterior? | ponto fraco |"] + esc[-4:] + [""]
-    out += ["## Lições vivas do Diretor", re.sub(r"^#.*\n", "", ler("docs/diretor/cadernos/Diretor.md")).strip(), ""]
     out += ["## Sob demanda (não leia na posse)",
-            "Bíblia e regras de roteiro: docs/biblia_do_canal.md §5-8 · crescimento: docs/sistema/06_CRESCIMENTO.md · dados: 07_DADOS.md · "
-            "experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/"]
+            "Lições vivas do Diretor: docs/diretor/cadernos/Diretor.md · escada de melhoria: docs/diretor/ESCADA_DE_MELHORIA.md · "
+            "pautas usadas: docs/sistema/PAUTAS.md (Usadas) · decisões fechadas: docs/diretor/DECISOES_LUCAS.md · "
+            "regras de roteiro: docs/sistema/roteiro/ · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · "
+            "cadernos dos papéis: docs/diretor/cadernos/"]
     txt = "\n".join(out).rstrip() + "\n"
     if len(txt) > TETO:
         txt = txt[:TETO] + f"\n\n[CORTADO: passou do teto de {TETO} caracteres; enxugue a fonte maior]\n"
