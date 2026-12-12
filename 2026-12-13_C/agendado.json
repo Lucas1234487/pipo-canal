@@ -1,6 +1,6 @@
 {
  "upload_sha256": "e374c47a64d829553653b7f7aa3d3fd37b862fdd812d3506247ac81ada6270a9",
- "obs": "12/12: YouTube agendado pela API direta (rodada de validação parou por limite). IG/FB AINDA NÃO: agende só IG/FB (upload_pt.mp4), não suba de novo no YouTube.",
+ "obs": "IG/FB agendados pelo Buffer em 12/12 20h (retomada).",
  "falhas": [],
  "youtube_buffer_antigo": null,
  "youtube": {
@@ -9,5 +9,20 @@
   "horario": "2026-12-13T08:37:00-03:00",
   "status": "agendado (API do YouTube, privado com publishAt)",
   "obs": "comentario fixado EN pendente (API so depois de publico)"
+ },
+ "upload_pt_sha256": "dc6f407c354034b6e2b2557d34efabfc96fbfddb19913a3699067361055b45bc",
+ "ig": {
+  "via": "buffer",
+  "id": "6b1db44e466ad54a078d6ecf",
+  "horario": "2026-12-13T08:37:00-03:00"
+ },
+ "fb": {
+  "via": "buffer",
+  "id": "6b1db44fe4127730e181df80",
+  "horario": "2026-12-13T08:37:00-03:00"
+ },
+ "yt_faixa_pt": {
+  "publicada": false,
+  "motivo": "espera Chrome"
  }
 }
