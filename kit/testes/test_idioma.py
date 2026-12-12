@@ -156,8 +156,8 @@ def test_slots_novos_e_teste_de_horario():
     assert guardrails.slot_pilar(date(2026, 12, 10), "H") == "22:00"
     assert guardrails.slots_do_dia(date(2027, 4, 1)) == ["19:00", "20:00", "21:00"]        # horário de verão dos EUA
     assert guardrails.slot_longo(date(2026, 12, 15)) == ("11:00", "original_C")             # terça
-    assert guardrails.slot_longo(date(2026, 12, 18)) == ("13:00", "original_H")             # sexta
-    assert guardrails.slot_longo(date(2026, 12, 20)) == ("11:00", "compilado")              # domingo
+    assert guardrails.slot_longo(date(2026, 12, 18)) is None                                # sexta: 1 longo/semana desde 12/12
+    assert guardrails.slot_longo(date(2026, 12, 20)) is None                                # domingo: idem
     assert guardrails.slot_longo(date(2026, 12, 16)) is None
 
 

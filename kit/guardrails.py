@@ -49,7 +49,9 @@ SLOTS = {d: list(v) for d, v in CEDO.items()}
 NOITE = TARDE = None      # teste de horário de 07/12 cancelado em 08/12
 TESTE_HORARIO = ("2026-12-08", 0)
 # Longos (16:9; não entram no teste): terça 11:00 (original vindo do C), sexta 13:00 (original vindo do H), domingo 11:00 (compilado)
-LONGOS = {1: ("11:00", "original_C"), 4: ("13:00", "original_H"), 6: ("11:00", "compilado")}
+# 12/12 (Lucas, diagnóstico): 1 longo por semana enquanto o fluxo novo é validado; terça 11:00, alternando L-LISTA e L-ENSAIO.
+# Antes: terça original_C, sexta 13:00 original_H, domingo 11:00 compilado (volta quando o Lucas subir o ritmo).
+LONGOS = {1: ("11:00", "original_C")}
 # Horário de verão dos EUA (Brasília = ET+1 em vez de ET+2): tudo 1 h mais cedo em Brasília nesse intervalo
 VERAO_EUA = (("2027-03-14", "2027-11-07"), ("2028-03-12", "2028-11-05"))
 
