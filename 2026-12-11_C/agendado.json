@@ -2,11 +2,11 @@
  "upload_sha256": "6b73e61f4d50735532e1a96ebaeb3693a0208f317b0653157d73ae9c17e2fbc7",
  "upload_pt_sha256": "73f68dc02482cc63d16bb10f100545be0f3cdb137acd5bca0a578ebc292040a4",
  "youtube": {
-  "via": "buffer",
-  "id": "6b1ba0f3f8a960ad80f35da0",
-  "horario": "2026-12-11T11:37:00-03:00",
-  "status": "erro: nao publicado (buffer, limite diario)",
-  "obs": "comentario fixado EN pendente (Chrome)"
+  "via": "api_direta",
+  "id": "bd4zG7PYh5g",
+  "horario": "2026-12-12T12:45:00-03:00",
+  "status": "agendado (API do YouTube, privado com publishAt)",
+  "obs": "comentario fixado EN pendente (API so depois de publico)"
  },
  "ig_fb": {
   "via": "buffer",
@@ -29,5 +29,12 @@
    "em": "2026-12-12T10:25:00-03:00",
    "obs": "proximo caminho da cadeia = Chrome (Studio); nao gastar vaga do Buffer dos videos novos"
   }
- ]
+ ],
+ "youtube_buffer_antigo": {
+  "via": "buffer",
+  "id": "6b1ba0f3f8a960ad80f35da0",
+  "horario": "2026-12-11T11:37:00-03:00",
+  "status": "erro: nao publicado (buffer, limite diario)",
+  "obs": "comentario fixado EN pendente (Chrome)"
+ }
 }

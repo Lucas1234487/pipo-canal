@@ -2,11 +2,11 @@
  "upload_sha256": "1269671ac8e94ede34d67f3a46ca88fe23f10f8d45d49b372c401e9db3eeec31",
  "upload_pt_sha256": "ea19d7225b90f63b3e19e5a852a2d8aa9feafd5917372236a54bf89f3aa58858",
  "youtube": {
-  "via": "pendente",
-  "id": null,
-  "horario": "2026-12-11T20:43:00-03:00",
-  "status": "NAO agendado: Buffer LimitReachedError (YouTube max 3 posts/dia; longo + C + M ocupam)",
-  "obs": "subir upload.mp4 pelo Studio (Chrome) com titulo/descricao EN do meta.json, depois faixa_pt e comentario fixado"
+  "via": "api_direta",
+  "id": "N49l3dbR3eA",
+  "horario": "2026-12-12T20:15:00-03:00",
+  "status": "agendado (API do YouTube, privado com publishAt)",
+  "obs": "comentario fixado EN pendente (API so depois de publico)"
  },
  "ig_fb": {
   "via": "buffer",
@@ -29,5 +29,12 @@
    "em": "2026-12-11T10:35:00-03:00",
    "obs": "proximo caminho da cadeia = Chrome (Studio); nao gastar vaga do Buffer dos videos novos"
   }
- ]
+ ],
+ "youtube_buffer_antigo": {
+  "via": "pendente",
+  "id": null,
+  "horario": "2026-12-11T20:43:00-03:00",
+  "status": "NAO agendado: Buffer LimitReachedError (YouTube max 3 posts/dia; longo + C + M ocupam)",
+  "obs": "subir upload.mp4 pelo Studio (Chrome) com titulo/descricao EN do meta.json, depois faixa_pt e comentario fixado"
+ }
 }
