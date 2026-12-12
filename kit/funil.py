@@ -18,7 +18,13 @@ BRACOS = ("nenhum", "participacao", "mimo")
 MIMOS = ("resposta", "fato_bonus", "wallpaper")
 
 
+# 12/12 (Lucas: "só 2 experimentos por vez"): E-FUNIL PAUSADO a partir de 13/12; volta na fila depois do E-IDIOMA.
+PAUSADO_DESDE = date(2026, 12, 13)
+
+
 def braco_do_dia(d):
+    if PAUSADO_DESDE and d >= PAUSADO_DESDE:
+        return "nenhum"
     return BRACOS[d.timetuple().tm_yday % 3]
 
 

@@ -5,7 +5,11 @@ import funil as F
 
 
 def test_rodizio_cobre_os_3_bracos():
-    assert {F.braco_do_dia(date(2026, 12, d)) for d in (13, 14, 15)} == set(F.BRACOS)
+    assert {F.braco_do_dia(date(2026, 12, d)) for d in (10, 11, 12)} == set(F.BRACOS)
+
+
+def test_pausado_desde_13_12():
+    assert {F.braco_do_dia(date(2026, 12, d)) for d in range(13, 31)} == {"nenhum"}
 
 
 def test_mimo_valido():

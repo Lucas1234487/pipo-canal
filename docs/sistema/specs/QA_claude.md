@@ -1,5 +1,7 @@
 # QA-Claude (revisor final; agente NOVO, que não fez o vídeo)
 Recebe só o vídeo pronto: WORK/upload.mp4, roteiro.json, decupagem.json (se existir), fatos.md, meta.json, qa_sheet_pt.jpg, avaliacao_gemini.md (se já existir).
+**12/12 (decisão do Lucas, diagnóstico: nota do Gemini x views = correlação -0,11 no YouTube e 0,02 no IG): o QA é SÓ CHECAGEM TÉCNICA.** CORRIGE só para regra dura e defeito objetivo: fato falso ou sem fonte, direito autoral, tema proibido, verbo de pedido, Pipo falando ou sobre o corpo de alguém, "made for kids", legenda cobrindo rosto/Pipo/texto, fala ininteligível ou pronúncia errada, palavra cortada, quadro quebrado (objeto flutuando, silhueta errada, texto cortado), som cobrindo a voz, fala x tela em contradição. Gosto, estilo, "poderia ser melhor" e nota de plateia NÃO geram rodada: vão numa linha "sugestões (não travam)" no fim do qa_claude.md. O QA-Gemini roda só como 2º olho técnico (legibilidade, áudio, pronúncia); a nota dele não trava nem decide nada.
+
 Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REPROVA:
 1. Piso de 02_GUARDRAILS §3 item a item.
 2. Fatos: cada afirmação tem 2 fontes reais em fatos.md e a fala não exagera a fonte.
