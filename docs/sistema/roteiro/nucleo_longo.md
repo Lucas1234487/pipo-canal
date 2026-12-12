@@ -8,8 +8,8 @@ Precedência: **nucleo_longo > nucleo > cartão de longo > espinha_longo > motor
 - **Suspensos no longo:** L1 e L2 (sem loop) e F2 (o envio pesa pouco no longo; a interação vem dos re-ganchos).
 
 ## Formato e idioma
-- **LX1** Original (terça e sexta): horizontal 16:9, **8 a 12 min**. Compilado (domingo): vertical, 8 a 12 min. Nunca menos de 8 min (o mid-roll só existe a partir de 8) e nunca esticado: conteúdo que não sustenta 8 min vira short, não longo.
-- **LX2** Palavras (estimado, a calibrar com o 1º longo): ritmo de documentário de ~140 a 160 palavras/min, ou seja ~1.150 a 1.300 palavras para 8 min e ~1.700 a 1.900 para 12 min. Medir no 1º longo: palavras / duração da fala no `timing.json`.
+- **LX1** (12/12, Lucas: 6 a 9 min enquanto o canal não monetiza) Original (terça, 1 por semana): horizontal 16:9, **6 a 9 min** (kit/decupagem.py DUR_LONGO). Nunca esticado: conteúdo que não sustenta 6 min vira short, não longo. Quando o canal entrar no YPP, volta a 8 min ou mais (mid-roll). Compilado de domingo suspenso.
+- **LX2** Palavras (estimado, a calibrar com o 1º longo): ritmo de documentário de ~140 a 160 palavras/min, ou seja ~850 a 950 palavras para 6 min e ~1.250 a 1.400 para 9 min. Medir no 1º longo: palavras / duração da fala no `timing.json`.
 - **LX3** Nasce em inglês (I1). Depois do juiz, o roteirista escreve `roteiro_pt.json` (1 fala PT por fala EN, localizada; métrico/°C/R$) para a faixa PT do YouTube e a versão PT do Instagram/Facebook. A fala PT cabe na janela da EN, com ~15% de folga (moderador_r1, P6).
 
 ## Abertura
@@ -37,7 +37,7 @@ Precedência: **nucleo_longo > nucleo > cartão de longo > espinha_longo > motor
 - **LP3** Pequena na tela (régua da decupagem, Pipo 0,18 a 0,35) e nunca no corpo de ninguém (regra dura 4 de `decupagem.md`).
 
 ## Narrador
-- **LN1** Só o narrador fala. Um narrador por longo, escolhido na lista de `kit/idioma.py` (VOZES): padrão `en-US-AndrewMultilingualNeural` (documentário); variar pelo tema (Christopher para "what if" sério, Emma para corpo e bichos, Ava para psicologia, Brian para dinheiro e cotidiano). PT: a voz pt-BR mais próxima do tom. Personagem com voz própria só se o cartão pedir, e nunca a Pipo.
+- **LN1** (12/12, Lucas: "1 narrador fixo do canal") Só o narrador fala, e é SEMPRE o mesmo em todo longo: `en-US-AndrewMultilingualNeural` (EN) e `pt-BR-AntonioNeural` (PT), o VOZ_PADRAO de `kit/idioma.py`. O público associa a voz ao canal; não variar por tema. Personagem com voz própria só se o cartão pedir, e nunca a Pipo.
 - **LN2** Ritmo de TV (D3 adaptado): calmo e regular, sem pico de volume, unidades que se fecham (o longo funciona "rodando ao fundo"). A tela muda a cada ~3 a 8 s (não 1,5 a 3 s como no short); panorâmica e zoom lento valem como mudança.
 
 ## Mídia pronta (decisão do Lucas, item 18)

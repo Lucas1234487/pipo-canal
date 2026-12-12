@@ -4,7 +4,7 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 
 ## Idioma (desde 08/12, decisão do Lucas de 07/12)
 - **I1** O vídeo NASCE EM INGLÊS, para o público dos EUA: fala, texto na tela, título e descrição em EN. Depois o roteirista escreve a versão PT (`roteiro_pt.json`): faixa de áudio PT no YouTube e vídeo PT no Instagram/Facebook. Localizada, não traduzida.
-- **I2** Voz: só o NARRADOR fala. O roteirista escolhe `"voz"` (en-US) e `"voz_pt"` (pt-BR) na lista de `kit/idioma.py` (VOZES), a mais adequada ao tema (documentário sério, casual leve, feminina animada...). Varie entre vídeos.
+- **I2** Voz: só o NARRADOR fala. O roteirista escolhe `"voz"` (en-US) e `"voz_pt"` (pt-BR) na lista de `kit/idioma.py` (VOZES), a mais adequada ao tema (documentário sério, casual leve, feminina animada...). Varie entre vídeos. **Exceção (12/12, Lucas):** shorts de SÉRIE (Mito ou verdade?, Spot the clue) usam o narrador fixo do canal (VOZ_PADRAO: Andrew EN / Antonio PT), como os longos.
 - **I3** Unidades: na fala EN e em destaque na tela, as dos EUA (pés, milhas, °F, US$); na tela, a convertida (métrico, °C, R$) logo ao lado, menor e em cor apagada (`"sub"`). Na fala PT, só métrico/°C/R$.
 - **I4** Texto de tela sempre nas duas línguas: `{"en": "...", "pt": "..."}`. O PT costuma ser mais longo: a fala PT pode encurtar a ideia para caber na janela da fala EN.
 - **I5** (12/12, Lucas: "testar" a volta ao português) **E-IDIOMA**: o roteiro continua EN + PT (I1 a I4), mas a versão PT tem de valer sozinha: piada, referência e gancho que funcionem para brasileiro, não tradução. Em dia de bloco PT (`kit/idioma.py bloco_idioma`), o YouTube recebe a versão PT. Ver docs/diretor/EXPERIMENTOS.md.
@@ -34,6 +34,7 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 
 ## Final e pedido da Pipo
 - **P0** **A PIPO NÃO FALA.** Ela só faz gesto, expressão e os sons curtos PRÓPRIOS dela (pop, risadinha, "hmm"), gerados uma vez e reaproveitados (sfx no cenas.json/decupagem, nunca no roteiro de fala). Nenhuma fala do roteiro é dela.
+- **P1** (12/12, Lucas) **Personalidade da Pipo: curiosa e cética.** A personalidade está nas reações, sempre nesta ordem: no MITO, duvida (sobrancelha baixa, olhar de lado, meio passo para trás); na PROVA, se aproxima e inclina a cabeça; na VERDADE, se espanta (olhos grandes, `treme`) e estoura. Nunca acredita no mito de cara, nunca fica indiferente. Fecha com a assinatura (F6).
 - **F1** O final paga a lacuna do G3 com resposta concreta. Sem epílogo.
 - **F2** Interação prioritária: **ENVIO + REVER**. Fica claro pra quem a pessoa manda (um tipo de pessoa) e há um detalhe real que recompensa rever.
 - **F3** Pedido da Pipo: um só, **dentro do loop, nos últimos ~1,5 s**: um **GESTO da Pipo** + (opcional) uma **pergunta dita pelo narrador ou escrita na tela**. Sem verbo de pedido.
