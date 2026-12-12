@@ -4,6 +4,11 @@ Base: o prompt da rotina diária "Pipo - produção diária (3 vídeos 2D)" (tri
 "MUDANÇAS DE 12/12". Esta rodada segue TODOS os passos dele (posse, trava, roteirista opus, produtor sonnet, QAs, guardrails,
 dados, agendamento, handover, mensagem), com só estas diferenças:
 
+## STATUS (12/12, 13h30): 1ª tentativa parou no limite de 5 h às 12h25
+- `2026-12-13_C` PRONTO (QA APROVA). YouTube JÁ AGENDADO pela API direta (3A_tjtfcIC0, 08:37). Falta só IG/FB (upload_pt.mp4, 08:37) pelo Buffer.
+- `2026-12-13_M`: roteiro.json, roteiro_pt.json e fatos.md foram escritos na nuvem e NÃO chegaram ao git; comece do zero (tema já pesquisado: abrir presente na véspera x na manhã de Natal; 17% dos americanos abrem na véspera, Statista; Alemanha abre na véspera).
+- Faça agora: 13_M, 14_M e o longo 15_LC. Regras novas desde a 1ª tentativa: QA só técnico, biblioteca fixa de lugares, narrador fixo nos shorts de série e no longo, Pipo curiosa e cética (P1), assinatura F6, longo de 6 a 9 min (leia nucleo.md e nucleo_longo.md atuais).
+
 ## O que produzir (nesta ordem, um de cada vez)
 1. `2026-12-13_C` (C, 20 s): formato **MITO -> VERDADE** (nucleo.md AN2). Grade CEDO: domingo 08:37.
 2. `2026-12-13_M` (M, 20 s): **polêmica leve** (AN4), que divide sem brigar e termina com pergunta que abre os dois lados. 12:13.
