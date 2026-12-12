@@ -2,6 +2,10 @@
 
 **Por quê:** o produtor deduzia as cenas do roteiro e errava proporção e camadas: Pipo em cima do peito de personagem (C raptor, H "última frase"), caminhão e mãe menores que o Tiago. Agora o roteirista diz TUDO o que compõe a tela em cada trecho e o produtor executa sem adivinhar.
 
+## Centro livre, sem barras laterais (12/12, Lucas, 13/12 C reprovado: "essas barras laterais no canto não servem para a ideia de mais atenção ao centro")
+- PROIBIDO: faixas, cortinas, molduras ou blocos de cor nas laterais para "empurrar" o olho para o centro, e vinheta que escurece as bordas. A tela usa a largura toda.
+- O centro não é obstruído (nada entre o espectador e o assunto) e não é hiperlotado: no máximo 1 assunto + 1 apoio no terço do meio. A atenção vem da composição (escala, contraste, movimento), não de tapar as bordas.
+
 ## Biblioteca fixa de lugares (12/12, decisão do Lucas)
 - Todo trecho usa um lugar de `docs/sistema/BIBLIOTECA.md` (gerada por `python3 kit/biblioteca.py --gravar`; 49 lugares em 12/12). Antes de escolher, leia a lista.
 - Lugar novo só com `"lugar_novo_motivo"` escrito na decupagem, no máximo 1 por semana no canal inteiro, e com o código no main e teste no mesmo dia. Adereço novo pequeno pode. Motivo: cenário novo custava a maior parte dos tokens do produtor e não rendia mais views (diagnóstico de 12/12).

@@ -125,6 +125,30 @@
    "reincidencias": 0,
    "criada": "2026-12-08",
    "atualizada": "2026-12-08"
+  },
+  {
+   "id": "L011",
+   "tema": "regra que so avisa",
+   "problema": "As regras extraidas dos reels (story loop, pico ate 10 s, frase a frase) ficaram como AVISO; o 1o lote com elas (13/12 C e H) saiu sem loop de retencao e o Lucas nao viu nada refletido.",
+   "regra": "Regra aprovada pelo Lucas entra como FALHA no portao (gancho.py/guardrails) no mesmo dia, com teste; AVISO so para o que ele marcou como experimento. Antes de entregar, conferir no video pronto (quadro e fala) cada regra nova, nao so no arquivo.",
+   "citacao": "Cade o looping de retencao? cade todas as skills que vimos, e aprendizados, nao vi nada refletido aqui",
+   "origem": "conversa 12/12, avaliacao dos videos 13/12 C, 13/12 H e 14/12 C",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-12",
+   "atualizada": "2026-12-12"
+  },
+  {
+   "id": "L012",
+   "tema": "spot the clue imparcial",
+   "problema": "Parte 1 do Spot the clue entregou o culpado: narrador conduziu ('voce vai achar que e', 'olhe melhor') e repetiu a pista da entrada.",
+   "regra": "Narrador neutro, 3 suspeitos com o mesmo tempo, pista decisiva 1 vez sem destaque, 2 pistas falsas; o juiz tenta adivinhar sem saber o culpado e, se acertar de cara, volta (cartao spot-the-clue).",
+   "citacao": "o usuario deve ser o detetive, ele deve tirar as proprias conclusoes, as dicas devem ser imparciais",
+   "origem": "avaliacao do 13/12 H",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-12",
+   "atualizada": "2026-12-12"
   }
  ]
 }

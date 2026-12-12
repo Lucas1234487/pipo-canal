@@ -11,7 +11,7 @@ Uso: checa(roteiro, pilar, meta=None) -> (falhas, avisos, oks)
 import json, os
 
 CAMPOS = ("em_jogo", "grande_pergunta", "finta", "novo_gancho")
-FASE_FALHA = False
+FASE_FALHA = True   # 12/12: ligado (antes só avisava, e o loop sumia dos vídeos)
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANCO = os.path.join(RAIZ, "dados", "templates_titulo.jsonl")
 
@@ -33,10 +33,13 @@ def checa(r, pilar="", meta=None):
     falhas, avisos, oks = [], [], []
     pilar = (pilar or "").upper()
     sl = r.get("story_loop")
-    grave = falhas if (FASE_FALHA and pilar == "H") else avisos
+    # 12/12 (Lucas: "cadê o looping de retenção?"): FALHA nos 3 pilares; H com 2+ loops, C e M com pelo menos 1.
+    grave = falhas if (FASE_FALHA and pilar in ("H", "C", "M")) else avisos
     if not sl:
         if pilar == "H":
             grave.append('H sem "story_loop": 2+ loops em cascata (em_jogo, grande_pergunta, finta, novo_gancho) - espinha_60s.md')
+        elif pilar in ("C", "M"):
+            grave.append(f'{pilar} sem "story_loop": pelo menos 1 loop (em_jogo, grande_pergunta, finta, novo_gancho) - espinha_20s.md')
     elif not isinstance(sl, list):
         grave.append('"story_loop" precisa ser uma lista de loops')
     else:
