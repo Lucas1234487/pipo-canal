@@ -1,0 +1,231 @@
+{
+ "lang": "en",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Andrew = documentary/mystery voice; yesterday's H was Christopher. Same pair in both parts so the series sounds like one case. PT: Antonio (serious, mystery); names Marco/Tess/Eli read fine in PT.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "quadro_investigacao",
+ "acessorio_pipo": "chapeu_detetive",
+ "acessorio_motivo": "existing detective fedora; Pipo also holds a magnifying glass (prop in her hand, never over anyone's body)",
+ "elenco": "Grandma Rose (vovo_turbo base: pele escura, idosa; sem óculos escuros, avental, expressão chocada) + A MARCO (gala: pele morena; calmo, prestativo, sorridente = finta) + B TESS (influencer: pele clara; inquieta, fita adesiva nos dedos = a 'cara de culpada', que NÃO é a culpada nem de outra etnia) + C ELI (crush_ele: pele escura; neutro, enrolado no pisca-pisca). 4 pessoas, nenhuma outra. A pista nunca está no corpo de ninguém.",
+ "cenario": "ONE main set: existing kitchen (kit2d cenarios2 'cozinha' / cozinha_m.py) at night, with the window behind the table showing the DRIVEWAY: deep smooth snow, a parked car, a snow shovel leaning on the porch rail with a cap of snow on its blade. + 1 statement frame per suspect (polaroid-style 'statement' card on the investigation board).",
+ "solucao": "A (Marco). Sorteio: python3 random.choice('ABC') -> 'A'. He says he shoveled the driveway the whole hour (8-9 PM). Snow stopped at 8:00 (said and on the band). At 9:00 the same window shows the driveway still full of smooth snow, zero footprints, shovel still capped with snow. Shoveling for an hour would leave a cleared driveway and tracks. B and C alibis are indoor and nothing on screen contradicts them.",
+ "furos_fechados": [
+  "'snow covered his tracks' -> snow stopped at 8:00 (line 2 + band) and no snow falls in the 9:00 shot",
+  "'he shoveled somewhere else' -> he says 'the driveway', and the window shows THE driveway, untouched",
+  "'another shovel' -> even with any shovel, the driveway itself is not cleared",
+  "Tess's fidgeting is behavior, not evidence; it is paid in part 2 (she was wrapping Grandma's gift)",
+  "the 8:00 and 9:00 window shots are identical: rewatching frame 2 vs line 10 solves it, no outside knowledge beyond 'shoveling removes snow / walking leaves prints'"
+ ],
+ "pilar": "H",
+ "tema": "The missing pie: Grandma's pecan pie vanishes from her kitchen on Christmas Eve, 8-9 PM; three adult grandkids, three alibis; the snow outside the window gives the liar away",
+ "titulo": "Everyone blames the nervous one. Wrong?",
+ "titulo_pt": "Todo mundo culpa a nervosa. Errado?",
+ "pauta": {
+  "tema": "The missing pie: Grandma's pecan pie vanishes from her kitchen on Christmas Eve, 8-9 PM; three adult grandkids, three alibis; the snow outside the window gives the liar away",
+  "genero": "spot-the-clue",
+  "tendencia": {
+   "fonte": "reel de @apistaestaaqui enviado pelo Lucas em 11/12",
+   "sinal": "17,6 mil curtidas em 1 dia, comentários resolvendo o caso"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "spot-the-clue",
+  "modificador": null,
+  "pra_quem_manda": "the friend who thinks they're a detective and always spots the twist first",
+  "pedido_pipo": "back in the frame-0 composition, Pipo (detective fedora) lifts her magnifying glass toward the A/B/C cards and tilts her head, eyebrow up; screen: 'Who's lying?' + small band 'Answer in part 2'",
+  "detalhe_rever": "the kitchen window: at 8:00 (line 2) and at 9:00 (line 10) the driveway is the same smooth snow, no footprints, shovel still capped with snow, although Marco says he shoveled it the whole hour"
+ },
+ "motor_gancho": "descarta A e B, deixa C no ar (finta: the nervous one)",
+ "story_loop": [
+  {
+   "em_jogo": "Grandma's Christmas Eve pecan pie, gone in one hour; one of three grandkids did it",
+   "grande_pergunta": "which grandkid ate it?",
+   "finta": "the nervous one (Tess) looks guilty",
+   "novo_gancho": "three grandkids, three stories: whose breaks?",
+   "ate_s": 20
+  },
+  {
+   "em_jogo": "one alibi must be false",
+   "grande_pergunta": "Tess (nervous) or someone calm?",
+   "finta": "Grandma ignores Tess and looks out the window",
+   "novo_gancho": "'Who's lying? Careful, because' -> loops to 'you'd blame the nervous one'",
+   "ate_s": 50
+  }
+ ],
+ "loop": [
+  "So who's lying? Careful, because",
+  "you'd blame the nervous one. But one detail says otherwise."
+ ],
+ "tela_final": {
+  "en": "Who's lying?",
+  "pt": "Quem está mentindo?",
+  "faixa": {
+   "en": "Answer in part 2",
+   "pt": "Resposta na parte 2"
+  }
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0",
+   "en": "WHO ATE GRANDMA'S PIE?",
+   "pt": "QUEM COMEU A TORTA DA VOVÓ?"
+  },
+  {
+   "quando": "linha 2 (tarja)",
+   "en": "CHRISTMAS EVE · 8–9 PM · SNOW STOPS 8:00",
+   "pt": "VÉSPERA DE NATAL · 20H–21H · A NEVE PARA ÀS 20H"
+  },
+  {
+   "quando": "linha 5",
+   "en": "A · MARCO, on snow duty",
+   "pt": "A · MARCO, cuida da neve"
+  },
+  {
+   "quando": "linha 6",
+   "en": "B · TESS, wrapping gifts",
+   "pt": "B · TESS, embrulha presentes"
+  },
+  {
+   "quando": "linha 7",
+   "en": "C · ELI, fixing the lights",
+   "pt": "C · ELI, conserta o pisca-pisca"
+  },
+  {
+   "quando": "linha 10",
+   "en": "9:00 PM",
+   "pt": "21:00"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Who's lying?",
+   "pt": "Quem está mentindo?"
+  },
+  {
+   "quando": "últimos ~1,5 s, tarja pequena",
+   "en": "Answer in part 2",
+   "pt": "Resposta na parte 2"
+  }
+ ],
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "kitchen, night",
+   "acao": "FRAME 0: Grandma Rose gasps, hands on cheeks, over an empty pie plate with crumbs on the table; behind her the three grandkids side by side with colored tags A (Marco, calm smile), B (Tess, fidgeting), C (Eli, tangled in lights); window behind shows the snowy driveway; Pipo (fedora, magnifying glass) peeks from the counter."
+  },
+  {
+   "linha": 2,
+   "lugar": "kitchen 8:00",
+   "acao": "Grandma sets a steaming pecan pie by the window; outside, the last flakes stop; driveway smooth, shovel capped with snow on the porch rail (CLUE planted, not mentioned); wall clock 8:00; band."
+  },
+  {
+   "linha": 3,
+   "lugar": "kitchen",
+   "acao": "clock jumps to 9:00; Grandma returns, empty plate, crumbs; Pipo lifts the magnifier at the crumbs."
+  },
+  {
+   "linha": 5,
+   "lugar": "statement card A",
+   "acao": "polaroid on the board: Marco in a coat with a shovel, quote marks around it (his claim)."
+  },
+  {
+   "linha": 6,
+   "lugar": "statement card B",
+   "acao": "Tess upstairs among gift boxes, tape stuck to her fingers, glancing at the door."
+  },
+  {
+   "linha": 7,
+   "lugar": "statement card C",
+   "acao": "Eli in the living room, tree lights blinking off, tangled."
+  },
+  {
+   "linha": 8,
+   "lugar": "kitchen",
+   "acao": "slow push on Tess (fidgeting); dramatic red string toward her on the board."
+  },
+  {
+   "linha": 9,
+   "lugar": "kitchen",
+   "acao": "Grandma turns away from Tess and walks to the window."
+  },
+  {
+   "linha": 10,
+   "lugar": "kitchen window, 9:00",
+   "acao": "same framing as line 2: smooth snow, no footprints, shovel still capped with snow; clock 9:00; Pipo POPS (corn -> popcorn) beside the window, never over anyone; nothing explained."
+  },
+  {
+   "linha": 11,
+   "lugar": "board",
+   "acao": "three statement cards A/B/C side by side."
+  },
+  {
+   "linha": 12,
+   "lugar": "kitchen, frame-0 framing",
+   "acao": "Grandma + three suspects + A/B/C cards; popcorn Pipo raises the magnifier, eyebrow; 'Who's lying?' + 'Answer in part 2'; hard cut to frame 0."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You'd blame the nervous one. But one detail says otherwise.",
+   "pause": 0.15
+  },
+  {
+   "text": "Christmas Eve. Snow stops at eight, and Grandma sets her pecan pie by the kitchen window.",
+   "pause": 0.15
+  },
+  {
+   "text": "At nine, she comes back. Empty plate. Just crumbs.",
+   "pause": 0.1
+  },
+  {
+   "text": "So who was near the kitchen? Three grandkids. Three stories.",
+   "pause": 0.15
+  },
+  {
+   "text": "A, Marco: he was out shoveling the driveway. The whole hour, he says.",
+   "pause": 0.15
+  },
+  {
+   "text": "B, Tess: upstairs, wrapping gifts. But she can't stop fidgeting.",
+   "pause": 0.15
+  },
+  {
+   "text": "C, Eli: in the living room, fixing the tree lights. Again.",
+   "pause": 0.15
+  },
+  {
+   "text": "So it's Tess, right? She's hiding something.",
+   "pause": 0.1
+  },
+  {
+   "text": "But Grandma doesn't look at Tess. She looks out the window.",
+   "pause": 0.15
+  },
+  {
+   "text": "Nine o'clock. Same window. Same driveway.",
+   "pause": 0.4
+  },
+  {
+   "text": "One of the three is lying, and it's right there on screen.",
+   "pause": 0.15
+  },
+  {
+   "text": "So who's lying? Careful, because",
+   "pause": 0.0
+  }
+ ]
+}

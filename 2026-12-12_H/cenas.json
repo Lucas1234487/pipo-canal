@@ -1,0 +1,1406 @@
+{
+ "estilo": "clue_neve",
+ "paleta": "noite",
+ "whoosh_nos_cortes": false,
+ "cauda": 0.08,
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "chapado",
+   "lugar": "cozinha_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.18,
+     "y": 0.5544,
+     "escala": 0.6,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5575,
+     "escala": 0.582,
+     "acoes": [
+      {
+       "em": 0.4,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 1.6,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 2.8,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      }
+     ],
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "pose": "bracos_cruzados",
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "eli",
+     "tipo": "humano",
+     "x": 0.82,
+     "y": 0.5522,
+     "escala": 0.6121,
+     "acoes": [],
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "crush_ele",
+     "jaqueta": null,
+     "aura": null,
+     "brilho": null,
+     "roupa": "#2747C9",
+     "calca": "#6B7080",
+     "camada": "meio"
+    },
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.36,
+     "y": 0.7382,
+     "escala": 0.76,
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "baixo",
+     "pose": "maos_na_cabeca",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "prato",
+     "tipo": "torta",
+     "x": 0.514,
+     "y": 0.3594,
+     "escala": 0.95,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.18,
+     "y": 0.405,
+     "texto": {
+      "en": "A",
+      "pt": "A"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#2EAD6B",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_B",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.405,
+     "texto": {
+      "en": "B",
+      "pt": "B"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#F28C28",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_C",
+     "tipo": "texto",
+     "x": 0.82,
+     "y": 0.405,
+     "texto": {
+      "en": "C",
+      "pt": "C"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#3A7BE0",
+     "camada": "topo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.9109,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "sobrancelha": 1.0,
+     "camada": "topo"
+    },
+    {
+     "id": "titulo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.155,
+     "texto": {
+      "en": "WHO ATE\nGRANDMA'S PIE?",
+      "pt": "QUEM COMEU A\nTORTA DA VOVÓ?"
+     },
+     "tam": 88,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "You'd blame the nervous one. But one detail says otherwise.",
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 4.31
+    },
+    {
+     "em": 0.0,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 4.31
+    }
+   ]
+  },
+  {
+   "em": 4.31,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.14,
+     "y": 0.6297,
+     "escala": 0.5699,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.35
+     ],
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 8,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": true,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.6729,
+     "escala": 0.2635,
+     "acoes": [],
+     "palpebra": 1.0,
+     "olhar": "esq",
+     "boca": "sorriso",
+     "camada": "topo"
+    },
+    {
+     "id": "tarja",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.135,
+     "texto": {
+      "en": "CHRISTMAS EVE · 8–9 PM\nSNOW STOPS 8:00",
+      "pt": "VÉSPERA DE NATAL · 20H–21H\nA NEVE PARA ÀS 20H"
+     },
+     "tam": 52,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "acoes": [
+      {
+       "em": 4.41,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "Christmas Eve. Snow stops at eight, and Grandma sets her pecan pie by the kitchen window.",
+   "neve_ate": 5.61,
+   "acoes": [
+    {
+     "em": 4.31,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 5.54
+    },
+    {
+     "em": 4.31,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 5.54
+    }
+   ]
+  },
+  {
+   "em": 9.85,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.14,
+     "y": 0.6297,
+     "escala": 0.5699,
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "pose": "maos_na_cabeca",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 9,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.6729,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "At nine, she comes back. Empty plate. Just crumbs.",
+   "acoes": [
+    {
+     "em": 9.85,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 3.77
+    },
+    {
+     "em": 9.85,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 3.77
+    }
+   ]
+  },
+  {
+   "em": 13.62,
+   "cenario": "chapado",
+   "lugar": "mural_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.9109,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "sobrancelha": 0.9,
+     "boca": "reta",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "So who was near the kitchen? Three grandkids. Three stories."
+  },
+  {
+   "em": 17.63,
+   "cenario": "chapado",
+   "lugar": "polaroide",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "titulo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3,
+     "texto": {
+      "en": "A · MARCO, on snow duty",
+      "pt": "A · MARCO, cuida da neve"
+     },
+     "tam": 57,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 783,
+     "fundo": "#1F7A4A",
+     "acoes": [
+      {
+       "em": 17.73,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "pa",
+     "tipo": "pa_depo",
+     "x": 0.475,
+     "y": 0.6277,
+     "escala": 0.6,
+     "camada": "meio"
+    },
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.475,
+     "y": 0.6277,
+     "escala": 0.6,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "mao_d": [
+      150,
+      45
+     ],
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8333,
+     "y": 0.8859,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "A, Marco: he was out shoveling the driveway. The whole hour, he says.",
+   "quem": "A",
+   "acoes": [
+    {
+     "em": 17.63,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 4.53
+    },
+    {
+     "em": 17.63,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 4.53
+    }
+   ],
+   "rect": [
+    176,
+    680,
+    904,
+    1520
+   ],
+   "chao": 1408
+  },
+  {
+   "em": 22.16,
+   "cenario": "chapado",
+   "lugar": "polaroide",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "titulo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3,
+     "texto": {
+      "en": "B · TESS, wrapping gifts",
+      "pt": "B · TESS, embrulha presentes"
+     },
+     "tam": 57,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 783,
+     "fundo": "#B85F10",
+     "acoes": [
+      {
+       "em": 22.26,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.4583,
+     "y": 0.6308,
+     "escala": 0.582,
+     "acoes": [
+      {
+       "em": 23.16,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 8
+      },
+      {
+       "em": 24.76,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 8
+      },
+      {
+       "em": 25.56,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 8
+      }
+     ],
+     "expressao": "nervoso",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "caixas",
+     "tipo": "caixas_presente",
+     "x": 0.6333,
+     "y": 0.7333,
+     "escala": 0.9,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8333,
+     "y": 0.8859,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "palpebra": 0.75,
+     "sobrancelha": 1.0,
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "B, Tess: upstairs, wrapping gifts. But she can't stop fidgeting.",
+   "quem": "B",
+   "acoes": [
+    {
+     "em": 22.16,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 4.22
+    },
+    {
+     "em": 22.16,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 4.22
+    }
+   ],
+   "rect": [
+    176,
+    680,
+    904,
+    1520
+   ],
+   "chao": 1408
+  },
+  {
+   "em": 26.38,
+   "cenario": "chapado",
+   "lugar": "polaroide",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "titulo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3,
+     "texto": {
+      "en": "C · ELI, fixing the lights",
+      "pt": "C · ELI, conserta o pisca-pisca"
+     },
+     "tam": 57,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 783,
+     "fundo": "#2456A8",
+     "acoes": [
+      {
+       "em": 26.48,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "eli",
+     "tipo": "humano",
+     "x": 0.4667,
+     "y": 0.6255,
+     "escala": 0.6121,
+     "acoes": [],
+     "expressao": "triste",
+     "olhar": "dir",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.6
+     ],
+     "preset": "crush_ele",
+     "jaqueta": null,
+     "aura": null,
+     "brilho": null,
+     "roupa": "#2747C9",
+     "calca": "#6B7080",
+     "camada": "meio"
+    },
+    {
+     "id": "pisca",
+     "tipo": "pisca_embolado",
+     "x": 0.6333,
+     "y": 0.6833,
+     "escala": 1.0,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8333,
+     "y": 0.8859,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "boca": "sorriso",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "C, Eli: in the living room, fixing the tree lights. Again.",
+   "quem": "C",
+   "acoes": [
+    {
+     "em": 26.38,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 4.86
+    },
+    {
+     "em": 26.38,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 4.86
+    }
+   ],
+   "rect": [
+    176,
+    680,
+    904,
+    1520
+   ],
+   "chao": 1408
+  },
+  {
+   "em": 31.24,
+   "cenario": "chapado",
+   "lugar": "cozinha_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.18,
+     "y": 0.5544,
+     "escala": 0.6,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5575,
+     "escala": 0.582,
+     "acoes": [
+      {
+       "em": 31.64,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 32.84,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      }
+     ],
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "pose": "bracos_cruzados",
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "eli",
+     "tipo": "humano",
+     "x": 0.82,
+     "y": 0.5522,
+     "escala": 0.6121,
+     "acoes": [],
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "crush_ele",
+     "jaqueta": null,
+     "aura": null,
+     "brilho": null,
+     "roupa": "#2747C9",
+     "calca": "#6B7080",
+     "camada": "meio"
+    },
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.36,
+     "y": 0.7382,
+     "escala": 0.76,
+     "acoes": [],
+     "expressao": "bravo",
+     "olhar": "baixo",
+     "pose": "bracos_cruzados",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "prato",
+     "tipo": "torta",
+     "x": 0.514,
+     "y": 0.3594,
+     "escala": 0.95,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "fio",
+     "tipo": "fio_vermelho",
+     "x": 0.08,
+     "y": 0.345,
+     "escala": 1.0,
+     "dx": 400,
+     "dy": 375,
+     "progresso": 0.0,
+     "acoes": [
+      {
+       "em": 31.54,
+       "faz": "muda",
+       "prop": "progresso",
+       "para": 1.0,
+       "dur": 0.5,
+       "som": "dundun"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.86,
+     "y": 0.9109,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "sobrancelha": 1.0,
+     "palpebra": 0.7,
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "So it's Tess, right? She's hiding something.",
+   "acoes": [
+    {
+     "em": 31.24,
+     "faz": "zoom",
+     "para": 1.18,
+     "dur": 2.35
+    },
+    {
+     "em": 31.24,
+     "faz": "pan",
+     "para": [
+      0.53,
+      0.56
+     ],
+     "dur": 2.35
+    }
+   ]
+  },
+  {
+   "em": 33.59,
+   "cenario": "chapado",
+   "lugar": "cozinha_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.18,
+     "y": 0.5544,
+     "escala": 0.6,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5575,
+     "escala": 0.582,
+     "acoes": [
+      {
+       "em": 33.99,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 35.19,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 36.39,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      }
+     ],
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "pose": "bracos_cruzados",
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "eli",
+     "tipo": "humano",
+     "x": 0.82,
+     "y": 0.5522,
+     "escala": 0.6121,
+     "acoes": [],
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "crush_ele",
+     "jaqueta": null,
+     "aura": null,
+     "brilho": null,
+     "roupa": "#2747C9",
+     "calca": "#6B7080",
+     "camada": "meio"
+    },
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.36,
+     "y": 0.7382,
+     "escala": 0.76,
+     "acoes": [
+      {
+       "em": 34.99,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.6882
+       ],
+       "dur": 1.5
+      }
+     ],
+     "expressao": "neutro",
+     "olhar": "esq",
+     "pose": "em_pe",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "prato",
+     "tipo": "torta",
+     "x": 0.514,
+     "y": 0.3594,
+     "escala": 0.95,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.9109,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "But Grandma doesn't look at Tess. She looks out the window."
+  },
+  {
+   "em": 36.83,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.14,
+     "y": 0.6297,
+     "escala": 0.5699,
+     "acoes": [],
+     "expressao": "neutro",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 9,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.6729,
+     "escala": 0.2635,
+     "acoes": [
+      {
+       "em": 39.0,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "olhar": "esq",
+     "camada": "topo"
+    },
+    {
+     "id": "hora",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.132,
+     "texto": {
+      "en": "9:00 PM",
+      "pt": "21:00"
+     },
+     "tam": 96,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "acoes": [
+      {
+       "em": 36.93,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "Nine o'clock. Same window. Same driveway.",
+   "acoes": [
+    {
+     "em": 36.83,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 3.37
+    },
+    {
+     "em": 36.83,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 3.37
+    }
+   ]
+  },
+  {
+   "em": 40.2,
+   "cenario": "chapado",
+   "lugar": "mural_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.9226,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "camera",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "forma": "pipoca",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "One of the three is lying, and it's right there on screen.",
+   "cheio": true
+  },
+  {
+   "em": 43.33,
+   "cenario": "chapado",
+   "lugar": "cozinha_caso",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.18,
+     "y": 0.5544,
+     "escala": 0.6,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.5,
+     "y": 0.5575,
+     "escala": 0.582,
+     "acoes": [
+      {
+       "em": 43.73,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      },
+      {
+       "em": 44.93,
+       "faz": "treme",
+       "dur": 0.35,
+       "forca": 7
+      }
+     ],
+     "expressao": "nervoso",
+     "olhar": "baixo",
+     "pose": "bracos_cruzados",
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "eli",
+     "tipo": "humano",
+     "x": 0.82,
+     "y": 0.5522,
+     "escala": 0.6121,
+     "acoes": [],
+     "expressao": "neutro",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "crush_ele",
+     "jaqueta": null,
+     "aura": null,
+     "brilho": null,
+     "roupa": "#2747C9",
+     "calca": "#6B7080",
+     "camada": "meio"
+    },
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.36,
+     "y": 0.7382,
+     "escala": 0.76,
+     "acoes": [],
+     "expressao": "surpreso",
+     "olhar": "baixo",
+     "pose": "maos_na_cabeca",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "prato",
+     "tipo": "torta",
+     "x": 0.514,
+     "y": 0.3594,
+     "escala": 0.95,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.18,
+     "y": 0.405,
+     "texto": {
+      "en": "A",
+      "pt": "A"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#2EAD6B",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_B",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.405,
+     "texto": {
+      "en": "B",
+      "pt": "B"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#F28C28",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_C",
+     "tipo": "texto",
+     "x": 0.82,
+     "y": 0.405,
+     "texto": {
+      "en": "C",
+      "pt": "C"
+     },
+     "tam": 60,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#3A7BE0",
+     "camada": "topo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9,
+     "y": 0.9226,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "camera",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "sobrancelha": 1.2,
+     "forma": "pipoca",
+     "camada": "topo"
+    },
+    {
+     "id": "pergunta",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.115,
+     "texto": {
+      "en": "Who's lying?",
+      "pt": "Quem está mentindo?"
+     },
+     "tam": 100,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "camada": "topo"
+    },
+    {
+     "id": "faixa",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.19,
+     "texto": {
+      "en": "Answer in part 2",
+      "pt": "Resposta na parte 2"
+     },
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#C0392B",
+     "acoes": [
+      {
+       "em": 43.53,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "So who's lying? Careful, because"
+  }
+ ],
+ "sfx": [
+  [
+   "impacto",
+   0.0,
+   0.6
+  ],
+  [
+   "whoosh",
+   4.51,
+   0.25
+  ],
+  [
+   "tique",
+   9.85,
+   0.8
+  ],
+  [
+   "alfinete",
+   13.82,
+   0.7
+  ],
+  [
+   "foto",
+   17.63,
+   0.7
+  ],
+  [
+   "linha",
+   22.16,
+   0.8
+  ],
+  [
+   "tique",
+   26.38,
+   0.9
+  ]
+ ],
+ "musica": "procedural:trilha_serio_84",
+ "musica_inicio": 0.05
+}

@@ -1,0 +1,89 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You'd blame the nervous one. But one detail says otherwise.",
+   "ouvido": "You blame the nervous one, but one detail says otherwise.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Christmas Eve. Snow stops at eight, and Grandma sets her pecan pie by the kitchen window.",
+   "ouvido": "Christmas Eve, Snowstops at 8, and Grandma sets her pecan pie by the kitchen window.",
+   "suspeitas": [
+    {
+     "palavra": "stops",
+     "ouvido": "snowstops"
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "At nine, she comes back. Empty plate. Just crumbs.",
+   "ouvido": "At 9, she comes back. Empty plate. Just crumbs.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "So who was near the kitchen? Three grandkids. Three stories.",
+   "ouvido": "So who is near the kitchen? Three grandkids. Three stories. //",
+   "suspeitas": [
+    {
+     "palavra": "was",
+     "ouvido": "is"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "A, Marco: he was out shoveling the driveway. The whole hour, he says.",
+   "ouvido": "A Marko, he was out shoveling the driveway. The whole hour, he says.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "B, Tess: upstairs, wrapping gifts. But she can't stop fidgeting.",
+   "ouvido": "B tests, upstairs wrapping gifts, but she can't stop fidgeting.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "C, Eli: in the living room, fixing the tree lights. Again.",
+   "ouvido": "C. Eli, in the living room fixing the tree lights. Again. //",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "So it's Tess, right? She's hiding something.",
+   "ouvido": "So it's Tess, right? She's hiding something.",
+   "suspeitas": []
+  },
+  {
+   "fala": 8,
+   "texto": "But Grandma doesn't look at Tess. She looks out the window.",
+   "ouvido": "But grandma doesn't look at Tess. She looks out the window.",
+   "suspeitas": []
+  },
+  {
+   "fala": 9,
+   "texto": "Nine o'clock. Same window. Same driveway.",
+   "ouvido": "9 o'clock, same window, same driveway.",
+   "suspeitas": []
+  },
+  {
+   "fala": 10,
+   "texto": "One of the three is lying, and it's right there on screen.",
+   "ouvido": "Well, the 3 is lying and it's right there on screen.",
+   "suspeitas": []
+  },
+  {
+   "fala": 11,
+   "texto": "So who's lying? Careful, because",
+   "ouvido": "So who's lying? Careful because...",
+   "suspeitas": []
+  }
+ ]
+}

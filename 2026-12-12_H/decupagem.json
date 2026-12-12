@@ -1,0 +1,1529 @@
+{
+ "pilar": "H",
+ "duracao_s": 45.66,
+ "legenda_cores": {
+  "ativa": "#FF9F1C",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "grandma",
+   "nome": "Grandma Rose",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.95,
+   "roupa": "preset vovo_turbo sem óculos escuros: suéter vermelho de Natal #C8323A, avental creme #F4EBDC, coque branco, pele escura",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "marco",
+   "nome": "Marco (A)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "preset gala: suéter verde-escuro #2E6B4A, calça marrom; etiqueta A verde #2EAD6B",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "tess",
+   "nome": "Tess (B)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.97,
+   "roupa": "preset influencer sem celular: cardigã mostarda #E0A526, calça jeans; etiqueta B laranja #F28C28",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "eli",
+   "nome": "Eli (C)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.02,
+   "roupa": "preset crush_ele sem jaqueta: suéter azul #2747C9 de lã, calça cinza; etiqueta C azul #3A7BE0",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.32,
+   "roupa": "espiga amarela padrão + chapeu_detetive (fedora cinza, fita vermelha) + lupa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.31,
+   "fala": "You'd blame the nervous one. But one detail says otherwise.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cozinha (cenarios2 'cozinha')",
+   "luz": "noite, luz amarela quente da cozinha; lá fora azul de neve",
+   "elementos": [
+    {
+     "id": "cozinha_fundo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "cozinha cenarios2 'cozinha' à noite; janela da parede de fundo no alto, pequena, só como lugar"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.97
+     },
+     "estado": "mesa de madeira com o prato vazio e farelos"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.8
+     },
+     "estado": "VAZIO, só farelo"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "sorriso_calmo",
+     "olhar": "camera"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "pose": "bracos_cruzados_inquieta",
+     "expressao": "nervosa",
+     "olhar": "chao"
+    },
+    {
+     "id": "eli",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "meio",
+     "camada": 3.4,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.92
+     },
+     "pose": "maos_no_rosto",
+     "expressao": "chocada",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "espiando",
+     "expressao": "desconfiado",
+     "olhar": "prato_torta",
+     "acao": "segura a lupa ao lado do corpo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WHO ATE GRANDMA'S PIE?",
+      "pt": "QUEM COMEU A TORTA DA VOVÓ?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    },
+    {
+     "texto": {
+      "en": "A",
+      "pt": "A"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.4
+     }
+    },
+    {
+     "texto": {
+      "en": "B",
+      "pt": "B"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     }
+    },
+    {
+     "texto": {
+      "en": "C",
+      "pt": "C"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "suspense_hit",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T12 tem a mesma composição)",
+   "foco_espectador": "rosto chocado da vovó e o prato vazio (centro); os 3 suspeitos com A/B/C atrás",
+   "pipo": {
+    "onde": "no chão à direita, fora de todos os corpos",
+    "reacao": "espia o prato com a lupa"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T2",
+   "inicio": 4.31,
+   "fim": 9.85,
+   "fala": "Christmas Eve. Snow stops at eight, and Grandma sets her pecan pie by the kitchen window.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "cozinha: janela (close fixo)",
+   "luz": "20h; últimos flocos param no 1º segundo; depois céu limpo, neve parada",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "torta de nozes INTEIRA, fumegando, no parapeito"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 8:00"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.7
+     },
+     "pose": "colocando_prato",
+     "expressao": "orgulhosa",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "prato_torta"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CHRISTMAS EVE · 8–9 PM · SNOW STOPS 8:00",
+      "pt": "VÉSPERA DE NATAL · 20H–21H · A NEVE PARA ÀS 20H"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vento_leve_para",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "corte para a janela; a vovó carrega a torta da mesa até o parapeito",
+   "foco_espectador": "PISTA PLANTADA (sem dizer): entrada lisa, zero pegada, pá com capuz de neve, à direita da janela; terço do meio",
+   "pipo": {
+    "onde": "no balcão embaixo à direita, fora da janela",
+    "reacao": "cheira a torta, olhos fechados"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T3",
+   "inicio": 9.85,
+   "fim": 13.62,
+   "fala": "At nine, she comes back. Empty plate. Just crumbs.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.7
+    }
+   },
+   "lugar": "cozinha: janela (mesmo close do T2 e do T10); prato vazio no parapeito (correção QA-Claude)",
+   "luz": "21h, mesma luz",
+   "elementos": [
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.99
+     },
+     "estado": "mesa"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "estado": "VAZIO, farelos, garfo sumido"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.32
+     },
+     "estado": "9:00"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.95
+     },
+     "pose": "maos_no_rosto",
+     "expressao": "chocada",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "lupa_erguida",
+     "expressao": "surpreso",
+     "olhar": "prato_torta"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tique_relogio",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "a vovó volta pela esquerda; o relógio pula 8:00 -> 9:00",
+   "foco_espectador": "prato vazio no meio-direita",
+   "pipo": {
+    "onde": "no chão à direita da mesa",
+    "reacao": "ergue a lupa para os farelos"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T4",
+   "inicio": 13.62,
+   "fim": 17.63,
+   "fala": "So who was near the kitchen? Three grandkids. Three stories.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "quadro_investigacao: mural de cortiça",
+   "luz": "luz de abajur de escritório",
+   "elementos": [
+    {
+     "id": "mural",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "mural de cortiça com 3 polaroides vazias com '?' e as cores A verde, B laranja, C azul"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "apontando",
+     "expressao": "pensativo",
+     "olhar": "mural"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "alfinete",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "o prato vira foto pregada no centro do mural (match cut)",
+   "foco_espectador": "as 3 polaroides A/B/C, terço do meio",
+   "pipo": {
+    "onde": "no chão embaixo à direita do mural",
+    "reacao": "coça o queixo com a lupa"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T5",
+   "inicio": 17.63,
+   "fim": 22.16,
+   "fala": "A, Marco: he was out shoveling the driveway. The whole hour, he says.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "quadro_investigacao: polaroide A (o que ele diz)",
+   "luz": "noite, neve azul (desenhada simples)",
+   "elementos": [
+    {
+     "id": "polaroide",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "moldura de polaroide branca com aspas grandes nos cantos: é o DEPOIMENTO, não a verdade"
+    },
+    {
+     "id": "pa_depo",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "pá na mão dele (só no depoimento)"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "pose": "tirando_neve_com_pa",
+     "expressao": "sorriso_calmo",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "marco"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "A · MARCO, on snow duty",
+      "pt": "A · MARCO, cuida da neve"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "flash_polaroide",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "zoom entra na polaroide A do mural",
+   "foco_espectador": "Marco calmo e simpático (finta: o 'inocente')",
+   "pipo": {
+    "onde": "no chão à direita, fora da polaroide",
+    "reacao": "anota num caderninho"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T6",
+   "inicio": 22.16,
+   "fim": 26.38,
+   "fala": "B, Tess: upstairs, wrapping gifts. But she can't stop fidgeting.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "quadro_investigacao: polaroide B (quarto de cima)",
+   "luz": "abajur quente",
+   "elementos": [
+    {
+     "id": "polaroide",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "moldura de polaroide branca com aspas grandes nos cantos: é o DEPOIMENTO, não a verdade"
+    },
+    {
+     "id": "caixas_presente",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "caixas embrulhadas, fita adesiva grudada nos dedos dela"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "pose": "embrulhando_presente_inquieta",
+     "expressao": "nervosa",
+     "olhar": "porta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiado",
+     "olhar": "tess"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "B · TESS, wrapping gifts",
+      "pt": "B · TESS, embrulha presentes"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "flash_polaroide",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte seco para a polaroide B",
+   "foco_espectador": "Tess inquieta olhando a porta (a 'cara de culpada')",
+   "pipo": {
+    "onde": "no chão à direita, fora da polaroide",
+    "reacao": "estreita os olhos"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T7",
+   "inicio": 26.38,
+   "fim": 31.24,
+   "fala": "C, Eli: in the living room, fixing the tree lights. Again.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "quadro_investigacao: polaroide C (sala, árvore)",
+   "luz": "pisca-pisca piscando",
+   "elementos": [
+    {
+     "id": "polaroide",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "moldura de polaroide branca com aspas grandes nos cantos: é o DEPOIMENTO, não a verdade"
+    },
+    {
+     "id": "pisca_pisca",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "fio de luzes embolado, metade apagada, pisca"
+    },
+    {
+     "id": "eli",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "pose": "desenrolando_pisca_pisca",
+     "expressao": "frustrado",
+     "olhar": "pisca_pisca"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "risadinha",
+     "olhar": "eli"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "C · ELI, fixing the lights",
+      "pt": "C · ELI, conserta o pisca-pisca"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "flash_polaroide",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte seco para a polaroide C",
+   "foco_espectador": "Eli enrolado nas luzes",
+   "pipo": {
+    "onde": "no chão à direita, fora da polaroide",
+    "reacao": "ri do fio embolado"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T8",
+   "inicio": 31.24,
+   "fim": 33.59,
+   "fala": "So it's Tess, right? She's hiding something.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "cozinha (cenarios2 'cozinha')",
+   "luz": "noite, luz amarela quente da cozinha; lá fora azul de neve",
+   "elementos": [
+    {
+     "id": "cozinha_fundo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "cozinha cenarios2 'cozinha' à noite; janela da parede de fundo no alto, pequena, só como lugar"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.97
+     },
+     "estado": "mesa de madeira com o prato vazio e farelos"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.8
+     },
+     "estado": "VAZIO, só farelo"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "sorriso_calmo",
+     "olhar": "camera"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "pose": "bracos_cruzados_inquieta",
+     "expressao": "nervosa",
+     "olhar": "chao"
+    },
+    {
+     "id": "eli",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "meio",
+     "camada": 3.4,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.92
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "desconfiada",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "fio_vermelho",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "fio vermelho de mural 'voando' até a Tess (gag)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiado",
+     "olhar": "tess"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "dun_dun",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "volta à cozinha do T1, mesmas posições; câmera empurra para a Tess",
+   "foco_espectador": "Tess, centro, terço do meio",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "aponta a lupa para a Tess"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T9",
+   "inicio": 33.59,
+   "fim": 36.83,
+   "fala": "But Grandma doesn't look at Tess. She looks out the window.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cozinha (cenarios2 'cozinha')",
+   "luz": "noite, luz amarela quente da cozinha; lá fora azul de neve",
+   "elementos": [
+    {
+     "id": "cozinha_fundo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "cozinha cenarios2 'cozinha' à noite; janela da parede de fundo no alto, pequena, só como lugar"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.97
+     },
+     "estado": "mesa de madeira com o prato vazio e farelos"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.8
+     },
+     "estado": "VAZIO, só farelo"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "sorriso_calmo",
+     "olhar": "camera"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "pose": "bracos_cruzados_inquieta",
+     "expressao": "nervosa",
+     "olhar": "chao"
+    },
+    {
+     "id": "eli",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "meio",
+     "camada": 3.4,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.92
+     },
+     "pose": "andando",
+     "expressao": "pensativa",
+     "olhar": "prato_torta",
+     "movimento": {
+      "de": {
+       "x": 0.38,
+       "y": 0.92
+      },
+      "para": {
+       "x": 0.62,
+       "y": 0.92
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "curioso",
+     "olhar": "grandma"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesmas posições; o fio vermelho cai; a vovó dá as costas para a Tess e anda para a direita (rumo à janela)",
+   "foco_espectador": "a vovó andando para a direita: leva o olho ao corte da janela",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "segue a vovó com o olhar"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T10",
+   "inicio": 36.83,
+   "fim": 40.2,
+   "fala": "Nine o'clock. Same window. Same driveway.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "cozinha: janela (close fixo, IDÊNTICO ao T2)",
+   "luz": "21h; céu limpo, neve parada (nada caindo)",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO no parapeito, só farelo"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.7
+     },
+     "pose": "olhando_pela_janela",
+     "expressao": "pensativa",
+     "olhar": "pa_neve"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "estouro",
+     "expressao": "surpreso",
+     "olhar": "pa_neve"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9:00 PM",
+      "pt": "21:00"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop_pipo",
+     "em": 2.17
+    }
+   ],
+   "liga_com": "mesmo enquadramento e mesmas peças do T2 (só muda o relógio e o prato): quem rever compara 8:00 x 9:00",
+   "foco_espectador": "DETALHE DE REVER: entrada ainda lisa, zero pegada, pá com o MESMO capuz de neve; terço do meio, à direita",
+   "pipo": {
+    "onde": "no balcão embaixo à direita, fora da janela",
+    "reacao": "INFLA e ESTOURA (espiga -> pipoca do mesmo tamanho) no 'Same driveway'; nada é explicado"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T11",
+   "inicio": 40.2,
+   "fim": 43.33,
+   "fala": "One of the three is lying, and it's right there on screen.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "quadro_investigacao: mural de cortiça",
+   "luz": "luz de abajur",
+   "elementos": [
+    {
+     "id": "mural",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "as 3 polaroides de depoimento A/B/C lado a lado, preenchidas"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "maroto",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "corte para o mural",
+   "foco_espectador": "as 3 polaroides lado a lado",
+   "pipo": {
+    "onde": "no chão à direita do mural",
+    "reacao": "pipoca bate a lupa na palma"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T12",
+   "inicio": 43.33,
+   "fim": 45.66,
+   "fala": "So who's lying? Careful, because",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "cozinha (cenarios2 'cozinha')",
+   "luz": "noite, luz amarela quente da cozinha; lá fora azul de neve",
+   "elementos": [
+    {
+     "id": "cozinha_fundo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "cozinha cenarios2 'cozinha' à noite; janela da parede de fundo no alto, pequena, só como lugar"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.97
+     },
+     "estado": "mesa de madeira com o prato vazio e farelos"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.8
+     },
+     "estado": "VAZIO, só farelo"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "sorriso_calmo",
+     "olhar": "camera"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "pose": "bracos_cruzados_inquieta",
+     "expressao": "nervosa",
+     "olhar": "chao"
+    },
+    {
+     "id": "eli",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "meio",
+     "camada": 3.4,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.92
+     },
+     "pose": "maos_no_rosto",
+     "expressao": "chocada",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "lupa_erguida",
+     "expressao": "sobrancelha_erguida",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Who's lying?",
+      "pt": "Quem está mentindo?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    },
+    {
+     "texto": {
+      "en": "Answer in part 2",
+      "pt": "Resposta na parte 2"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.185
+     }
+    },
+    {
+     "texto": {
+      "en": "A",
+      "pt": "A"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.4
+     }
+    },
+    {
+     "texto": {
+      "en": "B",
+      "pt": "B"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     }
+    },
+    {
+     "texto": {
+      "en": "C",
+      "pt": "C"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesma composição do T1",
+   "foco_espectador": "cartões A/B/C sobre os 3 suspeitos + pergunta",
+   "pipo": {
+    "onde": "no chão à direita, fora de todos os corpos",
+    "reacao": "olha a câmera",
+    "gesto_final": "ergue a lupa na direção dos cartões A/B/C, inclina a cabeça e levanta a sobrancelha (sem fala)"
+   },
+   "legenda": "baixo",
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Careful, because' emenda em 'you'd blame the nervous one'; mesma cozinha, mesmas posições do T1, vovó volta ao gesto chocado; corte seco"
+   }
+  }
+ ],
+ "nota_producao": "Peças: cozinha (cenarios2 'cozinha'), janela close (UM enquadramento, CAM_JANELA, usado no T2 e no T10 e em toda a parte 2), mural + polaroides do estilo quadro_investigacao. Nenhum lugar novo além disso."
+}

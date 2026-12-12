@@ -1,0 +1,88 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Você culparia a nervosa. Mas um detalhe diz outra coisa.",
+   "ouvido": "Você culparia a nervosa. Mais um detalhe e diz outra coisa.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Véspera de Natal. A neve para às oito, e a vovó deixa a torta de nozes na janela.",
+   "ouvido": "Véspera de Natal. A neve para as oito, e a vovó deixa a torta de nozes na janela.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Às nove: prato vazio. Só farelo.",
+   "ouvido": "As 9. Prato vazio. Só farelo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Quem passou pela cozinha? Três netos. Três histórias.",
+   "ouvido": "Quem passou pela cozinha? Três netos. Três histórias.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "A, Marco: diz que passou a hora toda tirando neve da entrada.",
+   "ouvido": "Ah, Marco, diz que passou a hora toda tirando o neve da entrada.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "B, Tess: lá em cima, embrulhando presentes. Inquieta.",
+   "ouvido": "D, TES, lá em cima, engolhando presentes. Entieta!",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "C, Eli: na sala, consertando o pisca-pisca. De novo.",
+   "ouvido": "Se Ele Na Sala, Concertando Piscapisca. De novo!",
+   "suspeitas": [
+    {
+     "palavra": "pisca",
+     "ouvido": "concertando piscapisca"
+    },
+    {
+     "palavra": "pisca",
+     "ouvido": "concertando piscapisca"
+    }
+   ]
+  },
+  {
+   "fala": 7,
+   "texto": "Foi a Tess? Ela esconde algo.",
+   "ouvido": "Foi a Tess? Ela esconde algo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 8,
+   "texto": "Mas a vovó nem olha pra ela. Olha pela janela.",
+   "ouvido": "Mas a vovô nem olha para ela. Olha pela janela.",
+   "suspeitas": []
+  },
+  {
+   "fala": 9,
+   "texto": "Nove horas. Mesma janela, mesma entrada.",
+   "ouvido": "9 horas. Mesma janela, mesma entrada.",
+   "suspeitas": []
+  },
+  {
+   "fala": 10,
+   "texto": "Um dos três está mentindo, e está ali na tela.",
+   "ouvido": "Um dos três está mentindo e está ali na tela.",
+   "suspeitas": []
+  },
+  {
+   "fala": 11,
+   "texto": "E quem foi? Cuidado, porque",
+   "ouvido": "E quem foi? Cuidado, por que?",
+   "suspeitas": []
+  }
+ ]
+}
