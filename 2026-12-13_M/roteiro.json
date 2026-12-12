@@ -1,0 +1,155 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "voz_motivo": "Light family debate, not a documentary: Brian is the casual friend settling an argument at the dinner table. Today's C (Christopher/Francisca) and H (Andrew/Antonio) are taken. Thalita is the light everyday PT voice; the PT lines avoid English words (no 'Christmas', no names), so her phonetic switch does not bite.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "When to open presents: Christmas Eve vs Christmas morning. In the US the morning team is the biggest (YouGov 24/12/2024: 43%) but not even half; around one in five opens most gifts on the Eve (YouGov 23%, Statista 18%); in Germany the Bescherung on the evening of the 24th is the tradition.",
+ "titulo": "Christmas Eve gifts aren't cheating",
+ "titulo_pt": "Abrir presente na véspera não é trapaça",
+ "template_titulo": "x-isnt-y",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Christmas",
+  "#ChristmasEve",
+  "#WouldYouRather"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Natal",
+  "#VesperaDeNatal",
+  "#VocePrefere"
+ ],
+ "angulo": "Our first M that is a pure family duel over a date (Eve vs morning): the 'rule' the viewer defends turns out to be a minority habit in its own country and the opposite habit is a whole nation's tradition; frame 0 is a kid caught mid-rip at night by the parent who guards the tree.",
+ "pauta": {
+  "tema": "Christmas Eve vs Christmas morning: when does your family open presents?",
+  "genero": "would-you-rather",
+  "tendencia": {
+   "fonte": "/tmp/br/pesq_13M_14M_resultado.md (opção 1): Virlo 12/12 (TikTok 'controversy hooks'); YouGov daily result 24/12/2024; Statista chart 26450",
+   "sinal": "seasonal evergreen debate that peaks in the last two weeks before the 24th; Virlo (snapshot 11/12) shows controversy hooks rising from 25.8% to 26.8% of TikToks. Signal is seasonal, not a spike of this week."
+  },
+  "escolha_motivo": "Option 1 of the research: two real sourced numbers plus a country that flips the 'rule', light controversy (AN4) that splits families without a fight; option 2 (Elf) brushes horror and has one source, option 3 (tree) repeats 12/12_M.",
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem": "the Christmas-morning purist: the parent or sibling who guards the tree on the 24th and calls any early unwrapping 'cheating'",
+  "pra_quem_manda": "the Christmas-morning purist in the family (and the cousin who has always opened everything on the Eve)",
+  "pedido_pipo": "back in the frame-0 framing, Pipo stands on the rug between the two gifts (moon-tag gift left, sun-tag gift right), looks at one, then the other, crosses her arms and taps her chin ('hmm'); screen: 'Christmas Eve or Christmas morning?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0 the tag on the half-ripped gift already shows a little moon (Eve) while the parent's mug in the doorway shows a sun (morning): the two teams are on screen from the first second"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "whether the kid caught unwrapping on the 24th is 'cheating'",
+   "grande_pergunta": "Is opening on Christmas Eve cheating, or is waiting for morning just one habit among others?",
+   "finta": "the morning team looks like the obvious majority (biggest team in America)",
+   "paga": "it is not even half the country, and in Germany the Eve is the tradition",
+   "novo_gancho": "so a German grandma will never understand why... you think Christmas Eve presents are cheating (back to frame 0)"
+  }
+ ],
+ "motor_gancho": "contradição",
+ "loop": [
+  "So a German grandma will never understand why",
+  "You think Christmas Eve presents are cheating. Not so fast."
+ ],
+ "tela_final": {
+  "en": "Christmas Eve or Christmas morning?",
+  "pt": "Véspera ou manhã de Natal?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0, até 0,3 s",
+   "en": "CHEATING?",
+   "pt": "TRAPAÇA?"
+  },
+  {
+   "quando": "linha 2",
+   "en": "TEAM MORNING",
+   "pt": "TIME DA MANHÃ"
+  },
+  {
+   "quando": "linha 3",
+   "en": "NOT EVEN HALF",
+   "pt": "NEM METADE",
+   "sub": {
+    "en": "43%",
+    "pt": "43%"
+   }
+  },
+  {
+   "quando": "linha 4",
+   "en": "TEAM EVE: 1 IN 5",
+   "pt": "TIME DA VÉSPERA: 1 EM 5"
+  },
+  {
+   "quando": "linha 5",
+   "en": "GERMANY: DEC 24",
+   "pt": "ALEMANHA: 24/12"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Christmas Eve or Christmas morning?",
+   "pt": "Véspera ou manhã de Natal?"
+  }
+ ],
+ "unidades": "nenhuma medida no vídeo",
+ "estilo": "pipopop",
+ "estilo_motivo": "The house look combines with M/cotidiano/humor and has not been used in the last M's (papel 10 and 12, aquarela 11, hq 9, iso 8). Uses the existing misto 'sala_natal' for every beat (night, tree lit); the Germany beat is a window/postcard insert in the same room, no new place.",
+ "acessorio_pipo": "gorro_lofi (existing wool beanie: a cold Christmas Eve night at home)",
+ "lugar": "sala_natal (kit2d/misto_cen.py, biblioteca fixa)",
+ "cast_previsto": [
+  "crianca (kid in pajamas, caught mid-rip on the 24th at night; frame 0)",
+  "pai_ou_mae (the morning purist in a robe at the doorway, sun mug, gasping; frame 0)",
+  "vovo_alema (German grandma in the insert/postcard, unwrapping happily after dinner on the 24th)",
+  "pipo (never speaks)"
+ ],
+ "lines": [
+  {
+   "text": "You think Christmas Eve presents are cheating. Not so fast.",
+   "pause": 0.12,
+   "shot": "FRAME 0, sala_natal at night, tree lit: a kid in pajamas frozen mid-rip of a gift (moon tag), eyes huge; in the doorway the morning purist in a robe with a sun mug, gasping; Pipo beside the tree, eyebrow down, side-eye, half step back (doubts); 'CHEATING?'"
+  },
+  {
+   "text": "So you wait for morning, like the biggest team in America.",
+   "pause": 0.1,
+   "shot": "the parent takes the gift back and stands guard by the tree; window turns to sunrise; a crowd of tiny family cut-outs lines up behind a 'TEAM MORNING' banner; Pipo marches along, then stops"
+  },
+  {
+   "text": "But that team isn't even half.",
+   "pause": 0.1,
+   "shot": "the banner crowd shrinks to under half of a big bar; 'NOT EVEN HALF' with small '43%'; the parent's mug tilts; Pipo leans in, head tilted (proof)"
+  },
+  {
+   "text": "So around one in five opens most gifts the night before.",
+   "pause": 0.1,
+   "shot": "window back to night; one of five little houses lights up with paper flying ('TEAM EVE: 1 IN 5'); the kid peeks out, grinning; Pipo counts five on her fingers"
+  },
+  {
+   "text": "But in Germany, the night before isn't cheating. It's the tradition.",
+   "pause": 0.1,
+   "shot": "postcard insert over the tree: a German grandma's living room on the 24th after dinner, family unwrapping together ('GERMANY: DEC 24'); Pipo's eyes go huge, treme, POPS into popcorn"
+  },
+  {
+   "text": "So a German grandma will never understand why",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: the kid mid-rip, the purist in the doorway; the grandma in the postcard shrugs; Pipo (popcorn) between the moon gift and the sun gift, crosses arms, taps chin 'hmm'; screen 'Christmas Eve or Christmas morning?'; signature pula + pisca + estouro; hard cut to frame 0"
+  }
+ ]
+}

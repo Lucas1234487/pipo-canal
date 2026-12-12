@@ -1,0 +1,1358 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T1 You think Christmas Eve presents are cheating. Not so fast.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.25,
+       "faz": "squash",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.9004,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.25,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "sobrancelha": 0.0,
+     "boca": "reta",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.4562,
+     "y": 0.816,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3277,
+     "texto": {
+      "en": "EVE GIFTS = CHEATING?",
+      "pt": "ANTES É TRAPAÇA?"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.52,
+        0.3646
+       ],
+       "dur": 3.84
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.38,
+     "dur": 3.84
+    },
+    {
+     "em": 0.0,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.64
+     ],
+     "dur": 3.84
+    }
+   ],
+   "frente": false
+  },
+  {
+   "em": 3.84,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T2 So you wait for morning, like the biggest team in America.",
+   "zoom": 1.3,
+   "cx": 0.52,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.04,
+       "faz": "pose",
+       "para": "sentado"
+      }
+     ],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "triste",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.64,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "mao_e": [
+      -50,
+      -10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.9004,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.44,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 5.04,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 5.64,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 4.14,
+       "faz": "move",
+       "para": [
+        0.537,
+        0.9302
+       ],
+       "dur": 1.2
+      }
+     ],
+     "sobrancelha": 0.7,
+     "boca": "sorriso",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.6944,
+     "y": 0.7758,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.64,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T2_0",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.3077,
+     "texto": {
+      "en": "TEAM MORNING",
+      "pt": "TIME DA MANHÃ"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 5.04,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.84,
+       "faz": "move",
+       "para": [
+        0.6,
+        0.2877
+       ],
+       "dur": 3.03
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.84,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 3.03
+    },
+    {
+     "em": 3.84,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.58
+     ],
+     "dur": 3.03
+    }
+   ],
+   "frente": false
+  },
+  {
+   "em": 6.87,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T3 But that team isn't even half.",
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_barra",
+     "x": 0.7222,
+     "y": 0.5677,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.92,
+       "faz": "muda",
+       "prop": "valor",
+       "para": 0.43,
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "valor": 0.0,
+     "rotulo": "43%"
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.67,
+       "faz": "expressao",
+       "para": "feliz"
+      }
+     ],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.24,
+       "faz": "squash",
+       "dur": 0.4
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "mao_e": [
+      -50,
+      -10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.7827,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.27,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.6944,
+     "y": 0.7758,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.24,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.008
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T3_0",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2577,
+     "texto": {
+      "en": "NOT EVEN HALF",
+      "pt": "NEM METADE"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.27,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.87,
+       "faz": "move",
+       "para": [
+        0.68,
+        0.2379
+       ],
+       "dur": 2.04
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.87,
+     "faz": "zoom",
+     "para": 1.45,
+     "dur": 2.04
+    },
+    {
+     "em": 6.87,
+     "faz": "pan",
+     "para": [
+      0.68,
+      0.5
+     ],
+     "dur": 2.04
+    }
+   ],
+   "frente": false
+  },
+  {
+   "em": 8.91,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T4 So around one in five opens most gifts the night before.",
+   "zoom": 1.45,
+   "cx": 0.68,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_casas",
+     "x": 0.7222,
+     "y": 0.5677,
+     "escala": 0.58,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.56,
+       "faz": "muda",
+       "prop": "acende",
+       "para": 1.0,
+       "dur": 0.3,
+       "som": "pop2",
+       "volume": 0.3
+      }
+     ],
+     "flutua": "na mao / pendurado",
+     "sombra": false,
+     "acende": 0.0
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.56,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "apontando",
+     "aponta_para": [
+      0.9,
+      -0.5
+     ],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "esq",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "mao_e": [
+      -50,
+      -10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.7827,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.56,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 9.66,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 9.76,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 9.86,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 9.96,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "reta",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.6944,
+     "y": 0.7758,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T4_0",
+     "tipo": "texto",
+     "x": 0.68,
+     "y": 0.2379,
+     "texto": {
+      "en": "TEAM EVE: 1 IN 5",
+      "pt": "TIME DA VÉSPERA: 1 EM 5"
+     },
+     "tam": 46,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.41,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 8.91,
+       "faz": "move",
+       "para": [
+        0.52,
+        0.3077
+       ],
+       "dur": 3.4
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.91,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 3.4
+    },
+    {
+     "em": 8.91,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.6
+     ],
+     "dur": 3.4
+    }
+   ],
+   "frente": false
+  },
+  {
+   "em": 12.31,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T5 But in Germany, the night before isn't cheating. It's the tradition.",
+   "zoom": 1.3,
+   "cx": 0.52,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "cartao_postal",
+     "tipo": "cartao_postal",
+     "x": 0.55,
+     "y": 0.3516,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.81,
+       "faz": "pula",
+       "altura": 0.018,
+       "som": null
+      }
+     ],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.11,
+       "faz": "squash",
+       "dur": 0.4
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "boca": "o",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "mao_e": [
+      -50,
+      -10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.7827,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.29,
+       "faz": "treme",
+       "dur": 1.15,
+       "forca": 0.008
+      },
+      {
+       "em": 15.49,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.6944,
+     "y": 0.7758,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T5_0",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.3077,
+     "texto": {
+      "en": "GERMANY: DEC 24",
+      "pt": "ALEMANHA: 24/12"
+     },
+     "tam": 51,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.61,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 12.31,
+       "faz": "move",
+       "para": [
+        0.52,
+        0.2286
+       ],
+       "dur": 3.99
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 12.31,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 3.99
+    },
+    {
+     "em": 12.31,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.5
+     ],
+     "dur": 3.99
+    }
+   ],
+   "legenda": {
+    "y": 0.42
+   },
+   "frente": false
+  },
+  {
+   "em": 16.3,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T6 So a German grandma",
+   "zoom": 1.4,
+   "cx": 0.52,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.7916,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.35,
+       "faz": "move",
+       "para": [
+        0.6,
+        0.9479
+       ],
+       "dur": 1.1
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.4562,
+     "y": 0.816,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 16.3,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 1.2
+    },
+    {
+     "em": 16.3,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.62
+     ],
+     "dur": 1.2
+    }
+   ],
+   "frente": false
+  },
+  {
+   "em": 17.5,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala_natal: sala de Natal a noite (arvore piscando, presentes, festao, ventilador, mesa da ceia com peru)",
+   "liga_com": "T7 will never understand why",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "mesa_ceia_m",
+     "x": 0.5,
+     "y": 0.5,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "crianca",
+     "tipo": "humano",
+     "x": 0.4194,
+     "y": 0.7726,
+     "escala": 0.496,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#9CC7FF",
+     "calca": "#9CC7FF",
+     "sapato": "#E8452C",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "boca": "o",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2E7D4F",
+     "calca": "#2E7D4F",
+     "sapato": "#F2E3C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "mao_d": [
+      118,
+      -62
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6,
+     "y": 0.927,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.05,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 18.25,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 18.25,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "reta",
+     "aponta_para": [
+      0.0,
+      -0.4
+     ],
+     "sombra_larg": 2.0,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "etiqueta_lua",
+     "x": 0.4562,
+     "y": 0.816,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_sol",
+     "x": 0.8189,
+     "y": 0.7333,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / pendurado",
+     "sombra": false
+    },
+    {
+     "id": "T7_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3277,
+     "texto": {
+      "en": "Christmas Eve or Christmas morning?",
+      "pt": "Véspera ou manhã de Natal?"
+     },
+     "tam": 35,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 17.5,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "frente": false
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   0.0,
+   0.25
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   0.25,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.84,
+   0.2
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   6.87,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   7.77,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   10.51,
+   0.35
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   10.61,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   12.31,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   16.3,
+   0.2
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   17.55,
+   0.3
+  ]
+ ]
+}

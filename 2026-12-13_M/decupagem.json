@@ -1,0 +1,1231 @@
+{
+ "pilar": "M",
+ "duracao_s": 19.19,
+ "estilo": "pipopop",
+ "nota_tempo": "reancorado no timing.json EN real (TTS de 13/12)",
+ "pipo_apresentadora": false,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "legenda_motivo": "sala de Natal quente (vermelho, verde, amarelo, madeira): palavra ativa ciano, cor fora da paleta; contorno azul-noite",
+ "lugar_nota": "lugar único: sala_natal da biblioteca fixa (kit2d/cenarios2.py + misto_cen.py), luz de noite. Nada de lugar novo: a Alemanha entra como cartão-postal colado na janela (adereço pequeno novo), dentro da sala, com a criança e a mãe ainda visíveis (explicação nunca vira slide). O cartaz do T3/T4 é o objeto 'cartaz' da tabela, pendurado na parede direita. A sala_natal tem um ventilador (dezembro quente): deixar como está ou esconder atrás do cartaz, sem custo.",
+ "cast": [
+  {
+   "id": "crianca",
+   "nome": "Kid (Team Eve)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.62,
+   "roupa": "pijama azul-claro #9CC7FF com estrelinhas brancas, meias vermelhas #E8452C, cabelo castanho bagunçado",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "mae",
+   "nome": "Mom (Team Morning)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "roupão xadrez verde #2E7D4F, chinelo creme, coque; caneca branca com sol amarelo #FFC21A",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T5, pipoca do MESMO tamanho depois) + gorro_lofi",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.84,
+   "fala": "You think Christmas Eve presents are cheating. Not so fast.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.38,
+     "x": 0.52,
+     "y": 0.64
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de 24/12: luz quente das luzes da árvore e do abajur; janela com lua",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "noite com lua, cortinas abertas"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "ajoelhado",
+     "expressao": "assustado",
+     "olhar": "mae",
+     "acao": "congelado no meio do rasgo: metade do papel arrancada numa mão, olhos enormes",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.78
+     },
+     "estado": "presente vermelho meio rasgado, papel pendurado; ETIQUETA COM UMA LUA AMARELA bem visível (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "crianca",
+     "acao": "parada à direita, na beira da mesa da ceia, boca aberta de susto, caneca do SOL erguida a meio caminho",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.93
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiada",
+     "olhar": "crianca",
+     "acao": "sobrancelha baixa, olhar de lado para o presente, meio passo para trás (P1: duvida do mito)",
+     "estado": "forma espiga, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "EVE GIFTS = CHEATING?",
+      "pt": "ANTES É TRAPAÇA?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_rasgando",
+     "em": 0.0
+    },
+    {
+     "som": "susto",
+     "em": 0.25
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (corte seco, sem fade)",
+   "foco_espectador": "a criança pega no flagra, no meio da tela (terço de baixo, centro-esquerda); a lua na etiqueta e o sol na caneca da mãe já estão na tela (os dois times)",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no piso à esquerda, na frente da pilha de presentes, longe da criança",
+    "reacao": "duvida: sobrancelha baixa, olhar de lado, meio passo para trás"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.84,
+   "fim": 6.87,
+   "fala": "So you wait for morning, like the biggest team in America.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.58
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "a janela passa de noite para nascer do sol (céu laranja-rosa); resto da sala igual",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "transição noite -> nascer do sol, sol amarelo subindo"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "triste",
+     "olhar": "presente_lua",
+     "acao": "de braços caídos, bico, devolve o presente",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.78
+     },
+     "estado": "o mesmo presente meio rasgado, etiqueta da lua",
+     "movimento": {
+      "de": {
+       "x": 0.47,
+       "y": 0.78
+      },
+      "para": {
+       "x": 0.7,
+       "y": 0.72
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "orgulhosa",
+     "olhar": "camera",
+     "acao": "pega o presente com a mão livre e o abraça junto ao peito, guarda da manhã; ergue a caneca do sol como bandeira",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.93
+     },
+     "pose": "marchando",
+     "expressao": "curiosa",
+     "olhar": "janela",
+     "acao": "marcha no lugar dois passos olhando o sol nascer, depois para e coça a cabeça",
+     "estado": "forma espiga, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TEAM MORNING",
+      "pt": "TIME DA MANHÃ"
+     },
+     "em": 1.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "galo_curto",
+     "em": 1.0
+    }
+   ],
+   "liga_com": "mesma sala e mesmas posições do T1; a câmera desliza para a direita seguindo o presente que vai para a mãe",
+   "foco_espectador": "o presente indo da criança para a mãe (terço de baixo, do centro para a direita) e o sol nascendo na janela",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no piso à esquerda, mesmo lugar",
+    "reacao": "marcha junto e para, desconfiada"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.87,
+   "fim": 8.91,
+   "fala": "But that team isn't even half.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.68,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã clara pela janela",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "manhã, sol alto"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "cartaz",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.5
+     },
+     "estado": "cartaz de papel pendurado na parede direita (cobre o ventilador): barra horizontal que enche e PARA antes da linha da metade (43%), linha tracejada vermelha de 50% marcada"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "sentado",
+     "expressao": "surpreso",
+     "olhar": "cartaz",
+     "acao": "levanta a cabeça, sorriso começando",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.72
+     },
+     "estado": "nas mãos da mãe, etiqueta da lua"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "cartaz",
+     "acao": "a caneca do sol entorta e pinga; ela vira o rosto para o cartaz",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.93
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "cartaz",
+     "acao": "dá um passo à frente e inclina a cabeça para o cartaz (P1: a prova)",
+     "estado": "forma espiga, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NOT EVEN HALF",
+      "pt": "NEM METADE"
+     },
+     "sub": {
+      "en": "43%",
+      "pt": "43%"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "barra_enchendo",
+     "em": 0.0
+    },
+    {
+     "som": "freio_disco",
+     "em": 0.9
+    }
+   ],
+   "liga_com": "a mãe vira para a parede direita e a câmera vai junto; pico do vídeo (~8 s)",
+   "foco_espectador": "a barra parando antes da linha da metade (terço do meio, à direita)",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no piso à esquerda, um passo à frente",
+    "reacao": "se aproxima e inclina a cabeça"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.91,
+   "fim": 12.31,
+   "fala": "So around one in five opens most gifts the night before.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.45,
+     "x": 0.68,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "a janela volta para a noite com lua",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "noite de novo, lua"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "cartaz",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.5
+     },
+     "estado": "o mesmo cartaz troca: 5 casinhas de papel em fila; só 1 acende com papel de presente voando (lua no telhado)"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "cartaz",
+     "acao": "levanta num pulo e aponta a casinha acesa, sorrisão",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.72
+     },
+     "estado": "nas mãos da mãe, etiqueta da lua"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiada",
+     "olhar": "crianca",
+     "acao": "estreita os olhos para a criança, segura o presente mais forte",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.93
+     },
+     "pose": "contando_dedos",
+     "expressao": "curiosa",
+     "olhar": "cartaz",
+     "acao": "conta um, dois, três, quatro, cinco nos dedos olhando as casinhas",
+     "estado": "forma espiga, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TEAM EVE: 1 IN 5",
+      "pt": "TIME DA VÉSPERA: 1 EM 5"
+     },
+     "em": 0.5,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 1.6
+    },
+    {
+     "som": "papel_rasgando",
+     "em": 1.7
+    }
+   ],
+   "liga_com": "o olho estava no cartaz à direita; a casinha acesa leva o olho de volta para a criança no centro enquanto a câmera recua",
+   "foco_espectador": "a única casinha acesa no cartaz (terço do meio, direita) e a criança apontando para ela",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no piso à esquerda",
+    "reacao": "conta nos dedos, ainda pensativa"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.31,
+   "fim": 16.3,
+   "fala": "But in Germany, the night before isn't cheating. It's the tradition.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.52,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite; a janela-cartão brilha quente",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "cartao_postal",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "fundo",
+     "camada": 0.5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "cartão-postal ilustrado colado na janela (adereço novo pequeno): sala alemã à noite, mesa do jantar já tirada, vovó de cabelo branco e família abrindo presentes juntos sob a árvore, carimbo 'DEUTSCHLAND'; nada religioso"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "cartao_postal",
+     "acao": "abre os braços para o cartão, triunfante",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.72
+     },
+     "estado": "nas mãos da mãe, etiqueta da lua"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "chocado",
+     "olhar": "cartao_postal",
+     "acao": "queixo cai; afrouxa os braços em volta do presente",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.93
+     },
+     "pose": "pulando",
+     "expressao": "chocado",
+     "olhar": "cartao_postal",
+     "acao": "olhos enormes, treme e ESTOURA em pipoca no 'tradition' (~16,6 s); depois do estouro, pipoca do mesmo tamanho da espiga, ainda com o gorro",
+     "estado": "forma espiga -> pipoca, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GERMANY: DEC 24",
+      "pt": "ALEMANHA: 24/12"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "estouro",
+     "em": 3.18
+    }
+   ],
+   "liga_com": "a criança aponta da casinha acesa para a janela; a câmera sobe um pouco para o cartão-postal",
+   "foco_espectador": "o cartão-postal na janela (terço de cima, centro) e a Pipo estourando (canto de baixo, esquerda)",
+   "legenda": {
+    "y": 0.42,
+    "motivo": "abaixo do cartao-postal (QA)"
+   },
+   "pipo": {
+    "onde": "no piso à esquerda",
+    "reacao": "espanto (olhos grandes, treme) e estouro na virada"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 16.3,
+   "fim": 17.5,
+   "fala": "So a German grandma",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.52,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de 24/12: luz quente das luzes da árvore e do abajur; janela com lua",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "noite com lua; o cartão-postal sai da janela"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "ajoelhado",
+     "expressao": "assustado",
+     "olhar": "mae",
+     "acao": "volta à pose do quadro 0: ajoelhado, presente da lua de volta nas mãos, meio rasgado",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.78
+     },
+     "estado": "de volta às mãos da criança, papel meio rasgado, etiqueta da LUA (chamada de volta do detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "crianca",
+     "acao": "volta para a beira da mesa, caneca do SOL erguida, como no quadro 0",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.93
+     },
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "presente_lua",
+     "acao": "anda até o tapete entre o presente da lua (esq.) e a caneca do sol (dir.)",
+     "estado": "forma pipoca, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato",
+     "movimento": {
+      "de": {
+       "x": 0.16,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.95
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "a câmera desce de volta ao enquadramento do T1; todos voltam às poses do quadro 0",
+   "foco_espectador": "a lua na etiqueta e o sol na caneca, outra vez, com a Pipo no meio (terço de baixo)",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no tapete, entre a criança e a mãe, no piso, sem encostar em ninguém",
+    "reacao": "olha para um lado e para o outro"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 17.5,
+   "fim": 19.19,
+   "fala": "will never understand why",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de 24/12: luz quente das luzes da árvore e do abajur; janela com lua",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "cenario",
+     "escala": 1.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.21,
+      "y": 0.73
+     },
+     "estado": "árvore da sala_natal, luzes acesas piscando, estrela no topo"
+    },
+    {
+     "id": "pilha_presentes",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.23,
+      "y": 0.75
+     },
+     "estado": "os 3 presentes fixos da sala_natal, embrulhados, intactos"
+    },
+    {
+     "id": "janela",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.31
+     },
+     "estado": "noite com lua"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.42,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.69
+     },
+     "estado": "mesa da ceia fixa da sala_natal (toalha vermelha, peru, panetone), atrás da mãe"
+    },
+    {
+     "id": "crianca",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "ajoelhado",
+     "expressao": "assustado",
+     "olhar": "mae",
+     "acao": "congelado no meio do rasgo, como no quadro 0",
+     "estado": "pijama azul-claro #9CC7FF com estrelinhas, meias vermelhas"
+    },
+    {
+     "id": "presente_lua",
+     "tipo": "objeto",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.78
+     },
+     "estado": "meio rasgado nas mãos da criança, etiqueta da LUA"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "crianca",
+     "acao": "caneca do SOL erguida, boca aberta, como no quadro 0",
+     "estado": "roupão xadrez verde #2E7D4F, chinelo, coque; caneca branca com SOL amarelo na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.95
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "pensativo",
+     "olhar": "camera",
+     "acao": "cruza os braços e bate no queixo ('hmm'), depois PULA, PISCA para a câmera e faz o estouro da assinatura",
+     "estado": "forma pipoca, gorro_lofi; no piso, na frente da pilha de presentes, com sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Christmas Eve or Christmas morning?",
+      "pt": "Véspera ou manhã de Natal?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.05
+    },
+    {
+     "som": "estouro",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "mesmo quadro do T1 (mesma sala, zoom 1,3, criança no rasgo, mãe com a caneca); corte seco para o T1",
+   "foco_espectador": "a pergunta no alto e a Pipo de braços cruzados entre a lua e o sol (terço de baixo, centro)",
+   "legenda": {
+    "y": 0.35,
+    "motivo": "parede vazia entre a janela (y 0,15-0,31) e o cartaz/cabeças (y > 0,39); abaixo da pílula de texto do alto, fora do meio, longe de todo rosto"
+   },
+   "pipo": {
+    "onde": "no tapete, centro-direita, entre a criança e a mãe, no piso",
+    "reacao": "pensa entre os dois times",
+    "gesto_final": "F3: cruza os braços e bate no queixo olhando um presente e depois a caneca (0-0,5 s); F6 assinatura no último ~1 s: pula + pisca com o som estouro (assets/sfx/3-pop-sounds/pop2.ogg) no canto de sempre; a Pipo não fala"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...will never understand why' emenda em 'you think Christmas Eve presents are cheating'; o último quadro é o enquadramento do T1 (criança no rasgo, mãe com a caneca do sol, mesma sala de noite)"
+   }
+  }
+ ]
+}

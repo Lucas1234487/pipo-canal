@@ -1,0 +1,52 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Você abre presente na véspera? Tem americano que chama isso de trapaça.",
+   "ouvido": "Você abre presente na véspera? Tem americano que chama isso de trapaça.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Lá, o maior time espera pela manhã do dia vinte e cinco.",
+   "ouvido": "Lá, o maior time espera pela manhã do dia 25.",
+   "suspeitas": [
+    {
+     "palavra": "vinte",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "Mas nem esse time chega à metade do país.",
+   "ouvido": "Mas nem esse time chega à metade do país.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "E cerca de um em cada cinco abre quase tudo na noite anterior.",
+   "ouvido": "E cerca de 1 em cada 5 abre quase tudo na noite anterior.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Mas na Alemanha, abrir na véspera não é trapaça. É a tradição.",
+   "ouvido": "Mas na Alemanha, abrir na véspera não é trapaça, é a tradição.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Então, da próxima vez que alguém te perguntar:",
+   "ouvido": "Então, da próxima vez que alguém te perguntar.",
+   "suspeitas": []
+  }
+ ]
+}
