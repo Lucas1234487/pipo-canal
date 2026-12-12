@@ -1,0 +1,802 @@
+{
+ "estilo": "clue_neve",
+ "paleta": "noite",
+ "whoosh_nos_cortes": false,
+ "cauda": 0.0,
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.14,
+     "y": 0.6297,
+     "escala": 0.5699,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 9,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.3,
+     "y": 0.672,
+     "texto": {
+      "en": "A",
+      "pt": "A"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#2EAD6B",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_B",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.672,
+     "texto": {
+      "en": "B",
+      "pt": "B"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#F28C28",
+     "camada": "topo"
+    },
+    {
+     "id": "tag_C",
+     "tipo": "texto",
+     "x": 0.7,
+     "y": 0.672,
+     "texto": {
+      "en": "C",
+      "pt": "C"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "fundo": "#3A7BE0",
+     "camada": "topo"
+    },
+    {
+     "id": "conflito",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.116,
+     "texto": {
+      "en": "YOU BLAMED TESS?",
+      "pt": "CULPOU A TESS?"
+     },
+     "tam": 88,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "camada": "topo"
+    },
+    {
+     "id": "circulo",
+     "tipo": "anel",
+     "x": 0.5,
+     "y": 0.672,
+     "raio": 64,
+     "escala": 1.0,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 1.4,
+       "faz": "move",
+       "para": [
+        0.3,
+        0.672
+       ],
+       "dur": 0.3,
+       "som": "whoosh"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8611,
+     "y": 0.6729,
+     "escala": 0.2635,
+     "acoes": [],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "esq",
+     "sobrancelha": 1.0,
+     "palpebra": 0.8,
+     "boca": "sorriso",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "You blamed Tess? The snow blames Marco.",
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.05,
+     "dur": 2.75
+    },
+    {
+     "em": 0.0,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 2.75
+    }
+   ]
+  },
+  {
+   "em": 2.75,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 9,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8407,
+     "y": 0.6752,
+     "escala": 0.1882,
+     "acoes": [],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "esq",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "Look at the driveway at nine.",
+   "acoes": [
+    {
+     "em": 2.75,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 1.38
+    },
+    {
+     "em": 2.75,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.42
+     ],
+     "dur": 1.38
+    }
+   ]
+  },
+  {
+   "em": 4.13,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.6,
+   "cx": 0.6,
+   "cy": 0.42,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "foco",
+     "tipo": "anel",
+     "luz": true,
+     "raio": 88,
+     "x": 0.39814814814814814,
+     "y": 0.515625,
+     "escala": 1.0,
+     "pode_sobrepor": true,
+     "acoes": [
+      {
+       "em": 4.63,
+       "faz": "move",
+       "para": [
+        0.6481481481481481,
+        0.46875
+       ],
+       "dur": 1.3
+      },
+      {
+       "em": 6.13,
+       "faz": "move",
+       "para": [
+        0.4444444444444444,
+        0.5729166666666666
+       ],
+       "dur": 1.5
+      }
+     ],
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8407,
+     "y": 0.6752,
+     "escala": 0.1882,
+     "acoes": [],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "esq",
+     "sobrancelha": 1.1,
+     "camada": "topo"
+    },
+    {
+     "id": "faixa",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2013,
+     "texto": {
+      "en": "SNOW STOPPED 8:00\n0 FOOTPRINTS",
+      "pt": "NEVE PAROU ÀS 20H\n0 PEGADAS"
+     },
+     "tam": 36,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 588,
+     "fundo": "#C0392B",
+     "acoes": [
+      {
+       "em": 4.33,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "Snow stopped at eight. An hour of shoveling, and not one footprint.",
+   "acoes": [
+    {
+     "em": 4.13,
+     "faz": "zoom",
+     "para": 1.65,
+     "dur": 4.03
+    },
+    {
+     "em": 4.13,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.42
+     ],
+     "dur": 4.03
+    }
+   ]
+  },
+  {
+   "em": 8.16,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.65,
+   "cx": 0.6,
+   "cy": 0.42,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8407,
+     "y": 0.6752,
+     "escala": 0.1882,
+     "acoes": [
+      {
+       "em": 8.16,
+       "faz": "move",
+       "para": [
+        0.9259259259259259,
+        0.5965
+       ],
+       "dur": 1.1
+      },
+      {
+       "em": 8.16,
+       "faz": "escala",
+       "para": 0.1146,
+       "dur": 1.1
+      },
+      {
+       "em": 9.46,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "cima",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "The shovel still wears its little snow hat.",
+   "acoes": [
+    {
+     "em": 8.16,
+     "faz": "zoom",
+     "para": 2.2,
+     "dur": 1.3
+    },
+    {
+     "em": 8.16,
+     "faz": "pan",
+     "para": [
+      0.75,
+      0.42
+     ],
+     "dur": 1.3
+    },
+    {
+     "em": 9.46,
+     "faz": "zoom",
+     "para": 2.3,
+     "dur": 1.29
+    }
+   ]
+  },
+  {
+   "em": 10.75,
+   "cenario": "chapado",
+   "lugar": "cozinha_caso",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "marco",
+     "tipo": "humano",
+     "x": 0.4166666666666667,
+     "y": 0.5663,
+     "escala": 0.6,
+     "expressao": "feliz",
+     "olhar": "dir",
+     "pose": "em_pe",
+     "mao_d": [
+      118,
+      20
+     ],
+     "acoes": [
+      {
+       "em": 11.35,
+       "faz": "mastiga",
+       "dur": 0.6
+      },
+      {
+       "em": 12.75,
+       "faz": "mastiga",
+       "dur": 0.6
+      }
+     ],
+     "preset": "gala",
+     "brilho": false,
+     "roupa": "#2E6B4A",
+     "calca": "#5A3B22",
+     "camada": "meio"
+    },
+    {
+     "id": "mesa",
+     "tipo": "mesa_caso",
+     "x": 0.5555555555555556,
+     "y": 0.7135416666666666,
+     "escala": 1.0,
+     "alt": 270,
+     "meia": 230,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5925925925925926,
+     "y": 0.5729166666666666,
+     "escala": 1.15,
+     "cheia": true,
+     "comida": true,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7685,
+     "y": 0.7053,
+     "escala": 0.2291,
+     "acoes": [],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "esq",
+     "sobrancelha": 0.2,
+     "palpebra": 0.6,
+     "boca": "reta",
+     "forma": "pipoca",
+     "camada": "topo"
+    },
+    {
+     "id": "nome",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2892,
+     "texto": {
+      "en": "A · MARCO\n8:30 PM",
+      "pt": "A · MARCO\n20H30"
+     },
+     "tam": 55,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 723,
+     "fundo": "#1F7A4A",
+     "acoes": [
+      {
+       "em": 10.85,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "So Marco never went out. He was in the kitchen, with the pie.",
+   "sepia": true,
+   "acoes": [
+    {
+     "em": 10.75,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 3.53
+    },
+    {
+     "em": 10.75,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.56
+     ],
+     "dur": 3.53
+    }
+   ]
+  },
+  {
+   "em": 14.28,
+   "cenario": "chapado",
+   "lugar": "polaroide",
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "titulo",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.275,
+     "texto": {
+      "en": "B · TESS",
+      "pt": "B · TESS"
+     },
+     "tam": 57,
+     "cor": "#FFFFFF",
+     "pode_sobrepor": true,
+     "max_w": 783,
+     "fundo": "#B85F10",
+     "acoes": [
+      {
+       "em": 14.38,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "tess",
+     "tipo": "humano",
+     "x": 0.4,
+     "y": 0.6308,
+     "escala": 0.582,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "pose": "apontando",
+     "aponta_para": [
+      1,
+      0.6
+     ],
+     "preset": "influencer",
+     "segura": null,
+     "brilho": null,
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "manga": "longa",
+     "camada": "meio"
+    },
+    {
+     "id": "caixa",
+     "tipo": "caixa_forma",
+     "x": 0.65,
+     "y": 0.7333,
+     "escala": 0.95,
+     "camada": "meio"
+    },
+    {
+     "id": "etiqueta",
+     "tipo": "texto",
+     "x": 0.65,
+     "y": 0.6,
+     "texto": {
+      "en": "FOR GRANDMA",
+      "pt": "PRA VOVÓ"
+     },
+     "tam": 38,
+     "cor": "#FFF6E6",
+     "pode_sobrepor": true,
+     "max_w": 783,
+     "fundo": "#1E1A22",
+     "acoes": [
+      {
+       "em": 16.28,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "camada": "topo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8167,
+     "y": 0.8976,
+     "escala": 0.2635,
+     "acoes": [],
+     "olhar": "esq",
+     "boca": "sorriso",
+     "palpebra": 0.7,
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "forma": "pipoca",
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "And Tess? Nervous because she was wrapping Grandma a new pie dish.",
+   "quem": "B",
+   "acoes": [
+    {
+     "em": 14.28,
+     "faz": "zoom",
+     "para": 1.34,
+     "dur": 4.31
+    },
+    {
+     "em": 14.28,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.56
+     ],
+     "dur": 4.31
+    }
+   ],
+   "rect": [
+    176,
+    680,
+    904,
+    1520
+   ],
+   "chao": 1408
+  },
+  {
+   "em": 18.59,
+   "cenario": "chapado",
+   "lugar": "janela",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "grandma",
+     "tipo": "humano",
+     "x": 0.14,
+     "y": 0.6297,
+     "escala": 0.5699,
+     "acoes": [],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "pose": "em_pe",
+     "preset": "vovo_turbo",
+     "oculos": false,
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#C8323A",
+     "avental": "#F4EBDC",
+     "calca": "#4A3A5C",
+     "camada": "meio"
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_caso",
+     "x": 0.135,
+     "y": 0.33,
+     "escala": 1.05,
+     "hora": 9,
+     "camada": "meio"
+    },
+    {
+     "id": "torta",
+     "tipo": "torta",
+     "x": 0.5,
+     "y": 0.621,
+     "escala": 1.0,
+     "cheia": false,
+     "camada": "meio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9028,
+     "y": 0.6163,
+     "escala": 0.2635,
+     "acoes": [
+      {
+       "em": 18.89,
+       "faz": "move",
+       "para": [
+        0.8657407407407407,
+        0.6043
+       ],
+       "dur": 0.12,
+       "som": "tique"
+      },
+      {
+       "em": 19.03,
+       "faz": "move",
+       "para": [
+        0.9027777777777778,
+        0.6163
+       ],
+       "dur": 0.14
+      },
+      {
+       "em": 19.34,
+       "faz": "move",
+       "para": [
+        0.8657407407407407,
+        0.6043
+       ],
+       "dur": 0.12,
+       "som": "tique"
+      },
+      {
+       "em": 19.48,
+       "faz": "move",
+       "para": [
+        0.9027777777777778,
+        0.6163
+       ],
+       "dur": 0.14
+      }
+     ],
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "olhar": "camera",
+     "sobrancelha": 1.4,
+     "forma": "pipoca",
+     "camada": "topo"
+    },
+    {
+     "id": "pergunta",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.112,
+     "texto": {
+      "en": "Did you spot\nthe shovel?",
+      "pt": "Viu a pá?"
+     },
+     "tam": 76,
+     "cor": "#FFD23F",
+     "pode_sobrepor": true,
+     "max_w": 940,
+     "camada": "topo"
+    }
+   ],
+   "liga_com": "Marco was counting on that."
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   2.85,
+   0.25
+  ],
+  [
+   "linha",
+   14.28,
+   0.8
+  ],
+  [
+   "whoosh",
+   10.75,
+   0.5
+  ]
+ ]
+}

@@ -1,0 +1,884 @@
+{
+ "pilar": "C",
+ "duracao_s": 19.98,
+ "legenda_cores": {
+  "ativa": "#FF9F1C",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "grandma",
+   "nome": "Grandma Rose",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.95,
+   "roupa": "preset vovo_turbo sem óculos escuros: suéter vermelho de Natal #C8323A, avental creme #F4EBDC, coque branco, pele escura",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "marco",
+   "nome": "Marco (A)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "preset gala: suéter verde-escuro #2E6B4A, calça marrom; etiqueta A verde #2EAD6B",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "tess",
+   "nome": "Tess (B)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.97,
+   "roupa": "preset influencer sem celular: cardigã mostarda #E0A526, calça jeans; etiqueta B laranja #F28C28",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.32,
+   "roupa": "espiga amarela padrão + chapeu_detetive (fedora cinza, fita vermelha) + lupa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.75,
+   "fala": "You blamed Tess? The snow blames Marco.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "cozinha: janela (close fixo da parte 1)",
+   "luz": "21h, neve parada",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO, só farelo"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.7
+     },
+     "pose": "olhando_pela_janela",
+     "expressao": "meio_sorriso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "maroto",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "A · B · C",
+      "pt": "A · B · C"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "swish_circulo",
+     "em": 0.8
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro do loop",
+   "foco_espectador": "vovó de meio sorriso ao lado da janela; círculo pula de B para A no topo",
+   "pipo": {
+    "onde": "no balcão embaixo à direita, fora da janela",
+    "reacao": "vira o chapéu de detetive para trás"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T2",
+   "inicio": 2.75,
+   "fim": 4.13,
+   "fala": "Look at the driveway at nine.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.45
+    }
+   },
+   "lugar": "cozinha: janela (mesmo close, zoom para a entrada)",
+   "luz": "21h",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "curioso",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "a câmera entra pela janela (mesmas peças)",
+   "foco_espectador": "entrada da garagem lisa, terço do meio",
+   "pipo": {
+    "onde": "no balcão embaixo à direita",
+    "reacao": "aponta a lupa para a entrada"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T3",
+   "inicio": 4.13,
+   "fim": 8.16,
+   "fala": "Snow stopped at eight. An hour of shoveling, and not one footprint.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.45
+    }
+   },
+   "lugar": "cozinha: janela (zoom na entrada)",
+   "luz": "21h",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "curioso",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SNOW STOPPED 8:00 · 0 FOOTPRINTS",
+      "pt": "NEVE PAROU 20H · 0 PEGADAS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "mesmo zoom do fim do T2; a lupa da Pipo vira um círculo de luz varrendo a neve (sobreposição de tela, não a Pipo)",
+   "foco_espectador": "neve lisa SEM pegada; terço do meio",
+   "pipo": {
+    "onde": "no balcão embaixo à direita",
+    "reacao": "varre com a lupa, nega com a cabeça"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T4",
+   "inicio": 8.16,
+   "fim": 10.75,
+   "fala": "The shovel still wears its little snow hat.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 2.2,
+     "x": 0.78,
+     "y": 0.5
+    }
+   },
+   "lugar": "cozinha: janela (zoom na pá)",
+   "luz": "21h",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "estouro",
+     "expressao": "surpreso",
+     "olhar": "pa_neve"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pop_pipo",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "a câmera desliza para a direita até a pá (o olho segue)",
+   "foco_espectador": "o capuz de neve na pá, terço do meio à direita",
+   "pipo": {
+    "onde": "no balcão embaixo à direita",
+    "reacao": "ESTOURA (espiga -> pipoca do mesmo tamanho) ao ver o capuz"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "parapeito/parede entre a pá (acima) e o rosto da Pipo (abaixo) no zoom 2,2"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 10.75,
+   "fim": 14.28,
+   "fala": "So Marco never went out. He was in the kitchen, with the pie.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha (cenarios2 'cozinha'), flashback",
+   "luz": "20h30, filtro sépia",
+   "elementos": [
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.99
+     },
+     "estado": "mesa"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "estado": "torta pela metade, garfo"
+    },
+    {
+     "id": "marco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.95
+     },
+     "pose": "comendo_garfo",
+     "expressao": "sorriso_calmo",
+     "olhar": "prato_torta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "marco",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "A · MARCO",
+      "pt": "A · MARCO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rebobina",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "flashback sépia na mesma cozinha",
+   "foco_espectador": "Marco comendo, centro",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "cruza os braços, bate o pé"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T6",
+   "inicio": 14.28,
+   "fim": 18.59,
+   "fala": "And Tess? Nervous because she was wrapping Grandma a new pie dish.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "quadro_investigacao: polaroide B (quarto de cima, mesma da parte 1)",
+   "luz": "abajur quente",
+   "elementos": [
+    {
+     "id": "polaroide",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "mesma moldura da parte 1"
+    },
+    {
+     "id": "caixa_forma",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "caixa aberta: forma de torta nova com laço vermelho e etiqueta 'FOR GRANDMA'"
+    },
+    {
+     "id": "tess",
+     "tipo": "personagem",
+     "escala": 0.97,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "pose": "escondendo_presente",
+     "expressao": "alivio",
+     "olhar": "caixa_forma"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.95
+     },
+     "pose": "em_pe",
+     "expressao": "apaixonado",
+     "olhar": "caixa_forma",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "corte para a polaroide da Tess (a mesma peça)",
+   "foco_espectador": "a forma de torta com laço",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "mão no coração"
+   },
+   "legenda": "baixo"
+  },
+  {
+   "id": "T7",
+   "inicio": 18.59,
+   "fim": 19.98,
+   "fala": "Marco was counting on that.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "cozinha: janela (close fixo, igual ao T1)",
+   "luz": "21h",
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.66
+     },
+     "estado": "janela grande da cozinha ocupando x 0,25-0,95 e y 0,18-0,66; vidro limpo, moldura branca; parapeito embaixo"
+    },
+    {
+     "id": "entrada_neve",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "entrada da garagem coberta de neve LISA e funda, ZERO pegadas, sem rastro de pá, sem neve caindo (parou às 8)"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "carro estacionado coberto de neve lisa"
+    },
+    {
+     "id": "pa_neve",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.62
+     },
+     "estado": "pá encostada no corrimão da varanda, lâmina para cima com um CAPUZ de neve fofa (mesmo desenho às 8 e às 9); grande, à direita da janela, lida no celular"
+    },
+    {
+     "id": "prato_torta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "VAZIO"
+    },
+    {
+     "id": "relogio_parede",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.34
+     },
+     "estado": "relógio redondo de cozinha marcando 9:00"
+    },
+    {
+     "id": "grandma",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.7
+     },
+     "pose": "olhando_pela_janela",
+     "expressao": "meio_sorriso",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.66
+     },
+     "pose": "lupa_erguida",
+     "expressao": "sobrancelha_erguida",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Did you spot the shovel?",
+      "pt": "Viu a pá?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "volta ao enquadramento do T1",
+   "foco_espectador": "a pá com o capuz, à direita da janela",
+   "pipo": {
+    "onde": "no parapeito, canto direito, ao lado da janela (não sobre a pá)",
+    "reacao": "olha a câmera",
+    "gesto_final": "bate a lupa no vidro bem na direção do capuz de neve da pá e levanta a sobrancelha (sem fala)"
+   },
+   "legenda": "baixo",
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Marco was counting on that.' emenda em 'You blamed Tess?'; mesmo close da janela do T1; a Pipo volta ao balcão; corte seco"
+   }
+  }
+ ],
+ "nota_producao": "Mesmas peças da parte 1 (cozinha, janela close CAM_JANELA, polaroide B); gen_cenas.py só de estilo, sem lugar novo."
+}

@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You blamed Tess? The snow blames Marco.",
+   "ouvido": "You blame Tess. The snow blames Marco.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Look at the driveway at nine.",
+   "ouvido": "Look at the driveway at 9.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Snow stopped at eight. An hour of shoveling, and not one footprint.",
+   "ouvido": "Snowstop at 8, an hour of shoveling and not one footprint.",
+   "suspeitas": [
+    {
+     "palavra": "stopped",
+     "ouvido": "snowstop"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "The shovel still wears its little snow hat.",
+   "ouvido": "The shovel still wears its little snow hat.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "So Marco never went out. He was in the kitchen, with the pie.",
+   "ouvido": "So Marco never went out. He was in the kitchen with the pie.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "And Tess? Nervous because she was wrapping Grandma a new pie dish.",
+   "ouvido": "and Tess. Nervous because she was wrapping grandma and new pie dish.",
+   "suspeitas": [
+    {
+     "palavra": "a",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "texto": "Marco was counting on that.",
+   "ouvido": "Marco was counting on that.",
+   "suspeitas": []
+  }
+ ]
+}

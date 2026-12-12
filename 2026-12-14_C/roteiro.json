@@ -1,0 +1,166 @@
+{
+ "lang": "en",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Andrew = documentary/mystery voice; yesterday's H was Christopher. Same pair in both parts so the series sounds like one case. PT: Antonio (serious, mystery); names Marco/Tess/Eli read fine in PT.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "quadro_investigacao",
+ "acessorio_pipo": "chapeu_detetive",
+ "acessorio_motivo": "existing detective fedora; Pipo also holds a magnifying glass (prop in her hand, never over anyone's body)",
+ "elenco": "Grandma Rose (vovo_turbo base: pele escura, idosa; sem óculos escuros, avental, expressão chocada) + A MARCO (gala: pele morena; calmo, prestativo, sorridente = finta) + B TESS (influencer: pele clara; inquieta, fita adesiva nos dedos = a 'cara de culpada', que NÃO é a culpada nem de outra etnia) + C ELI (crush_ele: pele escura; neutro, enrolado no pisca-pisca). 4 pessoas, nenhuma outra. A pista nunca está no corpo de ninguém.",
+ "cenario": "ONE main set: existing kitchen (kit2d cenarios2 'cozinha' / cozinha_m.py) at night, with the window behind the table showing the DRIVEWAY: deep smooth snow, a parked car, a snow shovel leaning on the porch rail with a cap of snow on its blade. + 1 statement frame per suspect (polaroid-style 'statement' card on the investigation board).",
+ "solucao": "A (Marco). Sorteio: python3 random.choice('ABC') -> 'A'. He says he shoveled the driveway the whole hour (8-9 PM). Snow stopped at 8:00 (said and on the band). At 9:00 the same window shows the driveway still full of smooth snow, zero footprints, shovel still capped with snow. Shoveling for an hour would leave a cleared driveway and tracks. B and C alibis are indoor and nothing on screen contradicts them.",
+ "furos_fechados": [
+  "'snow covered his tracks' -> snow stopped at 8:00 (line 2 + band) and no snow falls in the 9:00 shot",
+  "'he shoveled somewhere else' -> he says 'the driveway', and the window shows THE driveway, untouched",
+  "'another shovel' -> even with any shovel, the driveway itself is not cleared",
+  "Tess's fidgeting is behavior, not evidence; it is paid in part 2 (she was wrapping Grandma's gift)",
+  "the 8:00 and 9:00 window shots are identical: rewatching frame 2 vs line 10 solves it, no outside knowledge beyond 'shoveling removes snow / walking leaves prints'"
+ ],
+ "pilar": "C",
+ "tema": "The missing pie, part 2 (solution): the untouched snow proves Marco never shoveled",
+ "titulo": "Who took the pie? The snow knows",
+ "titulo_pt": "Quem pegou a torta? A neve sabe",
+ "pauta": {
+  "tema": "The missing pie, part 2: solution of clue-01 (Marco, A); the driveway snow and the snow-capped shovel",
+  "genero": "spot-the-clue",
+  "tendencia": {
+   "fonte": "reel de @apistaestaaqui enviado pelo Lucas em 11/12",
+   "sinal": "17,6 mil curtidas em 1 dia, comentários resolvendo o caso"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "spot-the-clue",
+  "modificador": null,
+  "pra_quem_manda": "the friend who thinks they're a detective and swore it was the nervous one",
+  "pedido_pipo": "back in the frame-0 window shot, popcorn Pipo (fedora) stands on the sill beside the window, taps the glass with her magnifier right toward the shovel's snow cap and raises an eyebrow; screen: 'Did you spot the shovel?'",
+  "detalhe_rever": "the shovel on the porch rail keeps the same cap of snow at 8:00 and 9:00 (visible in part 1 lines 2 and 10, zoomed here)"
+ },
+ "motor_gancho": "mito e desmentido logo depois (you blamed Tess -> the snow blames Marco)",
+ "story_loop": [
+  {
+   "em_jogo": "your answer from part 1",
+   "grande_pergunta": "Tess or Marco?",
+   "finta": "the nervous one was innocent: she was wrapping Grandma's gift",
+   "novo_gancho": "'Marco was counting on that.' -> 'You blamed Tess?'",
+   "ate_s": 22
+  }
+ ],
+ "loop": [
+  "Marco was counting on that.",
+  "You blamed Tess? The snow blames Marco."
+ ],
+ "tela_final": {
+  "en": "Did you spot the shovel?",
+  "pt": "Viu a pá?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0",
+   "en": "A · B · C",
+   "pt": "A · B · C",
+   "nota": "the three cards from part 1, B (Tess) circled, then the circle slides to A"
+  },
+  {
+   "quando": "linha 2",
+   "en": "9:00 PM",
+   "pt": "21:00"
+  },
+  {
+   "quando": "linha 3",
+   "en": "SNOW STOPPED 8:00 · 0 FOOTPRINTS",
+   "pt": "NEVE PAROU 20H · 0 PEGADAS"
+  },
+  {
+   "quando": "linha 5",
+   "en": "A · MARCO",
+   "pt": "A · MARCO"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Did you spot the shovel?",
+   "pt": "Viu a pá?"
+  }
+ ],
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "kitchen window, 9:00 (frame 0)",
+   "acao": "FRAME 0: Grandma at the window, eyebrows raised, half smile; A/B/C cards on screen, circle on B jumps to A; Pipo (fedora, magnifier) on the sill."
+  },
+  {
+   "linha": 1,
+   "lugar": "window",
+   "acao": "zoom through the window to the driveway."
+  },
+  {
+   "linha": 2,
+   "lugar": "driveway",
+   "acao": "smooth snow, magnifier sweeps: no footprints; band."
+  },
+  {
+   "linha": 3,
+   "lugar": "porch rail",
+   "acao": "zoom on the shovel blade with its snow cap; Pipo POPS beside it."
+  },
+  {
+   "linha": 4,
+   "lugar": "kitchen 8:30 (flashback, sepia tint)",
+   "acao": "Marco at the table, fork in the pie, calm smile."
+  },
+  {
+   "linha": 5,
+   "lugar": "upstairs",
+   "acao": "Tess hides a wrapped box: a new pie dish with a bow, tag 'FOR GRANDMA'."
+  },
+  {
+   "linha": 6,
+   "lugar": "kitchen window, frame-0 framing",
+   "acao": "popcorn Pipo taps the snow cap with the magnifier, eyebrow; 'Did you spot the shovel?'; hard cut to frame 0."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You blamed Tess? The snow blames Marco.",
+   "pause": 0.15
+  },
+  {
+   "text": "Look at the driveway at nine.",
+   "pause": 0.1
+  },
+  {
+   "text": "Snow stopped at eight. An hour of shoveling, and not one footprint.",
+   "pause": 0.15
+  },
+  {
+   "text": "The shovel still wears its little snow hat.",
+   "pause": 0.15
+  },
+  {
+   "text": "So Marco never went out. He was in the kitchen, with the pie.",
+   "pause": 0.15
+  },
+  {
+   "text": "And Tess? Nervous because she was wrapping Grandma a new pie dish.",
+   "pause": 0.1
+  },
+  {
+   "text": "Marco was counting on that.",
+   "pause": 0.0
+  }
+ ]
+}

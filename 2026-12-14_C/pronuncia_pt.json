@@ -1,0 +1,67 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 4,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Você culpou a Tess? A neve culpa o Marco.",
+   "ouvido": "Você culpou até isso? Ané de Culpo Marco.",
+   "suspeitas": [
+    {
+     "palavra": "tess",
+     "ouvido": "ate isso ane de culpo"
+    },
+    {
+     "palavra": "neve",
+     "ouvido": "ate isso ane de culpo"
+    },
+    {
+     "palavra": "o",
+     "ouvido": "ate isso ane de culpo"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "Olha a entrada às nove.",
+   "ouvido": "Olhe a entrada às 9.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "A neve parou às oito. Uma hora de pá, e nenhuma pegada.",
+   "ouvido": "A neve parou as oito. Uma hora de pá e nenhuma pegada.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "A pá ainda está de chapeuzinho de neve.",
+   "ouvido": "A pá ainda está de chapelzinho de neve.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "O Marco nunca saiu. Estava na cozinha, com a torta.",
+   "ouvido": "O Marco nunca saiu. Estava na cozinha com a torta.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "E a Tess? Nervosa porque embrulhava uma forma de torta nova pra vovó.",
+   "ouvido": "E até isso? Nervosa porque embrulhava uma forma de torta nova pra vovô.",
+   "suspeitas": [
+    {
+     "palavra": "tess",
+     "ouvido": "ate isso"
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "texto": "O Marco contava com isso.",
+   "ouvido": "O marco contava com isso.",
+   "suspeitas": []
+  }
+ ]
+}

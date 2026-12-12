@@ -1,0 +1,75 @@
+{
+ "N": 600,
+ "fps": 30,
+ "shots": [
+  1,
+  83,
+  125,
+  246,
+  323,
+  429,
+  559
+ ],
+ "cortes": [
+  1,
+  83,
+  125,
+  246,
+  323,
+  429,
+  559
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   1.4,
+   0.7
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   2.85,
+   0.25
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   4.33,
+   0.7
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   9.46,
+   0.7
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   10.75,
+   0.5
+  ],
+  [
+   "procedural:riscar",
+   14.28,
+   0.8
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   16.28,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   18.89,
+   0.7
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   19.34,
+   0.7
+  ]
+ ],
+ "music": "procedural:ambiente_investigacao",
+ "pills": [],
+ "motor": "kit2d",
+ "music_ambiente": true,
+ "shot_whoosh": null,
+ "shot_whoosh_gain": 0.22
+}
