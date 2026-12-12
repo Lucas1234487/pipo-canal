@@ -200,3 +200,17 @@ LA.frente = _frente_ar
 from estilos import aquarela_poinsettia as PO   # noqa: E402
 OBJETOS.update(PO.OBJETOS)
 BASE_SOMBRA.update(PO.BASE_SOMBRA)
+# solsticio (C 13/12): saida do escritorio, skyline de NY e quarto as 7h: aquarela_solsticio.py
+from estilos import aquarela_solsticio as SO   # noqa: E402
+LA.LUGARES = LA.LUGARES + SO.LUGARES
+LA.FUNDOS.update(SO.FUNDOS)
+OBJETOS.update(SO.OBJETOS)
+BASE_SOMBRA.update(SO.BASE_SOMBRA)
+_frente_ar2 = LA.frente
+
+
+def _frente_so(ctx, t, cena):
+    return SO.frente(ctx, t, cena) or _frente_ar2(ctx, t, cena)
+
+
+LA.frente = _frente_so
