@@ -29,9 +29,13 @@ def agendado_ok(p):
     except Exception:
         return False
     ig = a.get("meta_ig_fb") or a.get("ig_fb")
-    # 12/12: IG/FB marcado "publicado": false (ex.: "E-MUSICA: espera Chrome", experimento pausado) NÃO conta como agendado
+    # 12/12 (Lucas: "não precisa pausar o experimento e pode colocar as músicas"): E-MUSICA ATIVO. IG/FB marcado
+    # "publicado": false com motivo de janela/Chrome é trabalho da janela das 12h (áudio em alta pelo Meta Business Suite),
+    # não da nuvem: conta como encaminhado. Sem motivo nenhum, volta para a fila de agendamento.
     if isinstance(ig, dict) and ig.get("publicado") is False and not ig.get("ids"):
-        return False
+        m = str(ig.get("motivo", "")).lower()
+        if not ("chrome" in m or "janela" in m or "e-musica" in m):
+            return False
     return bool(a.get("youtube")) and bool(ig)
 
 
