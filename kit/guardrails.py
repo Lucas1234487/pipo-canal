@@ -41,7 +41,11 @@ ORIGINAL = {  # seg-qui: C 12h07, M 18h33, H 21h17; sex: C 11h37, M 17h04, H 20h
     4: ["17:04", "11:37", "20:43"], 5: ["15:52", "10:41", "19:06"],
     6: ["15:38", "11:13", "19:09"],
 }
-SLOTS = {d: list(v) for d, v in ORIGINAL.items()}
+# 12/12 (Lucas: "com certeza devemos postar em horários mais cedo"; aprovou "7h30, 12h e 18h"): grade CEDO a partir de 13/12.
+# seg-sex: C 07h33, M 12h07, H 18h03; sáb-dom: C 08h37, M 12h13, H 18h06. Vale para todas as redes. A ORIGINAL fica de histórico.
+CEDO_DESDE = "2026-12-13"
+CEDO = {d: (["12:07", "07:33", "18:03"] if d < 5 else ["12:13", "08:37", "18:06"]) for d in range(7)}
+SLOTS = {d: list(v) for d, v in CEDO.items()}
 NOITE = TARDE = None      # teste de horário de 07/12 cancelado em 08/12
 TESTE_HORARIO = ("2026-12-08", 0)
 # Longos (16:9; não entram no teste): terça 11:00 (original vindo do C), sexta 13:00 (original vindo do H), domingo 11:00 (compilado)
@@ -75,7 +79,8 @@ def braco_horario(d):
 def slots_do_dia(d):
     """Horários dos Shorts no dia, na ordem M, C, H (Brasília), já com o braço do teste e o horário de verão dos EUA."""
     d = _data(d)
-    return list(SLOTS[d.weekday()])    # grade original, sem teste e sem ajuste do horário de verão dos EUA
+    grade = SLOTS if d >= _data(CEDO_DESDE) else ORIGINAL
+    return list(grade[d.weekday()])    # sem teste e sem ajuste do horário de verão dos EUA
 
 
 def slot_pilar(d, pilar):

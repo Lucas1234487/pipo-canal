@@ -7,6 +7,16 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 - **I2** Voz: só o NARRADOR fala. O roteirista escolhe `"voz"` (en-US) e `"voz_pt"` (pt-BR) na lista de `kit/idioma.py` (VOZES), a mais adequada ao tema (documentário sério, casual leve, feminina animada...). Varie entre vídeos.
 - **I3** Unidades: na fala EN e em destaque na tela, as dos EUA (pés, milhas, °F, US$); na tela, a convertida (métrico, °C, R$) logo ao lado, menor e em cor apagada (`"sub"`). Na fala PT, só métrico/°C/R$.
 - **I4** Texto de tela sempre nas duas línguas: `{"en": "...", "pt": "..."}`. O PT costuma ser mais longo: a fala PT pode encurtar a ideia para caber na janela da fala EN.
+- **I5** (12/12, Lucas: "testar" a volta ao português) **E-IDIOMA**: o roteiro continua EN + PT (I1 a I4), mas a versão PT tem de valer sozinha: piada, referência e gancho que funcionem para brasileiro, não tradução. Em dia de bloco PT (`kit/idioma.py bloco_idioma`), o YouTube recebe a versão PT. Ver docs/diretor/EXPERIMENTOS.md.
+
+## Anotações do Lucas (12/12, palavras dele; valem para todo short)
+- **AN1** "Antes de dar água na boca tem que arregalar os olhos." O 1º segundo mostra a cena mais estranha do vídeo, sem introdução (reforça G1 a G3). É o item que mais pesa no juiz.
+- **AN2** "Começar com uma desinformação bastante conhecida e ao longo do vídeo explicar a verdade." Estrutura MITO -> VERDADE: a 1ª fala afirma o mito que todo mundo repete, o corpo desmonta com prova e a virada entrega a verdade. Cada "verdade" com 2 fontes primárias (D4); um erro custa a confiança do público.
+- **AN3** "Criar, ou mostrar uma situação inusitada" + "contar histórias que as pessoas podem se identificar": o melhor tema é um problema comum que toma um rumo absurdo (verdadeiro, com fonte).
+- **AN4** "Polemizar para chamar atenção, dar espaço para as pessoas postarem as opiniões, concordando ou discordando." Polêmica LEVE, que divide sem brigar ("feijão por cima ou por baixo?"); a pergunta final (F5) abre os dois lados. Nunca V3.
+- **AN5** "A Pipo deve reagir a vídeos virais" e "interagir com vídeos e situações reais": formato REACT. A Pipo reage (gesto, expressão, sons) e o narrador traz o fato novo que o viral não tinha. Direito autoral: nunca reenviar o vídeo de outro inteiro; trecho curto com crédito e comentário que transforma, ou a situação recriada em 2D, ou mídia de licença livre (docs/sistema/longos/licencas.md). Na dúvida, recriar.
+- **AN6** "Colocar em gavetas, cada plataforma é uma gaveta": por ora adapte por rede a legenda, o horário e a chamada final (textos_por_rede.md); 1 convite natural para divulgar, fora do áudio (F2 e F4 continuam).
+- **AN7** **A régua é o público** (Lucas): "melhor que o anterior" se decide por views 24 h/72 h, % visto e stayed (kit/dados.py), não pela nota do Gemini nem pelo gosto do Lucas. Gemini e QA só dizem se está pronto.
 
 ## Gancho
 - **G1** Quadro 0: rosto com emoção num lugar de verdade, entendível no mudo. Nunca abre com número, data, US$/R$, ordem, infográfico ou tela de celular.

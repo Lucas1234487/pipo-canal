@@ -2,6 +2,15 @@
 
 Tudo o que o Lucas decidiu sobre longos em 07/12, com o caminho de cada fonte. Quem for implementar ou produzir um longo começa AQUI.
 
+## VIRADA DE 12/12 (Lucas): sem cenários; vale acima de tudo o que está abaixo
+"Não compensa fazermos cenários, temos que fazer vídeos como [o estudo do Peter Jordan], o canal Acredite ou Não e o Filosofatos." Formatos ALTERNADOS, um longo de cada por vez:
+- **L-LISTA** (modelo Acredite ou Não, do Peter Jordan): "N coisas/casos/lugares que...", 8 a 12 itens, cada item com mini-gancho, fato surpreendente e prova; o melhor item guardado para o fim (LC5). Ritmo de troca visual a cada 2 a 4 s.
+- **L-ENSAIO** (modelo Filosofatos): UMA ideia, paradoxo ou pergunta filosófica/científica desenvolvida do começo ao fim, com exemplos do dia a dia, experimento mental e uma virada; tom de conversa, não de aula.
+- **Visual: sem cenário construído.** Foto, vídeo, gravura, mapa e documento reais de licença livre (licencas.md: domínio público, CC0, CC BY com crédito), com zoom/pan lento, recortes, setas, destaques e texto grande na tela; a Pipo pequena num canto reagindo (gesto e expressão, P0). Lucas: "ambos, sem problemas do que vier, e o que não tiver na net como queremos devemos criar": o que não existir com licença livre é CRIADO (imagem gerada ou ilustração 2D simples do kit, um objeto, não um cenário).
+- **Validação do tema antes do roteiro (Peter Jordan):** demanda (busca e vídeos com views altas sobre o tema), concorrência (quem já fez e como dá para fazer melhor) e quanto o tema paga (nicho de CPM). Registrar as 3 no roteiro.
+- **Idioma:** acompanha o E-IDIOMA (docs/diretor/EXPERIMENTOS.md); depois dele, o vencedor.
+- Consequência: o motor 16:9 (A FAZER 1) só precisa de mídia pronta + Pipo no canto + texto; "cenário vertical em faixa" e "cenário largo" saem do escopo.
+
 ## Fontes (detalhe e porquês)
 - Decisões do Lucas, item por item: `docs/diretor/pesquisa_longos_ingles/decisoes_sabatina_0712.md` (itens 15 a 20) e "Respostas do Lucas" no fim de `docs/diretor/pesquisa_longos_ingles/moderador_r1.md`.
 - Veredito do debate (grade, horários, fases): `docs/diretor/pesquisa_longos_ingles/moderador_r1.md`.

@@ -2,6 +2,10 @@
 
 **Virada para o inglês (07/12):** desde 08/12 o YouTube recebe o vídeo EN (`upload.mp4`) com título, descrição e comentário fixado EM INGLÊS (`titulo`, `descricao`, `comentario_fixado`) e a faixa de áudio PT; o Instagram e o Facebook recebem a versão PT (`upload_pt.mp4`) com texto EM PORTUGUÊS (`titulo_pt`, `descricao_pt`, `comentario_fixado_pt`). As regras por rede abaixo valem igual, cada uma no seu idioma; no YouTube, os pedidos em inglês ("Send this to the friend who...", "Comment: how long did you wait?").
 
+**E-IDIOMA (12/12):** em dia de bloco PT (`kit/idioma.py bloco_idioma`), o YouTube também recebe a versão PT (`titulo_pt`, `descricao_pt`, `comentario_fixado_pt`), com a faixa EN como áudio adicional quando houver.
+
+**Cada rede é uma gaveta (anotações do Lucas, 12/12):** no começo, adapte por rede SÓ a legenda, o horário e a chamada final (1 convite natural para divulgar, AN6 do núcleo); o vídeo é o mesmo. Vídeo diferente por rede triplica o trabalho e fica para depois.
+
 Decisão do Lucas (06/12): o vídeo é idêntico nas 3 redes (pedido da Pipo pelas regras F3-F5 do núcleo); o texto fora do vídeo muda por rede. Marcas: **[oficial]** página da plataforma; **[secundário]** reportagem citando a plataforma; **[hipótese]** em teste no canal.
 
 | | YouTube | Instagram | Facebook |

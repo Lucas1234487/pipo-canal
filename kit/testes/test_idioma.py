@@ -307,6 +307,17 @@ def test_faixa_en_monta_timing_do_idioma_sem_rede():
     assert os.path.exists(W + "/aud_pt/l0.wav")
 
 
+
+def test_bloco_idioma():
+    import idioma as I
+    assert I.bloco_idioma("2026-12-13") is None
+    assert [I.bloco_idioma(f"2026-12-{d}") for d in range(14, 22)] == ["pt", "pt", "en", "en", "pt", "pt", "en", "en"]
+    assert I.bloco_idioma("2026-12-29") == "en" and I.bloco_idioma("2026-12-30") is None
+    # não coincide com o E-APRES (par/ímpar): cada idioma tem dias pares e ímpares
+    pt = [d for d in range(14, 30) if I.bloco_idioma(f"2026-12-{d}") == "pt"]
+    assert {d % 2 for d in pt} == {0, 1} and len(pt) == 8
+
+
 if __name__ == "__main__":
     fs = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for f in fs:

@@ -143,3 +143,24 @@ def parece_portugues(texto):
     pt = len(re.findall(r"\b(você|voce|não|nao|que|para|pra|com|uma|seu|sua|isso|esse|essa|mais|quando|porque|é|do|da|dos|das|no|na|os|as|um)\b", t))
     en = len(re.findall(r"\b(you|your|the|and|is|it|this|that|what|why|how|of|to|in|for|with|my|was|are|can|not|don't|it's)\b", t))
     return pt > en
+
+
+# E-IDIOMA (12/12, Lucas: "testar" a volta ao português). Blocos de 2 dias a partir de 14/12: PT, PT, EN, EN, ...
+# Dois dias por bloco para não coincidir com o E-APRES (par/ímpar). Só muda o que vai para o YouTube; IG/FB já é PT.
+E_IDIOMA = ("2026-12-14", 16)   # (início, dias): 8 dias PT e 8 EN, até 29/12
+
+
+def bloco_idioma(d):
+    """'pt' ou 'en' para o YouTube no dia d (str AAAA-MM-DD ou date); None fora do teste (vale o I1: EN)."""
+    from datetime import date, timedelta
+    d = date.fromisoformat(d[:10]) if isinstance(d, str) else d
+    ini = date.fromisoformat(E_IDIOMA[0])
+    if not ini <= d < ini + timedelta(days=E_IDIOMA[1]):
+        return None
+    return "pt" if ((d - ini).days // 2) % 2 == 0 else "en"
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 2 and sys.argv[1] == "bloco_idioma":
+        print(bloco_idioma(sys.argv[2]) or "en (fora do E-IDIOMA)")
