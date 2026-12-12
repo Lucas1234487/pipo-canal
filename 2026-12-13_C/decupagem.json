@@ -1,0 +1,982 @@
+{
+ "pilar": "C",
+ "duracao_s": 22.9,
+ "legenda_cores": {
+  "ativa": "#FFB347",
+  "base": "#FFFFFF",
+  "contorno": "#141033"
+ },
+ "nota_tempo": "sem timing.json: tempos estimados a 2,8 palavras/s + lead 0,15 + pausas do roteiro; o produtor reescala os cortes pelo timing.json real",
+ "cast": [
+  {
+   "id": "dana",
+   "nome": "Dana",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "casaco de inverno vermelho-tijolo #B5452F, cachecol mostarda #E0A526, bolsa no ombro",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.3,
+   "roupa": "espiga amarela padrão + lanterna_cabeca (faixa preta, luz amarela)",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.31,
+   "fala": "You think the solstice has the earliest sunset. It doesn't.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "saida_escritorio (novo, aquarela)",
+   "luz": "4:28 pm, já noite azul-marinho, postes amarelos acesos",
+   "elementos": [
+    {
+     "id": "rua_noite",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "rua de cidade em aquarela vista da porta: já noite fechada, azul-marinho; postes acesos, prédios baixos"
+    },
+    {
+     "id": "porta_escritorio",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "estado": "porta de vidro do escritório aberta para a rua, batente à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.5
+     },
+     "estado": "calendário de parede em DEZEMBRO, dia 8 circulado em vermelho (o 21 sem marca)"
+    },
+    {
+     "id": "cartaz_mito",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.67
+     },
+     "estado": "cartaz de papel preso na parede: 'SOLSTICE = DARKEST EVENING' / PT 'SOLSTÍCIO = TARDE MAIS ESCURA'"
+    },
+    {
+     "id": "cafe",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.44,
+      "y": 0.6
+     },
+     "estado": "copo de café fumegando na mão da Dana"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "pose": "parada_na_porta_segurando_cafe",
+     "expressao": "chocada_olhos_arregalados",
+     "olhar": "rua"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.93
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "camera",
+     "estado": "lanterna_cabeca ACABA de acender (clique)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DARKEST EVENING?",
+      "pt": "A TARDE MAIS ESCURA?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "porta_abre",
+     "em": 0.0
+    },
+    {
+     "som": "clique_lanterna",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda",
+   "foco_espectador": "rosto chocado da Dana no meio da tela, rua já escura atrás; calendário com o 8 circulado à esquerda (rever)",
+   "pipo": {
+    "onde": "no chão à direita da Dana, longe do corpo dela",
+    "reacao": "arregala os olhos e acende a lanterna de cabeça"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "céu escuro vazio no terço de cima (rostos de Dana em y~0,55 e da Pipo em y~0,85)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.31,
+   "fim": 6.61,
+   "fala": "So the shortest day goes dark first?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.5
+    }
+   },
+   "lugar": "saida_escritorio",
+   "luz": "noite azul-marinho; feixe amarelo da lanterna",
+   "elementos": [
+    {
+     "id": "rua_noite",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "rua de cidade em aquarela vista da porta: noite; postes acesos, prédios baixos"
+    },
+    {
+     "id": "porta_escritorio",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "estado": "porta de vidro do escritório aberta para a rua, batente à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.5
+     },
+     "estado": "feixe da lanterna desliza do 8 circulado até o 21, onde surge um rabisco de lua"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "pose": "apontando_calendario",
+     "expressao": "confiante",
+     "olhar": "calendario"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.93
+     },
+     "pose": "em_pe",
+     "expressao": "curioso",
+     "olhar": "calendario"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 21 = SHORTEST DAY",
+      "pt": "21/12 = DIA MAIS CURTO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "swish",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "mesma porta; a câmera anda para o calendário levando o olho para a esquerda",
+   "foco_espectador": "o 21 no calendário (terço do meio, à esquerda)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "vira a cabeça e o feixe para o calendário"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "céu escuro vazio no terço de cima (rostos de Dana em y~0,55 e da Pipo em y~0,85)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.61,
+   "fim": 9.49,
+   "fala": "But in most of the U.S., it came last week.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "saida_escritorio",
+   "luz": "o céu lá fora REBOBINA de noite para entardecer laranja-lilás",
+   "elementos": [
+    {
+     "id": "rua_noite",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "rua de cidade em aquarela vista da porta: céu rebobinando para o pôr do sol, aquarela escorrendo ao contrário; postes acesos, prédios baixos"
+    },
+    {
+     "id": "porta_escritorio",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "estado": "porta de vidro do escritório aberta para a rua, batente à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.5
+     },
+     "estado": "folhas voltando: 21 -> 8 circulado"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "pose": "em_pe_segurando_cafe",
+     "expressao": "boquiaberta",
+     "olhar": "rua"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.93
+     },
+     "pose": "estouro",
+     "expressao": "chocado",
+     "olhar": "camera",
+     "estado": "POPS em pipoca em ~9,0 s, mesmo tamanho da espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "EARLIEST SUNSET: LAST WEEK",
+      "pt": "PÔR DO SOL MAIS CEDO: SEMANA PASSADA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rebobinar",
+     "em": 0.2
+    },
+    {
+     "som": "pop",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "mesma porta; folhas e céu voltam no tempo",
+   "foco_espectador": "o céu voltando ao pôr do sol (terço de cima) e a Pipo estourando (baixo, direita)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "estoura em pipoca no pico da virada"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "faixa de céu entre a pílula e o rosto da Dana (y~0,55)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.49,
+   "fim": 12.06,
+   "fala": "New York's bottomed out around December eighth.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.55,
+     "y": 0.45
+    }
+   },
+   "lugar": "saida_escritorio: a rua se abre no skyline de Nova York ao entardecer",
+   "luz": "pôr do sol atrás dos prédios",
+   "elementos": [
+    {
+     "id": "skyline_nyc",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "skyline de NY em aquarela, sol descendo entre prédios"
+    },
+    {
+     "id": "relogio_rua",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.62
+     },
+     "estado": "relógio de rua marcando 4:28"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "em_pe_de_costas_olhando_ceu",
+     "expressao": "surpresa",
+     "olhar": "relogio_rua"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.94
+     },
+     "pose": "em_pe",
+     "expressao": "animado",
+     "olhar": "relogio_rua",
+     "estado": "pipoca (depois do estouro)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NYC: 4:28 PM, ~DEC 8",
+      "pt": "NOVA YORK: 16h28, ~8/12"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     },
+     "sub": {
+      "en": "",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tique",
+     "em": 0.5
+    }
+   ],
+   "liga_com": "a porta abre para a rua; o olho segue o céu (terço de cima) até o relógio",
+   "foco_espectador": "relógio 4:28 (terço do meio, direita)",
+   "pipo": {
+    "onde": "no chão à direita, longe do relógio",
+    "reacao": "aponta o relógio"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "céu de entardecer acima dos prédios, sem rosto"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.06,
+   "fim": 14.0,
+   "fala": "So it's already creeping later.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.55,
+    "y": 0.45
+   },
+   "lugar": "saida_escritorio: skyline de Nova York",
+   "luz": "pôr do sol; o sol fica um fio mais alto a cada carimbo",
+   "elementos": [
+    {
+     "id": "skyline_nyc",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "mesmo skyline; carimbos 8, 10, 12 passam"
+    },
+    {
+     "id": "relogio_rua",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.62
+     },
+     "estado": "ponteiro passa de 4:28 para 4:29"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "em_pe_olhando_ceu",
+     "expressao": "aliviada",
+     "olhar": "ceu"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.94
+     },
+     "pose": "em_pe",
+     "expressao": "contente",
+     "olhar": "relogio_rua",
+     "estado": "pipoca"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tique_tique",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "mesmo plano do T4; só o tempo anda",
+   "foco_espectador": "ponteiro do relógio e sol (terço do meio, direita)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "comemora pulando"
+   },
+   "legenda": {
+    "y": 0.25,
+    "motivo": "céu vazio acima dos prédios"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 14.0,
+   "fim": 17.41,
+   "fala": "But sunrise keeps sliding later until early January,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "quarto_manha (novo, aquarela)",
+   "luz": "7 am, janela ainda azul-marinho, abajur desligado",
+   "elementos": [
+    {
+     "id": "janela_quarto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.55
+     },
+     "estado": "janela grande, céu ainda noite às 7h"
+    },
+    {
+     "id": "cama",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "estado": "cama com Dana enrolada"
+    },
+    {
+     "id": "despertador",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.78
+     },
+     "estado": "despertador tocando 7:00 na mesinha"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "pose": "deitada_debaixo_cobertor",
+     "expressao": "resmungando",
+     "olhar": "despertador"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.94
+     },
+     "pose": "em_pe",
+     "expressao": "bocejando",
+     "olhar": "janela_quarto",
+     "estado": "pipoca com lanterna de cabeça"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LATEST SUNRISE: ~JAN 5",
+      "pt": "NASCER MAIS TARDE: ~5/1"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "despertador",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte para a manhã; janela no mesmo terço do céu anterior",
+   "foco_espectador": "janela escura às 7h (terço do meio)",
+   "pipo": {
+    "onde": "no chão à direita da cama",
+    "reacao": "boceja ao lado da janela escura"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia acima da janela; Dana deitada no terço de baixo"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 17.41,
+   "fim": 20.29,
+   "fala": "because the Sun's noon drifts later on your clock.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "saida_escritorio: céu da rua (o esquema entra no céu, não vira slide)",
+   "luz": "meio-dia de inverno, céu aquarela claro",
+   "elementos": [
+    {
+     "id": "rua_noite",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "rua de cidade em aquarela vista da porta: meio-dia claro; postes acesos, prédios baixos"
+    },
+    {
+     "id": "sol_ceu",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.35
+     },
+     "estado": "sol de aquarela escorregando um pouco além do 12 a cada dia"
+    },
+    {
+     "id": "relogio_rua",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.6
+     },
+     "estado": "ponteiros parados no 12"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.92
+     },
+     "pose": "em_pe_olhando_ceu",
+     "expressao": "intrigada",
+     "olhar": "sol_ceu"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.94
+     },
+     "pose": "puxando",
+     "expressao": "determinado",
+     "olhar": "sol_ceu",
+     "estado": "pipoca; puxa uma corda presa ao sol, que escorrega de novo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SUN'S NOON ≠ CLOCK NOON",
+      "pt": "MEIO-DIA DO SOL ≠ DO RELÓGIO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "escorrega",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "volta à rua do quadro 0, de dia; o olho sobe da janela para o sol",
+   "foco_espectador": "sol escorregando além do 12 (terço de cima, direita)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "puxa o sol de volta e cai sentada"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "faixa de ceu entre a pilula (y 0,13) e o sol/Dana; rosto da Dana em y~0,5"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 20.29,
+   "fim": 22.9,
+   "fala": "So if you're still bracing for the darkest evening,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "saida_escritorio",
+   "luz": "4:28 pm, noite azul-marinho, postes acesos (igual ao T1)",
+   "elementos": [
+    {
+     "id": "rua_noite",
+     "tipo": "cenario",
+     "escala": 20.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "rua de cidade em aquarela vista da porta: noite fechada, igual ao T1; postes acesos, prédios baixos"
+    },
+    {
+     "id": "porta_escritorio",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.9
+     },
+     "estado": "porta de vidro do escritório aberta para a rua, batente à esquerda"
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.5
+     },
+     "estado": "dezembro, 8 circulado (mesmo desenho do T1)"
+    },
+    {
+     "id": "cartaz_mito",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.67
+     },
+     "estado": "Pipo arranca o cartaz 'SOLSTICE = DARKEST EVENING'; papel rasgado"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "pose": "parada_na_porta_segurando_cafe",
+     "expressao": "chocada_olhos_arregalados",
+     "olhar": "rua",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.88
+      },
+      "para": {
+       "x": 0.36,
+       "y": 0.88
+      },
+      "velocidade": "lenta",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.93
+     },
+     "pose": "rasgando_cartaz",
+     "expressao": "maroto",
+     "olhar": "camera",
+     "estado": "espiga de novo (volta ao quadro 0), lanterna de cabeça acesa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Who taught you this one?",
+      "pt": "Quem te ensinou essa?"
+     },
+     "em": 1.8,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rasga_papel",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesma porta e enquadramento do T1",
+   "foco_espectador": "o cartaz rasgado e a sobrancelha da Pipo (baixo, direita); calendário com o 8 (rever)",
+   "pipo": {
+    "onde": "no chão à direita, junto à parede do cartaz",
+    "reacao": "arranca o cartaz",
+    "gesto_final": "rasga o cartaz 'SOLSTICE = DARKEST EVENING' e levanta a sobrancelha para a câmera (sem apontar botões)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...bracing for the darkest evening,' emenda em 'You think the solstice has the earliest sunset'; mesmo quadro da porta, Dana chega à posição do T1"
+   },
+   "legenda": {
+    "y": 0.23,
+    "motivo": "céu escuro vazio no terço de cima (rostos de Dana em y~0,55 e da Pipo em y~0,85)"
+   }
+  }
+ ]
+}

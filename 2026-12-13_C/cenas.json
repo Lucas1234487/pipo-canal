@@ -1,0 +1,1312 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "saida_noite: saida do escritorio para a rua, noite as 4:28 pm",
+   "liga_com": "T1 You think the solstice has the earliest sunset",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_dez",
+     "x": 0.2269,
+     "y": 0.55,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: calendario",
+     "sombra": false,
+     "mes": {
+      "en": "DEC",
+      "pt": "DEZ"
+     }
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_aq",
+     "x": 0.6537,
+     "y": 0.6719,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: cartaz",
+     "sombra": false,
+     "texto": {
+      "en": "SOLSTICE = DARKEST EVENING",
+      "pt": "SOLSTÍCIO = TARDE MAIS ESCURA"
+     }
+    },
+    {
+     "id": "feixe",
+     "tipo": "feixe_lanterna",
+     "x": 0.637,
+     "y": 0.8338,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.6,
+       "faz": "muda",
+       "prop": "forca",
+       "para": 1.0,
+       "dur": 0.12
+      }
+     ],
+     "flutua": "apoiado: feixe",
+     "sombra": false,
+     "dx": -300,
+     "dy": -60,
+     "larg": 60,
+     "forca": 0.0,
+     "lampada": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3917,
+     "y": 0.7014,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "mao_d": [
+      69,
+      32
+     ],
+     "expressao": "surpreso",
+     "olhar": "dir"
+    },
+    {
+     "id": "cafe",
+     "tipo": "xicara_aq",
+     "x": 0.4426,
+     "y": 0.7146,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado: cafe",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6481,
+     "y": 0.8227,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.6,
+       "faz": "pula",
+       "altura": 0.015,
+       "som": null
+      }
+     ],
+     "boca": "o",
+     "sobrancelha": 1.0,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2654,
+     "texto": {
+      "en": "THE DARKEST EVENING?",
+      "pt": "A TARDE MAIS ESCURA?"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 4.26
+    }
+   ],
+   "_leg": "T1"
+  },
+  {
+   "em": 4.31,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "saida_noite: o feixe da lanterna no calendario",
+   "liga_com": "T2 So the shortest day goes dark first",
+   "zoom": 1.5,
+   "cx": 0.4,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_dez",
+     "x": 0.2269,
+     "y": 0.55,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.61,
+       "faz": "muda",
+       "prop": "foco",
+       "para": 21.0,
+       "dur": 1.1,
+       "curva": "linear"
+      },
+      {
+       "em": 5.76,
+       "faz": "muda",
+       "prop": "lua",
+       "para": 1.0,
+       "dur": 0.35,
+       "som": "pop",
+       "volume": 0.35
+      }
+     ],
+     "flutua": "apoiado: calendario",
+     "sombra": false,
+     "foco": 8.0,
+     "mes": {
+      "en": "DEC",
+      "pt": "DEZ"
+     }
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_aq",
+     "x": 0.6537,
+     "y": 0.6719,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: cartaz",
+     "sombra": false,
+     "texto": {
+      "en": "SOLSTICE = DARKEST EVENING",
+      "pt": "SOLSTÍCIO = TARDE MAIS ESCURA"
+     }
+    },
+    {
+     "id": "feixe",
+     "tipo": "feixe_lanterna",
+     "x": 0.637,
+     "y": 0.8338,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.61,
+       "faz": "muda",
+       "prop": "dx",
+       "para": -514.4,
+       "dur": 1.1,
+       "curva": "linear"
+      },
+      {
+       "em": 4.61,
+       "faz": "muda",
+       "prop": "dy",
+       "para": -509.27535999999986,
+       "dur": 1.1,
+       "curva": "linear"
+      }
+     ],
+     "flutua": "apoiado: feixe",
+     "sombra": false,
+     "dx": -490.6,
+     "dy": -560.2753599999999,
+     "larg": 60,
+     "forca": 1.0,
+     "lampada": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3917,
+     "y": 0.7014,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "pose": "apontando",
+     "mao_d": [
+      -262,
+      -306
+     ],
+     "expressao": "feliz",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6481,
+     "y": 0.8227,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "boca": "sorriso",
+     "sobrancelha": 0.4,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.3033,
+     "texto": {
+      "en": "DEC 21 = SHORTEST DAY",
+      "pt": "21/12 = DIA MAIS CURTO"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.41,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": []
+  },
+  {
+   "em": 6.61,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "saida_rebobina: o ceu volta da noite ao entardecer",
+   "liga_com": "T3 But in most of the U.S., it came last week",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_dez",
+     "x": 0.2269,
+     "y": 0.55,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.8100000000000005,
+       "faz": "muda",
+       "prop": "foco",
+       "para": 8.0,
+       "dur": 1.6,
+       "curva": "linear",
+       "som": "pagina",
+       "volume": 0.5
+      },
+      {
+       "em": 6.8100000000000005,
+       "faz": "muda",
+       "prop": "lua",
+       "para": 0.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "apoiado: calendario",
+     "sombra": false,
+     "foco": 21.0,
+     "lua": 1.0,
+     "mes": {
+      "en": "DEC",
+      "pt": "DEZ"
+     }
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_aq",
+     "x": 0.6537,
+     "y": 0.6719,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: cartaz",
+     "sombra": false,
+     "texto": {
+      "en": "SOLSTICE = DARKEST EVENING",
+      "pt": "SOLSTÍCIO = TARDE MAIS ESCURA"
+     }
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3917,
+     "y": 0.7014,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.8100000000000005,
+       "faz": "expressao",
+       "para": "surpreso",
+       "dur": 0.2
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "mao_d": [
+      69,
+      32
+     ],
+     "expressao": "surpreso",
+     "olhar": "dir"
+    },
+    {
+     "id": "cafe",
+     "tipo": "xicara_aq",
+     "x": 0.4426,
+     "y": 0.7146,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado: cafe",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6481,
+     "y": 0.8227,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.02,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "boca": "o",
+     "sobrancelha": 1.1,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t3",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2654,
+     "texto": {
+      "en": "EARLIEST SUNSET: LAST WEEK",
+      "pt": "PÔR DO SOL MAIS CEDO: SEMANA PASSADA"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.81,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.49,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "skyline_nyc: skyline de Nova York ao entardecer",
+   "liga_com": "T4 New York's bottomed out around December eighth",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "sol_aq",
+     "x": 0.6389,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: sol",
+     "sombra": false
+    },
+    {
+     "id": "skyline",
+     "tipo": "skyline_aq",
+     "x": 0.5,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: skyline",
+     "sombra": false
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_poste",
+     "x": 0.7222,
+     "y": 0.8958,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: relogio",
+     "sombra": false,
+     "hora": 4.467
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "pose": "em_pe"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8611,
+     "y": 0.891,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.06,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "sobrancelha": 0.7,
+     "aponta_para": [
+      -0.9,
+      -0.5
+     ],
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t4",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": {
+      "en": "NYC: 4:28 PM, ~DEC 8",
+      "pt": "NOVA YORK: 16h28, ~8/12"
+     },
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true,
+     "sub": {
+      "en": "",
+      "pt": ""
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.49,
+     "faz": "zoom",
+     "para": 1.12,
+     "dur": 2.4
+    },
+    {
+     "em": 9.49,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.5
+     ],
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "em": 12.06,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "skyline_nyc: skyline de Nova York ao entardecer",
+   "liga_com": "T5 So it's already creeping later",
+   "zoom": 1.12,
+   "cx": 0.55,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "sol_aq",
+     "x": 0.6389,
+     "y": 0.5833,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.16,
+       "faz": "move",
+       "para": [
+        0.6389,
+        0.576
+       ],
+       "dur": 0.3
+      },
+      {
+       "em": 12.74,
+       "faz": "move",
+       "para": [
+        0.6389,
+        0.5687
+       ],
+       "dur": 0.3
+      },
+      {
+       "em": 13.32,
+       "faz": "move",
+       "para": [
+        0.6389,
+        0.5615
+       ],
+       "dur": 0.3
+      }
+     ],
+     "flutua": "apoiado: sol",
+     "sombra": false
+    },
+    {
+     "id": "skyline",
+     "tipo": "skyline_aq",
+     "x": 0.5,
+     "y": 0.6927,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: skyline",
+     "sombra": false
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_poste",
+     "x": 0.7222,
+     "y": 0.8958,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.26,
+       "faz": "muda",
+       "prop": "hora",
+       "para": 4.483,
+       "dur": 1.0
+      }
+     ],
+     "flutua": "apoiado: relogio",
+     "sombra": false,
+     "hora": 4.467
+    },
+    {
+     "id": "carimbo8",
+     "tipo": "carimbo_dia",
+     "x": 0.2407,
+     "y": 0.4167,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.16,
+       "faz": "entra",
+       "jeito": "pop",
+       "dur": 0.2,
+       "som": "pop2",
+       "volume": 0.3
+      },
+      {
+       "em": 12.66,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "apoiado: carimbo8",
+     "sombra": false,
+     "dia": "8"
+    },
+    {
+     "id": "carimbo10",
+     "tipo": "carimbo_dia",
+     "x": 0.2407,
+     "y": 0.4167,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.74,
+       "faz": "entra",
+       "jeito": "pop",
+       "dur": 0.2,
+       "som": "pop2",
+       "volume": 0.3
+      },
+      {
+       "em": 13.24,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "apoiado: carimbo10",
+     "sombra": false,
+     "dia": "10"
+    },
+    {
+     "id": "carimbo12",
+     "tipo": "carimbo_dia",
+     "x": 0.2407,
+     "y": 0.4167,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.32,
+       "faz": "entra",
+       "jeito": "pop",
+       "dur": 0.2,
+       "som": "pop2",
+       "volume": 0.3
+      },
+      {
+       "em": 13.82,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "apoiado: carimbo12",
+     "sombra": false,
+     "dia": "12"
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.7592,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "expressao": "feliz",
+     "olhar": "cima",
+     "pose": "em_pe"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8611,
+     "y": 0.891,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.360000000000001,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 12.860000000000001,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 13.360000000000001,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "sobrancelha": 0.5,
+     "aponta_para": [
+      -0.9,
+      -0.5
+     ],
+     "acessorio": "lanterna_cabeca"
+    }
+   ]
+  },
+  {
+   "em": 14.0,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "quarto_manha: quarto as 7 da manha, janela ainda noite",
+   "liga_com": "T6 But sunrise keeps sliding later until early January",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "janela",
+     "tipo": "janela_quarto",
+     "x": 0.5185,
+     "y": 0.401,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: janela",
+     "sombra": false
+    },
+    {
+     "id": "cama",
+     "tipo": "cama_aq",
+     "x": 0.5185,
+     "y": 0.8594,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: cama",
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_aq",
+     "x": 0.1667,
+     "y": 0.8594,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "despertador",
+     "tipo": "despertador_aq",
+     "x": 0.1667,
+     "y": 0.737,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.2,
+       "faz": "muda",
+       "prop": "toca",
+       "para": 0.0,
+       "dur": 0.1
+      }
+     ],
+     "flutua": "apoiado: despertador",
+     "sombra": false,
+     "toca": 1.0
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.4907,
+     "y": 0.6873,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.5,
+       "faz": "expressao",
+       "para": "surpreso",
+       "dur": 0.2
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "pose": "deitado",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "cobertor",
+     "tipo": "cobertor_aq",
+     "x": 0.5093,
+     "y": 0.8542,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado: cobertor",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8333,
+     "y": 0.8701,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.8,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "o",
+     "sobrancelha": 0.2,
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t6",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.18,
+     "texto": {
+      "en": "LATEST SUNRISE: ~JAN 5",
+      "pt": "NASCER MAIS TARDE: ~5/1"
+     },
+     "tam": 56,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.0,
+     "faz": "zoom",
+     "para": 1.1,
+     "dur": 3.36
+    }
+   ]
+  },
+  {
+   "em": 17.41,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "saida_dia: meio-dia de inverno, ceu claro",
+   "liga_com": "T7 because the Sun's noon drifts later on your clock",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol",
+     "tipo": "sol_aq",
+     "x": 0.4815,
+     "y": 0.1979,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.72,
+       "faz": "move",
+       "para": [
+        0.6389,
+        0.1979
+       ],
+       "dur": 0.9
+      },
+      {
+       "em": 18.72,
+       "faz": "muda",
+       "prop": "alvo_dx",
+       "para": 30,
+       "dur": 0.9
+      },
+      {
+       "em": 19.72,
+       "faz": "move",
+       "para": [
+        0.4815,
+        0.1979
+       ],
+       "dur": 0.5
+      },
+      {
+       "em": 19.72,
+       "faz": "muda",
+       "prop": "alvo_dx",
+       "para": 200,
+       "dur": 0.5
+      }
+     ],
+     "flutua": "apoiado: sol",
+     "sombra": false,
+     "corda": 1.0,
+     "alvo_dx": 200,
+     "alvo_dy": 1290
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_poste",
+     "x": 0.3194,
+     "y": 0.8958,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: relogio",
+     "sombra": false,
+     "hora": 12.0
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.45,
+     "y": 0.779,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "pose": "em_pe"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6667,
+     "y": 0.8805,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.72,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 20.27,
+       "faz": "pula",
+       "altura": 0.04,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "o",
+     "sobrancelha": 0.8,
+     "mao_fechada": true,
+     "aponta_para": [
+      -0.2,
+      -0.95
+     ],
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t7",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": {
+      "en": "SUN'S NOON vs CLOCK NOON",
+      "pt": "MEIO-DIA DO SOL x DO RELÓGIO"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.51,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 20.29,
+   "cenario": "chapado",
+   "luz": "noite",
+   "paleta": "mostarda",
+   "lugar": "saida_noite: saida do escritorio para a rua, noite as 4:28 pm",
+   "liga_com": "T8 So if you're still bracing for the darkest evening",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_dez",
+     "x": 0.2269,
+     "y": 0.55,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: calendario",
+     "sombra": false,
+     "mes": {
+      "en": "DEC",
+      "pt": "DEZ"
+     }
+    },
+    {
+     "id": "cartaz",
+     "tipo": "cartaz_aq",
+     "x": 0.6537,
+     "y": 0.6719,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.89,
+       "faz": "muda",
+       "prop": "rasga",
+       "para": 1.0,
+       "dur": 0.6,
+       "curva": "linear",
+       "som": "papel",
+       "volume": 0.6
+      }
+     ],
+     "flutua": "apoiado: cartaz",
+     "sombra": false,
+     "texto": {
+      "en": "SOLSTICE = DARKEST EVENING",
+      "pt": "SOLSTÍCIO = TARDE MAIS ESCURA"
+     },
+     "rasga": 0.0
+    },
+    {
+     "id": "feixe",
+     "tipo": "feixe_lanterna",
+     "x": 0.637,
+     "y": 0.8338,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado: feixe",
+     "sombra": false,
+     "dx": -300,
+     "dy": -60,
+     "larg": 60,
+     "forca": 1.0,
+     "lampada": false
+    },
+    {
+     "id": "dana",
+     "tipo": "humano",
+     "x": 0.3917,
+     "y": 0.7014,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#B5452F",
+     "calca": "#2B3A67",
+     "sapato": "#3A2E52",
+     "manga": "longa",
+     "mao_d": [
+      69,
+      32
+     ],
+     "expressao": "surpreso",
+     "olhar": "dir"
+    },
+    {
+     "id": "cafe",
+     "tipo": "xicara_aq",
+     "x": 0.4426,
+     "y": 0.7146,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado: cafe",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.713,
+     "y": 0.8227,
+     "escala": 0.2471,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.89,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "boca": "sorriso_torto",
+     "sobrancelha": 0.1,
+     "aponta_para": [
+      0.8,
+      -0.6
+     ],
+     "acessorio": "lanterna_cabeca"
+    },
+    {
+     "id": "t8",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2654,
+     "texto": {
+      "en": "Who taught you this one?",
+      "pt": "Quem te ensinou essa?"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.35,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   4.19,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.37,
+   0.2
+  ],
+  [
+   "procedural:folha",
+   6.49,
+   0.5
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   11.94,
+   0.5
+  ],
+  [
+   "assets/sfx/earshot/despertador_toca.wav",
+   13.88,
+   0.35
+  ],
+  [
+   "assets/sfx/memes/boing.ogg",
+   17.29,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop3.ogg",
+   0.6,
+   0.25
+  ]
+ ],
+ "estilo": "aquarela"
+}

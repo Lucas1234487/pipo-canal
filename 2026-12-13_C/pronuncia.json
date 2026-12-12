@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You think the solstice has the earliest sunset. It doesn't.",
+   "ouvido": "You think the solstice has the earliest sunset. It doesn't.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So the shortest day goes dark first?",
+   "ouvido": "So the shortest day goes dark first.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But in most of the U.S., it came last week.",
+   "ouvido": "But in most of the US, it came last week.",
+   "suspeitas": [
+    {
+     "palavra": "s",
+     "ouvido": "us"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "New York's bottomed out around December eighth.",
+   "ouvido": "New York's bottomed out around December 8th.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "So it's already creeping later.",
+   "ouvido": "So it's already creeping later.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "But sunrise keeps sliding later until early January,",
+   "ouvido": "But sunrise keeps sliding later until early January.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "because the Sun's noon drifts later on your clock.",
+   "ouvido": "Because the sun's moon drifts later on your clock.",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "So if you're still bracing for the darkest evening,",
+   "ouvido": "So if you're still bracing for the darkest evening.",
+   "suspeitas": []
+  }
+ ]
+}

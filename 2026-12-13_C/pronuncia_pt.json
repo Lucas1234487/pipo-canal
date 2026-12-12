@@ -1,0 +1,65 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Você acha que no solstício escurece mais cedo. Não escurece.",
+   "ouvido": "Você acha que no solstice escurece mais cedo, não escurece.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Então o dia mais curto escurece primeiro?",
+   "ouvido": "Então o dia mais curto escorrece primeiro?",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Mas na maior parte dos EUA, isso foi semana passada.",
+   "ouvido": "Mas na maior parte dos Estados Unidos, isso foi semana passada.",
+   "suspeitas": [
+    {
+     "palavra": "eua",
+     "ouvido": "estados unidos"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "Em Nova York, o pior foi lá pelo dia oito.",
+   "ouvido": "em Nova Iorque, o pior foi lá pelo dia 8.",
+   "suspeitas": [
+    {
+     "palavra": "york",
+     "ouvido": "iorque"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Então o pôr do sol já está atrasando.",
+   "ouvido": "Então o pôr do sol já está trazendo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Mas o nascer do sol atrasa até o começo de janeiro,",
+   "ouvido": "Mas o nacer do sol atrasa até o começo de janeiro.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "porque o meio-dia do Sol escorrega no seu relógio.",
+   "ouvido": "porque o meio-dia do sol escorrega no seu relógio.",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "Então, se você ainda espera a tarde mais escura,",
+   "ouvido": "Então, se você ainda espera a tarde mais escura.",
+   "suspeitas": []
+  }
+ ]
+}

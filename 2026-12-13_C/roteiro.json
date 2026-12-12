@@ -1,0 +1,83 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-ChristopherNeural",
+ "rate": "+5%",
+ "pitch": "-2Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Christopher (firm, classic) reads a myth being knocked down with authority and varies from the last C voices (Emma 12/12, Brian 10/12) and from Andrew on today's H; Francisca (clear, PT only) reads 'Nova York' and 'solstício' cleanly and alternates with Antonio (12/12 C).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "titulo": "The solstice isn't your earliest sunset.",
+ "titulo_pt": "O solstício não tem o pôr do sol mais cedo.",
+ "template_titulo": "x-isnt-y",
+ "tema": "Earliest sunset is NOT on the winter solstice: at about 40 N (New York, Denver, the Midwest) the earliest sunset comes around Dec 8 (NYC ~4:28 pm EST), about two weeks before the solstice (Dec 21); by publication (Sun Dec 13) sunsets are already getting later, while sunrise keeps getting later until about Jan 5. Cause: the 'clock effect' (equation of time), the Sun's noon drifting later on the clock in December (USNO).",
+ "hashtags": ["#shorts", "#PipoPop", "#WinterSolstice", "#Sunset", "#MythBusting"],
+ "hashtags_pt": ["#shorts", "#PipoPop", "#Solsticio", "#PorDoSol", "#MitoOuVerdade"],
+ "angulo": "Myth -> truth with a date the viewer feels right now: the 'it's dark at 4:30 and getting worse' complaint is already wrong this week; first C on daylight/clock (12/12 was meteors, not the solstice itself).",
+ "pauta": {
+  "tema": "The earliest sunset of the year comes ~2 weeks BEFORE the winter solstice (about Dec 8 at 40 N); sunsets are already getting later by Dec 13, but sunrise keeps getting later until early January (USNO clock effect)",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "/tmp/briefs/pesq_13C_out.md (option 1): seasonal coverage found by WebSearch only (Scripps local TV, Farmer's Almanac 'Earliest Sunset 2026', Reader's Digest, Fox Weather, News12 'evenings are getting brighter'). Platforms checked: web news only; Google Trends, YouTube and Reddit NOT measured (Gemini 429).",
+   "sinal": "evidência fraca (1 plataforma: news/web sazonal; Trends/YouTube/Reddit não medidos)"
+  },
+  "opcoes": [
+   "C1 earliest sunset is before the solstice (chosen)",
+   "C2 winter isn't distance from the Sun (myth evergreen, but 'fato batido' risk and perihelion only on ~Jan 3; was already C2 on 12/12)",
+   "C3 Coca-Cola didn't invent red Santa (heavily debunked online every December; brand in the core)"
+  ],
+  "escolha_motivo": "C1 is the only one the viewer can check tonight (look at the sunset clock), it hits this exact week (sunsets turned later in the last days, solstice in 8 days), the myth is near-universal and the truth has a real twist (shortest day != darkest evening, mornings keep darkening). C2 is a school fact and C3 a brand myth with tired coverage.",
+  "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2}
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem_manda": "the coworker or uncle who groans 'it's dark at 4:30 and it's only getting worse until the solstice'",
+  "pedido_pipo": "back in the frame-0 office doorway, Pipo (headlamp on) tears down the paper poster 'SOLSTICE = DARKEST EVENING' and raises an eyebrow at the camera; screen: 'Who taught you this one?'",
+  "detalhe_rever": "in frame 0, before anyone says a date, the wall calendar by the office door is already on December with the 8th circled in red, not the 21st"
+ },
+ "loop": [
+  "So if you're still bracing for the darkest evening,",
+  "You think the solstice has the earliest sunset. It doesn't."
+ ],
+ "motor_gancho": "crença desmontada",
+ "tela_final": {"en": "Who taught you this one?", "pt": "Quem te ensinou essa?"},
+ "textos_tela": [
+  {"quando": "quadro 0, até 0,3 s", "en": "DARKEST EVENING?", "pt": "A TARDE MAIS ESCURA?"},
+  {"quando": "linha 2", "en": "DEC 21 = SHORTEST DAY", "pt": "21/12 = DIA MAIS CURTO"},
+  {"quando": "linha 3", "en": "EARLIEST SUNSET: LAST WEEK", "pt": "PÔR DO SOL MAIS CEDO: SEMANA PASSADA"},
+  {"quando": "linha 4", "en": "NYC: 4:28 PM, ~DEC 8", "pt": "NOVA YORK: 16h28, ~8/12", "sub": {"en": "16:28", "pt": ""}},
+  {"quando": "linha 6", "en": "LATEST SUNRISE: ~JAN 5", "pt": "NASCER MAIS TARDE: ~5/1"},
+  {"quando": "linha 7", "en": "SUN'S NOON ≠ CLOCK NOON", "pt": "MEIO-DIA DO SOL ≠ DO RELÓGIO"},
+  {"quando": "últimos ~1,5 s", "en": "Who taught you this one?", "pt": "Quem te ensinou essa?"}
+ ],
+ "unidades": "Only clock times (no length/temperature/money). EN screen '4:28 PM' with sub '16:28'; PT screen/speech in 24 h ('16h28'). Dates EN 'DEC 8' / PT '8/12'.",
+ "estilo": "aquarela",
+ "estilos_candidatos": ["aquarela", "isometrico_lofi"],
+ "estilo_motivo": "Watercolor washes carry the one thing the video is about: the color of the sky at 4:30 pm (dusk blue sliding to night, a pale winter-morning wash for the sunrise beat). Last C (12/12) was isometrico_lofi and the H (13/12) quadro_investigacao, so aquarela varies the day. Places: 'saida_escritorio' (office doorway onto a city street at dusk, new) for frame 0, the NYC beat and the loop; 'quarto_manha' (dark bedroom window at 7 am, new or reuse a bedroom) for the sunrise beat; a sun-and-clock dial card over the street for the solar-noon beat.",
+ "acessorio_pipo": "lanterna_cabeca (headlamp: the video is about walking out into the dark at 4:30; her beam lights the circled calendar and the poster she tears; it carries the plot over the aquarela default boina_pintor)",
+ "cast_previsto": ["dana (adult office worker in a winter coat, bag on shoulder; new or reuse an existing adult)", "pipo"],
+ "lines": [
+  {"text": "You think the solstice has the earliest sunset. It doesn't.", "pause": 0.1,
+   "shot": "FRAME 0, aquarela 'saida_escritorio': Dana pushes the office door open and freezes, eyes huge, mouth open: the street is already full night, lamps on, the coffee in her hand steaming; Pipo at her feet clicks her headlamp on; by the door, the wall calendar on December with the 8th circled red (rever); poster on the wall 'SOLSTICE = DARKEST EVENING'; 'DARKEST EVENING?'"},
+  {"text": "So the shortest day goes dark first?", "pause": 0.1,
+   "shot": "same doorway: Pipo's headlamp beam swings to the calendar, slides from the circled 8 to the 21, where a little moon doodle appears; Dana nods, sure of it; 'DEC 21 = SHORTEST DAY'"},
+  {"text": "But in most of the U.S., it came last week.", "pause": 0.1,
+   "shot": "the calendar pages flip BACKWARD to the circled 8; the sky wash outside rewinds from night to dusk; Pipo's eyes pop wide and she POPS into popcorn (the peak, ~7 s); 'EARLIEST SUNSET: LAST WEEK'"},
+  {"text": "New York's bottomed out around December eighth.", "pause": 0.1,
+   "shot": "wide watercolor NYC skyline at dusk, a sun dipping behind the buildings and a big street clock reading 4:28; Pipo (popcorn) on a ledge points at the clock; 'NYC: 4:28 PM, ~DEC 8' (sub '16:28')"},
+  {"text": "So it's already creeping later.", "pause": 0.1,
+   "shot": "same skyline: day-stamps 8, 10, 12 tick by; the clock's minute hand nudges past 4:28 and the sun sits a hair higher each time; Dana in the street looks up, half relieved"},
+  {"text": "But sunrise keeps sliding later until early January,", "pause": 0.0,
+   "shot": "NEW 'quarto_manha': dark bedroom, alarm clock at 7 am, the window still navy; Dana groans under the blanket; Pipo in the headlamp yawns by the window; 'LATEST SUNRISE: ~JAN 5'"},
+  {"text": "because the Sun's noon drifts later on your clock.", "pause": 0.1,
+   "shot": "card over the street: a watercolor sun and a wall clock side by side at noon; the sun slips a little past 12 each day while the clock hands stay; Pipo tugs the sun back, it slides again; 'SUN'S NOON ≠ CLOCK NOON'"},
+  {"text": "So if you're still bracing for the darkest evening,", "pause": 0.0,
+   "shot": "back to the frame-0 doorway framing: Dana steps out under the lamps again; Pipo (headlamp) tears down the 'SOLSTICE = DARKEST EVENING' poster and raises an eyebrow at the camera; screen 'Who taught you this one?'; hard cut to frame 0"}
+ ]
+}
