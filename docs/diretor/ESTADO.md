@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 12/12 04:49; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 12/12 10:20; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 37
+- produzir: ['2026-12-12_H'] · agendar: - · trava ativa: False · comentários pendentes: 37
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -87,6 +87,6 @@ Lições datadas, 1 a 3 linhas cada. Leia antes de começar; acrescente 1 no fim
 - 06/12 (Órion): retomar 6 agentes em paralelo, cada um já com 150-200k de contexto, estourou o limite de 5 h (reincidência da lição de 26/11). Rodada nova de debate = agentes NOVOS e enxutos, no máximo 3 por vez; nunca retomar agente grande só para tarefa nova.
 - 07/12 (Lucas, bronca): o Diretor parou a produção dizendo que o TTS estava bloqueado, testando o edge_tts cru em vez do kit/tts.py que já funcionava. Regra: nunca declarar bloqueio por validação própria; use o caminho que já funcionou; só pare após 2 tentativas reais, com o erro exato.
 - 08/12: produtor não consegue disparar subagentes; o Diretor roda o QA-Claude (sonnet, ~70k) depois de cada produtor e decide se paga a rodada de correção (guardrail aceita CORRIGE sem regra dura só com nota de decisão no qa_claude.md). Agente de roteiro retomado para a decupagem custou pouco; produtor sempre novo.
-- 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de 55 s gerou 4 de
+- 09/12: Buffer YouTube exige categoryId (kit/buffer.py agora manda "24"). Push na fila falha se a pasta tiver video.mp4/final_*.mp4 >100 MB: tire os intermediários do commit (H de
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
