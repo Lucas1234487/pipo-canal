@@ -178,6 +178,8 @@ import natal_m as _NA
 _NA.registra(B, BASE_SOMBRA)   # nó do pisca-pisca (M 04/12): fio_luz, bolo_luz, arvore_pelada, caixa_enfeites, folha_mes
 import gato_arvore as _GAT
 _GAT.registra(B, BASE_SOMBRA)   # gato na árvore (M 10/12): olhos_verdes, rabo_gato, bolinha, galhos_frente, patas_galho, sala_de_cima
+import natal_cartaz as _NC
+_NC.registra(B, BASE_SOMBRA)   # cartazes e cartão-postal do M 13/12: cartaz_barra, cartaz_casas, cartao_postal
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC
