@@ -1,5 +1,7 @@
 # Janela diária do Chrome (12h às 13h, decisão do Lucas em 12/12)
 
+**REGRA DE PUBLICAÇÃO (Lucas, 12/12, "isso é regra"):** ao publicar qualquer coisa que dependa do Chrome (IG/FB com áudio em alta, faixa de áudio, fixado, Studio), o Órion local TENTA ABRIR O CHROME NA HORA (Claude in Chrome: tabs_context_mcp com createIfEmpty). Abriu: publica já, no horário certo. Não abriu (Chrome fechado, extensão fora, PC desligado): registra no agendado.json com motivo "janela" e faz na janela das 12h. Nunca deixar sem registro, nunca esperar o Lucas.
+
 O Lucas deixa o Chrome pessoal aberto das 12h às 13h. Nesse horário o Órion local (PC do Lucas) faz TUDO o que depende do
 Chrome ou da API local, nesta ordem, e para às 12h55 mesmo que falte algo (o resto fica para o dia seguinte, registrado):
 
@@ -9,6 +11,7 @@ Chrome ou da API local, nesta ordem, e para às 12h55 mesmo que falte algo (o re
 2. **Comentários fixados** do YouTube dos vídeos já públicos (API: só funciona com o vídeo público).
 3. **Faixas de áudio adicionais** no Studio (faixa PT do vídeo EN, ou faixa EN do vídeo PT nos dias PT do E-IDIOMA), da
    mais antiga para a mais nova; marca `"publicada": true` no agendado.json.
+3b. **Áudio em alta (E-MUSICA, ativo)**: toda pasta com ig_fb `publicado: false` e motivo de Chrome/janela/E-MUSICA: no Meta Business Suite, suba o upload_pt.mp4 (sem cama), escolha um áudio em alta do Reels que combine com o ritmo (qualquer gênero, viral), baixo sob a voz, e publique já ou agende no horário da grade; FB no mesmo horário. Registre `audio_ig` e os ids no agendado.json. Parte 1 de série sempre antes da parte 2.
 4. **Comentários** (Lucas, 12/12: "todos, com pergunta de volta"): responder TODOS e curtir, na voz da Pipo (agente
    orion-pipo:comentarista), dos mais recentes para os mais antigos. Cada resposta devolve uma pergunta curta ligada ao
    comentário, para virar conversa. Spam e ofensa: só ocultar, sem responder.
