@@ -275,7 +275,8 @@ def checa_idioma_en(R, pasta, m):
 
 
 # ---------------------------------------------------------------- LONGO (09/12; docs/sistema/longos/README.md)
-LIMITES_LONGO = {"duracao": (480.0, 720.0), "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
+LIMITES_LONGO = {"duracao": (360.0, 540.0),   # 12/12 (Lucas): 6 a 9 min enquanto não monetiza
+                  "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
                  "tela": {"LH": (1920, 1080), "LC": (1920, 1080), "LK": (1080, 1920)}, "titulo_max": 100, "titulo_ideal": 70,
                  "capitulos": (4, 6), "fontes_min": 4}
 

@@ -28,7 +28,11 @@ def agendado_ok(p):
         a = json.load(open(os.path.join(p, "agendado.json"), encoding="utf-8"))
     except Exception:
         return False
-    return bool(a.get("youtube")) and bool(a.get("meta_ig_fb") or a.get("ig_fb"))
+    ig = a.get("meta_ig_fb") or a.get("ig_fb")
+    # 12/12: IG/FB marcado "publicado": false (ex.: "E-MUSICA: espera Chrome", experimento pausado) NÃO conta como agendado
+    if isinstance(ig, dict) and ig.get("publicado") is False and not ig.get("ids"):
+        return False
+    return bool(a.get("youtube")) and bool(ig)
 
 
 def slot_retry(dia):

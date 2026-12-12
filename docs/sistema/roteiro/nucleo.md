@@ -19,7 +19,7 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 - **AN5** "A Pipo deve reagir a vídeos virais" e "interagir com vídeos e situações reais": formato REACT. A Pipo reage (gesto, expressão, sons) e o narrador traz o fato novo que o viral não tinha. Direito autoral: nunca reenviar o vídeo de outro inteiro; trecho curto com crédito e comentário que transforma, ou a situação recriada em 2D, ou mídia de licença livre (docs/sistema/longos/licencas.md). Na dúvida, recriar.
 - **AN6** "Colocar em gavetas, cada plataforma é uma gaveta": por ora adapte por rede a legenda, o horário e a chamada final (textos_por_rede.md); 1 convite natural para divulgar, fora do áudio (F2 e F4 continuam).
 - **AN7** **A régua é o público** (Lucas): "melhor que o anterior" se decide por views 24 h/72 h, % visto e stayed (kit/dados.py), não pela nota do Gemini nem pelo gosto do Lucas. Gemini e QA só dizem se está pronto.
-- **AN8** (diagnóstico de 12/12: 0 compartilhamentos no YouTube, 0,21 por mil no IG; o Lucas escolheu atacar com IDENTIFICAÇÃO) **"Esse é você"**: todo short tem um TIPO DE PESSOA reconhecível (o amigo que sempre atrasa, a mãe que guarda pote de sorvete com feijão, quem lê o fim do livro primeiro) e o espectador pensa em alguém na hora. O roteiro declara no contrato `"pra_quem": "<o tipo de pessoa>"`; o gancho ou o título já aponta esse tipo; a pergunta final (F5) e o comentário fixado falam com ele. Vale nos 3 pilares; num C, o tipo é quem acredita no mito.
+- **AN8** (diagnóstico de 12/12: 0 compartilhamentos no YouTube, 0,21 por mil no IG; o Lucas escolheu atacar com IDENTIFICAÇÃO) **"Esse é você"**: todo short tem um TIPO DE PESSOA reconhecível (o amigo que sempre atrasa, a mãe que guarda pote de sorvete com feijão, quem lê o fim do livro primeiro) e o espectador pensa em alguém na hora. O roteiro declara no contrato `"pra_quem_manda": "<o tipo de pessoa>"`; o gancho ou o título já aponta esse tipo; a pergunta final (F5) e o comentário fixado falam com ele. Vale nos 3 pilares; num C, o tipo é quem acredita no mito.
 - **AN9** (diagnóstico de 12/12: no IG o H tem mediana 1.252 views e o C 300; o Lucas escolheu "C vira história curta"): o **C é contado como história**: um personagem, uma situação, uma virada que revela o fato (mito -> verdade, AN2). Nada de aula, lista de fatos ou infográfico; o fato chega pela história. Duração do C continua a do pilar.
 
 ## Gancho
@@ -46,7 +46,7 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 - **F5** Permitido: pergunta de rever com detalhe que existe no vídeo ("Did you spot the kernel in the corner?"), pedido de conselho ("Help me: do I open it or not?"), desafio ("I knew. Did you?"), gesto sem fala.
 
 ## Loop
-- **L1** Todo vídeo fecha em loop: a última fala emenda na 1ª; o último quadro repete cenário e enquadramento do quadro 0; sem cartão final, fade ou silêncio.
+- **L1** Todo vídeo fecha em loop: a última fala emenda na 1ª; o último quadro repete cenário e enquadramento do quadro 0; sem cartão final, fade ou silêncio (exceção: o cartão de próximo episódio das séries, F7, por cima do último quadro, sem cortar o loop).
 - **L2** O final fecha a lacuna L e abre L', que o recomeço responde. Grave `"loop": [última frase, 1ª frase]` (no EN; a versão PT faz o mesmo emendado em PT).
 
 ## Voz

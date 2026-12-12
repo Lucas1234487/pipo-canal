@@ -83,7 +83,7 @@ def _falas(r):
     return out
 
 
-PALAVRAS_LONGO = (1000, 2100)     # 8 a 12 min a ~2,5 a 2,9 palavras/s (a calibrar com o 1º longo, README dos longos)
+PALAVRAS_LONGO = (850, 1450)      # 12/12: 6 a 9 min a ~2,4 a 2,7 palavras/s (nucleo_longo LX2; calibrar com o 1º longo)
 ABERTURA_LONGO_S = 10             # a promessa vem até 0:10 (LX1): ~28 palavras no máximo na 1ª fala + 2ª
 
 

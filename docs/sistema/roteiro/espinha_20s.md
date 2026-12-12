@@ -9,7 +9,7 @@
 
 **Reconexão (L1, L2):** a última fala fica incompleta e a 1ª fala a completa (fim "...and that's why" + começo "your grandma can't smell her own house"). O pedido vem logo antes da frase-ponte ou como gesto sobre ela; o último quadro repete o quadro 0.
 
-## Story Loop compacto (11/12, opcional no C/M)
+## Story Loop compacto (11/12; OBRIGATÓRIO no C/M desde 12/12, kit/story_loop.py dá FALHA sem ele)
 Um loop só, sobre os 4 tempos: Ki = em jogo + grande pergunta (dois lados plausíveis, perto de 50/50); Ten = finta; Ketsu = paga e o novo gancho é a frase-ponte do loop. Se usar, grave `"story_loop": [{...}]` (1 item) no roteiro.json; o juiz cobra o item 15 só quando o campo existe.
 
 ## Lote 2 (11/12)

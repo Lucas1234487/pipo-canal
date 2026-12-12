@@ -8,7 +8,7 @@
   1. 0-6 s: os 3 suspeitos lado a lado com etiqueta colorida A/B/C + o que aconteceu, em 1 frase ("Someone ate Grandma's pie. One detail gives them away."). A Pipo de lupa e chapéu de detetive.
   2. lugar e hora numa tarja ("9-10 PM · thunderstorm").
   3. 1 depoimento curto por suspeito, cada um com etiqueta nome + função ("NINA, the photographer") e a cena dele.
-  4. a evidência física aparece SEM explicar (chão seco embaixo do carro, vela ainda inteira, neve sem pegada). A Pipo estoura quando a pista aparece.
+  4. a evidência física aparece SEM explicar (chão seco embaixo do carro, vela ainda inteira, neve sem pegada). A Pipo reage igual a tudo (sem estouro na pista; ver imparcialidade).
   5. cartões A/B/C na tela + "Who's lying?" + tarja pequena "Answer in part 2".
 - parte 2 (vídeo seguinte, já produzida e na fila ANTES de postar a parte 1; regra de série do G2): abre com o cartão A/B/C e o "you said...", mostra a pista com zoom e paga em 1 frase. Loop normal.
 - **IMPARCIALIDADE (12/12, Lucas, ep. 1 reprovado: "ta muito obvio que nao e a Tess"; "o usuario deve ser o detetive"; "voce nao sabe brincar")** - regra dura, vale acima do resto deste cartão:
