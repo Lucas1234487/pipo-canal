@@ -160,6 +160,14 @@ def bloco_idioma(d):
     return "pt" if ((d - ini).days // 2) % 2 == 0 else "en"
 
 
+def arquivo_da_rede(rede, quando):
+    """Vídeo nascido em EN: qual mp4 a rede recebe no dia de publicação. IG/FB sempre PT; YouTube EN,
+    menos nos blocos PT do E-IDIOMA (14 a 29/12)."""
+    if rede in ("instagram", "facebook") or bloco_idioma(quando) == "pt":
+        return "upload_pt.mp4"
+    return "upload.mp4"
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 2 and sys.argv[1] == "bloco_idioma":

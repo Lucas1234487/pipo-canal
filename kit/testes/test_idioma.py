@@ -323,3 +323,10 @@ if __name__ == "__main__":
     for f in fs:
         f(); print("ok", f.__name__)
     print(len(fs), "testes ok")
+
+
+def test_arquivo_da_rede():
+    assert idioma.arquivo_da_rede("youtube", "2026-12-14T12:07:00-03:00") == "upload_pt.mp4"
+    assert idioma.arquivo_da_rede("youtube", "2026-12-16T07:33:00-03:00") == "upload.mp4"
+    assert idioma.arquivo_da_rede("youtube", "2026-12-13T19:09:00-03:00") == "upload.mp4"
+    assert idioma.arquivo_da_rede("instagram", "2026-12-16T07:33:00-03:00") == "upload_pt.mp4"

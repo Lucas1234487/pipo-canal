@@ -123,9 +123,9 @@ if __name__ == "__main__":
             _meta = {}
         _base = a.video.rstrip("/").split("/")[-1].split("?")[0]
         if idioma.nasce_en(a.pasta, _meta) and _base in ("upload.mp4", "upload_pt.mp4"):
-            _esp = "upload_pt.mp4" if a.rede in ("instagram", "facebook") else "upload.mp4"
+            _esp = idioma.arquivo_da_rede(a.rede, a.quando)
             if _base != _esp:
-                sys.exit(print(f"RECUSADO: {a.rede} recebe {_esp} (vídeo nasceu em inglês; IG/FB = versão PT, YouTube = EN)", file=sys.stderr) or 2)
+                sys.exit(print(f"RECUSADO: {a.rede} recebe {_esp} (vídeo nasceu em inglês; IG/FB = versão PT, YouTube = EN, ou PT nos blocos do E-IDIOMA)", file=sys.stderr) or 2)
         os.environ.setdefault("PIPO_PASTA", a.pasta)
     if a.acao == "canais":
         print(json.dumps(gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service type } }', {"o": ORG}), indent=1, ensure_ascii=False))
