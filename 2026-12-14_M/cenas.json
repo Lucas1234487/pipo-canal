@@ -1,0 +1,1513 @@
+{
+ "paleta": "mostarda",
+ "musica": "procedural:trilha_leve_96",
+ "musica_inicio": 0.015,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T1 You leave your mail carrier twenty bucks every Christmas.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": true
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.1852,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.5,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "acenando",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "mao_e": [
+      -205,
+      -70
+     ],
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.4871,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.0,
+     "boca": "reta",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "nota_20",
+     "x": 0.4767,
+     "y": 0.505,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "suor": true,
+     "inclina": -18
+    },
+    {
+     "id": "T1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2877,
+     "texto": {
+      "en": "TIP YOUR CARRIER $20?",
+      "pt": "$20 PRO CARTEIRO?"
+     },
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.52,
+        0.3046
+       ],
+       "dur": 3.1
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.38,
+     "dur": 3.1
+    },
+    {
+     "em": 0.0,
+     "faz": "pan",
+     "para": [
+      0.52,
+      0.58
+     ],
+     "dur": 3.1
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 3.1,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T2 A quarter of us do. Twenty's the norm.",
+   "zoom": 1.0,
+   "cx": 0.45,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": true
+    },
+    {
+     "id": "cx0",
+     "tipo": "caixa_correio",
+     "x": 0.5926,
+     "y": 0.6542,
+     "escala": 0.34,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": false
+    },
+    {
+     "id": "cx1",
+     "tipo": "caixa_correio",
+     "x": 0.7037,
+     "y": 0.6542,
+     "escala": 0.34,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": false
+    },
+    {
+     "id": "cx2",
+     "tipo": "caixa_correio",
+     "x": 0.8148,
+     "y": 0.6542,
+     "escala": 0.34,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": false
+    },
+    {
+     "id": "cx3",
+     "tipo": "caixa_correio",
+     "x": 0.9259,
+     "y": 0.6542,
+     "escala": 0.34,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": false
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.2222,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "apontando",
+     "aponta_para": [
+      0.6,
+      -0.1
+     ],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.4871,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.9,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.6,
+     "boca": "reta",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_f",
+     "tipo": "nota_20",
+     "x": 0.5926,
+     "y": 0.5754,
+     "escala": 0.24,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.0,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "inclina": -10
+    },
+    {
+     "id": "T2_0",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.12,
+     "texto": {
+      "en": "OVER 1 IN 4 TIP",
+      "pt": "MAIS DE 1 EM 4 DÁ"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 3.2,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.1,
+       "faz": "move",
+       "para": [
+        0.55,
+        0.12
+       ],
+       "dur": 2.51
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    },
+    {
+     "id": "T2_1",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.2,
+     "texto": {
+      "en": "USUAL: $20",
+      "pt": "TÍPICO: US$ 20"
+     },
+     "tam": 62,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 4.6,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.1,
+       "faz": "move",
+       "para": [
+        0.55,
+        0.2
+       ],
+       "dur": 2.51
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B",
+     "sub": {
+      "en": "~ R$ 115",
+      "pt": "~ R$ 115"
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.1,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 2.51
+    },
+    {
+     "em": 3.1,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.5
+     ],
+     "dur": 2.51
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 5.61,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T3 Almost half of Gen Z even calls it a must.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "aberta": 0.4,
+     "cartao": false
+    },
+    {
+     "id": "vizinho_jovem",
+     "tipo": "humano",
+     "x": 0.6759,
+     "y": 0.5412,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.21,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "clara",
+     "roupa": "#E0A526",
+     "calca": "#3F6FC8",
+     "sapato": "#F2F2F2",
+     "fone": true,
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      -20
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.4871,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.2,
+     "boca": "sorriso",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_j",
+     "tipo": "nota_20",
+     "x": 0.5605,
+     "y": 0.5333,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "inclina": -12
+    },
+    {
+     "id": "T3_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2877,
+     "texto": {
+      "en": "GEN Z: \"A MUST\"",
+      "pt": "GERAÇÃO Z: \"OBRIGAÇÃO\""
+     },
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 5.81,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 5.61,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.2877
+       ],
+       "dur": 3.15
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.61,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 3.15
+    },
+    {
+     "em": 5.61,
+     "faz": "pan",
+     "para": [
+      0.62,
+      0.58
+     ],
+     "dur": 3.15
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 8.76,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T4 But the rules ban him from taking cash.",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.52,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": true
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.1852,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "mao_e": [
+      -205,
+      -70
+     ],
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.4871,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.6,
+       "faz": "treme",
+       "dur": 0.65,
+       "forca": 0.008
+      },
+      {
+       "em": 10.35,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "nota_20",
+     "x": 0.4767,
+     "y": 0.505,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "suor": true,
+     "inclina": -18
+    },
+    {
+     "id": "carimbo_no",
+     "tipo": "carimbo",
+     "x": 0.4859,
+     "y": 0.4894,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.01,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo batendo na nota",
+     "sombra": false,
+     "texto": {
+      "en": "NO CASH",
+      "pt": "SEM DINHEIRO"
+     },
+     "tam": 64,
+     "inclina": -12
+    },
+    {
+     "id": "T4_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2486,
+     "texto": {
+      "en": "NO CASH",
+      "pt": "DINHEIRO, NÃO"
+     },
+     "tam": 44,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.01,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 8.76,
+       "faz": "move",
+       "para": [
+        0.48,
+        0.3089
+       ],
+       "dur": 2.36
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.76,
+     "faz": "zoom",
+     "para": 1.8,
+     "dur": 2.36
+    },
+    {
+     "em": 8.76,
+     "faz": "pan",
+     "para": [
+      0.48,
+      0.52
+     ],
+     "dur": 2.36
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 11.12,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T5 Not one dollar.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "aberta": 1.0,
+     "cartao": true
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.1852,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "em_pe",
+     "expressao": "triste",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 11.42,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "neutro",
+       "dur": 0.1
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "mao_e": [
+      -205,
+      -70
+     ],
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.496,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "o",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "nota_20",
+     "x": 0.4767,
+     "y": 0.505,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.42,
+       "faz": "move",
+       "para": [
+        0.3796,
+        0.5596
+       ],
+       "dur": 0.7,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "inclina": -18
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 12.24,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T6 No Venmo. No Visa gift card.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": true
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.213,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "em_pe",
+     "expressao": "envergonhado",
+     "mao_d": [
+      160,
+      -70
+     ],
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 12.44,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      },
+      {
+       "em": 13.56,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "bracos_cruzados",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.496,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.63,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      },
+      {
+       "em": 13.91,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "celular",
+     "tipo": "celular",
+     "x": 0.2778,
+     "y": 0.5031,
+     "escala": 0.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.24,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 13.41,
+       "faz": "sai",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "tela": "feed"
+    },
+    {
+     "id": "cartao_visa",
+     "tipo": "cartao_visa",
+     "x": 0.2778,
+     "y": 0.5031,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.41,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false
+    },
+    {
+     "id": "no1",
+     "tipo": "carimbo",
+     "x": 0.2778,
+     "y": 0.5031,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.63,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      },
+      {
+       "em": 13.41,
+       "faz": "sai",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "carimbo sobre o celular",
+     "sombra": false,
+     "texto": {
+      "en": "NO",
+      "pt": "NÃO"
+     },
+     "tam": 80,
+     "inclina": -14
+    },
+    {
+     "id": "no2",
+     "tipo": "carimbo",
+     "x": 0.2778,
+     "y": 0.5031,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.91,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo sobre o cartao",
+     "sombra": false,
+     "texto": {
+      "en": "NO",
+      "pt": "NÃO"
+     },
+     "tam": 80,
+     "inclina": 10
+    },
+    {
+     "id": "T6_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2877,
+     "texto": {
+      "en": "NO VENMO · NO VISA GIFT CARD",
+      "pt": "NEM VENMO · NEM CARTÃO VISA"
+     },
+     "tam": 42,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 12.34,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 14.55,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T7 A twenty-dollar coffee card? That one he can keep.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": false
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.2315,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.95,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "apontando",
+     "aponta_para": [
+      0.5,
+      -0.1
+     ],
+     "expressao": "feliz",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.35,
+       "faz": "muda",
+       "prop": "mao_e",
+       "para": [
+        -20,
+        30
+       ],
+       "dur": 0.4
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "mao_e": [
+      -170,
+      -90
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.496,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.75,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 16.0,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 16.25,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      },
+      {
+       "em": 16.5,
+       "faz": "pula",
+       "altura": 0.012,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "sorriso",
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "cartao_cafe",
+     "tipo": "cartao_cafe",
+     "x": 0.4352,
+     "y": 0.5674,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.95,
+       "faz": "move",
+       "para": [
+        0.5185,
+        0.576
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 16.05,
+       "faz": "move",
+       "para": [
+        0.5833,
+        0.5552
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 16.65,
+       "faz": "sai",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false
+    },
+    {
+     "id": "T7_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2877,
+     "texto": {
+      "en": "GIFT UP TO $20 · MAX $50 A YEAR",
+      "pt": "PRESENTE ATÉ US$ 20 · MÁX. US$ 50/ANO"
+     },
+     "tam": 31,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 14.85,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 14.55,
+       "faz": "move",
+       "para": [
+        0.45,
+        0.3179
+       ],
+       "dur": 3.17
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B",
+     "sub": {
+      "en": "~ R$ 115 · R$ 290",
+      "pt": "~ R$ 115 · R$ 290"
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.55,
+     "faz": "zoom",
+     "para": 1.45,
+     "dur": 3.17
+    },
+    {
+     "em": 14.55,
+     "faz": "pan",
+     "para": [
+      0.45,
+      0.58
+     ],
+     "dur": 3.17
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 17.72,
+   "cenario": "rua",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "rua: calcada de bairro de manha em dezembro (predios, loja, semaforo), caixa de correio de poste na calcada",
+   "liga_com": "T8 So think twice next time",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "caixa_correio",
+     "tipo": "caixa_correio",
+     "x": 0.3704,
+     "y": 0.675,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false,
+     "cartao": true
+    },
+    {
+     "id": "vizinho",
+     "tipo": "humano",
+     "x": 0.1852,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.22,
+       "faz": "pula",
+       "altura": 0.008,
+       "som": null
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#8E2C3A",
+     "sapato": "#E8D8C0",
+     "pose": "acenando",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carteiro",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.5342,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B4C8C",
+     "calca": "#1E3560",
+     "sapato": "#2B2B38",
+     "bone": "#2B4C8C",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "mao_e": [
+      -205,
+      -70
+     ],
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3519,
+     "y": 0.496,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.27,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 18.47,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 18.57,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "reta",
+     "aponta_para": [
+      0.0,
+      -0.4
+     ],
+     "sombra_larg": 1.4,
+     "acessorio": "gorro_lofi"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "nota_20",
+     "x": 0.4767,
+     "y": 0.505,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "na mao / preso a caixa",
+     "sombra": false,
+     "suor": true,
+     "inclina": -18
+    },
+    {
+     "id": "T8_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2877,
+     "texto": {
+      "en": "Holiday tips: a must or a choice?",
+      "pt": "Caixinha de Natal: obrigação ou escolha?"
+     },
+     "tam": 35,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 17.72,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "fundo_estilo": false
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.0,
+   0.2
+  ],
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   3.1,
+   0.25
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   4.0,
+   0.35
+  ],
+  [
+   "assets/sfx/pop-sounds/pop7.ogg",
+   4.7,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   9.01,
+   0.4
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   9.36,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   12.32,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   12.44,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   13.34,
+   0.4
+  ],
+  [
+   "assets/sfx/pop-sounds/pop7.ogg",
+   15.05,
+   0.3
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   16.15,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   17.77,
+   0.3
+  ]
+ ],
+ "estilo": "hq_quadrinho"
+}

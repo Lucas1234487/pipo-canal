@@ -1,0 +1,62 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 3,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Você dá caixinha pro carteiro no Natal? O americano também.",
+   "ouvido": "Você dá caixinha pro carteiro no Natal? O americano também.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Mais de um em quatro dá. Típico: cento e quinze.",
+   "ouvido": "Mais de 1 em 4 dá, típico 115.",
+   "suspeitas": [
+    {
+     "palavra": "cento",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    },
+    {
+     "palavra": "quinze",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "Quase metade da geração Z diz que é obrigação.",
+   "ouvido": "Quase metade da geração Z diz que é a obrigação.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Mas lá, o carteiro é proibido de aceitar dinheiro. Nem um centavo.",
+   "ouvido": "Mas lá, o carteiro é proibido de aceitar dinheiro, nem um centavo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Nem o Pix deles, nem cartão Visa.",
+   "ouvido": "Nem o PIX deles nem cartão visa.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Vale de café do mesmo valor? Esse pode.",
+   "ouvido": "Vale de café do mesmo valor? Esse pode.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Então, fica a pergunta:",
+   "ouvido": "Então fica a pergunta.",
+   "suspeitas": []
+  }
+ ]
+}

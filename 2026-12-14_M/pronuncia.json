@@ -1,0 +1,78 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 6,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You leave your mail carrier twenty bucks every Christmas.",
+   "ouvido": "You leave your mail carrier $20 every Christmas.",
+   "suspeitas": [
+    {
+     "palavra": "bucks",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "A quarter of us do. Twenty's the norm.",
+   "ouvido": "A quarter of us do. 20 is the norm.",
+   "suspeitas": [
+    {
+     "palavra": "twenty's",
+     "ouvido": "is"
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "Almost half of Gen Z even calls it a must.",
+   "ouvido": "Almost half of Jen, Zee even calls it a must.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "But the rules ban him from taking cash. Not one dollar.",
+   "ouvido": "But the rules ban him from taking cash, not $1.",
+   "suspeitas": [
+    {
+     "palavra": "dollar",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "No Venmo. No Visa gift card.",
+   "ouvido": "Novinmal. Novie's a gift card.",
+   "suspeitas": [
+    {
+     "palavra": "venmo",
+     "ouvido": "novinmal novie's a"
+    },
+    {
+     "palavra": "visa",
+     "ouvido": "novinmal novie's a"
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "A twenty-dollar coffee card? That one he can keep.",
+   "ouvido": "A $20 coffee card that one he can keep.",
+   "suspeitas": [
+    {
+     "palavra": "dollar",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "texto": "So think twice next time",
+   "ouvido": "So think twice next time.",
+   "suspeitas": []
+  }
+ ]
+}

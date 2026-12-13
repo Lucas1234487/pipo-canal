@@ -1,0 +1,1198 @@
+{
+ "pilar": "M",
+ "duracao_s": 19.42,
+ "estilo": "hq_quadrinho",
+ "pipo_apresentadora": false,
+ "nota_tempo": "reancorado no timing.json EN real (19,42 s): 1 corte por fala, T4/T5 divididos em 'Not' (11,12 s).",
+ "legenda_cores": {
+  "ativa": "#FF8FD8",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "legenda_motivo": "rua com teal, coral e amarelo e a nota verde: palavra ativa rosa, cor fora da paleta; contorno roxo-escuro padrão",
+ "lugar_nota": "lugar único: 'rua' da biblioteca fixa (kit2d/misto_cen.py), de dia. Nada de lugar novo. Adereços pequenos novos: caixa de correio de poste, nota de 20, cartãozinho de café, celular e cartão VISA GIFT genéricos, carimbo NO CASH. hq_quadrinho em TELA CHEIA: sem requadro, sem barras, cortinas, molduras laterais ou vinheta nas bordas; o 'quadrinho' aparece só no traço, nas onomatopeias e no carimbo. Centro: 1 assunto (carteiro/nota) + 1 apoio (caixa com a Pipo).",
+ "cast": [
+  {
+   "id": "carteiro",
+   "nome": "Mail carrier",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "uniforme azul de inverno genérico #2B4C8C, boné azul, bolsa marrom a tiracolo; sem logo real do USPS",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "vizinho",
+   "nome": "Generous neighbor",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "roupão vermelho-vinho #8E2C3A, pantufa, caneca branca",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "vizinho_jovem",
+   "nome": "Gen Z neighbor",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 0.95,
+   "roupa": "moletom amarelo-mostarda #E0A526, fone no pescoço",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T4, pipoca do MESMO tamanho depois) + gorro_lofi",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.1,
+   "fala": "You leave your mail carrier twenty bucks every Christmas.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.38,
+     "x": 0.52,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "bracos_estendidos",
+     "acao": "segura a nota de 20 com dois dedos, braço esticado, longe do corpo, como batata quente",
+     "expressao": "assustado",
+     "olhar": "nota_20",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "acenando",
+     "acao": "na porta do prédio teal, orgulhoso, acena para o carteiro",
+     "expressao": "feliz",
+     "olhar": "carteiro",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiada",
+     "olhar": "nota_20",
+     "acao": "sobrancelha baixa, olhar de lado para a nota, meio passo para trás no tampo da caixa (P1: duvida)",
+     "estado": "espiga, gorro_lofi, sobre o tampo da caixa de correio, sombra de contato"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.47
+     },
+     "estado": "nota de 20 dólares verde, presa entre os dedos do carteiro, gota de suor saindo dele"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TIP YOUR CARRIER $20?",
+      "pt": "$20 PRO CARTEIRO?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda",
+   "foco_espectador": "terço do meio: a nota esticada na mão do carteiro e o rosto assustado dele; o cartãozinho de café sob a bandeirinha (rever)",
+   "pipo": {
+    "onde": "em cima da caixa de correio, à esquerda do carteiro",
+    "reacao": "sobrancelha baixa, olhar de lado (duvida do mito)"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.1,
+   "fim": 5.61,
+   "fala": "A quarter of us do. Twenty's the norm.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "em_pe",
+     "acao": "recuado no tempo (rebobina): ainda chegando pela calçada",
+     "expressao": "neutro",
+     "olhar": "caixa_correio",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "apontando",
+     "acao": "cola a nota de 20 dentro da caixa com fita, todo orgulhoso",
+     "expressao": "feliz",
+     "olhar": "caixa_correio",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "curioso",
+     "olhar": "fileira_caixas",
+     "acao": "se inclina, cabeça de lado (P1: prova)",
+     "estado": "espiga, gorro_lofi, no tampo da caixa"
+    },
+    {
+     "id": "fileira_caixas",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.62
+     },
+     "estado": "4 caixas de correio iguais ao longo da calçada, ao fundo; uma de cada 4 solta uma notinha de 20 com 'pop'"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "OVER 1 IN 4 TIP",
+      "pt": "MAIS DE 1 EM 4 DÁ"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "USUAL: $20",
+      "pt": "TÍPICO: US$ 20"
+     },
+     "em": 1.5,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "~ R$ 115",
+      "pt": "~ R$ 115"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rebobina",
+     "em": 0.0
+    },
+    {
+     "som": "pop",
+     "em": 0.9
+    },
+    {
+     "som": "tilim",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesmo lugar e posições do T1; rebobina (efeito VHS leve) e a câmera abre para a calçada",
+   "foco_espectador": "terço de cima à direita: as caixas do fundo soltando notas, 1 em cada 4; depois a pílula 'USUAL: $20'",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "inclina a cabeça para a fileira de caixas (prova)"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.61,
+   "fim": 8.76,
+   "fala": "Almost half of Gen Z even calls it a must.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.62,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "em_pe",
+     "acao": "chegando à caixa, ainda sem abrir",
+     "expressao": "neutro",
+     "olhar": "caixa_correio",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "acao": "dá um gole na caneca, satisfeito",
+     "expressao": "feliz",
+     "olhar": "caixa_correio",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "pensativo",
+     "olhar": "vizinho_jovem",
+     "acao": "faz que sim devagar, quase convencida",
+     "estado": "espiga, gorro_lofi, no tampo da caixa"
+    },
+    {
+     "id": "vizinho_jovem",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "acao": "enfia uma nota na própria caixa de correio, ansioso, olhando por cima do ombro",
+     "expressao": "nervoso",
+     "olhar": "caixa_jovem",
+     "estado": "moletom amarelo-mostarda #E0A526, fone no pescoço, celular no bolso"
+    },
+    {
+     "id": "caixa_jovem",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "meio",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.66
+     },
+     "estado": "caixa de correio igual, do prédio amarelo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GEN Z: \"A MUST\"",
+      "pt": "GERAÇÃO Z: \"OBRIGAÇÃO\""
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "click",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "a câmera anda para a direita, do vizinho de roupão para o vizinho jovem; o olho já estava à direita (caixas do fundo)",
+   "foco_espectador": "terço do meio à direita: o vizinho jovem nervoso com a nota; a pílula GEN Z",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "faz que sim devagar, quase acredita"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.76,
+   "fim": 11.12,
+   "fala": "But the rules ban him from taking cash.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.47
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.48,
+     "y": 0.45
+    }
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "bracos_estendidos",
+     "acao": "segura a nota de 20 com dois dedos, braço esticado, longe do corpo, como batata quente",
+     "expressao": "assustado",
+     "olhar": "nota_20",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "acao": "caneca para no meio do gole",
+     "expressao": "surpreso",
+     "olhar": "carteiro",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "chocado",
+     "olhar": "nota_20",
+     "acao": "olhos enormes, treme e ESTOURA em pipoca no 'cash' (P1: verdade)",
+     "estado": "espiga -> pipoca do MESMO tamanho, gorro_lofi, no tampo da caixa"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.47
+     },
+     "estado": "nota de 20 dólares verde, presa entre os dedos do carteiro, gota de suor saindo dele"
+    },
+    {
+     "id": "carimbo_no",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.47
+     },
+     "estado": "carimbo vermelho 'NO CASH' batendo em cima da nota (não no rosto)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NO CASH",
+      "pt": "DINHEIRO, NÃO"
+     },
+     "em": 0.25,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 0.25
+    },
+    {
+     "som": "pop_pipo",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "corte seco de volta ao enquadramento do T1, mais fechado; o olho volta ao centro pela nota",
+   "foco_espectador": "terço do meio: a nota com o carimbo vermelho NO CASH, na mesma região do T1",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "olhos enormes, treme, estoura (pico da virada)"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.12,
+   "fim": 12.24,
+   "fala": "Not one dollar.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "em_pe",
+     "acao": "devolve a nota com cuidado para dentro da caixa e fecha a portinhola",
+     "expressao": "aliviado",
+     "olhar": "caixa_correio",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "confuso",
+     "olhar": "carteiro",
+     "acao": "ombros caídos, caneca baixa",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "caixa_correio",
+     "acao": "pipoca, espia a nota voltando para a caixa",
+     "estado": "pipoca, gorro_lofi, no tampo da caixa"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "toc",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "mesmas posições; a câmera abre um pouco depois do estouro",
+   "foco_espectador": "terço do meio: a mão do carteiro devolvendo a nota à caixa",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "espia a nota voltando, ainda espantada"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 12.24,
+   "fim": 14.55,
+   "fala": "No Venmo. No Visa gift card.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "bracos_cruzados",
+     "acao": "balança a cabeça para cada oferta",
+     "expressao": "neutro",
+     "olhar": "vizinho",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.66
+     },
+     "pose": "bracos_estendidos",
+     "acao": "avançou para a calçada (x 0,22): oferece o celular com app de pagamento genérico, depois um cartão 'VISA GIFT' genérico",
+     "expressao": "esperancoso",
+     "olhar": "carteiro",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "agachado",
+     "expressao": "surpreso",
+     "olhar": "celular",
+     "acao": "pipoca se abaixa a cada carimbo",
+     "estado": "pipoca, gorro_lofi, no tampo da caixa"
+    },
+    {
+     "id": "celular",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.5
+     },
+     "estado": "celular com app de pagamento genérico (sem marca desenhada), recebe carimbo 'NO' em 0,2 s"
+    },
+    {
+     "id": "cartao_visa",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.47
+     },
+     "estado": "cartão-presente genérico escrito 'VISA GIFT', recebe carimbo 'NO' em 1,1 s"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NO VENMO · NO VISA GIFT CARD",
+      "pt": "NEM VENMO · NEM CARTÃO VISA"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 0.2
+    },
+    {
+     "som": "carimbo",
+     "em": 1.1
+    }
+   ],
+   "liga_com": "o vizinho entra no terço do meio pela esquerda; o olho sai do carteiro para as mãos dele",
+   "foco_espectador": "terço do meio à esquerda: celular e cartão nas mãos do vizinho, um carimbo em cada",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "se abaixa a cada carimbo"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 14.55,
+   "fim": 17.72,
+   "fala": "A twenty-dollar coffee card? That one he can keep.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.45,
+     "y": 0.47
+    }
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "em_pe",
+     "acao": "pega o cartãozinho de café, sorri e guarda no bolso da jaqueta",
+     "expressao": "feliz",
+     "olhar": "cartao_cafe",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.66
+     },
+     "pose": "apontando",
+     "acao": "puxa o cartãozinho de café de sob a bandeirinha da caixa e entrega (avançou até x 0,18, ao lado da caixa)",
+     "expressao": "feliz",
+     "olhar": "carteiro",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "cartao_cafe",
+     "acao": "pipoca bate palminhas",
+     "estado": "pipoca, gorro_lofi, no tampo da caixa"
+    },
+    {
+     "id": "cartao_cafe",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.47
+     },
+     "estado": "o MESMO cartãozinho de café do quadro 0 (copinho marrom desenhado), agora na mão do vizinho -> do carteiro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GIFT UP TO $20 · MAX $50 A YEAR",
+      "pt": "PRESENTE ATÉ US$ 20 · MÁX. US$ 50/ANO"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     },
+     "sub": {
+      "en": "~ R$ 115 · R$ 290",
+      "pt": "~ R$ 115 · R$ 290"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tilim",
+     "em": 0.5
+    },
+    {
+     "som": "ding",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "o vizinho volta para perto da caixa; o zoom fecha no cartão",
+   "foco_espectador": "terço do meio: o cartãozinho de café que estava sob a bandeirinha desde o quadro 0 (chamada de volta do detalhe de rever)",
+   "pipo": {
+    "onde": "em cima da caixa de correio",
+    "reacao": "bate palminhas"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 17.72,
+   "fim": 19.42,
+   "fala": "So think twice next time",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "rua",
+   "luz": "manhã clara de dezembro, céu azul-claro liso, sombras curtas",
+   "elementos": [
+    {
+     "id": "predios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.68
+     },
+     "estado": "fachadas fixas da rua (teal, coral, amarelo), manhã de inverno, janelas creme"
+    },
+    {
+     "id": "caixa_correio",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.68
+     },
+     "estado": "caixa de correio de poste azul-marinho, portinhola aberta; cartãozinho de café espiando sob a bandeirinha vermelha (detalhe de rever)"
+    },
+    {
+     "id": "carteiro",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.69
+     },
+     "pose": "bracos_estendidos",
+     "acao": "segura a nota de 20 com dois dedos, braço esticado, longe do corpo, como batata quente",
+     "expressao": "assustado",
+     "olhar": "nota_20",
+     "estado": "uniforme azul de inverno genérico, boné azul, bolsa de carteiro a tiracolo; SEM logo real do USPS"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.66
+     },
+     "pose": "acenando",
+     "acao": "na porta do prédio teal, orgulhoso, acena para o carteiro",
+     "expressao": "feliz",
+     "olhar": "carteiro",
+     "estado": "roupão vermelho-vinho #8E2C3A, pantufa, caneca na mão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.43
+     },
+     "pose": "pensativo",
+     "expressao": "pensativo",
+     "olhar": "camera",
+     "acao": "olha a nota (esquerda) e o cartão de café (direita), bate no queixo ('hmm'); depois PULA, PISCA para a câmera e faz o estouro da assinatura",
+     "estado": "pipoca, gorro_lofi, no tampo da caixa, sombra de contato"
+    },
+    {
+     "id": "nota_20",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.47
+     },
+     "estado": "nota de 20 dólares verde, presa entre os dedos do carteiro, gota de suor saindo dele"
+    },
+    {
+     "id": "cartao_cafe",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.44
+     },
+     "estado": "cartãozinho de café de volta sob a bandeirinha, como no quadro 0"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Holiday tips: a must or a choice?",
+      "pt": "Caixinha de Natal: obrigação ou escolha?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.05
+    },
+    {
+     "som": "estouro",
+     "em": 0.85
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (corte seco)",
+   "foco_espectador": "terço do meio: a Pipo entre a nota e o cartão, mesma composição do quadro 0",
+   "pipo": {
+    "onde": "em cima da caixa de correio (mesmo ponto do T1)",
+    "reacao": "pondera entre a nota e o cartão",
+    "gesto_final": "F3: olha a nota de 20, depois o cartão de café e bate no queixo ('hmm') (0-0,6 s); F6 assinatura no último ~1 s: pula + pisca com o som estouro (assets/sfx/3-pop-sounds/pop2.ogg), no mesmo canto de sempre; a Pipo não fala"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "asfalto vazio abaixo do meio-fio: longe de todo rosto (rostos entre y 0,30 e 0,45) e do detalhe de rever"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'So think twice next time' emenda em 'you leave your mail carrier twenty bucks every Christmas'; o último quadro é o enquadramento do T1: carteiro com a nota esticada, vizinho de roupão na porta, Pipo no tampo da caixa"
+   }
+  }
+ ]
+}

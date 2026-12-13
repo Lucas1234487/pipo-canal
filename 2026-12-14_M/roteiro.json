@@ -1,0 +1,179 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "abertura": "A2",
+ "voz": "en-US-AvaMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Warm neighborly voice for a kindness that backfires (Ava: family, emotion). Today's C is Andrew/Antonio and yesterday's M was Brian/Thalita. PT: Francisca, Portuguese-only and safe for 'Pix', 'Visa', 'geração Z'; 14/12 is a PT block day (E-IDIOMA), so the PT voice carries the YouTube upload.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Holiday tip for the mail carrier: the $20 in the mailbox looks like the standard thank-you (27% of people with a carrier plan to tip, median $20, 44% of Gen Z feel obliged to tip), but USPS rules forbid carriers to accept cash or cash equivalents (Venmo, Zelle, Visa/Mastercard gift cards); only a non-cash gift up to $20 (a store or coffee gift card is OK), max $50 a year from the same customer.",
+ "titulo": "Your mail carrier can't keep your Christmas $20",
+ "titulo_pt": "O carteiro não pode ficar com a sua caixinha",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#HolidayTipping",
+  "#MailCarrier",
+  "#Christmas"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Caixinha",
+  "#Carteiro",
+  "#Natal"
+ ],
+ "angulo": "Mito construído (AN2b): três provas em tom de certeza (você faz, um quarto dos americanos faz, 20 é o valor típico, a geração Z chama de obrigação) e a quebra seca no Ten: a regra do correio proíbe o carteiro de aceitar dinheiro. A boa intenção vira problema pra ele; a saída concreta (vale de café de até US$20) paga a lacuna. Polêmica real (AN4b): gorjeta de fim de ano é obrigação ou escolha?",
+ "pauta": {
+  "tema": "Gorjeta de Natal pro carteiro: o mito do $20 na caixa x a regra do USPS",
+  "genero": "american-customs",
+  "tendencia": {
+   "fonte": "Bankrate/YouGov holiday tipping survey (2.445 adultos, 27-29/10/2025) repercutido pela rede FOX (fox5dc/ktvu/fox9) e USPS Link 'holiday ethics' (lembrete anual, nov-dez); wideopencountry 10/12/2026",
+   "sinal": "pauta sazonal que volta toda 1ª quinzena de dezembro; matéria de 10/12/2026 sobre o 'presente que pode dar problema pro carteiro'; tema com aval do Lucas para 14/12"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "american-customs",
+  "modificador": null,
+  "pra_quem": "the friend who tapes a $20 bill inside the mailbox every December and feels like the best neighbor on the street",
+  "pra_quem_manda": "the friend who leaves the mail carrier $20 in the mailbox every December (and the one who says holiday tips are a must)",
+  "pedido_pipo": "back in the frame-0 framing on the porch, Pipo sits on the mailbox between a $20 bill (left) and a little coffee gift card (right), looks at one, then the other, taps her chin ('hmm'); screen: 'Holiday tips: a must or a choice?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0, a tiny coffee gift card is already peeking out from under the mailbox flag (the neighbor's 'backup gift'): the allowed gift is on screen from the first second, unnoticed until line 6"
+ },
+ "motor_gancho": "mito e desmentido (mito construído com 3 provas -> regra que proíbe)",
+ "story_loop": [
+  {
+   "em_jogo": "the $20 you leave in the mailbox every Christmas",
+   "grande_pergunta": "Is the $20 the perfect thank-you, or a problem for him?",
+   "finta": "everyone does it: over a quarter of us tip, twenty is the norm, Gen Z calls it a must",
+   "paga": "the rules ban him from taking cash, Venmo or a Visa gift card; a $20 coffee card he can keep",
+   "novo_gancho": "'So think twice next time' -> 'you leave your mail carrier twenty bucks every Christmas.'",
+   "ate_s": 23
+  }
+ ],
+ "loop": [
+  "So think twice next time",
+  "You leave your mail carrier twenty bucks every Christmas."
+ ],
+ "tela_final": {
+  "en": "Holiday tips: a must or a choice?",
+  "pt": "Caixinha de Natal: obrigação ou escolha?"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 2",
+   "en": "OVER 1 IN 4 TIP",
+   "pt": "MAIS DE 1 EM 4 DÁ"
+  },
+  {
+   "quando": "linha 2 (fim)",
+   "en": "USUAL: $20",
+   "pt": "TÍPICO: US$ 20",
+   "sub": {
+    "en": "~ R$ 115",
+    "pt": "~ R$ 115"
+   }
+  },
+  {
+   "quando": "linha 3",
+   "en": "GEN Z: \"A MUST\"",
+   "pt": "GERAÇÃO Z: \"OBRIGAÇÃO\""
+  },
+  {
+   "quando": "linha 4",
+   "en": "NO CASH",
+   "pt": "DINHEIRO, NÃO"
+  },
+  {
+   "quando": "linha 5",
+   "en": "NO VENMO · NO VISA GIFT CARD",
+   "pt": "NEM VENMO · NEM CARTÃO VISA"
+  },
+  {
+   "quando": "linha 6",
+   "en": "GIFT UP TO $20 · MAX $50 A YEAR",
+   "pt": "PRESENTE ATÉ US$ 20 · MÁX. US$ 50/ANO",
+   "sub": {
+    "en": "~ R$ 115 · R$ 290",
+    "pt": "~ R$ 115 · R$ 290"
+   }
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Holiday tips: a must or a choice?",
+   "pt": "Caixinha de Natal: obrigação ou escolha?"
+  }
+ ],
+ "unidades": "dinheiro: US$ na fala EN e em destaque na tela; R$ (câmbio ~5,78 em 10/12/2026) no 'sub' da tela e na fala PT",
+ "estilo": "hq_quadrinho",
+ "estilo_motivo": "Comic panels fit a suburban neighbor comedy with a 'gotcha' rule; not used in the last 5 M's (pipopop 13, papel 12, aquarela 11, papel 10; hq was 09). Centro livre, sem barras nem molduras laterais: os quadrinhos ficam como cortes de cena em tela cheia, não como moldura.",
+ "acessorio_pipo": "gorro_lofi (existing wool beanie: cold December porch)",
+ "lugar": "rua (kit2d/misto_cen.py, biblioteca fixa): calçada de subúrbio com varanda; adereços pequenos novos: caixa de correio de poste, nota de 20, cartão de café",
+ "cast_previsto": [
+  "carteiro (mail carrier in a generic blue winter uniform and cap, NO real USPS logo; frame 0)",
+  "vizinho generoso (the neighbor in a robe at the door, proud smile)",
+  "pipo (never speaks)"
+ ],
+ "lines": [
+  {
+   "text": "You leave your mail carrier twenty bucks every Christmas.",
+   "pause": 0.12,
+   "shot": "FRAME 0, rua (snowy suburban porch, morning): the mail carrier opens the mailbox and freezes holding a $20 bill at arm's length like a hot potato, eyes huge, sweat drop; behind him, at the door, the neighbor in a robe beams; Pipo (beanie) on top of the mailbox, eyebrow down, side-eye, half step back (doubts)"
+  },
+  {
+   "text": "A quarter of us do. Twenty's the norm.",
+   "pause": 0.1,
+   "shot": "rewind gag: the neighbor tapes the bill inside the mailbox; a row of mailboxes down the street pops bills one by one, 'OVER 1 IN 4 TIP'; 'USUAL: $20' (sub ~ R$ 115); Pipo leans in, head tilted (proof)"
+  },
+  {
+   "text": "Almost half of Gen Z even calls it a must.",
+   "pause": 0.1,
+   "shot": "a young neighbor next door nervously stuffs a bill in his own mailbox, 'GEN Z: \"A MUST\"'; Pipo nods slowly, almost convinced"
+  },
+  {
+   "text": "But the rules ban him from taking cash. Not one dollar.",
+   "pause": 0.1,
+   "shot": "hard cut back to the carrier: a big red 'NO CASH' stamp slams over the bill; he gently slides it back into the mailbox; Pipo's eyes go huge, treme, POPS into popcorn"
+  },
+  {
+   "text": "No Venmo. No Visa gift card.",
+   "pause": 0.08,
+   "shot": "phone with a generic payment app and a generic 'VISA GIFT' card each get the stamp; 'NO VENMO · NO VISA GIFT CARD'; popcorn Pipo ducks each stamp"
+  },
+  {
+   "text": "A twenty-dollar coffee card? That one he can keep.",
+   "pause": 0.1,
+   "shot": "the neighbor swaps the bill for a small coffee gift card; the carrier smiles and pockets it; 'GIFT UP TO $20 · MAX $50 A YEAR' (sub ~ R$ 115 · R$ 290); Pipo claps"
+  },
+  {
+   "text": "So think twice next time",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: carrier at the mailbox, neighbor at the door; Pipo on the mailbox between the $20 bill and the coffee card, looks at one, then the other, taps chin 'hmm'; screen 'Holiday tips: a must or a choice?'; signature pula + pisca + estouro; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM",
+  "2": "SIM",
+  "3": "SIM após revisão (fala 2 encurtada e rate +8%: virada 'But' em ~9,5 s, era ~10,4 s)",
+  "4": "SIM",
+  "5": "SIM",
+  "6": "SIM (F1-F3 vêm de uma pesquisa só, Bankrate/YouGov, com 2 veículos; F4-F5 com 2 fontes USPS + 1 imprensa)",
+  "7": "SIM",
+  "8": "SIM",
+  "revisoes": 1
+ }
+}
