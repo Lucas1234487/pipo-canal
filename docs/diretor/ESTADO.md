@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 12/12 18:36; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 13/12 10:18; não editar)
 
 ## Agora
-- produzir: - · agendar: ['2026-12-13_M', '2026-12-13_C'] · trava ativa: True · comentários pendentes: 42
+- produzir: - · agendar: ['2026-12-13_M'] · trava ativa: False · comentários pendentes: 42
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-05_C | o gato de Schrödinger nunca existiu: era um experimento ment | ousado | 7.8 | APROVA | sim |
-| 2026-12-05_H | Duas pulseiras e um nome que some (pedido do Lucas, inspiraç | ousado | 6.2 | APROVA | sim |
-| 2026-12-05_M | GTA VI: curiosidades confirmadas (data, vendas do 1º dia seg | seguro | 5.4 | APROVA | sim |
 | 2026-12-06_C | Marie Curie: os cadernos dela ainda são radioativos, mais de | seguro | 7.9 | APROVA | sim |
 | 2026-12-06_M | 12.12 de 12/12/2026 e as promoções de Natal; o carrinho chei | seguro | 7.0 | APROVA | sim |
 | 2026-12-07_C | Reindeer eyes are gold in summer and turn deep blue in winte | - | 6.4 | APROVA | sim |
@@ -55,6 +52,14 @@
 - 11/12 (lote 2 dos reels, para o banco do C/H; checar 2 fontes): **"Newton stuck a needle behind his own eye"** (absurd-true-history; caderno "Of Colours", Cambridge MS Add. 3975, e carta a Locke de 1691; virada: as cores acontecem no cérebro, o magenta nem está no arco-íris; o reel de @marcondes.ai fez 192 mil curtidas) · **paradoxo de Zenão** ("you never reach the wall", 26 mil) · **enigma das garrafas** no cartão logic-puzzle (versão nossa: a garrafa estragada, 245 mil curtidas no original).
 - 11/12 (Lucas): **experimento E-APRES a partir de 12/12** (docs/diretor/EXPERIMENTOS.md): nos C/M explicativos, dia PAR = Pipo apresentadora fixa (`"pipo_apresentadora": true` na decupagem, decupagem.md "Padrões de tela"), dia ÍMPAR = como hoje; meta.json `"experimento": "E-APRES"` e `"braco"`. E-FUNIL liberado pelo Lucas em 11/12: rodízio por dia a partir de 13/12 (kit/funil.py).
 - 11/12 (Lucas, aprovado na conversa dos reels): **série "Spot the clue" (cartão spot-the-clue, H + C)**. Na próxima produção sem pedido mais urgente: parte 1 no H (3 suspeitos A/B/C, caso leve e doméstico, pista física no cenário, "Who's lying?") e parte 2 no C do MESMO dia, que fica na fila e é publicada no dia seguinte, no slot do C. Ep. 1 sugerido: "The missing pie" (Thanksgiving/Natal americano). Guarda dura: pista nunca é a aparência; culpado sorteado.
-- 11/12 (Lucas): **"The Pipo in 18 styles"** (M ou C, uma vez): o mesmo estouro da Pipo passando pelos 18 estilos, com a lista crescendo na tela e corte seco a cada estilo (docs/sistema/estilos_
+- 11/12 (Lucas): **"The Pipo in 18 styles"** (M ou C, uma vez): o mesmo estouro da Pipo passando pelos 18 estilos, com a lista crescendo na tela e corte seco a cada estilo (docs/sistema/estilos_polimento.md). Gancho de exemplo: "You've seen her pop once. Never like this." Encaixar num dia sem tema forte de atualidade.
+
+## Decisões abertas do Lucas
+- nenhuma
+
+## Último handover (2026-12-12.md)
+
+## Sob demanda (não leia na posse)
+Lições vivas do Diretor: docs/diretor/cadernos/Diretor.md · escada de melhoria: docs/diretor/ESCADA_DE_MELH
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
