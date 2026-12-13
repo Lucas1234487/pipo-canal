@@ -3,7 +3,7 @@
 **REGRA DE PUBLICAÇÃO (Lucas, 12/12, "isso é regra"):** ao publicar qualquer coisa que dependa do Chrome (IG/FB com áudio em alta, faixa de áudio, fixado, Studio), o Órion local TENTA ABRIR O CHROME NA HORA (Claude in Chrome: tabs_context_mcp com createIfEmpty). Abriu: publica já, no horário certo. Não abriu (Chrome fechado, extensão fora, PC desligado): registra no agendado.json com motivo "janela" e faz na janela das 12h. Nunca deixar sem registro, nunca esperar o Lucas.
 
 O Lucas deixa o Chrome pessoal aberto das 12h às 13h. Nesse horário o Órion local (PC do Lucas) faz TUDO o que depende do
-Chrome ou da API local, nesta ordem, e para às 12h55 mesmo que falte algo (o resto fica para o dia seguinte, registrado):
+Chrome ou da API local, nesta ordem, e para 55 minutos depois de COMEÇAR (se a tarefa atrasou, a janela anda junto; nunca pule a janela por causa do relógio) mesmo que falte algo (o resto fica para o dia seguinte, registrado):
 
 1. **YouTube pendente**: toda pasta da fila com `"youtube": {"via": "pendente_api"}` ou status de erro do Buffer sobe pela
    API direta (yt_token.json em C:\Users\Lucas\desktop\pipo; privado + publishAt no horário da grade, ou já público se o
