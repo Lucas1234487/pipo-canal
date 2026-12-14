@@ -571,7 +571,7 @@ def checa(pasta, pilar=None):
             lg = slot_longo(dt)
             if pilar in PILARES and len(pilar) == 1:
                 esp = slot_pilar(dt, pilar)
-                (R.ok if hm == esp else R.aviso)("horario", f"{hm} ({'slot do pilar ' + pilar if hm == esp else f'o slot do {pilar} neste dia é {esp}'}; 07/12)")
+                (R.ok if hm == esp else R.falha)("horario", f"{hm} ({'slot do pilar ' + pilar if hm == esp else f'o slot do {pilar} neste dia é {esp}'}; FALHA desde 14/12, auditoria 3)")
             else:
                 ok_h = hm in sl or (lg and hm == lg[0])
                 (R.ok if ok_h else R.aviso)("horario", f"{hm} ({'slot da tabela' if ok_h else 'fora da tabela (guardrails.SLOTS/LONGOS)'})")

@@ -28,7 +28,7 @@ def agendado_ok(p):
         a = json.load(open(os.path.join(p, "agendado.json"), encoding="utf-8"))
     except Exception:
         return False
-    ig = a.get("meta_ig_fb") or a.get("ig_fb")
+    ig = a.get("meta_ig_fb") or a.get("ig_fb") or ({"ids": {k: a[k] for k in ("ig", "fb") if a.get(k)}} if (a.get("ig") or a.get("fb")) else None)   # 14/12: aceita as chaves ig/fb (auditoria 3)
     # 12/12 (Lucas: "não precisa pausar o experimento e pode colocar as músicas"): E-MUSICA ATIVO. IG/FB marcado
     # "publicado": false com motivo de janela/Chrome é trabalho da janela das 12h (áudio em alta pelo Meta Business Suite),
     # não da nuvem: conta como encaminhado. Sem motivo nenhum, volta para a fila de agendamento.
