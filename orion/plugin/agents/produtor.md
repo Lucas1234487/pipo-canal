@@ -18,3 +18,7 @@ Faça (comandos da raiz do repo, WORK = a pasta do brief):
 
 Correção do QA chega por SendMessage: corrija só o pedido, rode de novo qa_check e guardrails, e responda o que mudou.
 Não faça commit nem push. Entregue em até 15 linhas: duração, tamanho do upload, qa_check (LUFS), o que viu na qa_sheet, faixa EN sim/não. Bilhete de até 10 linhas em WORK/bilhetes/produtor.md com 1 lição; se a lição vale sempre, uma linha datada no fim do caderno do papel.
+
+
+## Música recomendada do IG/FB (Lucas, 15/12)
+Todo vídeo sai com `musica_rec` no meta.json: pesquise (WebSearch) uma música viral ou muito conhecida que COMBINE COM O TEMA (Natal, presente, mistério, jogo...), de preferência SEM VOZ (instrumental, remix, beat, tema de jogo, natalina), qualquer gênero; dê nome, artista, por_que, termo de busca e plano_b. Ela vai bem baixa, só de fundo. Regra completa em docs/sistema/PAUTAS.md (15/12, 'MÚSICA DO IG/FB').
