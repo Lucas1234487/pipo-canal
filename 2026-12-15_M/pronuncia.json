@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Your kid's Christmas list costs more than your rent.",
+   "ouvido": "Your kid's Christmas list costs more than your rent.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "An eight-hundred-dollar phone. Designer perfume. Eleven Barbies.",
+   "ouvido": "an $800 phone, designer perfume, 11 Barbies.",
+   "suspeitas": [
+    {
+     "palavra": "dollar",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "So: buy it all, or be the bad guy?",
+   "ouvido": "So buy it all or be the bad guy.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "But parents swear by a third way. Four gifts.",
+   "ouvido": "The parents swear by a third way. For gifts.",
+   "suspeitas": [
+    {
+     "palavra": "but",
+     "ouvido": "the"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Something they want, something they need, something to wear, something to read.",
+   "ouvido": "Something they want, something they need, something to wear, something to read.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "The list turns into a talk, not a fight.",
+   "ouvido": "The list turns into a talk, not a fight.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Because otherwise,",
+   "ouvido": "because otherwise",
+   "suspeitas": []
+  }
+ ]
+}

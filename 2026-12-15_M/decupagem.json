@@ -1,0 +1,1000 @@
+{
+ "pilar": "M",
+ "duracao_s": 20.97,
+ "estilo": "aquarela",
+ "pipo_apresentadora": false,
+ "nota_tempo": "reancorado no timing.json EN real (15/12): 1 corte por fala",
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "legenda_motivo": "cozinha de aquarela quente (amarelo do lustre, madeira, vinho): palavra ativa ciano, fora da paleta; contorno azul-noite",
+ "lugar_nota": "lugar único: 'cozinha_inverno' da biblioteca fixa (kit2d/estilos/aquarela_lugares.py), à noite. Nada de lugar novo. Adereços pequenos novos: a lista em rolo (folha pautada comprida), 4 caixinhas embrulhadas com etiqueta, guardanapo com a conta. Centro livre, tela cheia: sem barras, cortinas, molduras ou vinheta. Centro: 1 assunto (a lista/mãe) + 1 apoio (Pipo na mesa). SEM CRIANÇA em cena: a criança só existe na letra da lista. Celular e bonecas genéricos, sem logo.",
+ "react": "AN5 prioridade 4 (situação recriada em 2D): nenhum trecho de vídeo de terceiro, nenhuma música de terceiro.",
+ "cast": [
+  {
+   "id": "mae",
+   "nome": "Mom",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter verde-musgo #5E7A4A, calça escura, coque",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pai",
+   "nome": "Dad",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa xadrez vinho #8E2C3A, jeans",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T4, pipoca do MESMO tamanho depois) + boina_pintor",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.93,
+   "fala": "Your kid's Christmas list costs more than your rent.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.38,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.62
+     },
+     "estado": "geladeira creme com ímãs, fechada"
+    },
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "folha pautada escrita à mão (letra de criança, sem nome), desenrolada da mesa pelo chão até a geladeira; última linha, minúscula, junto à geladeira: 'a book?' (detalhe de rever)"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "sentada_segurando",
+     "expressao": "chocada",
+     "olhar": "lista",
+     "acao": "segura o topo da lista com as duas mãos; queixo caído",
+     "estado": "suéter verde-musgo #5E7A4A, coque, sentada à mesa"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.72
+     },
+     "pose": "em_pe_caneca",
+     "expressao": "assustado",
+     "olhar": "lista",
+     "acao": "congela com a caneca a meio caminho da boca",
+     "estado": "camisa xadrez vinho #8E2C3A, de pé"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.55
+     },
+     "pose": "meio_passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "lista",
+     "acao": "sobrancelha baixa, olhar de lado, meio passo para trás (duvida: P1 mito)",
+     "estado": "espiga, boina_pintor, no tampo da mesa, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THE LIST",
+      "pt": "A LISTA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_desenrolando",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; corte seco, sem fade; é o quadro em que o loop emenda",
+   "foco_espectador": "terço do meio: o queixo caído da mãe e a lista que escorre da mesa até a geladeira (o 'a book?' está lá, minúsculo, no terço de baixo à direita)",
+   "pipo": {
+    "onde": "no tampo da mesa, entre a mãe e o pai",
+    "reacao": "duvida: sobrancelha baixa, olhar de lado, meio passo para trás"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.93,
+   "fim": 7.27,
+   "fala": "An eight-hundred-dollar phone. Designer perfume. Eleven Barbies.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.8,
+     "x": 0.45,
+     "y": 0.58
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.62,
+     "y": 0.74
+    }
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "folha pautada desenrolada; os itens acendem um a um com marca-texto: celular genérico (sem logo), frasco de perfume chique, 11 bonequinhas rabiscadas que pipocam uma a uma (sem logo/caixa de marca)"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "pose": "andando",
+     "expressao": "curiosa",
+     "olhar": "lista",
+     "acao": "anda pela borda da mesa acompanhando a lista e inclina a cabeça (prova: se aproxima)",
+     "estado": "espiga, boina_pintor, no tampo da mesa, sombra de contato",
+     "movimento": {
+      "de": {
+       "x": 0.53,
+       "y": 0.55
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PHONE: $800",
+      "pt": "CELULAR: US$ 800"
+     },
+     "sub": {
+      "en": "~ R$ 4,600",
+      "pt": "~ R$ 4.600"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "DESIGNER PERFUME",
+      "pt": "PERFUME DE GRIFE"
+     },
+     "em": 1.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "BARBIES x11",
+      "pt": "BARBIES x11"
+     },
+     "em": 2.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 0.3
+    },
+    {
+     "som": "ding",
+     "em": 1.5
+    },
+    {
+     "som": "pop",
+     "em": 2.4
+    },
+    {
+     "som": "pop",
+     "em": 2.6
+    },
+    {
+     "som": "pop",
+     "em": 2.8
+    }
+   ],
+   "liga_com": "close só na lista (as mãos da mãe no topo do papel, rosto fora do quadro); a câmera desce pelo papel e o olho segue os itens",
+   "foco_espectador": "terço do meio para o de baixo: os itens que acendem na lista; as 11 bonequinhas pipocando",
+   "pipo": {
+    "onde": "no tampo da mesa, andando até a borda",
+    "reacao": "se aproxima e inclina a cabeça"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.27,
+   "fim": 9.35,
+   "fala": "So: buy it all, or be the bad guy?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.62
+     },
+     "estado": "geladeira creme com ímãs, fechada"
+    },
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "sendo enrolada de volta pela mãe, rápido, metade ainda no chão"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "guardanapo",
+     "tipo": "objeto",
+     "escala": 0.03,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.56
+     },
+     "estado": "guardanapo com a conta rabiscada a caneta"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "sentada_enrolando",
+     "expressao": "culpada",
+     "olhar": "pai",
+     "acao": "enrola a lista de volta, rápido, com cara de culpa",
+     "estado": "suéter verde-musgo #5E7A4A, coque, sentada à mesa"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.72
+     },
+     "pose": "escrevendo",
+     "expressao": "preocupado",
+     "olhar": "guardanapo",
+     "acao": "faz a conta no guardanapo e coça a nuca",
+     "estado": "camisa xadrez vinho #8E2C3A, de pé"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.55
+     },
+     "pose": "pensativo",
+     "expressao": "quase_convencida",
+     "olhar": "pai",
+     "acao": "balança a cabeça devagar, quase convencida",
+     "estado": "espiga, boina_pintor, no tampo da mesa, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TOTAL: $2,030",
+      "pt": "TOTAL: US$ 2.030"
+     },
+     "sub": {
+      "en": "~ R$ 11,700",
+      "pt": "~ R$ 11.700"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "caneta_riscando",
+     "em": 0.1
+    },
+    {
+     "som": "papel_enrolando",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesmas posições); a lista começa a subir de volta",
+   "foco_espectador": "terço do meio: o guardanapo do pai e a mãe enrolando a lista (o 'fechou rápido' do pra_quem)",
+   "pipo": {
+    "onde": "no tampo da mesa, entre os dois",
+    "reacao": "balança a cabeça devagar, quase acredita"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.35,
+   "fim": 12.32,
+   "fala": "But parents swear by a third way. Four gifts.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.7,
+     "x": 0.5,
+     "y": 0.56
+    }
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "desenrolada de novo sobre a mesa e dobrada em quatro pela mãe"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.72
+     },
+     "pose": "sentada_dobrando",
+     "expressao": "decidida",
+     "olhar": "lista",
+     "acao": "dobra a lista em quatro, de uma vez",
+     "estado": "suéter verde-musgo #5E7A4A, coque, sentada à mesa"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.55
+     },
+     "pose": "estouro",
+     "expressao": "espantada",
+     "olhar": "lista",
+     "acao": "olhos enormes, treme e ESTOURA em pipoca no 'But' (pico ~9,5 s)",
+     "estado": "espiga -> pipoca do MESMO tamanho, boina_pintor, no tampo, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THE 4-GIFT RULE",
+      "pt": "A REGRA DOS 4 PRESENTES"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte_seco",
+     "em": 0.0
+    },
+    {
+     "som": "pop",
+     "em": 0.35
+    }
+   ],
+   "liga_com": "corte seco no 'But'; mesma mesa, câmera fecha nas mãos da mãe e na Pipo",
+   "foco_espectador": "terço do meio: a lista dobrada em 4 e a Pipo estourando ao lado",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita das mãos da mãe",
+    "reacao": "espanta, treme e estoura (P1 verdade)"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "T4: Pipo e a lista no tampo ocupam a faixa de baixo (zoom 1,7); armarios vazios no alto (era baixo 0,76)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.32,
+   "fim": 16.91,
+   "fala": "Something they want, something they need, something to wear, something to read.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.55,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.72,
+     "y": 0.72
+    }
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.62
+     },
+     "estado": "geladeira creme com ímãs, fechada"
+    },
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "ponta da lista no chão junto à geladeira; 'a book?' acende com marca-texto amarelo no READ (chamada de volta do quadro 0)"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "caixas4",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.55
+     },
+     "estado": "4 caixinhas embrulhadas em fila no tampo, etiquetas WANT/NEED/WEAR/READ"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.55
+     },
+     "pose": "pulando",
+     "expressao": "animada",
+     "olhar": "caixas4",
+     "acao": "pula de caixinha em caixinha, uma por batida",
+     "estado": "pipoca do MESMO tamanho da espiga, boina_pintor, no tampo da mesa, sombra de contato",
+     "movimento": {
+      "de": {
+       "x": 0.52,
+       "y": 0.55
+      },
+      "para": {
+       "x": 0.58,
+       "y": 0.55
+      },
+      "velocidade": "media",
+      "easing": "salto"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WANT · NEED · WEAR · READ",
+      "pt": "QUER · PRECISA · VESTIR · LER"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "toc",
+     "em": 0.2
+    },
+    {
+     "som": "toc",
+     "em": 1.2
+    },
+    {
+     "som": "toc",
+     "em": 2.2
+    },
+    {
+     "som": "ding",
+     "em": 3.2
+    }
+   ],
+   "liga_com": "as 4 caixinhas caem no tampo uma por batida; no READ a câmera desce até o chão junto à geladeira",
+   "foco_espectador": "terço do meio (caixinhas) e, no fim, terço de baixo à direita: 'a book?' na ponta da lista (detalhe de rever)",
+   "pipo": {
+    "onde": "no tampo da mesa, à esquerda das caixinhas",
+    "reacao": "pula de caixa em caixa"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 16.91,
+   "fim": 19.83,
+   "fala": "The list turns into a talk, not a fight.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "aberta sobre a mesa entre os dois; a linha do celular circulada a caneta (o 'want')"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "caixas4",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.55
+     },
+     "estado": "4 caixinhas embrulhadas em fila no tampo, etiquetas WANT/NEED/WEAR/READ"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "sentada_escrevendo",
+     "expressao": "sorrindo",
+     "olhar": "pai",
+     "acao": "circula a linha do celular com a caneta",
+     "estado": "suéter verde-musgo #5E7A4A, coque, sentada à mesa"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.72
+     },
+     "pose": "sentado",
+     "expressao": "aliviado",
+     "olhar": "mae",
+     "acao": "senta ao lado e sorri",
+     "estado": "camisa xadrez vinho #8E2C3A, de pé"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.55
+     },
+     "pose": "aplaudindo",
+     "expressao": "feliz",
+     "olhar": "mae",
+     "acao": "bate palmas",
+     "estado": "pipoca do MESMO tamanho da espiga, boina_pintor, no tampo da mesa, sombra de contato"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "caneta_riscando",
+     "em": 0.3
+    },
+    {
+     "som": "palminhas_pipo",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T3, agora com os dois do mesmo lado da lista",
+   "foco_espectador": "terço do meio: a caneta circulando o celular na lista",
+   "pipo": {
+    "onde": "no tampo da mesa, entre os dois, fora dos corpos",
+    "reacao": "bate palmas"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 19.83,
+   "fim": 20.97,
+   "fala": "Because otherwise,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "cozinha_inverno",
+   "luz": "noite de inverno, luz amarela do lustre sobre a mesa, janela azul-escura com neve",
+   "elementos": [
+    {
+     "id": "geladeira",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.62
+     },
+     "estado": "geladeira creme com ímãs, fechada"
+    },
+    {
+     "id": "lista",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.78
+     },
+     "estado": "folha pautada escrita à mão (letra de criança, sem nome), desenrolada da mesa pelo chão até a geladeira; última linha, minúscula, junto à geladeira: 'a book?' (detalhe de rever)"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "mesa de cozinha de madeira, caneca e guardanapo"
+    },
+    {
+     "id": "caixas4",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.55
+     },
+     "estado": "4 caixinhas embrulhadas em fila no tampo, etiquetas WANT/NEED/WEAR/READ"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.72
+     },
+     "pose": "sentada_segurando",
+     "expressao": "chocada",
+     "olhar": "lista",
+     "acao": "segura o topo da lista; o queixo cai de novo",
+     "estado": "suéter verde-musgo #5E7A4A, coque, sentada à mesa"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.72
+     },
+     "pose": "em_pe_caneca",
+     "expressao": "assustado",
+     "olhar": "lista",
+     "acao": "caneca a meio caminho da boca, como no T1",
+     "estado": "camisa xadrez vinho #8E2C3A, de pé"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.55
+     },
+     "pose": "pensativo",
+     "expressao": "pensativa",
+     "olhar": "camera",
+     "acao": "olha a lista (esquerda), depois as 4 caixinhas (direita), bate no queixo ('hmm'); depois PULA, PISCA e faz o estouro da assinatura",
+     "estado": "pipoca do MESMO tamanho da espiga, boina_pintor, no tampo da mesa, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Four gifts: fair or too strict?",
+      "pt": "Quatro presentes: justo ou rígido demais?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.05
+    },
+    {
+     "som": "estouro",
+     "em": 0.55
+    }
+   ],
+   "liga_com": "corte seco de volta ao enquadramento do T1",
+   "foco_espectador": "terço do meio: a Pipo entre a lista e as 4 caixinhas, mesma composição do quadro 0",
+   "pipo": {
+    "onde": "no tampo da mesa (mesmo ponto do T1)",
+    "reacao": "pondera entre a lista e as caixinhas",
+    "gesto_final": "F3: olha a lista, depois as 4 caixinhas e bate no queixo ('hmm') (0-0,5 s), sem apontar para botões; F6 assinatura no último ~1 s: pula + pisca com o som estouro (assets/sfx/3-pop-sounds/pop2.ogg), mesmo canto"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Because otherwise,' emenda em 'your kid's Christmas list costs more than your rent.'; mesma cozinha, lista desenrolada até a geladeira, mãe de queixo caído e pai com a caneca, como no quadro 0"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "armários e parede vazios acima das cabeças (rostos entre y 0,34 e 0,48); longe da lista no chão e do detalhe 'a book?' (terço de baixo)"
+   }
+  }
+ ]
+}
