@@ -2,12 +2,11 @@
  "upload_sha256": "120c683088324130704186da8b55090b7cd8153e2a2068f8e5d33c1e07fc467f",
  "upload_pt_sha256": "9a60cbdfaeca17c8313eb8a039fc99d319475ab93a76ab3ffc2e756b9167dd02",
  "youtube": {
-  "via": "buffer",
-  "id": "6b1ec2d02efac0defc283ee3",
-  "horario": "2026-12-14T12:07:00-03:00",
-  "status": "agendado (buffer), PT pelo E-IDIOMA (upload_pt.mp4)",
-  "obs": "parte 2 de clue-01; comentario fixado PT pendente (Chrome)",
-  "conferido_1214": "12:2x: ainda nao aparece no Studio (Buffer 2/24h?); fixado PT pendente"
+  "via": "api_direta",
+  "id": "zbb9URZ21aA",
+  "horario": "2026-12-15T07:45:00-03:00",
+  "status": "agendado (API do YouTube, privado com publishAt)",
+  "obs": "comentario fixado EN pendente (API so depois de publico)"
  },
  "ig_fb": {
   "publicado": false,
@@ -16,5 +15,14 @@
   "video": "upload_pt.mp4"
  },
  "stories": "nao agendado (economia)",
- "yt_idioma": "pt"
+ "yt_idioma": "pt",
+ "falhas": [],
+ "youtube_buffer_antigo": {
+  "via": "buffer",
+  "id": "6b1ec2d02efac0defc283ee3",
+  "horario": "2026-12-14T12:07:00-03:00",
+  "status": "agendado (buffer), PT pelo E-IDIOMA (upload_pt.mp4)",
+  "obs": "parte 2 de clue-01; comentario fixado PT pendente (Chrome)",
+  "conferido_1214": "12:2x: ainda nao aparece no Studio (Buffer 2/24h?); fixado PT pendente"
+ }
 }
