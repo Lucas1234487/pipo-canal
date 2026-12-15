@@ -1,0 +1,29 @@
+# Backlog técnico do PipoPop (fila de trabalho, 15/12)
+
+Pedido do Lucas (15/12): "coloca na fila tudo que não foi feito ainda que a gente sabe que tem que fazer". Quem executa: a rotina "Pipo - backlog técnico" (e o Órion local quando sobrar limite). Ordem = prioridade. Um item por vez; ao terminar cada item: teste passando, commit (autor Lucas), marque `[x]` com data e commit aqui, push. Se o limite de uso estourar, o item em andamento fica `[~]` com uma linha de onde parou.
+
+Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trava_*.json ativas); nunca mudar regra de conteúdo decidida pelo Lucas; mudança de código sempre com teste em kit/testes/ ou kit2d/testes/.
+
+## A. Travas de código para as regras que só estão no papel (auditoria 1, 14/12)
+- [ ] A1. F6 assinatura da Pipo no fim (pula + pisca + som estouro): checagem em kit/guardrails.py ou kit/decupagem.py (último trecho tem a ação e o som). FALHA sem.
+- [ ] A2. Biblioteca de lugares: kit/decupagem.py dá FALHA se `lugar` não está em docs/sistema/BIBLIOTECA.md e não há `lugar_novo_motivo`; e conta lugar novo na semana (máx. 1).
+- [ ] A3. Centro livre / sem barras laterais: kit/decupagem.py dá FALHA para elemento tipo barra, cortina, moldura ou vinheta nas bordas.
+- [ ] A4. Spot the clue imparcial: checagem no roteiro (narrador sem "you'll think", "look closer", "olhe melhor", "você vai achar"; 3 suspeitos com tempo parecido ±20%; pista decisiva aparece 1 vez).
+- [ ] A5. Prova de crença: kit/gancho.py ou contrato exige `pauta.prova_crenca` com link em mito->verdade e polêmica.
+- [ ] A6. Aval: a produção confere docs/diretor/aval/<dia>.md; tema com "troca" não pode ser produzido (checagem simples em kit/guardrails.py).
+- [ ] A7. pipo_charme: guardrails dá FALHA se `pipo_charme` sem "ok" no aval do dia, ou se já houve outro na semana.
+
+## B. Operação (auditoria 3, 14/12)
+- [ ] B1. kit/tem_trabalho.py: lógica de D+1 da produção das 13:30 (hoje assume a madrugada) e bug de fuso UTC da trava.
+- [ ] B2. kit/buffer.py: respeitar o E-IDIOMA (dia PT = upload_pt e textos _pt no YouTube) e o fallback IG/FB com a cama (PAUTAS 15/12).
+- [ ] B3. Checagem diária do token do YouTube e da Meta (script barato que só testa e avisa pelo app do Claude se falhar).
+- [ ] B4. Atualizar menções a "12:30" para "13:30" nos prompts e docs (produção agora às 13:30).
+- [ ] B5. Os 7 testes antigos quebrados (test_vigia_manha_produz_pilar_faltando e 6 de test_idioma da grade de 07/12): atualizar para a grade CEDO + rodízio ou apagar se obsoletos.
+- [ ] B6. Comentários pela API da Meta (o token já tem instagram_manage_comments e pages_manage_engagement): responder e fixar IG/FB sem depender do Chrome.
+
+## C. Revisão completa dos MDs (pedido do Lucas)
+- [ ] C1. Ler TODOS os .md de docs/sistema/ e docs/diretor/ (menos handovers e arquivo/) e listar: regra desatualizada (ex.: "canal só em inglês" x E-IDIOMA; madrugada 03:37; Buffer como caminho principal do YouTube; E-MUSICA pausado), contradição entre arquivos, regra duplicada. Corrigir direto o que for factual; o que for decisão do Lucas vai para docs/diretor/auditoria_1212/4_revisao_mds.md como pergunta.
+- [ ] C2. Conferir que cada aprendizado dos reels (handover 0042 e docs/diretor/auditoria_1212) está em algum arquivo que a produção lê e tem trava (A) ou item de juiz.
+
+## D. Depende do Lucas
+- [ ] D1. Meta API para PUBLICAR: o token atual não tem instagram_content_publish nem pages_manage_posts. O Lucas gera um token novo com essas permissões; aí o fallback IG/FB sai pela API da Meta, não pelo Buffer.
