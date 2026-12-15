@@ -126,6 +126,28 @@ def test_render_9x16_nao_muda():
     assert "formato" not in ev and "tela" not in ev
 
 
+def test_foto_nitida_16x9_sem_desfoque():
+    """fundo_foto com "nitida": a foto inteira, sem camada desfocada (longo: o preparo 1920x1080 ja esta na imagem)."""
+    if not _tem_cairo():
+        return
+    from PIL import Image
+    w = _work("16:9")
+    im = Image.new("RGB", (1920, 1080), (0, 0, 0))
+    for x in range(0, 1920, 16):                           # listras de 8 px: o desfoque (raio ~17 px) as apagaria
+        for y in range(900, 1080):
+            for k in range(8):
+                im.putpixel((x + k, y), (255, 255, 255))
+    im.save(os.path.join(w, "foto.jpg"), quality=98)
+    cfg = json.load(open(os.path.join(w, "cenas.json")))
+    cfg["cenas"][1].update(nitida=True, parallax=False, vinheta=0, estilo="real")
+    cfg["cenas"][1]["elementos"] = []
+    json.dump(cfg, open(os.path.join(w, "cenas.json"), "w"))
+    assert _render(w, "--quadros", "100").returncode == 0
+    q = Image.open(os.path.join(w, "prev", "p0100.png")).convert("L").crop((600, 1040, 1300, 1075))
+    px = list(q.getdata())
+    assert max(px) - min(px) > 150, "listras borradas: a foto saiu desfocada"
+
+
 def test_qa_acusa_camera_fora_do_mundo_no_16x9():
     if not _tem_cairo():
         return

@@ -730,9 +730,9 @@ def _para_surface(im):
     return cairo.ImageSurface.create_for_data(memoryview(buf), cairo.FORMAT_ARGB32, w, h, w * 4), buf
 
 
-def _foto_camadas(arq, estilo, pal, foco):
+def _foto_camadas(arq, estilo, pal, foco, nitida=False):
     """Processa a foto uma vez por processo: camada de trás (desfocada) e da frente (nítida, máscara radial no foco)."""
-    ch = ("foto", arq, estilo, tuple(pal[0]), tuple(foco))
+    ch = ("foto", arq, estilo, tuple(pal[0]), tuple(foco), nitida)
     if ch in _CACHE:
         return _CACHE[ch]
     import os
@@ -742,8 +742,12 @@ def _foto_camadas(arq, estilo, pal, foco):
     if not os.path.exists(cam):
         raise SystemExit(f"fundo_foto: arquivo não encontrado: {cam}")
     im = Image.open(cam).convert("RGB")
-    if max(im.size) > 1600:
-        im.thumbnail((1600, 1600))
+    if max(im.size) > (2200 if nitida else 1600):
+        im.thumbnail((2200, 2200) if nitida else (1600, 1600))
+    if nitida:   # longo 16:9: a foto inteira, nítida, sem camada desfocada nem máscara (o preparo já está na imagem)
+        sf = _para_surface(im.convert("RGBA"))
+        _CACHE[ch] = (sf, sf, im.size)
+        return _CACHE[ch]
     bg, bg2, a1, a2, a3 = pal
     rgb = lambda c: tuple(int(v * 255) for v in c)
     if estilo == "duotone":   # sombras na cor da paleta, luzes no destaque: casa com o desenho
@@ -801,10 +805,12 @@ def foto(ctx, pal, t, o, seed=1):
     (z, fx, fy), de = _kb(o, u)
     para = o.get("kb_para", [1.18, 0.5, 0.45])
     foco = ((de[1] + para[1]) / 2, (de[2] + para[2]) / 2)
-    (tras, _), (frente, _), (iw, ih) = _foto_camadas(arq, estilo, pal, foco)
+    (tras, _), (frente, _), (iw, ih) = _foto_camadas(arq, estilo, pal, foco, bool(o.get("nitida")))
     dims = o.get("_mundo_dims")      # 16:9 "largo" (render2d grava em cada cena); sem ele = coluna, como sempre
     ctx.save(); ctx.new_path()
-    if o.get("parallax", True):
+    if o.get("nitida"):      # sem parallax e sem desfoque: só a foto (Ken Burns)
+        _pinta_camada(ctx, tras, iw, ih, z, fx, fy, dims)
+    elif o.get("parallax", True):
         dx, dy = fx - de[1], fy - de[2]
         _pinta_camada(ctx, tras, iw, ih, z * 0.97, de[1] + dx * 0.5, de[2] + dy * 0.5, dims)       # fundo devagar
         _pinta_camada(ctx, frente, iw, ih, z * 1.08, fx + dx * 0.5 + 0.004 * math.sin(t * 0.7), fy + dy * 0.5, dims)   # frente mais rápida
