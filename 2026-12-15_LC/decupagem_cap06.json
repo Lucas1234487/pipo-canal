@@ -27,12 +27,12 @@
    "folha_poses": "kit2d/poses.py"
   }
  ],
- "duracao_s": 483.06,
+ "duracao_s": 496.68,
  "trechos": [
   {
    "id": "C6T1",
-   "inicio": 462.42,
-   "fim": 467.73,
+   "inicio": 479.56,
+   "fim": 483.48,
    "fala": "So that's what's down there. Nobody took it",
    "enquadramento": "geral",
    "camera": {
@@ -53,48 +53,26 @@
    "elementos": [
     {
      "id": "m_cc_trincheira",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_trincheira.jpg",
-     "licenca_id": "m_cc_trincheira",
-     "recorte": "colagem: 1 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_trincheira",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "colagem: 2 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 2,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -141,8 +119,8 @@
   },
   {
    "id": "C6T2",
-   "inicio": 467.73,
-   "fim": 473.03,
+   "inicio": 483.48,
+   "fim": 489.68,
    "fala": "it impossible to keep, and since 1967 the",
    "enquadramento": "geral",
    "camera": {
@@ -163,48 +141,26 @@
    "elementos": [
     {
      "id": "m_cc_trincheira",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_trincheira.jpg",
-     "licenca_id": "m_cc_trincheira",
-     "recorte": "colagem: 1 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_trincheira",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "colagem: 2 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 2,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -238,8 +194,8 @@
   },
   {
    "id": "C6T3",
-   "inicio": 473.03,
-   "fim": 477.92,
+   "inicio": 489.68,
+   "fim": 493.66,
    "fala": "The projects that sound fake are the ones",
    "enquadramento": "medio",
    "camera": {
@@ -294,8 +250,8 @@
   },
   {
    "id": "C6T4",
-   "inicio": 477.92,
-   "fim": 483.06,
+   "inicio": 493.66,
+   "fim": 496.68,
    "fala": "Next: why does time seem to speed up",
    "enquadramento": "medio",
    "camera": {

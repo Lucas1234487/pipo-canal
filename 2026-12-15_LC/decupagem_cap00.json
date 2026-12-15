@@ -27,12 +27,12 @@
    "folha_poses": "kit2d/poses.py"
   }
  ],
- "duracao_s": 483.06,
+ "duracao_s": 496.68,
  "trechos": [
   {
    "id": "C0T1",
    "inicio": 0.0,
-   "fim": 6.47,
+   "fim": 7.78,
    "fala": "You'd swear this photo is fake. In 1943",
    "enquadramento": "geral",
    "camera": {
@@ -118,8 +118,8 @@
   },
   {
    "id": "C0T2",
-   "inicio": 6.47,
-   "fim": 10.29,
+   "inicio": 7.78,
+   "fim": 12.74,
    "fala": "The arsonists? Bats. Thousands of bats, working for",
    "enquadramento": "geral",
    "camera": {
@@ -185,8 +185,8 @@
   },
   {
    "id": "C0T3",
-   "inicio": 10.29,
-   "fim": 17.33,
+   "inicio": 12.74,
+   "fim": 20.57,
    "fala": "That's one of nine U.S. government projects that",
    "enquadramento": "geral",
    "camera": {
@@ -230,71 +230,38 @@
     },
     {
      "id": "m_camelo_1863",
-     "tipo": "midia",
-     "arquivo": "midia/m_camelo_1863.jpg",
-     "licenca_id": "m_camelo_1863",
-     "recorte": "colagem: 2 de 4, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 2,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_camelo_1863",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_orion_arte",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_arte.jpg",
-     "licenca_id": "m_orion_arte",
-     "recorte": "colagem: 3 de 4, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 3,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_arte",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_cc_planta",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_planta.jpg",
-     "licenca_id": "m_cc_planta",
-     "recorte": "colagem: 4 de 4, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 4,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_planta",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -341,8 +308,8 @@
   },
   {
    "id": "C0T4",
-   "inicio": 17.33,
-   "fim": 22.58,
+   "inicio": 20.57,
+   "fim": 25.96,
    "fala": "We'll count down from strange to stranger, and",
    "enquadramento": "medio",
    "camera": {
@@ -397,8 +364,8 @@
   },
   {
    "id": "C0T5",
-   "inicio": 22.58,
-   "fim": 28.54,
+   "inicio": 25.96,
+   "fim": 30.85,
    "fala": "Because number one is still out there right",
    "enquadramento": "geral",
    "camera": {
@@ -419,25 +386,14 @@
    "elementos": [
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -468,8 +424,8 @@
   },
   {
    "id": "C0T6",
-   "inicio": 28.54,
-   "fim": 33.43,
+   "inicio": 30.85,
+   "fim": 34.06,
    "fala": "So what is down there, and why did",
    "enquadramento": "geral",
    "camera": {
@@ -490,25 +446,14 @@
    "elementos": [
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {

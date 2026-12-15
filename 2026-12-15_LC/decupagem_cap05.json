@@ -27,12 +27,12 @@
    "folha_poses": "kit2d/poses.py"
   }
  ],
- "duracao_s": 483.06,
+ "duracao_s": 496.68,
  "trechos": [
   {
    "id": "C5T1",
-   "inicio": 402.33,
-   "fim": 404.72,
+   "inicio": 417.36,
+   "fim": 421.92,
    "fala": "Number one: Camp Century, Greenland, 1959",
    "enquadramento": "geral",
    "camera": {
@@ -53,25 +53,14 @@
    "elementos": [
     {
      "id": "m_cc_trincheira",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_trincheira.jpg",
-     "licenca_id": "m_cc_trincheira",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_trincheira",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -118,8 +107,8 @@
   },
   {
    "id": "C5T2",
-   "inicio": 404.72,
-   "fim": 408.77,
+   "inicio": 421.92,
+   "fim": 425.22,
    "fala": "The Army Corps of Engineers cut tunnels straight",
    "enquadramento": "geral",
    "camera": {
@@ -140,25 +129,14 @@
    "elementos": [
     {
      "id": "m_cc_trincheira",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_trincheira.jpg",
-     "licenca_id": "m_cc_trincheira",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_trincheira",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -189,8 +167,8 @@
   },
   {
    "id": "C5T3",
-   "inicio": 408.77,
-   "fim": 412.83,
+   "inicio": 425.22,
+   "fim": 429.07,
    "fala": "sheet, about a hundred and fifty miles from",
    "enquadramento": "geral",
    "camera": {
@@ -211,25 +189,14 @@
    "elementos": [
     {
      "id": "m_cc_trincheira",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_trincheira.jpg",
-     "licenca_id": "m_cc_trincheira",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_trincheira",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -243,8 +210,8 @@
   },
   {
    "id": "C5T4",
-   "inicio": 412.83,
-   "fim": 417.72,
+   "inicio": 429.07,
+   "fim": 435.05,
    "fala": "Twenty-six tunnels, almost two miles of them. The",
    "enquadramento": "geral",
    "camera": {
@@ -265,25 +232,14 @@
    "elementos": [
     {
      "id": "m_cc_planta",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_planta.jpg",
-     "licenca_id": "m_cc_planta",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_planta",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -314,8 +270,8 @@
   },
   {
    "id": "C5T5",
-   "inicio": 417.72,
-   "fim": 423.68,
+   "inicio": 435.05,
+   "fim": 441.22,
    "fala": "It had room for two hundred soldiers, and",
    "enquadramento": "geral",
    "camera": {
@@ -336,25 +292,14 @@
    "elementos": [
     {
      "id": "m_cc_reator",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_reator.jpg",
-     "licenca_id": "m_cc_reator",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_reator",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -381,8 +326,8 @@
   },
   {
    "id": "C5T6",
-   "inicio": 423.68,
-   "fim": 428.62,
+   "inicio": 441.22,
+   "fim": 445.47,
    "fala": "The public story was polar research. But there",
    "enquadramento": "geral",
    "camera": {
@@ -403,25 +348,14 @@
    "elementos": [
     {
      "id": "m_cc_planta",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_planta.jpg",
-     "licenca_id": "m_cc_planta",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_planta",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -460,8 +394,8 @@
   },
   {
    "id": "C5T7",
-   "inicio": 428.62,
-   "fim": 433.57,
+   "inicio": 445.47,
+   "fim": 451.61,
    "fala": "Project Iceworm: up to six hundred nuclear missiles",
    "enquadramento": "geral",
    "camera": {
@@ -482,25 +416,14 @@
    "elementos": [
     {
      "id": "m_cc_planta",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_planta.jpg",
-     "licenca_id": "m_cc_planta",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_planta",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -526,8 +449,8 @@
   },
   {
    "id": "C5T8",
-   "inicio": 433.57,
-   "fim": 439.89,
+   "inicio": 451.61,
+   "fim": 458.05,
    "fala": "So what stopped it? The ice itself. Ice",
    "enquadramento": "geral",
    "camera": {
@@ -548,25 +471,14 @@
    "elementos": [
     {
      "id": "m_cc_deformacao",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_deformacao.jpg",
-     "licenca_id": "m_cc_deformacao",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_deformacao",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -593,8 +505,8 @@
   },
   {
    "id": "C5T9",
-   "inicio": 439.89,
-   "fim": 446.21,
+   "inicio": 458.05,
+   "fim": 464.99,
    "fala": "The missile plan was dropped. By 1967, the",
    "enquadramento": "medio",
    "camera": {
@@ -649,8 +561,8 @@
   },
   {
    "id": "C5T10",
-   "inicio": 446.21,
-   "fim": 451.15,
+   "inicio": 464.99,
+   "fim": 468.99,
    "fala": "In April 2024, a NASA team was testing",
    "enquadramento": "geral",
    "camera": {
@@ -671,25 +583,14 @@
    "elementos": [
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -742,8 +643,8 @@
   },
   {
    "id": "C5T11",
-   "inicio": 451.15,
-   "fim": 456.1,
+   "inicio": 468.99,
+   "fim": 474.25,
    "fala": "over Greenland, not even looking for it. And",
    "enquadramento": "geral",
    "camera": {
@@ -764,25 +665,14 @@
    "elementos": [
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -822,8 +712,8 @@
   },
   {
    "id": "C5T12",
-   "inicio": 456.1,
-   "fim": 462.42,
+   "inicio": 474.25,
+   "fim": 479.56,
    "fala": "The tunnels of Camp Century, at least a",
    "enquadramento": "geral",
    "camera": {
@@ -844,25 +734,14 @@
    "elementos": [
     {
      "id": "m_cc_radar",
-     "tipo": "midia",
-     "arquivo": "midia/m_cc_radar.jpg",
-     "licenca_id": "m_cc_radar",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_cc_radar",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],

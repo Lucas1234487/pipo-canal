@@ -27,12 +27,12 @@
    "folha_poses": "kit2d/poses.py"
   }
  ],
- "duracao_s": 483.06,
+ "duracao_s": 496.68,
  "trechos": [
   {
    "id": "C4T1",
-   "inicio": 316.35,
-   "fim": 320.53,
+   "inicio": 329.2,
+   "fim": 335.12,
    "fala": "Number three is a dragonfly. A robot dragonfly",
    "enquadramento": "medio",
    "camera": {
@@ -107,8 +107,8 @@
   },
   {
    "id": "C4T2",
-   "inicio": 320.53,
-   "fim": 325.3,
+   "inicio": 335.12,
+   "fim": 338.99,
    "fala": "The CIA called it the Insectothopter. It weighed",
    "enquadramento": "medio",
    "camera": {
@@ -167,8 +167,8 @@
   },
   {
    "id": "C4T3",
-   "inicio": 325.3,
-   "fim": 330.07,
+   "inicio": 338.99,
+   "fim": 343.91,
    "fala": "paperclip, and a tiny engine running on a",
    "enquadramento": "medio",
    "camera": {
@@ -210,8 +210,8 @@
   },
   {
    "id": "C4T4",
-   "inicio": 330.07,
-   "fim": 337.46,
+   "inicio": 343.91,
+   "fim": 351.53,
    "fala": "A laser guided it. On a calm day",
    "enquadramento": "medio",
    "camera": {
@@ -270,8 +270,8 @@
   },
   {
    "id": "C4T5",
-   "inicio": 337.46,
-   "fim": 342.23,
+   "inicio": 351.53,
+   "fim": 355.48,
    "fala": "But any breeze over about five miles an",
    "enquadramento": "medio",
    "camera": {
@@ -350,8 +350,8 @@
   },
   {
    "id": "C4T6",
-   "inicio": 342.23,
-   "fim": 347.0,
+   "inicio": 355.48,
+   "fim": 360.04,
    "fala": "It never flew a mission, and today it",
    "enquadramento": "medio",
    "camera": {
@@ -413,8 +413,8 @@
   },
   {
    "id": "C4T7",
-   "inicio": 347.0,
-   "fim": 351.77,
+   "inicio": 360.04,
+   "fim": 365.75,
    "fala": "So far: a mailed baby, poison lunches, camels",
    "enquadramento": "medio",
    "camera": {
@@ -469,8 +469,8 @@
   },
   {
    "id": "C4T8",
-   "inicio": 351.77,
-   "fim": 356.54,
+   "inicio": 365.75,
+   "fim": 370.56,
    "fala": "a robot bug. Things kept getting smaller. Number",
    "enquadramento": "medio",
    "camera": {
@@ -512,8 +512,8 @@
   },
   {
    "id": "C4T9",
-   "inicio": 356.54,
-   "fim": 363.58,
+   "inicio": 370.56,
+   "fim": 379.35,
    "fala": "In 1958, right after Sputnik, physicists at General",
    "enquadramento": "geral",
    "camera": {
@@ -534,25 +534,14 @@
    "elementos": [
     {
      "id": "m_orion_arte",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_arte.jpg",
-     "licenca_id": "m_orion_arte",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_arte",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -599,8 +588,8 @@
   },
   {
    "id": "C4T10",
-   "inicio": 363.58,
-   "fim": 367.99,
+   "inicio": 379.35,
+   "fim": 384.46,
    "fala": "Not a rocket. Bombs. Small nuclear blasts, one",
    "enquadramento": "geral",
    "camera": {
@@ -621,48 +610,26 @@
    "elementos": [
     {
      "id": "m_orion_pulso",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_pulso.jpg",
-     "licenca_id": "m_orion_pulso",
-     "recorte": "colagem: 1 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_pulso",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_orion_config",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_config.jpg",
-     "licenca_id": "m_orion_config",
-     "recorte": "colagem: 2 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 2,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_config",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -689,8 +656,8 @@
   },
   {
    "id": "C4T11",
-   "inicio": 367.99,
-   "fim": 372.4,
+   "inicio": 384.46,
+   "fim": 389.38,
    "fala": "behind a giant pusher plate, with shock absorbers",
    "enquadramento": "geral",
    "camera": {
@@ -711,48 +678,26 @@
    "elementos": [
     {
      "id": "m_orion_pulso",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_pulso.jpg",
-     "licenca_id": "m_orion_pulso",
-     "recorte": "colagem: 1 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_pulso",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
      "id": "m_orion_config",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_config.jpg",
-     "licenca_id": "m_orion_config",
-     "recorte": "colagem: 2 de 2, 1 s cada",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 2,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_config",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -766,8 +711,8 @@
   },
   {
    "id": "C4T12",
-   "inicio": 372.4,
-   "fim": 375.15,
+   "inicio": 389.38,
+   "fim": 392.5,
    "fala": "The team's motto was Saturn by 1970",
    "enquadramento": "geral",
    "camera": {
@@ -788,25 +733,14 @@
    "elementos": [
     {
      "id": "m_orion_arte",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_arte.jpg",
-     "licenca_id": "m_orion_arte",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_arte",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -833,8 +767,8 @@
   },
   {
    "id": "C4T13",
-   "inicio": 375.15,
-   "fim": 381.83,
+   "inicio": 392.5,
+   "fim": 399.27,
    "fala": "A Pentagon research agency, ARPA, paid for the",
    "enquadramento": "geral",
    "camera": {
@@ -855,25 +789,14 @@
    "elementos": [
     {
      "id": "m_orion_maquete",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_maquete.jpg",
-     "licenca_id": "m_orion_maquete",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_maquete",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     }
    ],
@@ -900,8 +823,8 @@
   },
   {
    "id": "C4T14",
-   "inicio": 381.83,
-   "fim": 386.95,
+   "inicio": 399.27,
+   "fim": 403.06,
    "fala": "But it could never be tested for real",
    "enquadramento": "geral",
    "camera": {
@@ -922,25 +845,14 @@
    "elementos": [
     {
      "id": "m_orion_arte",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_arte.jpg",
-     "licenca_id": "m_orion_arte",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.46,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_arte",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -987,8 +899,8 @@
   },
   {
    "id": "C4T15",
-   "inicio": 386.95,
-   "fim": 392.08,
+   "inicio": 403.06,
+   "fim": 408.73,
    "fala": "on nuclear tests in the atmosphere grounded it",
    "enquadramento": "geral",
    "camera": {
@@ -1009,25 +921,14 @@
    "elementos": [
     {
      "id": "m_orion_arte",
-     "tipo": "midia",
-     "arquivo": "midia/m_orion_arte.jpg",
-     "licenca_id": "m_orion_arte",
-     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "tipo": "objeto",
      "plano": "fundo",
      "camada": 1,
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.12,
-       "x": 0.54,
-       "y": 0.48
-      },
-      "velocidade": "lenta",
-      "easing": "linear"
+     "estado": "CRIADO no kit 2D (cartao de texto; a midia livre nao baixou, Wikimedia 429): m_orion_arte",
+     "escala": 0.7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
      }
     },
     {
@@ -1061,8 +962,8 @@
   },
   {
    "id": "C4T16",
-   "inicio": 392.08,
-   "fim": 397.2,
+   "inicio": 408.73,
+   "fim": 412.38,
    "fala": "A ship that rides on bombs is hard",
    "enquadramento": "medio",
    "camera": {
@@ -1104,8 +1005,8 @@
   },
   {
    "id": "C4T17",
-   "inicio": 397.2,
-   "fim": 402.33,
+   "inicio": 412.38,
+   "fim": 417.36,
    "fala": "never just a plan on paper. It was",
    "enquadramento": "medio",
    "camera": {
