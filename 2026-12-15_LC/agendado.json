@@ -1,7 +1,10 @@
 {
  "youtube": {
-  "via": "pendente_api",
-  "horario": "2026-12-15T11:00:00-03:00"
+  "via": "api_direta",
+  "id": "hfZcknhtOLg",
+  "horario": "2026-12-15T11:00:00-03:00",
+  "status": "agendado (API do YouTube, privado com publishAt)",
+  "obs": "comentario fixado EN pendente (API so depois de publico)"
  },
  "ig_fb": {
   "publicado": false,
@@ -13,5 +16,10 @@
   "publicada": false,
   "motivo": "espera Chrome",
   "arquivo": "faixa_pt.mp3"
+ },
+ "falhas": [],
+ "youtube_buffer_antigo": {
+  "via": "pendente_api",
+  "horario": "2026-12-15T11:00:00-03:00"
  }
 }
