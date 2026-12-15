@@ -1,0 +1,64 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Dá bolo pro seu filho na festa e espera a bomba de açúcar.",
+   "ouvido": "Dá bolo pro seu filho na festa e espera a bomba de açúcar.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Uma fatia, e o Leo sobe pelas paredes.",
+   "ouvido": "Uma fatia, e o Leo sobe pelas paredes.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Todo pai aqui já viu isso.",
+   "ouvido": "Todo pai aqui já viu isso.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Mas em teste às cegas, com açúcar ou falso, deu tudo igual.",
+   "ouvido": "Mas em teixas cegas com açúcar ou falso deu tudo igual.",
+   "suspeitas": [
+    {
+     "palavra": "teste",
+     "ouvido": "teixas"
+    },
+    {
+     "palavra": "as",
+     "ouvido": "teixas"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Aí disseram pras mães: ele tomou açúcar. Era falso.",
+   "ouvido": "Aí disseram pras mães, ele tomou açúcar, era falso.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Elas viram um filho mais agitado.",
+   "ouvido": "Elas viram um filho mais agitado.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Não é o bolo. É a festa.",
+   "ouvido": "Não é o bolo, é a festa!",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "Mesmo assim, todo aniversário, alguém diz:",
+   "ouvido": "Mesmo assim todo aniversário alguém diz.",
+   "suspeitas": []
+  }
+ ]
+}

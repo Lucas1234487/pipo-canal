@@ -1,0 +1,179 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Ava: warm family/psychology voice, a parent talking to a parent; not a series short, so no Andrew. Last C's were Christopher (13) and Andrew (14); 15_M used Brian. PT: Francisca, clear, only Portuguese (no foreign-phonetics risk); Thalita was 15_M.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "misto",
+ "estilo_motivo": "Flat 'misto' party set (bandeirinhas, buffet table) reads instantly as a birthday party; last C's were aquarela (13) and quadro_investigacao (14). Full-width screen, centro livre, no side bars, no curtains, no vignette.",
+ "acessorio_pipo": "nenhum (misto has no default hat; no new accessory: a party hat would be new code)",
+ "lugar": "festa_firma (kit2d/misto_cen.py / kit2d/moldes/C.py, biblioteca fixa): bandeirinhas, buffet table; small new props only: birthday cake with candles, paper plates, balloons, a clipboard 'BLIND TEST' card",
+ "tema": "Myth -> truth told as a story (AN2/AN2b/AN9): at a birthday party, mom Dana watches her son Leo go wild after one slice of cake: the sugar rush. Blind studies find sugar doesn't change kids' behavior; moms told their son had sugar (it was a placebo) saw a wilder kid. It's not the cake, it's the party.",
+ "titulo": "Your kid's 'sugar rush' isn't the sugar",
+ "titulo_pt": "A 'bomba de açúcar' do seu filho não é o açúcar",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#SugarRush",
+  "#ParentingMyths",
+  "#MythBusting"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#Açúcar",
+  "#MitoOuVerdade",
+  "#Pais"
+ ],
+ "angulo": "First C told fully as a party story with a placebo twist: the myth is built for ~42% (cake, kid off the walls, every parent agrees), then the blind test and the mothers fooled by a fake 'sugar' drink break it dry. No previous video of ours used a placebo/expectation twist.",
+ "aposta": "evolucao",
+ "pauta": {
+  "tema": "Sugar makes kids hyper (myth) -> blind studies show no effect; parents' expectation and the party itself explain it",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "aval 2026-12-16 (rodada de pautas 15/12): JAMA 1995 meta-analysis (PubMed 7474248), Live Science, Medical News Today 2020, PBS, APS, Big Think",
+   "sinal": "universal parent saying ('sugar rush'); recurring myth piece every holiday season; December = birthday/Christmas party sweets; aval ok"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem": "the parent who says 'no sugar, or he'll be bouncing off the walls'",
+  "pra_quem_manda": "the parent who says 'no sugar, or he'll be bouncing off the walls' (and blocks the cake table at every party)",
+  "pedido_pipo": "back in the frame-0 framing at the party table, Pipo stands next to the cake, looks at the camera, raises an eyebrow and taps the 'SUGAR RUSH' sign; screen: 'Who taught you this one?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0 the juice cup in front of Leo already has a tiny 'SUGAR-FREE' label: he was wild before any sugar; it is paid when the camera passes the cup on line 7"
+ },
+ "motor_gancho": "crença desmontada com prova (mito construído com 3 provas -> teste às cegas + placebo das mães)",
+ "story_loop": [
+  {
+   "em_jogo": "the birthday cake every parent blames: is the party ruined by sugar?",
+   "grande_pergunta": "Is it really the sugar making Leo bounce off the walls, or something else?",
+   "finta": "one slice and he's off the walls, every parent at the party has seen it; it looks settled: it's the sugar",
+   "paga": "in blind tests kids acted the same with sugar or a fake; moms told 'he had sugar' (it was fake) saw a wilder kid: it's the party, not the cake",
+   "novo_gancho": "'Still, every birthday, someone says:' -> 'Give your kid cake at a party and watch the sugar rush hit.'",
+   "ate_s": 22
+  }
+ ],
+ "loop": [
+  "Still, every birthday, someone says:",
+  "Give your kid cake at a party and watch the sugar rush hit."
+ ],
+ "tela_final": {
+  "en": "Who taught you this one?",
+  "pt": "Quem te ensinou essa?"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 1",
+   "en": "SUGAR RUSH",
+   "pt": "BOMBA DE AÇÚCAR"
+  },
+  {
+   "quando": "linha 2",
+   "en": "1 SLICE",
+   "pt": "1 FATIA"
+  },
+  {
+   "quando": "linha 4",
+   "en": "BLIND TEST: SUGAR OR FAKE?",
+   "pt": "TESTE ÀS CEGAS: AÇÚCAR OU FALSO?"
+  },
+  {
+   "quando": "linha 4 (fim)",
+   "en": "NO DIFFERENCE",
+   "pt": "NENHUMA DIFERENÇA"
+  },
+  {
+   "quando": "linha 5",
+   "en": "IT WAS FAKE",
+   "pt": "ERA FALSO"
+  },
+  {
+   "quando": "linha 7",
+   "en": "IT'S THE PARTY",
+   "pt": "É A FESTA"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Who taught you this one?",
+   "pt": "Quem te ensinou essa?"
+  }
+ ],
+ "unidades": "nenhuma unidade/dinheiro na fala",
+ "cast_previsto": [
+  "dana (mom, adult, frame 0 face: wide eyes, hand over mouth, holding a paper plate with a cake slice)",
+  "marcus (another parent, adult, nods 'it's the sugar', then holds the clipboard in the turn)",
+  "leo (kid, crianca, Dana's son: party hat, bouncing; never a cute/charm close-up, always mid shot)",
+  "pipo (never speaks)"
+ ],
+ "lines": [
+  {
+   "text": "Give your kid cake at a party and watch the sugar rush hit.",
+   "pause": 0.1,
+   "shot": "FRAME 0, festa_firma: mom Dana, eyes huge, hand over mouth, a cake slice on her paper plate; behind her Leo mid-air on a chair, arms up, party hat flying; juice cup on the table with a tiny 'SUGAR-FREE' label; Pipo on the buffet table by the cake, eyebrow down, side-eye, half step back (doubts); 'SUGAR RUSH'"
+  },
+  {
+   "text": "One slice, and Leo's off the walls.",
+   "pause": 0.1,
+   "shot": "Leo zooms around the table in a loop, balloons bob in his wake; '1 SLICE'; Dana drops her fork; Pipo leans in, head tilted (proof)"
+  },
+  {
+   "text": "Every parent here has seen it.",
+   "pause": 0.12,
+   "shot": "Marcus and Dana nod together, arms crossed, 'yep'; Pipo looks from them to the cake and nods slowly, almost convinced"
+  },
+  {
+   "text": "But in blind tests, sugar or fake, kids acted the same.",
+   "pause": 0.1,
+   "shot": "hard cut, same party: Marcus flips a clipboard 'BLIND TEST: SUGAR OR FAKE?' with two identical cups; stamp 'NO DIFFERENCE'; Pipo's eyes go huge, treme, POPS into popcorn (peak ~9.5 s)"
+  },
+  {
+   "text": "Then moms were told: he had sugar. It was fake.",
+   "pause": 0.1,
+   "shot": "Dana holds a cup labeled 'SUGAR'; the label peels off: 'FAKE'; 'IT WAS FAKE'; popcorn Pipo hops onto the cup rim"
+  },
+  {
+   "text": "They saw a wilder kid.",
+   "pause": 0.1,
+   "shot": "Dana squints at Leo who is just standing there calmly; in her thought bubble he is a tornado; Pipo covers her mouth, laughing"
+  },
+  {
+   "text": "It's not the cake. It's the party.",
+   "pause": 0.1,
+   "shot": "camera pans across the party: balloons, music notes, other kids' silhouettes running in the background, the juice cup with the 'SUGAR-FREE' label (rewatch detail); 'IT'S THE PARTY'; Pipo dances on the table"
+  },
+  {
+   "text": "Still, every birthday, someone says:",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: Dana's eyes widening again, Leo mid-air; Pipo next to the cake taps the 'SUGAR RUSH' sign and raises an eyebrow at camera; screen 'Who taught you this one?'; signature pula + pisca + estouro; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (quadro 0: Dana chocada + Leo no ar na festa; 1ª fala com 'your', o mito, sem número)",
+  "2": "SIM (pra_quem: o pai/mãe do 'no sugar, he'll be off the walls'; título 'Your kid's sugar rush')",
+  "3": "SIM ('But' em ~9,7 s estimado, estouro no pico; C como história: Dana, Leo, festa; virada placebo)",
+  "4": "SIM (mito 3 provas -> but teste cego -> then placebo das mães -> so: é a festa)",
+  "5": "SIM (loop 'Still, every birthday, someone says:' -> 1ª fala; assinatura pula+pisca+estouro no T8; não é série, sem cartão F7)",
+  "6": "SIM (JAMA 1995 + Hoover & Milich 1994 via Medical News Today e Live Science; fala não exagera: 'acted the same', 'they saw')",
+  "7": "SIM (39 caracteres; a fala entrega que não é o açúcar)",
+  "8": "SIM (sem verbo de pedido; Pipo não fala; sem TDAH nem conselho médico; sem carimbo da série)",
+  "revisoes": 1,
+  "revisao": "1ª fala sem 2ª pessoa (FALHA do gancho.py) -> 'Give your kid...'; fala 3 encurtada para o pico ficar até 10 s"
+ }
+}

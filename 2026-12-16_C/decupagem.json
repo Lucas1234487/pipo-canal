@@ -1,0 +1,983 @@
+{
+ "pilar": "C",
+ "duracao_s": 21.0,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "dana",
+   "nome": "Dana (mom)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "blusa coral #F26B5B, calça jeans #2B3A67, cabelo castanho preso",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "marcus",
+   "nome": "Marcus (parent)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.02,
+   "roupa": "camisa xadrez verde-água #2EA39A, calça cáqui, óculos",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "leo",
+   "nome": "Leo (Dana's son)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.6,
+   "roupa": "camiseta amarela #F2C14E, bermuda azul-marinho, chapéu de festa listrado",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.28,
+   "roupa": "espiga amarela padrão, sem acessório (estilo misto); vira pipoca no estouro e segue pipoca",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.41,
+   "fala": "Give your kid cake at a party and watch the sugar rush hit.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "leo",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.62
+     },
+     "pose": "pulando_bracos_para_cima",
+     "expressao": "eufórico",
+     "olhar": "teto",
+     "estado_extra": "no ar, acima da cadeira, chapéu de festa voando"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.8
+     },
+     "pose": "mao_na_boca",
+     "expressao": "chocada",
+     "olhar": "leo"
+    },
+    {
+     "id": "copo_suco",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "estado": "copo de suco no tampo, etiqueta minúscula 'SUGAR-FREE' (detalhe de rever)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "estado": "bolo de aniversário com velas acesas, uma fatia faltando, no tampo da mesa do bufê"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "meio_passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "bolo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SUGAR RUSH: THE CAKE DID IT",
+      "pt": "BOMBA DE AÇÚCAR: FOI O BOLO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; emenda com o fim do loop (mesmo enquadramento)",
+   "foco_espectador": "rosto chocado da Dana (meio, à direita) e o Leo no ar (terço do meio, à esquerda); o copo 'SUGAR-FREE' já está no tampo",
+   "pipo": {
+    "onde": "no tampo da mesa do bufê, à direita do bolo",
+    "reacao": "sobrancelha baixa, olhar de lado, meio passo para trás (duvida)"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "faixa da frente da mesa/chão, abaixo dos rostos, longe da pílula de texto no alto"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.41,
+   "fim": 5.77,
+   "fala": "One slice, and Leo's off the walls.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "leo",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.78
+     },
+     "pose": "correndo",
+     "expressao": "eufórico",
+     "olhar": "frente",
+     "movimento": {
+      "de": {
+       "x": 0.15,
+       "y": 0.78
+      },
+      "para": {
+       "x": 0.45,
+       "y": 0.78
+      },
+      "velocidade": "rapida",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "garfo_caindo",
+     "expressao": "boquiaberta",
+     "olhar": "leo"
+    },
+    {
+     "id": "bolo",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "estado": "bolo de aniversário com velas acesas, uma fatia faltando, no tampo da mesa do bufê"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "leo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1 SLICE",
+      "pt": "1 FATIA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.3
+    },
+    {
+     "som": "pop",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesma festa; a câmera abre e acompanha o Leo correndo",
+   "foco_espectador": "o Leo cruzando a tela no terço de baixo, da esquerda para o centro",
+   "pipo": {
+    "onde": "no tampo, à direita do bolo",
+    "reacao": "se aproxima e inclina a cabeça (prova)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede com bandeirinhas acima das cabeças, abaixo da pílula '1 SLICE'"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.77,
+   "fim": 7.6,
+   "fala": "Every parent here has seen it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "marcus",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "convicto",
+     "olhar": "camera"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.8
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "convicta",
+     "olhar": "camera"
+    },
+    {
+     "id": "bolo",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "estado": "bolo de aniversário com velas acesas, uma fatia faltando, no tampo da mesa do bufê"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "acenando_cabeca",
+     "expressao": "quase_convencida",
+     "olhar": "dana"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "mesmo quadro do T1, os dois pais lado a lado",
+   "foco_espectador": "os dois pais concordando, no meio da tela",
+   "pipo": {
+    "onde": "no tampo, à direita",
+    "reacao": "concorda devagar, quase convencida"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "faixa da frente da mesa/chão, abaixo dos rostos, longe da pílula de texto no alto"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 7.6,
+   "fim": 11.06,
+   "fala": "But in blind tests, sugar or fake, kids acted the same.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.55
+    }
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "marcus",
+     "tipo": "personagem",
+     "escala": 1.02,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "segurando_prancheta",
+     "expressao": "sério",
+     "olhar": "camera"
+    },
+    {
+     "id": "prancheta",
+     "tipo": "objeto",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.55
+     },
+     "estado": "cartão 'BLIND TEST' com dois copos iguais desenhados"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "em_pe",
+     "expressao": "surpresa",
+     "olhar": "prancheta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "pulando",
+     "expressao": "espanto",
+     "olhar": "prancheta",
+     "forma": "estoura"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BLIND TEST: SUGAR OR FAKE?",
+      "pt": "TESTE ÀS CEGAS: AÇÚCAR OU FALSO?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "NO DIFFERENCE",
+      "pt": "NENHUMA DIFERENÇA"
+     },
+     "em": 2.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte_seco",
+     "em": 0.0
+    },
+    {
+     "som": "estouro",
+     "em": 0.3
+    },
+    {
+     "som": "carimbo",
+     "em": 2.6
+    }
+   ],
+   "liga_com": "corte seco no 'But', mesma festa; o Marcus levanta a prancheta",
+   "foco_espectador": "a prancheta 'BLIND TEST' (meio, à esquerda) e a Pipo estourando à direita",
+   "pipo": {
+    "onde": "no tampo, à direita",
+    "reacao": "olhos enormes, treme e ESTOURA em pipoca (pico ~10 s)"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "faixa da frente da mesa/chão, abaixo dos rostos, longe da pílula de texto no alto"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.06,
+   "fim": 14.64,
+   "fala": "Then moms were told: he had sugar. It was fake.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.6,
+     "y": 0.62
+    }
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "segurando_copo",
+     "expressao": "confiante",
+     "olhar": "copo"
+    },
+    {
+     "id": "copo_sugar",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "copo na mão da Dana; etiqueta 'SUGAR' descola e revela 'FAKE'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.9
+     },
+     "pose": "em_pe",
+     "expressao": "rindo",
+     "olhar": "copo_sugar",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "IT WAS FAKE",
+      "pt": "ERA FALSO"
+     },
+     "em": 2.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_rasgando",
+     "em": 2.1
+    }
+   ],
+   "liga_com": "zoom fecha na Dana e no copo que ela pegou da mesa",
+   "foco_espectador": "a etiqueta do copo descolando (meio da tela)",
+   "pipo": {
+    "onde": "no tampo, à direita, fora do corpo da Dana",
+    "reacao": "pipoca pula, ri"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "faixa da frente da mesa/chão, abaixo dos rostos, longe da pílula de texto no alto"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 14.64,
+   "fim": 16.28,
+   "fala": "They saw a wilder kid.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "leo",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "em_pe",
+     "expressao": "calmo",
+     "olhar": "bolo"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.8
+     },
+     "pose": "olhos_apertados",
+     "expressao": "desconfiada",
+     "olhar": "leo"
+    },
+    {
+     "id": "balao_pensamento",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.38
+     },
+     "estado": "balão de pensamento da Dana com o Leo-tornado rabiscado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "tapando_boca",
+     "expressao": "rindo",
+     "olhar": "dana",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.4
+    }
+   ],
+   "liga_com": "volta ao médio do T1; o Leo agora parado",
+   "foco_espectador": "contraste: Leo parado (esquerda) x tornado no balão (alto, meio)",
+   "pipo": {
+    "onde": "no tampo, à direita",
+    "reacao": "tapa a boca rindo"
+   },
+   "legenda": {
+    "y": 0.16,
+    "motivo": "topo, acima do balao de pensamento e das cabecas (T6: legenda baixo -> topo)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 16.28,
+   "fim": 18.59,
+   "fala": "It's not the cake. It's the party.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.35,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "silhuetas_criancas",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 0.5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "silhuetas de crianças correndo no fundo, sem rosto"
+    },
+    {
+     "id": "copo_suco",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "estado": "copo de suco no tampo, etiqueta minúscula 'SUGAR-FREE' (detalhe de rever)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "estado": "bolo de aniversário com velas acesas, uma fatia faltando, no tampo da mesa do bufê"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "dancando",
+     "expressao": "feliz",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "IT'S THE PARTY",
+      "pt": "É A FESTA"
+     },
+     "em": 1.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "a câmera abre e passa pela mesa: balões, música, o copo 'SUGAR-FREE'",
+   "foco_espectador": "o copo com 'SUGAR-FREE' no tampo (terço de baixo, centro-esquerda): detalhe de rever",
+   "pipo": {
+    "onde": "no tampo, à direita",
+    "reacao": "dança na mesa"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "Leo corre na faixa baixa; legenda no espaco vazio acima das cabecas, abaixo da pilula (T7: legenda baixo -> topo)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 18.59,
+   "fim": 21.0,
+   "fala": "Still, every birthday, someone says:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "festa_firma",
+   "luz": "tarde, luz quente de festa",
+   "elementos": [
+    {
+     "id": "baloes",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.42
+     },
+     "estado": "três balões coloridos presos na cadeira, balançando"
+    },
+    {
+     "id": "leo",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.62
+     },
+     "pose": "pulando_bracos_para_cima",
+     "expressao": "eufórico",
+     "olhar": "teto"
+    },
+    {
+     "id": "dana",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.8
+     },
+     "pose": "mao_na_boca",
+     "expressao": "chocada",
+     "olhar": "leo"
+    },
+    {
+     "id": "copo_suco",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "estado": "copo de suco no tampo, etiqueta minúscula 'SUGAR-FREE' (detalhe de rever)"
+    },
+    {
+     "id": "bolo",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "estado": "bolo de aniversário com velas acesas, uma fatia faltando, no tampo da mesa do bufê"
+    },
+    {
+     "id": "placa_sugar_rush",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6.5,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.83
+     },
+     "estado": "plaquinha 'SUGAR RUSH' espetada no bolo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.86
+     },
+     "pose": "apontando",
+     "expressao": "sobrancelha_levantada",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Who taught you this one?",
+      "pt": "Quem te ensinou essa?"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 1.4
+    }
+   ],
+   "liga_com": "volta ao enquadramento exato do T1",
+   "foco_espectador": "a Pipo batendo na placa 'SUGAR RUSH' (direita, terço de baixo)",
+   "pipo": {
+    "onde": "no tampo, à direita do bolo",
+    "reacao": "olha para a câmera e levanta a sobrancelha",
+    "gesto_final": "bate na placa 'SUGAR RUSH' e levanta a sobrancelha para a câmera; assinatura: pula + pisca + estouro no mesmo canto"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'someone says:' emenda em 'Give your kid cake...'; Dana e Leo voltam às poses do quadro 0, mesmo enquadramento"
+   },
+   "legenda": {
+    "y": 0.7,
+    "motivo": "faixa da frente da mesa/chão, abaixo dos rostos, longe da pílula de texto no alto"
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Give your kid cake at a party and watch the sugar rush hit.",
+   "ouvido": "Give your kid kick at a party and watch the sugar rush hit.",
+   "suspeitas": [
+    {
+     "palavra": "cake",
+     "ouvido": "kick"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "One slice, and Leo's off the walls.",
+   "ouvido": "One slice and leos off the walls.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Every parent here has seen it.",
+   "ouvido": "Every parent here has seen it.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "But in blind tests, sugar or fake, kids acted the same.",
+   "ouvido": "But in blind tests, sugar or fake, kids acted the same.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Then moms were told: he had sugar. It was fake.",
+   "ouvido": "Then moms were told, he had sugar, it was fake.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "They saw a wilder kid.",
+   "ouvido": "They saw a wilder kid.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "It's not the cake. It's the party.",
+   "ouvido": "It's not the cake. It's the party.",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "Still, every birthday, someone says:",
+   "ouvido": "Still, every birthday someone says.",
+   "suspeitas": []
+  }
+ ]
+}
