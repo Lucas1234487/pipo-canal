@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 13/12 10:18; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 15/12 10:01; não editar)
 
 ## Agora
-- produzir: - · agendar: ['2026-12-13_M'] · trava ativa: False · comentários pendentes: 42
+- produzir: ['2026-12-15_M', '2026-12-15_H'] · agendar: - · trava ativa: False · comentários pendentes: 41
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,31 +10,12 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-06_C | Marie Curie: os cadernos dela ainda são radioativos, mais de | seguro | 7.9 | APROVA | sim |
-| 2026-12-06_M | 12.12 de 12/12/2026 e as promoções de Natal; o carrinho chei | seguro | 7.0 | APROVA | sim |
-| 2026-12-07_C | Reindeer eyes are gold in summer and turn deep blue in winte | - | 6.4 | APROVA | sim |
-| 2026-12-07_H | The Voynich Manuscript: 600 years unreadable, and a 2026 stu | - | 8.4 | APROVA | sim |
-| 2026-12-07_M | The Christmas pickle: the 'old German tradition' that almost | - | 7.4 | APROVA | sim |
-| 2026-12-08_C | You can't tickle yourself: the cerebellum cancels the touch  | - | 6.6 | CORRIGE | sim |
-| 2026-12-08_H | Could you survive the 1911 race to the South Pole? Your own  | - | - | APROVA | sim |
-| 2026-12-08_M | Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas  | - | - | APROVA | sim |
-| 2026-12-09_C | Voyager 1 just crossed one light-day from Earth (Nov 18, 202 | - | 7.2 | APROVA | sim |
-| 2026-12-09_H | The Great Emu War (Western Australia, Nov 2 - Dec 10, 1932): | - | - | APROVA | sim |
-| 2026-12-09_M | Brazil's Christmas 'Pix table' scam: send 10, get 100 back.  | - | - | APROVA | sim |
-| 2026-12-10_C | Confetti illusion (Novick & Kitaoka, extension of Munker 197 | - | 8.8 | APROVA | sim |
-| 2026-12-10_H | Agatha Christie's 11-day disappearance (Dec 3-14, 1926): car | - | 8.2 | APROVA | sim |
-| 2026-12-10_M | Cats vs. the Christmas tree: almost one in three cat owners  | - | 5.8 | APROVA | sim |
-| 2026-12-11_C | Why fresh cranberries bounce: four air pockets inside; soft  | - | 3.6 | APROVA | sim |
-| 2026-12-11_H | Could you survive 15 months stranded on 'Ata? Six Tongan sch | - | 8.0 | APROVA | sim |
-| 2026-12-11_M | Those red 'petals'? They're not petals. | - | 5.4 | APROVA | sim |
-| 2026-12-12_C | The Geminids, which peak Sunday night Dec 13 into Monday Dec | - | 6.0 | APROVA | sim |
-| 2026-12-12_M | Brazil's amigo secreto (Secret Santa): names are drawn in se | - | 5.2 | APROVA | sim |
-| 2026-12-13_C | The earliest sunset of the year comes ~2 weeks BEFORE the wi | - | 6.4 | APROVA | NÃO |
-| 2026-12-13_H | Everyone blames the nervous one. Wrong? | - | 6.4 | CORRIGE | sim |
-| 2026-12-13_M | When to open presents: Christmas Eve vs Christmas morning. I | - | 6.2 | APROVA | NÃO |
-| 2026-12-14_C | Who took the pie? The snow knows | - | 6.0 | CORRIGE | sim |
 
 ## Pedidos do Lucas (prioridade)
+- 15/12 (Lucas): **IG/FB: Chrome primeiro, Buffer se falhar.** A janela das 12h tenta o Chrome (áudio em alta). O que ela não publicar fica `"ig_fb": {"publicado": false, "motivo": "janela falhou: <erro>"}`; a PRODUÇÃO das 13:30 (passo de agendar, antes de produzir) pega toda pasta de HOJE ou de dias anteriores nesse estado e agenda IG e FB pelo Buffer com a versão PT COM a nossa cama (a mesma do YouTube PT), no próximo horário livre da grade de hoje (ou já, se o horário passou); grava `"ig_fb": {"via": "buffer_fallback", ...}`. Parte 1 de série antes da parte 2. Nunca publicar duas vezes: confira antes se a janela não registrou ids.
+- 15/12 (Lucas): **AVISOS pelo app do Claude, sempre.** Toda rotina (produção, pautas, vigia, rodada extra) manda SendUserMessage curto (até 3 linhas) SEMPRE que algo falhar ou ficar sem sair: vídeo não produzido, horário vazio, rede sem publicar, limite de uso, token vencido. Sem bot externo. Se o limite de uso estourar, a mensagem vai antes de parar, se der; senão, a próxima rotina avisa o que a anterior deixou.
+- 15/12 (Lucas): **YouTube pela API do Órion local como caminho principal** (o Buffer só aceita 2 posts em 24 h e deixou o 14/12 inteiro sem sair). A nuvem grava `"youtube": {"via": "pendente_api", "horario": <ISO>}`; o Órion local sobe. O Buffer no YouTube só se a nuvem tiver certeza de que há vaga nas últimas 24 h.
+- 13/12 (pendência do pedido de 12/12 que não saiu): **M de 15/12 = REACT** (nucleo AN5: a Pipo reage a uma situação real ou viral da semana; prioridade comentários do público > notícia/caso real > trecho curto de viral > recriado em 2D). A rodada de pautas de 14/12 já propõe o M como React no aval; a produção de 14/12 faz junto com o 1º LONGO (15/12 11:00, L-LISTA).
 - 12/12 (Lucas, diagnóstico dos gargalos; 4 decisões): (1) **Chrome numa janela fixa diária**: faixas PT, comentários, fixados e Studio ficam para uma tarefa local nessa janela (horário a definir); a produção nunca espera o Chrome. (2) **Só 2 experimentos por vez**: E-IDIOMA + grade CEDO; E-APRES, E-FUNIL e E-MUSICA pausados desde 13/12 (EXPERIMENTOS.md). (3) **QA só técnico** (specs/QA_claude.md): CORRIGE só por regra dura ou defeito objetivo; gosto e nota do Gemini não geram rodada. (4) **Biblioteca fixa de lugares** (docs/sistema/BIBLIOTECA.md, decupagem.md): lugar novo no máximo 1 por semana, com motivo.
 - 12/12 (Lucas, decisão dele contra a recomendação do Órion, que avisou do risco de restrição de idade, anúncio limitado e strike): **Pipo "charmosa" (ecchi leve, teasing, nada explícito) em ALGUNS vídeos**: curvas estilizadas, pose de pin-up de desenho, piscadinha, olhar de canto, "pipoca gostosa". Limites duros: no máximo 1 vídeo por semana (marcar `"pipo_charme": true` no meta.json); sem nudez, sem ato ou menção sexual, sem close em partes do corpo; nunca com personagem criança ou em cena com criança; a Pipo nunca com cara ou proporção infantil nesses vídeos; nunca no título/descrição com termo sexual. Medir: views, retenção e qualquer aviso do YouTube (restrição de idade, anúncio limitado) desses vídeos contra os outros; qualquer aviso = pausa na hora e avisa o Lucas. **Quem define:** a rodada de pautas das 08:00 PROPÕE no aval (coluna `charme`: `sugiro` no tema que combina, em geral M de humor ou polêmica leve; nunca Spot the clue, nunca tema com criança) e o LUCAS DECIDE: só vira `pipo_charme` com o "ok" dele naquele tema; sem resposta, não entra. O Lucas também pode pedir direto ("charme no M de amanhã"). **Para ser possível de verdade:** a 1ª vez, o produtor cria no kit2d as poses da Pipo charmosa (pin-up de desenho, piscadinha, olhar de canto, mão na cintura) com folha de poses e teste, no main, e manda a folha para o Lucas ver antes do render.
 - 12/12 (Lucas, 7ª leva, depois de reprovar os vídeos de 13/12): (a) **AVAL DO TEMA 1x por dia** até a qualidade firmar: às 08:00 a rodada de pautas grava `docs/diretor/aval/AAAA-MM-DD.md` (dia seguinte) com os 3 temas, cada um com gancho e virada em 3 linhas, e avisa o Lucas; ele responde "ok" ou "troca X" (pelo Órion local, que grava no arquivo, ou editando o arquivo); a produção roda às 12:30 e faz o DIA SEGUINTE com o que estiver no arquivo; sem resposta até 12:00, segue sozinha com o que está lá. (b) **Spot the clue ep. 2** já com a regra de imparcialidade (cartão spot-the-clue.md), no próximo dia com H livre; a reação do público aos 2 episódios decide a série. (c) **Teste do "eu acreditava"**: o pesquisador só entrega tema que a pessoa comum repete como verdade, com PROVA de crença (nº de buscas, views de vídeos sobre o mito, ditado conhecido); tema sem prova morre antes do roteiro. (d) **Miniatura do longo**: o objeto do tema grande + a Pipo de BOCA ABERTA reagindo, com corpo mais estilizado e carismático (pose dinâmica, proporção de personagem de desenho; o charme ecchi leve só nos vídeos marcados `pipo_charme`, com os limites do pedido acima), ou rostos imitando um meme/viral conhecido interagindo com um elemento do vídeo; variações aprovadas pelo Lucas em 12/12: Pipo "diva" (mão na cintura, óculos escuros, atitude), reação de choque exagerada, paródia de meme, contraste de escala, e o trocadilho de COMIDA "pipoca gostosa" (quentinha, amanteigada, brilhando, irresistível como petisco); no máximo 3 palavras; 2 versões por longo para o teste A/B nativo do YouTube (Testar e comparar).
@@ -57,9 +38,7 @@
 ## Decisões abertas do Lucas
 - nenhuma
 
-## Último handover (2026-12-12.md)
+## Último handover (2026-12-15_extra.md)
 
 ## Sob demanda (não leia na posse)
-Lições vivas do Diretor: docs/diretor/cadernos/Diretor.md · escada de melhoria: docs/diretor/ESCADA_DE_MELH
-
-[CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
+Lições vivas do Diretor: docs/diretor/cadernos/Diretor.md · escada de melhoria: docs/diretor/ESCADA_DE_MELHORIA.md · pautas usadas: docs/sistema/PAUTAS.md (Usadas) · decisões fechadas: docs/diretor/DECISOES_LUCAS.md · regras de roteiro: docs/sistema/roteiro/ · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/
