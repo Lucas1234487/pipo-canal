@@ -206,6 +206,10 @@ LA.LUGARES = LA.LUGARES + SO.LUGARES
 LA.FUNDOS.update(SO.FUNDOS)
 OBJETOS.update(SO.OBJETOS)
 BASE_SOMBRA.update(SO.BASE_SOMBRA)
+# lista de Natal 'delulu' (M 15/12): geladeira, lista, 4 caixinhas e guardanapo: aquarela_lista.py (usa a cozinha_inverno)
+from estilos import aquarela_lista as LI   # noqa: E402
+OBJETOS.update(LI.OBJETOS)
+BASE_SOMBRA.update(LI.BASE_SOMBRA)
 _frente_ar2 = LA.frente
 
 
