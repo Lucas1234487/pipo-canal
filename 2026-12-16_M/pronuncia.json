@@ -1,0 +1,64 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 3,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Almost half your family regifts. Nobody admits it.",
+   "ouvido": "Almost half your family re-gifts. Nobody admits it.",
+   "suspeitas": [
+    {
+     "palavra": "regifts",
+     "ouvido": "re gifts"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "So the cinnamon candle comes back. New bow.",
+   "ouvido": "So the cinnamon candle comes back. New bow.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Your aunt calls it rude. Tacky. Cheap.",
+   "ouvido": "Your aunt calls it rude, tacky, cheap.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "But forty-two percent of Americans plan to regift this year, to save money.",
+   "ouvido": "But 42 percent of Americans plan to re-gift this year, to save money.",
+   "suspeitas": [
+    {
+     "palavra": "regift",
+     "ouvido": "re gift"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Yet sixty-seven percent say asking for cash is rude.",
+   "ouvido": "Yet 67% say asking for cash is rude.",
+   "suspeitas": [
+    {
+     "palavra": "percent",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "So the taboo isn't the gift. It's saving money out loud.",
+   "ouvido": "So the taboo isn't the gift. It's saving money out loud.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Smart, or rude? Either way,",
+   "ouvido": "smart or rude, either way.",
+   "suspeitas": []
+  }
+ ]
+}

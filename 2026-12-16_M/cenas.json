@@ -1,0 +1,1449 @@
+{
+ "paleta": "noite",
+ "musica": "procedural:trilha_leve_96",
+ "musica_inicio": 0.455,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T1 Almost half your family regifts. Nobody admits it.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "chocado",
+     "olhar": "baixo",
+     "pose": "sentado",
+     "mao_d": [
+      248,
+      97
+     ],
+     "mao_e": [
+      128,
+      97
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "sentado",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7233,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": -0.2,
+     "boca": "reta",
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "vela",
+     "tipo": "vela_pote",
+     "x": 0.4167,
+     "y": 0.7214,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: vela",
+     "laco": 1.0,
+     "etiqueta": true,
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_best",
+     "x": 0.662,
+     "y": 0.6953,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: caneca",
+     "sombra": false
+    },
+    {
+     "id": "t_regift",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3077,
+     "texto": {
+      "en": "WHO REGIFTED THIS?",
+      "pt": "QUEM REPASSOU ISSO?"
+     },
+     "tam": 51,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 0.0,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.3246
+       ],
+       "dur": 3.58
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 0.0,
+     "faz": "zoom",
+     "para": 1.38,
+     "dur": 3.58
+    },
+    {
+     "em": 0.0,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.6
+     ],
+     "dur": 3.58
+    }
+   ]
+  },
+  {
+   "em": 3.58,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T2 So the cinnamon candle comes back. New bow.",
+   "zoom": 1.0,
+   "cx": 0.4,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.7222,
+     "y": 0.578,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#2B4C7E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "em_pe",
+     "expressao": "sorriso",
+     "olhar": "esq",
+     "mao_e": [
+      -188,
+      26
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "primo",
+     "tipo": "humano",
+     "x": 0.5556,
+     "y": 0.578,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#8A8F98",
+     "calca": "#2B2B38",
+     "sapato": "#F2F2F2",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "mao_e": [
+      -188,
+      26
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "confuso",
+     "olhar": "dir",
+     "pose": "sentado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7233,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.08,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.3,
+     "boca": "reta",
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "vela",
+     "tipo": "vela_pote",
+     "x": 0.5833,
+     "y": 0.6146,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.93,
+       "faz": "move",
+       "para": [
+        0.4167,
+        0.6172
+       ],
+       "dur": 0.55,
+       "curva": "suave"
+      },
+      {
+       "em": 4.48,
+       "faz": "muda",
+       "prop": "laco",
+       "para": 1.7,
+       "dur": 0.25
+      },
+      {
+       "em": 5.03,
+       "faz": "move",
+       "para": [
+        0.4167,
+        0.7214
+       ],
+       "dur": 0.55,
+       "curva": "suave"
+      },
+      {
+       "em": 5.58,
+       "faz": "muda",
+       "prop": "laco",
+       "para": 2.5,
+       "dur": 0.25
+      }
+     ],
+     "flutua": "apoiado no piso/mesa: vela",
+     "laco": 1.0,
+     "etiqueta": true,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.58,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 2.98
+    },
+    {
+     "em": 3.58,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.55
+     ],
+     "dur": 2.98
+    }
+   ]
+  },
+  {
+   "em": 6.56,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T3 Your aunt calls it rude. Tacky. Cheap.",
+   "zoom": 1.3,
+   "cx": 0.65,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.7222,
+     "y": 0.63,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.42,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 0.004
+      },
+      {
+       "em": 8.16,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 0.004
+      },
+      {
+       "em": 8.97,
+       "faz": "treme",
+       "dur": 0.3,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "apontando",
+     "aponta_para": [
+      0.15,
+      -0.9
+     ],
+     "expressao": "indignado",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7233,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.96,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -5,
+       "dur": 0.4
+      }
+     ],
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "s_rude",
+     "tipo": "texto",
+     "x": 0.65,
+     "y": 0.2423,
+     "texto": {
+      "en": "RUDE",
+      "pt": "FEIO"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 7.37,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.56,
+       "faz": "move",
+       "para": [
+        0.72,
+        0.2741
+       ],
+       "dur": 3.01
+      }
+     ],
+     "pode_sobrepor": true,
+     "extra": null
+    },
+    {
+     "id": "s_tacky",
+     "tipo": "texto",
+     "x": 0.65,
+     "y": 0.2962,
+     "texto": {
+      "en": "TACKY",
+      "pt": "BREGA"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 8.11,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.56,
+       "faz": "move",
+       "para": [
+        0.72,
+        0.3224
+       ],
+       "dur": 3.01
+      }
+     ],
+     "pode_sobrepor": true,
+     "extra": null
+    },
+    {
+     "id": "s_cheap",
+     "tipo": "texto",
+     "x": 0.65,
+     "y": 0.35,
+     "texto": {
+      "en": "CHEAP",
+      "pt": "MÃO DE VACA"
+     },
+     "tam": 43,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 8.92,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.56,
+       "faz": "move",
+       "para": [
+        0.72,
+        0.3707
+       ],
+       "dur": 3.01
+      }
+     ],
+     "pode_sobrepor": true,
+     "extra": null
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.56,
+     "faz": "zoom",
+     "para": 1.45,
+     "dur": 3.01
+    },
+    {
+     "em": 6.56,
+     "faz": "pan",
+     "para": [
+      0.72,
+      0.55
+     ],
+     "dur": 3.01
+    }
+   ]
+  },
+  {
+   "em": 9.57,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T4 But forty-two percent of Americans plan to regift this year, to save money.",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.7222,
+     "y": 0.578,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "clara",
+     "roupa": "#2B4C7E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "acenando",
+     "expressao": "culpado",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "primo",
+     "tipo": "humano",
+     "x": 0.5556,
+     "y": 0.578,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "magro",
+     "cabelo": "curto",
+     "cabelo_cor": "loiro",
+     "pele": "media",
+     "roupa": "#8A8F98",
+     "calca": "#2B2B38",
+     "sapato": "#F2F2F2",
+     "pose": "acenando",
+     "expressao": "sorriso",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "envergonhado",
+     "olhar": "camera",
+     "mao_d": [
+      100,
+      -300
+     ],
+     "pose": "sentado",
+     "mao_e": [
+      128,
+      97
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.8241,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "acenando",
+     "expressao": "envergonhado",
+     "olhar": "baixo",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7233,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.13,
+       "faz": "treme",
+       "dur": 0.65,
+       "forca": 0.008
+      },
+      {
+       "em": 9.88,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "vela",
+     "tipo": "vela_pote",
+     "x": 0.3796,
+     "y": 0.763,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: vela",
+     "laco": 2.5,
+     "etiqueta": true,
+     "sombra": false
+    },
+    {
+     "id": "t_42",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.17,
+     "texto": {
+      "en": "42% PLAN TO REGIFT",
+      "pt": "42% VÃO REPASSAR"
+     },
+     "tam": 62,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.92,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.57,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2407
+       ],
+       "dur": 4.35
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.57,
+     "faz": "zoom",
+     "para": 1.12,
+     "dur": 4.35
+    },
+    {
+     "em": 9.57,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.58
+     ],
+     "dur": 4.35
+    }
+   ]
+  },
+  {
+   "em": 13.92,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T5 Yet sixty-seven percent say asking for cash is rude.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "sem_graca",
+     "olhar": "dir",
+     "mao_d": [
+      238,
+      -59
+     ],
+     "mao_e": [
+      138,
+      -59
+     ],
+     "pose": "sentado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "sentado",
+     "expressao": "constrangido",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7322,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.42,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.006
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "o",
+     "sobrancelha": 0.8,
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "envelope",
+     "tipo": "envelope_cash",
+     "x": 0.4167,
+     "y": 0.6354,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: envelope",
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_best",
+     "x": 0.662,
+     "y": 0.6953,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: caneca",
+     "sombra": false
+    },
+    {
+     "id": "t_67",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2577,
+     "texto": {
+      "en": "67%: ASKING FOR CASH = RUDE",
+      "pt": "67%: PEDIR DINHEIRO = FEIO"
+     },
+     "tam": 38,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.22,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 17.03,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T6 So the taboo isn't the gift. It's saving money out loud.",
+   "zoom": 1.35,
+   "cx": 0.42,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "desconfiado",
+     "olhar": "dir",
+     "mao_d": [
+      194,
+      -103
+     ],
+     "mao_e": [
+      75,
+      97
+     ],
+     "pose": "sentado",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.63,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "envergonhado",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "sentado",
+     "expressao": "flagrado",
+     "olhar": "baixo",
+     "mao_e": [
+      -150,
+      10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7322,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "boca": "o",
+     "sobrancelha": 1.0,
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "etiqueta",
+     "tipo": "etiqueta_presente",
+     "x": 0.4167,
+     "y": 0.5469,
+     "escala": 0.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.23,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "apoiado no piso/mesa: etiqueta",
+     "nomes": [
+      "To: Carol"
+     ],
+     "para": "",
+     "inclina": -5,
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_best",
+     "x": 0.662,
+     "y": 0.6953,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.53,
+       "faz": "move",
+       "para": [
+        0.7407,
+        0.6094
+       ],
+       "dur": 0.6,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "apoiado no piso/mesa: caneca",
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "vela",
+     "tipo": "vela_pote",
+     "x": 0.4167,
+     "y": 0.7344,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: vela",
+     "laco": 1.0,
+     "etiqueta": true,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.03,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 3.49
+    },
+    {
+     "em": 17.03,
+     "faz": "pan",
+     "para": [
+      0.62,
+      0.6
+     ],
+     "dur": 3.49
+    }
+   ]
+  },
+  {
+   "em": 20.52,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira, janela com cortina, sofa) com mesinha e poltrona",
+   "liga_com": "T7 Smart, or rude? Either way,",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "poltrona",
+     "tipo": "poltrona_lofi",
+     "x": 0.7778,
+     "y": 0.7969,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: poltrona",
+     "sombra": false
+    },
+    {
+     "id": "jess",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6509,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "longo",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#E0A526",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "expressao": "chocado",
+     "olhar": "baixo",
+     "pose": "sentado",
+     "mao_d": [
+      248,
+      97
+     ],
+     "mao_e": [
+      128,
+      97
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "carol",
+     "tipo": "humano",
+     "x": 0.7778,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "grisalho",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "pose": "sentado",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      10
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5185,
+     "y": 0.7322,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.62,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.2
+      },
+      {
+       "em": 21.77,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 21.96,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 22.07,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "reta",
+     "aponta_para": [
+      0.0,
+      -0.4
+     ],
+     "acessorio": "coroa_papelao",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "vela",
+     "tipo": "vela_pote",
+     "x": 0.4167,
+     "y": 0.7214,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: vela",
+     "laco": 1.0,
+     "etiqueta": true,
+     "sombra": false
+    },
+    {
+     "id": "caneca",
+     "tipo": "caneca_best",
+     "x": 0.662,
+     "y": 0.6953,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado no piso/mesa: caneca",
+     "sombra": false
+    },
+    {
+     "id": "etq_pipo",
+     "tipo": "etiqueta_presente",
+     "x": 0.4537,
+     "y": 0.675,
+     "escala": 0.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.82,
+       "faz": "move",
+       "para": [
+        0.4537,
+        0.6594
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 21.42,
+       "faz": "move",
+       "para": [
+        0.4537,
+        0.6854
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "apoiado no piso/mesa: etq_pipo",
+     "nomes": [
+      "To: Carol"
+     ],
+     "para": "",
+     "sombra": false
+    },
+    {
+     "id": "env_pipo",
+     "tipo": "envelope_cash",
+     "x": 0.5833,
+     "y": 0.675,
+     "escala": 0.2,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.82,
+       "faz": "move",
+       "para": [
+        0.5833,
+        0.6854
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 21.42,
+       "faz": "move",
+       "para": [
+        0.5833,
+        0.6594
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "apoiado no piso/mesa: env_pipo",
+     "sombra": false
+    },
+    {
+     "id": "t_final",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2577,
+     "texto": {
+      "en": "Regifting: smart or rude?",
+      "pt": "Repassar presente: esperteza ou grosseria?"
+     },
+     "tam": 38,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.52,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.0,
+   0.15
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.88,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   5.18,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   6.96,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   7.76,
+   0.4
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   8.46,
+   0.4
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.57,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   14.92,
+   0.15
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   17.63,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   20.62,
+   0.3
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}

@@ -1,0 +1,1246 @@
+{
+ "pilar": "M",
+ "duracao_s": 22.77,
+ "estilo": "isometrico_lofi",
+ "pipo_apresentadora": false,
+ "nota_tempo": "reancorado no timing.json EN real (22,77 s): 1 corte por fala (inicio = inicio da fala - 0,04 s)",
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#2A1236"
+ },
+ "legenda_motivo": "sala lofi quente (âmbar, vinho, mostarda, pisca-pisca): palavra ativa ciano, fora da paleta; contorno ameixa escuro",
+ "lugar_nota": "lugar único: 'sala' (sala de Natal) da biblioteca fixa (kit2d/estilos/lofi_lugares.py). Nada de lugar novo. Adereços pequenos novos: vela em pote com laço e etiqueta riscada, envelope 'CASH?', papel de presente amassado. Centro livre, tela cheia: sem barras, cortinas, molduras ou vinheta; no máximo 1 assunto + 1 apoio no terço do meio. Árvore sem símbolo religioso; vela sem marca.",
+ "cast": [
+  {
+   "id": "jess",
+   "nome": "Jess (sobrinha)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter mostarda #E0A526, jeans, meia listrada",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "carol",
+   "nome": "Tia Carol",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "cardigã vinho #8E2C3A, colar de pérola, cabelo grisalho curto",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "tio",
+   "nome": "Tio",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de rena azul #2B4C7E",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "primo",
+   "nome": "Primo",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "moletom cinza #8A8F98",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "modelo de sempre (espiga até o estouro no T4, pipoca do MESMO tamanho depois) + coroa_papelao",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.58,
+   "fala": "Almost half your family regifts. Nobody admits it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.38,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.7
+     },
+     "estado": "vela de canela em pote, meio desembrulhada, laço vermelho; etiqueta minúscula sob o laço: 'To: Carol' riscado à caneta (detalhe de rever)"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.84
+     },
+     "pose": "sentada_segurando",
+     "expressao": "chocada",
+     "olhar": "vela",
+     "acao": "tira a vela do papel; olhos enormes, boca aberta",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.78
+     },
+     "pose": "sentada_caneca",
+     "expressao": "satisfeita",
+     "olhar": "jess",
+     "acao": "sorri de canto, bebe da caneca",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.66
+     },
+     "pose": "meio_passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "vela",
+     "acao": "sobrancelha baixa, olhar de lado, meio passo para trás (P1: duvida do mito)",
+     "estado": "espiga, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "REGIFTED?",
+      "pt": "REPASSADO?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_rasgando",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; corte seco, sem fade; é o quadro em que o loop emenda",
+   "foco_espectador": "terço do meio, à esquerda: o rosto chocado da Jess e a vela na mão dela (a etiqueta 'To: Carol' riscada está lá, minúscula)",
+   "pipo": {
+    "onde": "no tampo da mesinha, entre a Jess e a tia",
+    "reacao": "duvida: sobrancelha baixa, olhar de lado, meio passo para trás"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede e janela vazias acima das cabeças (rostos entre y ~0,36 e 0,50); longe da etiqueta e da mesinha"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T2",
+   "inicio": 3.58,
+   "fim": 6.56,
+   "fala": "So the cinnamon candle comes back. New bow.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.74
+     },
+     "pose": "em_pe_entregando",
+     "expressao": "sorriso_amarelo",
+     "olhar": "primo",
+     "acao": "passa a vela pro primo com um laço maior",
+     "estado": "suéter de rena azul #2B4C7E"
+    },
+    {
+     "id": "primo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.74
+     },
+     "pose": "em_pe_entregando",
+     "expressao": "disfarcando",
+     "olhar": "jess",
+     "acao": "cola um laço ainda maior e passa pra Jess",
+     "estado": "moletom cinza #8A8F98"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "vela de canela passando de mão em mão; o laço cresce a cada troca"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "sentada_bracos_abertos",
+     "expressao": "confusa",
+     "olhar": "vela",
+     "acao": "recebe a vela de novo",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.88
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "vela",
+     "acao": "segue a vela com a cabeça e se aproxima (prova)",
+     "estado": "espiga, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.3
+    },
+    {
+     "som": "pop",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesma sala; a câmera abre e corre da esquerda para a direita seguindo a vela",
+   "foco_espectador": "terço do meio: a vela e o laço que cresce, passando da esquerda para o centro",
+   "pipo": {
+    "onde": "no tapete, à direita, na frente da mesinha (longe dos corpos)",
+    "reacao": "se aproxima e inclina a cabeça"
+   },
+   "legenda": "topo",
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T3",
+   "inicio": 6.56,
+   "fim": 9.57,
+   "fala": "Your aunt calls it rude. Tacky. Cheap.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.65,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.72,
+     "y": 0.55
+    }
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "pose": "em_pe_dedo_erguido",
+     "expressao": "indignada",
+     "olhar": "camera",
+     "acao": "levanta da poltrona e ergue o dedo a cada palavra",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.66
+     },
+     "pose": "em_pe",
+     "expressao": "quase_convencida",
+     "olhar": "carol",
+     "acao": "acena devagar com a cabeça, quase convencida",
+     "estado": "espiga, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "RUDE · TACKY · CHEAP",
+      "pt": "FEIO · BREGA · MÃO DE VACA"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 0.4
+    },
+    {
+     "som": "carimbo",
+     "em": 1.2
+    },
+    {
+     "som": "carimbo",
+     "em": 1.9
+    }
+   ],
+   "liga_com": "corte para a tia, que se levanta; o olho continua no terço do meio",
+   "foco_espectador": "terço do meio, à direita: o dedo erguido da tia e os 3 carimbos que entram um por palavra",
+   "pipo": {
+    "onde": "no tampo da mesinha, à esquerda da tia (fora do corpo dela)",
+    "reacao": "acena devagar, quase acredita"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "abaixo das pílulas de carimbo, acima do rosto da tia (y ~0,40)"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T4",
+   "inicio": 9.57,
+   "fim": 13.92,
+   "fala": "But forty-two percent of Americans plan to regift this year, to save money.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.58
+    }
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.74
+     },
+     "pose": "mao_levantada",
+     "expressao": "culpado",
+     "olhar": "camera",
+     "acao": "levanta a mão; esconde um presente com laço novo nas costas",
+     "estado": "suéter de rena azul #2B4C7E"
+    },
+    {
+     "id": "primo",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.74
+     },
+     "pose": "mao_levantada",
+     "expressao": "sorriso_amarelo",
+     "olhar": "camera",
+     "acao": "levanta a mão",
+     "estado": "moletom cinza #8A8F98"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.86
+     },
+     "pose": "mao_levantada",
+     "expressao": "envergonhada",
+     "olhar": "camera",
+     "acao": "levanta a mão também, a vela no colo",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.8
+     },
+     "pose": "mao_levantada",
+     "expressao": "envergonhada",
+     "olhar": "chao",
+     "acao": "levanta a mão bem devagar",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.9
+     },
+     "pose": "estouro",
+     "expressao": "espantada",
+     "olhar": "camera",
+     "acao": "olhos enormes, treme e ESTOURA em pipoca no 'forty-two' (~0,3 s do trecho; pico ~8,9 s)",
+     "estado": "pipoca do MESMO tamanho da espiga depois do estouro, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "42% PLAN TO REGIFT",
+      "pt": "42% VÃO REPASSAR"
+     },
+     "em": 0.35,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 0.3
+    },
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "corte seco ('But'): a sala inteira levanta a mão de uma vez",
+   "foco_espectador": "sala inteira, mãos levantadas no terço do meio; a Pipo estoura embaixo no centro",
+   "pipo": {
+    "onde": "no tapete, embaixo no centro, à frente da mesinha",
+    "reacao": "se espanta, treme e estoura (virada, P1)"
+   },
+   "legenda": {
+    "y": 0.29,
+    "motivo": "abaixo da pílula 42%, acima das mãos levantadas e dos rostos (y ~0,40)"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T5",
+   "inicio": 13.92,
+   "fim": 17.03,
+   "fala": "Yet sixty-seven percent say asking for cash is rude.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "envelope",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.6
+     },
+     "estado": "envelope vazio, aberto, escrito 'CASH?'"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.84
+     },
+     "pose": "sentada_segurando",
+     "expressao": "sem_graca",
+     "olhar": "envelope",
+     "acao": "ergue o envelope vazio",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.78
+     },
+     "pose": "sentada_caneca",
+     "expressao": "constrangida",
+     "olhar": "janela",
+     "acao": "vira o rosto para a janela",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.66
+     },
+     "pose": "tapando_olhos",
+     "expressao": "constrangida",
+     "olhar": "camera",
+     "acao": "tapa os olhos e espia por entre os dedos",
+     "estado": "pipoca, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "67%: ASKING FOR CASH = RUDE",
+      "pt": "67%: PEDIR DINHEIRO = FEIO"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "grilo",
+     "em": 1.0
+    }
+   ],
+   "liga_com": "volta ao enquadramento médio do T1; todos sentados de novo",
+   "foco_espectador": "terço do meio, à esquerda: o envelope vazio na mão da Jess",
+   "pipo": {
+    "onde": "no tampo da mesinha (mesmo ponto do T1)",
+    "reacao": "tapa os olhos e espia"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede e janela vazias acima das cabeças (rostos entre y ~0,36 e 0,50); longe da etiqueta e da mesinha"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T6",
+   "inicio": 17.03,
+   "fim": 20.52,
+   "fala": "So the taboo isn't the gift. It's saving money out loud.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.7,
+     "x": 0.36,
+     "y": 0.62
+    }
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.66
+     },
+     "estado": "vela de canela; a Jess vira a etiqueta para a câmera: 'To: Carol' riscado, legível agora"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.84
+     },
+     "pose": "sentada_segurando",
+     "expressao": "desconfiada",
+     "olhar": "carol",
+     "acao": "vira a etiqueta para a câmera e olha para a tia",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.78
+     },
+     "pose": "sentada_caneca",
+     "expressao": "flagrada",
+     "olhar": "chao",
+     "acao": "esconde o rosto atrás da caneca, devagar",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.66
+     },
+     "pose": "queixo_caido",
+     "expressao": "chocada",
+     "olhar": "carol",
+     "acao": "olha da etiqueta para a tia; queixo cai",
+     "estado": "pipoca, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "o zoom fecha na etiqueta na mão da Jess (mesmo terço do envelope do T5)",
+   "foco_espectador": "terço do meio, à esquerda: a etiqueta 'To: Carol' riscada (chamada de volta do quadro 0); depois o olho vai para a tia escondida",
+   "pipo": {
+    "onde": "no tampo da mesinha, à direita da vela",
+    "reacao": "queixo cai olhando a tia"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede acima das cabeças; a etiqueta fica no terço do meio, longe da legenda"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  },
+  {
+   "id": "T7",
+   "inicio": 20.52,
+   "fim": 22.77,
+   "fala": "Smart, or rude? Either way,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.7
+     },
+     "estado": "vela de canela meio desembrulhada, laço vermelho; etiqueta minúscula sob o laço: 'To: Carol' riscado à caneta (detalhe de rever)"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.84
+     },
+     "pose": "sentada_segurando",
+     "expressao": "chocada",
+     "olhar": "vela",
+     "acao": "segura a vela como no T1; boca abre de novo",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.78
+     },
+     "pose": "sentada_caneca",
+     "expressao": "satisfeita",
+     "olhar": "jess",
+     "acao": "caneca na mão, sorriso de canto, como no T1",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.66
+     },
+     "pose": "balanca",
+     "expressao": "pensativa",
+     "olhar": "camera",
+     "acao": "segura a etiqueta numa mão e um envelopinho na outra e sobe e desce os dois como uma balança ('hmm'); depois PULA, PISCA e faz o estouro da assinatura",
+     "estado": "pipoca, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Regifting: smart or rude?",
+      "pt": "Repassar presente: esperteza ou grosseria?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 0.1
+    },
+    {
+     "som": "estouro",
+     "em": 1.75
+    }
+   ],
+   "liga_com": "corte seco de volta ao enquadramento do T1",
+   "foco_espectador": "terço do meio: a Pipo pesando etiqueta x envelope, na mesma composição do quadro 0",
+   "pipo": {
+    "onde": "no tampo da mesinha (mesmo ponto do T1)",
+    "reacao": "pondera os dois lados",
+    "gesto_final": "F3: pesa a etiqueta riscada x o envelope como uma balança, 'hmm' (0-1,5 s), sem apontar para botões; F6 assinatura no último ~1 s: pula + pisca com o som estouro (assets/sfx/3-pop-sounds/pop2.ogg), mesmo canto"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Either way,' emenda em 'almost half your family regifts. Nobody admits it.'; mesma sala, Jess com a vela e a tia com a caneca, como no quadro 0 (no gancho B emenda em 'whose gift did you just unwrap?')"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede e janela vazias acima das cabeças (rostos entre y ~0,36 e 0,50); longe da etiqueta e da mesinha"
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar"
+  }
+ ],
+ "gancho_b": {
+  "uso": "Reel de teste de quarta (IG): o produtor gera também upload_pt_b.mp4 trocando SÓ a 1ª fala (roteiro gancho_b) e o T1 por este T1_B; T2 a T7 iguais, deslocados pela duração da fala B no timing B.",
+  "T1_B": {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.89,
+   "fala": "Whose gift did you just unwrap? Maybe someone else's first.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.7,
+     "x": 0.35,
+     "y": 0.58
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.35,
+     "y": 0.58
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal, pisca-pisca quente na árvore e na janela, abajur âmbar",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com pisca-pisca aceso, sem símbolo religioso"
+    },
+    {
+     "id": "poltrona",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "poltrona de veludo verde"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "mesinha de centro de madeira, papel de presente amassado"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "estado": "a Jess segura a etiqueta ao lado do rosto: DOIS nomes riscados ('To: Carol', 'To: Mike') e 'To: Jess' embaixo; a vela na outra mão"
+    },
+    {
+     "id": "jess",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.84
+     },
+     "pose": "sentada_segurando",
+     "expressao": "desconfiada",
+     "olhar": "etiqueta",
+     "acao": "aperta os olhos para a etiqueta ao lado do rosto",
+     "estado": "suéter mostarda #E0A526, sentada no tapete"
+    },
+    {
+     "id": "carol",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.78
+     },
+     "pose": "sentada_caneca",
+     "expressao": "satisfeita",
+     "olhar": "jess",
+     "acao": "sorri de canto, bebe da caneca",
+     "estado": "cardigã vinho #8E2C3A, colar de pérola, caneca 'BEST AUNT'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.53,
+      "y": 0.66
+     },
+     "pose": "inclinada",
+     "expressao": "desconfiada",
+     "olhar": "etiqueta",
+     "acao": "se inclina para a etiqueta, sobrancelha baixa (duvida)",
+     "estado": "espiga, coroa_papelao, no tampo da mesinha de centro, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WHOSE GIFT?",
+      "pt": "DE QUEM ERA?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_rasgando",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo B; corte seco; o loop do B emenda aqui ('Either way,' -> 'whose gift...')",
+   "foco_espectador": "terço do meio, à esquerda: o rosto desconfiado da Jess e a etiqueta com 2 nomes riscados",
+   "pipo": {
+    "onde": "no tampo da mesinha, entre a Jess e a tia",
+    "reacao": "duvida, inclinada para a etiqueta"
+   },
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede e janela vazias acima das cabeças (rostos entre y ~0,36 e 0,50); longe da etiqueta e da mesinha"
+   }
+  },
+  "nota_tempo_b": "T1_B reancorado no timing B (EN master 23,07 s): fim 3,89 s; T2..T7 deslocados +0,31 s (inicio = inicio da fala - 0,04)"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 9,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Quase metade da sua família repassa presente. Ninguém admite.",
+   "ouvido": "Quase metade da sua família repassa presente. Ninguém admite.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Aí a vela volta. Laço novo.",
+   "ouvido": "Aí a vela volta, laço novo.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "Sua tia diz que é feio. Brega. Mão de vaca.",
+   "ouvido": "Sua tia diz que é feio. Briga. Mão de vaca.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Mas quarenta e dois por cento dos americanos vão repassar presente, pra economizar.",
+   "ouvido": "Mais 42% dos americanos vão repassar presente para economizar.",
+   "suspeitas": [
+    {
+     "palavra": "quarenta",
+     "ouvido": "mais"
+    },
+    {
+     "palavra": "e",
+     "ouvido": "mais"
+    },
+    {
+     "palavra": "por",
+     "ouvido": "mais"
+    },
+    {
+     "palavra": "cento",
+     "ouvido": "mais"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Só que sessenta e sete por cento acham feio pedir dinheiro.",
+   "ouvido": "Só que 67% acham feio pedir dinheiro.",
+   "suspeitas": [
+    {
+     "palavra": "sessenta",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    },
+    {
+     "palavra": "por",
+     "ouvido": ""
+    },
+    {
+     "palavra": "cento",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "Então o tabu não é o presente. É economizar em voz alta.",
+   "ouvido": "Então, tabu não é o presente. É economizar em voz alta.",
+   "suspeitas": [
+    {
+     "palavra": "o",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "texto": "Esperteza ou grosseria? Enfim,",
+   "ouvido": "Expertiza ou Grossoia? Enfim!",
+   "suspeitas": []
+  }
+ ]
+}

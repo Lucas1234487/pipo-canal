@@ -1,0 +1,177 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "formato": "types-of-people (o parente que repassa presente) + polêmica real de família/dinheiro (AN4b)",
+ "abertura": "A2",
+ "voz": "en-US-EmmaMultilingualNeural",
+ "rate": "+10%",
+ "pitch": "+3Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "voz_motivo": "Emma: light, lively, a bit gossipy, fits a family-taboo debate; not used in the last 4 M's (Brian 15, Ava 14, Brian 13) and today's C is Ava. PT: Thalita, light everyday tone; today's C is Francisca. PT lines avoid foreign words (Thalita's weak spot): 'repassar', not 'regift'.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "tema": "Regifting at Christmas: rude or smart? Myth built: regifting is rude, tacky, cheap (what the aunt says). Turn: 42% of Americans plan to regift this year to save money, yet 67% say asking for cash is rude: the taboo isn't the gift, it's saving money out loud. Final question opens both sides.",
+ "titulo": "Your family regifts. Nobody admits it.",
+ "titulo_pt": "Sua família repassa presente. Ninguém admite.",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Regifting",
+  "#ChristmasGifts",
+  "#FamilyDrama"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#AmigoSecreto",
+  "#PresenteDeNatal",
+  "#Natal"
+ ],
+ "angulo": "Primeiro M de dinheiro x etiqueta: o detalhe de rever (a etiqueta 'To: Carol' riscada no quadro 0) entrega que a tia que chama de brega foi quem repassou; polêmica real (economizar x etiqueta) com dois números de pesquisa e nenhum veredito.",
+ "pauta": {
+  "tema": "Presente repassado (regift): grosseria ou esperteza?",
+  "genero": "types-of-people",
+  "tendencia": {
+   "fonte": "KTVU 03/12/2024 (Empower 'Gifted' study, Wired Research: 42% vão repassar presente para economizar; 67% acham indelicado pedir dinheiro); AOL/Bankrate 2024 Financial Taboos (1 em 3 acha ok, 30% já repassou); AP-NORC dez/2025 (repassar é menos aceito que dinheiro ou vale-presente)",
+   "sinal": "sazonal: debate de toda semana de Natal; aval 2026-12-16 linha M = ok"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "types-of-people",
+  "modificador": null,
+  "pra_quem": "the relative who keeps a gift in the closet to give to someone else",
+  "pra_quem_manda": "the relative who saved that gift to give to someone else (the cousin you suspect in Secret Santa)",
+  "pedido_pipo": "back in the frame-0 framing, Pipo on the coffee table holds the crossed-out gift tag in one hand and a tiny envelope in the other and weighs them like a scale, 'hmm'; narrator: 'Smart, or rude?'; screen: 'Regifting: smart or rude?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0, under the bow of the candle Jess is unwrapping, the tiny gift tag already reads 'To: Carol' crossed out: the aunt who calls regifting tacky is the one who regifted it (shown again in line 6)"
+ },
+ "motor_gancho": "segredo coletivo + mito de etiqueta construído (2 provas) -> dados que viram a culpa do avesso",
+ "story_loop": [
+  {
+   "em_jogo": "the gift you just unwrapped, and who it really came from",
+   "grande_pergunta": "Is regifting smart, or rude?",
+   "finta": "the candle keeps coming back with a new bow, and the aunt rules it rude, tacky, cheap: it looks settled",
+   "paga": "42% of Americans plan to regift to save money, yet 67% say asking for cash is rude: the taboo is saving money out loud (and the tag shows the aunt regifted it)",
+   "novo_gancho": "'Smart, or rude? Either way,' -> 'almost half your family regifts. Nobody admits it.'",
+   "ate_s": 23
+  }
+ ],
+ "loop": [
+  "Smart, or rude? Either way,",
+  "Almost half your family regifts. Nobody admits it."
+ ],
+ "tela_final": {
+  "en": "Regifting: smart or rude?",
+  "pt": "Repassar presente: esperteza ou grosseria?"
+ },
+ "gancho_b": {
+  "uso": "Reel de teste de quarta (IG, upload_pt_b.mp4): 1ª fala e quadro 0 diferentes, corpo igual (falas 2 a 7 e trechos T2 a T7 idênticos)",
+  "fala": "Whose gift did you just unwrap? Maybe someone else's first.",
+  "loop": [
+   "Smart, or rude? Either way,",
+   "whose gift did you just unwrap? Maybe someone else's first."
+  ],
+  "shot": "FRAME 0 (B), same lofi 'sala': close on Jess holding the gift tag up next to her face, squinting at it: TWO names crossed out ('To: Carol', 'To: Mike') and hers written below; the candle in her other hand; Pipo on the coffee table leaning toward the tag, eyebrow down; screen 'WHOSE GIFT?'"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 1",
+   "en": "REGIFTED?",
+   "pt": "REPASSADO?"
+  },
+  {
+   "quando": "linha 3",
+   "en": "RUDE · TACKY · CHEAP",
+   "pt": "FEIO · BREGA · MÃO DE VACA"
+  },
+  {
+   "quando": "linha 4",
+   "en": "42% PLAN TO REGIFT",
+   "pt": "42% VÃO REPASSAR"
+  },
+  {
+   "quando": "linha 5",
+   "en": "67%: ASKING FOR CASH = RUDE",
+   "pt": "67%: PEDIR DINHEIRO = FEIO"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Regifting: smart or rude?",
+   "pt": "Repassar presente: esperteza ou grosseria?"
+  },
+  {
+   "quando": "linha 1 (só gancho B)",
+   "en": "WHOSE GIFT?",
+   "pt": "DE QUEM ERA?"
+  }
+ ],
+ "unidades": "sem unidade nem dinheiro em valor; só porcentagens (iguais nas duas línguas)",
+ "estilo": "isometrico_lofi",
+ "estilo_motivo": "Cozy isometric Christmas living room fits a family gift-opening scene; not used in the last 3 M's (aquarela 15, hq_quadrinho 14, pipopop 13) nor in today's C (misto). Centro livre, tela cheia, sem barras, molduras ou vinheta.",
+ "acessorio_pipo": "coroa_papelao (paper crown, like a Christmas cracker crown; existing in kit2d/estilos/acessorios.py; gorro_lofi was used on 13 and 14 M)",
+ "lugar": "sala (kit2d/estilos/lofi_lugares.py, biblioteca fixa: sala de Natal), noite com pisca-pisca; adereços pequenos novos: vela em pote, etiqueta de presente riscada, envelope vazio, papel de presente amassado",
+ "cast_previsto": [
+  "jess (niece, adult, on the rug unwrapping; frame 0 face: shocked)",
+  "carol (aunt, adult, armchair, mug, smug -> caught)",
+  "tio e primo (adults, only in line 2, passing the candle)",
+  "pipo (never speaks)"
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (quadro 0: Jess chocada com a vela, etiqueta riscada; 1ª fala com 'your' + contradição 'regifts / Nobody admits it'; sem número, saudação ou 'did you know')",
+  "2": "SIM (pra_quem: o parente que guarda presente pra repassar; título e gancho apontam 'your family')",
+  "3": "SIM ('But' ~8,5 s, estouro no 'forty-two' ~8,9 s; virada: a culpa é economizar em voz alta, e a tia que critica foi quem repassou)",
+  "4": "SIM (So / But / Yet / So entre as falas; fala 6 responde ao choque 4x5 e abre o 'smart or rude'; o último quinto paga o detalhe e faz a pergunta)",
+  "5": "SIM (loop 'Either way,' -> 'almost half your family...'; assinatura pula + pisca + estouro no T7; não é série, sem cartão F7)",
+  "6": "SIM após a revisão (1ª passada: NÃO em 'Half of your family has regifted': nenhuma fonte dá metade; revisado para 'Almost half your family regifts' = 42% Empower; 67% Empower; Bankrate e AP-NORC confirmam o fenômeno e a divisão)",
+  "7": "SIM (título 'Your family regifts. Nobody admits it.' escrito antes; a fala 1 e a etiqueta da tia cumprem)",
+  "8": "SIM (sem verbo de pedido na fala e na tela; Pipo não fala; sem religião, política, marca ou zoação de renda)",
+  "revisoes": 1
+ },
+ "lines": [
+  {
+   "text": "Almost half your family regifts. Nobody admits it.",
+   "pause": 0.12,
+   "shot": "FRAME 0 (A), lofi 'sala' (Christmas living room, isometric diorama, tree, string lights): Jess (adult niece) on the rug mid-unwrap pulls out a cinnamon candle; her face: eyes huge, mouth open; under the bow, tiny, the gift tag with a name crossed out ('To: Carol', scribbled); Aunt Carol in an armchair behind, smug, holding a mug; Pipo on the coffee table next to the wrapping paper, eyebrow down, side-eye, half step back (doubts); screen 'REGIFTED?'"
+  },
+  {
+   "text": "So the cinnamon candle comes back. New bow.",
+   "pause": 0.1,
+   "shot": "the candle travels around the room hand to hand (uncle -> cousin -> Jess), each time someone slaps on a bigger bow; Pipo follows it with her head, leans in (proof 1: what you've lived)"
+  },
+  {
+   "text": "Your aunt calls it rude. Tacky. Cheap.",
+   "pause": 0.1,
+   "shot": "Aunt Carol stands up, finger raised, one word per beat; three stamps hit the screen: 'RUDE' 'TACKY' 'CHEAP'; Pipo nods slowly, almost convinced (proof 2: someone who 'knows')"
+  },
+  {
+   "text": "But forty-two percent of Americans plan to regift this year, to save money.",
+   "pause": 0.1,
+   "shot": "hard cut: the whole room raises a hand at once, half of them hiding a re-bowed gift behind the back; '42% PLAN TO REGIFT'; Pipo's eyes go huge, treme, POPS into popcorn on 'forty-two' (peak ~9 s)"
+  },
+  {
+   "text": "Yet sixty-seven percent say asking for cash is rude.",
+   "pause": 0.1,
+   "shot": "Jess holds an empty envelope 'CASH?'; everyone turns away, embarrassed; '67%: ASKING FOR CASH = RUDE'; popcorn Pipo covers her eyes, peeks"
+  },
+  {
+   "text": "So the taboo isn't the gift. It's saving money out loud.",
+   "pause": 0.1,
+   "shot": "Jess flips the candle's tag toward the camera: 'To: Carol' crossed out (detail from frame 0); Aunt Carol slowly hides her face behind her mug; Pipo looks from the tag to Carol, jaw drops"
+  },
+  {
+   "text": "Smart, or rude? Either way,",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: Jess on the rug with the candle, Carol in the armchair with the mug; Pipo on the coffee table holds the candle tag in one hand and a tiny envelope in the other, weighs them like a scale, 'hmm'; screen 'Regifting: smart or rude?'; signature pula + pisca + estouro; hard cut to frame 0"
+  }
+ ]
+}
