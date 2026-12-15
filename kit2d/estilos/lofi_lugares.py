@@ -708,3 +708,9 @@ BASE_SOMBRA.update(LN.BASE_SOMBRA_NOVOS)
 import estilos.lofi_cranberry as LC      # noqa: E402
 FUNDOS.update(LC.FUNDOS_NOVOS)
 OBJETOS.update(LC.OBJETOS_NOVOS)
+
+
+# M 2026-12-16 (presente repassado): vela_pote, etiqueta_presente, envelope_cash, poltrona_lofi, mesa_centro, caneca_best (lofi_presente.py)
+import estilos.lofi_presente as LP      # noqa: E402
+OBJETOS.update(LP.OBJETOS_NOVOS)
+BASE_SOMBRA.update(LP.BASE_SOMBRA_NOVOS)
