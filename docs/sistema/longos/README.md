@@ -2,6 +2,13 @@
 
 Tudo o que o Lucas decidiu sobre longos em 07/12, com o caminho de cada fonte. Quem for implementar ou produzir um longo começa AQUI.
 
+## AVALIAÇÃO DO 1º LONGO (15/12, Lucas: "péssimo"); vale ACIMA da virada de 12/12
+O 1º longo (2026-12-15_LC) foi reprovado. Daqui em diante o longo é um **vídeo de informação sério**, no tom de documentário/canal de curiosidades:
+- **Imagem real o tempo todo**: foto, documento, mapa, arquivo histórico, vídeo de domínio público, cobrindo a tela inteira (sem moldura). Troca de imagem a cada 3 a 6 s, com zoom/pan lento. Meta: 80%+ do tempo com imagem real; o que não existir com licença livre é criado em estilo realista/infográfico limpo, NÃO no nosso traço de desenho.
+- **Pouco do nosso estilo**: nada de cenário desenhado, cores de desenho ou efeitos de cartoon. A Pipo aparece no máximo como assinatura discreta (abertura de 1 s e o fim, F6), não reagindo no canto o vídeo inteiro.
+- **Tom sério**: narrador fixo (Andrew/Antonio) em ritmo de documentário, trilha discreta, texto na tela só para nomes, datas e números (fonte limpa, sem balão).
+- Checagem: o QA-Claude mede o % do tempo com imagem real (pede `cobertura_imagem_real` no meta.json) e dá CORRIGE abaixo de 80%.
+
 ## VIRADA DE 12/12 (Lucas): sem cenários; vale acima de tudo o que está abaixo
 "Não compensa fazermos cenários, temos que fazer vídeos como [o estudo do Peter Jordan], o canal Acredite ou Não e o Filosofatos." Formatos ALTERNADOS, um longo de cada por vez:
 - **L-LISTA** (modelo Acredite ou Não, do Peter Jordan): "N coisas/casos/lugares que...", 8 a 12 itens, cada item com mini-gancho, fato surpreendente e prova; o melhor item guardado para o fim (LC5). Ritmo de troca visual a cada 2 a 4 s.
