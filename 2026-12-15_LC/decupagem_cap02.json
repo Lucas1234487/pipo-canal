@@ -1,0 +1,1109 @@
+{
+ "formato": "16:9",
+ "pilar": "LC",
+ "capitulo": 2,
+ "titulo": "Animal recruits (#7, #6)",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; Pipo com pés em y <= 0,74"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "SEM CENÁRIO (VIRADA 12/12): mídia real PD/CC BY em tela cheia com zoom/pan lento (Ken Burns), objetos 2D simples do kit quando não há mídia livre, texto grande no terço de cima, Pipo pequena no canto inferior direito",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, carimbo de borracha FAKE/REAL na mão (adereço 2D novo pequeno); vira pipoca no estouro do C5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "duracao_s": 483.06,
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 134.22,
+   "fim": 138.04,
+   "fala": "Number seven: the United States Army had a",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_camelo_1863",
+     "tipo": "midia",
+     "arquivo": "midia/m_camelo_1863.jpg",
+     "licenca_id": "m_camelo_1863",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cetica",
+     "olhar": "midia",
+     "acao": "stamps FAKE on the camel photo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#7 · THE CAMEL CORPS",
+      "pt": "#7 · A TROPA DE CAMELOS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real 1863 photo of a U.S. Army camel, slow push-in",
+   "shots": [
+    "Real 1863 photo of a U.S. Army camel, slow push-in"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "stamps FAKE on the camel photo",
+    "arco": "carimba FAKE"
+   }
+  },
+  {
+   "id": "C2T2",
+   "inicio": 138.04,
+   "fim": 144.72,
+   "fala": "In 1855, Congress gave the Secretary of War",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "livro_contabil",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn ledger page, '$30,000 — CAMELS' circled in red"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "$30,000 FOR CAMELS",
+      "pt": "US$ 30 MIL EM CAMELOS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn ledger page, '$30,000 — CAMELS' circled in red",
+   "shots": [
+    "Drawn ledger page, '$30,000 — CAMELS' circled in red"
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 144.72,
+   "fim": 151.76,
+   "fala": "In May 1856, a Navy ship unloaded the",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_placa_camelo",
+     "tipo": "midia",
+     "arquivo": "midia/m_placa_camelo.jpg",
+     "licenca_id": "m_placa_camelo",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "INDIANOLA, TEXAS · 1856",
+      "pt": "INDIANOLA, TEXAS · 1856"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real photo of the Texas historical marker for the Camel Corps, slow pan down the text",
+   "shots": [
+    "Real photo of the Texas historical marker for the Camel Corps, slow pan down the text"
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 151.76,
+   "fim": 158.8,
+   "fala": "And they worked. In 1857, camels hauled supplies",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "mapa_sudoeste",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Map of the Southwest, a camel icon walks a dotted line from Texas to California"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cetica",
+     "olhar": "midia",
+     "acao": "FAKE stamp droops, she squints at the map"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TEXAS → CALIFORNIA",
+      "pt": "TEXAS → CALIFÓRNIA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Map of the Southwest, a camel icon walks a dotted line from Texas to California",
+   "shots": [
+    "Map of the Southwest, a camel icon walks a dotted line from Texas to California"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "FAKE stamp droops, she squints at the map",
+    "arco": "duvida menos"
+   }
+  },
+  {
+   "id": "C2T5",
+   "inicio": 158.8,
+   "fim": 163.69,
+   "fala": "But then the Civil War broke out, and",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_camelo_1863",
+     "tipo": "midia",
+     "arquivo": "midia/m_camelo_1863.jpg",
+     "licenca_id": "m_camelo_1863",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Same camel photo, desaturate, slow zoom out",
+   "shots": [
+    "Same camel photo, desaturate, slow zoom out"
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 163.69,
+   "fim": 168.28,
+   "fala": "In 1866 the Army sold the last ones",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "cartaz_leilao",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "flips the stamp to REAL, shrugs"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SOLD · 1866",
+      "pt": "LEILOADOS · 1866"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune",
+   "shots": [
+    "Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "flips the stamp to REAL, shrugs",
+    "arco": "vira para REAL"
+   }
+  },
+  {
+   "id": "C2T7",
+   "inicio": 168.28,
+   "fim": 172.87,
+   "fala": "up in circuses and zoos. Some were simply",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "cartaz_leilao",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "flips the stamp to REAL, shrugs"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune",
+   "shots": [
+    "Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "flips the stamp to REAL, shrugs",
+    "arco": "vira para REAL"
+   }
+  },
+  {
+   "id": "C2T8",
+   "inicio": 172.87,
+   "fim": 178.83,
+   "fala": "Camels at least had a career. Number six",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "pombo_piloto",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn pigeon in a tiny flight helmet (kit 2D), wing salute"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cetica",
+     "olhar": "midia",
+     "acao": "doubles over laughing silently, stamps FAKE"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#6 · PILOTS: PIGEONS",
+      "pt": "#6 · PILOTOS: POMBOS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn pigeon in a tiny flight helmet (kit 2D), wing salute",
+   "shots": [
+    "Drawn pigeon in a tiny flight helmet (kit 2D), wing salute"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "doubles over laughing silently, stamps FAKE",
+    "arco": "carimba FAKE"
+   }
+  },
+  {
+   "id": "C2T9",
+   "inicio": 178.83,
+   "fim": 185.87,
+   "fala": "In 1943, the psychologist B. F. Skinner pitched",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "carta_verba",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn grant letter '$25,000' with an official seal"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "B. F. SKINNER · $25,000",
+      "pt": "B. F. SKINNER · US$ 25 MIL"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn grant letter '$25,000' with an official seal",
+   "shots": [
+    "Drawn grant letter '$25,000' with an official seal"
+   ]
+  },
+  {
+   "id": "C2T10",
+   "inicio": 185.87,
+   "fim": 190.46,
+   "fala": "Here's how it worked. A lens in the",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "diagrama_cone_pombo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking",
+   "shots": [
+    "Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking"
+   ]
+  },
+  {
+   "id": "C2T11",
+   "inicio": 190.46,
+   "fim": 195.05,
+   "fala": "target onto a small screen, and a trained",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "diagrama_cone_pombo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking",
+   "shots": [
+    "Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking"
+   ]
+  },
+  {
+   "id": "C2T12",
+   "inicio": 195.05,
+   "fim": 202.8,
+   "fala": "If the target drifted, the pecks moved, and",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "diagrama_cone_pombo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Same diagram, three compartments light up one by one"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3 PIGEONS PER MISSILE",
+      "pt": "3 POMBOS POR MÍSSIL"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Same diagram, three compartments light up one by one",
+   "shots": [
+    "Same diagram, three compartments light up one by one"
+   ]
+  },
+  {
+   "id": "C2T13",
+   "inicio": 202.8,
+   "fim": 209.48,
+   "fala": "The birds did their job. The officials just",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "diagrama_cone_pombo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn rubber stamp 'CANCELED' slams on the diagram"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CANCELED · 1944",
+      "pt": "CANCELADO · 1944"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn rubber stamp 'CANCELED' slams on the diagram",
+   "shots": [
+    "Drawn rubber stamp 'CANCELED' slams on the diagram"
+   ]
+  },
+  {
+   "id": "C2T14",
+   "inicio": 209.48,
+   "fim": 217.23,
+   "fala": "Then the Navy brought it back in 1948",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "linha_tempo_orcon",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Diagram re-labeled 'ORCON', timeline 1948 to 1953 slides under it"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "espantada",
+     "olhar": "midia",
+     "acao": "stamp hand freezes, mouth open, flips to REAL"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PROJECT ORCON · 1948–1953",
+      "pt": "PROJETO ORCON · 1948–1953"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Diagram re-labeled 'ORCON', timeline 1948 to 1953 slides under it",
+   "shots": [
+    "Diagram re-labeled 'ORCON', timeline 1948 to 1953 slides under it"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "stamp hand freezes, mouth open, flips to REAL",
+    "arco": "vira para REAL"
+   }
+  },
+  {
+   "id": "C2T15",
+   "inicio": 217.23,
+   "fim": 221.28,
+   "fala": "Quick recap: a mailed baby, a poison lunch",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_poison_squad",
+     "tipo": "midia",
+     "arquivo": "midia/m_poison_squad.jpg",
+     "licenca_id": "m_poison_squad",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_camelo_1863",
+     "tipo": "midia",
+     "arquivo": "midia/m_camelo_1863.jpg",
+     "licenca_id": "m_camelo_1863",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "cartoes_recap",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 · 8 · 7 · 6",
+      "pt": "9 · 8 · 7 · 6"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing",
+   "shots": [
+    "Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing"
+   ]
+  },
+  {
+   "id": "C2T16",
+   "inicio": 221.28,
+   "fim": 225.34,
+   "fala": "and pigeon pilots. And the spies haven't even",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_poison_squad",
+     "tipo": "midia",
+     "arquivo": "midia/m_poison_squad.jpg",
+     "licenca_id": "m_poison_squad",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_camelo_1863",
+     "tipo": "midia",
+     "arquivo": "midia/m_camelo_1863.jpg",
+     "licenca_id": "m_camelo_1863",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "cartoes_recap",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing",
+   "shots": [
+    "Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "lang": "en",
+ "formato": "16:9",
+ "tipo_longo": "oC",
+ "formato_longo": "L-LISTA",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "LN1 (12/12): narrador fixo do canal, VOZ_PADRAO de kit/idioma.py (Andrew EN / Antonio PT).",
+ "lead": 0.15,
+ "trim": true,
+ "tema": "9 U.S. government projects that sound fake but are in the archives (countdown, strange to stranger)",
+ "titulo": "9 U.S. Government Projects That Sound Fake",
+ "titulo_pt": "9 projetos do governo dos EUA que parecem mentira",
+ "titulo_motivo": "Contradição curta (parece falso / é real), 42 caracteres; o quadro 0 é a foto real do incêndio de 1943 com a Pipo erguendo o carimbo FAKE, que casa com as 2 miniaturas.",
+ "miniaturas": [
+  {
+   "id": "A",
+   "tipo": "objeto grande + Pipo de boca aberta",
+   "descricao": "the real 1943 bat-bomb canister photo, huge, diagonal across the frame, a few cartoon bats peeking out; Pipo (stylized, dynamic pose) at the right edge, mouth wide open, holding a rubber stamp that says REAL",
+   "texto": {
+    "en": "THIS WAS REAL",
+    "pt": "ISSO FOI REAL"
+   }
+  },
+  {
+   "id": "B",
+   "tipo": "contraste de escala + Pipo diva",
+   "descricao": "NASA artist drawing of the Orion atomic spaceship, giant, with a tiny cartoon camel in an Army cap standing on its pusher plate; Pipo 'diva' (sunglasses, hand on hip) unimpressed in the corner",
+   "texto": {
+    "en": "ARMY CAMELS?!",
+    "pt": "CAMELOS DO EXÉRCITO?!"
+   }
+  }
+ ],
+ "hashtags": [
+  "#PipoPop",
+  "#History",
+  "#DidntKnow",
+  "#Declassified"
+ ],
+ "hashtags_pt": [
+  "#PipoPop",
+  "#historia",
+  "#curiosidades",
+  "#EUA"
+ ],
+ "estilo": "sem_cenario_midia_real",
+ "estilo_motivo": "VIRADA DE 12/12: sem cenário construído; mídia real de domínio público (obras do governo federal dos EUA, via Wikimedia Commons) e 1 CC BY 4.0 com crédito; o que não tem mídia livre confirmada (bebê pelo correio, pombo, gato, libélula da CIA) vira OBJETO 2D simples do kit (arte própria). Zoom/pan lento, texto grande no terço de cima, Pipo pequena no canto inferior direito.",
+ "acessorio_pipo": "carimbo de borracha FAKE/REAL (adereço 2D novo pequeno)",
+ "midia_pronta": "12 itens em licencas.json (11 PD + 1 CC BY 4.0); kit/licencas.py validar = 0",
+ "cuidados": "Bichos sem gráfico: nada de cirurgia mostrada (gato em diagrama de linhas), nenhum animal ferido ou morto em quadro, a história do táxi (disputada) FORA; bombas e mísseis citados como fatos de arquivo, sem explosão real em tela (Orion só em desenho da NASA; a foto do incêndio é de prédios, sem pessoas). Groenlândia só como lugar histórico, sem política atual. Sem pessoa viva identificável; as fotos de gente são de 1902 (FDA, PD).",
+ "angulo": "Cada item vem com a PROVA de arquivo na tela (foto do incêndio de 1943, desenho da NASA, planta do Exército, radar da NASA de 2024) e a Pipo cética carimbando FAKE até a tinta acabar; nenhum dos nossos últimos vídeos teve lista com documento real.",
+ "validacao_tema": {
+  "metodo": "Peter Jordan (README dos longos, VIRADA 12/12): demanda, concorrência, quanto paga. Fonte: /tmp/briefs/lc_pesq_resultado.md (pesquisador, 15/12) + conferência do roteirista.",
+  "demanda": "QUALITATIVA, NÃO MEDIDA: 'government experiments / declassified weird projects' é tema recorrente de canais de fatos e de matérias de Smithsonian, History.com, Popular Science, Task & Purpose e IEEE Spectrum (achadas nesta conferência, várias de 2023-2026, ex.: NASA/Camp Century em nov/2024 deu cobertura de CBS, Smithsonian, Live Science, Gizmodo). Google Trends e views de vídeos NÃO foram medidos (Gemini 429; WebSearch só devolve links). ESTIMADO.",
+  "concorrencia": "QUALITATIVA: listas genéricas de canais grandes (Bright Side, WatchMojo, TheRichest e afins); diferencial nosso = documento/foto real na tela em cada item, 2 fontes por item, Pipo cética reagindo, final com a descoberta da NASA de 2024. Views dos concorrentes NÃO verificadas.",
+  "quanto_paga": "Nicho História/Documentário RPM US$ 6-14 (típico US$ 9) ou Educação US$ 8-18 (fluxnote.io/blog/youtube-rpm-by-niche-2026, faixas direcionais, não oficiais). Canal ainda fora do YPP: hoje paga em horas de exibição.",
+  "tendencia": "Evergreen, sem pico sazonal; Camp Century voltou ao noticiário com a imagem da NASA (nov/2024).",
+  "veredito": "Aprovado com ressalva: demanda e concorrência estimadas, não medidas; medir Trends e views dos concorrentes antes do próximo L-LISTA."
+ },
+ "pauta": {
+  "tema": "9 U.S. government projects that sound fake but are documented (L-LISTA)",
+  "genero": "worst-jobs-ideas",
+  "tendencia": {
+   "fonte": "Pesquisador de tendências 15/12 (opção A recomendada) + cobertura recorrente: Smithsonian (Acoustic Kitty, mailed children, Camp Century 2024), History.com, IEEE Spectrum, NASA Earth Observatory",
+   "sinal": "QUALITATIVO (não medido em Trends): tema evergreen de 'declassified/weird government' com matérias novas ao longo de 2024-2026"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato_longo": {
+  "genero": "worst-jobs-ideas",
+  "tipo": "oC",
+  "capitulos_ligados": true,
+  "short_origem": null,
+  "promessa_0_10": "a real 1943 photo of a U.S. Army airfield on fire, set by bats working for the government: the first of nine real projects that sound fake",
+  "loop_grande": "Number one is still out there under a hundred feet of ice: what is it, and why did nobody ever take it back?",
+  "pipo_trama": "Pipo arrives sure everything is fake and stamps FAKE on each item; the proof keeps forcing her to flip the stamp to REAL; her FAKE ink runs dry by the robot dragonfly; at the NASA radar reveal she pops and stamps REAL on the image; at the end she pushes the REAL stamp toward the next video",
+  "narrador": "en-US-AndrewMultilingualNeural",
+  "proximo_longo": "Why does time seem to speed up as you get older?"
+ },
+ "pra_quem_manda": "o amigo que diz 'isso é fake' para toda curiosidade que você mostra",
+ "tela_final": {
+  "en": "NEXT: WHY DOES TIME SPEED UP?",
+  "pt": "A SEGUIR: POR QUE O TEMPO ACELERA?"
+ },
+ "comentario_fixado": "Which one would you have bet was fake: the mailed baby, the spy cat or the city under the ice?",
+ "comentario_fixado_pt": "Qual você apostaria que era mentira: o bebê pelo correio, o gato espião ou a cidade sob o gelo?",
+ "duracao_estimada_s": 483.06,
+ "palavras_en": 1300,
+ "lines": [
+  {
+   "text": "You'd swear this photo is fake. In 1943, the U.S. Army set its own airfield on fire.",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "Real 1943 photo of the Carlsbad airfield fire, full frame, slow push-in on the smoke",
+   "midia": [
+    "m_fogo_carlsbad"
+   ],
+   "tela": {
+    "en": "REAL PHOTO · 1943",
+    "pt": "FOTO REAL · 1943"
+   },
+   "pipo": "sees the fire photo, raises her big FAKE stamp, eyebrows low, half step back (doubts)"
+  },
+  {
+   "text": "The arsonists? Bats. Thousands of bats, working for the government.",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "Cut to the bat-bomb canister photo, slow pan along the canister",
+   "midia": [
+    "m_bomba_morcego"
+   ],
+   "tela": {
+    "en": "ARSONISTS: BATS",
+    "pt": "INCENDIÁRIOS: MORCEGOS"
+   }
+  },
+  {
+   "text": "That's one of nine U.S. government projects that sound made up, but left a paper trail. Memos. Photos. Blueprints.",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "Fast collage: poison squad photo, camel photo, Orion drawing, Camp Century plan, each 1 s, slight zoom",
+   "midia": [
+    "m_poison_squad",
+    "m_camelo_1863",
+    "m_orion_arte",
+    "m_cc_planta"
+   ],
+   "tela": {
+    "en": "9 PROJECTS · ALL REAL",
+    "pt": "9 PROJETOS · TODOS REAIS"
+   },
+   "pipo": "squints at the collage, stamp still raised, 'hmm'"
+  },
+  {
+   "text": "We'll count down from strange to stranger, and every single one comes with proof.",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "Big counter 9 to 1 flipping over a dark archive texture (kit 2D)",
+   "criar": "contador_9_1",
+   "tela": {
+    "en": "9 → 1",
+    "pt": "9 → 1"
+   }
+  },
+  {
+   "text": "Because number one is still out there right now, buried under a hundred feet of ice.",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "NASA radar image of Camp Century, cropped and blurred (teaser), slow zoom out",
+   "midia": [
+    "m_cc_radar"
+   ],
+   "tela": {
+    "en": "STILL THERE",
+    "pt": "AINDA ESTÁ LÁ",
+    "sub": {
+     "en": "100 FT · 30 m",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "So what is down there, and why did nobody ever take it back?",
+   "pause": 0.25,
+   "cap": 0,
+   "shot": "Same blurred radar image, big question mark over it",
+   "midia": [
+    "m_cc_radar"
+   ],
+   "tela": {
+    "en": "WHAT IS IT?",
+    "pt": "O QUE É?"
+   },
+   "pipo": "leans in toward the blurred image, curious"
+  },
+  {
+   "text": "Number nine starts at the post office.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Title card '#9' big over a drawn parcel tag (kit 2D)",
+   "criar": "etiqueta_parcel_post",
+   "tela": {
+    "en": "#9 · SPECIAL DELIVERY",
+    "pt": "#9 · ENTREGA ESPECIAL"
+   }
+  },
+  {
+   "text": "On January first, 1913, the U.S. Post Office launched Parcel Post: packages delivered right to your door.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn parcel with stamps, date stamp slams on it",
+   "criar": "pacote_1913",
+   "tela": {
+    "en": "JAN 1, 1913 · PARCEL POST",
+    "pt": "1/1/1913 · ENCOMENDA POSTAL"
+   }
+  },
+  {
+   "text": "Within weeks, a couple in Batavia, Ohio, mailed their baby boy.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn baby (simple, smiling) with a parcel tag tied to his blanket, map pin on Ohio",
+   "criar": "bebe_com_etiqueta",
+   "tela": {
+    "en": "BATAVIA, OHIO",
+    "pt": "BATAVIA, OHIO"
+   },
+   "pipo": "stamps FAKE on the baby drawing, confident"
+  },
+  {
+   "text": "Postage: fifteen cents in stamps. And they insured him for fifty dollars.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Close on the tag: stamps add up to 15 cents, insurance line '$50'",
+   "criar": "bebe_com_etiqueta",
+   "tela": {
+    "en": "15¢ POSTAGE · $50 INSURANCE",
+    "pt": "15¢ DE SELO · SEGURO DE US$ 50",
+    "sub": {
+     "en": "≈ R$ 0,80 · R$ 270",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "A mail carrier delivered him to his grandmother, about a mile down the road.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn country road, little mail wagon moving left to right",
+   "criar": "estrada_carteiro",
+   "tela": {
+    "en": "ABOUT 1 MILE",
+    "pt": "CERCA DE 1,6 KM",
+    "sub": {
+     "en": "1.6 km",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "But that wasn't the record. In February 1914, a four-year-old named May Pierstorff was mailed seventy-three miles across Idaho, for fifty-three cents.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Idaho map, dotted line Grangeville to grandparents, counter 0 to 73 miles",
+   "criar": "mapa_idaho",
+   "tela": {
+    "en": "73 MILES · 53¢",
+    "pt": "117 KM · 53¢",
+    "sub": {
+     "en": "117 km",
+     "pt": ""
+    }
+   },
+   "pipo": "FAKE stamp hovers, then she slowly lowers it, mouth open"
+  },
+  {
+   "text": "She rode in the train's mail car, and the clerk keeping an eye on her was her mother's cousin.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn train mail car, warm interior, small girl figure on a crate (generic drawing)",
+   "criar": "vagao_correio"
+  },
+  {
+   "text": "So the Postmaster General finally put it in writing: no more humans in the mail.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Typed order sheet (kit 2D) with the line highlighted in yellow",
+   "criar": "ordem_correio",
+   "tela": {
+    "en": "NO HUMANS IN THE MAIL",
+    "pt": "PROIBIDO GENTE NO CORREIO"
+   }
+  },
+  {
+   "text": "Mailing a kid sounds wild. But at least nobody had to eat anything strange.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Whip pan from the mail order to a dinner plate",
+   "criar": "prato_jantar"
+  },
+  {
+   "text": "Number eight: in 1902, the Department of Agriculture signed up twelve young men to eat poison. On purpose.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Real FDA photo of Harvey Wiley and the Poison Squad at the table, slow push-in",
+   "midia": [
+    "m_poison_squad"
+   ],
+   "tela": {
+    "en": "#8 · 12 VOLUNTEERS · 1902",
+    "pt": "#8 · 12 VOLUNTÁRIOS · 1902"
+   },
+   "pipo": "stamps FAKE again, even harder"
+  },
+  {
+   "text": "Their boss was the government's chief chemist, Harvey Wiley. Food makers were adding preservatives, and nobody had tested whether they were safe.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Pan across the same photo to Wiley at the head of the table",
+   "midia": [
+    "m_poison_squad"
+   ],
+   "tela": {
+    "en": "HARVEY WILEY",
+    "pt": "HARVEY WILEY"
+   }
+  },
+  {
+   "text": "So Wiley gave his volunteers three free meals a day, and slipped in the chemicals, starting with borax, hidden in milk and butter.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn butter dish and milk bottle; a label 'BORAX' slides in",
+   "criar": "manteiga_borax",
+   "tela": {
+    "en": "BORAX IN THE BUTTER",
+    "pt": "BÓRAX NA MANTEIGA"
+   }
+  },
+  {
+   "text": "A sign over the dining room door read: None but the brave can eat the fare.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn wooden sign over a door, letters appear one by one",
+   "criar": "placa_refeitorio",
+   "tela": {
+    "en": "\"NONE BUT THE BRAVE CAN EAT THE FARE\"",
+    "pt": "\"SÓ OS CORAJOSOS COMEM ESTA COMIDA\""
+   }
+  },
+  {
+   "text": "The newspapers called them the Poison Squad, and about half the men dropped out before the borax test was over.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Back to the real photo, zoom into the men's faces (historic, 1900s)",
+   "midia": [
+    "m_poison_squad"
+   ],
+   "tela": {
+    "en": "\"THE POISON SQUAD\"",
+    "pt": "\"ESQUADRÃO DO VENENO\""
+   },
+   "pipo": "lowers the stamp, looks at the photo, flips it to REAL with a sigh"
+  },
+  {
+   "text": "But the headlines worked. They helped push Congress to pass the Pure Food and Drug Act of 1906, the law that paved the way for today's FDA.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Drawn law document with a big 1906 seal",
+   "criar": "lei_1906",
+   "tela": {
+    "en": "1906 · PURE FOOD AND DRUG ACT",
+    "pt": "1906 · LEI DOS ALIMENTOS PUROS"
+   }
+  },
+  {
+   "text": "So humans were tested. But the next recruits never volunteered. They had four legs.",
+   "pause": 0.25,
+   "cap": 1,
+   "shot": "Silhouette of a camel walking into frame from the right (kit 2D)",
+   "criar": "silhueta_camelo"
+  },
+  {
+   "text": "Number seven: the United States Army had a Camel Corps.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Real 1863 photo of a U.S. Army camel, slow push-in",
+   "midia": [
+    "m_camelo_1863"
+   ],
+   "tela": {
+    "en": "#7 · THE CAMEL CORPS",
+    "pt": "#7 · A TROPA DE CAMELOS"
+   },
+   "pipo": "stamps FAKE on the camel photo"
+  },
+  {
+   "text": "In 1855, Congress gave the Secretary of War thirty thousand dollars to buy camels for the desert Southwest.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Drawn ledger page, '$30,000 — CAMELS' circled in red",
+   "criar": "livro_contabil",
+   "tela": {
+    "en": "$30,000 FOR CAMELS",
+    "pt": "US$ 30 MIL EM CAMELOS"
+   }
+  },
+  {
+   "text": "In May 1856, a Navy ship unloaded the first herd at Indianola, Texas. A second trip brought forty-one more.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Real photo of the Texas historical marker for the Camel Corps, slow pan down the text",
+   "midia": [
+    "m_placa_camelo"
+   ],
+   "tela": {
+    "en": "INDIANOLA, TEXAS · 1856",
+    "pt": "INDIANOLA, TEXAS · 1856"
+   }
+  },
+  {
+   "text": "And they worked. In 1857, camels hauled supplies on an expedition across the Southwest, all the way to California.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Map of the Southwest, a camel icon walks a dotted line from Texas to California",
+   "criar": "mapa_sudoeste",
+   "tela": {
+    "en": "TEXAS → CALIFORNIA",
+    "pt": "TEXAS → CALIFÓRNIA"
+   },
+   "pipo": "FAKE stamp droops, she squints at the map"
+  },
+  {
+   "text": "But then the Civil War broke out, and nobody had time for camels.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Same camel photo, desaturate, slow zoom out",
+   "midia": [
+    "m_camelo_1863"
+   ]
+  },
+  {
+   "text": "In 1866 the Army sold the last ones at auction. Some ended up in circuses and zoos. Some were simply turned loose in the desert.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Drawn auction poster 'CAMELS FOR SALE · 1866', then a lone camel silhouette on a dune",
+   "criar": "cartaz_leilao",
+   "tela": {
+    "en": "SOLD · 1866",
+    "pt": "LEILOADOS · 1866"
+   },
+   "pipo": "flips the stamp to REAL, shrugs"
+  },
+  {
+   "text": "Camels at least had a career. Number six was a missile, and the pilots were pigeons.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Drawn pigeon in a tiny flight helmet (kit 2D), wing salute",
+   "criar": "pombo_piloto",
+   "tela": {
+    "en": "#6 · PILOTS: PIGEONS",
+    "pt": "#6 · PILOTOS: POMBOS"
+   },
+   "pipo": "doubles over laughing silently, stamps FAKE"
+  },
+  {
+   "text": "In 1943, the psychologist B. F. Skinner pitched it to the military, and got twenty-five thousand dollars to try.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Drawn grant letter '$25,000' with an official seal",
+   "criar": "carta_verba",
+   "tela": {
+    "en": "B. F. SKINNER · $25,000",
+    "pt": "B. F. SKINNER · US$ 25 MIL"
+   }
+  },
+  {
+   "text": "Here's how it worked. A lens in the missile's nose projected the target onto a small screen, and a trained pigeon pecked at the image.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Cutaway diagram of the nose cone (kit 2D): lens, screen, pigeon pecking",
+   "criar": "diagrama_cone_pombo"
+  },
+  {
+   "text": "If the target drifted, the pecks moved, and the missile turned to follow. Three pigeons per missile, just to be safe.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Same diagram, three compartments light up one by one",
+   "criar": "diagrama_cone_pombo",
+   "tela": {
+    "en": "3 PIGEONS PER MISSILE",
+    "pt": "3 POMBOS POR MÍSSIL"
+   }
+  },
+  {
+   "text": "The birds did their job. The officials just couldn't take it seriously, and it was canceled in 1944.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Drawn rubber stamp 'CANCELED' slams on the diagram",
+   "criar": "diagrama_cone_pombo",
+   "tela": {
+    "en": "CANCELED · 1944",
+    "pt": "CANCELADO · 1944"
+   }
+  },
+  {
+   "text": "Then the Navy brought it back in 1948 as Project Orcon, short for organic control, until electronic guidance won in 1953.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Diagram re-labeled 'ORCON', timeline 1948 to 1953 slides under it",
+   "criar": "linha_tempo_orcon",
+   "tela": {
+    "en": "PROJECT ORCON · 1948–1953",
+    "pt": "PROJETO ORCON · 1948–1953"
+   },
+   "pipo": "stamp hand freezes, mouth open, flips to REAL"
+  },
+  {
+   "text": "Quick recap: a mailed baby, a poison lunch club, Army camels and pigeon pilots. And the spies haven't even shown up yet.",
+   "pause": 0.25,
+   "cap": 2,
+   "shot": "Four small cards slide in a row: baby tag, poison photo, camel photo, pigeon drawing",
+   "midia": [
+    "m_poison_squad",
+    "m_camelo_1863"
+   ],
+   "criar": "cartoes_recap",
+   "tela": {
+    "en": "9 · 8 · 7 · 6",
+    "pt": "9 · 8 · 7 · 6"
+   }
+  },
+  {
+   "text": "Number five is the one from the start: the bat bomb.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Real photo of the bat-bomb canister, slow push-in",
+   "midia": [
+    "m_bomba_morcego"
+   ],
+   "tela": {
+    "en": "#5 · THE BAT BOMB",
+    "pt": "#5 · A BOMBA DE MORCEGOS"
+   },
+   "pipo": "hugs her FAKE stamp, determined: this one has to be fake"
+  },
+  {
+   "text": "In January 1942, a Pennsylvania dentist named Lytle Adams wrote to the White House with an idea: tiny firebombs, carried by bats.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Drawn envelope addressed to the White House, a letter slides out",
+   "criar": "carta_casa_branca",
+   "tela": {
+    "en": "JAN 1942 · A DENTIST'S IDEA",
+    "pt": "JAN 1942 · A IDEIA DE UM DENTISTA"
+   }
+  },
+  {
+   "text": "President Roosevelt passed it on with a note: This man is not a nut. It sounds like a perfectly wild idea, but is worth looking into.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Drawn typewritten note, the quote highlighted line by line",
+   "criar": "bilhete_roosevelt",
+   "tela": {
+    "en": "\"THIS MAN IS NOT A NUT.\"",
+    "pt": "\"ESSE HOMEM NÃO É MALUCO.\""
+   },
+   "pipo": "stamp slips from her hands, she catches it"
+  },
+  {
+   "text": "So the military collected Mexican free-tailed bats, and built bomb-shaped canisters to carry them while they hibernated.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Back to the canister photo, slow pan along its length",
+   "midia": [
+    "m_bomba_morcego"
+   ]
+  },
+  {
+   "text": "Then, in 1943, at the airfield in Carlsbad, New Mexico, some armed bats got loose.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "The fire photo returns, same framing as the cold open, then slow push-in",
+   "midia": [
+    "m_fogo_carlsbad"
+   ],
+   "tela": {
+    "en": "CARLSBAD, NEW MEXICO · 1943",
+    "pt": "CARLSBAD, NOVO MÉXICO · 1943"
+   }
+  },
+  {
+   "text": "They hid in the buildings, the timers went off, and the fire took out part of the base, by one account a hangar and a general's car.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Same photo, slow zoom on the smoke; small drawn icons: hangar, car",
+   "midia": [
+    "m_fogo_carlsbad"
+   ],
+   "tela": {
+    "en": "A HANGAR · A GENERAL'S CAR",
+    "pt": "UM HANGAR · O CARRO DE UM GENERAL"
+   },
+   "pipo": "covers her eyes with the stamp, peeks"
+  },
+  {
+   "text": "The Navy took over, renamed it Project X-Ray, spent an estimated two million dollars, and canceled it in 1944.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Drawn folder 'PROJECT X-RAY' with a CANCELED stamp",
+   "criar": "pasta_xray",
+   "tela": {
+    "en": "PROJECT X-RAY · ~$2 MILLION",
+    "pt": "PROJETO X-RAY · ~US$ 2 MILHÕES"
+   },
+   "pipo": "flips the stamp to REAL, defeated"
+  },
+  {
+   "text": "So bats were out. In the 1960s, the CIA tried cats.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Whip pan to a drawn cat sitting on a park bench (kit 2D, cute, no surgery shown)",
+   "criar": "gato_banco"
+  },
+  {
+   "text": "Number four: Acoustic Kitty.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Same cat, a tiny antenna tail glints; title card",
+   "criar": "gato_banco",
+   "tela": {
+    "en": "#4 · ACOUSTIC KITTY",
+    "pt": "#4 · O GATO ACÚSTICO"
+   },
+   "pipo": "stamps FAKE, then waits, unsure"
+  },
+  {
+   "text": "The logic: a cat can stroll right up to a private conversation, and nobody suspects a thing.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Two silhouettes talking on a bench, the cat sits between them",
+   "criar": "gato_banco"
+  },
+  {
+   "text": "So a cat was fitted with a tiny microphone in its ear, a transmitter, and a thin antenna woven through its fur, down to its tail.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Clean x-ray style line diagram of the cat (no blood, schematic): ear mic, transmitter, wire to tail",
+   "criar": "diagrama_gato",
+   "tela": {
+    "en": "MIC · TRANSMITTER · ANTENNA",
+    "pt": "MICROFONE · TRANSMISSOR · ANTENA"
+   }
+  },
+  {
+   "text": "The problem? It was still a cat. It wandered off whenever it got bored or hungry.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "The drawn cat walks off the bench toward a fish stand",
+   "criar": "gato_banco",
+   "pipo": "silent giggle, nods: of course"
+  },
+  {
+   "text": "A CIA memo called Views on Trained Cats concluded it wasn't practical, while praising the training as a remarkable scientific achievement.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Drawn redacted memo, black bars, the title readable; the phrase 'remarkable scientific achievement' highlighted",
+   "criar": "memo_gatos",
+   "tela": {
+    "en": "\"VIEWS ON TRAINED CATS\"",
+    "pt": "\"OPINIÕES SOBRE GATOS TREINADOS\""
+   },
+   "pipo": "flips the stamp to REAL, rubs the empty FAKE ink pad: it's running dry"
+  },
+  {
+   "text": "So animals were unreliable. The CIA's answer was to build the animal itself.",
+   "pause": 0.25,
+   "cap": 3,
+   "shot": "Blueprint grid fades in, a dragonfly outline being drawn",
+   "criar": "planta_libelula"
+  },
+  {
+   "text": "Number three is a dragonfly. A robot dragonfly, from the 1970s.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Drawn robot dragonfly (kit 2D) hovering, wings flapping",
+   "criar": "libelula_robo",
+   "tela": {
+    "en": "#3 · THE INSECTOTHOPTER",
+    "pt": "#3 · O INSETÓPTERO"
+   },
+   "pipo": "stamps FAKE, but the ink is faint"
+  },
+  {
+   "text": "The CIA called it the Insectothopter. It weighed about as much as a paperclip, and a tiny engine running on a little propellant flapped its wings.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Dragonfly next to a paperclip for scale",
+   "criar": "libelula_robo",
+   "tela": {
+    "en": "0.035 OZ",
+    "pt": "1 GRAMA",
+    "sub": {
+     "en": "1 g",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "A laser guided it. On a calm day it flew for sixty seconds, a little more than two football fields.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Thin laser line; dragonfly flies along a field with yard lines",
+   "criar": "libelula_robo",
+   "tela": {
+    "en": "60 SECONDS · ~220 YARDS",
+    "pt": "60 SEGUNDOS · ~200 M",
+    "sub": {
+     "en": "200 m",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "But any breeze over about five miles an hour blew it off course. It never flew a mission, and today it sits in the CIA's museum.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Wind lines push the dragonfly sideways; it lands in a museum display case",
+   "criar": "vitrine_museu",
+   "tela": {
+    "en": "WIND > 5 MPH",
+    "pt": "VENTO > 8 KM/H",
+    "sub": {
+     "en": "8 km/h",
+     "pt": ""
+    }
+   },
+   "pipo": "flips to REAL, shakes the empty FAKE pad"
+  },
+  {
+   "text": "So far: a mailed baby, poison lunches, camels, pigeons, bats, a cat and a robot bug. Things kept getting smaller. Number two goes the other way.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Row of seven small cards shrinks, then a huge silhouette rises behind them",
+   "criar": "cartoes_recap",
+   "tela": {
+    "en": "#2 · THE BIGGEST",
+    "pt": "#2 · O MAIOR"
+   }
+  },
+  {
+   "text": "In 1958, right after Sputnik, physicists at General Atomic in San Diego designed a spaceship pushed by atomic bombs.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "NASA artist concept of Project Orion, slow tilt up from the plate to the nose",
+   "midia": [
+    "m_orion_arte"
+   ],
+   "tela": {
+    "en": "#2 · PROJECT ORION · 1958",
+    "pt": "#2 · PROJETO ORION · 1958"
+   },
+   "pipo": "drops the stamp, mouth wide open (big reaction, no pop yet)"
+  },
+  {
+   "text": "Not a rocket. Bombs. Small nuclear blasts, one after another, going off behind a giant pusher plate, with shock absorbers to soften every kick.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "NASA drawing of the Orion pulse unit, then slow pan down the configuration drawing to the pusher plate",
+   "midia": [
+    "m_orion_pulso",
+    "m_orion_config"
+   ],
+   "tela": {
+    "en": "BOOM · BOOM · BOOM",
+    "pt": "BUM · BUM · BUM"
+   }
+  },
+  {
+   "text": "The team's motto was Saturn by 1970.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Orion art again, a drawn dotted path from Earth to Saturn",
+   "midia": [
+    "m_orion_arte"
+   ],
+   "tela": {
+    "en": "\"SATURN BY 1970\"",
+    "pt": "\"SATURNO ATÉ 1970\""
+   }
+  },
+  {
+   "text": "A Pentagon research agency, ARPA, paid for the first study, and then the Air Force kept it going.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Real photo of the Orion model built for the Air Force, slow push-in",
+   "midia": [
+    "m_orion_maquete"
+   ],
+   "tela": {
+    "en": "ARPA → AIR FORCE",
+    "pt": "ARPA → FORÇA AÉREA"
+   }
+  },
+  {
+   "text": "But it could never be tested for real. Worries about fallout and the ban on nuclear tests in the atmosphere grounded it, and the project ended in 1965.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Orion art desaturates, a drawn 'ENDED 1965' stamp",
+   "midia": [
+    "m_orion_arte"
+   ],
+   "tela": {
+    "en": "ENDED · 1965",
+    "pt": "ENCERRADO · 1965"
+   },
+   "pipo": "picks up the stamp: only REAL left"
+  },
+  {
+   "text": "A ship that rides on bombs is hard to beat. But number one was never just a plan on paper. It was built, and people lived inside it.",
+   "pause": 0.25,
+   "cap": 4,
+   "shot": "Hard cut to white: wind and snow over a flat ice sheet (drawn)",
+   "criar": "lencol_gelo"
+  },
+  {
+   "text": "Number one: Camp Century, Greenland, 1959.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Real 1960 photo of trench construction at Camp Century, slow push-in",
+   "midia": [
+    "m_cc_trincheira"
+   ],
+   "tela": {
+    "en": "#1 · CAMP CENTURY · 1959",
+    "pt": "#1 · CAMP CENTURY · 1959"
+   },
+   "pipo": "holds the REAL stamp, suspicious one last time"
+  },
+  {
+   "text": "The Army Corps of Engineers cut tunnels straight into the ice sheet, about a hundred and fifty miles from Thule Air Base.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Same photo, pan along the trench",
+   "midia": [
+    "m_cc_trincheira"
+   ],
+   "tela": {
+    "en": "~150 MILES FROM THE BASE",
+    "pt": "~240 KM DA BASE",
+    "sub": {
+     "en": "240 km",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "Twenty-six tunnels, almost two miles of them. The longest was nicknamed Main Street.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Real layout plan, slow pan; 'MAIN STREET' tunnel highlighted",
+   "midia": [
+    "m_cc_planta"
+   ],
+   "tela": {
+    "en": "26 TUNNELS · ~2 MILES",
+    "pt": "26 TÚNEIS · ~3 KM",
+    "sub": {
+     "en": "~3 km",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "It had room for two hundred soldiers, and its power came from a portable nuclear reactor.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Real photo of the PM-2A portable nuclear power plant, slow zoom",
+   "midia": [
+    "m_cc_reator"
+   ],
+   "tela": {
+    "en": "200 SOLDIERS · 1 REACTOR",
+    "pt": "200 SOLDADOS · 1 REATOR"
+   }
+  },
+  {
+   "text": "The public story was polar research. But there was a secret plan, called Project Iceworm: up to six hundred nuclear missiles, hidden in tunnels under the ice.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Layout plan again, then a drawn map overlay with many small dots spreading under the ice",
+   "midia": [
+    "m_cc_planta"
+   ],
+   "criar": "mapa_iceworm",
+   "tela": {
+    "en": "PROJECT ICEWORM · 600 MISSILES",
+    "pt": "PROJETO ICEWORM · 600 MÍSSEIS"
+   }
+  },
+  {
+   "text": "So what stopped it? The ice itself. Ice sheets move, and the tunnel walls kept squeezing in.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Real Army drawing of trench deformation, slow push-in",
+   "midia": [
+    "m_cc_deformacao"
+   ],
+   "tela": {
+    "en": "THE ICE MOVES",
+    "pt": "O GELO SE MEXE"
+   }
+  },
+  {
+   "text": "The missile plan was dropped. By 1967, the camp was abandoned, and the snow just kept falling.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Drawn snow layers stacking over the tunnel diagram, year counter 1967 → 2024",
+   "criar": "camadas_neve",
+   "tela": {
+    "en": "ABANDONED · 1967",
+    "pt": "ABANDONADO · 1967"
+   }
+  },
+  {
+   "text": "In April 2024, a NASA team was testing a radar on a plane over Greenland, not even looking for it. And on the screen, a city appeared.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "The NASA radar image, now sharp, full frame; slow zoom into the tunnel grid",
+   "midia": [
+    "m_cc_radar"
+   ],
+   "tela": {
+    "en": "NASA RADAR · APRIL 2024",
+    "pt": "RADAR DA NASA · ABRIL 2024"
+   },
+   "pipo": "POPS (estouro) on 'a city appeared': eyes huge, treme, stamps REAL on the radar image"
+  },
+  {
+   "text": "The tunnels of Camp Century, at least a hundred feet down, right where the Army left them.",
+   "pause": 0.25,
+   "cap": 5,
+   "shot": "Same radar image, the tunnel lines traced in yellow",
+   "midia": [
+    "m_cc_radar"
+   ],
+   "tela": {
+    "en": "100+ FT UNDER THE ICE",
+    "pt": "30+ M SOB O GELO",
+    "sub": {
+     "en": "30+ m",
+     "pt": ""
+    }
+   }
+  },
+  {
+   "text": "So that's what's down there. Nobody took it back because the moving ice made it impossible to keep, and since 1967 the snow has buried it deeper every year.",
+   "pause": 0.25,
+   "cap": 6,
+   "shot": "Wide: the 1960 trench photo dissolves into the 2024 radar image, side by side",
+   "midia": [
+    "m_cc_trincheira",
+    "m_cc_radar"
+   ],
+   "tela": {
+    "en": "1959 → 2024",
+    "pt": "1959 → 2024"
+   },
+   "pipo": "sits on her REAL stamp, satisfied, the empty FAKE pad tossed aside"
+  },
+  {
+   "text": "The projects that sound fake are the ones that left the most paperwork.",
+   "pause": 0.25,
+   "cap": 6,
+   "shot": "All nine cards fan out across the frame, each stamped REAL",
+   "criar": "cartoes_recap",
+   "tela": {
+    "en": "9 OF 9: REAL",
+    "pt": "9 DE 9: REAIS"
+   }
+  },
+  {
+   "text": "Next: why does time seem to speed up as you get older?",
+   "pause": 0.25,
+   "cap": 6,
+   "shot": "End screen: clean dark archive background, end-screen video slot on the right, title text on the left",
+   "criar": "tela_final",
+   "tela": {
+    "en": "NEXT: WHY DOES TIME SPEED UP?",
+    "pt": "A SEGUIR: POR QUE O TEMPO ACELERA?"
+   },
+   "pipo": "pushes the REAL stamp toward the end-screen video slot, then signature: pula + pisca + estouro"
+  }
+ ],
+ "descricao": "A baby mailed for 15 cents. Twelve men paid in free meals to eat borax. Army camels, pigeon-guided missiles, a bat bomb that set an airfield on fire, a CIA spy cat, a 1-gram robot dragonfly, a spaceship pushed by atomic blasts, and a city the Army cut into the Greenland ice that NASA radar found again in 2024. Nine U.S. government projects that sound made up, each with the proof from the archives.\n\nChapters (times estimated; the producer updates them from the final timing):\n0:00 Cold open\n0:33 Special delivery (#9, #8)\n2:14 Animal recruits (#7, #6)\n3:45 Fur and wings (#5, #4)\n5:16 Tiny bug, giant ship (#3, #2)\n6:42 Number one: the city under the ice\n7:42 What the ice kept\n\nSources: Smithsonian Magazine; Smithsonian National Postal Museum; USPS News Link; Science History Institute; PBS American Experience; U.S. Army (army.mil); History Today; Air Force Test Center; Air & Space Forces Magazine; CIA Museum; IEEE Spectrum; Discover; Physics Today; Atomic Heritage Foundation; NASA Earth Observatory; History.com.\nCredits:\n- \"US Camel Corps State Historical Marker\" by Larry D. Moore, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons; cropped\n- United States Army Air Forces, public domain, via Wikimedia Commons\n- U.S. Food and Drug Administration, public domain, via Wikimedia Commons\n- Rudolph D'Heureuse (1863), public domain, via Wikimedia Commons\n- NASA, public domain, via Wikimedia Commons\n- NASA (Nuclear Pulse Space Vehicle Study, vol. III), public domain, via Wikimedia Commons\n- Air Force Research Laboratory, public domain, via Wikimedia Commons\n- U.S. Army Corps of Engineers, CRREL (Technical Report 174), public domain, via Wikimedia Commons\n- U.S. Army Corps of Engineers, CRREL, public domain, via Wikimedia Commons\n- U.S. Army, public domain, via Wikimedia Commons\n- NASA Earth Observatory (Michala Garrison, Jesse Allen; UAVSAR data: Chad Greene, NASA/JPL-Caltech), public domain, via Wikimedia Commons\nPictures of the mailed baby, the pigeon nose cone, the spy cat and the robot dragonfly are drawings made by PipoPop, not archival images. Narration with an AI voice. No endorsement by NASA or any agency is implied.\n\nNew long video every Tuesday. Subscribe for the next one.\n\n#PipoPop #History #DidntKnow #Declassified",
+ "descricao_pt": "Um bebê despachado pelo correio por 15 centavos. Doze rapazes pagos com comida para comer bórax. Camelos do Exército, mísseis guiados por pombos, uma bomba de morcegos que incendiou um aeródromo, um gato espião da CIA, uma libélula robô de 1 grama, uma nave empurrada por explosões atômicas e uma cidade escavada no gelo da Groenlândia que o radar da NASA reencontrou em 2024. Nove projetos do governo dos EUA que parecem inventados, cada um com a prova do arquivo.\n\nCapítulos (tempos estimados; o produtor atualiza com o timing final):\n0:00 Abertura\n0:33 Entrega especial (#9, #8)\n2:14 Recrutas bichos (#7, #6)\n3:45 Pelo e asas (#5, #4)\n5:16 Inseto robô, nave gigante (#3, #2)\n6:42 Número um: a cidade sob o gelo\n7:42 O que o gelo guardou\n\nFontes: Smithsonian Magazine; Museu Postal Nacional do Smithsonian; USPS; Science History Institute; PBS American Experience; Exército dos EUA; History Today; Air Force Test Center; Air & Space Forces Magazine; Museu da CIA; IEEE Spectrum; Discover; Physics Today; Atomic Heritage Foundation; NASA Earth Observatory; History.com.\nCréditos:\n- \"US Camel Corps State Historical Marker\" by Larry D. Moore, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons; cropped\n- United States Army Air Forces, public domain, via Wikimedia Commons\n- U.S. Food and Drug Administration, public domain, via Wikimedia Commons\n- Rudolph D'Heureuse (1863), public domain, via Wikimedia Commons\n- NASA, public domain, via Wikimedia Commons\n- NASA (Nuclear Pulse Space Vehicle Study, vol. III), public domain, via Wikimedia Commons\n- Air Force Research Laboratory, public domain, via Wikimedia Commons\n- U.S. Army Corps of Engineers, CRREL (Technical Report 174), public domain, via Wikimedia Commons\n- U.S. Army Corps of Engineers, CRREL, public domain, via Wikimedia Commons\n- U.S. Army, public domain, via Wikimedia Commons\n- NASA Earth Observatory (Michala Garrison, Jesse Allen; UAVSAR data: Chad Greene, NASA/JPL-Caltech), public domain, via Wikimedia Commons\nO bebê, o pombo, o gato e a libélula são desenhos do PipoPop, não imagens de arquivo. Narração com voz de IA.\n\n#PipoPop #historia #curiosidades #EUA",
+ "capitulos_timestamps": [
+  "0:00 Cold open",
+  "0:33 Special delivery (#9, #8)",
+  "2:14 Animal recruits (#7, #6)",
+  "3:45 Fur and wings (#5, #4)",
+  "5:16 Tiny bug, giant ship (#3, #2)",
+  "6:42 Number one: the city under the ice",
+  "7:42 What the ice kept"
+ ]
+}

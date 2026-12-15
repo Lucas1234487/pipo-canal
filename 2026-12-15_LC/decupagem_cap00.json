@@ -1,0 +1,557 @@
+{
+ "formato": "16:9",
+ "pilar": "LC",
+ "capitulo": 0,
+ "titulo": "Cold open",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; Pipo com pés em y <= 0,74"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "SEM CENÁRIO (VIRADA 12/12): mídia real PD/CC BY em tela cheia com zoom/pan lento (Ken Burns), objetos 2D simples do kit quando não há mídia livre, texto grande no terço de cima, Pipo pequena no canto inferior direito",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, carimbo de borracha FAKE/REAL na mão (adereço 2D novo pequeno); vira pipoca no estouro do C5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "duracao_s": 483.06,
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 6.47,
+   "fala": "You'd swear this photo is fake. In 1943",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_fogo_carlsbad",
+     "tipo": "midia",
+     "arquivo": "midia/m_fogo_carlsbad.jpg",
+     "licenca_id": "m_fogo_carlsbad",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cetica",
+     "olhar": "midia",
+     "acao": "sees the fire photo, raises her big FAKE stamp, eyebrows low, half step back (doubts)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "REAL PHOTO · 1943",
+      "pt": "FOTO REAL · 1943"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "abre o longo",
+   "foco_espectador": "Real 1943 photo of the Carlsbad airfield fire, full frame, slow push-in on the smoke",
+   "shots": [
+    "Real 1943 photo of the Carlsbad airfield fire, full frame, slow push-in on the smoke"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "sees the fire photo, raises her big FAKE stamp, eyebrows low, half step back (doubts)",
+    "arco": "começa: carimbo FAKE na mão"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 6.47,
+   "fim": 10.29,
+   "fala": "The arsonists? Bats. Thousands of bats, working for",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_bomba_morcego",
+     "tipo": "midia",
+     "arquivo": "midia/m_bomba_morcego.jpg",
+     "licenca_id": "m_bomba_morcego",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ARSONISTS: BATS",
+      "pt": "INCENDIÁRIOS: MORCEGOS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Cut to the bat-bomb canister photo, slow pan along the canister",
+   "shots": [
+    "Cut to the bat-bomb canister photo, slow pan along the canister"
+   ]
+  },
+  {
+   "id": "C0T3",
+   "inicio": 10.29,
+   "fim": 17.33,
+   "fala": "That's one of nine U.S. government projects that",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_poison_squad",
+     "tipo": "midia",
+     "arquivo": "midia/m_poison_squad.jpg",
+     "licenca_id": "m_poison_squad",
+     "recorte": "colagem: 1 de 4, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_camelo_1863",
+     "tipo": "midia",
+     "arquivo": "midia/m_camelo_1863.jpg",
+     "licenca_id": "m_camelo_1863",
+     "recorte": "colagem: 2 de 4, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_orion_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_arte.jpg",
+     "licenca_id": "m_orion_arte",
+     "recorte": "colagem: 3 de 4, 1 s cada",
+     "plano": "fundo",
+     "camada": 3,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_cc_planta",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_planta.jpg",
+     "licenca_id": "m_cc_planta",
+     "recorte": "colagem: 4 de 4, 1 s cada",
+     "plano": "fundo",
+     "camada": 4,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "squints at the collage, stamp still raised, 'hmm'"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 PROJECTS · ALL REAL",
+      "pt": "9 PROJETOS · TODOS REAIS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Fast collage: poison squad photo, camel photo, Orion drawing, Camp Century plan, each 1 s, slight zoom",
+   "shots": [
+    "Fast collage: poison squad photo, camel photo, Orion drawing, Camp Century plan, each 1 s, slight zoom"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "squints at the collage, stamp still raised, 'hmm'",
+    "arco": "duvida"
+   }
+  },
+  {
+   "id": "C0T4",
+   "inicio": 17.33,
+   "fim": 22.58,
+   "fala": "We'll count down from strange to stranger, and",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "contador_9_1",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Big counter 9 to 1 flipping over a dark archive texture (kit 2D)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 → 1",
+      "pt": "9 → 1"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Big counter 9 to 1 flipping over a dark archive texture (kit 2D)",
+   "shots": [
+    "Big counter 9 to 1 flipping over a dark archive texture (kit 2D)"
+   ]
+  },
+  {
+   "id": "C0T5",
+   "inicio": 22.58,
+   "fim": 28.54,
+   "fala": "Because number one is still out there right",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "STILL THERE",
+      "pt": "AINDA ESTÁ LÁ"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "100 FT · 30 m",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "NASA radar image of Camp Century, cropped and blurred (teaser), slow zoom out",
+   "shots": [
+    "NASA radar image of Camp Century, cropped and blurred (teaser), slow zoom out"
+   ]
+  },
+  {
+   "id": "C0T6",
+   "inicio": 28.54,
+   "fim": 33.43,
+   "fala": "So what is down there, and why did",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "leans in toward the blurred image, curious"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WHAT IS IT?",
+      "pt": "O QUE É?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Same blurred radar image, big question mark over it",
+   "shots": [
+    "Same blurred radar image, big question mark over it"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "leans in toward the blurred image, curious",
+    "arco": "duvida"
+   }
+  }
+ ]
+}

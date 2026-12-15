@@ -1,0 +1,895 @@
+{
+ "formato": "16:9",
+ "pilar": "LC",
+ "capitulo": 5,
+ "titulo": "Number one: the city under the ice",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; Pipo com pés em y <= 0,74"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "SEM CENÁRIO (VIRADA 12/12): mídia real PD/CC BY em tela cheia com zoom/pan lento (Ken Burns), objetos 2D simples do kit quando não há mídia livre, texto grande no terço de cima, Pipo pequena no canto inferior direito",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, carimbo de borracha FAKE/REAL na mão (adereço 2D novo pequeno); vira pipoca no estouro do C5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "duracao_s": 483.06,
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 402.33,
+   "fim": 404.72,
+   "fala": "Number one: Camp Century, Greenland, 1959",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_trincheira",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_trincheira.jpg",
+     "licenca_id": "m_cc_trincheira",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "holds the REAL stamp, suspicious one last time"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#1 · CAMP CENTURY · 1959",
+      "pt": "#1 · CAMP CENTURY · 1959"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real 1960 photo of trench construction at Camp Century, slow push-in",
+   "shots": [
+    "Real 1960 photo of trench construction at Camp Century, slow push-in"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "holds the REAL stamp, suspicious one last time",
+    "arco": "duvida pela última vez"
+   }
+  },
+  {
+   "id": "C5T2",
+   "inicio": 404.72,
+   "fim": 408.77,
+   "fala": "The Army Corps of Engineers cut tunnels straight",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_trincheira",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_trincheira.jpg",
+     "licenca_id": "m_cc_trincheira",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "~150 MILES FROM THE BASE",
+      "pt": "~240 KM DA BASE"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "240 km",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Same photo, pan along the trench",
+   "shots": [
+    "Same photo, pan along the trench"
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 408.77,
+   "fim": 412.83,
+   "fala": "sheet, about a hundred and fifty miles from",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_trincheira",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_trincheira.jpg",
+     "licenca_id": "m_cc_trincheira",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Same photo, pan along the trench",
+   "shots": [
+    "Same photo, pan along the trench"
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 412.83,
+   "fim": 417.72,
+   "fala": "Twenty-six tunnels, almost two miles of them. The",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_planta",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_planta.jpg",
+     "licenca_id": "m_cc_planta",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "26 TUNNELS · ~2 MILES",
+      "pt": "26 TÚNEIS · ~3 KM"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "~3 km",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real layout plan, slow pan; 'MAIN STREET' tunnel highlighted",
+   "shots": [
+    "Real layout plan, slow pan; 'MAIN STREET' tunnel highlighted"
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 417.72,
+   "fim": 423.68,
+   "fala": "It had room for two hundred soldiers, and",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_reator",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_reator.jpg",
+     "licenca_id": "m_cc_reator",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "200 SOLDIERS · 1 REACTOR",
+      "pt": "200 SOLDADOS · 1 REATOR"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real photo of the PM-2A portable nuclear power plant, slow zoom",
+   "shots": [
+    "Real photo of the PM-2A portable nuclear power plant, slow zoom"
+   ]
+  },
+  {
+   "id": "C5T6",
+   "inicio": 423.68,
+   "fim": 428.62,
+   "fala": "The public story was polar research. But there",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_planta",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_planta.jpg",
+     "licenca_id": "m_cc_planta",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "mapa_iceworm",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Layout plan again, then a drawn map overlay with many small dots spreading under the ice"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PROJECT ICEWORM · 600 MISSILES",
+      "pt": "PROJETO ICEWORM · 600 MÍSSEIS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Layout plan again, then a drawn map overlay with many small dots spreading under the ice",
+   "shots": [
+    "Layout plan again, then a drawn map overlay with many small dots spreading under the ice"
+   ]
+  },
+  {
+   "id": "C5T7",
+   "inicio": 428.62,
+   "fim": 433.57,
+   "fala": "Project Iceworm: up to six hundred nuclear missiles",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_planta",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_planta.jpg",
+     "licenca_id": "m_cc_planta",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "mapa_iceworm",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Layout plan again, then a drawn map overlay with many small dots spreading under the ice"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Layout plan again, then a drawn map overlay with many small dots spreading under the ice",
+   "shots": [
+    "Layout plan again, then a drawn map overlay with many small dots spreading under the ice"
+   ]
+  },
+  {
+   "id": "C5T8",
+   "inicio": 433.57,
+   "fim": 439.89,
+   "fala": "So what stopped it? The ice itself. Ice",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_deformacao",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_deformacao.jpg",
+     "licenca_id": "m_cc_deformacao",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THE ICE MOVES",
+      "pt": "O GELO SE MEXE"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real Army drawing of trench deformation, slow push-in",
+   "shots": [
+    "Real Army drawing of trench deformation, slow push-in"
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 439.89,
+   "fim": 446.21,
+   "fala": "The missile plan was dropped. By 1967, the",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "camadas_neve",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn snow layers stacking over the tunnel diagram, year counter 1967 → 2024"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ABANDONED · 1967",
+      "pt": "ABANDONADO · 1967"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn snow layers stacking over the tunnel diagram, year counter 1967 → 2024",
+   "shots": [
+    "Drawn snow layers stacking over the tunnel diagram, year counter 1967 → 2024"
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 446.21,
+   "fim": 451.15,
+   "fala": "In April 2024, a NASA team was testing",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "espantada",
+     "olhar": "midia",
+     "acao": "POPS (estouro) on 'a city appeared': eyes huge, treme, stamps REAL on the radar image"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NASA RADAR · APRIL 2024",
+      "pt": "RADAR DA NASA · ABRIL 2024"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/3-pop-sounds/pop2.ogg",
+     "em": 3.94
+    }
+   ],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "The NASA radar image, now sharp, full frame; slow zoom into the tunnel grid",
+   "shots": [
+    "The NASA radar image, now sharp, full frame; slow zoom into the tunnel grid"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "POPS (estouro) on 'a city appeared': eyes huge, treme, stamps REAL on the radar image",
+    "arco": "VIRADA: estoura e carimba REAL",
+    "estouro": true
+   }
+  },
+  {
+   "id": "C5T11",
+   "inicio": 451.15,
+   "fim": 456.1,
+   "fala": "over Greenland, not even looking for it. And",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "espantada",
+     "olhar": "midia",
+     "acao": "POPS (estouro) on 'a city appeared': eyes huge, treme, stamps REAL on the radar image"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "assets/sfx/3-pop-sounds/pop2.ogg",
+     "em": 3.95
+    }
+   ],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "The NASA radar image, now sharp, full frame; slow zoom into the tunnel grid",
+   "shots": [
+    "The NASA radar image, now sharp, full frame; slow zoom into the tunnel grid"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "POPS (estouro) on 'a city appeared': eyes huge, treme, stamps REAL on the radar image",
+    "arco": "VIRADA: estoura e carimba REAL",
+    "estouro": true
+   }
+  },
+  {
+   "id": "C5T12",
+   "inicio": 456.1,
+   "fim": 462.42,
+   "fala": "The tunnels of Camp Century, at least a",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "100+ FT UNDER THE ICE",
+      "pt": "30+ M SOB O GELO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "30+ m",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Same radar image, the tunnel lines traced in yellow",
+   "shots": [
+    "Same radar image, the tunnel lines traced in yellow"
+   ]
+  }
+ ]
+}

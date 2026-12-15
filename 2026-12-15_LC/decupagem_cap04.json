@@ -1,0 +1,1149 @@
+{
+ "formato": "16:9",
+ "pilar": "LC",
+ "capitulo": 4,
+ "titulo": "Tiny bug, giant ship (#3, #2)",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; Pipo com pés em y <= 0,74"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "SEM CENÁRIO (VIRADA 12/12): mídia real PD/CC BY em tela cheia com zoom/pan lento (Ken Burns), objetos 2D simples do kit quando não há mídia livre, texto grande no terço de cima, Pipo pequena no canto inferior direito",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, carimbo de borracha FAKE/REAL na mão (adereço 2D novo pequeno); vira pipoca no estouro do C5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "duracao_s": 483.06,
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 316.35,
+   "fim": 320.53,
+   "fala": "Number three is a dragonfly. A robot dragonfly",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "libelula_robo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Drawn robot dragonfly (kit 2D) hovering, wings flapping"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "cetica",
+     "olhar": "midia",
+     "acao": "stamps FAKE, but the ink is faint"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#3 · THE INSECTOTHOPTER",
+      "pt": "#3 · O INSETÓPTERO"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Drawn robot dragonfly (kit 2D) hovering, wings flapping",
+   "shots": [
+    "Drawn robot dragonfly (kit 2D) hovering, wings flapping"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "stamps FAKE, but the ink is faint",
+    "arco": "carimba FAKE apagado"
+   }
+  },
+  {
+   "id": "C4T2",
+   "inicio": 320.53,
+   "fim": 325.3,
+   "fala": "The CIA called it the Insectothopter. It weighed",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "libelula_robo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Dragonfly next to a paperclip for scale"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "0.035 OZ",
+      "pt": "1 GRAMA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "1 g",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Dragonfly next to a paperclip for scale",
+   "shots": [
+    "Dragonfly next to a paperclip for scale"
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 325.3,
+   "fim": 330.07,
+   "fala": "paperclip, and a tiny engine running on a",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "libelula_robo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Dragonfly next to a paperclip for scale"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Dragonfly next to a paperclip for scale",
+   "shots": [
+    "Dragonfly next to a paperclip for scale"
+   ]
+  },
+  {
+   "id": "C4T4",
+   "inicio": 330.07,
+   "fim": 337.46,
+   "fala": "A laser guided it. On a calm day",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "libelula_robo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Thin laser line; dragonfly flies along a field with yard lines"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "60 SECONDS · ~220 YARDS",
+      "pt": "60 SEGUNDOS · ~200 M"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "200 m",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Thin laser line; dragonfly flies along a field with yard lines",
+   "shots": [
+    "Thin laser line; dragonfly flies along a field with yard lines"
+   ]
+  },
+  {
+   "id": "C4T5",
+   "inicio": 337.46,
+   "fim": 342.23,
+   "fala": "But any breeze over about five miles an",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "vitrine_museu",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Wind lines push the dragonfly sideways; it lands in a museum display case"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "flips to REAL, shakes the empty FAKE pad"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WIND > 5 MPH",
+      "pt": "VENTO > 8 KM/H"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)",
+     "sub": {
+      "en": "8 km/h",
+      "pt": ""
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Wind lines push the dragonfly sideways; it lands in a museum display case",
+   "shots": [
+    "Wind lines push the dragonfly sideways; it lands in a museum display case"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "flips to REAL, shakes the empty FAKE pad",
+    "arco": "vira para REAL"
+   }
+  },
+  {
+   "id": "C4T6",
+   "inicio": 342.23,
+   "fim": 347.0,
+   "fala": "It never flew a mission, and today it",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "vitrine_museu",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Wind lines push the dragonfly sideways; it lands in a museum display case"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "flips to REAL, shakes the empty FAKE pad"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Wind lines push the dragonfly sideways; it lands in a museum display case",
+   "shots": [
+    "Wind lines push the dragonfly sideways; it lands in a museum display case"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "flips to REAL, shakes the empty FAKE pad",
+    "arco": "vira para REAL"
+   }
+  },
+  {
+   "id": "C4T7",
+   "inicio": 347.0,
+   "fim": 351.77,
+   "fala": "So far: a mailed baby, poison lunches, camels",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "cartoes_recap",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Row of seven small cards shrinks, then a huge silhouette rises behind them"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#2 · THE BIGGEST",
+      "pt": "#2 · O MAIOR"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Row of seven small cards shrinks, then a huge silhouette rises behind them",
+   "shots": [
+    "Row of seven small cards shrinks, then a huge silhouette rises behind them"
+   ]
+  },
+  {
+   "id": "C4T8",
+   "inicio": 351.77,
+   "fim": 356.54,
+   "fala": "a robot bug. Things kept getting smaller. Number",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "cartoes_recap",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Row of seven small cards shrinks, then a huge silhouette rises behind them"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Row of seven small cards shrinks, then a huge silhouette rises behind them",
+   "shots": [
+    "Row of seven small cards shrinks, then a huge silhouette rises behind them"
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 356.54,
+   "fim": 363.58,
+   "fala": "In 1958, right after Sputnik, physicists at General",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_arte.jpg",
+     "licenca_id": "m_orion_arte",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "espantada",
+     "olhar": "midia",
+     "acao": "drops the stamp, mouth wide open (big reaction, no pop yet)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "#2 · PROJECT ORION · 1958",
+      "pt": "#2 · PROJETO ORION · 1958"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "NASA artist concept of Project Orion, slow tilt up from the plate to the nose",
+   "shots": [
+    "NASA artist concept of Project Orion, slow tilt up from the plate to the nose"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "drops the stamp, mouth wide open (big reaction, no pop yet)",
+    "arco": "escala: queixo caído"
+   }
+  },
+  {
+   "id": "C4T10",
+   "inicio": 363.58,
+   "fim": 367.99,
+   "fala": "Not a rocket. Bombs. Small nuclear blasts, one",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_pulso",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_pulso.jpg",
+     "licenca_id": "m_orion_pulso",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_orion_config",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_config.jpg",
+     "licenca_id": "m_orion_config",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "BOOM · BOOM · BOOM",
+      "pt": "BUM · BUM · BUM"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "NASA drawing of the Orion pulse unit, then slow pan down the configuration drawing to the pusher plate",
+   "shots": [
+    "NASA drawing of the Orion pulse unit, then slow pan down the configuration drawing to the pusher plate"
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 367.99,
+   "fim": 372.4,
+   "fala": "behind a giant pusher plate, with shock absorbers",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_pulso",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_pulso.jpg",
+     "licenca_id": "m_orion_pulso",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_orion_config",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_config.jpg",
+     "licenca_id": "m_orion_config",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "NASA drawing of the Orion pulse unit, then slow pan down the configuration drawing to the pusher plate",
+   "shots": [
+    "NASA drawing of the Orion pulse unit, then slow pan down the configuration drawing to the pusher plate"
+   ]
+  },
+  {
+   "id": "C4T12",
+   "inicio": 372.4,
+   "fim": 375.15,
+   "fala": "The team's motto was Saturn by 1970",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_arte.jpg",
+     "licenca_id": "m_orion_arte",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "\"SATURN BY 1970\"",
+      "pt": "\"SATURNO ATÉ 1970\""
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Orion art again, a drawn dotted path from Earth to Saturn",
+   "shots": [
+    "Orion art again, a drawn dotted path from Earth to Saturn"
+   ]
+  },
+  {
+   "id": "C4T13",
+   "inicio": 375.15,
+   "fim": 381.83,
+   "fala": "A Pentagon research agency, ARPA, paid for the",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_maquete",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_maquete.jpg",
+     "licenca_id": "m_orion_maquete",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ARPA → AIR FORCE",
+      "pt": "ARPA → FORÇA AÉREA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Real photo of the Orion model built for the Air Force, slow push-in",
+   "shots": [
+    "Real photo of the Orion model built for the Air Force, slow push-in"
+   ]
+  },
+  {
+   "id": "C4T14",
+   "inicio": 381.83,
+   "fim": 386.95,
+   "fala": "But it could never be tested for real",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_arte.jpg",
+     "licenca_id": "m_orion_arte",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "picks up the stamp: only REAL left"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ENDED · 1965",
+      "pt": "ENCERRADO · 1965"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Orion art desaturates, a drawn 'ENDED 1965' stamp",
+   "shots": [
+    "Orion art desaturates, a drawn 'ENDED 1965' stamp"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "picks up the stamp: only REAL left",
+    "arco": "o FAKE acabou"
+   }
+  },
+  {
+   "id": "C4T15",
+   "inicio": 386.95,
+   "fim": 392.08,
+   "fala": "on nuclear tests in the atmosphere grounded it",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_orion_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_orion_arte.jpg",
+     "licenca_id": "m_orion_arte",
+     "recorte": "tela cheia 16:9 (crop centrado no assunto)",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "picks up the stamp: only REAL left"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Orion art desaturates, a drawn 'ENDED 1965' stamp",
+   "shots": [
+    "Orion art desaturates, a drawn 'ENDED 1965' stamp"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "picks up the stamp: only REAL left",
+    "arco": "o FAKE acabou"
+   }
+  },
+  {
+   "id": "C4T16",
+   "inicio": 392.08,
+   "fim": 397.2,
+   "fala": "A ship that rides on bombs is hard",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "lencol_gelo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Hard cut to white: wind and snow over a flat ice sheet (drawn)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Hard cut to white: wind and snow over a flat ice sheet (drawn)",
+   "shots": [
+    "Hard cut to white: wind and snow over a flat ice sheet (drawn)"
+   ]
+  },
+  {
+   "id": "C4T17",
+   "inicio": 397.2,
+   "fim": 402.33,
+   "fala": "never just a plan on paper. It was",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "lencol_gelo",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): Hard cut to white: wind and snow over a flat ice sheet (drawn)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Hard cut to white: wind and snow over a flat ice sheet (drawn)",
+   "shots": [
+    "Hard cut to white: wind and snow over a flat ice sheet (drawn)"
+   ]
+  }
+ ]
+}

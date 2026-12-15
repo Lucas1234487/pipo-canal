@@ -1,0 +1,379 @@
+{
+ "formato": "16:9",
+ "pilar": "LC",
+ "capitulo": 6,
+ "titulo": "What the ice kept",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "o compose centraliza; Pipo com pés em y <= 0,74"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#1A0F1F"
+ },
+ "render_barato": "SEM CENÁRIO (VIRADA 12/12): mídia real PD/CC BY em tela cheia com zoom/pan lento (Ken Burns), objetos 2D simples do kit quando não há mídia livre, texto grande no terço de cima, Pipo pequena no canto inferior direito",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, carimbo de borracha FAKE/REAL na mão (adereço 2D novo pequeno); vira pipoca no estouro do C5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "duracao_s": 483.06,
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 462.42,
+   "fim": 467.73,
+   "fala": "So that's what's down there. Nobody took it",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_trincheira",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_trincheira.jpg",
+     "licenca_id": "m_cc_trincheira",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.54,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "sits on her REAL stamp, satisfied, the empty FAKE pad tossed aside"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1959 → 2024",
+      "pt": "1959 → 2024"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "Wide: the 1960 trench photo dissolves into the 2024 radar image, side by side",
+   "shots": [
+    "Wide: the 1960 trench photo dissolves into the 2024 radar image, side by side"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "sits on her REAL stamp, satisfied, the empty FAKE pad tossed aside",
+    "arco": "resolve: só sobrou o REAL"
+   }
+  },
+  {
+   "id": "C6T2",
+   "inicio": 467.73,
+   "fim": 473.03,
+   "fala": "it impossible to keep, and since 1967 the",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "m_cc_trincheira",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_trincheira.jpg",
+     "licenca_id": "m_cc_trincheira",
+     "recorte": "colagem: 1 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 1,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_cc_radar",
+     "tipo": "midia",
+     "arquivo": "midia/m_cc_radar.jpg",
+     "licenca_id": "m_cc_radar",
+     "recorte": "colagem: 2 de 2, 1 s cada",
+     "plano": "fundo",
+     "camada": 2,
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.46,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "sits on her REAL stamp, satisfied, the empty FAKE pad tossed aside"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [],
+   "liga_com": "continua o mesmo quadro, câmera segue o movimento",
+   "foco_espectador": "Wide: the 1960 trench photo dissolves into the 2024 radar image, side by side",
+   "shots": [
+    "Wide: the 1960 trench photo dissolves into the 2024 radar image, side by side"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "sits on her REAL stamp, satisfied, the empty FAKE pad tossed aside",
+    "arco": "resolve: só sobrou o REAL"
+   }
+  },
+  {
+   "id": "C6T3",
+   "inicio": 473.03,
+   "fim": 477.92,
+   "fala": "The projects that sound fake are the ones",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "cartoes_recap",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): All nine cards fan out across the frame, each stamped REAL"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "9 OF 9: REAL",
+      "pt": "9 DE 9: REAIS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "All nine cards fan out across the frame, each stamped REAL",
+   "shots": [
+    "All nine cards fan out across the frame, each stamped REAL"
+   ]
+  },
+  {
+   "id": "C6T4",
+   "inicio": 477.92,
+   "fim": 483.06,
+   "fala": "Next: why does time seem to speed up",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.56,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem_cenario: mídia real em tela cheia ou objeto 2D sobre fundo de arquivo escuro liso (VIRADA 12/12)",
+   "luz": "a da própria mídia; fundo #1A1A22",
+   "elementos": [
+    {
+     "id": "tela_final",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.48
+     },
+     "estado": "CRIADO no kit 2D (arte própria, um objeto, sem cenário; sem licença de terceiros): End screen: clean dark archive background, end-screen video slot on the right, title text on the left"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.72
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "midia",
+     "acao": "pushes the REAL stamp toward the end-screen video slot, then signature: pula + pisca + estouro"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NEXT: WHY DOES TIME SPEED UP?",
+      "pt": "A SEGUIR: POR QUE O TEMPO ACELERA?"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "grande (texto de tela grande, 1 linha, Fredoka 700)"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/3-pop-sounds/pop2.ogg",
+     "em": 4.54,
+     "nota": "assinatura F6"
+    }
+   ],
+   "liga_com": "corte seco do trecho anterior",
+   "foco_espectador": "End screen: clean dark archive background, end-screen video slot on the right, title text on the left",
+   "shots": [
+    "End screen: clean dark archive background, end-screen video slot on the right, title text on the left"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto (pés em y 0,72, acima da faixa da legenda)",
+    "reacao": "pushes the REAL stamp toward the end-screen video slot, then signature: pula + pisca + estouro",
+    "arco": "fecha",
+    "gesto_final": "empurra o carimbo REAL na direção do elemento de vídeo da tela final (lado direito), sem apontar botão; depois a ASSINATURA F6: pula + pisca com o som estouro (assets/sfx/3-pop-sounds/pop2.ogg), no mesmo canto"
+   }
+  }
+ ]
+}
