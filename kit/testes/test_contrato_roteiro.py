@@ -47,6 +47,8 @@ def test_todos_os_slugs_do_indice_aceitos():
     gerais, so_h, todos = cr.generos()
     assert len(todos) >= 10 and len(set(todos)) == len(todos)
     for g in gerais:
+        if g == "spot-the-clue":      # tem trava própria (A4), testada abaixo
+            continue
         assert not _falhas(_r(contrato=dict(BOM, genero=g)), pilar="C"), g
 
 
@@ -120,3 +122,33 @@ if __name__ == "__main__":
     for f in fs:
         f(); print("ok", f.__name__)
     print(len(fs), "testes ok")
+
+
+# ---- A4: spot-the-clue imparcial (cartão spot-the-clue.md)
+def _stc(linhas=None, suspeitos=None, pista="farinha", cenas=None):
+    c = dict(BOM, genero="spot-the-clue", suspeitos=suspeitos or {"A": 5.0, "B": 5.5, "C": 4.8}, pista_decisiva=pista)
+    r = _r(contrato=c)
+    if linhas:
+        r["lines"] = [{"text": t} for t in linhas]
+    return _falhas(r, cenas, pilar="H")
+
+
+def test_spot_the_clue_imparcial_passa():
+    assert _stc() == []
+
+
+def test_spot_the_clue_narrador_nao_conduz():
+    for frase in ("You'll think it's Nina.", "Look closer at the apron.", "Olhe melhor o avental.", "Você vai achar que foi o Leo."):
+        assert any("narrador conduz" in x for x in _stc(linhas=[frase, "Quem mentiu?"])), frase
+
+
+def test_spot_the_clue_tempo_dos_suspeitos():
+    assert any("desigual" in x for x in _stc(suspeitos={"A": 5.0, "B": 8.0, "C": 5.0}))
+    assert any("declare o tempo" in x for x in _stc(suspeitos={"A": 5.0, "B": 5.0}))
+    assert _stc(suspeitos={"A": 5.0, "B": 6.0, "C": 5.0}) == []          # 20% de diferença ainda passa
+
+
+def test_spot_the_clue_pista_uma_vez():
+    assert any("aparece 2 vezes" in x for x in _stc(linhas=["Flour on the apron.", "More flour on the floor."], pista="flour"))
+    assert any("pista_decisiva vazia" in x for x in _stc(pista=""))
+    assert _stc(linhas=["Flour on one apron.", "Who is lying?"], pista="flour") == []

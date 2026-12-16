@@ -17,6 +17,7 @@
   - A pista decisiva aparece UMA vez, sem destaque (sem zoom, brilho, som, estouro da Pipo ou repetição). Repetir um detalhe (ex.: a porta de entrada) entrega o caso. A Pipo não estoura na pista: reage igual a tudo.
   - Pelo menos 2 pistas falsas plausíveis (uma contra cada inocente), mostradas com o mesmo peso da verdadeira.
   - Teste antes do render: o juiz lê a parte 1 sem saber o culpado e diz quem foi; se acertar com certeza na 1ª leitura, está óbvio demais e volta. O certo é dar para 2 suspeitos.
+- **Trava A4 (kit/contrato_roteiro.py, FALHA):** o roteiro.json declara `contrato.suspeitos` ({"A": s, "B": s, "C": s}, tempo de tela em segundos, diferença máx. ±20%) e `contrato.pista_decisiva` (palavra-chave; aparece no máx. 1 vez entre falas e textos de tela); frases de condução (you'll think, look closer, notice the, but wait, olhe melhor, você vai achar...) na fala dão FALHA.
 - vetos (duros):
   - **sem crime violento, corpo, sangue ou vítima**: o caso é leve e doméstico (torta comida, vaso quebrado, presente aberto antes do Natal, cachorro solto, troféu sumido). Terror desligado como em real-mystery.
   - **a pista é sempre FÍSICA** (chão, horário, objeto, clima), **nunca a aparência** de alguém. Em 11/12 o 3º comentário mais curtido do reel original (589) dizia que a polícia pegaria o suspeito negro "porque ele é negro". Por isso: elenco variado, culpado sorteado entre os 3, e o suspeito que "parece culpado" (sujo, mal-humorado) não pode ser sempre o de outra etnia. O QA-Claude confere.

@@ -214,6 +214,63 @@ def checa_longo(r, cenas=None, lang=None):
     return falhas, avisos, oks
 
 
+# A4 (backlog 15/12; cartão spot-the-clue.md, IMPARCIALIDADE, Lucas 12/12): o narrador não conduz, os 3 suspeitos têm tempo
+# parecido (±20%) e a pista decisiva aparece UMA vez, sem repetição.
+CONDUZ = re.compile(r"you'?ll think|you will think|you might think|look closer|look (?:at|again)\b|notice (?:the|how|that)|"
+                    r"but wait|take a (?:closer )?look|pay attention|watch (?:the|closely)|"
+                    r"olhe melhor|olha melhor|olhe de perto|olha de perto|voc[eê] vai achar|voc[eê] vai pensar|"
+                    r"repare (?:no|na|que)|percebe\w* (?:o|a|que)|mas espera|presta aten[cç][aã]o", re.I)
+TOL_SUSPEITOS = 0.20
+
+
+def _tempos_suspeitos(r):
+    """{id: segundos}: de contrato.suspeitos ({"A": s} ou [{"id","tempo_s"}]) ou das lines com "suspeito" e inicio/fim."""
+    c = r.get("contrato") or {}
+    sp = c.get("suspeitos", r.get("suspeitos"))
+    t = {}
+    if isinstance(sp, dict):
+        for k, v in sp.items():
+            v = v.get("tempo_s") if isinstance(v, dict) else v
+            if isinstance(v, (int, float)):
+                t[str(k)] = float(v)
+    elif isinstance(sp, list):
+        for i, v in enumerate(sp):
+            if isinstance(v, dict) and isinstance(v.get("tempo_s"), (int, float)):
+                t[str(v.get("id", i))] = float(v["tempo_s"])
+    if not t:
+        for l in r.get("lines", []):
+            if isinstance(l, dict) and l.get("suspeito") and isinstance(l.get("inicio"), (int, float)) and isinstance(l.get("fim"), (int, float)):
+                t[str(l["suspeito"])] = t.get(str(l["suspeito"]), 0.0) + l["fim"] - l["inicio"]
+    return t
+
+
+def checa_spot_the_clue(r, cenas=None):
+    """Falhas do gênero spot-the-clue (imparcialidade). Chamado por checa() quando contrato.genero == 'spot-the-clue'."""
+    F = []
+    falas = _falas(r)
+    for f in falas:
+        m = CONDUZ.search(f)
+        if m:
+            F.append(f"spot-the-clue: o narrador conduz ('{m.group(0)}' em '{f[:60]}'): só fatos, na mesma voz para os 3 suspeitos")
+            break
+    t = _tempos_suspeitos(r)
+    if len(t) != 3:
+        F.append("spot-the-clue: declare o tempo de tela dos 3 suspeitos (contrato.suspeitos {A,B,C: segundos} ou lines com suspeito/inicio/fim)")
+    elif min(t.values()) <= 0 or max(t.values()) / min(t.values()) - 1 > TOL_SUSPEITOS + 1e-9:
+        F.append("spot-the-clue: tempo dos suspeitos desigual (" + ", ".join(f"{k} {v:.1f}s" for k, v in sorted(t.items())) + f"): tem que ficar dentro de ±{int(TOL_SUSPEITOS*100)}%")
+    pista = str((r.get("contrato") or {}).get("pista_decisiva") or "").strip()
+    if not pista:
+        F.append("spot-the-clue: contrato.pista_decisiva vazia (escreva a palavra-chave da pista para a trava contar as aparições)")
+    else:
+        textos = list(falas)
+        for cena in (cenas or {}).get("cenas", []):
+            textos += _textos_tela(cena)
+        n = sum(len(re.findall(re.escape(pista), x, re.I)) for x in textos)
+        if n > 1:
+            F.append(f"spot-the-clue: a pista decisiva '{pista}' aparece {n} vezes (fala e tela): só UMA, sem repetir (repetir entrega o caso)")
+    return F
+
+
 def checa(r, cenas=None, pilar="", lang=None):
     if isinstance(r, dict) and "contrato_longo" in r:
         return checa_longo(r, cenas, lang)
@@ -265,6 +322,8 @@ def checa(r, cenas=None, pilar="", lang=None):
         if v:
             falhas.append(f"texto de tela final com verbo de pedido proibido ('{v}' em '{str(t)[:60]}') (F4)")
             break
+    if (c or {}).get("genero") == "spot-the-clue":
+        falhas += checa_spot_the_clue(r, cenas)
     if not r.get("loop"):
         falhas.append('sem "loop": todo vídeo fecha em loop e o pedido da Pipo vai dentro dele (núcleo L1, F3)')
     if not any("verbo" in x for x in falhas):
