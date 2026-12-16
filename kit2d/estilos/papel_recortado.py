@@ -9,6 +9,7 @@ from estilos.comum import W, H, CHAO_Y, MARG, papel, festao, colina, hexc, mix, 
 from estilo import texto, pts_elipse
 from estilos import papel_natal as PN
 from estilos import papel_polo as PP
+from estilos import papel_elfo as PE
 
 PALETA = ["#8FD3E8", "#F7E8B0", "#6CC070", "#3F9A5A", "#F2994A", "#EB5757", "#F4EBD0", "#5B4B8A"]
 FONTE = ("Fredoka", 700)
@@ -176,3 +177,5 @@ OBJETOS.update(PN.OBJETOS)
 BASE_SOMBRA.update(PN.BASE_SOMBRA)
 OBJETOS.update(PP.OBJETOS)
 BASE_SOMBRA.update(PP.BASE_SOMBRA)
+OBJETOS.update(PE.OBJETOS)
+BASE_SOMBRA.update(PE.BASE_SOMBRA)
