@@ -1,0 +1,63 @@
+{
+ "pilar": "H",
+ "lang_audio": "en",
+ "abertura": "A2",
+ "titulo": "A kid dialed Santa. A colonel picked up.",
+ "titulo_pt": "Uma criança ligou pro Papai Noel. Atendeu um coronel.",
+ "template_titulo": "nenhum",
+ "estilo": "mapa_antigo",
+ "acessorio_pipo": "chapeu_detetive",
+ "voz": "en-US-AvaMultilingualNeural",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "tema": "1955: a newspaper ad tells kids to call Santa; one call lands at a Cold War air defense center; the colonel thinks it's a prank, finds a real kid and plays along; at Christmas his base tells the press it's tracking Santa's sleigh; 70 years later NORAD Tracks Santa takes 380,000 calls in one Christmas Eve.",
+ "angulo": "First short of ours where the Cold War is just a cozy backdrop: a wrong number turns a top-secret command room into Santa's hotline. Built as two cascading loops (will he hang up? / will the joke last?) (the 'misprint or misdial?' dispute goes to the description, not the voice).",
+ "descricao": "A kid dialed Santa. A colonel picked up. In 1955 a Sears newspaper ad told kids to call Santa, and one call reached a Cold War air defense center in Colorado Springs (misprint or misdial? Even the accounts disagree). The colonel on duty thought it was a prank, found a real kid on the line and played along. At Christmas, his base told the press it was tracking Santa's sleigh, and NORAD has done it every Christmas Eve for 70 years. Rewatch frame one: the sleigh is already on the map.\nRecreated in 2D (fictional faces, no real footage). Sources: Military Times (2025), CBS News (2025).\nSubscribe so you don't miss the next true Christmas story, and send this to the friend who'll have the Santa map open on Christmas Eve.\n#shorts #PipoPop #NORADSanta #SantaTracker #ChristmasHistory",
+ "descricao_pt": "Uma criança ligou pro Papai Noel. Atendeu um coronel. Em 1955, um anúncio da Sears no jornal convidava as crianças a ligar pro Papai Noel, e uma ligação caiu numa central de defesa aérea da Guerra Fria, no Colorado (erro do anúncio ou de discagem? Nem os relatos batem). O coronel de plantão achou que era trote, descobriu uma criança de verdade na linha e entrou na brincadeira. No Natal, a base avisou os jornais que estava rastreando o trenó, e o NORAD faz isso toda véspera há 70 anos. Reveja o 1º quadro: o trenó já está no mapa.\nRecriado em 2D (rostos fictícios, sem imagem real). Fontes: Military Times (2025), CBS News (2025).\nSe inscreve pra não perder a próxima história de Natal de verdade, e manda pra quem vai acompanhar o Papai Noel no mapa este ano.\n#shorts #PipoPop #NORAD #PapaiNoel #HistoriaDoNatal",
+ "comentario_fixado": "Did you spot the sleigh in frame one? Tell us if you'll be tracking Santa this Christmas Eve, and subscribe so you don't miss the next true Christmas story.",
+ "comentario_fixado_pt": "Viu o trenó no 1º quadro? Você vai acompanhar o Papai Noel no mapa este ano? Se inscreve pra não perder a próxima história de Natal de verdade.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#NORADSanta",
+  "#SantaTracker",
+  "#ChristmasHistory"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#NORAD",
+  "#PapaiNoel",
+  "#HistoriaDoNatal"
+ ],
+ "fontes": [
+  "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/",
+  "https://www.cbsnews.com/news/santa-tracker-2025",
+  "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+ ],
+ "humor": "nenhum",
+ "estilos_candidatos": [
+  "mapa_antigo",
+  "quadro_investigacao"
+ ],
+ "e_musica": {
+  "yt": "trilha_leve_96",
+  "estilo": "leve",
+  "ig": "em_alta"
+ },
+ "horario_sugerido": "2026-12-17 07:33",
+ "horario_yt": "2026-12-17T07:33:00-03:00",
+ "horario_ig_fb": "2026-12-17T07:33:00-03:00",
+ "musica_rec": {
+  "nome": "Santa Claus Is Comin' to Town (versão instrumental, jazz/big band anos 50)",
+  "artista": "versão instrumental de big band ou trio de jazz (sem voz)",
+  "por_que": "história de 1955 num centro de defesa aérea, tom aconchegante de Natal: um standard de Natal em arranjo de jazz dos anos 50 combina com a época e com a ligação ao Papai Noel, e sem voz não briga com a narração; volume baixo",
+  "busca": "Santa Claus Is Comin' to Town instrumental jazz 1950s",
+  "plano_b": "Carol of the Bells (piano suave, instrumental) ou Winter Wonderland (vibrafone, instrumental)"
+ },
+ "melhoria_aplicada": "Detalhe de rever pago: o trenó já está preso no mapa da parede no 1º quadro e volta a andar pela rota no T10 e no T12; quadro 1 com texto de 3 palavras em 0,1 s; legenda fora de rostos, textos de tela e objetos principais; Pipo maior (0,30 da régua) e sem corte na borda; assinatura pula+pisca+estouro no fim.",
+ "atalhos": [
+  "sem headset no motor: voluntários atendem com o fone_preto na orelha; coronel de 3/4 = olhar de lado, quepe = bone; 'jornais' do T11 = jornal_antigo girando; 'lápis' do T6 = o número no próprio jornal; Pipo pipoca desde o T13 e no quadro final (o quadro 0 tem a espiga); T3: soldado em pé de lado, coronel já sentado (sem 'passar o fone')",
+  "T16 PT: fala 14 encurtada em roteiro_pt.json ('Tudo porque um coronel não desligou.') porque estourava a janela a 1,3x (erro técnico, G3 passo 6)"
+ ],
+ "estilo_obs": "estilos_candidatos mapa_antigo x quadro_investigacao (escolher.py) -> mapa_antigo"
+}

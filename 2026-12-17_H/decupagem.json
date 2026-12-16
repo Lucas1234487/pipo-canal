@@ -1,0 +1,1905 @@
+{
+ "pilar": "H",
+ "duracao_s": 49.83,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A1206"
+ },
+ "nota": "Telefone PRETO de mesa (aprovado pelo coordenador; nada de vermelho). Coronel genérico, sem semelhança nem foto de Harry Shoup; quase sempre de três-quartos. Criança só como mãozinha no recorte, sem rosto. Tempos estimados a 2,85 palavras/s (lead 0,15); reancorar no timing.json depois do tts. REANCORADO em 17/12 no timing.json EN real (49,83 s): inicio/fim/em de cada trecho vêm das linhas da fala.",
+ "cast": [
+  {
+   "id": "soldado",
+   "nome": "Airman (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "uniforme azul-acinzentado #5B6B7F dos anos 50, sem arma, quepe na mesa",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "coronel",
+   "nome": "Colonel (genérico, fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "uniforme azul-escuro #2E3A4F com quepe; sem insígnias reais, sem semelhança com pessoa real",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "voluntaria",
+   "nome": "Volunteer A",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter vermelho #B5452B, headset",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "voluntario",
+   "nome": "Volunteer B",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa verde #2E8B57, headset",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.3,
+   "roupa": "espiga amarela com chapeu_detetive; pipoca depois do T13",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.06,
+   "fala": "\"Are you Santa Claus?\" a tiny voice asks.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "treno_alfinete",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.24
+     },
+     "estado": "parado no Polo Norte do mapa (detalhe de rever, pequeno mas nítido)"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "soldado",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "sentado à mesa segurando o fone longe da orelha",
+     "expressao": "surpreso, olhos arregalados, sobrancelhas no alto",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "fone na mão do soldado; onda de voz (rabisco amarelo) saindo dele"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "meio passo para trás, em cima do arquivo de mapas",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "fone"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ARE YOU SANTA?",
+      "pt": "É O PAPAI NOEL?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "telefone_tocando",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('...dial again and ask:')",
+   "foco_espectador": "terço do meio: o rosto espantado do soldado e o fone com a onda de voz; o trenó minúsculo no mapa (detalhe de rever)",
+   "pipo": {
+    "onde": "em cima do arquivo de mapas à direita, fora do corpo do soldado",
+    "reacao": "duvida: sobrancelha baixa, meio passo para trás"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.06,
+   "fim": 6.58,
+   "fala": "But this isn't the North Pole. It's a Cold War defense center.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.52
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "treno_alfinete",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.24
+     },
+     "estado": "parado no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "radar",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.86
+     },
+     "estado": "tela redonda verde com varredura girando"
+    },
+    {
+     "id": "soldado",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "sentado, fone na mão",
+     "expressao": "surpreso",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na mão do soldado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "olha em volta, braços cruzados",
+     "expressao": "nada impressionada",
+     "olhar": "mapa_parede"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "AIR DEFENSE · 1955",
+      "pt": "DEFESA AÉREA · 1955"
+     },
+     "em": 3.16,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 3.06
+    },
+    {
+     "som": "radar_ping",
+     "em": 3.86
+    }
+   ],
+   "liga_com": "mesma sala do T1; a câmera abre para mostrar a sala inteira",
+   "foco_espectador": "terço do meio: a sala de comando inteira (radar, mapa), sem nada de arma",
+   "pipo": {
+    "onde": "em cima do arquivo de mapas, à direita",
+    "reacao": "olha em volta, cética"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.58,
+   "fim": 8.14,
+   "fala": "And a colonel picks up.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "de três-quartos de costas, pega o fone das mãos do soldado",
+     "expressao": "sério (rosto pouco visível, quepe)",
+     "olhar": "fone"
+    },
+    {
+     "id": "soldado",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "em pé, entregando o fone",
+     "expressao": "nervoso",
+     "olhar": "coronel"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "passando do soldado para o coronel; onda de voz minúscula"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "queixo caído",
+     "expressao": "espantada, treme",
+     "olhar": "coronel"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "tum",
+     "em": 6.68
+    }
+   ],
+   "liga_com": "corte seco; mesmo enquadramento, o coronel entra pela direita",
+   "foco_espectador": "terço do meio: o contraste vozinha minúscula x coronel grande (pico ~8,5 s)",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita, longe do coronel",
+    "reacao": "queixo cai, treme (pico)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.14,
+   "fim": 10.92,
+   "fala": "He thinks it's a prank. Who gave a kid this number?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.52,
+     "y": 0.55
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "fone na orelha, três-quartos",
+     "expressao": "carrancudo",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na orelha do coronel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.86
+     },
+     "pose": "braços cruzados, balança a cabeça",
+     "expressao": "desconfiada",
+     "olhar": "coronel"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "PRANK?",
+      "pt": "TROTE?"
+     },
+     "em": 8.82,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 8.34
+    }
+   ],
+   "liga_com": "a câmera se aproxima do coronel",
+   "foco_espectador": "terço do meio: a cara fechada do coronel e o carimbo PRANK?",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "concorda que é trote, braços cruzados"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 10.92,
+   "fim": 13.8,
+   "fala": "But the kid is real. And just wants Santa.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar; à direita, janela-recorte com a casa da criança (árvore de Natal pequena)",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.86
+     },
+     "pose": "fone na orelha",
+     "expressao": "suavizando, sobrancelhas sobem",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na orelha do coronel"
+    },
+    {
+     "id": "recorte_casa",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.62
+     },
+     "estado": "balão-recorte dentro da sala: mãozinha segurando um telefone de casa, árvore de Natal pequena; sem rosto"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.86
+     },
+     "pose": "inclina a cabeça, se aproxima",
+     "expressao": "curiosa",
+     "olhar": "recorte_casa"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 11.02
+    }
+   ],
+   "liga_com": "o recorte da casa abre dentro da mesma sala (sem barra lateral)",
+   "foco_espectador": "terço do meio: o rosto do coronel amolecendo e a mãozinha no telefone",
+   "pipo": {
+    "onde": "no chão à direita, abaixo do recorte",
+    "reacao": "inclina a cabeça e se aproxima (prova)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 13.8,
+   "fim": 17.75,
+   "fala": "That year, a Sears ad in the paper told kids to call Santa.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite, abajur de casa, mesa de madeira clara",
+   "elementos": [
+    {
+     "id": "mesa_casa",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mesa de cozinha com toalhinha"
+    },
+    {
+     "id": "jornal",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.74
+     },
+     "estado": "aberto no anúncio da loja com Papai Noel desenhado e número de telefone (sem logotipo real)"
+    },
+    {
+     "id": "lapis",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.7
+     },
+     "estado": "circulando o número"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "espia por cima do jornal",
+     "expressao": "curiosa",
+     "olhar": "jornal"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CALL SANTA!",
+      "pt": "LIGUE PRO PAPAI NOEL!"
+     },
+     "em": 14.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 13.8
+    },
+    {
+     "som": "risco",
+     "em": 15.0
+    }
+   ],
+   "liga_com": "corte para a mesa da casa; o olhar continua no terço do meio (o fone vira o número no jornal)",
+   "foco_espectador": "terço do meio: o número de telefone circulado no anúncio",
+   "pipo": {
+    "onde": "em cima da mesa, à direita do jornal",
+    "reacao": "espia por cima do jornal"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 17.75,
+   "fim": 19.63,
+   "fala": "And one wrong number rang here.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.15,
+     "x": 0.42,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.58,
+     "y": 0.55
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "fone na orelha",
+     "expressao": "sério",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "pula ao tocar"
+    },
+    {
+     "id": "linha_telefone",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "linha pontilhada que atravessa o mapa do jornal até o telefone da mesa",
+     "movimento": {
+      "de": {
+       "x": 0.2,
+       "y": 0.4
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.7
+      },
+      "velocidade": "rapida",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.86
+     },
+     "pose": "segue a linha com os olhos, depois dá de ombros",
+     "expressao": "intrigada",
+     "olhar": "linha_telefone"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "WRONG NUMBER",
+      "pt": "NÚMERO ERRADO"
+     },
+     "em": 18.35,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 17.75
+    },
+    {
+     "som": "telefone_tocando",
+     "em": 18.95
+    }
+   ],
+   "liga_com": "a linha sai do jornal e leva o olho de volta à sala",
+   "foco_espectador": "a linha pontilhada chegando ao telefone (terço do meio, à direita)",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "segue a linha e dá de ombros"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 19.63,
+   "fim": 22.48,
+   "fala": "So what does a Cold War colonel do with a kid on the line?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.54,
+     "y": 0.58
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "parado, fone na orelha",
+     "expressao": "pensativo",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na orelha do coronel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.86
+     },
+     "pose": "prende a respiração, mãos juntas",
+     "expressao": "ansiosa",
+     "olhar": "coronel"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "radar_ping",
+     "em": 20.13
+    }
+   ],
+   "liga_com": "zoom lento no coronel (fecha o loop 1, abre o loop 2)",
+   "foco_espectador": "terço do meio: o coronel decidindo",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "prende a respiração"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 22.48,
+   "fim": 23.6,
+   "fala": "He plays along.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.86
+     },
+     "pose": "se recosta na cadeira, fone perto",
+     "expressao": "sorriso pequeno",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na orelha do coronel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "dá um passo para perto",
+     "expressao": "sobrancelhas no alto, surpresa boa",
+     "olhar": "coronel"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 22.68
+    }
+   ],
+   "liga_com": "mesmo enquadramento; só o rosto do coronel muda",
+   "foco_espectador": "o sorriso do coronel (terço do meio)",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "se aproxima, sobrancelhas no alto"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 23.6,
+   "fim": 28.5,
+   "fala": "Then, on Christmas Eve, his base tells the papers: we're tracking Santa's sleigh.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.56,
+     "y": 0.46
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "treno_alfinete",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.24
+     },
+     "estado": "o MESMO trenó do T1 começa a andar pela rota pontilhada",
+     "movimento": {
+      "de": {
+       "x": 0.56,
+       "y": 0.24
+      },
+      "para": {
+       "x": 0.66,
+       "y": 0.34
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "maquina_escrever",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "estado": "datilografando o boletim"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "aponta o trenó com o dedo, acompanhando",
+     "expressao": "encantada",
+     "olhar": "treno_alfinete"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TRACKING SANTA'S SLEIGH",
+      "pt": "RASTREANDO O TRENÓ DO PAPAI NOEL"
+     },
+     "em": 27.18,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "maquina_escrever",
+     "em": 23.8
+    },
+    {
+     "som": "sino_treno",
+     "em": 25.1
+    }
+   ],
+   "liga_com": "a câmera entra no mapa da parede",
+   "foco_espectador": "o trenó do quadro 0 andando no mapa (chamada de volta do detalhe de rever), terço de cima à direita",
+   "pipo": {
+    "onde": "no chão à direita, fora do mapa",
+    "reacao": "segue o trenó com o dedo"
+   },
+   "legenda": {
+    "y": 0.55,
+    "motivo": "faixa vazia do mapa entre o trenó (terço de cima) e a Pipo/máquina no chão"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 28.5,
+   "fim": 30.56,
+   "fala": "It makes headlines across the country.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "jornais",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "primeiras páginas antigas girando e empilhando, silhueta de trenó em cada (sem nome real de jornal)",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.7
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.86
+     },
+     "pose": "desvia de um jornal voando",
+     "expressao": "rindo",
+     "olhar": "jornais"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 28.5
+    },
+    {
+     "som": "whoosh",
+     "em": 29.1
+    }
+   ],
+   "liga_com": "corte seco na mesma sala; jornais voam no centro",
+   "foco_espectador": "a pilha de manchetes (centro)",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "desvia de um jornal e ri"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 30.56,
+   "fim": 34.24,
+   "fala": "So the next year, the papers ask again. And the next.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "treno_alfinete",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.24
+     },
+     "estado": "dá voltas na rota do mapa",
+     "movimento": {
+      "de": {
+       "x": 0.56,
+       "y": 0.24
+      },
+      "para": {
+       "x": 0.66,
+       "y": 0.34
+      },
+      "velocidade": "media",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.465,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "folhas 1956, 1957, 1958 arrancadas e voando"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "conta nos dedos e desiste",
+     "expressao": "confusa e divertida",
+     "olhar": "calendario"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 30.86
+    },
+    {
+     "som": "pagina",
+     "em": 32.16
+    }
+   ],
+   "liga_com": "o calendário entra no centro; o trenó segue no mapa ao fundo",
+   "foco_espectador": "as folhas de ano voando (centro)",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "conta nos dedos"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 34.24,
+   "fim": 38.88,
+   "fala": "Seventy years later, NORAD still tracks Santa every Christmas Eve.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.52
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "a mesma sala se acende: dia de Natal atual, luz quente, mais mesas",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "voluntaria",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "sentada com headset",
+     "expressao": "alegre",
+     "olhar": "telefone_preto"
+    },
+    {
+     "id": "voluntario",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.86
+     },
+     "pose": "sentado com headset",
+     "expressao": "alegre",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.88
+     },
+     "pose": "pula e ESTOURA em pipoca",
+     "expressao": "espantada, olhos enormes, treme",
+     "olhar": "mapa_parede"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "70 YEARS",
+      "pt": "70 ANOS"
+     },
+     "em": 34.54,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 35.24
+    },
+    {
+     "som": "riser",
+     "em": 34.24
+    }
+   ],
+   "liga_com": "a sala de 1955 vira a central de voluntários no mesmo lugar (mesmo mapa ao fundo)",
+   "foco_espectador": "a sala cheia de gente e o mapa com o trenó (virada ~45 s)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "espanto, treme e ESTOURA (vira pipoca; daqui em diante forma pipoca)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T14",
+   "inicio": 38.88,
+   "fim": 43.52,
+   "fala": "One Christmas Eve, volunteers took three hundred eighty thousand calls.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.46,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.54,
+     "y": 0.52
+    }
+   },
+   "lugar": "escritorio",
+   "luz": "dia de Natal atual, luz quente",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "voluntaria",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "pose": "atende de headset",
+     "expressao": "sorrindo",
+     "olhar": "camera"
+    },
+    {
+     "id": "voluntario",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.86
+     },
+     "pose": "atende de headset",
+     "expressao": "rindo",
+     "olhar": "voluntaria"
+    },
+    {
+     "id": "icones_toque",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "ícones de telefone tocando estourando como pipoca pela sala"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.88
+     },
+     "pose": "pula entre os ícones",
+     "expressao": "animada",
+     "olhar": "icones_toque"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "380,000 CALLS",
+      "pt": "380 MIL LIGAÇÕES"
+     },
+     "em": 41.15,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 39.28
+    },
+    {
+     "som": "pop",
+     "em": 39.98
+    },
+    {
+     "som": "pop",
+     "em": 40.78
+    }
+   ],
+   "liga_com": "mesma sala atual; a câmera corre pelos voluntários",
+   "foco_espectador": "os ícones de ligação estourando (centro)",
+   "pipo": {
+    "onde": "no chão à direita",
+    "reacao": "pipoca pulando entre os ícones"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T15",
+   "inicio": 43.52,
+   "fim": 45.87,
+   "fala": "All because a colonel didn't hang up on a kid.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "coronel",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "pose": "segura o fone com cuidado, de três-quartos",
+     "expressao": "terno",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "na orelha do coronel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.86
+     },
+     "pose": "sentada no arquivo, mão no peito",
+     "expressao": "comovida",
+     "olhar": "coronel"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "sino_treno",
+     "em": 44.02
+    }
+   ],
+   "liga_com": "volta um instante a 1955, mesma sala do T9",
+   "foco_espectador": "o coronel segurando o fone com cuidado",
+   "pipo": {
+    "onde": "arquivo de mapas, à direita",
+    "reacao": "mão no peito"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T16",
+   "inicio": 45.87,
+   "fim": 49.83,
+   "fala": "So this Christmas Eve, kids everywhere will dial again and ask:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escritorio",
+   "luz": "noite de 1955, abajur âmbar na mesa, brilho verde do radar",
+   "elementos": [
+    {
+     "id": "mapa_parede",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "mapa de guerra pregado na parede, rota pontilhada, alfinetes; TRENÓ minúsculo preso no Polo Norte"
+    },
+    {
+     "id": "treno_alfinete",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.24
+     },
+     "estado": "de volta ao Polo Norte do mapa, como no T1"
+    },
+    {
+     "id": "mesa_comando",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "mesa de madeira escura, abajur aceso, telefone preto de mesa dos anos 50"
+    },
+    {
+     "id": "soldado",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "sentado à mesa, a mão indo para o telefone",
+     "expressao": "na expectativa",
+     "olhar": "fone"
+    },
+    {
+     "id": "telefone_preto",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.7
+     },
+     "estado": "prestes a tocar"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.86
+     },
+     "pose": "segura um fone de brinquedo na orelha, toca o trenó do mapa com o dedo, sobrancelha erguida para a câmera; depois pula e pisca",
+     "expressao": "marota",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Spot the sleigh in frame one?",
+      "pt": "Viu o trenó no 1º quadro?"
+     },
+     "em": 49.39,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "telefone_tocando",
+     "em": 49.73
+    },
+    {
+     "som": "estouro",
+     "em": 49.53
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesma sala, soldado na mesma posição)",
+   "foco_espectador": "a Pipo e o trenó minúsculo no mapa (detalhe de rever)",
+   "pipo": {
+    "onde": "em cima do arquivo de mapas, à direita (mesmo canto da assinatura)",
+    "reacao": "sobrancelha erguida para a câmera",
+    "gesto_final": "toca o trenó do mapa e ergue a sobrancelha (pedido F3); depois pula + pisca com o estouro (assinatura F6)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede do mapa entre os textos de tela e os rostos (rostos a partir de y ~0,50)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...dial again and ask:' emenda em '\"Are you Santa Claus?\" a tiny voice asks.'; o telefone toca e o soldado volta à pose do T1, mesma sala e enquadramento"
+   }
+  }
+ ]
+}

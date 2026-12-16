@@ -1,0 +1,242 @@
+{
+ "lang": "en",
+ "pilar": "H",
+ "abertura": "A2",
+ "voz": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Ava: warm, close, family/emotion voice for a cozy kid-and-colonel Christmas story; not a series short, so no fixed Andrew. Today's C is Brian and M is Andrew; yesterday's H was Christopher, so a female voice varies the day (all 5 narrator voices were used yesterday; Ava fits the theme best). PT: Francisca, clear and safe for names and acronyms (NORAD, Sears); Antonio is today's C; Thalita would risk 'NORAD'/'Sears' phonetics.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "mapa_antigo",
+ "estilo_motivo": "mapa_antigo has the place 'escritorio' (kit2d/estilos/mapa_lugares.py: 1940s map room with a pinned wall map, dotted route, map drawers): reads as an old air-defense command room with a sleigh on the map, no new place. Last used 11/12 H; today's C is pipopop and M papel_recortado.",
+ "acessorio_pipo": "chapeu_detetive",
+ "acessorio_motivo": "existing (kit2d/estilos/acessorios.py); fits the skeptical Pipo checking whether the call is a prank; the style default chapeu_pirata doesn't fit a 1955 command room. Last used 14/12 C, not today.",
+ "lugar": "escritorio (mapa_antigo, 1955 command room: wall map with dotted route, map drawers, desk with a black 1950s desk phone; radar scope prop optional); cutaway at the kid's home only as a hand on a phone + Sears-style newspaper ad on the table (no child face)",
+ "titulo": "A kid dialed Santa. A colonel picked up.",
+ "titulo_pt": "Uma criança ligou pro Papai Noel. Atendeu um coronel.",
+ "template_titulo": "nenhum",
+ "tema": "1955: a newspaper ad tells kids to call Santa; one call lands at a Cold War air defense center; the colonel thinks it's a prank, finds a real kid, plays along; at Christmas his base tells the press they're tracking Santa's sleigh; 70 years later NORAD Tracks Santa takes 380,000 calls in one Christmas Eve.",
+ "angulo": "First short of ours where the Cold War is just a cozy backdrop: a wrong number turns a top-secret command room into Santa's hotline. Built as two cascading loops (will he hang up? / will the joke last?) (the 'misprint or misdial?' dispute goes to the description, not the voice).",
+ "aposta": "evolucao",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#NORADSanta",
+  "#SantaTracker",
+  "#ChristmasHistory"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#NORAD",
+  "#PapaiNoel",
+  "#HistoriaDoNatal"
+ ],
+ "pauta": {
+  "tema": "The wrong number that started NORAD Tracks Santa (1955)",
+  "genero": "absurd-true-history",
+  "tendencia": {
+   "fonte": "aval 2026-12-17 (rodada de pautas 16/12): Military Times 2025-12-24, CBS News 'Santa tracker 2025', NPR 2014, Smithsonian 2020",
+   "sinal": "NORAD Tracks Santa is covered every December (CBS, ABC7, Military Times); 70th year in 2025; the tracker opens Dec 1 and peaks Christmas Eve, one week after publishing"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 1,
+   "virada": 2
+  },
+  "prova_crenca": {
+   "tipo": "tradição em massa",
+   "numero": "380,000 calls in one Christmas Eve; 1,000+ volunteers",
+   "fonte": "CBS News 2025 and Military Times 2025 (fatos.md F7)",
+   "link": "https://www.cbsnews.com/news/santa-tracker-2025"
+  }
+ },
+ "contrato": {
+  "genero": "absurd-true-history",
+  "modificador": null,
+  "pra_quem": "the friend who loves Christmas history trivia and the one who'll follow Santa on the NORAD map this Christmas Eve",
+  "pra_quem_manda": "the friend who'll have the NORAD Santa map open on Christmas Eve (and loves a 'this really happened' Christmas story)",
+  "pedido_pipo": "back in the frame-0 map room, Pipo (popcorn, detective hat) holds the old phone receiver to her ear, looks at the wall map, taps the tiny sleigh pin with one finger and raises an eyebrow at camera; screen: 'Spot the sleigh in frame one?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0 a tiny sleigh pin is already stuck on the wall map behind the airman, before anyone talks about tracking; it is paid in line 10 when the camera pushes into the map and the sleigh starts moving along the dotted route"
+ },
+ "motor_gancho": "resultado antes do processo (a pergunta da criança já tocando na sala de defesa) + contraste kid x colonel no pico (~8 s)",
+ "story_loop": [
+  {
+   "em_jogo": "a kid's Christmas wish on the line of a stern Cold War colonel who thinks it's a prank",
+   "grande_pergunta": "will the colonel hang up on the kid, or not?",
+   "finta": "he's gruff and suspicious ('who gave a kid this number?'), so we expect a hang-up; instead the voice is real, sent there by a newspaper ad and one wrong number",
+   "novo_gancho": "So what does a Cold War colonel do with a kid on the line?",
+   "ate_s": 24
+  },
+  {
+   "em_jogo": "the colonel's reputation and a one-night kindness",
+   "grande_pergunta": "is playing Santa's tracker a one-night joke, or does it last?",
+   "finta": "it looks like a cute one-off press stunt; then the papers ask again the next year, and the next, until 70 years and 380,000 calls in one Christmas Eve",
+   "novo_gancho": "So this Christmas Eve, kids everywhere will dial again and ask: -> 'Are you Santa Claus?'",
+   "ate_s": 60
+  }
+ ],
+ "loop": [
+  "So this Christmas Eve, kids everywhere will dial again and ask:",
+  "\"Are you Santa Claus?\" a tiny voice asks."
+ ],
+ "tela_final": {
+  "en": "Spot the sleigh in frame one?",
+  "pt": "Viu o trenó no 1º quadro?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s)",
+   "en": "ARE YOU SANTA?",
+   "pt": "É O PAPAI NOEL?"
+  },
+  {
+   "quando": "linha 2",
+   "en": "AIR DEFENSE · 1955",
+   "pt": "DEFESA AÉREA · 1955"
+  },
+  {
+   "quando": "linha 4 (carimbo)",
+   "en": "PRANK?",
+   "pt": "TROTE?"
+  },
+  {
+   "quando": "linha 6 (recorte de jornal)",
+   "en": "CALL SANTA!",
+   "pt": "LIGUE PRO PAPAI NOEL!"
+  },
+  {
+   "quando": "linha 7",
+   "en": "WRONG NUMBER",
+   "pt": "NÚMERO ERRADO"
+  },
+  {
+   "quando": "linha 10 (manchete)",
+   "en": "TRACKING SANTA'S SLEIGH",
+   "pt": "RASTREANDO O TRENÓ DO PAPAI NOEL"
+  },
+  {
+   "quando": "linha 13",
+   "en": "70 YEARS",
+   "pt": "70 ANOS"
+  },
+  {
+   "quando": "linha 14",
+   "en": "380,000 CALLS",
+   "pt": "380 MIL LIGAÇÕES"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Spot the sleigh in frame one?",
+   "pt": "Viu o trenó no 1º quadro?"
+  }
+ ],
+ "unidades": "nenhuma unidade/dinheiro na fala",
+ "cast_previsto": [
+  "airman (young adult, fictional, 1950s uniform without weapons; frame-0 face: eyes wide, eyebrows up, holding the receiver away from his ear)",
+  "colonel (adult, generic fictional officer: cap and back/three-quarter view, NO likeness of Harry Shoup, no photo; stern -> soft)",
+  "kid (only a small hand on a home phone, a shadow or a voice-wave on screen; no face, no gender, no invented lines)",
+  "pipo (never speaks; detective hat)"
+ ],
+ "lines": [
+  {
+   "text": "\"Are you Santa Claus?\" a tiny voice asks.",
+   "pause": 0.1,
+   "shot": "FRAME 0, map room (escritorio), night: the young airman at the desk, eyes huge, eyebrows up, holding the black receiver a bit away from his ear; a voice-wave squiggle pops from the receiver; behind him the wall map with a TINY sleigh pin (rewatch detail); 'ARE YOU SANTA?' in by 0.3 s; Pipo on the map drawer, eyebrow down, side-eye, half step back (doubts)"
+  },
+  {
+   "text": "But this isn't the North Pole. It's a Cold War defense center.",
+   "pause": 0.1,
+   "shot": "quick pull-back: the whole command room, wall map with dotted routes, map drawers, a radar scope glowing; 'AIR DEFENSE · 1955'; Pipo looks around, unimpressed"
+  },
+  {
+   "text": "And a colonel picks up.",
+   "pause": 0.12,
+   "shot": "PEAK (~8.5 s, title echo): hard cut, the airman hands the receiver to the colonel (cap, back/three-quarter view, broad shoulders); tiny voice-wave vs huge colonel; Pipo's jaw drops, treme"
+  },
+  {
+   "text": "He thinks it's a prank. Who gave a kid this number?",
+   "pause": 0.1,
+   "shot": "colonel frowns into the phone; stamp 'PRANK?'; Pipo nods along, suspicious, arms crossed"
+  },
+  {
+   "text": "But the kid is real. And just wants Santa.",
+   "pause": 0.1,
+   "shot": "split frame: left, the colonel's face softening; right, a small hand holding a home phone by a little Christmas tree (no face); Pipo leans in, head tilted (proof)"
+  },
+  {
+   "text": "That year, a Sears ad in the paper told kids to call Santa.",
+   "pause": 0.1,
+   "shot": "cutaway: newspaper page on a kitchen table, ad with a cartoon Santa and 'CALL SANTA!'; a pencil circles the phone number; Pipo peeks over the paper"
+  },
+  {
+   "text": "And one wrong number rang here.",
+   "pause": 0.1,
+   "shot": "the newspaper's phone number glows, a dotted phone-line zips from the kitchen table across the map straight into the command-room phone, which jumps as it rings; 'WRONG NUMBER'; Pipo follows the line with her eyes, then shrugs at camera"
+  },
+  {
+   "text": "So what does a Cold War colonel do with a kid on the line?",
+   "pause": 0.15,
+   "shot": "back in the map room: slow push on the colonel holding the phone, a beat of silence on the radar ping; Pipo holds her breath, eyes on him (loop 1 closes, loop 2 opens ~24 s)"
+  },
+  {
+   "text": "He plays along.",
+   "pause": 0.12,
+   "shot": "the colonel's stern face cracks into a small smile; he leans back in the chair, phone close; Pipo's eyebrows go up, she steps closer"
+  },
+  {
+   "text": "Then, on Christmas Eve, his base tells the papers: we're tracking Santa's sleigh.",
+   "pause": 0.1,
+   "shot": "camera pushes into the wall map: the tiny sleigh pin from frame 0 starts moving along the dotted route (rewatch paid); a teletype/typewriter types 'TRACKING SANTA'S SLEIGH'; Pipo follows the sleigh with her finger"
+  },
+  {
+   "text": "It makes headlines across the country.",
+   "pause": 0.1,
+   "shot": "old newspaper front pages spin in and stack, sleigh silhouette on each (no real masthead); Pipo dodges a flying paper"
+  },
+  {
+   "text": "So the next year, the papers ask again. And the next.",
+   "pause": 0.1,
+   "shot": "wall calendar pages fly off 1956, 1957, 1958...; the sleigh keeps looping on the map; Pipo counts on her fingers, then gives up"
+  },
+  {
+   "text": "Seventy years later, NORAD still tracks Santa every Christmas Eve.",
+   "pause": 0.12,
+   "shot": "TURN (~45 s): the old map room morphs to a modern-looking call room in the same map style (rows of desks, a giant world map with the sleigh); '70 YEARS'; Pipo's eyes go huge, treme, POPS into popcorn"
+  },
+  {
+   "text": "One Christmas Eve, volunteers took three hundred eighty thousand calls.",
+   "pause": 0.1,
+   "shot": "rows of volunteers with headsets, phone-ring icons popping like popcorn across the room; '380,000 CALLS'; popcorn Pipo bounces between the ring icons"
+  },
+  {
+   "text": "All because a colonel didn't hang up on a kid.",
+   "pause": 0.12,
+   "shot": "back to 1955 for one beat: the colonel gently holding the phone, warm lamp light; Pipo sits on the desk next to the phone, hand on heart"
+  },
+  {
+   "text": "So this Christmas Eve, kids everywhere will dial again and ask:",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: the airman at the desk, the phone about to ring; Pipo holds the receiver to her ear, taps the tiny sleigh pin, eyebrow up at camera; screen 'Spot the sleigh in frame one?'; signature pula + pisca + estouro in the same corner; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (quadro 0: soldado de olhos arregalados com o telefone na sala de defesa, mapa com trenó; 1ª fala é a pergunta 'Are you Santa Claus?' com 'you', sem número; contradição na fala 2 'this isn't the North Pole')",
+  "2": "SIM com ressalva (pra_quem_manda: quem vai abrir o mapa do Papai Noel na véspera; o título 'A kid dialed Santa' e o fecho 'kids everywhere will dial again' apontam pra quem acompanha o rastreador; o título não nomeia o tipo de pessoa: o título é o gancho aprovado no aval)",
+  "3": "SIM (pico ~8,5 s: vozinha x coronel, 'And a colonel picks up'; virada ~45 s: 70 anos depois o NORAD ainda rastreia, a Pipo estoura)",
+  "4": "SIM após revisão (1ª passada: NÃO na fala 7 'Misprint or misdial? Even the accounts disagree.' só explicava e não abria nada; trocada por 'And one wrong number rang here.', que fecha o porquê e abre 'e agora, o coronel?')",
+  "5": "SIM (paga 'quem atende a criança e o que acontece'; loop 'So this Christmas Eve, kids everywhere will dial again and ask:' -> '\"Are you Santa Claus?\" a tiny voice asks.'; assinatura pula+pisca+estouro na última fala; não é série, sem F7)",
+  "6": "SIM com nota (NPR e Smithsonian bloqueados no curl, não contornados; cada fato central com 2 fontes entre Military Times 2025, CBS 2025 e Wikipedia; fala usa só a versão conferida: sem telefone vermelho, sem 'disse que era o Papai Noel', sem data exata da ligação, sem gênero da criança)",
+  "7": "SIM (40 caracteres; a fala entrega a criança ligando e o coronel atendendo)",
+  "8": "SIM (sem verbo de pedido na fala e na tela; Pipo não fala; sem arma, míssil ou bomba na tela; não diz que o Papai Noel não existe; sem charme: criança sem rosto)",
+  "revisoes": 1,
+  "revisao": "fala 7 (EN e PT) trocada por 'And one wrong number rang here.' / 'E um número errado tocou aqui.'; o 'erro de impressão ou de discagem' foi pra descrição"
+ }
+}
