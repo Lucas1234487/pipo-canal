@@ -160,12 +160,29 @@ def bloco_idioma(d):
     return "pt" if ((d - ini).days // 2) % 2 == 0 else "en"
 
 
-def arquivo_da_rede(rede, quando):
+def arquivo_da_rede(rede, quando, pasta=None, fallback=False):
     """Vídeo nascido em EN: qual mp4 a rede recebe no dia de publicação. IG/FB sempre PT; YouTube EN,
-    menos nos blocos PT do E-IDIOMA (14 a 29/12)."""
-    if rede in ("instagram", "facebook") or bloco_idioma(quando) == "pt":
+    menos nos blocos PT do E-IDIOMA (14 a 29/12).
+    B2 (15/12): COM a cama é `upload_pt_yt.mp4` (E-MUSICA: o upload_pt.mp4 do IG/FB sai SEM cama, para a janela subir com áudio em alta).
+    Por isso: YouTube em dia PT e o FALLBACK do IG/FB pelo Buffer (Chrome falhou, PAUTAS 15/12) usam `upload_pt_yt.mp4` quando a
+    pasta o tem; sem a pasta (ou sem o arquivo), vale o upload_pt.mp4 de sempre."""
+    yt_pt = rede == "youtube" and bloco_idioma(quando) == "pt"
+    if rede in ("instagram", "facebook") or yt_pt:
+        com_cama = yt_pt or fallback
+        if com_cama and pasta and os.path.exists(os.path.join(pasta, "upload_pt_yt.mp4")):
+            return "upload_pt_yt.mp4"
         return "upload_pt.mp4"
     return "upload.mp4"
+
+
+def textos_da_rede(meta, rede, quando):
+    """(titulo, descricao, comentario_fixado) da rede no dia: IG/FB e YouTube em dia PT = textos _pt (o fixado do YouTube
+    PT tem `comentario_fixado_pt_yt` quando a pasta o traz); YouTube em dia EN = textos EN. B2 (15/12)."""
+    pt = rede in ("instagram", "facebook") or bloco_idioma(quando) == "pt"
+    if not pt:
+        return meta.get("titulo", ""), meta.get("descricao", ""), meta.get("comentario_fixado", "")
+    fix = (meta.get("comentario_fixado_pt_yt") if rede == "youtube" else None) or meta.get("comentario_fixado_pt") or ""
+    return meta.get("titulo_pt") or meta.get("titulo", ""), meta.get("descricao_pt") or meta.get("descricao", ""), fix
 
 
 if __name__ == "__main__":

@@ -11,6 +11,10 @@ Uso:
       [--comentario "..."] [--tipo reel|short|story] [--imagem URL]
   python3 kit/buffer.py fila            (posts agendados por canal)
 
+E-IDIOMA (B2, 15/12): com --pasta, o arquivo e os textos seguem o idioma do dia (kit/idioma.py arquivo_da_rede e textos_da_rede):
+YouTube em dia PT = upload_pt_yt.mp4 (PT com cama) + titulo_pt/descricao_pt; IG/FB = upload_pt.mp4 (sem cama, E-MUSICA);
+`--fallback` (janela do Chrome falhou) = IG/FB com upload_pt_yt.mp4. Sem --texto/--titulo/--comentario, saem da meta.json.
+
 Plano grátis: 3 canais, até 10 posts na fila por canal. O script avisa quando a
 fila do canal está cheia (aí usa o caminho 3, Chrome).
 """
@@ -103,6 +107,7 @@ if __name__ == "__main__":
     ap.add_argument("--rede"); ap.add_argument("--video"); ap.add_argument("--imagem")
     ap.add_argument("--quando"); ap.add_argument("--texto", default="")
     ap.add_argument("--titulo"); ap.add_argument("--comentario"); ap.add_argument("--tipo")
+    ap.add_argument("--fallback", action="store_true", help="IG/FB pelo Buffer porque a janela do Chrome falhou: manda a versão PT COM a cama (upload_pt_yt.mp4)")
     ap.add_argument("--pasta", help="pasta do vídeo na fila (obrigatória para --video: guarda de falha fechada)")
     a = ap.parse_args()
     if a.acao == "agendar" and a.video:
@@ -122,10 +127,20 @@ if __name__ == "__main__":
         except Exception:
             _meta = {}
         _base = a.video.rstrip("/").split("/")[-1].split("?")[0]
-        if idioma.nasce_en(a.pasta, _meta) and _base in ("upload.mp4", "upload_pt.mp4"):
-            _esp = idioma.arquivo_da_rede(a.rede, a.quando)
+        if idioma.nasce_en(a.pasta, _meta) and _base in ("upload.mp4", "upload_pt.mp4", "upload_pt_yt.mp4"):
+            _esp = idioma.arquivo_da_rede(a.rede, a.quando, a.pasta, a.fallback)
             if _base != _esp:
-                sys.exit(print(f"RECUSADO: {a.rede} recebe {_esp} (vídeo nasceu em inglês; IG/FB = versão PT, YouTube = EN, ou PT nos blocos do E-IDIOMA)", file=sys.stderr) or 2)
+                sys.exit(print(f"RECUSADO: {a.rede} recebe {_esp} (vídeo nasceu em inglês; IG/FB = versão PT sem cama, ou com cama no fallback; YouTube = EN, ou PT com cama nos blocos do E-IDIOMA)", file=sys.stderr) or 2)
+            # B2: o idioma do TEXTO acompanha o do arquivo (dia PT = titulo_pt/descricao_pt; sem --texto, sai da meta.json)
+            _t, _d, _c = idioma.textos_da_rede(_meta, a.rede, a.quando)
+            if not a.texto and _d:
+                a.texto = (_t + "\n\n" + _d) if _t and _t not in _d else _d
+            if not a.titulo and _t:
+                a.titulo = _t
+            if not a.comentario and _c:
+                a.comentario = _c
+            if _base.startswith("upload_pt") and _meta.get("descricao") and _meta.get("descricao_pt") and a.texto.strip() == _meta["descricao"].strip():
+                sys.exit(print("RECUSADO: o vídeo é a versão PT mas o texto é o EN (use descricao_pt/titulo_pt; E-IDIOMA)", file=sys.stderr) or 2)
         os.environ.setdefault("PIPO_PASTA", a.pasta)
     if a.acao == "canais":
         print(json.dumps(gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service type } }', {"o": ORG}), indent=1, ensure_ascii=False))
