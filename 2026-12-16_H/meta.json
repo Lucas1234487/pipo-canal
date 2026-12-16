@@ -1,0 +1,67 @@
+{
+ "pilar": "H",
+ "titulo": "They stopped a war for football. Or did they?",
+ "titulo_pt": "Pararam uma guerra pra jogar bola. Será?",
+ "template_titulo": "x-isnt-y",
+ "estilo": "pipopop",
+ "lang_audio": "en",
+ "abertura": "A2",
+ "e_musica": {
+  "yt": "trilha_serio_84",
+  "estilo": "serio",
+  "ig": "em_alta"
+ },
+ "descricao": "They stopped a war for football. Or did they? The 1914 Christmas truce was real, and it started with German soldiers singing. But the famous 'match' photo is from Greece in 1915, and Ernie Williams, who was there, said there was no referee and no score: a couple hundred men chasing one ball.\nFictional characters, recreated in 2D (no real footage). Sources: Imperial War Museums, The Conversation (2014 and 2021), Sports Illustrated (2018).\nSubscribe so you don't miss the next Pipo, and send this to the friend who swears it ended 3-2.\n#shorts #PipoPop #ChristmasTruce #History #WWI",
+ "descricao_pt": "Pararam uma guerra pra jogar bola. Será? A trégua de Natal de 1914 foi real e começou com soldados alemães cantando. Mas a foto famosa do 'jogo' é da Grécia, 1915, e Ernie Williams, que estava lá, disse: sem juiz, sem placar, umas duzentas pessoas atrás de uma bola.\nPersonagens fictícios, recriados em 2D (sem imagem real). Fontes: Imperial War Museums, The Conversation (2014 e 2021), Sports Illustrated (2018).\nJogo ou pelada? Conta nos comentários e manda pro amigo que jura que acabou 3 a 2.\n#shorts #PipoPop #TreguaDeNatal #Historia #PrimeiraGuerra",
+ "comentario_fixado": "Match or kickabout? Tell us which one you think it was, and subscribe so you don't miss the next Pipo.",
+ "comentario_fixado_pt": "Jogo ou pelada? Conta qual você acha que foi. ⚽",
+ "comentario_fixado_pt_yt": "Jogo ou pelada? Conta qual você acha que foi, e se inscreve pra não perder a próxima da Pipo. ⚽",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#ChristmasTruce",
+  "#History",
+  "#WWI"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#TreguaDeNatal",
+  "#Historia",
+  "#PrimeiraGuerra"
+ ],
+ "acessorio_pipo": "gorro_lofi",
+ "voz": "en-US-ChristopherNeural",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "tema": "The 1914 Christmas truce football match: did it really happen? (myth -> truth, real history, cozy, no combat, no bodies)",
+ "angulo": "First short of ours on a real WWI story, told as a myth your friend repeats at Christmas dinner, with the twist that the 'proof' photo is from 1915 Greece and the man who was there said 'no referee, no score'.",
+ "horario_sugerido": "2026-12-16 12:07",
+ "horario_yt": "2026-12-16T12:07:00-03:00",
+ "horario_ig_fb": "2026-12-16T12:07:00-03:00",
+ "braco_horario": "original",
+ "experimento_idioma": "en",
+ "yt_idioma": "en",
+ "fontes": [
+  "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+  "https://theconversation.com/the-christmas-truce-football-match-a-picture-of-a-greek-kickabout-is-misappropriated-yearly-173468",
+  "https://www.si.com/soccer/2018/12/25/christmas-truce-did-british-german-soldiers-really-play-football-no-mans-land",
+  "https://spartacus-educational.com/FWWchristmas.htm"
+ ],
+ "musica_rec": {
+  "nome": "Silent Night (versao instrumental, piano ou cordas)",
+  "artista": "qualquer versao sem voz",
+  "por_que": "a cancao cantada na trégua de 1914; instrumental e conhecida de todos, combina com o tom cozy-serio e nao briga com a narracao",
+  "busca": "Silent Night instrumental piano",
+  "plano_b": "O Holy Night instrumental (cordas); volume ~15-20%, so de fundo",
+  "obs": "WebSearch curto (16/12): so achou materiais sobre a trégua e 'Silent Night' (PBS All Is Calm), sem faixa viral confirmada: escolha por tema"
+ },
+ "melhoria_aplicada": "Adereços novos com teste (kit2d/tregua_h.py, kit2d/testes/tregua_h) e opção `geada`/`hora` na floresta do misto (sem troncos laterais, sem barras); decupagem reancorada no timing real.",
+ "atalhos": [
+  "poses chutando/aperto de mao/oferecendo viram correndo/comemorando/em_pe com maos do kit; Jake de pe atras da mesa (nao sentado); Pipo sem pose 'andando'; cantores e multidao = silhuetas (soldados_miudos), sem som de coro/torcida; abajur da escrivaninha omitido; toco/lanternas/foto/jornal/cartas sao adereços novos; legenda T1 y topo e T2 baixo (rosto do Jake); foto, jornal e guardanapo ampliados p/ leitura; pronuncia: whisper ouve 'Greece' como 'increase' (risco, nao ouvi), pronuncia PT nao rodou (processo cortado)"
+ ],
+ "upload": {
+  "upload.mp4": "EN, 720x1280, 69,3 s, 3,44 MB, cama trilha_serio_84 na batida",
+  "upload_pt.mp4": "PT sem cama (E-MUSICA), 69,3 s, 3,38 MB"
+ },
+ "estilo_obs": "roteiro dizia 'misto' (set flat da biblioteca: floresta com geada, sala_natal, escrivaninha); id valido do catalogo = pipopop"
+}

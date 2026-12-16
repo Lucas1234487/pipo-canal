@@ -1,0 +1,1679 @@
+{
+ "pilar": "H",
+ "duracao_s": 69.19,
+ "estilo": "misto",
+ "pipo_apresentadora": false,
+ "nota_tempo": "tempos reancorados no timing.json EN real (1 trecho por fala; corte 0,1 s antes da fala, T1 em 0 e o último no fim do áudio, 69,19 s); os 'em' de texto_tela e sfx são relativos ao início do trecho",
+ "legenda_cores": {
+  "ativa": "#FF9F43",
+  "base": "#FFFFFF",
+  "contorno": "#14213D"
+ },
+ "legenda_motivo": "cenário frio (geada branca, céu marinho, teal da floresta): palavra ativa laranja quente, contorno azul-marinho escuro",
+ "lugar_nota": "só lugares da BIBLIOTECA (kit2d/misto_cen.py): floresta (noite e amanhecer com geada = terra de ninguém na orla do bosque), sala_natal, escrivaninha. Nenhum lugar novo. Adereços pequenos novos: lanternas e arvorezinhas com velas, bola de couro antiga, bonés no chão, foto sépia, jornal antigo, cartas com barbante, lata de cigarros, guardanapo. Tela cheia: sem barras, cortinas, molduras ou vinheta; centro livre (no máximo 1 assunto + 1 apoio no terço do meio). Sem arma, sem combate, sem corpo, sem cruz.",
+ "cast": [
+  {
+   "id": "tommy",
+   "nome": "Tommy (soldado britânico)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "sobretudo cáqui #8A7A4A, cachecol vermelho #B84A3A, boné de lã marrom; SEM arma, SEM capacete",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "fritz",
+   "nome": "Fritz (soldado alemão)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "sobretudo cinza-azulado #5A6A7A, quepe redondo sem aba #4A5560 com faixa vermelha, cachecol creme; SEM arma",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "jake",
+   "nome": "Jake (o amigo do 3 a 2)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter vermelho de rena #B8323A, camisa xadrez por baixo, cabelo castanho",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga até o estouro no T14, pipoca do MESMO tamanho depois; gorro_lofi",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.82,
+   "fala": "They stopped a war to play football. Or did they?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.64
+    }
+   },
+   "lugar": "floresta (misto_cen existente) de noite e com geada: orla do bosque de Ploegsteert, chão de terra de ninguém branco de geada (sem trincheira desenhada, sem arame, sem arma)",
+   "luz": "noite de inverno: céu marinho, lanternas âmbar, geada branca brilhando no chão",
+   "elementos": [
+    {
+     "id": "toco",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.93
+     },
+     "estado": "toco de árvore com geada em cima"
+    },
+    {
+     "id": "lanternas",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "fileira de lanternas e arvorezinhas com velas acesas numa linha baixa de terra ao fundo (sem trincheira, sem arame)"
+    },
+    {
+     "id": "bone_a",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.93
+     },
+     "estado": "boné de lã caído na geada, servindo de trave"
+    },
+    {
+     "id": "bone_b",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.93
+     },
+     "estado": "quepe cinza caído na geada, servindo de trave"
+    },
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "chutando",
+     "expressao": "rindo_espantado",
+     "olhar": "bola",
+     "acao": "congelado no meio do chute, boca aberta rindo"
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.88
+     },
+     "pose": "pulando_bola",
+     "expressao": "rindo_espantado",
+     "olhar": "bola",
+     "acao": "braços abertos indo na bola, boca aberta"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.86
+     },
+     "estado": "bola de couro marrom antiga, no ar entre os dois"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "pose": "espiando",
+     "expressao": "desconfiada",
+     "olhar": "bola",
+     "acao": "espia de trás de um toco com geada, sobrancelha baixa (P1: duvida)",
+     "estado": "espiga, gorro_lofi, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "A MATCH IN A WAR?",
+      "pt": "UM JOGO NA GUERRA?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    },
+    {
+     "som": "chute_bola",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "abre o vídeo; corte seco, sem fade; é o quadro em que o loop emenda",
+   "foco_espectador": "terço do meio: os dois rostos rindo e a bola entre eles; no chão, os dois bonés fazendo de trave (detalhe de rever), sem trave, sem linha, sem juiz",
+   "pipo": {
+    "onde": "no chão à esquerda, atrás do toco, longe dos dois soldados",
+    "reacao": "espia, sobrancelha baixa, meio passo para trás (duvida do mito)"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T2",
+   "inicio": 3.82,
+   "fim": 7.32,
+   "fala": "Ask your friend. He'll swear it's not a myth.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (misto_cen existente): mesa da ceia de hoje, árvore à esquerda, janela com lua",
+   "luz": "noite de Natal de hoje, pisca-pisca e luz quente da ceia",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.9
+     },
+     "pose": "sentado_garfo_erguido",
+     "expressao": "convicto",
+     "olhar": "camera",
+     "acao": "sentado à mesa da ceia, garfo erguido como ponteiro, escreve '3-2' no guardanapo"
+    },
+    {
+     "id": "guardanapo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.74
+     },
+     "estado": "guardanapo branco com '3-2' escrito à caneta (o único placar do vídeo)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.73
+     },
+     "pose": "em_pe",
+     "expressao": "desconfiada",
+     "olhar": "jake",
+     "acao": "no tampo da mesa, à direita, olhar de lado para o Jake",
+     "estado": "espiga, gorro_lofi, sombra de contato"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3-2",
+      "pt": "3 x 2"
+     },
+     "em": 1.2,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.64
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 0.1
+    }
+   ],
+   "liga_com": "corte seco da bola no ar para o garfo erguido do Jake (mesma altura de tela, terço do meio)",
+   "foco_espectador": "terço do meio: o rosto confiante do Jake e o guardanapo '3-2' (o único placar do vídeo)",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita, longe do Jake",
+    "reacao": "olhar de lado, sobrancelha baixa"
+   },
+   "legenda": {
+    "y": "baixo",
+    "motivo": "Jake ocupa o terço de cima; o piso azul abaixo da mesa está vazio"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.32,
+   "fim": 13.65,
+   "fala": "Christmas Eve, 1914. German soldiers light candles on little trees and sing.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.6,
+     "y": 0.5
+    }
+   },
+   "lugar": "floresta (misto_cen existente) de noite e com geada: orla do bosque de Ploegsteert, chão de terra de ninguém branco de geada (sem trincheira desenhada, sem arame, sem arma)",
+   "luz": "noite de inverno: céu marinho, lanternas âmbar, geada branca brilhando no chão",
+   "elementos": [
+    {
+     "id": "lanternas",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "linha baixa de terra ao fundo acendendo: arvorezinhas com velas e lanternas, uma a uma"
+    },
+    {
+     "id": "cantores",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "silhuetas pequenas de soldados alemães cantando atrás das luzinhas (só cabeças e ombros, sem arma)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.92
+     },
+     "pose": "olhando_cima",
+     "expressao": "curiosa",
+     "olhar": "lanternas",
+     "acao": "vira o rosto para as luzinhas, ainda de braço cruzado",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "CHRISTMAS EVE, 1914",
+      "pt": "VÉSPERA DE NATAL, 1914"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "coro_distante",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "do Jake contando para a cena que ele conta: a câmera abre na mesma geada do T1",
+   "foco_espectador": "terço do meio: as velinhas acendendo uma a uma na linha do fundo",
+   "pipo": {
+    "onde": "no chão à esquerda, na geada",
+    "reacao": "olha as luzinhas com a cabeça inclinada"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T4",
+   "inicio": 13.65,
+   "fim": 19.16,
+   "fala": "So the British shout back. Next morning, both sides walk out into the frost.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "amanhecer frio: céu creme-claro, geada branca, respiração visível",
+   "elementos": [
+    {
+     "id": "lanternas",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "linha de luzinhas ao fundo, agora com o céu clareando"
+    },
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.88
+     },
+     "pose": "andando",
+     "expressao": "esperancoso",
+     "olhar": "fritz",
+     "acao": "primeiro põe as mãos em concha e grita de volta; depois anda para a geada, respiração visível",
+     "movimento": {
+      "de": {
+       "x": 0.2,
+       "y": 0.88
+      },
+      "para": {
+       "x": 0.38,
+       "y": 0.88
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.88
+     },
+     "pose": "andando",
+     "expressao": "esperancoso",
+     "olhar": "tommy",
+     "acao": "anda para o meio, mãos abertas e vazias",
+     "movimento": {
+      "de": {
+       "x": 0.84,
+       "y": 0.88
+      },
+      "para": {
+       "x": 0.64,
+       "y": 0.88
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "pose": "andando",
+     "expressao": "curiosa",
+     "olhar": "tommy",
+     "acao": "dá dois passinhos atrás do Tommy, a distância",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "passos_geada",
+     "em": 1.6
+    }
+   ],
+   "liga_com": "mesma linha de luzinhas; o céu clareia (noite -> amanhecer) e os dois entram pelos lados",
+   "foco_espectador": "terço do meio: os dois andando um para o outro, a geada sendo pisada",
+   "pipo": {
+    "onde": "no chão, bem à esquerda, atrás do Tommy e longe dele",
+    "reacao": "segue de longe, desconfiada mas curiosa"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T5",
+   "inicio": 19.16,
+   "fim": 23.85,
+   "fala": "No guns. Just handshakes. And a ball.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "amanhecer frio: céu creme-claro, geada branca, respiração visível",
+   "elementos": [
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.88
+     },
+     "pose": "aperto_de_mao",
+     "expressao": "sorrindo",
+     "olhar": "fritz",
+     "acao": "aperta a mão do Fritz"
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.88
+     },
+     "pose": "aperto_de_mao",
+     "expressao": "sorrindo",
+     "olhar": "tommy",
+     "acao": "aperta a mão do Tommy"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.93
+     },
+     "estado": "bola de couro rolando de fora para os pés deles",
+     "movimento": {
+      "de": {
+       "x": 1.05,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.93
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.93
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "bola",
+     "acao": "se aproxima e inclina a cabeça (P1: na prova)",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "bola_quica",
+     "em": 1.4
+    }
+   ],
+   "liga_com": "mesmos dois do T4 já no meio; a câmera fecha nas mãos",
+   "foco_espectador": "terço do meio: o aperto de mão, e a bola entrando pela direita no chão",
+   "pipo": {
+    "onde": "no chão à esquerda, longe dos dois",
+    "reacao": "se aproxima e inclina a cabeça"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T6",
+   "inicio": 23.85,
+   "fim": 27.12,
+   "fala": "And your friend has proof: a famous photo of the game.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (misto_cen existente): mesa da ceia de hoje, árvore à esquerda, janela com lua",
+   "luz": "noite de Natal de hoje, pisca-pisca e luz quente da ceia",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.9
+     },
+     "pose": "batendo_na_mesa",
+     "expressao": "triunfante",
+     "olhar": "camera",
+     "acao": "bate um porta-retrato antigo na mesa"
+    },
+    {
+     "id": "foto_famosa",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "estado": "porta-retrato com foto antiga em sépia: soldados cabeceando uma bola num campo ENSOLARADO e poeirento (nada de geada)"
+    },
+    {
+     "id": "guardanapo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.76
+     },
+     "estado": "guardanapo '3-2' ao lado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.73
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "foto_famosa",
+     "acao": "chega perto da foto e inclina a cabeça",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THE FAMOUS PHOTO",
+      "pt": "A FOTO FAMOSA"
+     },
+     "em": 0.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "batida_mesa",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "corte seco da bola rolando para o porta-retrato batendo na mesa",
+   "foco_espectador": "terço do meio, à esquerda: a foto em sépia, campo de sol e poeira (rever: é outro clima, sem geada)",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita",
+    "reacao": "se aproxima e inclina a cabeça para a foto"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T7",
+   "inicio": 27.12,
+   "fim": 31.61,
+   "fala": "And a newspaper printed the score. Three to two, Germans.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (misto_cen existente): mesa da ceia de hoje, árvore à esquerda, janela com lua",
+   "luz": "noite de Natal de hoje, pisca-pisca e luz quente da ceia",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.9
+     },
+     "pose": "mostrando_jornal",
+     "expressao": "triunfante",
+     "olhar": "jornal",
+     "acao": "desdobra um jornal antigo com a manchete"
+    },
+    {
+     "id": "jornal",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "estado": "jornal antigo amarelado, manchete 'LOST 3-2'"
+    },
+    {
+     "id": "guardanapo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.76
+     },
+     "estado": "guardanapo '3-2'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.73
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "jornal",
+     "acao": "estica o pescoço para ler o jornal",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LOST 3-2",
+      "pt": "PERDERAM DE 3 X 2"
+     },
+     "em": 0.5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_desdobra",
+     "em": 0.2
+    }
+   ],
+   "liga_com": "mesma mesa e mesmo enquadramento do T6; o jornal entra por cima da foto",
+   "foco_espectador": "terço do meio, à esquerda: a manchete 'LOST 3-2' ao lado do guardanapo",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita",
+    "reacao": "estica o pescoço para ler"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T8",
+   "inicio": 31.61,
+   "fim": 35.34,
+   "fala": "So it happened. Case closed, right?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.4,
+     "x": 0.58,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala_natal (misto_cen existente): mesa da ceia de hoje, árvore à esquerda, janela com lua",
+   "luz": "noite de Natal de hoje, pisca-pisca e luz quente da ceia",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.9
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "convencido",
+     "olhar": "camera",
+     "acao": "se recosta, braços cruzados, sorriso de quem ganhou"
+    },
+    {
+     "id": "foto_famosa",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "estado": "porta-retrato na mesa"
+    },
+    {
+     "id": "jornal",
+     "tipo": "objeto",
+     "escala": 0.14,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.76
+     },
+     "estado": "jornal dobrado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.73
+     },
+     "pose": "meio_passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "foto_famosa",
+     "acao": "meio passo para trás, sobrancelha baixa",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 1.2
+    }
+   ],
+   "liga_com": "mesma mesa; a câmera fecha devagar no Jake satisfeito",
+   "foco_espectador": "terço do meio: o sorriso do Jake (mito no auge)",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita",
+    "reacao": "meio passo para trás, olhar de lado"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T9",
+   "inicio": 35.34,
+   "fim": 41.21,
+   "fala": "But that famous photo? It was taken in 1915. In Greece.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escrivaninha (misto_cen existente): tampo creme em perspectiva, janela, abajur",
+   "luz": "abajur quente sobre a escrivaninha, janela de dia frio",
+   "elementos": [
+    {
+     "id": "foto_famosa",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.74
+     },
+     "estado": "a MESMA foto em sépia, sem moldura, virando no ar: no verso, carimbo 'GREECE, 1915'",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.74
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.74
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.82
+     },
+     "pose": "espantada",
+     "expressao": "chocada",
+     "olhar": "foto_famosa",
+     "acao": "olhos enormes, treme (ainda NÃO estoura: o estouro é no T14)",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "GREECE, 1915",
+      "pt": "GRÉCIA, 1915"
+     },
+     "em": 1.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.62
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "record_scratch",
+     "em": 0.0
+    },
+    {
+     "som": "carimbo",
+     "em": 1.4
+    }
+   ],
+   "liga_com": "VIRADA SECA: corte do sorriso do Jake para a foto sozinha na escrivaninha, girando no mesmo terço do meio",
+   "foco_espectador": "terço do meio: o verso da foto com o carimbo 'GREECE, 1915' (campo de sol e poeira x a geada do T1)",
+   "pipo": {
+    "onde": "no tampo da escrivaninha, à direita da foto",
+    "reacao": "olhos enormes, treme"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T10",
+   "inicio": 41.21,
+   "fim": 43.78,
+   "fala": "So what did the men who were there actually write?",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "escrivaninha (misto_cen existente): tampo creme em perspectiva, janela, abajur",
+   "luz": "abajur quente sobre a escrivaninha, janela de dia frio",
+   "elementos": [
+    {
+     "id": "cartas",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.76
+     },
+     "estado": "maço de cartas antigas amarradas com barbante, uma se abrindo, letra à mão (texto ilegível)",
+     "movimento": {
+      "de": {
+       "x": 0.2,
+       "y": 0.76
+      },
+      "para": {
+       "x": 0.45,
+       "y": 0.76
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "foto_famosa",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.18,
+      "y": 0.8
+     },
+     "estado": "a foto virada, carimbo 'GREECE, 1915' visível"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.82
+     },
+     "pose": "inclinada",
+     "expressao": "curiosa",
+     "olhar": "cartas",
+     "acao": "se aproxima das cartas e inclina a cabeça",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel_desdobra",
+     "em": 0.6
+    }
+   ],
+   "liga_com": "mesma escrivaninha; as cartas deslizam por cima da foto",
+   "foco_espectador": "terço do meio: a carta se abrindo",
+   "pipo": {
+    "onde": "no tampo da escrivaninha, à direita",
+    "reacao": "inclina a cabeça para as cartas"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T11",
+   "inicio": 43.78,
+   "fim": 48.33,
+   "fala": "Trading cigarettes and chocolate. Burying their dead, together.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "dia frio e nublado, geada",
+   "elementos": [
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.88
+     },
+     "pose": "oferecendo",
+     "expressao": "sorrindo",
+     "olhar": "fritz",
+     "acao": "dá uma barra de chocolate; depois tira o boné e fica de cabeça baixa, em silêncio"
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.88
+     },
+     "pose": "oferecendo",
+     "expressao": "sorrindo",
+     "olhar": "tommy",
+     "acao": "dá uma lata de cigarros; depois tira o quepe e baixa a cabeça"
+    },
+    {
+     "id": "lanterna",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "estado": "lanterna acesa no chão de geada entre os dois (sem cruz, sem túmulo, sem corpo)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.93
+     },
+     "pose": "quieta",
+     "expressao": "terna",
+     "olhar": "lanterna",
+     "acao": "fica quieta, tira o gorrinho por um instante",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "vento_leve",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "da carta para a cena que ela descreve, na mesma geada (dia frio)",
+   "foco_espectador": "terço do meio: as mãos trocando a lata e o chocolate; depois as duas cabeças baixas junto da lanterna",
+   "pipo": {
+    "onde": "no chão à esquerda, longe dos dois",
+    "reacao": "quieta, tira o gorrinho"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T12",
+   "inicio": 48.33,
+   "fim": 53.09,
+   "fala": "And the football? One of them said: no referee, no score.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "acompanha",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.62
+    },
+    "alvo": "bola"
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "dia frio, geada",
+   "elementos": [
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.88
+     },
+     "pose": "chutando",
+     "expressao": "rindo",
+     "olhar": "bola",
+     "acao": "dá um toque na bola"
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.88
+     },
+     "pose": "correndo",
+     "expressao": "rindo",
+     "olhar": "bola",
+     "acao": "corre atrás"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.92
+     },
+     "estado": "bola de couro quicando na geada"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.93
+     },
+     "pose": "pulinhos",
+     "expressao": "animada",
+     "olhar": "bola",
+     "acao": "segue a bola com a cabeça",
+     "estado": "espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "\"NO REFEREE, NO SCORE\"",
+      "pt": "\"SEM JUIZ, SEM PLACAR\""
+     },
+     "em": 1.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     },
+     "sub": {
+      "en": "Ernie Williams, who was there",
+      "pt": "Ernie Williams, que estava lá"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "chute_bola",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "a bola volta a entrar no mesmo chão de geada; mesma dupla",
+   "foco_espectador": "terço do meio: a bola quicando, e a tarja com a frase de quem estava lá",
+   "pipo": {
+    "onde": "no chão à esquerda",
+    "reacao": "segue a bola com a cabeça"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio abaixo da tarja; rostos abaixo de y 0,5"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 53.09,
+   "fim": 55.74,
+   "fala": "Just a couple hundred men chasing one ball.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "dia frio, geada",
+   "elementos": [
+    {
+     "id": "multidao",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "bolo alegre de 10 a 14 soldados pequenos, dos dois uniformes, correndo atrás de UMA bola; sem trave, sem linha, sem juiz, sem arma"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.8
+     },
+     "estado": "bola no meio do bolo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.93
+     },
+     "pose": "correndo",
+     "expressao": "animada",
+     "olhar": "multidao",
+     "acao": "corre atrás do bolo de gente",
+     "estado": "espiga, gorro_lofi",
+     "movimento": {
+      "de": {
+       "x": 0.1,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.93
+      },
+      "velocidade": "rapida",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "torcida_leve",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "a câmera abre do toque na bola para o campo inteiro",
+   "foco_espectador": "terço do meio: o bolo de gente e nenhuma trave em lugar nenhum",
+   "pipo": {
+    "onde": "no chão, em primeiro plano à esquerda, longe da multidão",
+    "reacao": "corre atrás, animada"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T14",
+   "inicio": 55.74,
+   "fim": 61.48,
+   "fala": "So the truce was real. The big match? Historians still argue.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.68
+    }
+   },
+   "lugar": "floresta (misto_cen existente), amanhecer com geada: mesma orla do bosque, chão branco",
+   "luz": "dia frio, geada",
+   "elementos": [
+    {
+     "id": "multidao",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.74
+     },
+     "estado": "o bolo de soldados ao fundo, parado, todos olhando para a bola"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.93
+     },
+     "estado": "bola parada na geada em primeiro plano"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.93
+     },
+     "pose": "estouro",
+     "expressao": "espantada",
+     "olhar": "camera",
+     "acao": "ESTOURA: espiga vira pipoca (mesmo tamanho) ao lado da bola, nunca em cima de ninguém",
+     "estado": "espiga -> pipoca, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TRUCE: REAL · MATCH: ?",
+      "pt": "TRÉGUA: REAL · JOGO: ?"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 1.9
+    }
+   ],
+   "liga_com": "o bolo de gente congela; a câmera desce para a bola e a Pipo",
+   "foco_espectador": "terço de baixo, centro: a bola parada e a Pipo estourando ao lado; a tarja em cima",
+   "pipo": {
+    "onde": "no chão, à direita da bola",
+    "reacao": "ESTOURA no pico (espiga -> pipoca)"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T15",
+   "inicio": 61.48,
+   "fim": 66.17,
+   "fala": "Which means that three to two your friend loves? Nobody can confirm it.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal (misto_cen existente): mesa da ceia de hoje, árvore à esquerda, janela com lua",
+   "luz": "noite de Natal de hoje, pisca-pisca e luz quente da ceia",
+   "elementos": [
+    {
+     "id": "jake",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.9
+     },
+     "pose": "congelado",
+     "expressao": "sem_graca",
+     "olhar": "guardanapo",
+     "acao": "congela com o garfo baixando devagar"
+    },
+    {
+     "id": "guardanapo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "estado": "guardanapo '3-2' ganha um '?' desenhado ao lado: '3-2?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.73
+     },
+     "pose": "maroto",
+     "expressao": "maroto",
+     "olhar": "jake",
+     "acao": "pipoca, olha o Jake de canto, segura o riso",
+     "estado": "pipoca do mesmo tamanho, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3-2?",
+      "pt": "3 x 2?"
+     },
+     "em": 1.0,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risadinha_pipo",
+     "em": 3.0
+    }
+   ],
+   "liga_com": "corte seco da bola para o guardanapo (mesmo terço da tela)",
+   "foco_espectador": "terço do meio: o '?' surgindo no guardanapo '3-2' (o detalhe de rever)",
+   "pipo": {
+    "onde": "no tampo da mesa, à direita",
+    "reacao": "olha o Jake de canto, segura o riso"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T16",
+   "inicio": 66.17,
+   "fim": 69.19,
+   "fala": "So next Christmas, when he leans in and says",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.64
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "floresta (misto_cen existente) de noite e com geada: orla do bosque de Ploegsteert, chão de terra de ninguém branco de geada (sem trincheira desenhada, sem arame, sem arma)",
+   "luz": "noite de inverno: céu marinho, lanternas âmbar, geada branca brilhando no chão",
+   "elementos": [
+    {
+     "id": "lanternas",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "fileira de lanternas e arvorezinhas com velas acesas numa linha baixa de terra ao fundo (sem trincheira, sem arame)"
+    },
+    {
+     "id": "bone_a",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.93
+     },
+     "estado": "boné de lã caído na geada, servindo de trave"
+    },
+    {
+     "id": "bone_b",
+     "tipo": "objeto",
+     "escala": 0.04,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.93
+     },
+     "estado": "quepe cinza caído na geada, servindo de trave"
+    },
+    {
+     "id": "tommy",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.88
+     },
+     "pose": "chutando",
+     "expressao": "rindo_espantado",
+     "olhar": "bola",
+     "acao": "congelado no meio do chute, boca aberta rindo"
+    },
+    {
+     "id": "fritz",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.88
+     },
+     "pose": "pulando_bola",
+     "expressao": "rindo_espantado",
+     "olhar": "bola",
+     "acao": "braços abertos indo na bola, boca aberta"
+    },
+    {
+     "id": "bola",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "estado": "bola de couro pousada na geada, a Pipo com o pé em cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.94
+     },
+     "pose": "pe_na_bola",
+     "expressao": "maroto",
+     "olhar": "camera",
+     "acao": "encosta o pé na bola que pousou na geada, olha os dois bonés e encolhe os ombros com uma sobrancelha erguida; depois PULA e PISCA (assinatura F6)",
+     "estado": "pipoca do MESMO tamanho da espiga, gorro_lofi"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Match or kickabout?",
+      "pt": "Jogo ou pelada?"
+     },
+     "em": 1.6,
+     "posicao": {
+      "x": "centro",
+      "y": 0.15
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 3.21
+    }
+   ],
+   "liga_com": "volta ao quadro 0: mesma geada, mesmas lanternas, mesmos dois no meio do chute; o zoom termina no enquadramento do T1",
+   "foco_espectador": "terço do meio: a bola sob o pé da Pipo e os dois bonés-trave no chão (detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, no centro de baixo, entre os pés dos dois mas sem encostar em ninguém",
+    "reacao": "pé na bola, olha os bonés",
+    "gesto_final": "encolhe os ombros com uma sobrancelha erguida para a câmera; no último ~1 s, PULA + PISCA com o som estouro (assinatura F6), sem apontar para os botões"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula e as lanternas, como no T1"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'when he leans in and says' emenda em 'They stopped a war to play football'; o último quadro repete o T1 (Tommy e Fritz no meio do chute, bola, bonés, lanternas)"
+   }
+  }
+ ]
+}

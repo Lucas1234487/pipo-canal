@@ -1,0 +1,284 @@
+{
+ "lang": "en",
+ "abertura": "A2",
+ "pilar": "H",
+ "voz": "en-US-ChristopherNeural",
+ "rate": "+5%",
+ "pitch": "-2Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "-2Hz",
+ "voz_motivo": "Christopher: classic, firm, neutral male narrator for real history (the aval asks for a neutral narrator); not a series short, so no fixed Andrew. Today's C is Ava and M is Emma, so a male voice varies the day. PT: Antonio (serious, history); Francisca is today's C and Thalita today's M.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "misto",
+ "estilo_motivo": "Places from the fixed library in kit2d/misto_cen.py: 'floresta' (night, frost: the edge of Ploegsteert Wood, where the truce really happened), 'sala_natal' (the friend at Christmas dinner) and 'escrivaninha' (the letters and the 1915 photo). No new place. Today's M is isometrico_lofi; C is misto but uses only festa_firma.",
+ "acessorio_pipo": "gorro_lofi",
+ "acessorio_motivo": "existing knitted beanie (kit2d/estilos/acessorios.py), reads as a 1914 woolly cap without any uniform or weapon; last used on 14/12 M, not today.",
+ "titulo": "They stopped a war for football. Or did they?",
+ "titulo_pt": "Pararam uma guerra pra jogar bola. Será?",
+ "template_titulo": "x-isnt-y",
+ "tema": "The 1914 Christmas truce football match: did it really happen? (myth -> truth, real history, cozy, no combat, no bodies)",
+ "pauta": {
+  "tema": "The 1914 Christmas truce football match: did it really happen?",
+  "genero": "absurd-true-history",
+  "tendencia": {
+   "fonte": "aval 2026-12-16 (rodada de pautas 15/12): Sainsbury's 2014 truce ad, 12.7M+ YouTube views; The Conversation, IWM and SI revisit the 'match' every Christmas",
+   "sinal": "the 'they played football, 3-2' version is what everyone repeats each December; Christmas week"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "absurd-true-history",
+  "modificador": null,
+  "pra_quem_manda": "the friend who swears there was a real match in the 1914 Christmas truce, 'Germans won, 3-2'",
+  "pedido_pipo": "back in the frame-0 field, Pipo (popcorn, woolly beanie) puts her foot on the ball, looks at the two caps used as goals and shrugs with one eyebrow up; screen: 'Match or kickabout?'",
+  "detalhe_rever": "in frame 0 and again in the last frame the 'goals' are just two caps on the frost: no goalposts, no lines, no referee (what the man who was there said); and the dinner napkin '3-2' (T2) gets a '?' in T15"
+ },
+ "motor_gancho": "mito e desmentido logo depois (a 1ª fala afirma o mito e já planta a dúvida; o corpo constrói o mito com 2 provas antes de quebrar)",
+ "angulo": "First short of ours on a real WWI story, told as a myth your friend repeats at Christmas dinner, with the twist that the 'proof' photo is from 1915 Greece and the man who was there said 'no referee, no score'.",
+ "aposta": "ousado",
+ "story_loop": [
+  {
+   "em_jogo": "your friend's favorite Christmas story, and his credibility at the dinner table",
+   "grande_pergunta": "did enemy soldiers really stop a war to play a football match?",
+   "finta": "the proof piles up (a famous photo, a printed score, 'case closed, right?'), so we expect 'yes'; then the famous photo turns out to be from 1915, in Greece",
+   "novo_gancho": "So what did the men who were there actually write?",
+   "ate_s": 31
+  },
+  {
+   "em_jogo": "the 3-2 your friend repeats every year",
+   "grande_pergunta": "if the photo is fake, was there football at all, or none?",
+   "finta": "the letters DO mention football, so the myth seems saved; but the man who was there says 'no referee, no score': a couple hundred men and one ball, no match",
+   "novo_gancho": "So next Christmas, when he leans in and says -> 'They stopped a war to play football. Or did they?'",
+   "ate_s": 60
+  }
+ ],
+ "loop": [
+  "So next Christmas, when he leans in and says",
+  "They stopped a war to play football. Or did they?"
+ ],
+ "tela_final": {
+  "en": "Match or kickabout?",
+  "pt": "Jogo ou pelada?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0",
+   "en": "A MATCH IN A WAR?",
+   "pt": "UM JOGO NA GUERRA?"
+  },
+  {
+   "quando": "linha 2 (guardanapo do amigo)",
+   "en": "3-2",
+   "pt": "3 x 2"
+  },
+  {
+   "quando": "linha 3 (tarja)",
+   "en": "CHRISTMAS EVE, 1914",
+   "pt": "VÉSPERA DE NATAL, 1914"
+  },
+  {
+   "quando": "linha 6 (carimbo na foto)",
+   "en": "THE FAMOUS PHOTO",
+   "pt": "A FOTO FAMOSA"
+  },
+  {
+   "quando": "linha 7 (manchete de jornal antigo)",
+   "en": "LOST 3-2",
+   "pt": "PERDERAM DE 3 X 2"
+  },
+  {
+   "quando": "linha 9 (carimbo)",
+   "en": "GREECE, 1915",
+   "pt": "GRÉCIA, 1915"
+  },
+  {
+   "quando": "linha 12 (tarja do depoimento)",
+   "en": "\"NO REFEREE, NO SCORE\" (Ernie Williams, who was there)",
+   "pt": "\"SEM JUIZ, SEM PLACAR\" (Ernie Williams, que estava lá)"
+  },
+  {
+   "quando": "linha 14",
+   "en": "TRUCE: REAL · MATCH: ?",
+   "pt": "TRÉGUA: REAL · JOGO: ?"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Match or kickabout?",
+   "pt": "Jogo ou pelada?"
+  }
+ ],
+ "elenco": "JAKE (the friend: adulto, suéter vermelho de rena, garfo na mão, cheio de certeza) + Tommy (soldado britânico: adulto, sobretudo cáqui e cachecol, boné de lã; SEM arma, sem capacete de combate) + Fritz (soldado alemão: adulto, sobretudo cinza-azulado e quepe redondo; SEM arma) + 'a crowd' de 4 a 6 soldados ao fundo, pequenos, silhuetas. Ninguém ferido, nenhum corpo, nenhuma arma em cena.",
+ "cenario": "floresta (misto) à noite com geada: orla de bosque, chão branco de geada na terra de ninguém, lanternas penduradas e arvorezinhas com velas numa linha baixa ao fundo (os parapeitos lidos só como uma linha de terra com luzinhas, sem trincheira desenhada); sala_natal (ceia de hoje, o amigo); escrivaninha (cartas e a foto de 1915).",
+ "ideia_visual": [
+  {
+   "linha": 0,
+   "lugar": "floresta, noite, geada",
+   "acao": "FRAME 0: Tommy and Fritz, faces lit by a lantern, both frozen mid-kick around one leather ball on the frost, mouths open laughing-shocked; two caps on the ground as goals; Pipo (corn, beanie) peeks from behind a frosted stump, eyebrow down. 'A MATCH IN A WAR?'"
+  },
+  {
+   "linha": 1,
+   "lugar": "sala_natal",
+   "acao": "Jake at Christmas dinner, fork up like a pointer, chalks '3-2' on his napkin; Pipo on the table edge, side-eye."
+  },
+  {
+   "linha": 2,
+   "lugar": "floresta, noite",
+   "acao": "low line of earth in the background lights up: little trees with candles, lanterns; tiny silhouettes singing (German side). Band 'CHRISTMAS EVE, 1914'."
+  },
+  {
+   "linha": 3,
+   "lugar": "floresta, amanhecer",
+   "acao": "Tommy cups his hands and shouts back; next shot both walk out onto the white frost, breath visible."
+  },
+  {
+   "linha": 4,
+   "lugar": "floresta",
+   "acao": "handshake in the middle; a ball rolls in from the side; Pipo leans in, head tilted (prova)."
+  },
+  {
+   "linha": 5,
+   "lugar": "sala_natal",
+   "acao": "Jake slaps a framed old photo on the table (players heading a ball, sunny dusty field); stamp 'THE FAMOUS PHOTO'."
+  },
+  {
+   "linha": 6,
+   "lugar": "sala_natal",
+   "acao": "Jake unfolds an old newspaper: 'LOST 3-2'; napkin 3-2 next to it."
+  },
+  {
+   "linha": 7,
+   "lugar": "sala_natal",
+   "acao": "Jake leans back, arms crossed, smug. Pipo half step back, eyebrow down."
+  },
+  {
+   "linha": 8,
+   "lugar": "escrivaninha",
+   "acao": "SECA: the same photo on a desk under a lamp; it flips over: on the back, stamp 'GREECE, 1915'; sunny dusty field vs the frost of frame 0. Pipo eyes huge, treme (no pop yet)."
+  },
+  {
+   "linha": 9,
+   "lugar": "escrivaninha",
+   "acao": "a bundle of letters with string slides in; one opens."
+  },
+  {
+   "linha": 10,
+   "lugar": "floresta, dia frio",
+   "acao": "Tommy and Fritz trade a cigarette tin and a chocolate bar; then both stand with caps in hand, heads bowed, by a lantern on the frost (no bodies, no grave, no cross)."
+  },
+  {
+   "linha": 11,
+   "lugar": "floresta",
+   "acao": "the ball returns; band with Ernie Williams quote."
+  },
+  {
+   "linha": 12,
+   "lugar": "floresta, geral",
+   "acao": "wide: a happy blob of men chasing one ball, no lines, no goals, no referee; Pipo runs in after it."
+  },
+  {
+   "linha": 13,
+   "lugar": "floresta",
+   "acao": "PICO: band 'TRUCE: REAL · MATCH: ?'; Pipo POPS (corn -> popcorn) beside the ball, never on anyone."
+  },
+  {
+   "linha": 14,
+   "lugar": "sala_natal",
+   "acao": "Jake's napkin '3-2': a question mark appears after it; Jake freezes, fork down."
+  },
+  {
+   "linha": 15,
+   "lugar": "floresta, enquadramento do quadro 0",
+   "acao": "back to frame 0: Tommy and Fritz mid-kick, caps as goals; popcorn Pipo foot on the ball, shrug, eyebrow up; 'Match or kickabout?'; signature pula + pisca + estouro; hard cut to frame 0."
+  }
+ ],
+ "lines": [
+  {
+   "text": "They stopped a war to play football. Or did they?",
+   "pause": 0.3
+  },
+  {
+   "text": "Ask your friend. He'll swear it's not a myth.",
+   "pause": 0.15
+  },
+  {
+   "text": "Christmas Eve, 1914. German soldiers light candles on little trees and sing.",
+   "pause": 0.15
+  },
+  {
+   "text": "So the British shout back. Next morning, both sides walk out into the frost.",
+   "pause": 0.1
+  },
+  {
+   "text": "No guns. Just handshakes. And a ball.",
+   "pause": 0.2
+  },
+  {
+   "text": "And your friend has proof: a famous photo of the game.",
+   "pause": 0.1
+  },
+  {
+   "text": "And a newspaper printed the score. Three to two, Germans.",
+   "pause": 0.1
+  },
+  {
+   "text": "So it happened. Case closed, right?",
+   "pause": 0.35
+  },
+  {
+   "text": "But that famous photo? It was taken in 1915. In Greece.",
+   "pause": 0.2
+  },
+  {
+   "text": "So what did the men who were there actually write?",
+   "pause": 0.15
+  },
+  {
+   "text": "Trading cigarettes and chocolate. Burying their dead, together.",
+   "pause": 0.2
+  },
+  {
+   "text": "And the football? One of them said: no referee, no score.",
+   "pause": 0.15
+  },
+  {
+   "text": "Just a couple hundred men chasing one ball.",
+   "pause": 0.2
+  },
+  {
+   "text": "So the truce was real. The big match? Historians still argue.",
+   "pause": 0.2
+  },
+  {
+   "text": "Which means that three to two your friend loves? Nobody can confirm it.",
+   "pause": 0.15
+  },
+  {
+   "text": "So next Christmas, when he leans in and says",
+   "pause": 0.0
+  }
+ ],
+ "juiz": {
+  "rodada": 1,
+  "itens": {
+   "1_arregala": "SIM",
+   "2_esse_e_voce": "SIM",
+   "3_virada": "SIM",
+   "4_ninguem_desliza": "SIM",
+   "5_paga_loop_assinatura": "SIM",
+   "6_fato_com_fonte": "SIM",
+   "7_titulo": "SIM",
+   "8_regra_dura": "SIM"
+  },
+  "revisao": "1 ajuste localizado antes do juiz final: linha 2 'He'll tell you the whole story' -> 'He'll swear it's not a myth' (contradição na abertura + constrói o mito; gancho.py avisava)",
+  "nota": "'One of them SAID' (não 'wrote'): Ernie Williams falou em entrevista de 1983; série não, sem F7"
+ }
+}
