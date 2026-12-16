@@ -26,7 +26,7 @@ AUTORIA DOS COMMITS (regra dura): git config user.name "Lucas Costa Oliveira" e 
 ECONOMIA: você roda no Sonnet e orquestra; roteiro em Opus curto; produção e QA em Sonnet; nunca agentes em paralelo; briefs por arquivo. Grade: 3 shorts/dia + 1 longo/semana.
 
 1. POSSE: clone Lucas1234487/pipo-canal (main) e a branch fila em ./fila. python3 kit/estado.py fila. Leia SÓ: docs/diretor/ESTADO.md, o último handover, docs/sistema/roteiro/README.md, cartoes/INDICE.md e docs/diretor/aval/<amanhã>.md. Confira fila/_trava_producao.json (ativa < 5 h: não produza) e grave a sua. Chaves: Drive "PipoPop - segredos" -> ~/.pipo/gemini_key; "PipoPop - segredos Buffer" -> ~/.pipo/buffer_key; chmod 600.
-2. DIA A PRODUZIR (rodada das 12:30): AMANHÃ em Brasília. Pilar já na fila: pule. Pasta de HOJE ou de amanhã sem agendado.json completo: agende antes de produzir.
+2. DIA A PRODUZIR (rodada das 13:30): AMANHÃ em Brasília. Pilar já na fila: pule. Pasta de HOJE ou de amanhã sem agendado.json completo: agende antes de produzir.
 3. TEMA: o do aval. Sem aval: você escolhe o gênero (kit/dados.py tabela) e o PESQUISADOR (agente NOVO, sonnet) traz 3 opções com prova de crença.
 4. Para cada vídeo, UM DE CADA VEZ:
    a) ROTEIRISTA (agente NOVO, opus), EM INGLÊS, seguindo docs/sistema/roteiro/ (nucleo.md, espinha do pilar, cartão, juiz.md, specs/G2_roteiro.md): roteiro.json (lang "en", voz/voz_pt, contrato com pra_quem_manda, story_loop, pauta, texto de tela {en,pt}), roteiro_pt.json localizado, fatos.md (2 fontes), título EN até ~50 caracteres, estilo, acessorio_pipo. python3 kit/gancho.py <pasta> = 0, juiz.md, no máximo 1 revisão.
