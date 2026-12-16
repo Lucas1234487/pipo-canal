@@ -70,7 +70,7 @@ Elemento:
 3. Escala dentro da faixa do tipo/idade; mesma pessoa com a escala do cast; adulto nunca menor que criança.
 4. **A Pipo nunca no corpo de ninguém:** a caixa estimada da Pipo (posição, de e para do movimento) não pode encostar na do corpo de outro personagem, nem ter a mesma posição e camada. Pipo ao lado, no chão ou num móvel.
 5. Todo personagem do cast com `folha_poses`; todo personagem dos trechos está no cast.
-6. Último trecho com a Pipo nos elementos, `pipo.gesto_final` e `loop.volta_para` = id do 1º trecho.
+6. Último trecho com a Pipo nos elementos, `pipo.gesto_final` com `pula` + `pisca` e `sfx` com `estouro` no último ~1,5 s (assinatura F6, trava A1) e `loop.volta_para` = id do 1º trecho.
 
 ## Exemplo completo (3 trechos; validado em `kit/testes/test_decupagem.py`; falas do exemplo ainda em PT, de 06/12: num vídeo novo a `fala` é a EN do timing.json)
 ```json
@@ -130,11 +130,11 @@ Elemento:
        {"id": "pipo", "tipo": "personagem", "escala": 0.244, "plano": "frente", "camada": 6, "posicao": {"x": 0.85, "y": 0.9},
         "pose": "apontando", "expressao": "maroto", "olhar": "camera"}
      ],
-     "texto_tela": [], "sfx": [{"som": "pop", "em": 7.8}],
+     "texto_tela": [], "sfx": [{"som": "estouro", "em": 8.2}],
      "liga_com": "o zoom sai da mãe e fecha na Pipo",
      "foco_espectador": "o prato que enche sozinho no canto (detalhe de rever)",
      "pipo": {"onde": "no chão, à direita, fora do corpo da mãe", "reacao": "olha para a câmera",
-              "gesto_final": "aponta o prato no canto e levanta a sobrancelha"},
+              "gesto_final": "pula e pisca (assinatura F6), com o estouro"},
      "loop": {"volta_para": "T1", "como": "'E é por isso que' emenda em 'Sua mãe não pergunta...'; a mãe volta à mão na cintura do T1"}}
   ]
 }

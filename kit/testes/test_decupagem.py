@@ -144,6 +144,16 @@ def test_ultimo_trecho_gesto_e_loop():
     assert any("a Pipo não está nos elementos" in x for x in _falhas(d))
 
 
+def test_assinatura_da_pipo_f6():
+    assert _falhas(_exemplo()) == []
+    d = _exemplo(); d["trechos"][-1]["pipo"]["gesto_final"] = "aponta o prato"
+    assert any("assinatura F6" in x for x in _falhas(d))
+    d = _exemplo(); d["trechos"][-1]["sfx"] = []
+    assert any("sem o som `estouro`" in x for x in _falhas(d))
+    d = _exemplo(); d["trechos"][-1]["sfx"] = [{"som": "estouro", "em": 3.0}]
+    assert any("último ~1,5 s" in x for x in _falhas(d))
+
+
 def test_camera_e_enquadramento():
     d = _exemplo(); d["trechos"][1]["camera"] = {"tipo": "pan"}
     assert any("câmera 'pan' sem de/para" in x for x in _falhas(d))

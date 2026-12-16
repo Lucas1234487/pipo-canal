@@ -267,6 +267,23 @@ def _licencas(pasta):
     return {str(i.get("id")) for i in itens if isinstance(i, dict) and i.get("id")}
 
 
+def assinatura_pipo(ult):
+    """A1 (backlog 15/12, núcleo F6): o último trecho tem a ASSINATURA da Pipo: gesto `pula` + `pisca` e o som `estouro`
+    (nos últimos ~1,5 s do trecho). Devolve a lista de FALHAS."""
+    F = []
+    pb = ult.get("pipo") if isinstance(ult.get("pipo"), dict) else {}
+    g = _sem_acento(pb.get("gesto_final"))
+    if pb.get("gesto_final") and not ("pula" in g and "pisca" in g):
+        F.append(f"último trecho ({ult.get('id')}): pipo.gesto_final sem a assinatura F6 (`pula` + `pisca`)")
+    fim = ult.get("fim")
+    estouro = [x for x in (ult.get("sfx") or []) if isinstance(x, dict) and "estouro" in _sem_acento(x.get("som"))]
+    if not estouro:
+        F.append(f"último trecho ({ult.get('id')}): sfx sem o som `estouro` da assinatura F6")
+    elif _num(fim) and not any(_num(x.get("em")) and x["em"] >= fim - 1.5 - TOL_TEMPO for x in estouro):
+        F.append(f"último trecho ({ult.get('id')}): o `estouro` tem que tocar no último ~1,5 s (fim {fim} s)")
+    return F
+
+
 def valida(d, pasta=None, cap=None):
     """d = decupagem.json carregado. Devolve (falhas, avisos, oks).
     cap = entrada do capítulo no capitulos.json + {"final": bool, "formato": "16:9"|"9:16", "usa_timing": bool} (longo,
@@ -516,6 +533,7 @@ def valida(d, pasta=None, cap=None):
             F.append(f"último trecho ({ult.get('id')}) sem pipo.gesto_final (o pedido da Pipo, dentro do loop, núcleo F3)")
         if not any(_especie(e, cast) == "pipo" for e in ult.get("elementos") or [] if isinstance(e, dict)):
             F.append(f"último trecho ({ult.get('id')}): a Pipo não está nos elementos")
+        F += assinatura_pipo(ult)
         lp = ult.get("loop") if isinstance(ult.get("loop"), dict) else {}
         if not lp:
             F.append(f'último trecho ({ult.get("id")}) sem "loop" {{volta_para, como}}')
