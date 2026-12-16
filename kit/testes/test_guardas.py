@@ -95,8 +95,8 @@ def fila_fake(pastas, trava=None):
 
 
 def test_vigia_noite_sem_trabalho():
-    # sáb 28/11 20:23: slots de hoje já passaram; amanhã ainda não existe (é da madrugada) -> nada
-    r = tem_trabalho.triagem(fila_fake({}), datetime(2026, 11, 28, 20, 23))
+    # sáb 28/11 20:23: slots de hoje já passaram; amanhã (D+1) está inteiro na fila -> nada
+    r = tem_trabalho.triagem(fila_fake({f"2026-11-29_{p}": True for p in "MCH"}), datetime(2026, 11, 28, 20, 23))
     assert not r["produzir"] and not r["agendar"]
 
 
@@ -322,3 +322,28 @@ if __name__ == "__main__":
     for f in fs:
         f(); print("ok", f.__name__)
     print(len(fs), "testes ok")
+
+
+def test_b1_producao_das_13h30_faz_o_dia_seguinte():
+    f = fila_fake({"2026-11-29_M": True})
+    antes = tem_trabalho.triagem(f, datetime(2026, 11, 28, 13, 29))
+    assert not any(x.startswith("2026-11-29") for x in antes["produzir"]), antes
+    r = tem_trabalho.triagem(f, datetime(2026, 11, 28, 13, 30))
+    assert [x for x in r["produzir"] if x.startswith("2026-11-29")] == ["2026-11-29_C", "2026-11-29_H"], r
+    r = tem_trabalho.triagem(fila_fake({}, trava="2026-11-28T16:00:00Z"), datetime(2026, 11, 28, 14, 0))   # trava ativa: não produz
+    assert r["trava_ativa"] and not r["produzir"]
+
+
+def test_b1_trava_em_utc_vira_horario_de_brasilia():
+    assert tem_trabalho.inicio_local("2026-12-15T22:52:00Z") == datetime(2026, 12, 15, 19, 52)
+    assert tem_trabalho.inicio_local("2026-12-15T19:52:00-03:00") == datetime(2026, 12, 15, 19, 52)
+    assert tem_trabalho.inicio_local("2026-12-15T19:52:00") == datetime(2026, 12, 15, 19, 52)
+    # 22:52Z = 19:52 em Brasília: às 23:00 de Brasília está ativa (3 h); com o bug antigo contava 0 h e às 02:00 ainda valeria
+    assert tem_trabalho.triagem(fila_fake({}, trava="2026-12-15T22:52:00Z"), datetime(2026, 12, 15, 23, 0))["trava_ativa"]
+    assert not tem_trabalho.triagem(fila_fake({}, trava="2026-12-15T22:52:00Z"), datetime(2026, 12, 16, 1, 0))["trava_ativa"]   # 6 h depois
+
+
+def test_b1_trava_ativa_false_nao_bloqueia():
+    f = fila_fake({})
+    json.dump({"inicio": "2026-12-15T22:52:00Z", "ativa": False}, open(os.path.join(f, "_trava_producao.json"), "w"))
+    assert not tem_trabalho.triagem(f, datetime(2026, 12, 15, 23, 0))["trava_ativa"]

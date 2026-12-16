@@ -6,7 +6,8 @@ Saída 0 = nada a fazer (a vigia só coleta métricas e encerra); 10 = há traba
 Olha:
 - pilares (M, H, C) de hoje cujo horário (guardrails.SLOTS) ainda não passou e que não têm pasta na fila;
 - pastas de hoje e de amanhã sem agendado.json completo (youtube + meta_ig_fb);
-- trava de produção ativa (< 5 h): se ativa, não manda produzir;
+- trava de produção ativa (< 5 h, início lido em UTC e convertido para Brasília; ativa=false não conta): se ativa, não manda produzir;
+- a partir das 13:30 (produção diária) o DIA SEGUINTE entra em `produzir` (D+1); antes disso, só o resgate de hoje;
 - comentários pendentes (feito=false), que só importam se o Chrome do Lucas responder;
 - RETRY (pedido do Lucas, 05/12): toda rede que falhou fica em agendado.json["falhas"] ({"rede","erro","em"}).
   Nada fica travado: no dia seguinte à falha (e em todo dia depois, até sair) a vigia reagenda essa rede
@@ -68,16 +69,42 @@ def retries_pendentes(fila, agora):
     return out
 
 
+HORA_PRODUCAO_MIN = 13 * 60 + 30     # a produção diária roda às 13:30 (Brasília) e faz o dia seguinte (D+1)
+TRAVAS = ("_trava_producao.json", "_trava_extra.json")   # a da vigia é dela mesma: não bloqueia a triagem
+TRAVA_HORAS = 5
+
+
+def inicio_local(txt):
+    """'inicio' da trava em horário de Brasília SEM fuso (como o `agora` da triagem). B1 (15/12): as travas gravam UTC
+    ('...Z' ou '+00:00'); antes o código só tirava o fuso e a trava ficava 3 h adiantada. Sem fuso no texto = já é Brasília."""
+    from zoneinfo import ZoneInfo
+    dt = datetime.fromisoformat(str(txt).replace("Z", "+00:00"))
+    if dt.tzinfo is not None:
+        dt = dt.astimezone(ZoneInfo("America/Sao_Paulo"))
+    return dt.replace(tzinfo=None)
+
+
+def trava_ativa(fila, agora):
+    """True se alguma trava de produção tem ativa != false e início há menos de 5 h. Trava ilegível: falha fechada."""
+    for nome in TRAVAS:
+        tv = os.path.join(fila, nome)
+        if not os.path.exists(tv):
+            continue
+        try:
+            t = json.load(open(tv, encoding="utf-8"))
+            if t.get("ativa") is False:
+                continue
+            if agora - inicio_local(t["inicio"]) < timedelta(hours=TRAVA_HORAS):
+                return True
+        except Exception:
+            return True
+    return False
+
+
 def triagem(fila, agora):
     out = {"agora": agora.isoformat(timespec="minutes"), "produzir": [], "agendar": [], "trava_ativa": False,
            "comentarios_pendentes": 0, "retentar": []}
-    tv = os.path.join(fila, "_trava_producao.json")
-    if os.path.exists(tv):
-        try:
-            ini = datetime.fromisoformat(json.load(open(tv, encoding="utf-8"))["inicio"]).replace(tzinfo=None)
-            out["trava_ativa"] = agora - ini < timedelta(hours=5)
-        except Exception:
-            out["trava_ativa"] = True  # trava ilegível: falha fechada (não produz)
+    out["trava_ativa"] = trava_ativa(fila, agora)
     pastas = set(os.listdir(fila)) if os.path.isdir(fila) else set()
     hoje = agora.date()
     for dia in (hoje, hoje + timedelta(days=1)):
@@ -89,7 +116,9 @@ def triagem(fila, agora):
                 if not agendado_ok(os.path.join(fila, nome)) and slot > agora:
                     out["agendar"].append(nome)
             elif dia == hoje and slot - agora > timedelta(hours=2) and not out["trava_ativa"]:
-                out["produzir"].append(nome)  # só se ainda dá tempo (2 h de folga); amanhã é da madrugada
+                out["produzir"].append(nome)  # resgate de HOJE: só se ainda dá tempo (2 h de folga)
+            elif dia > hoje and agora.hour * 60 + agora.minute >= HORA_PRODUCAO_MIN and not out["trava_ativa"]:
+                out["produzir"].append(nome)  # B1 (15/12): a produção das 13:30 faz o DIA SEGUINTE (D+1); a 2ª tentativa é às 19:50
     out["retentar"] = retries_pendentes(fila, agora)
     try:
         L = json.load(open(os.path.join(RAIZ, "docs", "diretor", "redes", "comentarios_pendentes.json"), encoding="utf-8"))
