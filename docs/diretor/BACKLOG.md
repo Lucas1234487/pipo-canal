@@ -10,8 +10,8 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [x] A3 (16/12, e759749). Centro livre / sem barras laterais: kit/decupagem.py dá FALHA para elemento tipo barra, cortina, moldura ou vinheta nas bordas.
 - [x] A4 (16/12, 3e342d5). Spot the clue imparcial: checagem no roteiro (narrador sem "you'll think", "look closer", "olhe melhor", "você vai achar"; 3 suspeitos com tempo parecido ±20%; pista decisiva aparece 1 vez).
 - [x] A5 (16/12, 987e67c). Prova de crença: kit/gancho.py ou contrato exige `pauta.prova_crenca` com link em mito->verdade e polêmica.
-- [ ] A6. Aval: a produção confere docs/diretor/aval/<dia>.md; tema com "troca" não pode ser produzido (checagem simples em kit/guardrails.py).
-- [ ] A7. pipo_charme: guardrails dá FALHA se `pipo_charme` sem "ok" no aval do dia, ou se já houve outro na semana.
+- [x] A6 (16/12, fb1008a). Aval: a produção confere docs/diretor/aval/<dia>.md; tema com "troca" não pode ser produzido (checagem simples em kit/guardrails.py).
+- [x] A7 (16/12, fb1008a). pipo_charme: guardrails dá FALHA se `pipo_charme` sem "ok" no aval do dia, ou se já houve outro na semana.
 
 ## B. Operação (auditoria 3, 14/12)
 - [ ] B1. kit/tem_trabalho.py: lógica de D+1 da produção das 13:30 (hoje assume a madrugada) e bug de fuso UTC da trava.
