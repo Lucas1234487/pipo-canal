@@ -87,8 +87,8 @@ def test_generos_lidos_do_indice():
         assert g == ("weird-but-true", "true-story-twist") and h == ("what-if",)
     assert cr.ler_indice("/nao/existe.md")[0] == cr._TOP22_RESERVA
     g, h, _ = cr.generos()                                    # INDICE.md real: a lista EUA (22, nenhuma só do H)
-    assert "weird-but-true" in g and len(g) == 22 and h == ()
-    assert set(g) == set(cr._TOP22_RESERVA)
+    assert "weird-but-true" in g and len(g) >= 22 and h == ()          # B5 (16/12): a lista cresceu (spot-the-clue etc.); a de reserva tem que estar toda nela
+    assert set(cr._TOP22_RESERVA) <= set(g)
 
 
 def test_pipo_nao_fala():
@@ -109,6 +109,7 @@ def _r_en(**kw):
     r = {"lang": "en", "voz": "en-US-BrianMultilingualNeural", "voz_pt": "pt-BR-AntonioNeural",
          "lines": [{"text": "Your dog isn't ignoring you. He's counting."}, {"text": "Did you see the leash move? And that's why"}],
          "loop": ["And that's why", "Your dog isn't ignoring you."],
+         "story_loop": [{"em_jogo": "the leash", "grande_pergunta": "Is he counting?", "finta": "he is just bored", "novo_gancho": "And that's why"}] * 2,
          "contrato": {"genero": G0, "modificador": None, "pra_quem_manda": "the dog owner", "pedido_pipo": "Pipo points at the leash",
                       "detalhe_rever": "the leash moves by itself"},
          "pauta": {"tema": "dogs counting", "tendencia": {"fonte": "YouTube US", "sinal": "x"},
@@ -146,25 +147,24 @@ def test_gancho_pt_antigo_continua_pt():
 
 
 # ---------------------------------------------------------------- horários e teste de horário
-def test_slots_novos_e_teste_de_horario():
-    assert guardrails.slots_do_dia(date(2026, 11, 30)) == ["20:00", "21:00", "22:00"]
-    assert guardrails.braco_horario(date(2026, 12, 7)) is None and guardrails.braco_horario(date(2026, 12, 22)) is None
-    assert guardrails.braco_horario(date(2026, 12, 8)) == "noite" and guardrails.braco_horario(date(2026, 12, 21)) == "tarde"
-    assert guardrails.slots_do_dia(date(2026, 12, 9)) == ["15:00", "17:00", "18:00"]
-    braços = [guardrails.braco_horario(date(2026, 12, d)) for d in range(8, 22)]
-    assert braços.count("noite") == 7 and braços.count("tarde") == 7
-    assert guardrails.slot_pilar(date(2026, 12, 10), "H") == "22:00"
-    assert guardrails.slots_do_dia(date(2027, 4, 1)) == ["19:00", "20:00", "21:00"]        # horário de verão dos EUA
-    assert guardrails.slot_longo(date(2026, 12, 15)) == ("11:00", "original_C")             # terça
-    assert guardrails.slot_longo(date(2026, 12, 18)) is None                                # sexta: 1 longo/semana desde 12/12
-    assert guardrails.slot_longo(date(2026, 12, 20)) is None                                # domingo: idem
+def test_slots_grade_cedo_e_rodizio():
+    # B5 (16/12): grade ORIGINAL até 12/12, CEDO desde 13/12, RODÍZIO de pilares desde 15/12; o teste de horário noite/tarde foi cancelado
+    assert guardrails.slots_do_dia(date(2026, 11, 30)) == ["18:33", "12:07", "21:17"]           # ordem M, C, H
+    assert guardrails.slots_do_dia(date(2026, 12, 13)) == ["12:13", "08:37", "18:06"]           # CEDO, antes do rodízio
+    assert guardrails.slots_do_dia(date(2026, 12, 15)) == ["12:07", "07:33", "18:03"]           # CMH
+    assert guardrails.slots_do_dia(date(2026, 12, 16)) == ["07:33", "18:03", "12:07"]           # MHC
+    assert guardrails.slots_do_dia(date(2026, 12, 17)) == ["18:03", "12:07", "07:33"]           # HCM
+    assert all(guardrails.braco_horario(date(2026, 12, d)) is None for d in range(1, 29))        # sem braço noite/tarde
+    assert guardrails.slot_longo(date(2026, 12, 15)) == ("11:00", "original_C")                 # terça
+    assert guardrails.slot_longo(date(2026, 12, 18)) is None                                    # sexta: 1 longo/semana desde 12/12
+    assert guardrails.slot_longo(date(2026, 12, 20)) is None                                    # domingo: idem
     assert guardrails.slot_longo(date(2026, 12, 16)) is None
 
 
-def test_vigia_usa_braco_tarde():
+def test_vigia_resgata_hoje_e_faz_o_dia_seguinte_apos_13h30():
     f = tempfile.mkdtemp()
-    r = tem_trabalho.triagem(f, datetime(2026, 12, 9, 13, 30))        # dia ímpar = TARDE: M 15h, C 17h, H 18h
-    assert r["produzir"] == ["2026-12-09_C", "2026-12-09_H"], r
+    r = tem_trabalho.triagem(f, datetime(2026, 12, 9, 13, 30))        # grade original: M 18:33, C 12:07 (já passou), H 21:17
+    assert r["produzir"] == ["2026-12-09_M", "2026-12-09_H", "2026-12-10_M", "2026-12-10_C", "2026-12-10_H"], r
 
 
 # ---------------------------------------------------------------- guardrails de idioma
@@ -185,14 +185,14 @@ def _st(d, k):
 
 
 META_EN = {"titulo": "Why your dog stares at the door", "descricao": "He is counting, and you can test it. #PipoPop #shorts #dogs #funfacts",
-           "horario_ig_fb": "2026-12-09T21:00:00-03:00",
+           "horario_ig_fb": "2026-12-09T12:07:00-03:00",
            "titulo_pt": "Por que seu cachorro encara a porta", "descricao_pt": "Ele está contando. #PipoPop #cachorros #curiosidades",
-           "lang_audio": "en", "horario_sugerido": "2026-12-09T17:00:00-03:00", "braco_horario": "tarde"}
+           "lang_audio": "en", "horario_sugerido": "2026-12-09T12:07:00-03:00"}
 
 
 def test_video_en_completo_passa_nas_checagens_de_idioma():
     d = _pasta("2026-12-09_C", META_EN, ("faixa_pt.mp3", "upload_pt.mp4"))
-    for k in ("titulo_en", "descricao_en", "textos_pt", "faixa_pt", "upload_pt", "lang_audio", "hashtags_pt", "horario", "braco_horario",
+    for k in ("titulo_en", "descricao_en", "textos_pt", "faixa_pt", "upload_pt", "lang_audio", "hashtags_pt", "horario",
               "hashtag_shorts", "horario_ig_fb"):
         assert _st(d, k) and _st(d, k)[0] == "OK", (k, guardrails.checa(d).itens)
     assert not _st(d, "faixa_en")       # nasce em EN: a faixa adicional é a PT
@@ -212,17 +212,17 @@ def test_titulo_em_portugues_e_sem_textos_pt_falham():
     assert _st(d, "titulo_en") == ["FALHA"] and _st(d, "descricao_en") == ["FALHA"] and _st(d, "textos_pt") == ["FALHA"]
 
 
-def test_braco_errado_e_slot_errado_avisam():
-    d = _pasta("2026-12-09_C", dict(META_EN, horario_sugerido="2026-12-09T21:00:00-03:00", braco_horario="noite"),
-               ("faixa_pt.mp3", "upload_pt.mp4"))
-    assert _st(d, "horario") == ["AVISO"] and _st(d, "braco_horario") == ["AVISO"]
+def test_slot_errado_do_pilar_falha():
+    # B5: desde 14/12 o horário fora do slot do pilar é FALHA (auditoria 3); o braço noite/tarde não existe mais
+    d = _pasta("2026-12-09_C", dict(META_EN, horario_sugerido="2026-12-09T21:00:00-03:00"), ("faixa_pt.mp3", "upload_pt.mp4"))
+    assert _st(d, "horario") == ["FALHA"] and not _st(d, "braco_horario")
 
 
 def test_sem_shorts_falha_e_ig_fb_fora_da_noite_avisa():
     m = dict(META_EN, descricao="He is counting. #PipoPop #dogs #funfacts", horario_ig_fb="2026-12-09T17:00:00-03:00")
     d = _pasta("2026-12-09_C", m, ("faixa_pt.mp3", "upload_pt.mp4"))
     assert _st(d, "hashtag_shorts") == ["FALHA"] and _st(d, "horario_ig_fb") == ["AVISO"]
-    assert guardrails.slot_ig_fb(date(2026, 12, 9), "H") == "22:00"      # dia TARDE no YouTube, IG/FB seguem à noite
+    assert guardrails.slot_ig_fb(date(2026, 12, 9), "H") == "21:17"      # IG/FB no MESMO horário do YouTube (grade original deste dia)
 
 
 def test_tema_proibido_em_ingles():

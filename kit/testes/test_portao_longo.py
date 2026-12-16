@@ -22,7 +22,7 @@ def _pasta(nome="2026-12-11_LH", dur=500, res=(1920, 1080), com_midia=False, lic
     shutil.copy(os.path.join(d, "upload.mp4"), os.path.join(d, "upload_pt.mp4"))
     meta = {"titulo": "How a Sailor Beat the Ice: the Real Story", "descricao": "The story of ... \n#PipoPop #history #storytime",
             "hashtags": ["#PipoPop", "#history", "#storytime"], "comentario_fixado": "Which chapter surprised you most?", "melhoria_aplicada": "longo 16:9",
-            "formato": "longo", "lang_audio": "en", "horario_sugerido": "2026-12-11T13:00:00-03:00", "titulo_pt": "Como um marinheiro venceu o gelo", "descricao_pt": "A história...\n#PipoPop #historia #conto",
+            "formato": "longo", "lang_audio": "en", "horario_sugerido": "2026-12-15T11:00:00-03:00", "titulo_pt": "Como um marinheiro venceu o gelo", "descricao_pt": "A história...\n#PipoPop #historia #conto",
             "estilo": "x"}
     json.dump(meta, open(os.path.join(d, "meta.json"), "w", encoding="utf-8"))
     open(os.path.join(d, "fatos.md"), "w").write("\n".join(f"- fato https://exemplo.org/{i}" for i in range(5)))
@@ -46,7 +46,7 @@ def test_eh_longo():
 
 
 def test_longo_correto_passa_no_portao():
-    d = _pasta()
+    d = _pasta("2026-12-15_LC")
     json.dump({"total": 480.0, "lines": [{"text": "x", "start": 0.2, "dur": 470.0}]}, open(os.path.join(d, "timing.json"), "w"))
     open(os.path.join(d, "faixa_pt.mp3"), "wb").write(b"x")
     R = G.checa(d)
@@ -54,12 +54,12 @@ def test_longo_correto_passa_no_portao():
 
 
 def test_longo_fora_da_grade_e_curto_demais_falham():
-    d = _pasta(dur=100)
+    d = _pasta("2026-12-15_LC", dur=100)
     R = G.checa(d)
     it = _itens(R)
     assert ("FALHA", "duracao:upload.mp4") in it and not R.passou        # 100 s: um longo tem 8 a 12 min
     assert ("OK", "resolucao:upload.mp4") in it                          # 1920x1080
-    assert ("OK", "horario") in it                                       # sexta 11/12 13:00 = slot do LH
+    assert ("OK", "horario") in it                                       # terça 15/12 11:00 = slot do longo (B5: desde 12/12 só terça 11:00)
 
 
 def test_resolucao_vertical_reprova_longo_original():

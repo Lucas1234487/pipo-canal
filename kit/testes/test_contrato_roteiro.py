@@ -112,7 +112,8 @@ def test_gancho_chama_a_checagem():
         json.dump({"pilar": "M"}, open(os.path.join(w, "meta.json"), "w", encoding="utf-8"))
         f, _, _ = gancho.checa(w)
         assert any("verbo de pedido" in x for x in f), f
-        json.dump(_r(), open(os.path.join(w, "roteiro.json"), "w", encoding="utf-8"))
+        sl = [{"em_jogo": "o prato", "grande_pergunta": "por que enche?", "finta": "a mãe", "novo_gancho": "E é por isso que"}]   # B5: story_loop é FALHA desde 12/12
+        json.dump(_r(story_loop=sl), open(os.path.join(w, "roteiro.json"), "w", encoding="utf-8"))
         f, _, _ = gancho.checa(w)
         assert not any("contrato" in x or "verbo" in x or "loop" in x for x in f), f
 

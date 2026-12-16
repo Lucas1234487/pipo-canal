@@ -102,8 +102,8 @@ def test_vigia_noite_sem_trabalho():
 
 def test_vigia_manha_produz_pilar_faltando():
     r = tem_trabalho.triagem(fila_fake({"2026-11-28_M": True}), datetime(2026, 11, 28, 9, 23))
-    # grade de 07/12 (EUA): M 20:00, C 21:00, H 22:00 todo dia; às 9:23 C e H têm folga; M já existe
-    assert r["produzir"] == ["2026-11-28_C", "2026-11-28_H"], r
+    # B5 (16/12): sáb 28/11 na grade ORIGINAL: M 15:52 (já existe), C 10:41 (1 h 18 min: sem folga de 2 h), H 19:06 (folga) -> só o H
+    assert [x for x in r["produzir"] if x.startswith("2026-11-28")] == ["2026-11-28_H"], r
 
 
 def test_vigia_respeita_trava():
