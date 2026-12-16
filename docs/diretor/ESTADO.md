@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 15/12 21:19; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 16/12 15:05; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 2
+- produzir: ['2026-12-17_M', '2026-12-17_C', '2026-12-17_H'] · agendar: - · trava ativa: False · comentários pendentes: 2
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-08_C | You can't tickle yourself: the cerebellum cancels the touch  | - | 6.6 | CORRIGE | sim |
-| 2026-12-08_H | Could you survive the 1911 race to the South Pole? Your own  | - | - | APROVA | sim |
-| 2026-12-08_M | Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas  | - | - | APROVA | sim |
 | 2026-12-09_C | Voyager 1 just crossed one light-day from Earth (Nov 18, 202 | - | 7.2 | APROVA | sim |
 | 2026-12-09_H | The Great Emu War (Western Australia, Nov 2 - Dec 10, 1932): | - | - | APROVA | sim |
 | 2026-12-09_M | Brazil's Christmas 'Pix table' scam: send 10, get 100 back.  | - | - | APROVA | sim |
@@ -52,6 +49,6 @@
 - 12/12 (Lucas, diagnóstico, 2ª leva): (5) **janela do Chrome das 12h às 13h** (docs/diretor/prompts/janela_chrome.md). (6) **Compartilhamento por identificação, "esse é você"** (nucleo.md AN8: `"pra_quem"` no contrato). (7) **C vira história curta** (AN9). (8) **3 shorts por dia + 1 longo por semana** (terça 11:00, alternando L-LISTA e L-ENSAIO; guardrails.LONGOS) enquanto o fluxo novo é validado.
 - 12/12 (Lucas, anotações dele, regras AN1 a AN7 em docs/sistema/roteiro/nucleo.md): **mito -> verdade, situação inusitada com identificação, polêmica leve, React da Pipo a virais e situações reais, "arregalar os olhos" no 1º segundo; a régua é o público.** Na próxima produção: pelo menos 1 dos 3 no formato MITO -> VERDADE (AN2) e, na semana, 1 React (AN5) e 1 polêmica leve no M (AN4).
 - 12/12 (Lucas): **E-IDIOMA de 14/12 a 29/12** (testar a volta ao português; `python3 kit/idioma.py bloco_idioma AAAA-MM-DD`): em dia de bloco PT, o YouTube recebe `upload_pt.mp4` COM a cama (`upload_pt_yt.mp4`; com o E-MUSICA ativo o `upload_pt.mp4` do IG/FB sai SEM cama, então não é o mesmo arquivo) e `titulo_pt`/`descricao_pt`/`comentario_fixado_pt`. A produção segue EN + PT como hoje.
--
+- 12/12 (Lucas: "com certeza devemos postar em horários mais cedo", aprovou 7h30/12h/18h): *
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
