@@ -8,7 +8,7 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [x] A1 (16/12, 824f122). F6 assinatura da Pipo no fim (pula + pisca + som estouro): checagem em kit/guardrails.py ou kit/decupagem.py (último trecho tem a ação e o som). FALHA sem.
 - [x] A2 (16/12, 1b0df8b). Biblioteca de lugares: kit/decupagem.py dá FALHA se `lugar` não está em docs/sistema/BIBLIOTECA.md e não há `lugar_novo_motivo`; e conta lugar novo na semana (máx. 1).
 - [x] A3 (16/12, e759749). Centro livre / sem barras laterais: kit/decupagem.py dá FALHA para elemento tipo barra, cortina, moldura ou vinheta nas bordas.
-- [ ] A4. Spot the clue imparcial: checagem no roteiro (narrador sem "you'll think", "look closer", "olhe melhor", "você vai achar"; 3 suspeitos com tempo parecido ±20%; pista decisiva aparece 1 vez).
+- [x] A4 (16/12, 3e342d5). Spot the clue imparcial: checagem no roteiro (narrador sem "you'll think", "look closer", "olhe melhor", "você vai achar"; 3 suspeitos com tempo parecido ±20%; pista decisiva aparece 1 vez).
 - [ ] A5. Prova de crença: kit/gancho.py ou contrato exige `pauta.prova_crenca` com link em mito->verdade e polêmica.
 - [ ] A6. Aval: a produção confere docs/diretor/aval/<dia>.md; tema com "troca" não pode ser produzido (checagem simples em kit/guardrails.py).
 - [ ] A7. pipo_charme: guardrails dá FALHA se `pipo_charme` sem "ok" no aval do dia, ou se já houve outro na semana.
