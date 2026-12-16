@@ -9,7 +9,8 @@ Bloco no roteiro.json (o kit/gancho.py cobra: FALHA no H e no C, AVISO no M):
             "genero": "pet-humor",                             # opcional; padrão = contrato.genero (o do Diretor)
             "tendencia": {"fonte": "Google Trends US / YouTube / Reddit (BR no M brasileiro)", "sinal": "o que mostra que está em alta"},
             "opcoes": ["tema A", "tema B", "tema C"],          # sabatina 07/12: o pesquisador traz 3, o roteirista escolhe
-            "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2}}
+            "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2},
+            "prova_crenca": {"tipo": "busca", "numero": "...", "fonte": "..."}}   # A5: obrigatória em mito->verdade e polêmica
 
 Uso:
   python3 kit/pauta.py checa <pasta> [--pilar H|C|M]     # 0 = passa, 1 = FALHA
@@ -21,6 +22,26 @@ MINIMO = 7
 OBRIGATORIOS = ("aposta", "provado")   # zero em qualquer um destes reprova, mesmo com 7
 APOSENTADO = ("o banco de pautas brasileiro foi aposentado em 07/12 (decisão do Lucas): o tema vem do pesquisador de "
               "tendências (G1) dentro do gênero do Diretor; use `kit/pauta.py checa <pasta>`")
+
+
+def eh_mito_ou_polemica(r):
+    """Roteiro de mito -> verdade ou de polêmica (A5, auditoria 1212 AN2): formato mito_verdade/polemica, bloco "mito",
+    gênero myth-busting ou bloco/flag "polemica"."""
+    c = r.get("contrato") or {}
+    return (r.get("formato") in ("mito_verdade", "polemica") or bool(r.get("mito")) or bool(r.get("polemica"))
+            or c.get("genero") == "myth-busting" or bool((r.get("pauta") or {}).get("polemica")))
+
+
+def checa_prova_crenca(r, b, duro=True):
+    """A5 (backlog 15/12): mito->verdade e polêmica exigem pauta.prova_crenca {tipo, numero|fonte|link}: o número ou o link
+    que prova que a crença existe (busca, views, ditado, comentário). FALHA no H/C, AVISO no M."""
+    if not eh_mito_ou_polemica(r):
+        return [], [], []
+    alvo = []
+    pc = b.get("prova_crenca")
+    if not isinstance(pc, dict) or not str(pc.get("tipo") or "").strip() or not any(str(pc.get(k) or "").strip() for k in ("numero", "fonte", "link")):
+        alvo.append("mito->verdade/polêmica sem pauta.prova_crenca {tipo, numero|fonte|link} (busca, views, ditado: prova de que a crença existe, auditoria 12/12 AN2)")
+    return (alvo, [], []) if duro else ([], alvo, [])
 
 
 def checa_roteiro(r, pilar, pautas=None):
@@ -45,6 +66,8 @@ def checa_roteiro(r, pilar, pautas=None):
     g, gc = b.get("genero"), (r.get("contrato") or {}).get("genero")
     if g and gc and g != gc:
         avisos.append(f"pauta.genero '{g}' diferente do contrato.genero '{gc}': o tema tem que caber no gênero do Diretor")
+    f2, w2, o2 = checa_prova_crenca(r, b, duro)
+    falhas += f2; avisos += w2; oks += o2
     a = b.get("atencao") or {}
     notas = {k: a.get(k) for k in CRITERIOS}
     if any(not isinstance(v, (int, float)) or not 0 <= v <= 2 for v in notas.values()):

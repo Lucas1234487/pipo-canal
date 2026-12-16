@@ -50,3 +50,17 @@ if __name__ == "__main__":
     for f in fs:
         f(); print("ok", f.__name__)
     print(len(fs), "testes ok")
+
+
+def test_prova_de_crenca_em_mito_e_polemica():
+    # A5: mito->verdade e polêmica exigem pauta.prova_crenca com tipo e número/fonte/link
+    for marca in ({"formato": "mito_verdade"}, {"mito": "Dogs see only black and white"}, {"formato": "polemica"}):
+        r = dict(_b(), **marca)
+        assert any("prova_crenca" in x for x in pauta.checa_roteiro(r, "C")[0]), marca
+        assert not any("prova_crenca" in x for x in pauta.checa_roteiro(r, "M")[0])        # no M só avisa
+        assert any("prova_crenca" in x for x in pauta.checa_roteiro(r, "M")[1])
+        r["pauta"]["prova_crenca"] = {"tipo": "busca", "numero": "40 mil buscas/mês"}
+        assert not any("prova_crenca" in x for x in pauta.checa_roteiro(r, "C")[0])
+    r = dict(_b(), formato="mito_verdade"); r["pauta"]["prova_crenca"] = {"tipo": "busca"}      # tipo sem número/fonte/link
+    assert any("prova_crenca" in x for x in pauta.checa_roteiro(r, "H")[0])
+    assert pauta.checa_roteiro(_b(), "H")[0] == []                                               # outro gênero: não exige
