@@ -7,7 +7,7 @@ Vale para G1, Diretor, O1/roteirista e QA. Onde divergir de PAUTAS.md, G1, G2 ou
 ## 0. Por que existe (o que deu errado)
 O Lucas pediu em 26/11 e 30/11 histórias que já funcionam (creepypasta, terror, lendas, mitologia, filmes, livros) e mundos com regras ("e se o oxigênio parasse por 5 segundos?"). Isso ficou escrito em 08_HISTORIAS §1, mas:
 1. o G1 diário só pesquisa "curiosidade ou cotidiano" e o assunto do dia; nada transformava a lista de fontes em pauta;
-2. na posse curta das 3h37 o Diretor lê ESTADO + GUARDRAILS + G2, e o 08 só aparece lá dentro, depois da pauta escolhida;
+2. na posse curta da produção (13:30) o Diretor lê ESTADO + GUARDRAILS + G2, e o 08 só aparece lá dentro, depois da pauta escolhida;
 3. a carteira "2 seguros" virou "seguro de direito autoral": lendas de domínio público que ninguém conhece (sopa de pedra, cão de Gelert), com aposta baixa;
 4. o "e se" ficou sem pilar: o H virou "história inspirada" e o C, "curiosidade do cotidiano".
 Palavras do Lucas (02/12): "Só coisa que não chama tanta atenção... essas coisas que chamam atenção porque já funcionam... os exemplos são mínimos, expanda, transcenda."
