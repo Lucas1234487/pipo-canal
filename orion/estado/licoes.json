@@ -149,6 +149,18 @@
    "reincidencias": 0,
    "criada": "2026-12-12",
    "atualizada": "2026-12-12"
+  },
+  {
+   "id": "L013",
+   "tema": "aviso de pendencia",
+   "problema": "16/12: vigia disse 'nada a produzir nem agendar' com os 3 videos do dia parados (YouTube pendente_api e IG/FB publicado=false); janela das 12h falhou (VPN/TLS + Chrome desconectado) e ninguem avisou o Lucas; ele so soube ao perguntar.",
+   "regra": "Video que deveria ter saido e nao saiu NUNCA conta como 'nada pendente': tem_trabalho.py lista em 'publicar' todo YouTube sem id e IG/FB publicado=false de hoje/ontem, sai com codigo 10, e toda rotina que ve isso manda aviso ao Lucas na hora (o que esta parado + o que ele precisa fazer), em ate 3 linhas.",
+   "citacao": "Falando que nao tinha nada pendente. E como e que voce me fala so agora quando eu pergunto? Quantas vezes eu ja falei que eu quero que essa merda funcione sem eu ter que vir aqui?",
+   "origem": "conversa 16/12 15h",
+   "status": "ativa",
+   "reincidencias": 0,
+   "criada": "2026-12-16",
+   "atualizada": "2026-12-16"
   }
  ]
 }

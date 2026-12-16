@@ -101,9 +101,33 @@ def trava_ativa(fila, agora):
     return False
 
 
+def nao_publicado(p):
+    """L013 (16/12, Lucas): vídeo que devia estar no ar e não está NUNCA é 'nada pendente'. Devolve as redes paradas:
+    YouTube sem id (ex.: pendente_api) e IG/FB com publicado=false sem ids."""
+    try:
+        a = json.load(open(os.path.join(p, "agendado.json"), encoding="utf-8"))
+    except Exception:
+        return []
+    redes = []
+    yt = a.get("youtube")
+    if isinstance(yt, dict) and not yt.get("id"):
+        redes.append("youtube")
+    ig = a.get("meta_ig_fb") or a.get("ig_fb")
+    if isinstance(ig, dict) and ig.get("publicado") is False and not (ig.get("ids") or ig.get("instagram") or ig.get("facebook")):
+        redes.append("ig_fb")
+    return redes
+
+
 def triagem(fila, agora):
     out = {"agora": agora.isoformat(timespec="minutes"), "produzir": [], "agendar": [], "trava_ativa": False,
-           "comentarios_pendentes": 0, "retentar": []}
+           "comentarios_pendentes": 0, "retentar": [], "publicar": []}
+    pastas0 = sorted(os.listdir(fila)) if os.path.isdir(fila) else []
+    for d in (agora.date() - timedelta(days=1), agora.date()):
+        for nome in pastas0:
+            if nome.startswith(d.isoformat()):
+                redes = nao_publicado(os.path.join(fila, nome))
+                if redes:
+                    out["publicar"].append({"pasta": nome, "redes": redes})
     out["trava_ativa"] = trava_ativa(fila, agora)
     pastas = set(os.listdir(fila)) if os.path.isdir(fila) else set()
     hoje = agora.date()
@@ -137,5 +161,5 @@ if __name__ == "__main__":
         agora = datetime.fromisoformat(sys.argv[sys.argv.index("--agora") + 1])
     r = triagem(a[0] if a else "fila", agora)
     print(json.dumps(r, ensure_ascii=False) if "--json" in sys.argv else
-          f"produzir: {r['produzir'] or '-'} | agendar: {r['agendar'] or '-'} | trava: {r['trava_ativa']} | retentar: {[(x['pasta'], x['rede'], x['horario']) for x in r['retentar']] or '-'} | comentários: {r['comentarios_pendentes']}")
-    sys.exit(10 if (r["produzir"] or r["agendar"] or r["retentar"]) else 0)
+          f"produzir: {r['produzir'] or '-'} | agendar: {r['agendar'] or '-'} | trava: {r['trava_ativa']} | retentar: {[(x['pasta'], x['rede'], x['horario']) for x in r['retentar']] or '-'} | comentários: {r['comentarios_pendentes']} | NÃO PUBLICADO (avisar o Lucas): {[(x['pasta'], x['redes']) for x in r['publicar']] or '-'}")
+    sys.exit(10 if (r["produzir"] or r["agendar"] or r["retentar"] or r["publicar"]) else 0)
