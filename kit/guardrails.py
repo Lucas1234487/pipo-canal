@@ -462,6 +462,82 @@ def checa_longo(pasta, R=None):
     return R
 
 
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def le_aval(dia, pilar, raiz=None):
+    """Linha do pilar no aval do dia (docs/diretor/aval/AAAA-MM-DD.md): {'status','charme','tema'} ou None (sem arquivo/linha)."""
+    p = os.path.join(raiz or RAIZ, "docs", "diretor", "aval", f"{dia}.md")
+    if not os.path.exists(p):
+        return None
+    cab = None
+    for l in open(p, encoding="utf-8").read().splitlines():
+        if not l.strip().startswith("|"):
+            continue
+        cel = [c.strip() for c in l.strip().strip("|").split("|")]
+        if cab is None:
+            if cel and cel[0].lower() == "pilar":
+                cab = [c.lower() for c in cel]
+            continue
+        if set("".join(cel)) <= set("-: "):
+            continue
+        if cel[0].upper() == pilar.upper() and len(cel) == len(cab):
+            d = dict(zip(cab, cel))
+            return {"status": d.get("status", "").lower(), "charme": d.get("charme", "").lower(), "tema": d.get("tema", "")}
+    return None
+
+
+def checa_aval(R, pasta, pilar, meta, raiz=None):
+    """A6 + A7 (backlog 15/12; docs/diretor/aval/README.md; PAUTAS.md 12/12).
+    A6: tema com status `troca` no aval do dia não pode ser produzido (FALHA), a menos que meta.aval_troca_atendida = true
+        (o tema foi refeito com o pedido do Lucas). Sem aval do dia: AVISO (o aval começou em 14/12).
+    A7: meta.pipo_charme exige "ok" na coluna charme do aval do dia e no máximo 1 por semana (pastas irmãs a até 6 dias)."""
+    nome = os.path.basename(os.path.normpath(pasta))
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_([MHC])$", nome)
+    charme = bool(meta.get("pipo_charme")) if isinstance(meta, dict) else False
+    if not m:
+        if charme:
+            R.falha("pipo_charme", "pasta sem data/pilar no nome: não dá para conferir o aval")
+        return
+    dia, pil = m.group(1), m.group(2)
+    av = le_aval(dia, pil, raiz)
+    if av is None:
+        if charme:
+            R.falha("pipo_charme", f"pipo_charme sem aval do dia (docs/diretor/aval/{dia}.md): só entra com o ok do Lucas")
+        elif dia >= "2026-12-14":
+            R.aviso("aval", f"sem linha do pilar {pil} em docs/diretor/aval/{dia}.md")
+        return
+    if av["status"].startswith("troca"):
+        if isinstance(meta, dict) and meta.get("aval_troca_atendida") is True:
+            R.ok("aval", f"troca atendida ({av['status'][:50]})")
+        else:
+            R.falha("aval", f"aval do dia pede {av['status'][:80]!r}: tema com troca não pode ser produzido (refaça com o pedido e marque meta.aval_troca_atendida)")
+    else:
+        R.ok("aval", av["status"] or "sem status")
+    if charme:
+        c = av["charme"]
+        if not re.search(r"\bok\b", c):
+            R.falha("pipo_charme", f"pipo_charme sem 'ok' do Lucas na coluna charme do aval de {dia} (está '{c or 'vazio'}')")
+        pai = os.path.dirname(os.path.abspath(pasta))
+        d0 = datetime.fromisoformat(dia)
+        outros = []
+        for irmao in sorted(os.listdir(pai)) if os.path.isdir(pai) else []:
+            mm = re.match(r"(\d{4}-\d{2}-\d{2})_", irmao)
+            if not mm or irmao == nome:
+                continue
+            if abs((datetime.fromisoformat(mm.group(1)) - d0).days) > 6:
+                continue
+            try:
+                if json.load(open(os.path.join(pai, irmao, "meta.json"), encoding="utf-8")).get("pipo_charme"):
+                    outros.append(irmao)
+            except Exception:
+                pass
+        if outros:
+            R.falha("pipo_charme", f"já houve pipo_charme na semana ({', '.join(outros)}): máx. 1 por semana")
+        elif re.search(r"\bok\b", c):
+            R.ok("pipo_charme", "ok do Lucas no aval; 1º da semana")
+
+
 def checa(pasta, pilar=None):
     R = Res()
     nome = os.path.basename(os.path.normpath(pasta))
@@ -532,6 +608,7 @@ def checa(pasta, pilar=None):
             meta = json.load(open(mp, encoding="utf-8"))
         except Exception as e:
             R.falha("meta.json", f"JSON inválido: {e}")
+    checa_aval(R, pasta, pilar, meta)
     tit = meta.get("titulo", "")
     desc = meta.get("descricao", "")
     if not tit:
