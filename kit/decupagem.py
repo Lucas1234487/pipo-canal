@@ -267,6 +267,58 @@ def _licencas(pasta):
     return {str(i.get("id")) for i in itens if isinstance(i, dict) and i.get("id")}
 
 
+def lugares_da_biblioteca():
+    """Conjunto de nomes de lugar da biblioteca fixa (lido de kit2d/ pelo kit/biblioteca.py, sem executar o kit2d)."""
+    import biblioteca
+    return {n for nomes in biblioteca.catalogo().values() for n in nomes}
+
+
+def _lugares_novos(trechos, lib):
+    """{lugar: motivo} dos trechos cujo lugar não está na biblioteca e que declaram lugar_novo_motivo."""
+    out = {}
+    for t in trechos:
+        if isinstance(t, dict) and t.get("lugar") and t["lugar"] not in lib and str(t.get("lugar_novo_motivo") or "").strip():
+            out[t["lugar"]] = t["lugar_novo_motivo"]
+    return out
+
+
+def checa_lugares(trechos, pasta=None, lib=None):
+    """Devolve FALHAS: lugar fora da biblioteca sem lugar_novo_motivo; mais de 1 lugar novo na semana (esta pasta + pastas
+    irmãs com data até 6 dias antes ou depois, lendo o decupagem.json delas)."""
+    lib = lib if lib is not None else lugares_da_biblioteca()
+    F = []
+    for t in trechos:
+        if not isinstance(t, dict) or not t.get("lugar"):
+            continue
+        if t["lugar"] not in lib and not str(t.get("lugar_novo_motivo") or "").strip():
+            F.append(f"trecho {t.get('id')}: lugar '{t['lugar']}' não está em docs/sistema/BIBLIOTECA.md e não tem lugar_novo_motivo")
+    novos = set(_lugares_novos(trechos, lib))
+    if len(novos) > 1:
+        F.append(f"{len(novos)} lugares novos no mesmo vídeo ({', '.join(sorted(novos))}): máx. 1 por semana no canal")
+    if pasta and novos:
+        base = os.path.abspath(pasta if os.path.isdir(pasta) else os.path.dirname(pasta))
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", os.path.basename(base))
+        pai = os.path.dirname(base)
+        if m and os.path.isdir(pai):
+            import datetime as _dt
+            dia = _dt.date.fromisoformat(m.group(1))
+            for irmao in sorted(os.listdir(pai)):
+                mm = re.match(r"(\d{4}-\d{2}-\d{2})", irmao)
+                caminho = os.path.join(pai, irmao)
+                if not mm or os.path.abspath(caminho) == base or not os.path.isdir(caminho):
+                    continue
+                try:
+                    if abs((_dt.date.fromisoformat(mm.group(1)) - dia).days) > 6:
+                        continue
+                    outros = json.load(open(os.path.join(caminho, "decupagem.json"), encoding="utf-8"))
+                except Exception:
+                    continue
+                extra = set(_lugares_novos(outros.get("trechos") or [], lib)) - novos
+                if extra:
+                    F.append(f"já houve lugar novo na semana em {irmao} ({', '.join(sorted(extra))}): máx. 1 por semana")
+    return F
+
+
 def assinatura_pipo(ult):
     """A1 (backlog 15/12, núcleo F6): o último trecho tem a ASSINATURA da Pipo: gesto `pula` + `pisca` e o som `estouro`
     (nos últimos ~1,5 s do trecho). Devolve a lista de FALHAS."""
@@ -512,6 +564,9 @@ def valida(d, pasta=None, cap=None):
             f = _sem_acento(t.get("fala")).strip(" .,!?:;\"'")
             if f and f not in tudo:
                 A.append(f"trecho {t.get('id')}: fala âncora '{t.get('fala')}' não está no timing.json")
+    # --- A2 (backlog 15/12, decisão do Lucas 12/12): lugar da BIBLIOTECA.md; novo só com lugar_novo_motivo, máx. 1 por semana
+    if not longo:
+        F += checa_lugares(trechos, pasta)
     # --- último trecho: gesto da Pipo e loop emendando no primeiro (short); no longo, gesto só no fim do capítulo final, sem loop
     ult, pri = trechos[-1], trechos[0]
     if longo:

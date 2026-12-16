@@ -8,7 +8,7 @@
 
 ## Biblioteca fixa de lugares (12/12, decisão do Lucas)
 - Todo trecho usa um lugar de `docs/sistema/BIBLIOTECA.md` (gerada por `python3 kit/biblioteca.py --gravar`; 49 lugares em 12/12). Antes de escolher, leia a lista.
-- Lugar novo só com `"lugar_novo_motivo"` escrito na decupagem, no máximo 1 por semana no canal inteiro, e com o código no main e teste no mesmo dia. Adereço novo pequeno pode. Motivo: cenário novo custava a maior parte dos tokens do produtor e não rendia mais views (diagnóstico de 12/12).
+- **Trava A2 (kit/decupagem.py):** lugar fora da lista sem `lugar_novo_motivo` dá FALHA; 2 lugares novos na semana (nesta pasta e nas irmãs com data até 6 dias de distância) também. Lugar novo só com `"lugar_novo_motivo"` escrito na decupagem, no máximo 1 por semana no canal inteiro, e com o código no main e teste no mesmo dia. Adereço novo pequeno pode. Motivo: cenário novo custava a maior parte dos tokens do produtor e não rendia mais views (diagnóstico de 12/12).
 
 ## Virada para o inglês (07/12, decisão do Lucas)
 - A decupagem é do vídeo MESTRE, em inglês: `fala` ancora no `timing.json` EN. A versão PT usa os mesmos trechos e tempos (a fala PT cabe na janela da EN; não há decupagem PT).

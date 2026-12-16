@@ -154,6 +154,30 @@ def test_assinatura_da_pipo_f6():
     assert any("último ~1,5 s" in x for x in _falhas(d))
 
 
+def test_lugar_da_biblioteca_e_lugar_novo():
+    assert _falhas(_exemplo()) == []
+    d = _exemplo(); d["trechos"][0]["lugar"] = "castelo_x"
+    assert any("não está em docs/sistema/BIBLIOTECA.md" in x for x in _falhas(d))
+    d["trechos"][0]["lugar_novo_motivo"] = "a história se passa num castelo"
+    assert not any("BIBLIOTECA" in x for x in _falhas(d))
+    d["trechos"][1]["lugar"] = "vulcao_y"; d["trechos"][1]["lugar_novo_motivo"] = "outro"
+    assert any("2 lugares novos no mesmo vídeo" in x for x in _falhas(d))
+
+
+def test_so_um_lugar_novo_por_semana():
+    raiz = tempfile.mkdtemp()
+    def grava(nome, lugar):
+        d = _exemplo(); d["trechos"][0]["lugar"] = lugar; d["trechos"][0]["lugar_novo_motivo"] = "novo"
+        os.makedirs(os.path.join(raiz, nome)); json.dump(d, open(os.path.join(raiz, nome, "decupagem.json"), "w"))
+        return d
+    grava("2026-12-10_M", "castelo_x")
+    d = grava("2026-12-12_C", "vulcao_y")
+    f = _falhas(d, os.path.join(raiz, "2026-12-12_C"))
+    assert any("já houve lugar novo na semana em 2026-12-10_M" in x for x in f), f
+    d2 = grava("2026-12-25_H", "vulcao_y")                       # 15 dias depois: outra semana
+    assert not any("na semana" in x for x in _falhas(d2, os.path.join(raiz, "2026-12-25_H")))
+
+
 def test_camera_e_enquadramento():
     d = _exemplo(); d["trechos"][1]["camera"] = {"tipo": "pan"}
     assert any("câmera 'pan' sem de/para" in x for x in _falhas(d))
