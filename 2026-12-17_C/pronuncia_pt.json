@@ -1,0 +1,64 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Sua tia escondeu a bico-de-papagaio do bebê.",
+   "ouvido": "Sua tia escondeu a bico de papagaio do bebê.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Todo mundo sabe: uma folha é fatal.",
+   "ouvido": "Todo mundo sabe. Uma folha é fatal.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "A mãe dela dizia. Até a etiqueta avisa.",
+   "ouvido": "A mãe dela dizia. Até a etiqueta avisa.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Mas deram doses enormes pra ratos. Nada aconteceu.",
+   "ouvido": "Mas deram doses enormes para ratos. Nada aconteceu.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Aí um centro de intoxicação viu vinte e dois mil casos.",
+   "ouvido": "Aí um centro de intoxicação viu 22 mil casos.",
+   "suspeitas": [
+    {
+     "palavra": "vinte",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "Zero mortes. Nove em dez, sem efeito.",
+   "ouvido": "Zero mortes. 9 em 10, sem efeito.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "E o susto? Uma história de 1919 que ninguém confirmou.",
+   "ouvido": "E o susto? Uma história de 1919 que ninguém confirmou.",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "Pior caso: dor de barriga ou coceira. Mesmo assim, este ano:",
+   "ouvido": "Pior caso, dor de barriga ou coceira. Mesmo assim, este ano.",
+   "suspeitas": []
+  }
+ ]
+}

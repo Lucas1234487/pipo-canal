@@ -1,0 +1,195 @@
+{
+ "lang": "en",
+ "pilar": "C",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-AntonioNeural",
+ "rate_pt": "+4%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Not a series short (Myth or true? starts 21/12), so free choice. Brian: casual friend telling a family story, fits 'your aunt'; yesterday was Ava (16_C), Christopher (16_H), Emma (16_M). PT: Antonio, only Portuguese (safe for 'bico-de-papagaio' and '1919'); Francisca was 16_C, Thalita 16_M.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "House look in a cozy holiday living room (tree, lights, side table): reads as 'family Christmas' at a glance; last C's were misto (16) and quadro_investigacao (14). Full-width screen, centro livre, no side bars, no panel frames.",
+ "acessorio_pipo": "gorro_lofi (existing wool beanie: cold December living room; no new code)",
+ "lugar": "sala de estar de Natal (biblioteca fixa): sofá, árvore com luzes, mesinha lateral com a poinsettia vermelha no vaso; berço/cadeirinha do bebê no fundo do lado oposto; porta da garagem ao fundo. Props novos pequenos: etiqueta de loja no vaso, caixa de papelão, prancheta 'RATS', carimbo '0 DEATHS'.",
+ "tema": "Myth -> truth told as a story (AN2/AN2b/AN9): Aunt Linda hides the poinsettia before the baby arrives, because everyone knows one leaf is deadly. Rats fed huge doses showed nothing; a poison center review of 22,000+ cases found zero deaths and 92.4% with no toxic effect. The scare traces to an unconfirmed 1919 Hawaii story; worst case is mild mouth/stomach/skin irritation.",
+ "titulo": "Your aunt's poinsettia fear is a 1919 rumor",
+ "titulo_pt": "O medo da sua tia é um boato de 1919",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Poinsettia",
+  "#ChristmasMyths",
+  "#MythBusting"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#BicoDePapagaio",
+  "#MitoOuVerdade",
+  "#Natal"
+ ],
+ "angulo": "First C where the myth is a holiday-decor object and the 'proof' includes a physical store tag; the break is a dry rats + 22,000-cases double hit, and the origin twist (an unconfirmed 1919 story) is the title. No previous video of ours busted a plant/decoration myth.",
+ "aposta": "evolucao",
+ "pauta": {
+  "tema": "Poinsettias are deadly (myth) -> rat study + 22,000-case poison center review: zero deaths, mostly no effect; origin = unconfirmed 1919 story; only mild irritation",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "aval 2026-12-17 (rodada de pautas 16/12): Ohio State news, poison.org, PubMed 8906768 (Krenzelok 1996), Missouri Extension, Mental Floss, WUSA9 Verify",
+   "sinal": "debunked every December by extension services, Poison Control and local TV 'Verify' segments, which only exists because the belief is huge; Christmas week = poinsettia in every living room; aval ok"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  },
+  "prova_crenca": {
+   "tipo": "ditado/desmentido anual",
+   "fonte": "Universidades de extensão (Ohio State, Missouri, Illinois), Poison Control (poison.org) e telejornais locais (série Verify: WFAA, WUSA9, KCEN) desmentem o mito todo dezembro (aval 17/12); nº de buscas não medido (sem Trends)",
+   "link": "https://www.wusa9.com/article/news/verify/holiday-verify/poinsettias-not-deadly-to-pets-cats-dogs-mildly-toxic-christmas-holiday-plants/536-b899f7d2-e18d-41d8-898e-61fb8ed50372"
+  }
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem": "the aunt who won't let the poinsettia near the baby or the cat",
+  "pra_quem_manda": "the aunt (or relative) who hides the poinsettia in the garage every time the baby or the cat comes over",
+  "pedido_pipo": "back in the frame-0 framing, Pipo sits on the box with the poinsettia, looks at camera, raises an eyebrow and pats the plant's pot; screen: 'Who taught you this one?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0 the store tag on the pot is already readable: 'Decorative. Not for eating.' (it never says deadly); paid when the camera passes the tag on line 3"
+ },
+ "motor_gancho": "crença desmontada com prova (mito construído com 3 provas: todo mundo sabe, a mãe da tia, a etiqueta -> ratos + 22 mil casos -> origem 1919)",
+ "story_loop": [
+  {
+   "em_jogo": "the family Christmas: the baby is coming over and the aunt's poinsettia has to go",
+   "grande_pergunta": "Is one poinsettia leaf really deadly, or did the whole family just repeat it?",
+   "finta": "everyone knows it, her mom said it, even the store tag warns you: it looks settled",
+   "paga": "rats fed huge doses: nothing; 22,000+ poison center cases: zero deaths, nine in ten no effect; the scare is a 1919 story nobody confirmed; worst case a sore tummy or itchy skin",
+   "novo_gancho": "'Still, this year:' -> 'Your aunt just hid the poinsettia from the baby.'",
+   "ate_s": 23
+  }
+ ],
+ "loop": [
+  "Worst case, a sore tummy or itchy skin. Still, this year:",
+  "Your aunt just hid the poinsettia from the baby."
+ ],
+ "tela_final": {
+  "en": "Who taught you this one?",
+  "pt": "Quem te ensinou essa?"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 1",
+   "en": "HIDE IT!",
+   "pt": "ESCONDE!"
+  },
+  {
+   "quando": "linha 2",
+   "en": "1 LEAF = DEADLY?",
+   "pt": "1 FOLHA = FATAL?"
+  },
+  {
+   "quando": "linha 3",
+   "en": "EVERYONE KNOWS",
+   "pt": "TODO MUNDO SABE"
+  },
+  {
+   "quando": "linha 4",
+   "en": "HUGE DOSES: NOTHING",
+   "pt": "DOSES ENORMES: NADA"
+  },
+  {
+   "quando": "linha 5",
+   "en": "22,000+ CASES",
+   "pt": "+22 MIL CASOS"
+  },
+  {
+   "quando": "linha 6",
+   "en": "0 DEATHS",
+   "pt": "0 MORTES"
+  },
+  {
+   "quando": "linha 7",
+   "en": "1919: NEVER CONFIRMED",
+   "pt": "1919: NUNCA CONFIRMADO"
+  },
+  {
+   "quando": "linha 8",
+   "en": "MILD IRRITATION",
+   "pt": "IRRITAÇÃO LEVE"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Who taught you this one?",
+   "pt": "Quem te ensinou essa?"
+  }
+ ],
+ "unidades": "nenhuma unidade/dinheiro na fala",
+ "cast_previsto": [
+  "linda (the aunt, adult, frame 0 face: wide eyes, panicked, hugging the poinsettia pot away from the room)",
+  "linda_mae (Linda's mom, older adult, in a framed photo / quick cutaway wagging a finger)",
+  "bebe (baby, crianca: only in the background in a crib/bouncer across the room, calm, never near the plant, never a cute close-up)",
+  "gato (family cat, background on the sofa, never near the plant)",
+  "pipo (never speaks)"
+ ],
+ "lines": [
+  {
+   "text": "Your aunt just hid the poinsettia from the baby.",
+   "pause": 0.1,
+   "shot": "FRAME 0, Christmas living room: Aunt Linda, eyes huge, tiptoeing toward the garage door hugging the red poinsettia like a bomb; baby calm in a bouncer far across the room; cat on the sofa; store tag on the pot readable 'Decorative. Not for eating.'; Pipo on the side table, eyebrow down, side-eye, half step back (doubts); 'HIDE IT!'"
+  },
+  {
+   "text": "Everyone knows one leaf is deadly.",
+   "pause": 0.1,
+   "shot": "close on one red leaf with a skull-shaped shadow behind it; '1 LEAF = DEADLY?'; Pipo peeks over the pot, frowning"
+  },
+  {
+   "text": "Her mom said so. Even the tag warns you.",
+   "pause": 0.12,
+   "shot": "quick cutaway: Linda's mom in a framed photo wagging a finger; then camera passes the store tag on the pot (rewatch detail: it only says 'Not for eating'); 'EVERYONE KNOWS'; Linda drops the pot into a cardboard box by the garage; Pipo leans in, head tilted (proof), almost convinced"
+  },
+  {
+   "text": "But scientists fed rats huge doses. Nothing happened.",
+   "pause": 0.1,
+   "shot": "hard cut, same room: a clipboard 'RATS' slides in, a cartoon lab rat next to a giant leaf pile, yawning, totally fine; 'HUGE DOSES: NOTHING'; Pipo's eyes go huge, treme, POPS into popcorn (peak ~9.5 s)"
+  },
+  {
+   "text": "So poison experts checked twenty-two thousand cases.",
+   "pause": 0.1,
+   "shot": "a tower of case folders grows next to the box; '22,000+ CASES'; popcorn Pipo climbs the tower"
+  },
+  {
+   "text": "Zero deaths. Nine in ten, no effect.",
+   "pause": 0.1,
+   "shot": "stamp '0 DEATHS' slams on the top folder; Linda, holding the box, freezes, jaw dropped; Pipo covers her mouth, laughing"
+  },
+  {
+   "text": "The scare? One 1919 story nobody ever confirmed.",
+   "pause": 0.1,
+   "shot": "a yellowed newspaper clipping '1919' flutters down, a big question mark stamp lands on it; '1919: NEVER CONFIRMED'; Pipo squints at the clipping with a magnifier gesture (no prop needed: hands as goggles)"
+  },
+  {
+   "text": "Worst case, a sore tummy or itchy skin. Still, this year:",
+   "pause": 0.0,
+   "shot": "'MILD IRRITATION' small sticker on the pot; then back to the frame-0 framing: Linda's eyes widen again, she grabs the pot and tiptoes to the garage; Pipo sits on the box, pats the pot and raises an eyebrow at camera; screen 'Who taught you this one?'; signature pula + pisca + estouro; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (quadro 0: tia apavorada carregando a planta como bomba na sala de Natal; 1ª fala com 'Your', o mito, sem número)",
+  "2": "SIM (pra_quem: a tia que esconde a poinsettia do bebê e do gato; gancho e título 'Your aunt')",
+  "3": "SIM ('But' em ~9 s estimado (25 palavras a 2,8/s), estouro no pico; C como história: Linda, bebê, garagem; virada ratos + 22 mil casos + origem 1919)",
+  "4": "SIM (mito 3 provas -> but ratos -> so 22 mil casos -> zero mortes -> então de onde veio? 1919 -> então o que sobra? irritação leve -> still)",
+  "5": "SIM (loop 'Still, this year:' -> 1ª fala; assinatura pula+pisca+estouro no T8; não é série, sem cartão F7)",
+  "6": "PARCIAL->SIM com ressalva (2+ fontes listadas em fatos.md, mas o WebFetch foi BLOQUEADO nesta rodada: dados vêm do aval 17/12; a fala não exagera: 'no effect' = 92,4% sem efeito tóxico, 'nobody ever confirmed')",
+  "7": "SIM (43 caracteres; a fala entrega o boato de 1919 e o medo da tia)",
+  "8": "SIM (sem verbo de pedido; Pipo não fala; sem conselho médico; não diz que é segura para pet; bebê fora da cena de risco; sem carimbo da série)",
+  "revisoes": 1,
+  "revisao": "fala 6 'Over ninety percent, no effect' -> 'Nine in ten, no effect' (para o ouvido); fala 3 encurtada para o 'But' cair antes de 10 s"
+ }
+}

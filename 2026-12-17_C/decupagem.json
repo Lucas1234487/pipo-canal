@@ -1,0 +1,1252 @@
+{
+ "pilar": "C",
+ "duracao_s": 25.44,
+ "legenda_cores": {
+  "ativa": "#FFD61E",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "linda",
+   "nome": "Aunt Linda",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal verde-escuro #1F5E3B com renas, calça cinza, cabelo ruivo curto",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "bebe",
+   "nome": "Baby",
+   "especie": "humano",
+   "idade": "bebe",
+   "escala_base": 0.35,
+   "roupa": "macacão vermelho #C8322E, gorrinho branco",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "gato",
+   "nome": "Cat",
+   "especie": "bicho",
+   "escala_base": 0.15,
+   "roupa": "gato laranja rajado",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.26,
+   "roupa": "espiga amarela padrão com gorro_lofi (gorro de lã); vira pipoca no estouro (T4) e segue pipoca do mesmo tamanho",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.77,
+   "fala": "Your aunt just hid the poinsettia from the baby.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "porta_garagem",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 0.5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.62
+     },
+     "estado": "porta da garagem entreaberta, placa 'GARAGE'"
+    },
+    {
+     "id": "bebe",
+     "tipo": "personagem",
+     "escala": 0.35,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.62
+     },
+     "pose": "sentado_cadeirinha",
+     "expressao": "calmo",
+     "olhar": "gato"
+    },
+    {
+     "id": "gato",
+     "tipo": "personagem",
+     "escala": 0.15,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.6
+     },
+     "especie": "bicho",
+     "pose": "deitado_sofa",
+     "expressao": "sonolento",
+     "olhar": "bebe"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "andando_na_ponta_dos_pes",
+     "expressao": "apavorada",
+     "olhar": "vaso_poinsettia",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.88
+      },
+      "para": {
+       "x": 0.6,
+       "y": 0.88
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "vaso_poinsettia",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.66
+     },
+     "estado": "poinsettia vermelha no vaso com etiqueta de loja legível 'Decorative. Not for eating.'; abraçado pela Linda como uma bomba"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "meio_passo_tras",
+     "expressao": "desconfiada",
+     "olhar": "vaso_poinsettia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "HIDE IT FROM BABY?",
+      "pt": "ESCONDE DO BEBÊ?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T9 volta aqui)",
+   "foco_espectador": "terço do meio: o rosto apavorado da Linda e a planta abraçada; a etiqueta 'Not for eating.' já legível (detalhe de rever)",
+   "pipo": {
+    "onde": "em cima da mesinha lateral, à direita da Linda, fora do corpo dela",
+    "reacao": "sobrancelha baixa, olhar de lado, meio passo para trás (duvida do mito)"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.77,
+   "fim": 4.98,
+   "fala": "Everyone knows one leaf is deadly.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.45,
+     "y": 0.62
+    },
+    "alvo": "vaso_poinsettia"
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "segurando_objeto",
+     "expressao": "assustada",
+     "olhar": "vaso_poinsettia"
+    },
+    {
+     "id": "vaso_poinsettia",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.66
+     },
+     "estado": "uma folha vermelha em destaque, sombra em forma de caveira na parede atrás"
+    },
+    {
+     "id": "sombra_caveira",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.45
+     },
+     "estado": "sombra de caveira projetada na parede, tremendo de leve"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "espiando",
+     "expressao": "desconfiada",
+     "olhar": "vaso_poinsettia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1 LEAF = DEADLY?",
+      "pt": "1 FOLHA = FATAL?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tensao_curta",
+     "em": 2.82
+    }
+   ],
+   "liga_com": "mesma sala; zoom na planta que a Linda segura",
+   "foco_espectador": "terço do meio, à esquerda: a folha e a sombra de caveira",
+   "pipo": {
+    "onde": "na mesinha lateral, espiando por trás do abajur",
+    "reacao": "testa franzida, olha a folha de lado"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 4.98,
+   "fim": 7.84,
+   "fala": "Her mom said so. Even the tag warns you.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.7
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "porta_garagem",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 0.5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.62
+     },
+     "estado": "porta da garagem entreaberta, placa 'GARAGE'"
+    },
+    {
+     "id": "foto_mae",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.5
+     },
+     "estado": "foto pendurada na parede: a mãe da Linda, idosa, dedo em riste"
+    },
+    {
+     "id": "caixa_papelao",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.92
+     },
+     "estado": "caixa de papelão aberta perto da porta da garagem"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.88
+     },
+     "pose": "colocando_na_caixa",
+     "expressao": "convicta",
+     "olhar": "caixa_papelao"
+    },
+    {
+     "id": "vaso_poinsettia",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "poinsettia vermelha no vaso com etiqueta de loja legível 'Decorative. Not for eating.'; a câmera passa pela etiqueta: só diz 'Not for eating'"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "inclinada_para_frente",
+     "expressao": "curiosa",
+     "olhar": "vaso_poinsettia"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "EVERYONE KNOWS",
+      "pt": "TODO MUNDO SABE"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 5.93
+    }
+   ],
+   "liga_com": "a câmera anda do porta-retrato (à esquerda) para a etiqueta do vaso e a caixa (à direita)",
+   "foco_espectador": "terço de baixo, à direita: a etiqueta 'Decorative. Not for eating.' (detalhe de rever pago)",
+   "pipo": {
+    "onde": "na mesinha lateral, à direita da caixa",
+    "reacao": "se aproxima e inclina a cabeça (prova), quase convencida"
+   },
+   "legenda": {
+    "y": 0.72,
+    "motivo": "T3 pan desce: rostos da Linda e da Pipo sobem para a faixa 0,23; legenda no chao"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 7.84,
+   "fim": 11.49,
+   "fala": "But scientists fed rats huge doses. Nothing happened.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "congelada",
+     "expressao": "surpresa",
+     "olhar": "prancheta_rats"
+    },
+    {
+     "id": "prancheta_rats",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.62
+     },
+     "estado": "prancheta 'RATS' entra deslizando: rato de desenho ao lado de uma pilha gigante de folhas, bocejando, inteiro",
+     "movimento": {
+      "de": {
+       "x": -0.1,
+       "y": 0.62
+      },
+      "para": {
+       "x": 0.32,
+       "y": 0.62
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "caixa_papelao",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.92
+     },
+     "estado": "caixa com a poinsettia dentro"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "estourando",
+     "expressao": "espantada",
+     "olhar": "prancheta_rats",
+     "forma": "pipoca",
+     "estado": "treme e ESTOURA em pipoca no 'Nothing' (~9,5 s)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "HUGE DOSES: NOTHING",
+      "pt": "DOSES ENORMES: NADA"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte_seco",
+     "em": 7.84
+    },
+    {
+     "som": "estouro",
+     "em": 8.84
+    }
+   ],
+   "liga_com": "corte seco, mesma sala e mesmo enquadramento do T1",
+   "foco_espectador": "terço do meio, à esquerda: o rato tranquilo na prancheta; à direita, o estouro da Pipo (pico)",
+   "pipo": {
+    "onde": "na mesinha lateral",
+    "reacao": "olhos enormes, treme e estoura (vira pipoca e segue pipoca)"
+   },
+   "legenda": {
+    "y": 0.74,
+    "motivo": "T4: legenda abaixo da prancheta e do rosto, sobre o piso"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.49,
+   "fim": 14.65,
+   "fala": "So poison experts checked twenty-two thousand cases.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "pilha_pastas",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.92
+     },
+     "estado": "torre de pastas de casos crescendo do chão até a altura do ombro"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.88
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "desconfiada",
+     "olhar": "pilha_pastas"
+    },
+    {
+     "id": "caixa_papelao",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.92
+     },
+     "estado": "caixa com a poinsettia dentro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.9
+     },
+     "pose": "escalando",
+     "expressao": "curiosa",
+     "olhar": "pilha_pastas",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "22,000+ CASES",
+      "pt": "+22 MIL CASOS"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_empilhando",
+     "em": 11.69
+    }
+   ],
+   "liga_com": "a câmera sobe junto com a torre de pastas",
+   "foco_espectador": "terço do meio, à esquerda: a torre de pastas",
+   "pipo": {
+    "onde": "no chão ao lado da torre, subindo pelos degraus das pastas (nunca na Linda)",
+    "reacao": "escala a pilha, curiosa"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 14.65,
+   "fim": 17.5,
+   "fala": "Zero deaths. Nine in ten, no effect.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "pilha_pastas",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.92
+     },
+     "estado": "torre de pastas; carimbo '0 DEATHS' bate na pasta do topo"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.88
+     },
+     "pose": "segurando_caixa",
+     "expressao": "boquiaberta",
+     "olhar": "pilha_pastas"
+    },
+    {
+     "id": "caixa_papelao",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.62
+     },
+     "estado": "caixa com a poinsettia nas mãos da Linda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.9
+     },
+     "pose": "rindo_tapando_boca",
+     "expressao": "rindo",
+     "olhar": "linda",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "0 DEATHS",
+      "pt": "0 MORTES"
+     },
+     "em": 0.15,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 14.7
+    }
+   ],
+   "liga_com": "mesma torre; a Linda pega a caixa e congela",
+   "foco_espectador": "terço do meio: o carimbo '0 DEATHS' e o queixo caído da Linda",
+   "pipo": {
+    "onde": "no chão, à direita da Linda",
+    "reacao": "tapa a boca, rindo"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 17.5,
+   "fim": 21.59,
+   "fala": "The scare? One 1919 story nobody ever confirmed.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "recorte_jornal",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.55
+     },
+     "estado": "recorte de jornal amarelado '1919' caindo devagar; carimbo de ponto de interrogação pousa nele",
+     "movimento": {
+      "de": {
+       "x": 0.45,
+       "y": 0.2
+      },
+      "para": {
+       "x": 0.45,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.88
+     },
+     "pose": "segurando_caixa",
+     "expressao": "intrigada",
+     "olhar": "recorte_jornal"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.9
+     },
+     "pose": "maos_como_binoculo",
+     "expressao": "desconfiada",
+     "olhar": "recorte_jornal",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "1919: NEVER CONFIRMED",
+      "pt": "1919: NUNCA CONFIRMADO"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_caindo",
+     "em": 17.6
+    },
+    {
+     "som": "carimbo",
+     "em": 19.2
+    }
+   ],
+   "liga_com": "o recorte cai no meio, entre a Pipo e a Linda",
+   "foco_espectador": "terço do meio: o recorte '1919' com o carimbo '?'",
+   "pipo": {
+    "onde": "no chão, à esquerda",
+    "reacao": "faz binóculo com as mãos e aperta os olhos para o recorte"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 21.59,
+   "fim": 24.27,
+   "fala": "Worst case, a sore tummy or itchy skin.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.88
+     },
+     "pose": "segurando_caixa",
+     "expressao": "aliviada",
+     "olhar": "vaso_poinsettia"
+    },
+    {
+     "id": "vaso_poinsettia",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.62
+     },
+     "estado": "poinsettia na caixa; adesivo pequeno 'MILD IRRITATION' no vaso"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "de_bracos_abertos",
+     "expressao": "satisfeita",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MILD IRRITATION",
+      "pt": "IRRITAÇÃO LEVE"
+     },
+     "em": 0.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 21.74
+    }
+   ],
+   "liga_com": "a Pipo volta para a mesinha; a Linda olha a planta, mais calma",
+   "foco_espectador": "terço do meio: o adesivo 'MILD IRRITATION' no vaso",
+   "pipo": {
+    "onde": "de volta à mesinha lateral",
+    "reacao": "abre os bracinhos: 'só isso?'"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 24.27,
+   "fim": 25.44,
+   "fala": "Still, this year:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de dezembro, luz quente de abajur + pisca-pisca da árvore",
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "árvore de Natal com luzes acesas piscando devagar"
+    },
+    {
+     "id": "porta_garagem",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "fundo",
+     "camada": 0.5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.62
+     },
+     "estado": "porta da garagem entreaberta, placa 'GARAGE'"
+    },
+    {
+     "id": "bebe",
+     "tipo": "personagem",
+     "escala": 0.35,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.62
+     },
+     "pose": "sentado_cadeirinha",
+     "expressao": "calmo",
+     "olhar": "gato"
+    },
+    {
+     "id": "gato",
+     "tipo": "personagem",
+     "escala": 0.15,
+     "plano": "fundo",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.6
+     },
+     "especie": "bicho",
+     "pose": "deitado_sofa",
+     "expressao": "sonolento",
+     "olhar": "bebe"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.9
+     },
+     "estado": "mesinha lateral de madeira com toalhinha xadrez vermelha"
+    },
+    {
+     "id": "linda",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "pose": "andando_na_ponta_dos_pes",
+     "expressao": "apavorada",
+     "olhar": "vaso_poinsettia"
+    },
+    {
+     "id": "vaso_poinsettia",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.66
+     },
+     "estado": "poinsettia vermelha no vaso com etiqueta de loja legível 'Decorative. Not for eating.'; de novo abraçado pela Linda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.72
+     },
+     "pose": "pula",
+     "expressao": "cetica",
+     "olhar": "camera",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Who taught you this one?",
+      "pt": "Quem te ensinou essa?"
+     },
+     "em": 24.37,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 24.74
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1: a Linda pega a planta de novo e anda na ponta dos pés",
+   "foco_espectador": "terço do meio: a Linda repetindo o gesto do quadro 0; a Pipo à direita",
+   "pipo": {
+    "onde": "na mesinha lateral, mesmo canto do T1",
+    "reacao": "levanta a sobrancelha para a câmera e dá tapinha no vaso",
+    "gesto_final": "tapinha no vaso + sobrancelha para a câmera; então pula e pisca (assinatura F6), com o estouro"
+   },
+   "legenda": {
+    "y": 0.235,
+    "motivo": "faixa livre entre o texto de tela do topo e o rosto da Linda"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Still, this year:' emenda em 'Your aunt just hid the poinsettia from the baby.'; mesmo cenário, câmera e pose da Linda do T1"
+   }
+  }
+ ]
+}
