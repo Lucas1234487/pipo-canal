@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 15/12 10:01; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 15/12 21:19; não editar)
 
 ## Agora
-- produzir: ['2026-12-15_M', '2026-12-15_H'] · agendar: - · trava ativa: False · comentários pendentes: 41
+- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 2
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,8 +10,34 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
+| 2026-12-08_C | You can't tickle yourself: the cerebellum cancels the touch  | - | 6.6 | CORRIGE | sim |
+| 2026-12-08_H | Could you survive the 1911 race to the South Pole? Your own  | - | - | APROVA | sim |
+| 2026-12-08_M | Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas  | - | - | APROVA | sim |
+| 2026-12-09_C | Voyager 1 just crossed one light-day from Earth (Nov 18, 202 | - | 7.2 | APROVA | sim |
+| 2026-12-09_H | The Great Emu War (Western Australia, Nov 2 - Dec 10, 1932): | - | - | APROVA | sim |
+| 2026-12-09_M | Brazil's Christmas 'Pix table' scam: send 10, get 100 back.  | - | - | APROVA | sim |
+| 2026-12-10_C | Confetti illusion (Novick & Kitaoka, extension of Munker 197 | - | 8.8 | APROVA | sim |
+| 2026-12-10_H | Agatha Christie's 11-day disappearance (Dec 3-14, 1926): car | - | 8.2 | APROVA | sim |
+| 2026-12-10_M | Cats vs. the Christmas tree: almost one in three cat owners  | - | 5.8 | APROVA | sim |
+| 2026-12-11_C | Why fresh cranberries bounce: four air pockets inside; soft  | - | 3.6 | APROVA | sim |
+| 2026-12-11_H | Could you survive 15 months stranded on 'Ata? Six Tongan sch | - | 8.0 | APROVA | sim |
+| 2026-12-11_M | Those red 'petals'? They're not petals. | - | 5.4 | APROVA | sim |
+| 2026-12-12_C | The Geminids, which peak Sunday night Dec 13 into Monday Dec | - | 6.0 | APROVA | sim |
+| 2026-12-12_M | Brazil's amigo secreto (Secret Santa): names are drawn in se | - | 5.2 | APROVA | sim |
+| 2026-12-13_C | The earliest sunset of the year comes ~2 weeks BEFORE the wi | - | 6.4 | APROVA | sim |
+| 2026-12-13_H | Everyone blames the nervous one. Wrong? | - | 6.4 | CORRIGE | sim |
+| 2026-12-13_M | When to open presents: Christmas Eve vs Christmas morning. I | - | 6.2 | APROVA | sim |
+| 2026-12-14_C | Who took the pie? The snow knows | - | 6.0 | CORRIGE | sim |
+| 2026-12-14_H | ? | - | - | - | NÃO |
+| 2026-12-14_M | Holiday tip for the mail carrier: the $20 in the mailbox loo | - | - | APROVA | sim |
+| 2026-12-15_C | ? | - | - | - | NÃO |
+| 2026-12-15_M | React to the 'delulu' Christmas list (viral every December:  | - | - | APROVA | sim |
+| 2026-12-16_C | Myth -> truth told as a story (AN2/AN2b/AN9): at a birthday  | - | 6.5 | APROVA | sim |
+| 2026-12-16_H | The 1914 Christmas truce football match: did it really happe | - | 5.4 | APROVA | sim |
+| 2026-12-16_M | Regifting at Christmas: rude or smart? Myth built: regifting | - | 5.7 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
+- 15/12 (Lucas): **MÚSICA DO IG/FB ESCOLHIDA PELO CONTEXTO.** O PRODUTOR pesquisa (WebSearch: virais da semana no Brasil e no mundo, temas da época) e grava no meta.json `"musica_rec": {"nome": ..., "artista": ..., "por_que": <ligação com o tema>, "busca": <termo para achar no Business Suite>, "plano_b": ...}`. Critérios: (1) **combina com o tema** do vídeo (Natal, presente, mistério, jogo, comida...); o 'Funk Natalino 2K23 (Beat do Natal)' no enigma da torta foi o acerto de referência; 'Posso Até Não Te Dar Flores' no React da lista de Natal foi o erro (viral, mas sem relação nenhuma); (2) **de preferência SEM VOZ**: instrumental, remix/beat, tema de jogo, música natalina ou ambiente que todo mundo conhece; voz cantada briga com a narração; (3) viral ou muito conhecida, de QUALQUER gênero (funk foi só um exemplo); (4) **bem baixa, só de fundo** (volume do áudio ~15-20% no Business Suite, áudio original no máximo); (5) nada de letra explícita. A janela usa a `musica_rec`; se não achar, o `plano_b`. Limitação: o Business Suite só aplica música no FACEBOOK; no Instagram reel editado não sai (IG vai pela API, sem música, até termos outro caminho).
 - 15/12 (Lucas): **IG/FB: Chrome primeiro, Buffer se falhar.** A janela das 12h tenta o Chrome (áudio em alta). O que ela não publicar fica `"ig_fb": {"publicado": false, "motivo": "janela falhou: <erro>"}`; a PRODUÇÃO das 13:30 (passo de agendar, antes de produzir) pega toda pasta de HOJE ou de dias anteriores nesse estado e agenda IG e FB pelo Buffer com a versão PT COM a nossa cama (a mesma do YouTube PT), no próximo horário livre da grade de hoje (ou já, se o horário passou); grava `"ig_fb": {"via": "buffer_fallback", ...}`. Parte 1 de série antes da parte 2. Nunca publicar duas vezes: confira antes se a janela não registrou ids.
 - 15/12 (Lucas): **AVISOS pelo app do Claude, sempre.** Toda rotina (produção, pautas, vigia, rodada extra) manda SendUserMessage curto (até 3 linhas) SEMPRE que algo falhar ou ficar sem sair: vídeo não produzido, horário vazio, rede sem publicar, limite de uso, token vencido. Sem bot externo. Se o limite de uso estourar, a mensagem vai antes de parar, se der; senão, a próxima rotina avisa o que a anterior deixou.
 - 15/12 (Lucas): **YouTube pela API do Órion local como caminho principal** (o Buffer só aceita 2 posts em 24 h e deixou o 14/12 inteiro sem sair). A nuvem grava `"youtube": {"via": "pendente_api", "horario": <ISO>}`; o Órion local sobe. O Buffer no YouTube só se a nuvem tiver certeza de que há vaga nas últimas 24 h.
@@ -26,19 +52,6 @@
 - 12/12 (Lucas, diagnóstico, 2ª leva): (5) **janela do Chrome das 12h às 13h** (docs/diretor/prompts/janela_chrome.md). (6) **Compartilhamento por identificação, "esse é você"** (nucleo.md AN8: `"pra_quem"` no contrato). (7) **C vira história curta** (AN9). (8) **3 shorts por dia + 1 longo por semana** (terça 11:00, alternando L-LISTA e L-ENSAIO; guardrails.LONGOS) enquanto o fluxo novo é validado.
 - 12/12 (Lucas, anotações dele, regras AN1 a AN7 em docs/sistema/roteiro/nucleo.md): **mito -> verdade, situação inusitada com identificação, polêmica leve, React da Pipo a virais e situações reais, "arregalar os olhos" no 1º segundo; a régua é o público.** Na próxima produção: pelo menos 1 dos 3 no formato MITO -> VERDADE (AN2) e, na semana, 1 React (AN5) e 1 polêmica leve no M (AN4).
 - 12/12 (Lucas): **E-IDIOMA de 14/12 a 29/12** (testar a volta ao português; `python3 kit/idioma.py bloco_idioma AAAA-MM-DD`): em dia de bloco PT, o YouTube recebe `upload_pt.mp4` COM a cama (com o E-MUSICA pausado, é o mesmo arquivo do IG/FB) e `titulo_pt`/`descricao_pt`/`comentario_fixado_pt`. A produção segue EN + PT como hoje.
-- 12/12 (Lucas: "com certeza devemos postar em horários mais cedo", aprovou 7h30/12h/18h): **grade CEDO desde 13/12** em kit/guardrails.py (seg-sex C 07h33, M 12h07, H 18h03; sáb-dom C 08h37, M 12h13, H 18h06), todas as redes.
-- 12/12 (Lucas): **YouTube que falhar no Buffer vai pela API direta no mesmo dia** (yt_token.json no PC; videos.insert privado + publishAt). O Buffer aceita só 2 por 24 h no YouTube: o 3º do dia vai pela API.
-- 12/12 (Lucas: "precisamos urgentemente de um jeito de arrumar patrocinador"): **mídia kit** (página com números reais do canal, público, formatos e preço de entrada) e lista de marcas pequenas que combinam com a Pipo. Proposta na conversa de 12/12; espera o OK dele.
-- 11/12 (Lucas: "tô com um limite pra gastar até sábado"): **ADIANTAR**. Até sábado 13/12, se o dia que a rodada ia produzir já estiver completo (C, M e H na fila), produza o PRIMEIRO dia seguinte que tiver pilar faltando (12/12 -> 13/12 -> 14/12), com as regras de hoje (lote 2 e E-MUSICA: `kit/batida.py` antes do render; IG/FB "espera Chrome"). Um dia por rodada.
-- 11/12 (lote 2 dos reels, para o banco do C/H; checar 2 fontes): **"Newton stuck a needle behind his own eye"** (absurd-true-history; caderno "Of Colours", Cambridge MS Add. 3975, e carta a Locke de 1691; virada: as cores acontecem no cérebro, o magenta nem está no arco-íris; o reel de @marcondes.ai fez 192 mil curtidas) · **paradoxo de Zenão** ("you never reach the wall", 26 mil) · **enigma das garrafas** no cartão logic-puzzle (versão nossa: a garrafa estragada, 245 mil curtidas no original).
-- 11/12 (Lucas): **experimento E-APRES a partir de 12/12** (docs/diretor/EXPERIMENTOS.md): nos C/M explicativos, dia PAR = Pipo apresentadora fixa (`"pipo_apresentadora": true` na decupagem, decupagem.md "Padrões de tela"), dia ÍMPAR = como hoje; meta.json `"experimento": "E-APRES"` e `"braco"`. E-FUNIL liberado pelo Lucas em 11/12: rodízio por dia a partir de 13/12 (kit/funil.py).
-- 11/12 (Lucas, aprovado na conversa dos reels): **série "Spot the clue" (cartão spot-the-clue, H + C)**. Na próxima produção sem pedido mais urgente: parte 1 no H (3 suspeitos A/B/C, caso leve e doméstico, pista física no cenário, "Who's lying?") e parte 2 no C do MESMO dia, que fica na fila e é publicada no dia seguinte, no slot do C. Ep. 1 sugerido: "The missing pie" (Thanksgiving/Natal americano). Guarda dura: pista nunca é a aparência; culpado sorteado.
-- 11/12 (Lucas): **"The Pipo in 18 styles"** (M ou C, uma vez): o mesmo estouro da Pipo passando pelos 18 estilos, com a lista crescendo na tela e corte seco a cada estilo (docs/sistema/estilos_polimento.md). Gancho de exemplo: "You've seen her pop once. Never like this." Encaixar num dia sem tema forte de atualidade.
+-
 
-## Decisões abertas do Lucas
-- nenhuma
-
-## Último handover (2026-12-15_extra.md)
-
-## Sob demanda (não leia na posse)
-Lições vivas do Diretor: docs/diretor/cadernos/Diretor.md · escada de melhoria: docs/diretor/ESCADA_DE_MELHORIA.md · pautas usadas: docs/sistema/PAUTAS.md (Usadas) · decisões fechadas: docs/diretor/DECISOES_LUCAS.md · regras de roteiro: docs/sistema/roteiro/ · experimentos: docs/diretor/EXPERIMENTOS.md · placar: docs/diretor/PLACAR.md · cadernos dos papéis: docs/diretor/cadernos/
+[CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
