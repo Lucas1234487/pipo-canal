@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 15/12 21:19; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 16/12 15:21; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 2
+- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 4
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-08_C | You can't tickle yourself: the cerebellum cancels the touch  | - | 6.6 | CORRIGE | sim |
-| 2026-12-08_H | Could you survive the 1911 race to the South Pole? Your own  | - | - | APROVA | sim |
-| 2026-12-08_M | Christmas in the heat (Brazil, 104F/40C) vs snowy Christmas  | - | - | APROVA | sim |
 | 2026-12-09_C | Voyager 1 just crossed one light-day from Earth (Nov 18, 202 | - | 7.2 | APROVA | sim |
 | 2026-12-09_H | The Great Emu War (Western Australia, Nov 2 - Dec 10, 1932): | - | - | APROVA | sim |
 | 2026-12-09_M | Brazil's Christmas 'Pix table' scam: send 10, get 100 back.  | - | - | APROVA | sim |
@@ -35,6 +32,9 @@
 | 2026-12-16_C | Myth -> truth told as a story (AN2/AN2b/AN9): at a birthday  | - | 6.5 | APROVA | sim |
 | 2026-12-16_H | The 1914 Christmas truce football match: did it really happe | - | 5.4 | APROVA | sim |
 | 2026-12-16_M | Regifting at Christmas: rude or smart? Myth built: regifting | - | 5.7 | APROVA | sim |
+| 2026-12-17_C | Myth -> truth told as a story (AN2/AN2b/AN9): Aunt Linda hid | - | 6.4 | APROVA | sim |
+| 2026-12-17_H | 1955: a newspaper ad tells kids to call Santa; one call land | - | 7.0 | APROVA | sim |
+| 2026-12-17_M | Elf on the Shelf: cute or creepy? Real yearly parenting deba | - | 6.0 | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 15/12 (Lucas): **MÚSICA DO IG/FB ESCOLHIDA PELO CONTEXTO.** O PRODUTOR pesquisa (WebSearch: virais da semana no Brasil e no mundo, temas da época) e grava no meta.json `"musica_rec": {"nome": ..., "artista": ..., "por_que": <ligação com o tema>, "busca": <termo para achar no Business Suite>, "plano_b": ...}`. Critérios: (1) **combina com o tema** do vídeo (Natal, presente, mistério, jogo, comida...); o 'Funk Natalino 2K23 (Beat do Natal)' no enigma da torta foi o acerto de referência; 'Posso Até Não Te Dar Flores' no React da lista de Natal foi o erro (viral, mas sem relação nenhuma); (2) **de preferência SEM VOZ**: instrumental, remix/beat, tema de jogo, música natalina ou ambiente que todo mundo conhece; voz cantada briga com a narração; (3) viral ou muito conhecida, de QUALQUER gênero (funk foi só um exemplo); (4) **bem baixa, só de fundo** (volume do áudio ~15-20% no Business Suite, áudio original no máximo); (5) nada de letra explícita. A janela usa a `musica_rec`; se não achar, o `plano_b`. Limitação: o Business Suite só aplica música no FACEBOOK; no Instagram reel editado não sai (IG vai pela API, sem música, até termos outro caminho).
@@ -51,7 +51,6 @@
 - 12/12 (Lucas, diagnóstico, 3ª leva): **série semanal fixa "Myth or true?" / "Mito ou verdade?" toda SEGUNDA no C (07:33)**, a partir de 21/12 (o C de 14/12 já é a parte 2 do Spot the clue). Mesmo formato toda semana para o público aprender a esperar: quadro 0 com o selo da série (carimbo "MYTH?" / "MITO?" no canto, sempre no mesmo lugar e cor) sobre a cena mais estranha; 1ª fala afirma o mito como se fosse verdade; virada em história curta (AN2, AN9); o carimbo vira "TRUE" ou "MYTH" na revelação. Título com o nome da série e o número do episódio na descrição (nunca "part N" na fala, G4). Ep. 1 = o C de 21/12. Spot the clue fica como 2ª série candidata.
 - 12/12 (Lucas, diagnóstico, 2ª leva): (5) **janela do Chrome das 12h às 13h** (docs/diretor/prompts/janela_chrome.md). (6) **Compartilhamento por identificação, "esse é você"** (nucleo.md AN8: `"pra_quem"` no contrato). (7) **C vira história curta** (AN9). (8) **3 shorts por dia + 1 longo por semana** (terça 11:00, alternando L-LISTA e L-ENSAIO; guardrails.LONGOS) enquanto o fluxo novo é validado.
 - 12/12 (Lucas, anotações dele, regras AN1 a AN7 em docs/sistema/roteiro/nucleo.md): **mito -> verdade, situação inusitada com identificação, polêmica leve, React da Pipo a virais e situações reais, "arregalar os olhos" no 1º segundo; a régua é o público.** Na próxima produção: pelo menos 1 dos 3 no formato MITO -> VERDADE (AN2) e, na semana, 1 React (AN5) e 1 polêmica leve no M (AN4).
-- 12/12 (Lucas): **E-IDIOMA de 14/12 a 29/12** (testar a volta ao português; `python3 kit/idioma.py bloco_idioma AAAA-MM-DD`): em dia de bloco PT, o YouTube recebe `upload_pt.mp4` COM a cama (`upload_pt_yt.mp4`; com o E-MUSICA ativo o `upload_pt.mp4` do IG/FB sai SEM cama, então não é o mesmo arquivo) e `titulo_pt`/`descricao_pt`/`comentario_fixado_pt`. A produção segue EN + PT como hoje.
--
+- 12/12 (Lucas): **E-IDIOMA de 14/12 a 29/12** (testar a volta ao português; `python3 kit/idioma.py bloco_idioma AAAA-MM-DD`): em dia de bloco PT, o YouTube recebe `upload_pt.mp4` COM a cama (`upload_pt_yt.mp4`; com 
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]
