@@ -15,7 +15,7 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 
 ## B. Operação (auditoria 3, 14/12)
 - [x] B1 (16/12, 7bf9b89). kit/tem_trabalho.py: lógica de D+1 da produção das 13:30 (hoje assume a madrugada) e bug de fuso UTC da trava.
-- [ ] B2. kit/buffer.py: respeitar o E-IDIOMA (dia PT = upload_pt e textos _pt no YouTube) e o fallback IG/FB com a cama (PAUTAS 15/12).
+- [x] B2 (16/12, 6aef7ed). kit/buffer.py: respeitar o E-IDIOMA (dia PT = upload_pt e textos _pt no YouTube) e o fallback IG/FB com a cama (PAUTAS 15/12).
 - [ ] B3. Checagem diária do token do YouTube e da Meta (script barato que só testa e avisa pelo app do Claude se falhar).
 - [ ] B4. Atualizar menções a "12:30" para "13:30" nos prompts e docs (produção agora às 13:30).
 - [ ] B5. Os 7 testes antigos quebrados (test_vigia_manha_produz_pilar_faltando e 6 de test_idioma da grade de 07/12): atualizar para a grade CEDO + rodízio ou apagar se obsoletos.
