@@ -18,7 +18,7 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [x] B2 (16/12, 6aef7ed). kit/buffer.py: respeitar o E-IDIOMA (dia PT = upload_pt e textos _pt no YouTube) e o fallback IG/FB com a cama (PAUTAS 15/12).
 - [x] B3 (16/12, f404a16). Checagem diária do token do YouTube e da Meta (script barato que só testa e avisa pelo app do Claude se falhar). [Script pronto e testado; os tokens ficam no PC do Lucas: a janela do PC roda `python3 kit/checa_tokens.py` e, se sair 1, manda SendUserMessage. Falta ligar isso na janela.]
 - [x] B4 (16/12, 6d1eedf). Atualizar menções a "12:30" para "13:30" nos prompts e docs (produção agora às 13:30).
-- [ ] B5. Os 7 testes antigos quebrados (test_vigia_manha_produz_pilar_faltando e 6 de test_idioma da grade de 07/12): atualizar para a grade CEDO + rodízio ou apagar se obsoletos.
+- [x] B5 (16/12, 3cd6810). Os 7 testes antigos quebrados (test_vigia_manha_produz_pilar_faltando e 6 de test_idioma da grade de 07/12): atualizar para a grade CEDO + rodízio ou apagar se obsoletos. [Eram 10 falhas (os 7 + gêneros do INDICE, story_loop no gancho EN e no contrato, longo de sexta); todos atualizados, nenhum apagado. test_musica_ambiente só roda onde há cairo (nuvem não tem).]
 - [ ] B6. Comentários pela API da Meta (o token já tem instagram_manage_comments e pages_manage_engagement): responder e fixar IG/FB sem depender do Chrome.
 
 ## C. Revisão completa dos MDs (pedido do Lucas)
