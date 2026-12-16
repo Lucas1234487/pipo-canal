@@ -5,7 +5,7 @@ Pedido do Lucas (15/12): "coloca na fila tudo que não foi feito ainda que a gen
 Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trava_*.json ativas); nunca mudar regra de conteúdo decidida pelo Lucas; mudança de código sempre com teste em kit/testes/ ou kit2d/testes/.
 
 ## A. Travas de código para as regras que só estão no papel (auditoria 1, 14/12)
-- [ ] A1. F6 assinatura da Pipo no fim (pula + pisca + som estouro): checagem em kit/guardrails.py ou kit/decupagem.py (último trecho tem a ação e o som). FALHA sem.
+- [x] A1 (16/12, 824f122). F6 assinatura da Pipo no fim (pula + pisca + som estouro): checagem em kit/guardrails.py ou kit/decupagem.py (último trecho tem a ação e o som). FALHA sem.
 - [ ] A2. Biblioteca de lugares: kit/decupagem.py dá FALHA se `lugar` não está em docs/sistema/BIBLIOTECA.md e não há `lugar_novo_motivo`; e conta lugar novo na semana (máx. 1).
 - [ ] A3. Centro livre / sem barras laterais: kit/decupagem.py dá FALHA para elemento tipo barra, cortina, moldura ou vinheta nas bordas.
 - [ ] A4. Spot the clue imparcial: checagem no roteiro (narrador sem "you'll think", "look closer", "olhe melhor", "você vai achar"; 3 suspeitos com tempo parecido ±20%; pista decisiva aparece 1 vez).
