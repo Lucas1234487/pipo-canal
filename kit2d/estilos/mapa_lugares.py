@@ -8,7 +8,7 @@ import cairo
 from estilos import comum as K
 from estilos import investigacao_lugares as IL
 from estilos.comum import W, H, MARG, hexc, mix, escurece, clareia
-from estilo import texto, medir, path_suave, clamp, ease_out_back
+from estilo import texto, medir, path_suave, clamp, ease_out_back, ease_in_out
 
 LUGARES = IL.LUGARES
 CH = {"sala": IL.CH_SALA, "quadro": IL.CH_QUADRO, "livraria": IL.CH_LIVRARIA, "escritorio": IL.CH_ESCRIT}
@@ -299,6 +299,18 @@ def fundo(ctx, t, cena):
 
 
 # =========================================================================== camadas por cima / titulos
+def pos_texto(el, t):
+    """Centro (x, y; fracao do mundo) do texto em t, seguindo as acoes `move` (o texto que acompanha a camera leva a tarja junto)."""
+    x, y = el["x"], el["y"]
+    for a in sorted((a for a in el.get("acoes", []) if a.get("faz") == "move" and not isinstance(a.get("para"), str)), key=lambda a: a.get("em", 0)):
+        t0 = a.get("em", 0.0); d = max(1e-3, a.get("dur") or 0.5)
+        if t < t0:
+            break
+        u = ease_in_out(clamp((t - t0) / d))
+        x, y = x + (a["para"][0] - x) * u, y + (a["para"][1] - y) * u
+    return x, y
+
+
 def tarjas(ctx, t, cena):
     """Faixa escura de couro com filete de pergaminho atras de cada texto de tela (o amarelo precisa de fundo escuro sobre o pergaminho claro)."""
     for el in (cena or {}).get("elementos", []):
@@ -320,7 +332,7 @@ def tarjas(ctx, t, cena):
             w += 18 + medir(ctx, sub, tam * 0.5)
         h = len(lin) * tam * 1.15 + tam * 0.3
         k = ease_out_back(clamp((t - em) / 0.2), 1.6)
-        cx, cy = el["x"] * W, el["y"] * H
+        px_, py_ = pos_texto(el, t); cx, cy = px_ * W, py_ * H
         pw, ph = (w + tam * 1.1) / 2 * k, h / 2 * k
         rr = min(ph, tam * 0.45)
         def caminho(a, b):

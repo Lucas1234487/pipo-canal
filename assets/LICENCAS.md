@@ -69,3 +69,4 @@ Páginas recusadas por não serem CC0 (não usar sem crédito): bubble-pop, cork
 | sfx/pernilongo-cc0 | zumbido, zumbido_chega, zumbido_duo, tapa: sintetizados por nós com `python3 kit/sfx_procedural.py --pernilongo assets/sfx/pernilongo-cc0` (numpy, sem material de terceiros; ep020 C, O3) | nosso |
 | sfx/escritorio-cc0 | folha, riscar, tum, msg: sintetizados por nós com `python3 kit/sfx_procedural.py --escritorio assets/sfx/escritorio-cc0` (numpy, sem material de terceiros; ep021 M) | nosso |
 | sfx/earshot | despertador_toca.wav: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros (13_C, QA) | nosso |
+| sfx/earshot (17/12) | telefone_tocando, maquina_escrever, radar_ping, sino_treno: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros (17_H) | nosso |
