@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Your elf moved again. Your kids are being watched.",
+   "ouvido": "Your elf moved again. Your kids are being watched.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So you pose it at three a.m. For fun.",
+   "ouvido": "So you pose it at 3am for fun.",
+   "suspeitas": [
+    {
+     "palavra": "m",
+     "ouvido": "3am"
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "But most Americans find it more creepy than cute.",
+   "ouvido": "But most Americans find it more creepy than cute.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Thirty-one states lean creepy. Only fifteen pick cute.",
+   "ouvido": "31 states lean creepy. Only 15 pick cute.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Critics call it surveillance: behave, or the elf tells.",
+   "ouvido": "Critics call it surveillance, behave, where the elf tells.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Fans call it magic: kids racing to find it every morning.",
+   "ouvido": "Fans call it magic. Kids racing to find it every morning.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Magic, or surveillance? Either way,",
+   "ouvido": "Magic or surveillance. Either way...",
+   "suspeitas": []
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "formato": "polemica",
+ "abertura": "A2",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+0Hz",
+ "voz_motivo": "Andrew: warm, serious documentary tone that plays 'your kids are being watched' straight, which makes the creepy side land without mocking parents. Yesterday's and today's other voices were Ava, Christopher, Emma, Brian; Andrew is the only en-US narrator not used since 16/12 (Ryan is never default for the US, Ana is never narrator). PT: Francisca, only Portuguese, clear; Antonio is today's C (17_C) and Thalita was 16_M.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "papel_recortado",
+ "estilo_motivo": "Cut-paper Christmas living room reads cozy and crafty (the elf as a paper doll, flour 'snow' as paper confetti), keeps the creepy side light, not horror (V3). Not used in the last 5 days (pipopop 16_C/16_H/17_C, isometrico_lofi 16_M, aquarela 15_M, hq_quadrinho 14_M). Full screen, centro livre, no side bars, no vignette.",
+ "acessorio_pipo": "chapeu_papel (the folded newspaper hat that is the default of papel_recortado; existing in kit2d/estilos/acessorios.py, no new code)",
+ "lugar": "sala (papel_natal, estilo papel_recortado; biblioteca: `sala`): sala de Natal americana em papel recortado, manhã de dezembro: estante alta, mesa de centro, sofá, janela com neve, porta do corredor; adereços pequenos novos: elfo genérico de feltro (gorro redondo com pompom verde-limão, roupa listrada verde e mostarda, cachecol, SEM gola branca nem roupa vermelha do produto), binóculo de brinquedo, farinha em 'anjo de neve' numa bandeja na mesa de centro, relógio de parede, mapa de papel dos EUA",
+ "tema": "Elf on the Shelf: cute or creepy? Real yearly parenting debate (AN4b). Side A: most parents who have an elf do it because it's fun, kids race to find it every morning (YouGov 2020: 61%; CBC 2022). Side B: more than half of Americans find the elves more creepy than cute, 31 states lean creepy and 15 cute (Casino.ca survey via USA Today, 24/12/2025); critics call it surveillance (CBC 2022). No verdict; the final question opens both sides.",
+ "titulo": "Your elf moved again. Cute or creepy?",
+ "titulo_pt": "O elfo mudou de lugar. Fofo ou assustador?",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#ElfOnTheShelf",
+  "#ChristmasDebate",
+  "#ParentingLife"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#ElfoTravesso",
+  "#Natal",
+  "#Maternidade"
+ ],
+ "angulo": "First M where the same object is both sides of the fight: the elf with toy binoculars watching the kid (surveillance) and the 3 a.m. parent who set it up (magic); the rewatch detail (flour on mom's sleeve in frame 0) shows who is really behind the 'watching'. Two survey numbers, one per side, no verdict.",
+ "aposta": "evolucao",
+ "pauta": {
+  "tema": "Elf on the Shelf: fofo ou vigilância? (polêmica real de pais, AN4b)",
+  "genero": "american-customs",
+  "polemica": true,
+  "tendencia": {
+   "fonte": "aval 2026-12-17 linha M (pendente=ok): USA Today via Yahoo 24/12/2025 'America's biggest Christmas debates' (Casino.ca: 53% more creepy than cute; 31 vs 15 states); YouGov 22/12/2020 (61% of elf parents: fun); CBC 03/12/2022 'Christmas magic or sinister surveillance?'",
+   "sinal": "sazonal: o elfo entra na lista de maiores debates de Natal dos EUA todo dezembro; 17/12 é o meio da temporada do elfo (1º a 24/12)"
+  },
+  "prova_crenca": {
+   "tipo": "pesquisa",
+   "numero": "61% dos pais que têm elfo dizem que é por diversão (YouGov, 3.407 adultos, 11/12/2020) x 53% dos americanos acham os elfos mais assustadores que fofos (Casino.ca via USA Today, 24/12/2025)",
+   "link": "https://yougov.com/en-us/articles/33476-elf-on-the-shelf-parents-poll"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 2,
+   "virada": 1
+  }
+ },
+ "contrato": {
+  "genero": "american-customs",
+  "modificador": null,
+  "pra_quem": "the parent in the group chat who makes the elf get into trouble every single day",
+  "pra_quem_manda": "the parent in the group chat who makes the elf get into trouble every single day (and the friend who thinks the elf is creepy)",
+  "pedido_pipo": "back in the frame-0 framing in the living room, Pipo on the coffee table holds the toy binoculars, looks through them at the elf on the bookshelf, then at the camera, and shrugs with both hands open ('hmm'); narrator: 'Magic, or surveillance?'; screen: 'Magic or surveillance?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0, while the kid stares up at the elf, mom passes in the hallway yawning with a white flour streak on her sleeve: she made the flour 'snow angel' on the coffee table at 3 a.m. (paid in line 2, when the clock shows 3:00 and she poses the elf in the flour)"
+ },
+ "motor_gancho": "contradição de 2ª pessoa ('your elf' x 'being watched') + polêmica real com um número de cada lado",
+ "story_loop": [
+  {
+   "em_jogo": "the elf every family with one moves each night: harmless Christmas magic, or a little spy on the kids?",
+   "grande_pergunta": "Is the elf cute, or creepy?",
+   "finta": "you're up at three a.m. posing it, for fun: it looks settled, it's just a cute game",
+   "paga": "but most Americans find it more creepy than cute (31 states vs 15): critics call it surveillance, fans call it magic; same elf, two sides",
+   "novo_gancho": "'Magic, or surveillance? Either way,' -> 'your elf moved again. Your kids are being watched.'",
+   "ate_s": 23
+  }
+ ],
+ "loop": [
+  "Magic, or surveillance? Either way,",
+  "Your elf moved again. Your kids are being watched."
+ ],
+ "tela_final": {
+  "en": "Magic or surveillance?",
+  "pt": "Magia ou vigilância?"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 1 (quadro 1, entra em <= 0,3 s)",
+   "en": "THE ELF IS WATCHING",
+   "pt": "O ELFO ESTÁ VIGIANDO"
+  },
+  {
+   "quando": "linha 2",
+   "en": "3:00 A.M.",
+   "pt": "3H DA MANHÃ"
+  },
+  {
+   "quando": "linha 3",
+   "en": "53%: MORE CREEPY THAN CUTE",
+   "pt": "53%: MAIS ASSUSTADOR QUE FOFO"
+  },
+  {
+   "quando": "linha 4",
+   "en": "31 STATES CREEPY · 15 CUTE",
+   "pt": "31 ESTADOS ASSUSTADOR · 15 FOFO"
+  },
+  {
+   "quando": "linha 5",
+   "en": "SURVEILLANCE?",
+   "pt": "VIGILÂNCIA?"
+  },
+  {
+   "quando": "linha 6",
+   "en": "MAGIC?",
+   "pt": "MAGIA?"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Magic or surveillance?",
+   "pt": "Magia ou vigilância?"
+  }
+ ],
+ "unidades": "sem unidade nem dinheiro; só porcentagem e número de estados (iguais nas duas línguas)",
+ "cast_previsto": [
+  "maya (kid, crianca, ~7, pajamas, Frame 0 face: wide eyes, mouth open, standing safely on the living-room floor in the doorway; never climbing, never a charm close-up, mid shot)",
+  "mom (adult, robe and slippers, flour streak on the sleeve; tired, smiling; poses the elf at 3 a.m.)",
+  "elf (generic felt doll, prop, not a person: lime pompom cap, green-and-mustard striped suit, scarf; toy binoculars; no white collar, no red suit, no product likeness)",
+  "pipo (never speaks; chapeu_papel)"
+ ],
+ "lines": [
+  {
+   "text": "Your elf moved again. Your kids are being watched.",
+   "pause": 0.1,
+   "shot": "FRAME 0, paper-cut Christmas living room, morning: kid Maya in the doorway, eyes huge, mouth open, staring up; on top of the tall bookshelf the felt elf peers down at her through toy binoculars; flour 'snow angel' on the coffee table; in the hallway behind, mom passes yawning, white flour streak on her sleeve (rewatch detail); Pipo on the coffee table, eyebrow down, side-eye at the elf, half step back (doubts); screen 'THE ELF IS WATCHING' in by 0.3 s"
+  },
+  {
+   "text": "So you pose it at three a.m. For fun.",
+   "pause": 0.1,
+   "shot": "hard cut, same living room at night, blue light: wall clock 3:00, mom in robe on tiptoe at the coffee table pressing the elf into the flour to make the snow angel, sleeve dusting white; '3:00 A.M.'; Pipo peeks from behind a paper gift box, still doubtful, side-eye"
+  },
+  {
+   "text": "But most Americans find it more creepy than cute.",
+   "pause": 0.1,
+   "shot": "back to morning: slow push-in on the elf's binoculars, the lenses glint; '53%: MORE CREEPY THAN CUTE'; Pipo's eyes go huge, treme, POPS into popcorn on 'creepy' (peak ~9 s)"
+  },
+  {
+   "text": "Thirty-one states lean creepy. Only fifteen pick cute.",
+   "pause": 0.1,
+   "shot": "a paper US map unfolds on the wall above the sofa: states flip like paper tiles, purple 'creepy' ones outnumbering the gold 'cute' ones; '31 STATES CREEPY · 15 CUTE'; popcorn Pipo hops from tile to tile, head tilted"
+  },
+  {
+   "text": "Critics call it surveillance: behave, or the elf tells.",
+   "pause": 0.1,
+   "shot": "the elf on the bookshelf, binoculars up, a tiny paper notepad in its other hand; Maya tiptoes past under it, hands behind her back, very well-behaved; 'SURVEILLANCE?'; Pipo crosses her arms, eyebrow up"
+  },
+  {
+   "text": "Fans call it magic: kids racing to find it every morning.",
+   "pause": 0.1,
+   "shot": "warm light: Maya runs into the living room on the floor (safe, no climbing), points up and laughs; mom in the doorway sipping coffee, flour streak on her sleeve again; 'MAGIC?'; Pipo bounces, cheering"
+  },
+  {
+   "text": "Magic, or surveillance? Either way,",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: Maya in the doorway looking up, the elf with binoculars on the bookshelf; Pipo on the coffee table raises the toy binoculars at the elf, then shrugs at the camera ('hmm'); screen 'Magic or surveillance?'; signature pula + pisca + estouro in the same corner; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (quadro 0: Maya de olhos arregalados sob o elfo de binóculo na sala, entendível no mudo; 1ª fala 'Your elf... Your kids', sem número; contradição implícita brinquedo x vigiado: gancho.py só avisa)",
+  "2": "SIM (pra_quem: o pai/mãe do grupo cujo elfo apronta todo dia; título e 1ª fala 'Your elf')",
+  "3": "SIM ('But most Americans find it more creepy than cute': 'creepy' na palavra 25, ~9,3 s estimado; Pipo estoura ali; virada 'for fun' -> maioria acha assustador)",
+  "4": "SIM (so: você monta por diversão -> but: maioria acha assustador -> onde: 31 x 15 estados -> por quê: vigilância -> outro lado: magia -> pergunta)",
+  "5": "SIM (loop 'Magic, or surveillance? Either way,' -> 1ª fala; assinatura pula+pisca+estouro no último trecho; não é série, sem cartão F7)",
+  "6": "SIM com ressalva (53%/31x15 = Casino.ca via USA Today, 1 pesquisa; o lado 'creepy' confirmado também pelo YouGov 32%; fala diz 'most', não '53%'; 'for fun' = YouGov 61% + CBC; 'surveillance' = CBC + USA Today)",
+  "7": "SIM (37 caracteres; a fala entrega os dois lados, cute x creepy)",
+  "8": "SIM (sem verbo de pedido; Pipo não fala; sem dizer que o Papai Noel é mentira; elfo genérico; criança sem risco)",
+  "revisoes": 0
+ }
+}

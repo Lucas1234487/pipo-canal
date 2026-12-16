@@ -1,0 +1,65 @@
+{
+ "pilar": "M",
+ "lang_audio": "en",
+ "abertura": "A2",
+ "titulo": "Your elf moved again. Cute or creepy?",
+ "titulo_pt": "O elfo mudou de lugar. Fofo ou assustador?",
+ "template_titulo": "nenhum",
+ "descricao": "Every December the elf moves, and every December America splits. Fans call it magic: kids racing to find it every morning. Critics call it surveillance: behave, or the elf tells. More than half of Americans find the elves more creepy than cute. Rewatch frame one: who was really up at 3 a.m.?\nSources: USA Today (Dec 24, 2025, Casino.ca survey); YouGov (Dec 2020); CBC News (Dec 2022).\nSend this to the parent whose elf gets into trouble every night, and subscribe so you don't miss Pipo's next holiday debate.\n#shorts #PipoPop #ElfOnTheShelf #ChristmasDebate #ParentingLife",
+ "descricao_pt": "Todo dezembro o elfo muda de lugar, e todo dezembro os pais se dividem. Uns chamam de magia: criança correndo pra achar ele toda manhã. Outros chamam de vigilância: se comporta, senão o elfo conta. Mais da metade dos americanos acha os elfos mais assustadores que fofos. Reveja o 1º quadro: quem ficou acordado às 3 da manhã?\nFontes: USA Today (24/12/2025, pesquisa Casino.ca); YouGov (dez/2020); CBC News (dez/2022).\nSe inscreve pra não perder o próximo debate de fim de ano da Pipo, e manda pra quem inventa as peripécias do elfo todo dia.\n#shorts #PipoPop #ElfoTravesso #Natal #Maternidade",
+ "comentario_fixado": "Team magic or team surveillance? Tell us what your elf did last night, and subscribe so you don't miss Pipo's next holiday debate.",
+ "comentario_fixado_pt": "Time magia ou time vigilância? Conta o que o elfo da sua casa aprontou ontem e se inscreve pra não perder o próximo debate da Pipo.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#ElfOnTheShelf",
+  "#ChristmasDebate",
+  "#ParentingLife"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#ElfoTravesso",
+  "#Natal",
+  "#Maternidade"
+ ],
+ "estilo": "papel_recortado",
+ "acessorio_pipo": "chapeu_papel",
+ "voz": "en-US-AndrewMultilingualNeural",
+ "voz_pt": "pt-BR-FranciscaNeural",
+ "tema": "Elf on the Shelf: cute or creepy? Real yearly parenting debate (AN4b), one survey number per side, no verdict.",
+ "angulo": "First M where the same object is both sides of the fight; rewatch detail: flour on mom's sleeve in frame 0.",
+ "fontes": [
+  "https://www.yahoo.com/lifestyle/articles/die-hard-elf-shelf-more-224632905.html",
+  "https://yougov.com/en-us/articles/33476-elf-on-the-shelf-parents-poll",
+  "https://amp.cbc.ca/news/canada/london/christmas-magic-or-sinister-surveillance-parents-weigh-in-on-elf-on-the-shelf-1.6670519"
+ ],
+ "e_musica": {
+  "yt": "trilha_leve_96",
+  "estilo": "leve",
+  "ig": "em_alta"
+ },
+ "estilos_candidatos": [
+  "papel_recortado",
+  "hq_quadrinho"
+ ],
+ "horario_sugerido": "2026-12-17 18:03",
+ "horario_yt": "2026-12-17T18:03:00-03:00",
+ "horario_ig_fb": "2026-12-17T18:03:00-03:00",
+ "braco_horario": "original",
+ "estilo_motivo": "Papel recortado: sala de Natal em papel (elfo de feltro, farinha como neve de confete) aconchegante e leve, sem horror; fora dos ultimos 5 dias. Escolhido pela regra cega contra hq_quadrinho (escolher.py). Tela cheia, centro livre, sem barras laterais.",
+ "melhoria_aplicada": "Detalhe de rever pago: a manga da mae com risco de farinha ja no quadro 0 (passando ao fundo, T1) e de novo no T6, depois de ela montar o anjo de neve de farinha as 3h (T2). O mesmo objeto (elfo) e' os dois lados da briga: binoculo (vigilancia) x anjo de neve (magia). Dois numeros, um por lado (53% x 31 a 15 estados), sem veredito; assinatura pula+pisca+estouro no fim e T7 volta ao quadro 0.",
+ "musica_rec": {
+  "nome": "Christmas Time Is Here (arranjo piano jazz/lo-fi instrumental)",
+  "artista": "versao instrumental sem voz, baixa (piano trio ou lo-fi)",
+  "por_que": "sala de Natal de manha com um leve ar de segredo: o jazz suave e aconchegante, mas com tensao delicada, combina com o debate fofo x assustador sem pesar; instrumental e baixa, nao briga com a narracao",
+  "busca": "Christmas Time Is Here jazz piano instrumental lofi",
+  "plano_b": "Carol of the Bells lo-fi instrumental ou Silent Night piano suave (sem voz)"
+ },
+ "atalhos": [
+  "objetos novos pequenos em kit2d/estilos/papel_elfo.py (elfo, binoculo, bandeja, mesa, estante, mapa, relogio, sofa, risco, bloquinho) com teste em kit2d/testes/papel_elfo; quando melhorar: polir desenho do elfo e do mapa",
+  "elfo ~176 px (0,33 do adulto) em vez de 0,12 da decupagem, para ler a 720 px; mae agachada = em_pe inclinada (sem pose agachada no humano2); corredor = parede da sala (sem porta no cenario sala)",
+  "noite do T2 = brilho 0,62 da cena; sem lampada desenhada"
+ ],
+ "bilhete": "decupagem retemporizada 0-22,14 s (era 23,0, tts ficou mais curto); legenda ajustada T1 .23 (topo), T2 .28, T5 .45, T6 .67 (mae/elfo); sfx estouro do T7 movido para FIM-0,9 s (estava em 22,2, depois do fim). folha_modelos.jpg nao gerada (papel_recortado nao exige; aviso do decupagem.py). nao conferi: gemini/claude QA, olho humano nos objetos novos. risco: alerta rosto_na_faixa_legenda da mae no T6 (1,2 s, heuristica de 1,2 s de legenda anterior)."
+}

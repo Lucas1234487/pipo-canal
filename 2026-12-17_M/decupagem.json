@@ -1,0 +1,882 @@
+{
+ "pilar": "M",
+ "duracao_s": 22.14,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "maya",
+   "nome": "Maya",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.62,
+   "roupa": "pijama azul-céu #8FD3E8 com estrelinhas creme, meias vermelhas #EB5757, cabelo castanho em rabo",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "mae",
+   "nome": "Mom",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "roupão roxo #5B4B8A, chinelo creme, coque bagunçado; risco branco de farinha na manga direita (detalhe de rever)",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, chapéu de jornal dobrado (chapeu_papel)",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.73,
+   "fala": "Your elf moved again. Your kids are being watched.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala",
+   "luz": "manhã de dezembro, luz fria da janela com neve",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "estante alta de papel com livros e uma guirlanda; o elfo no topo"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.465
+     },
+     "estado": "elfo genérico de feltro (pompom verde-limão, roupa listrada verde e mostarda, sem gola branca nem vermelho); no topo da estante, olhando por um binóculo de brinquedo para baixo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.8
+     },
+     "pose": "andando_bocejando",
+     "expressao": "sonolenta",
+     "olhar": "chao",
+     "estado": "passa no corredor ao fundo, manga com farinha"
+    },
+    {
+     "id": "mesa_centro",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "estado": "mesa de centro com bandeja de farinha em 'anjo de neve'"
+    },
+    {
+     "id": "maya",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "pose": "em_pe_olhando_cima",
+     "expressao": "assustado",
+     "olhar": "elfo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.775
+     },
+     "pose": "passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "elfo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "THE ELF IS WATCHING",
+      "pt": "O ELFO ESTÁ VIGIANDO"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    }
+   ],
+   "legenda": {
+    "y": 0.23,
+    "motivo": "ajuste do produtor: faixa logo abaixo da pilula, acima do elfo e longe dos rostos (a mae do T2 entra sob a legenda do T1 por 0,1 s)"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T7 volta a este enquadramento)",
+   "foco_espectador": "o elfo de binóculo no topo da estante (terço do meio, à direita) e a Maya olhando para ele; detalhe de rever: a manga com farinha da mãe passando no corredor ao fundo",
+   "pipo": {
+    "onde": "na mesa de centro, à esquerda, fora do corpo da Maya",
+    "reacao": "sobrancelha baixa, olhar de lado para o elfo, meio passo para trás (duvida)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.73,
+   "fim": 5.38,
+   "fala": "So you pose it at three a.m. For fun.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.4,
+     "y": 0.7
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite, luz azul da janela, abajur fraco",
+   "elementos": [
+    {
+     "id": "relogio",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.32
+     },
+     "estado": "relógio de parede marcando 3:00"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.9
+     },
+     "pose": "agachada_mexendo_mesa",
+     "expressao": "concentrada_sorrindo",
+     "olhar": "mesa_centro",
+     "acao": "pressiona o elfo na farinha para fazer o anjo de neve; a manga fica branca"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.78
+     },
+     "estado": "deitado na farinha da bandeja, braços abertos (anjo de neve)"
+    },
+    {
+     "id": "mesa_centro",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "estado": "mesa de centro com bandeja de farinha em 'anjo de neve'"
+    },
+    {
+     "id": "caixa_presente",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.92
+     },
+     "estado": "caixa de presente de papel no chão"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.09,
+      "y": 0.84
+     },
+     "pose": "espiando",
+     "expressao": "desconfiada",
+     "olhar": "mae"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "3:00 A.M.",
+      "pt": "3H DA MANHÃ"
+     },
+     "em": 3.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 3.4
+    },
+    {
+     "som": "tique_relogio",
+     "em": 3.6
+    }
+   ],
+   "legenda": {
+    "y": 0.28,
+    "motivo": "ajuste do produtor: parede entre o relogio e o elfo na farinha, acima do rosto da mae"
+   },
+   "liga_com": "mesma sala, corte seco para a noite; a mesa de centro continua à esquerda",
+   "foco_espectador": "a mãe pondo o elfo na farinha e a manga ficando branca (paga o detalhe do T1); terço de baixo, à esquerda",
+   "pipo": {
+    "onde": "no chão, atrás da caixa de presente, à esquerda",
+    "reacao": "espia de trás da caixa, ainda de olhar de lado"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.38,
+   "fim": 8.22,
+   "fala": "But most Americans find it more creepy than cute.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.66,
+     "y": 0.48
+    }
+   },
+   "lugar": "sala",
+   "luz": "manhã, luz fria; brilho na lente do binóculo",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "estante alta de papel com livros e uma guirlanda; o elfo no topo"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.465
+     },
+     "estado": "elfo genérico de feltro (pompom verde-limão, roupa listrada verde e mostarda, sem gola branca nem vermelho); binóculo com brilho nas lentes"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.78
+     },
+     "pose": "estoura",
+     "expressao": "espanto",
+     "olhar": "elfo",
+     "acao": "treme e ESTOURA em pipoca na palavra 'creepy' (~9,3 s)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "53%: MORE CREEPY THAN CUTE",
+      "pt": "53%: MAIS ASSUSTADOR QUE FOFO"
+     },
+     "em": 7.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "revela",
+     "em": 6.8
+    },
+    {
+     "som": "estouro",
+     "em": 9.3
+    }
+   ],
+   "legenda": {
+    "y": 0.62,
+    "motivo": "parede entre o elfo e a Pipo na mesa"
+   },
+   "liga_com": "volta à manhã no enquadramento do T1; a câmera empurra até o elfo",
+   "foco_espectador": "as lentes do binóculo brilhando (terço do meio, à direita) e a Pipo estourando",
+   "pipo": {
+    "onde": "na mesa de centro, à esquerda do elfo, fora de qualquer corpo",
+    "reacao": "olhos enormes, treme e estoura (virada)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.22,
+   "fim": 12.25,
+   "fala": "Thirty-one states lean creepy. Only fifteen pick cute.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala",
+   "luz": "manhã",
+   "elementos": [
+    {
+     "id": "mapa_eua",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "mapa de papel dos EUA na parede acima do sofá; estados viram como peças: roxos 'creepy' (31) e dourados 'cute' (15)"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.82
+     },
+     "estado": "sofá de papel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.9
+     },
+     "pose": "pulando",
+     "expressao": "curiosa",
+     "olhar": "mapa_eua",
+     "forma": "pipoca",
+     "movimento": {
+      "de": {
+       "x": 0.22,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.32,
+       "y": 0.9
+      },
+      "velocidade": "media",
+      "easing": "salto"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "31 STATES CREEPY · 15 CUTE",
+      "pt": "31 ESTADOS ASSUSTADOR · 15 FOFO"
+     },
+     "em": 10.2,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 10.4
+    },
+    {
+     "som": "papel",
+     "em": 11.2
+    },
+    {
+     "som": "papel",
+     "em": 12.0
+    }
+   ],
+   "legenda": {
+    "y": 0.66,
+    "motivo": "entre o mapa e o encosto do sofá, sem rosto no trecho"
+   },
+   "liga_com": "a câmera abre da estante para a parede ao lado; mesma sala",
+   "foco_espectador": "as peças roxas ganhando das douradas no mapa (centro)",
+   "pipo": {
+    "onde": "no chão, à esquerda do sofá",
+    "reacao": "pula de lado, cabeça inclinada para o mapa"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.25,
+   "fim": 15.8,
+   "fala": "Critics call it surveillance: behave, or the elf tells.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala",
+   "luz": "manhã",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "estante alta de papel com livros e uma guirlanda; o elfo no topo"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.465
+     },
+     "estado": "elfo genérico de feltro (pompom verde-limão, roupa listrada verde e mostarda, sem gola branca nem vermelho); binóculo erguido, bloquinho de papel na outra mão"
+    },
+    {
+     "id": "maya",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "andando_na_ponta_dos_pes",
+     "expressao": "comportada",
+     "olhar": "elfo",
+     "acao": "passa sob a estante com as mãos para trás, muito comportada",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.48,
+       "y": 0.9
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "mesa_centro",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "estado": "mesa de centro com bandeja de farinha em 'anjo de neve'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.775
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "cetica",
+     "olhar": "elfo",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "SURVEILLANCE?",
+      "pt": "VIGILÂNCIA?"
+     },
+     "em": 13.5,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risco",
+     "em": 14.6
+    }
+   ],
+   "legenda": {
+    "y": 0.45,
+    "motivo": "ajuste do produtor: livros da estante (sem rosto), fora do elfo, do texto de tela e do rosto de quem aparece"
+   },
+   "liga_com": "volta ao enquadramento da estante (T1)",
+   "foco_espectador": "o bloquinho do elfo e a Maya andando 'comportada' (terço do meio)",
+   "pipo": {
+    "onde": "na mesa de centro, à esquerda",
+    "reacao": "braços cruzados, sobrancelha erguida"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 15.8,
+   "fim": 19.74,
+   "fala": "Fans call it magic: kids racing to find it every morning.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala",
+   "luz": "manhã quente, sol na janela",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "estante alta de papel com livros e uma guirlanda; o elfo no topo"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.465
+     },
+     "estado": "elfo genérico de feltro (pompom verde-limão, roupa listrada verde e mostarda, sem gola branca nem vermelho); no topo da estante, olhando por um binóculo de brinquedo para baixo"
+    },
+    {
+     "id": "maya",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.9
+     },
+     "pose": "apontando_rindo",
+     "expressao": "feliz",
+     "olhar": "elfo",
+     "acao": "entra correndo pelo chão (sem subir em nada), aponta para cima e ri",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.45,
+       "y": 0.9
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.8
+     },
+     "pose": "em_pe_tomando_cafe",
+     "expressao": "sorrindo",
+     "olhar": "maya",
+     "estado": "na porta do corredor, manga com farinha de novo"
+    },
+    {
+     "id": "mesa_centro",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "estado": "mesa de centro com bandeja de farinha em 'anjo de neve'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.775
+     },
+     "pose": "pulando",
+     "expressao": "feliz",
+     "olhar": "maya",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MAGIC?",
+      "pt": "MAGIA?"
+     },
+     "em": 16.8,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "entra",
+     "em": 16.7
+    }
+   ],
+   "legenda": {
+    "y": 0.21,
+    "motivo": "QA-Claude: faixa logo abaixo da pilula, acima de mae, Maya e Pipo"
+   },
+   "liga_com": "mesma sala, a luz esquenta; a Maya entra pela esquerda",
+   "foco_espectador": "a Maya apontando o elfo e, à direita, a manga com farinha da mãe (chamada de volta do detalhe de rever)",
+   "pipo": {
+    "onde": "na mesa de centro, à esquerda",
+    "reacao": "quica e comemora"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 19.74,
+   "fim": 22.14,
+   "fala": "Magic, or surveillance? Either way,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala",
+   "luz": "manhã de dezembro, luz fria da janela com neve (igual ao T1)",
+   "elementos": [
+    {
+     "id": "estante",
+     "tipo": "objeto",
+     "escala": 1.628,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "estante alta de papel com livros e uma guirlanda; o elfo no topo"
+    },
+    {
+     "id": "elfo",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.465
+     },
+     "estado": "elfo genérico de feltro (pompom verde-limão, roupa listrada verde e mostarda, sem gola branca nem vermelho); no topo da estante, olhando por um binóculo de brinquedo para baixo"
+    },
+    {
+     "id": "mesa_centro",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.92
+     },
+     "estado": "mesa de centro com bandeja de farinha em 'anjo de neve'"
+    },
+    {
+     "id": "maya",
+     "tipo": "personagem",
+     "escala": 0.62,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.9
+     },
+     "pose": "em_pe_olhando_cima",
+     "expressao": "assustado",
+     "olhar": "elfo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.775
+     },
+     "pose": "segurando_binoculo",
+     "expressao": "hmm",
+     "olhar": "camera",
+     "forma": "pipoca",
+     "acao": "ergue um binóculo de brinquedo para o elfo, depois olha a câmera e dá de ombros; então pula e pisca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Magic or surveillance?",
+      "pt": "Magia ou vigilância?"
+     },
+     "em": 20.8,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm",
+     "em": 20.9
+    },
+    {
+     "som": "estouro",
+     "em": 22.2
+    }
+   ],
+   "legenda": {
+    "y": 0.45,
+    "motivo": "ajuste do produtor: livros da estante (sem rosto), fora do elfo, do texto de tela e do rosto de quem aparece"
+   },
+   "liga_com": "volta ao enquadramento exato do T1 (Maya olhando para cima, elfo de binóculo)",
+   "foco_espectador": "a Pipo de binóculo dando de ombros para a câmera (terço de baixo, à esquerda)",
+   "pipo": {
+    "onde": "na mesa de centro, à esquerda, mesmo canto do T1",
+    "reacao": "binóculo para o elfo, olha a câmera, dá de ombros ('hmm')",
+    "gesto_final": "pula e pisca (assinatura F6), com o estouro"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Either way,' emenda em 'Your elf moved again...'; mesmo cenário, câmera e pose da Maya do quadro 0; corte seco"
+   }
+  }
+ ]
+}
