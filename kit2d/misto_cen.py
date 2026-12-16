@@ -603,7 +603,31 @@ def frente_sala_natal(ctx, S):
 FLOR_Y = 900
 
 
+def _floresta_geada(ctx, S):
+    """Variante da orla do bosque com GEADA (H 16/12): opção `hora` = noite | amanhecer | dia (frio e nublado). Céu liso, copas e dois troncos finos ao fundo,
+    chão branco de geada a partir de 1040; SEM troncos laterais (tela cheia, sem barras nas bordas). O lugar continua sendo a floresta."""
+    hora = S.opts.get("hora", "noite")
+    ceu, copa, tronco = {"noite": (NAVY, NAVY2, NAVY3), "amanhecer": (CREAM, CREAM_D, TEAL_L), "dia": (hexc("#DDE7EA"), hexc("#CBD9DE"), TEAL_L)}.get(hora, (NAVY, NAVY2, NAVY3))
+    parede(ctx, ceu)
+    for cx, cy, r in ((220, 150, 300), (780, 100, 340), (520, 400, 200)):
+        circ(ctx, cx, cy, r, copa)
+    if hora == "noite":
+        pontinhos(ctx, S, CREAM, n=7, area=(40, 380, W - 80, 380))
+    elif hora == "amanhecer":
+        circ(ctx, 800, 1010, 150, YEL_L)
+    for x in (300, 780):
+        ret(ctx, x - 22, 420, 44, 660, tronco)
+    ret(ctx, -40, 1040, W + 80, H, hexc("#F2F7F8") if hora != "noite" else hexc("#DCE8EE"))
+    ret(ctx, -40, 1040, W + 80, 26, TEAL_L if hora == "noite" else hexc("#C9DDE3"), a=0.7)
+    r = random.Random(23)
+    for i in range(16):                                      # tufos de geada e brilhos no chão, poucos e chapados
+        x, y = r.uniform(30, W - 30), r.uniform(1120, 1900)
+        elip(ctx, x, y, r.uniform(24, 70), r.uniform(6, 14), hexc("#FFFFFF") if hora != "noite" else CREAM, a=0.55)
+
+
 def fundo_floresta(ctx, S):
+    if S.opts.get("geada"):
+        return _floresta_geada(ctx, S)
     parede(ctx, TEAL)
     for cx, cy, r in ((220, 160, 300), (760, 120, 340), (520, 380, 220)):
         circ(ctx, cx, cy, r, TEAL_D)                         # copas lá no alto
