@@ -178,6 +178,18 @@ def test_so_um_lugar_novo_por_semana():
     assert not any("na semana" in x for x in _falhas(d2, os.path.join(raiz, "2026-12-25_H")))
 
 
+def test_centro_livre_sem_barras_laterais():
+    assert _falhas(_exemplo()) == []
+    def com(el):
+        d = _exemplo(); d["trechos"][0]["elementos"].append(el); return _falhas(d)
+    base = {"tipo": "objeto", "escala": 1.0, "plano": "frente", "camada": 9}
+    assert any("vinheta" in x for x in com(dict(base, id="vinheta_escura", posicao={"x": 0.5, "y": 0.5})))
+    assert any("barra" in x for x in com(dict(base, id="barra_lateral", posicao={"x": "esq", "y": 0.5})))
+    assert any("cortina" in x for x in com(dict(base, id="x", estado="cortina nas bordas", posicao={"x": 0.5, "y": 0.5})))
+    assert not any("bordas" in x for x in com(dict(base, id="barra_de_progresso", posicao={"x": 0.9, "y": 0.5})))
+    assert not any("bordas" in x for x in com(dict(base, id="barra_balcao", posicao={"x": 0.5, "y": 0.5})))
+
+
 def test_camera_e_enquadramento():
     d = _exemplo(); d["trechos"][1]["camera"] = {"tipo": "pan"}
     assert any("câmera 'pan' sem de/para" in x for x in _falhas(d))

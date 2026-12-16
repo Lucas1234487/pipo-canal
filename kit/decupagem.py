@@ -267,6 +267,33 @@ def _licencas(pasta):
     return {str(i.get("id")) for i in itens if isinstance(i, dict) and i.get("id")}
 
 
+BORDA_SEMPRE = ("vinheta", "cortina", "moldura")      # proibidos em qualquer posição (escurecem/fecham as bordas)
+BORDA_NAS_BORDAS = ("barra", "faixa", "tarja", "bloco")  # proibidos quando colados nas laterais (x <= 0,2 ou >= 0,8; 'esq'/'dir' valem)
+
+
+def checa_bordas(t):
+    """A3 (decupagem.md, 'Centro livre, sem barras laterais'): FALHA para elemento tipo barra, faixa, cortina, moldura ou
+    vinheta nas bordas. Olha id/nome/estado/pose/descricao de cada elemento (não olha texto_tela: a barra de progresso do C
+    é texto/contador, não elemento de borda). 'barra de progresso/título' fica de fora."""
+    F = []
+    for e in t.get("elementos") or []:
+        if not isinstance(e, dict) or e.get("tipo") == "personagem":
+            continue
+        txt = _sem_acento(" ".join(str(e.get(k) or "") for k in ("id", "nome", "estado", "pose", "descricao", "tipo_visual")))
+        pal = set(re.findall(r"[a-z]+", txt))
+        if pal & {"progresso", "titulo"}:
+            continue
+        achou = [w for w in BORDA_SEMPRE if w in pal]
+        if not achou:
+            pp = _pos(e.get("posicao"))
+            x = pp[0] if pp else None
+            if any(w in pal for w in BORDA_NAS_BORDAS) and (x is None or x <= 0.2 or x >= 0.8):
+                achou = [w for w in BORDA_NAS_BORDAS if w in pal]
+        if achou:
+            F.append(f"trecho {t.get('id')}: elemento '{e.get('id')}' é {achou[0]} nas bordas (centro livre, sem barras laterais, 13/12)")
+    return F
+
+
 def lugares_da_biblioteca():
     """Conjunto de nomes de lugar da biblioteca fixa (lido de kit2d/ pelo kit/biblioteca.py, sem executar o kit2d)."""
     import biblioteca
@@ -564,6 +591,10 @@ def valida(d, pasta=None, cap=None):
             f = _sem_acento(t.get("fala")).strip(" .,!?:;\"'")
             if f and f not in tudo:
                 A.append(f"trecho {t.get('id')}: fala âncora '{t.get('fala')}' não está no timing.json")
+    # --- A3 (backlog 15/12, decisão do Lucas 12/12/13/12): centro livre, sem barras laterais
+    for t in trechos:
+        if isinstance(t, dict):
+            F += checa_bordas(t)
     # --- A2 (backlog 15/12, decisão do Lucas 12/12): lugar da BIBLIOTECA.md; novo só com lugar_novo_motivo, máx. 1 por semana
     if not longo:
         F += checa_lugares(trechos, pasta)

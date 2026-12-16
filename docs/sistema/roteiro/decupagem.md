@@ -3,6 +3,7 @@
 **Por quê:** o produtor deduzia as cenas do roteiro e errava proporção e camadas: Pipo em cima do peito de personagem (C raptor, H "última frase"), caminhão e mãe menores que o Tiago. Agora o roteirista diz TUDO o que compõe a tela em cada trecho e o produtor executa sem adivinhar.
 
 ## Centro livre, sem barras laterais (12/12, Lucas, 13/12 C reprovado: "essas barras laterais no canto não servem para a ideia de mais atenção ao centro")
+- **Trava A3 (kit/decupagem.py, FALHA):** elemento com id/nome/estado de vinheta, cortina ou moldura (em qualquer lugar) ou de barra/faixa/tarja/bloco nas laterais (x ≤ 0,2 ou ≥ 0,8).
 - PROIBIDO: faixas, cortinas, molduras ou blocos de cor nas laterais para "empurrar" o olho para o centro, e vinheta que escurece as bordas. A tela usa a largura toda.
 - O centro não é obstruído (nada entre o espectador e o assunto) e não é hiperlotado: no máximo 1 assunto + 1 apoio no terço do meio. A atenção vem da composição (escala, contraste, movimento), não de tapar as bordas.
 
