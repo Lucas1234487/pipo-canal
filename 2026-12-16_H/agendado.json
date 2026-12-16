@@ -2,10 +2,12 @@
  "upload_sha256": "040e9961d508b21da3132ed07884fe95bbf5f0f96cd71ec34d7e2aa75de1986d",
  "upload_pt_sha256": "bb3723940c6523616ae049cd505273c57d1b415b9328500e553589149aae97f8",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
+  "id": "5DDZMfQb1ms",
   "horario": "2026-12-16T12:07:00-03:00",
-  "video": "upload.mp4",
-  "motivo": "janela 16/12 perdida (12:00-12:10): API do YouTube bloqueada por inspeção TLS na rede (CA local sem Basic Constraints critical / CRYPT_E_NO_REVOCATION_CHECK) e Chrome sem a extensão Claude"
+  "status": "publico na hora (horario da grade ja tinha passado)",
+  "subido_em": "2026-12-16T15:33",
+  "obs": "janela 16/12 perdida (VPN/TLS); subido pelo Orion local as 15:33"
  },
  "ig_fb": {
   "publicado": false,
