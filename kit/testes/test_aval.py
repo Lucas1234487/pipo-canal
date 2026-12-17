@@ -89,6 +89,15 @@ def test_so_um_longo_por_semana():
     assert not _falhas(roda("2026-12-22_LC")) and not roda("2026-12-17_M")
 
 
+def test_fixado_en_e_pt_iguais_falham():
+    """E4 (17/12): AN6, comentário fixado por rede."""
+    def roda(m):
+        R = guardrails.Res(); guardrails.checa_fixado_por_rede(R, m); return R.itens
+    assert _falhas(roda({"comentario_fixado": "What would you do?", "comentario_fixado_pt": " what would you do? "}))
+    assert not _falhas(roda({"comentario_fixado": "What would you do?", "comentario_fixado_pt": "O que você faria?"}))
+    assert roda({"comentario_fixado": "x"}) == []        # sem versão PT (dia EN): nada a comparar
+
+
 if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):

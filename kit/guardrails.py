@@ -508,6 +508,17 @@ def le_aval(dia, pilar, raiz=None):
     return None
 
 
+def checa_fixado_por_rede(R, meta):
+    """E4 (AN6, backlog 17/12): a chamada final é uma gaveta por rede; comentario_fixado (EN, YouTube) e comentario_fixado_pt
+    iguais é cópia sem adaptar o idioma: FALHA."""
+    a, b = (meta.get("comentario_fixado") or "").strip(), (meta.get("comentario_fixado_pt") or "").strip()
+    if a and b:
+        if a.lower() == b.lower():
+            R.falha("fixado_por_rede", "comentario_fixado e comentario_fixado_pt são iguais: escreva cada um no idioma da rede (AN6)")
+        else:
+            R.ok("fixado_por_rede", "EN e PT diferentes")
+
+
 def checa_aval(R, pasta, pilar, meta, raiz=None):
     """A6 + A7 (backlog 15/12; docs/diretor/aval/README.md; PAUTAS.md 12/12).
     A6: tema com status `troca` no aval do dia não pode ser produzido (FALHA), a menos que meta.aval_troca_atendida = true
@@ -668,6 +679,7 @@ def checa(pasta, pilar=None):
         (R.falha if "sem #PipoPop" in msgs or "nem todas" in " ".join(msgs) else (R.aviso if msgs else R.ok))("hashtags", "; ".join(msgs) or " ".join(tags))
     com = meta.get("comentario_fixado", "")
     (R.ok if com else R.falha)("comentario_fixado", com or "vazio")
+    checa_fixado_por_rede(R, meta)
     texto = " ".join([tit, desc, com]).lower()
     for g in GENERICOS:
         if g in texto:
