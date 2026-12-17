@@ -5,7 +5,7 @@
   "via": "pendente_api",
   "horario": "2026-12-17T18:03:00-03:00",
   "video": "upload.mp4",
-  "motivo": "Buffer: limite de 1 post de YouTube por dia (LimitReachedError em 16/12); o Órion local sobe pela API"
+  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia"
  },
  "ig_fb": {
   "publicado": false,
