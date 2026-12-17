@@ -78,6 +78,17 @@ def test_bloco_idioma_pt_exige_experimento_idioma():
         assert bool(_falhas(R.itens)) == falha, (nome, meta)
 
 
+def test_so_um_longo_por_semana():
+    """E3 (17/12): 2026-12-15 (terça) já tem longo; 2026-12-17 é a mesma semana ISO, 2026-12-22 é a seguinte."""
+    r = tempfile.mkdtemp()
+    for n in ("2026-12-15_LC", "2026-12-17_LH", "2026-12-22_LC", "2026-12-17_M"):
+        os.makedirs(os.path.join(r, n))
+    def roda(n):
+        R = guardrails.Res(); guardrails.checa_longo_semana(R, os.path.join(r, n)); return R.itens
+    assert _falhas(roda("2026-12-17_LH")) and _falhas(roda("2026-12-15_LC"))
+    assert not _falhas(roda("2026-12-22_LC")) and not roda("2026-12-17_M")
+
+
 if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):

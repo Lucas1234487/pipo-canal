@@ -314,11 +314,32 @@ def _tipo_longo(pasta):
     return m.group(1) if m else "LH"
 
 
+def checa_longo_semana(R, pasta):
+    """E3 (backlog 17/12; decisão do Lucas 12/12: 1 longo por semana): FALHA se outra pasta de longo (_LH/_LC/_LK) cai na mesma
+    semana ISO desta."""
+    nome = os.path.basename(os.path.normpath(pasta))
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_L[HCK]$", nome)
+    if not m:
+        return
+    sem = datetime.fromisoformat(m.group(1)).isocalendar()[:2]
+    pai = os.path.dirname(os.path.abspath(pasta))
+    outros = []
+    for irmao in sorted(os.listdir(pai)) if os.path.isdir(pai) else []:
+        mm = re.match(r"(\d{4}-\d{2}-\d{2})_L[HCK]$", irmao)
+        if mm and irmao != nome and datetime.fromisoformat(mm.group(1)).isocalendar()[:2] == sem:
+            outros.append(irmao)
+    if outros:
+        R.falha("longo_semana", f"já existe longo na mesma semana ({', '.join(outros)}): máx. 1 por semana (Lucas 12/12)")
+    else:
+        R.ok("longo_semana", "1º longo da semana")
+
+
 def checa_longo(pasta, R=None):
     """Portão do longo. Mesmo espírito do `checa` dos shorts (veto, arquivos, vídeo, meta, fontes, idioma), com os números do longo:
     16:9 1920x1080 (compilado 1080x1920), 8 a 12 min, <= 95 MB, 4 a 6 capítulos, licenças da mídia pronta validadas, decupagem de longo válida."""
     R = R or Res()
     tipo = _tipo_longo(pasta); L = LIMITES_LONGO
+    checa_longo_semana(R, pasta)
     if os.path.exists(os.path.join(pasta, "segurar.json")):
         R.falha("veto", "segurar.json presente: o Lucas vetou, não agendar")
     for f in ["upload.mp4", "upload_pt.mp4", "meta.json", "fatos.md", "qa_claude.md", "capitulos.json"]:
