@@ -68,6 +68,16 @@ def test_pipo_charme_so_um_por_semana():
     assert not _falhas(_roda(r2, "2026-12-20_H", {"pipo_charme": True}))
 
 
+def test_bloco_idioma_pt_exige_experimento_idioma():
+    """E2 (17/12): 2026-12-18 é bloco PT do E-IDIOMA; 2026-12-20 é bloco EN; antes de 18/12 não cobra."""
+    for nome, meta, falha in [("2026-12-18_C", {}, True), ("2026-12-18_C", {"experimento_idioma": "en"}, True),
+                              ("2026-12-18_C", {"experimento_idioma": "pt"}, False), ("2026-12-20_C", {}, False),
+                              ("2026-12-15_C", {}, False)]:
+        R = guardrails.Res()
+        guardrails.checa_bloco_idioma(R, os.path.join(tempfile.mkdtemp(), nome), meta)
+        assert bool(_falhas(R.itens)) == falha, (nome, meta)
+
+
 if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):

@@ -538,6 +538,20 @@ def checa_aval(R, pasta, pilar, meta, raiz=None):
             R.ok("pipo_charme", "ok do Lucas no aval; 1º da semana")
 
 
+def checa_bloco_idioma(R, pasta, meta):
+    """E2 (backlog 17/12; auditoria 12/12 item 5): pasta de um dia de bloco PT do E-IDIOMA (idioma.bloco_idioma) tem de gravar
+    meta.experimento_idioma == "pt"; sem isso o vídeo entra sujo na comparação PT x EN. Vale a partir de 2026-12-18
+    (as pastas anteriores já estão publicadas)."""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
+    if not m or m.group(1) < "2026-12-18" or idioma.bloco_idioma(m.group(1)) != "pt":
+        return
+    v = meta.get("experimento_idioma") if isinstance(meta, dict) else None
+    if v == "pt":
+        R.ok("experimento_idioma", "dia de bloco PT marcado")
+    else:
+        R.falha("experimento_idioma", f'{m.group(1)} é dia de bloco PT do E-IDIOMA: grave meta.experimento_idioma = "pt" (está {v!r})')
+
+
 def checa(pasta, pilar=None):
     R = Res()
     nome = os.path.basename(os.path.normpath(pasta))
@@ -609,6 +623,7 @@ def checa(pasta, pilar=None):
         except Exception as e:
             R.falha("meta.json", f"JSON inválido: {e}")
     checa_aval(R, pasta, pilar, meta)
+    checa_bloco_idioma(R, pasta, meta)
     tit = meta.get("titulo", "")
     desc = meta.get("descricao", "")
     if not tit:
