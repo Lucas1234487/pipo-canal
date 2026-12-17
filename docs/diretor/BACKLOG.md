@@ -30,7 +30,7 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [x] E2 (17/12, 2fb6b62). E-IDIOMA: guardrails dá FALHA em dia de bloco PT sem `meta.experimento_idioma == "pt"` (data >= 2026-12-18).
 - [x] E3 (17/12, 0376dff). Bloquear 2º longo na mesma semana ISO (guardrails.checa_longo), com teste.
 - [x] E4 (17/12, b15e1c4). AN6: guardrails dá FALHA se `comentario_fixado` PT e EN forem iguais.
-- [x] E5 (17/12, COMMIT). Janela do Chrome grava `janela.<passo>: data` no agendado.json e o vigia (tem_trabalho) avisa `publicado:false` há mais de 24 h.
+- [x] E5 (17/12, 57103e7). Janela do Chrome grava `janela.<passo>: data` no agendado.json e o vigia (tem_trabalho) avisa `publicado:false` há mais de 24 h.
 
 ## D. Depende do Lucas
 - [ ] D1. Meta API para PUBLICAR: o token atual não tem instagram_content_publish nem pages_manage_posts. O Lucas gera um token novo com essas permissões; aí o fallback IG/FB sai pela API da Meta, não pelo Buffer.
