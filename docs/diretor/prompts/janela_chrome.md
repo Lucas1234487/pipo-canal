@@ -25,6 +25,7 @@ Chrome ou da API local, nesta ordem, e para 55 minutos depois de COMEÇAR (se a 
    `Spot the clue`, `Long videos`): crie a playlist pública quando sair o 1º vídeo público da série e adicione cada
    episódio novo; (3) confira se o comentário fixado tem o convite a se inscrever (textos_por_rede.md).
 5. **Stayed / retenção** do Studio dos shorts com 48 h ou mais, para dados/metricas (o G6 precisa).
+5b. **Carimbo por passo (E5)**: ao terminar cada passo numa pasta, grave no agendado.json `"janela": {"<passo>": "AAAA-MM-DD"}` (ex.: `"1"`, `"3"`, `"3b"`, `"4c"`). O vigia (`kit/tem_trabalho.py`) lista como ATRASADO >24h toda pasta de 2 dias ou mais atrás com YouTube sem id ou IG/FB `publicado:false`.
 6. Uma linha no handover do dia: o que fez, o que ficou.
 
 Nunca: publicar o que tem `segurar.json`, digitar senha, aceitar termos, clicar em "excluir". Chrome fechado ou sem a

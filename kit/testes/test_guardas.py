@@ -94,6 +94,17 @@ def fila_fake(pastas, trava=None):
     return f
 
 
+def test_nao_publicado_atrasado_mais_de_24h():
+    """E5 (17/12): pasta de 3 dias atrás com pendente_api continua na triagem, marcada atrasado_24h; a de ontem não."""
+    f = fila_fake({"2026-12-14_C": False, "2026-12-16_C": False, "2026-12-01_C": False})
+    for n in ("2026-12-14_C", "2026-12-16_C", "2026-12-01_C"):
+        json.dump({"youtube": {"via": "pendente_api"}}, open(os.path.join(f, n, "agendado.json"), "w"))
+    r = tem_trabalho.triagem(f, datetime(2026, 12, 17, 12, 0))
+    por = {x["pasta"]: x for x in r["publicar"]}
+    assert por["2026-12-14_C"]["atrasado_24h"] is True and por["2026-12-16_C"]["atrasado_24h"] is False
+    assert "2026-12-01_C" not in por          # fora da janela de 7 dias
+
+
 def test_vigia_noite_sem_trabalho():
     # sáb 28/11 20:23: slots de hoje já passaram; amanhã (D+1) está inteiro na fila -> nada
     r = tem_trabalho.triagem(fila_fake({f"2026-11-29_{p}": True for p in "MCH"}), datetime(2026, 11, 28, 20, 23))
