@@ -16,9 +16,14 @@
  },
  "ig_fb": {
   "publicado": false,
-  "motivo": "janela falhou: upload de arquivo pelo Chrome negado pelo classificador do modo auto (Undermining Oversight), 15/12 12:12",
-  "horario": "2026-12-15T11:00:00-03:00",
-  "video": "upload_pt.mp4"
+  "via": "buffer_fallback",
+  "horario": "2026-12-17T11:20:00-03:00",
+  "video": "upload_pt.mp4",
+  "ids": {
+   "instagram": "6b23e263eec4f32944cd1d9c",
+   "facebook": "6b23e269eec4f32944cd1da5"
+  },
+  "status": "agendado (buffer, vigia 17/12)"
  },
  "faixa_adicional_youtube": {
   "publicada": false,
@@ -29,5 +34,7 @@
  "youtube_buffer_antigo": {
   "via": "pendente_api",
   "horario": "2026-12-15T11:00:00-03:00"
- }
+ },
+ "upload_sha256": "7bb0f11d122c7e2df1f52cb67db204c621424cfb297facbbc17b1ad6f4a9abfb",
+ "upload_pt_sha256": "a6ca55627142068f9d0c63699062efebfe443d7eebf95a157961496f55e4b454"
 }
