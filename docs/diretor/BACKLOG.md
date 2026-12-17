@@ -29,7 +29,7 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [-] E1 (17/12, não feito de propósito: `pipo.reacao` é texto livre em todos os vídeos e docs; lista fechada reprovaria tudo e muda formato; fica para decisão do Lucas). P1: decupagem.py exige `pipo.reacao` em lista fechada (duvida/aproxima/espanta) só para vídeos com data >= 2026-12-18.
 - [x] E2 (17/12, 2fb6b62). E-IDIOMA: guardrails dá FALHA em dia de bloco PT sem `meta.experimento_idioma == "pt"` (data >= 2026-12-18).
 - [x] E3 (17/12, 0376dff). Bloquear 2º longo na mesma semana ISO (guardrails.checa_longo), com teste.
-- [x] E4 (17/12, COMMIT). AN6: guardrails dá FALHA se `comentario_fixado` PT e EN forem iguais.
+- [x] E4 (17/12, b15e1c4). AN6: guardrails dá FALHA se `comentario_fixado` PT e EN forem iguais.
 - [ ] E5. Janela do Chrome grava `janela.<passo>: data` no agendado.json e o vigia (tem_trabalho) avisa `publicado:false` há mais de 24 h.
 
 ## D. Depende do Lucas
