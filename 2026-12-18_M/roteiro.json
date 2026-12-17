@@ -1,0 +1,188 @@
+{
+ "lang": "en",
+ "pilar": "M",
+ "formato": "polemica",
+ "abertura": "A2",
+ "voz": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "voz_pt": "pt-BR-ThalitaMultilingualNeural",
+ "rate_pt": "+6%",
+ "pitch_pt": "+2Hz",
+ "voz_motivo": "Family feud over a date, light and fast: Brian is the casual friend refereeing the living room (VOZES: cotidiano, humor). Yesterday's M was Andrew, 17_H Ava, 16_M Emma. Not a series short, so the fixed narrator (Andrew/Antonio) is not required. PT: Thalita (light everyday), not used on 17/12; the PT lines have no English word, so her phonetic switch does not bite.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "hq_quadrinho",
+ "estilos_candidatos": [
+  "hq_quadrinho",
+  "massinha"
+ ],
+ "estilo_motivo": "A family tug-of-war over the tree reads as a comic-book showdown: panels for the three teams (DEC 26 / JAN 6 / FEB 2), POW on the poll number, speed lines when the tree is dragged. Chosen blind by kit2d/estilos/escolher.py against massinha. Last hq_quadrinho M was 14/12 (not the previous M, which was papel_recortado).",
+ "acessorio_pipo": "capuz_heroi (default of hq_quadrinho, existing in kit2d/estilos/acessorios.py; no new code)",
+ "lugar": "sala_natal (biblioteca fixa, kit2d/misto_cen.py) drawn in hq_quadrinho: living room with a decorated tree, front door, wall calendar",
+ "tema": "When does the Christmas tree come down? Real yearly household fight (AN4b, culture/custom): team Dec 26 ('it's over') x team Jan 6 (the Twelve Days; 'earlier is bad luck') x team February (medieval England kept Christmas until Feb 2). In a Bob Vila social-media poll (2023, informal): 16% right after Christmas, 61% around Epiphany, 21% through end of January, 2% all year. No winner.",
+ "titulo": "Your tree comes down Dec 26 or Jan 6?",
+ "titulo_pt": "Sua árvore sai dia 26 ou dia 6?",
+ "template_titulo": "nenhum",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#ChristmasTree",
+  "#TwelveDaysOfChristmas",
+  "#ChristmasDebate"
+ ],
+ "hashtags_pt": [
+  "#shorts",
+  "#PipoPop",
+  "#ArvoreDeNatal",
+  "#DiaDeReis",
+  "#Natal"
+ ],
+ "angulo": "First M with THREE teams instead of two, each with its own date on screen (DEC 26 / JAN 6 / FEB 2); the finta is against the 'sensible' team (the 26th is the small minority in the poll) and the last beat rescues the 'lazy' February team with the oldest rule. Rewatch detail: in frame 0 the wall calendar already has February 2 circled.",
+ "aposta": "evolucao",
+ "pauta": {
+  "tema": "Quando tirar a árvore de Natal: dia 26 x Dia de Reis (6/1) x fevereiro (polêmica de costume, AN4b)",
+  "genero": "would-you-rather",
+  "polemica": true,
+  "tendencia": {
+   "fonte": "aval docs/diretor/aval/2026-12-18.md linha M (pendente = usar); Bob Vila poll (31/10/2023); Sinclair/WJLA 18/12/2024 'How long should you leave your Christmas decorations up?'; Yahoo/Countryfile pieces on the Twelfth Night superstition every January",
+   "sinal": "sazonal: a pergunta 'when to take down the tree' volta à mídia dos EUA e do Reino Unido toda semana pós-Natal (Sinclair em dezenas de afiliadas em 18/12/2024; Yahoo, AOL, Countryfile); publicado em 18/12, uma semana antes da briga"
+  },
+  "prova_crenca": {
+   "tipo": "enquete + ditado",
+   "numero": "61% esperam a Epifania e 16% tiram logo depois do Natal (enquete Bob Vila no Facebook/Instagram, 2023, amostra não informada); superstição 'tirar antes do Dia de Reis dá azar' citada por Wikipedia (Twelfth Night) e Countryfile",
+   "link": "https://www.bobvila.com/articles/when-to-put-up-and-take-down-christmas-decorations/"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem": "the relative who drags the tree out at 7 a.m. on December 26th",
+  "pra_quem_manda": "the relative who drags the tree out at 7 a.m. on December 26th (and the one who won't let anyone touch it before January 6th)",
+  "pedido_pipo": "back in the frame-0 framing, Pipo stands on the rug between dad (pulling the tree to the door) and grandma (holding it back), looks at one, then the other, crosses her arms and taps her chin ('hmm'); screen: 'Dec 26, Jan 6 or Feb 2?'; then the signature (pula + pisca + estouro)",
+  "detalhe_rever": "in frame 0 the wall calendar behind grandma already has FEBRUARY 2 circled in red: the third team (the one the last beat rescues) is on screen from the first second"
+ },
+ "motor_gancho": "dilema (cartão would-you-rather: 'pick a side') + contradição de datas na 2ª pessoa ('Your tree comes down the 26th. Or the 6th.')",
+ "story_loop": [
+  {
+   "em_jogo": "whose rule wins in your house: the tree out on Dec 26th, or not before Jan 6th",
+   "grande_pergunta": "26th or 6th: which side is right?",
+   "finta": "team 26th looks like the sensible, normal choice (Christmas is over, sweep up)",
+   "paga": "in one poll only 16% do that; 61% wait for Jan 6th because of the Twelve Days (official since 567), and even the 'lazy' February team has the oldest rule (medieval England: Feb 2): nobody is wrong",
+   "novo_gancho": "'So nobody's wrong. Which means, at your house,' -> 'Your tree comes down the twenty-sixth. Or the sixth. Pick a side.'",
+   "ate_s": 25
+  }
+ ],
+ "loop": [
+  "So nobody's wrong. Which means, at your house,",
+  "Your tree comes down the twenty-sixth. Or the sixth. Pick a side."
+ ],
+ "tela_final": {
+  "en": "Dec 26, Jan 6 or Feb 2?",
+  "pt": "Dia 26, Dia de Reis ou 2 de fevereiro?"
+ },
+ "textos_tela": [
+  {
+   "quando": "linha 1 (quadro 0, entra em <= 0,3 s)",
+   "en": "DEC 26 vs JAN 6",
+   "pt": "DIA 26 x DIA 6",
+   "sub": "26/12 x 06/01"
+  },
+  {
+   "quando": "linha 2",
+   "en": "TEAM DEC 26",
+   "pt": "TIME DO DIA 26"
+  },
+  {
+   "quando": "linha 3 (pico, POW)",
+   "en": "ONLY 16%",
+   "pt": "SÓ 16%",
+   "sub": "one poll, 2023 / numa enquete dos EUA, 2023"
+  },
+  {
+   "quando": "linha 4",
+   "en": "61%: JAN 6",
+   "pt": "61%: DIA DE REIS"
+  },
+  {
+   "quando": "linha 5",
+   "en": "12 DAYS · SINCE 567",
+   "pt": "12 DIAS · DESDE 567"
+  },
+  {
+   "quando": "linha 6",
+   "en": "FEB 2: MEDIEVAL ENGLAND",
+   "pt": "2 DE FEVEREIRO: INGLATERRA MEDIEVAL"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "en": "Dec 26, Jan 6 or Feb 2?",
+   "pt": "Dia 26, Dia de Reis ou 2 de fevereiro?"
+  }
+ ],
+ "unidades": "sem medida nem dinheiro: só datas e porcentagens. Datas em EN no formato dos EUA (DEC 26, JAN 6) com a forma dia/mês como 'sub' apagada no quadro 0 (26/12 x 06/01); na versão PT, datas por extenso.",
+ "musica": "cama instrumental natalina leve, sem voz (ambiente de árvore: sininhos/caixinha de música), baixa sob a narração; no FB, sugestão do produtor pela regra de 15/12",
+ "cast_previsto": [
+  "dad (adult, pajamas and slippers, 7 a.m., determined face, dragging the decorated tree toward the front door by the trunk)",
+  "grandma (adult, cardigan, holding the tree back by the top branches, shocked face, shaking her head)",
+  "uncle (adult, on the sofa, still in a Christmas sweater, half asleep: the February team, wakes up only in line 6)",
+  "pipo (never speaks; capuz_heroi)"
+ ],
+ "lines": [
+  {
+   "text": "Your tree comes down the twenty-sixth. Or the sixth. Pick a side.",
+   "pause": 0.1,
+   "shot": "FRAME 0, comic-book living room at dawn, speed lines: dad in pajamas drags the fully decorated tree toward the front door, ornaments swinging; grandma clings to the top branches, eyes huge, mouth open; tug-of-war mid-air; wall calendar behind grandma with FEBRUARY 2 circled in red (rewatch detail); Pipo on the rug between them, eyebrow down, side-eye, half step back (doubts); screen 'DEC 26 vs JAN 6' in by 0.3 s"
+  },
+  {
+   "text": "So team twenty-sixth sweeps the needles.",
+   "pause": 0.1,
+   "shot": "hard cut, panel: dad, proud, broom in hand, sweeping a pile of needles out the front door, empty corner where the tree was; 'TEAM DEC 26'; Pipo leans in, head tilted, still skeptical"
+  },
+  {
+   "text": "But in one poll, just sixteen percent did.",
+   "pause": 0.1,
+   "shot": "POW panel: a giant comic poll bar slams in, the DEC 26 bar tiny; 'ONLY 16%' with small sub 'one poll, 2023'; dad's broom freezes, jaw drops; Pipo's eyes go huge, treme, POPS into popcorn on 'sixteen' (peak ~9 s)"
+  },
+  {
+   "text": "Sixty-one percent wait for January sixth. Grandma says earlier is bad luck.",
+   "pause": 0.1,
+   "shot": "panel: grandma triumphant, pulls the tree back inside, wagging a finger, a comic balloon over her with a broken mirror icon and 'BAD LUCK!' (light gag, no horror); the JAN 6 bar shoots up; '61%: JAN 6'; popcorn Pipo hops onto the bar, head tilted"
+  },
+  {
+   "text": "Why? Christmas has twelve days, official since 567.",
+   "pause": 0.1,
+   "shot": "panel: a comic scroll unrolls across the living room with twelve little gift boxes in a row, counting from Dec 25 to Jan 6; '12 DAYS · SINCE 567'; Pipo counts the boxes on her fingers, approaching"
+  },
+  {
+   "text": "But team February isn't lazy: medieval England kept Christmas till February second.",
+   "pause": 0.1,
+   "shot": "panel: the uncle on the sofa in the Christmas sweater opens one eye and smirks; behind him a comic 'flashback' frame of a medieval English feast hall still decorated with greenery, calendar page FEB 2; 'FEB 2: MEDIEVAL ENGLAND'; Pipo gasps, points at the circled calendar on the wall"
+  },
+  {
+   "text": "So nobody's wrong. Which means, at your house,",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing: dad pulling the tree to the door, grandma holding it back, uncle on the sofa; Pipo on the rug between them looks at dad, then grandma, crosses her arms, taps her chin ('hmm'); screen 'Dec 26, Jan 6 or Feb 2?'; signature pula + pisca + estouro in the same corner; hard cut to frame 0"
+  }
+ ],
+ "juiz_1a_passada": {
+  "1": "SIM (data na 1ª frase depois de 'Your tree'; gancho do aval)",
+  "2": "SIM",
+  "3": "SIM (pico 'sixteen' ~9,3 s)",
+  "4": "SIM",
+  "5": "SIM",
+  "6": "NÃO na 1ª passada ('Earlier is bad luck' atribuía a crença aos 61%); revisado para 'Grandma says earlier is bad luck.' -> SIM",
+  "7": "SIM",
+  "8": "SIM",
+  "revisoes": 1,
+  "arquivo": "juiz.md"
+ }
+}

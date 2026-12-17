@@ -1,0 +1,106 @@
+{
+ "lang": "pt",
+ "modelo": "small",
+ "suspeitas": 13,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Sua árvore sai dia vinte e seis. Ou dia seis. Escolha um lado.",
+   "ouvido": "Sua árvore sai dia 26 ou dia 6. Escolha um lado.",
+   "suspeitas": [
+    {
+     "palavra": "vinte",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "Aí o time do vinte e seis desmonta tudo cedinho.",
+   "ouvido": "Aí, o time do 26 desmonta tudo cedinho.",
+   "suspeitas": [
+    {
+     "palavra": "vinte",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "Mas numa enquete, só dezesseis por cento fizeram.",
+   "ouvido": "Mas numa enquete, só 16% fizeram.",
+   "suspeitas": [
+    {
+     "palavra": "dezesseis",
+     "ouvido": ""
+    },
+    {
+     "palavra": "por",
+     "ouvido": ""
+    },
+    {
+     "palavra": "cento",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "Sessenta e um por cento esperam o Dia de Reis. A vó jura: antes dá azar.",
+   "ouvido": "61% esperam o dia de reis. A voz jura, antes da azar.",
+   "suspeitas": [
+    {
+     "palavra": "sessenta",
+     "ouvido": ""
+    },
+    {
+     "palavra": "e",
+     "ouvido": ""
+    },
+    {
+     "palavra": "por",
+     "ouvido": ""
+    },
+    {
+     "palavra": "cento",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Por quê? O Natal tem doze dias, desde o ano 567.",
+   "ouvido": "porque o Natal tem 12 dias desde o ano 567.",
+   "suspeitas": [
+    {
+     "palavra": "que",
+     "ouvido": "porque"
+    },
+    {
+     "palavra": "doze",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "E fevereiro? Na Inglaterra medieval, o Natal ia até dois de fevereiro.",
+   "ouvido": "e Fevereiro na Inglaterra Medieval. O Natal ia até 2 de Fevereiro.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "Ou seja, ninguém está errado. E na sua casa,",
+   "ouvido": "Ou seja, ninguém está errado e na sua casa.",
+   "suspeitas": []
+  }
+ ]
+}

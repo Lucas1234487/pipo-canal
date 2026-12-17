@@ -1,0 +1,1444 @@
+{
+ "paleta": "pessego",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T1 Your tree comes down the twenty-sixth. Or the sixth. Pick a side.",
+   "sala_eua": true,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_fev",
+     "x": 0.1991,
+     "y": 0.4479,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "mes": {
+      "en": "FEB",
+      "pt": "FEV"
+     },
+     "sombra": false
+    },
+    {
+     "id": "porta",
+     "tipo": "porta",
+     "x": 0.8333,
+     "y": 0.5312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "abre": 0.9,
+     "dentro": "#DCEBFA",
+     "sombra": false
+    },
+    {
+     "id": "arvore",
+     "tipo": "arvore_natal",
+     "x": 0.5,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.2,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 0.004
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "altura": 500,
+     "luzes": 1.0,
+     "rot": -22,
+     "sombra": false
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6787,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.003
+      }
+     ],
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#9AA3B5",
+     "sapato": "#4A3A3A",
+     "manga": "longa",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_e": [
+      215,
+      -290
+     ],
+     "mao_d": [
+      185,
+      -320
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6717,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#7A4B2A",
+     "estampa": "listras",
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      -40
+     ],
+     "mao_d": [
+      -170,
+      -80
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.8296,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.6,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.4
+      }
+     ],
+     "sobrancelha": -0.4,
+     "boca": "reta",
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "t0_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2231,
+     "texto": {
+      "en": "DEC 26 vs JAN 6",
+      "pt": "DIA 26 x DIA 6"
+     },
+     "tam": 49,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E63946",
+     "sub": {
+      "en": "26/12 vs 06/01",
+      "pt": ""
+     }
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 4.47,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T2 So team twenty-sixth sweeps the needles.",
+   "sala_eua": true,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_fev",
+     "x": 0.1991,
+     "y": 0.4479,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "mes": {
+      "en": "FEB",
+      "pt": "FEV"
+     },
+     "sombra": false
+    },
+    {
+     "id": "porta",
+     "tipo": "porta",
+     "x": 0.8333,
+     "y": 0.5312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "abre": 0.9,
+     "dentro": "#DCEBFA",
+     "sombra": false
+    },
+    {
+     "id": "canto_vazio",
+     "tipo": "agulhas",
+     "x": 0.3056,
+     "y": 0.8156,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "n": 0,
+     "u": 0.35,
+     "sombra": false
+    },
+    {
+     "id": "agulhas",
+     "tipo": "agulhas",
+     "x": 0.6481,
+     "y": 0.8167,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.97,
+       "faz": "muda",
+       "prop": "u",
+       "para": 0.0,
+       "dur": 1.6
+      },
+      {
+       "em": 4.97,
+       "faz": "move",
+       "para": [
+        0.8333,
+        0.8167
+       ],
+       "dur": 1.6
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "n": 40,
+     "u": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.6481,
+     "y": 0.6717,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#7A4B2A",
+     "estampa": "listras",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "mao_e": [
+      90,
+      -20
+     ],
+     "mao_d": [
+      80,
+      -60
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.8296,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.27,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 6,
+       "dur": 0.4
+      }
+     ],
+     "sobrancelha": 0.4,
+     "boca": "reta",
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "vassoura",
+     "tipo": "vassoura",
+     "x": 0.7037,
+     "y": 0.7344,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.87,
+       "faz": "muda",
+       "prop": "rot",
+       "para": -8,
+       "dur": 0.35
+      },
+      {
+       "em": 5.27,
+       "faz": "muda",
+       "prop": "rot",
+       "para": -30,
+       "dur": 0.35
+      },
+      {
+       "em": 5.67,
+       "faz": "muda",
+       "prop": "rot",
+       "para": -8,
+       "dur": 0.35
+      },
+      {
+       "em": 6.07,
+       "faz": "muda",
+       "prop": "rot",
+       "para": -30,
+       "dur": 0.35
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "rot": -22,
+     "sombra": false
+    },
+    {
+     "id": "t1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2231,
+     "texto": {
+      "en": "TEAM DEC 26",
+      "pt": "TIME DO DIA 26"
+     },
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 4.57,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 4.47,
+       "faz": "move",
+       "para": [
+        0.62,
+        0.2231
+       ],
+       "dur": 2.51
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E63946"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 4.47,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 2.51
+    },
+    {
+     "em": 4.47,
+     "faz": "pan",
+     "para": [
+      0.62,
+      0.5
+     ],
+     "dur": 2.51
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 6.98,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T3 But in one poll, just sixteen percent did.",
+   "sala_eua": true,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "porta",
+     "x": 0.8889,
+     "y": 0.5312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "abre": 0.9,
+     "dentro": "#DCEBFA",
+     "sombra": false
+    },
+    {
+     "id": "placar",
+     "tipo": "placar_enquete",
+     "x": 0.4352,
+     "y": 0.4844,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.19,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 8.19,
+       "faz": "muda",
+       "prop": "v1",
+       "para": 0.14,
+       "dur": 0.5
+      },
+      {
+       "em": 8.19,
+       "faz": "muda",
+       "prop": "pow",
+       "para": 1.0,
+       "dur": 0.3
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "titulo": {
+      "en": "POLL",
+      "pt": "ENQUETE"
+     },
+     "v1": 0.0,
+     "v2": 0.0,
+     "v3": 0.0,
+     "pct1": "16%",
+     "pct2": "",
+     "pct3": "",
+     "pow": 0.0,
+     "rot1": {
+      "en": "DEC 26",
+      "pt": "DIA 26"
+     },
+     "rot2": {
+      "en": "JAN 6",
+      "pt": "DIA 6"
+     },
+     "rot3": {
+      "en": "FEB 2",
+      "pt": "FEV 2"
+     },
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6717,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#7A4B2A",
+     "estampa": "listras",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq",
+     "mao_e": [
+      -70,
+      40
+     ],
+     "mao_d": [
+      -60,
+      0
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3056,
+     "y": 0.8296,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.59,
+       "faz": "treme",
+       "dur": 0.65,
+       "forca": 0.008
+      },
+      {
+       "em": 8.54,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "vassoura",
+     "tipo": "vassoura",
+     "x": 0.6389,
+     "y": 0.724,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "rot": -6,
+     "sombra": false
+    },
+    {
+     "id": "t2_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2154,
+     "texto": {
+      "en": "ONLY 16%",
+      "pt": "SÓ 16%"
+     },
+     "tam": 49,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 8.19,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 6.98,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2248
+       ],
+       "dur": 2.69
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#7A3FA0",
+     "sub": {
+      "en": "one poll, 2023",
+      "pt": "numa enquete dos EUA, 2023"
+     }
+    }
+   ],
+   "acoes": [
+    {
+     "em": 6.98,
+     "faz": "zoom",
+     "para": 1.45,
+     "dur": 2.69
+    },
+    {
+     "em": 6.98,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.48
+     ],
+     "dur": 2.69
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 9.67,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T4 Sixty-one percent wait for January sixth. Grandma says earlier is bad luck.",
+   "sala_eua": true,
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_fev",
+     "x": 0.1991,
+     "y": 0.4062,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "mes": {
+      "en": "FEB",
+      "pt": "FEV"
+     },
+     "sombra": false
+    },
+    {
+     "id": "placar",
+     "tipo": "placar_enquete",
+     "x": 0.7037,
+     "y": 0.4688,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.87,
+       "faz": "muda",
+       "prop": "v2",
+       "para": 0.85,
+       "dur": 0.9
+      },
+      {
+       "em": 10.57,
+       "faz": "muda",
+       "prop": "pct2",
+       "para": "61%",
+       "dur": 0.01
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "titulo": {
+      "en": "POLL",
+      "pt": "ENQUETE"
+     },
+     "v1": 0.14,
+     "v2": 0.0,
+     "v3": 0.0,
+     "pct1": "16%",
+     "pct2": "",
+     "pct3": "",
+     "rot1": {
+      "en": "DEC 26",
+      "pt": "DIA 26"
+     },
+     "rot2": {
+      "en": "JAN 6",
+      "pt": "DIA 6"
+     },
+     "rot3": {
+      "en": "FEB 2",
+      "pt": "FEV 2"
+     },
+     "sombra": false
+    },
+    {
+     "id": "arvore",
+     "tipo": "arvore_natal",
+     "x": 0.5463,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 9.87,
+       "faz": "treme",
+       "dur": 1.5,
+       "forca": 0.002
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "altura": 500,
+     "luzes": 1.0,
+     "rot": -4,
+     "sombra": false
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.3056,
+     "y": 0.6787,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.93,
+       "faz": "pula",
+       "altura": 0.01,
+       "som": null
+      }
+     ],
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#9AA3B5",
+     "sapato": "#4A3A3A",
+     "manga": "longa",
+     "pose": "apontando",
+     "aponta_para": [
+      0.5,
+      -1.0
+     ],
+     "expressao": "feliz",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.6852,
+     "y": 0.8385,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.27,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      },
+      {
+       "em": 11.47,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "balao_bad",
+     "tipo": "balao_hq",
+     "x": 0.2778,
+     "y": 0.4583,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.83,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "modo": "fala",
+     "conteudo": "espelho",
+     "texto": {
+      "en": "BAD LUCK!",
+      "pt": "DÁ AZAR!"
+     },
+     "sombra": false,
+     "alpha": 1.0
+    },
+    {
+     "id": "t3_0",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.2231,
+     "texto": {
+      "en": "61%: JAN 6",
+      "pt": "61%: DIA DE REIS"
+     },
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 9.87,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.67,
+       "faz": "move",
+       "para": [
+        0.45,
+        0.2231
+       ],
+       "dur": 5.12
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#2A6FDB"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.67,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 5.12
+    },
+    {
+     "em": 9.67,
+     "faz": "pan",
+     "para": [
+      0.45,
+      0.5
+     ],
+     "dur": 5.12
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 14.79,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T5 Why? Christmas has twelve days, official since 567.",
+   "sala_eua": true,
+   "zoom": 1.2,
+   "cx": 0.45,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "arvore",
+     "tipo": "arvore_natal",
+     "x": 0.1852,
+     "y": 0.6756,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "altura": 500,
+     "luzes": 1.0,
+     "rot": 0,
+     "sombra": false
+    },
+    {
+     "id": "porta",
+     "tipo": "porta",
+     "x": 0.8519,
+     "y": 0.5312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "abre": 0.5,
+     "dentro": "#DCEBFA",
+     "sombra": false
+    },
+    {
+     "id": "pergaminho",
+     "tipo": "pergaminho_12",
+     "x": 0.5,
+     "y": 0.3958,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.99,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.1
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "u": 0.0,
+     "selo": "567",
+     "sombra": false
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.7407,
+     "y": 0.6787,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#9AA3B5",
+     "sapato": "#4A3A3A",
+     "manga": "longa",
+     "pose": "apontando",
+     "aponta_para": [
+      -0.6,
+      -0.8
+     ],
+     "expressao": "feliz",
+     "olhar": "esq",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.8385,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.21,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      },
+      {
+       "em": 16.56,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "t4_0",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.2,
+     "texto": {
+      "en": "12 DAYS · SINCE 567",
+      "pt": "12 DIAS · DESDE 567"
+     },
+     "tam": 52,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 14.99,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 14.79,
+       "faz": "move",
+       "para": [
+        0.55,
+        0.2
+       ],
+       "dur": 4.85
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.79,
+     "faz": "zoom",
+     "para": 1.2,
+     "dur": 4.85
+    },
+    {
+     "em": 14.79,
+     "faz": "pan",
+     "para": [
+      0.55,
+      0.5
+     ],
+     "dur": 4.85
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 19.64,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T6 But team February isn't lazy: medieval England kept Christmas till February second.",
+   "sala_eua": true,
+   "zoom": 1.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_fev",
+     "x": 0.2315,
+     "y": 0.5156,
+     "escala": 1.1,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "mes": {
+      "en": "FEB",
+      "pt": "FEV"
+     },
+     "sombra": false
+    },
+    {
+     "id": "sofa",
+     "tipo": "sofa_manta",
+     "x": 0.4815,
+     "y": 0.8177,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "sombra": false
+    },
+    {
+     "id": "balao_med",
+     "tipo": "balao_hq",
+     "x": 0.5185,
+     "y": 0.4115,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.99,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "objeto solto / na parede",
+     "modo": "pensa",
+     "conteudo": "salao",
+     "texto": {
+      "en": "FEB 2",
+      "pt": "FEV 2"
+     },
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "x": 0.4815,
+     "y": 0.6352,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.09,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz",
+       "dur": 0.1
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "forte",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "morena",
+     "roupa": "#2F7D4F",
+     "calca": "#9AA3B5",
+     "sapato": "#F2F2F2",
+     "estampa": "natal",
+     "manga": "longa",
+     "pose": "sentado",
+     "assento": false,
+     "expressao": "charmoso",
+     "olhar": "camera",
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.2963,
+     "y": 0.8385,
+     "escala": 0.201,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.54,
+       "faz": "pula",
+       "altura": 0.02,
+       "som": null
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "o",
+     "aponta_para": [
+      0.0,
+      -1.0
+     ],
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "t5_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3,
+     "texto": {
+      "en": "FEB 2: MEDIEVAL ENGLAND",
+      "pt": "2 DE FEVEREIRO: INGLATERRA MEDIEVAL"
+     },
+     "tam": 33,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.16,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 19.64,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.3333
+       ],
+       "dur": 5.23
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#E3A82B"
+    }
+   ],
+   "acoes": [
+    {
+     "em": 19.64,
+     "faz": "zoom",
+     "para": 1.35,
+     "dur": 5.23
+    },
+    {
+     "em": 19.64,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.6
+     ],
+     "dur": 5.23
+    }
+   ],
+   "fundo_estilo": false
+  },
+  {
+   "em": 24.87,
+   "cenario": "sala_natal",
+   "luz": "dia",
+   "paleta": "pessego",
+   "lugar": "sala_natal: sala de uma casa americana na manha de 26/12 (janela com cortina, festao no alto, calendario na parede, porta da frente aberta com neve la fora, tapete)",
+   "liga_com": "T7 So nobody's wrong. Which means, at your house,",
+   "sala_eua": true,
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "calendario_fev",
+     "x": 0.1991,
+     "y": 0.4479,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "mes": {
+      "en": "FEB",
+      "pt": "FEV"
+     },
+     "sombra": false
+    },
+    {
+     "id": "porta",
+     "tipo": "porta",
+     "x": 0.8333,
+     "y": 0.5312,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "abre": 0.9,
+     "dentro": "#DCEBFA",
+     "sombra": false
+    },
+    {
+     "id": "arvore",
+     "tipo": "arvore_natal",
+     "x": 0.5,
+     "y": 0.6604,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "objeto solto / na parede",
+     "altura": 500,
+     "luzes": 1.0,
+     "rot": -22,
+     "sombra": false
+    },
+    {
+     "id": "vo",
+     "tipo": "humano",
+     "x": 0.2778,
+     "y": 0.6787,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "idoso",
+     "corpo": "medio",
+     "cabelo": "coque",
+     "cabelo_cor": "branco",
+     "pele": "clara",
+     "roupa": "#8E2C3A",
+     "calca": "#9AA3B5",
+     "sapato": "#4A3A3A",
+     "manga": "longa",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "mao_e": [
+      215,
+      -290
+     ],
+     "mao_d": [
+      185,
+      -320
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6717,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "media",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#7A4B2A",
+     "estampa": "listras",
+     "pose": "em_pe",
+     "expressao": "esforco",
+     "olhar": "esq",
+     "mao_e": [
+      -150,
+      -40
+     ],
+     "mao_d": [
+      -170,
+      -80
+     ],
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.4815,
+     "y": 0.8385,
+     "escala": 0.201,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "olha",
+       "para": "dir"
+      },
+      {
+       "em": 26.07,
+       "faz": "olha",
+       "para": "camera"
+      },
+      {
+       "em": 26.47,
+       "faz": "gira",
+       "para": -8,
+       "dur": 0.2
+      },
+      {
+       "em": 26.67,
+       "faz": "gira",
+       "para": 8,
+       "dur": 0.2
+      },
+      {
+       "em": 26.87,
+       "faz": "gira",
+       "para": 0,
+       "dur": 0.2
+      },
+      {
+       "em": 26.65,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 26.85,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 26.9,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "boca": "reta",
+     "sobrancelha": 0.8,
+     "acessorio": "capuz_heroi",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "t6_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2231,
+     "texto": {
+      "en": "Dec 26, Jan 6 or Feb 2?",
+      "pt": "Dia 26, Dia de Reis ou 2 de fevereiro?"
+     },
+     "tam": 35,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 25.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true,
+     "fundo": "#1F3A6B"
+    }
+   ],
+   "fundo_estilo": false
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/a-slide-pop-sound/slidepop_0.mp3",
+   0.0,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.2,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   4.8,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   8.4,
+   0.4
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   9.9,
+   0.2
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   12.3,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.79,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   15.5,
+   0.35
+  ],
+  [
+   "assets/sfx/pop-sounds/pop4.ogg",
+   19.64,
+   0.3
+  ],
+  [
+   "assets/sfx/80-cc0-creature-sfx/cute_03.ogg",
+   25.5,
+   0.3
+  ]
+ ],
+ "estilo": "hq_quadrinho"
+}

@@ -1,0 +1,916 @@
+{
+ "pilar": "M",
+ "duracao_s": 27.85,
+ "nota_tempos": "sem timing.json ainda: tempos estimados a 2,8 palavras/s + lead 0,15 + pausas 0,1 ('567' contado como 5 palavras faladas); o produtor retemporiza pelo timing.json EN",
+ "lugar_nota": "lugar único: 'sala_natal' da biblioteca fixa (kit2d/misto_cen.py), desenhado no estilo hq_quadrinho; usar só o fundo (SEM a mesa da ceia do frente_sala_natal, que taparia o centro); a árvore pintada no fundo vira o objeto 'arvore' (adereço móvel). Adereços pequenos novos: vassoura, agulhas, painel da enquete, pergaminho dos 12 dias, balões de HQ, calendário de fevereiro.",
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "cast": [
+  {
+   "id": "pai",
+   "nome": "Dad",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "pijama listrado azul-marinho #2B3A67 e creme, chinelo marrom, cabelo bagunçado",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "vo",
+   "nome": "Grandma",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.95,
+   "roupa": "cardigã vermelho-vinho #8E2C3A, saia cinza, óculos na ponta do nariz, coque branco",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "tio",
+   "nome": "Uncle",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal verde #2F7D4F com rena, calça de moletom cinza, meias",
+   "folha_poses": "folha_modelos.jpg"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela, folhas verdes, capuz de herói (capuz_heroi)",
+   "folha_poses": "folha_modelos.jpg"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.47,
+   "fala": "Your tree comes down the twenty-sixth. Or the sixth. Pick a side.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.5
+     },
+     "estado": "calendário de parede aberto em FEVEREIRO, com o dia 2 circulado em vermelho (detalhe de rever)"
+    },
+    {
+     "id": "porta",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.8
+     },
+     "estado": "porta da frente, aberta, neve lá fora"
+    },
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.15,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "árvore de Natal enfeitada (bolas, pisca-pisca, estrela), inclinada ~20 graus para a direita no cabo de guerra, enfeites balançando; substitui a árvore pintada do fundo do sala_natal"
+    },
+    {
+     "id": "vo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.88
+     },
+     "pose": "puxando_para_tras",
+     "expressao": "chocada",
+     "olhar": "arvore",
+     "estado": "agarrada aos galhos do alto da árvore, os pés escorregando no tapete"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.73,
+      "y": 0.88
+     },
+     "pose": "puxando_para_frente",
+     "expressao": "determinado",
+     "olhar": "porta",
+     "estado": "de pijama listrado e chinelo, puxa a árvore pelo tronco em direção à porta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "pose": "passo_atras",
+     "expressao": "desconfiada",
+     "olhar": "pai",
+     "forma": "espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "DEC 26 vs JAN 6",
+      "pt": "DIA 26 x DIA 6"
+     },
+     "sub": {
+      "en": "26/12 vs 06/01",
+      "pt": ""
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte",
+     "em": 0.0
+    },
+    {
+     "som": "whoosh",
+     "em": 0.2
+    }
+   ],
+   "legenda": {
+    "y": 0.31,
+    "motivo": "parede vazia acima das cabeças, logo abaixo da pílula; o calendário fica em 0,5 à esquerda"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T7 volta a este enquadramento)",
+   "foco_espectador": "o cabo de guerra pela árvore no terço do meio (árvore inclinada, avó chocada à esquerda, pai à direita); detalhe de rever: o calendário com 2 de fevereiro circulado na parede atrás da avó (terço de cima, à esquerda)",
+   "pipo": {
+    "onde": "no tapete, embaixo da árvore, entre os dois (fora do corpo de ambos)",
+    "reacao": "sobrancelha baixa, olhar de lado para o pai, meio passo para trás (duvida)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.47,
+   "fim": 6.98,
+   "fala": "So team twenty-sixth sweeps the needles.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.62,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.8
+     },
+     "estado": "porta da frente, aberta, neve lá fora"
+    },
+    {
+     "id": "agulhas",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "estado": "montinho de agulhas de pinheiro sendo varrido para fora da porta"
+    },
+    {
+     "id": "canto_vazio",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "canto onde estava a árvore, vazio, só a marca redonda da base no tapete"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.88
+     },
+     "pose": "varrendo",
+     "expressao": "orgulhoso",
+     "olhar": "agulhas",
+     "estado": "vassoura na mão, varre as agulhas para fora"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.95
+     },
+     "pose": "inclinada_para_frente",
+     "expressao": "desconfiada",
+     "olhar": "pai",
+     "forma": "espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "TEAM DEC 26",
+      "pt": "TIME DO DIA 26"
+     },
+     "em": 4.65,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vassoura",
+     "em": 4.8
+    }
+   ],
+   "legenda": {
+    "y": 0.31,
+    "motivo": "parede vazia acima da cabeça do pai"
+   },
+   "liga_com": "corte seco; mesma sala, a câmera anda para a direita seguindo o pai rumo à porta (o olho já estava no pai à direita no fim do T1)",
+   "foco_espectador": "o pai varrendo as agulhas para fora (terço do meio, à direita)",
+   "pipo": {
+    "onde": "no tapete, à esquerda, longe do pai",
+    "reacao": "se inclina para a frente, cabeça de lado, ainda desconfiada"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.98,
+   "fim": 9.67,
+   "fala": "But in one poll, just sixteen percent did.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.5,
+     "y": 0.48
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "porta",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.8
+     },
+     "estado": "porta da frente, aberta, neve lá fora"
+    },
+    {
+     "id": "placar_enquete",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.62
+     },
+     "estado": "painel de HQ preso na parede da sala (dentro do lugar, não slide): três barras; DEC 26 minúscula, as outras cobertas; explosão POW atrás"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.88
+     },
+     "pose": "congelado_com_vassoura",
+     "expressao": "boquiaberto",
+     "olhar": "placar_enquete",
+     "estado": "a vassoura parada no ar"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.95
+     },
+     "pose": "treme_estoura",
+     "expressao": "espantada",
+     "olhar": "placar_enquete",
+     "forma": "espiga",
+     "acao": "olhos enormes, treme e ESTOURA em pipoca na palavra 'sixteen' (~8,6 s)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "ONLY 16%",
+      "pt": "SÓ 16%"
+     },
+     "sub": {
+      "en": "one poll, 2023",
+      "pt": "numa enquete dos EUA, 2023"
+     },
+     "em": 8.4,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pow",
+     "em": 8.4
+    },
+    {
+     "som": "estouro",
+     "em": 8.6
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "faixa entre a pílula e o topo do painel; acima do rosto do pai"
+   },
+   "liga_com": "corte seco para a parede ao lado da porta; o pai continua no mesmo lugar (à direita)",
+   "foco_espectador": "a barra minúscula do DEC 26 no painel (terço do meio) e a boca aberta do pai; pico: a Pipo estoura",
+   "pipo": {
+    "onde": "no tapete, à esquerda, longe do pai",
+    "reacao": "olhos enormes, treme, ESTOURA (vira pipoca e fica pipoca até o fim)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.67,
+   "fim": 14.79,
+   "fala": "Sixty-one percent wait for January sixth. Grandma says earlier is bad luck.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.5
+     },
+     "estado": "calendário de parede aberto em FEVEREIRO, com o dia 2 circulado em vermelho (detalhe de rever)"
+    },
+    {
+     "id": "placar_enquete",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.6
+     },
+     "estado": "o mesmo painel de HQ na parede: a barra JAN 6 sobe e passa todas (61%)"
+    },
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.15,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.88
+     },
+     "estado": "a mesma árvore, de volta em pé no lugar, enfeites ainda balançando"
+    },
+    {
+     "id": "vo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.88
+     },
+     "pose": "dedo_em_riste",
+     "expressao": "triunfante",
+     "olhar": "camera",
+     "estado": "arrasta a árvore de volta e balança o dedo; balão de HQ sobre ela com um espelho quebrado e 'BAD LUCK!'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.95
+     },
+     "pose": "pulando",
+     "expressao": "curiosa",
+     "olhar": "placar_enquete",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "61%: JAN 6",
+      "pt": "61%: DIA DE REIS"
+     },
+     "em": 9.95,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    },
+    {
+     "texto": {
+      "en": "BAD LUCK!",
+      "pt": "DÁ AZAR!"
+     },
+     "em": 12.3,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.45
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "swoosh",
+     "em": 9.9
+    },
+    {
+     "som": "plim",
+     "em": 12.3
+    }
+   ],
+   "legenda": {
+    "y": 0.31,
+    "motivo": "parede acima do painel e do balão; longe do rosto da avó"
+   },
+   "liga_com": "a câmera volta para a esquerda acompanhando a barra que sobe e a avó que puxa a árvore de volta",
+   "foco_espectador": "a barra JAN 6 subindo (terço do meio, à direita) e a avó com o balão BAD LUCK! (terço do meio, à esquerda)",
+   "pipo": {
+    "onde": "no tapete, à direita, longe da avó",
+    "reacao": "pipoca pulando, cabeça inclinada para o painel"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 14.79,
+   "fim": 19.64,
+   "fala": "Why? Christmas has twelve days, official since 567.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.2,
+     "x": 0.55,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "pergaminho",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.55
+     },
+     "estado": "pergaminho de HQ se desenrolando pela parede da sala com 12 caixinhas de presente em fila, de 25/12 a 6/1, e '567' num selinho"
+    },
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.15,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.8
+     },
+     "estado": "a árvore de pé no canto, acesa"
+    },
+    {
+     "id": "vo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.88
+     },
+     "pose": "apontando",
+     "expressao": "orgulhosa",
+     "olhar": "pergaminho",
+     "estado": "aponta para o pergaminho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.95
+     },
+     "pose": "contando_nos_dedos",
+     "expressao": "curiosa",
+     "olhar": "pergaminho",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "12 DAYS · SINCE 567",
+      "pt": "12 DIAS · DESDE 567"
+     },
+     "em": 15.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "papel_desenrola",
+     "em": 14.3
+    },
+    {
+     "som": "pop",
+     "em": 15.5
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "faixa de parede entre a pílula e o pergaminho; sem rosto"
+   },
+   "liga_com": "abre o plano: a mesma parede, o pergaminho desenrola a partir do painel do T4",
+   "foco_espectador": "as 12 caixinhas em fila no pergaminho (terço do meio)",
+   "pipo": {
+    "onde": "no tapete, embaixo do pergaminho, longe da avó",
+    "reacao": "se aproxima e conta as caixinhas nos dedos"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 19.64,
+   "fim": 24.87,
+   "fala": "But team February isn't lazy: medieval England kept Christmas till February second.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.5
+     },
+     "estado": "calendário de parede aberto em FEVEREIRO, com o dia 2 circulado em vermelho (detalhe de rever)"
+    },
+    {
+     "id": "sofa",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "sofá da sala, com manta"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.86
+     },
+     "pose": "deitado_no_sofa",
+     "expressao": "sorriso_de_canto",
+     "olhar": "camera",
+     "estado": "de suéter de Natal, abre um olho e sorri de canto"
+    },
+    {
+     "id": "balao_medieval",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.5
+     },
+     "estado": "balão de pensamento de HQ sobre o tio: salão medieval inglês ainda enfeitado com ramos verdes e uma página de calendário FEB 2"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.95
+     },
+     "pose": "apontando_para_cima",
+     "expressao": "espantada",
+     "olhar": "calendario",
+     "forma": "pipoca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FEB 2: MEDIEVAL ENGLAND",
+      "pt": "2 DE FEVEREIRO: INGLATERRA MEDIEVAL"
+     },
+     "em": 19.6,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "plim",
+     "em": 19.6
+    }
+   ],
+   "legenda": {
+    "y": 0.2
+   },
+   "liga_com": "corte para o sofá; a câmera fecha devagar no calendário da parede (chamada de volta do detalhe do T1)",
+   "foco_espectador": "o calendário com o 2 de fevereiro circulado (terço de cima, à esquerda) e o tio no sofá; a Pipo aponta para o calendário",
+   "pipo": {
+    "onde": "no tapete, embaixo do calendário, longe do tio e do sofá",
+    "reacao": "queixo cai e aponta para o calendário circulado"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 24.87,
+   "fim": 27.85,
+   "fala": "So nobody's wrong. Which means, at your house,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3
+   },
+   "lugar": "sala_natal",
+   "luz": "manhã cedo de 26/12, luz fria azulada da janela, abajur quente aceso",
+   "elementos": [
+    {
+     "id": "calendario",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.5
+     },
+     "estado": "calendário de parede aberto em FEVEREIRO, com o dia 2 circulado em vermelho (detalhe de rever)"
+    },
+    {
+     "id": "porta",
+     "tipo": "objeto",
+     "escala": 1.25,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.8
+     },
+     "estado": "porta da frente, aberta, neve lá fora"
+    },
+    {
+     "id": "arvore",
+     "tipo": "objeto",
+     "escala": 1.15,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.88
+     },
+     "estado": "árvore de Natal enfeitada (bolas, pisca-pisca, estrela), inclinada ~20 graus para a direita no cabo de guerra, enfeites balançando; substitui a árvore pintada do fundo do sala_natal"
+    },
+    {
+     "id": "vo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.88
+     },
+     "pose": "puxando_para_tras",
+     "expressao": "chocada",
+     "olhar": "arvore",
+     "estado": "agarrada aos galhos do alto da árvore, os pés escorregando no tapete"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.73,
+      "y": 0.88
+     },
+     "pose": "puxando_para_frente",
+     "expressao": "determinado",
+     "olhar": "porta",
+     "estado": "de pijama listrado e chinelo, puxa a árvore pelo tronco em direção à porta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "pose": "bracos_cruzados",
+     "expressao": "pensativa",
+     "olhar": "camera",
+     "forma": "pipoca",
+     "acao": "olha o pai, depois a avó, cruza os braços e bate no queixo ('hmm'); então pula e pisca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Dec 26, Jan 6 or Feb 2?",
+      "pt": "Dia 26, Dia de Reis ou 2 de fevereiro?"
+     },
+     "em": 25.0,
+     "posicao": {
+      "x": "centro",
+      "y": "alto"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm",
+     "em": 25.5
+    },
+    {
+     "som": "estouro",
+     "em": 26.9
+    }
+   ],
+   "legenda": {
+    "y": 0.72,
+    "motivo": "abaixo dos rostos e acima da Pipo (legenda alinhada ao tempo real)"
+   },
+   "liga_com": "volta ao enquadramento exato do T1 (cabo de guerra pela árvore, calendário na parede)",
+   "foco_espectador": "a Pipo entre o pai e a avó, de braços cruzados (terço de baixo, no meio)",
+   "pipo": {
+    "onde": "no tapete, embaixo da árvore, mesmo ponto do T1, fora do corpo de ambos",
+    "reacao": "olha o pai, depois a avó, cruza os braços e bate no queixo ('hmm')",
+    "gesto_final": "pula e pisca (assinatura F6), com o estouro"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Which means, at your house,' emenda em 'Your tree comes down the twenty-sixth...'; mesmo cenário, câmera, poses do pai e da avó e posição da Pipo do quadro 0; corte seco"
+   }
+  }
+ ]
+}

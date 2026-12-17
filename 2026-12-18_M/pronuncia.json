@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Your tree comes down the twenty-sixth. Or the sixth. Pick a side.",
+   "ouvido": "Your tree comes down the 26th or the 6th. Pick a side.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So team twenty-sixth sweeps the needles.",
+   "ouvido": "So Team 26 sweeps the needles.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But in one poll, just sixteen percent did.",
+   "ouvido": "But in one poll, just 16% did.",
+   "suspeitas": [
+    {
+     "palavra": "percent",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "Sixty-one percent wait for January sixth. Grandma says earlier is bad luck.",
+   "ouvido": "61% wait for January 6th. Grandma says earlier is bad luck.",
+   "suspeitas": [
+    {
+     "palavra": "percent",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "Why? Christmas has twelve days, official since 567.",
+   "ouvido": "Why? Christmas has 12 days. Official since 567.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "But team February isn't lazy: medieval England kept Christmas till February second.",
+   "ouvido": "But Team February isn't lazy. Medieval England kept Christmas till February 2nd.",
+   "suspeitas": []
+  },
+  {
+   "fala": 6,
+   "texto": "So nobody's wrong. Which means, at your house,",
+   "ouvido": "So nobody's wrong, which means at your house.",
+   "suspeitas": []
+  }
+ ]
+}
