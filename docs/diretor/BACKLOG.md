@@ -23,7 +23,14 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 
 ## C. Revisão completa dos MDs (pedido do Lucas)
 - [~] C1 (5abadfd, 16/12). Ler TODOS os .md de docs/sistema/ e docs/diretor/ (menos handovers e arquivo/) e listar: regra desatualizada (ex.: "canal só em inglês" x E-IDIOMA; madrugada 03:37; Buffer como caminho principal do YouTube; E-MUSICA pausado), contradição entre arquivos, regra duplicada. Corrigir direto o que for factual; o que for decisão do Lucas vai para docs/diretor/auditoria_1212/4_revisao_mds.md como pergunta. [Parou em: busca dirigida feita nos arquivos que a produção lê, correções factuais gravadas, 7 pendências e 4 perguntas em docs/diretor/auditoria_1212/4_revisao_mds.md; NÃO li os 264 arquivos um a um. Falta: reescrever publicação do 05_CONTINUIDADE/03_CICLO (depende das perguntas 2 e 3).]
-- [ ] C2. Conferir que cada aprendizado dos reels (handover 0042 e docs/diretor/auditoria_1212) está em algum arquivo que a produção lê e tem trava (A) ou item de juiz.
+- [x] C2 (17/12, COMMIT). Conferir que cada aprendizado dos reels (handover 0042 e docs/diretor/auditoria_1212) está em algum arquivo que a produção lê e tem trava (A) ou item de juiz. [Resultado em auditoria_1212/5_aprendizados_vs_travas.md: 10 lacunas só no papel e 2 perguntas ao Lucas; novos itens em E.]
+
+## E. Lacunas achadas no C2 (17/12). Só travas que não quebram o que já está na fila; as que mudam regra esperam o Lucas
+- [ ] E1. P1: decupagem.py exige `pipo.reacao` em lista fechada (duvida/aproxima/espanta) só para vídeos com data >= 2026-12-18.
+- [ ] E2. E-IDIOMA: guardrails dá FALHA em dia de bloco PT sem `meta.experimento_idioma == "pt"` (data >= 2026-12-18).
+- [ ] E3. Bloquear 2º longo na mesma semana ISO (guardrails.checa_longo), com teste.
+- [ ] E4. AN6: guardrails dá FALHA se `comentario_fixado` PT e EN forem iguais.
+- [ ] E5. Janela do Chrome grava `janela.<passo>: data` no agendado.json e o vigia (tem_trabalho) avisa `publicado:false` há mais de 24 h.
 
 ## D. Depende do Lucas
 - [ ] D1. Meta API para PUBLICAR: o token atual não tem instagram_content_publish nem pages_manage_posts. O Lucas gera um token novo com essas permissões; aí o fallback IG/FB sai pela API da Meta, não pelo Buffer.

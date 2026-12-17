@@ -25,3 +25,5 @@ PLACAR.md atualizado e, no semanal, docs/diretor/ciclos/AAAA-MM-DD/metricas.md. 
 ## Refazer o vencedor (11/12, aprovado pelo Lucas; tática do reel de @iacomjota)
 No semanal, aponte **1 vídeo vencedor** dos últimos 14 dias (maior "visualizado x deslizado" no pilar, com 7 dias). O Diretor coloca em PAUTAS.md uma **versão 2** para a semana: mesmo tema ou mesma pergunta, com gancho novo, ângulo novo OU outra ordem, nunca o mesmo esqueleto de cena (regra do ângulo único, defesa contra "conteúdo inautêntico"). No meta.json da v2: `"refaz": "<pasta do original>"` e `"muda": "gancho"|"angulo"|"ordem"`; o semanal seguinte compara v1 x v2.
 Também compare, por `template_titulo` do meta.json, qual modelo de título rende mais (mínimo 3 vídeos por modelo antes de concluir).
+
+- **Medir um lote de mudanças:** `python -I -X utf8 kit/mede_lote.py --lote <datas> --base <datas anteriores>` compara o lote com a base (inclui story loop e pronúncia; `--pronuncia <python com faster-whisper>`). Use depois de 24 h e 72 h de cada lote novo de regras.

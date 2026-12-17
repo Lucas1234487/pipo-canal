@@ -34,6 +34,7 @@ Escreva o roteiro com **docs/sistema/roteiro/** (README.md diz como montar): `nu
 Continua valendo: ABERTURA A2 (é o G1-G4 do núcleo), PAUTA DO BANCO, CURTO EM LOOP (duração e palavras do C/M), Voz e pronúncia, fatos com 2 fontes, Pipo estoura, ângulo único, hashtags, "aposta".
 
 ## STORY LOOP, TÍTULO PRIMEIRO E MODELO DE TÍTULO (11/12, aprovado pelo Lucas; vem dos reels que ele mandou, base em docs/biblia/07_ciencia_retencao.md)
+- **Texto humano (trava)**: `kit/texto_humano.py`, chamado por `kit/gancho.py`, dá FALHA em vocabulário e marcas de texto de IA no gancho; especificidade e ritmo de frases só avisam.
 - **Story Loop**: o H grava `"story_loop"` com 2+ loops em cascata (espinha_60s.md); no C/M é opcional (espinha_20s.md). A grande pergunta tem dois lados plausíveis. `kit/gancho.py` dá AVISO sem ele (kit/story_loop.py; vira FALHA no H depois da adoção).
 - **Título primeiro**: o roteirista escreve o `meta.titulo` ANTES da fala, a partir de um modelo de `dados/templates_titulo.jsonl` (campo `"template_titulo"` no meta.json, ou "nenhum"); a fala precisa cumprir o título. Some 1 em "usos" do modelo escolhido.
 - **Juiz**: itens 15 a 19 (Story Loop, vilão claro, cena antes de explicar, corte de 20%, título cumprido).
