@@ -9,7 +9,7 @@ Cada papel tem spec (docs/sistema/specs/) e caderno (docs/diretor/cadernos/). Pa
 
 ## Fluxo de um dia
 1. 13:30 Produção (faz o dia seguinte; 2ª tentativa 19:50; antes de 15/12 era 03:37): posse (lê specs + último handover) -> pautas (G1, PAUTAS.md, pedidos do Lucas primeiro) -> carteira do dia (seguro / ousado / evolução) -> por vídeo: Gerente -> O1..O4 -> QA-Claude + QA-Gemini -> guardrails.py -> fila (branch `fila`) -> dados/videos.jsonl -> agendamento nas 3 redes no mesmo horário -> stories -> handover.
-2. 09:23 / 15:23 / 20:23 Vigia: confere se faltou vídeo (produz se precisar, com trava), se algum post falhou (cadeia de fallback), comentários (quando o Chrome do Lucas está aberto), e às 20:23 coleta métricas (24h/72h/7d).
+2. 10:17 Vigia (1x por dia, conferido em 18/12): confere se faltou vídeo (produz se precisar, com trava), se algum post falhou (cadeia de fallback), comentários (quando o Chrome do Lucas está aberto) e coleta métricas (24h/72h/7d).
 3. Domingo 21:47 Semanal: comentários da semana, dados (tabela + análise; no 1º domingo do mês, análise profunda), pesquisa ampla, pautas, boletim por papel, mudanças aplicadas, mensagem ao Lucas.
 
 ## Publicação (05_CONTINUIDADE)

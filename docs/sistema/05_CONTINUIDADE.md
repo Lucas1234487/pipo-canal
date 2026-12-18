@@ -12,16 +12,17 @@ Princípio: o dia a dia NUNCA para por falta de decisão do Lucas ou por uma fer
 | 13:30 | Produção diária (desde 15/12; antes 03:37) | principal: produz, aprova e agenda os 3 do DIA SEGUINTE |
 | 19:50 | Produção, 2ª tentativa | só o que a das 13:30 deixou faltando |
 | 22:30 | Backlog técnico | executa docs/diretor/BACKLOG.md (código e docs; não mexe em vídeo em produção) |
-| 08:41 | Publicação em lote | rede 1: agenda o que ficou sem agendar, confere status, comentários |
-| 09:23, 15:23, 20:23 | Vigia (sync + fallback) | rede 2: confere tudo; se algo falhou, aciona o próximo caminho |
+| 10:17 | Vigia (sync + fallback), 1x por dia | confere tudo; produz o pilar do dia que faltar (até 2), agenda o que ficou sem agendar, aciona o próximo caminho se algo falhou, comentários se o Chrome responder |
 | dom 21:47 | Semanal | melhora contínua |
+
+Conferido nas rotinas ativas em 18/12: a publicação em lote das 08:41 e as vigias das 09:23, 15:23 e 20:23 não existem mais.
 
 Trava contra trabalho duplicado: quem começa a produzir grava `fila/_trava_producao.json` ({"inicio": ISO, "sessao": ...}). Outra sessão só produz se a trava não existe ou tem mais de 5 h. Ao terminar, apaga a trava.
 
 ## Cadeia de fallback
 Produção:
 1. Produção das 13:30 (e a 2ª tentativa das 19:50).
-2. Vigia: se às 09:23 faltar pilar do dia na fila e não houver trava válida, o Vigia produz o pilar que falta (mesma hierarquia, mesmo portão), começando pelo próximo horário.
+2. Vigia: se às 10:17 faltar pilar do dia na fila e não houver trava válida, o Vigia produz o pilar que falta (mesma hierarquia, mesmo portão), começando pelo próximo horário.
 3. Sem tempo para o horário: o vídeo vai para o próximo slot livre; nunca pula o dia inteiro. Reserva: pauta já pronta mais simples (C de curiosidade curta).
 
 Publicação (para cada rede, em ordem):
