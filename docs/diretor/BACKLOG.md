@@ -33,4 +33,4 @@ Regras: nunca mexer em fila/ de vídeo que esteja em produção (veja fila/_trav
 - [x] E5 (17/12, 57103e7). Janela do Chrome grava `janela.<passo>: data` no agendado.json e o vigia (tem_trabalho) avisa `publicado:false` há mais de 24 h.
 
 ## D. Depende do Lucas
-- [ ] D1. Meta API para PUBLICAR: o token atual não tem instagram_content_publish nem pages_manage_posts. O Lucas gera um token novo com essas permissões; aí o fallback IG/FB sai pela API da Meta, não pelo Buffer.
+- [x] D1 (18/12, Lucas: "já é novo"). Meta API para PUBLICAR: o token no PC do Lucas (~/.pipo/meta_token) já é o novo, com permissão de publicar. Não é mais pendência dele. As permissões só se confirmam na 1ª chamada real; se a Meta recusar, o erro vai no handover. Falta: não existe publicador da Meta no kit (só meta_comentarios.py e checa_tokens.py).
