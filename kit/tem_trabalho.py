@@ -111,7 +111,8 @@ def nao_publicado(p):
         return []
     redes = []
     yt = a.get("youtube")
-    if isinstance(yt, dict) and not yt.get("id"):
+    # 18/12: publicado à mão pelo Buffer web (sem id da API) vem com "publicado": true; conta como no ar.
+    if isinstance(yt, dict) and not yt.get("id") and yt.get("publicado") is not True:
         redes.append("youtube")
     ig = a.get("meta_ig_fb") or a.get("ig_fb")
     # 18/12: com o FB pelo Buffer e o IG pela API, ter só um dos dois não basta; o IG sem id continua parado.
