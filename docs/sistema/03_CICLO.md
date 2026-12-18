@@ -39,7 +39,7 @@ HIERARQUIA (obrigatória, BRIEFING_v3): Diretor -> 1 Gerente de Produção por v
 Manter sempre 2 vídeos evergreen prontos na branch `fila` (pasta reserva/). Se um dia der errado, publica a reserva e produz uma nova no dia seguinte.
 
 ## 3. Publicação (reescrita em 18/12, aprovada pelo Lucas)
-A cadeia de publicação por rede (YouTube pela API do Órion local, IG/FB pela janela do Chrome das 12h com Buffer de fallback, Metricool só reserva) está em 05_CONTINUIDADE.md, seção Publicação. Não existe mais a publicação em lote das 08:41.
+A cadeia de publicação por rede (YouTube pela API do Órion local; Instagram pela API do Órion local, depois Buffer, depois Chrome; Facebook pelo Buffer, depois Chrome; Metricool só reserva; ordem do Lucas em 18/12) está em 05_CONTINUIDADE.md, seção Publicação. Não existe mais a publicação em lote das 08:41.
 - Horários: grade CEDO + rodízio, calculada por `kit/guardrails.py` (SLOTS/slots_do_dia); a ordem do dia gira entre M, C e H. O teste NOITE x TARDE foi cancelado em 08/12. Longos: ver longos/README.md.
 - O comentário fixado é postado depois que o vídeo vai ao ar, junto com a rodada de comentários (curtir, responder, ocultar spam). No IG e no FB só pelo Chrome; sem Chrome, pula.
 - Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.

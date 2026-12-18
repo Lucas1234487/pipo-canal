@@ -105,6 +105,22 @@ def test_nao_publicado_atrasado_mais_de_24h():
     assert "2026-12-01_C" not in por          # fora da janela de 7 dias
 
 
+def test_ig_esperando_api_conta_como_encaminhado_mas_segue_parado():
+    """18/12 (ordem API > Buffer > Chrome): FB agendado no Buffer e IG esperando a API do Órion local. A pasta não volta para
+    'agendar', mas o IG sem id aparece em 'publicar' até sair (API ou Buffer de reserva)."""
+    f = fila_fake({"2026-12-18_M": False})
+    json.dump({"youtube": {"id": 1}, "ig_fb": {"publicado": False, "motivo": "api: instagram pelo Órion local",
+               "horario": "2026-12-18T12:07:00-03:00", "facebook": "fb1", "facebook_via": "buffer"}},
+              open(os.path.join(f, "2026-12-18_M", "agendado.json"), "w"))
+    p = os.path.join(f, "2026-12-18_M")
+    assert tem_trabalho.agendado_ok(p) is True
+    assert tem_trabalho.nao_publicado(p) == ["ig_fb"]
+    a = json.load(open(os.path.join(p, "agendado.json")))
+    a["ig_fb"].update({"instagram": "ig1", "instagram_via": "buffer"})
+    json.dump(a, open(os.path.join(p, "agendado.json"), "w"))
+    assert tem_trabalho.nao_publicado(p) == []
+
+
 def test_vigia_noite_sem_trabalho():
     # sáb 28/11 20:23: slots de hoje já passaram; amanhã (D+1) está inteiro na fila -> nada
     r = tem_trabalho.triagem(fila_fake({f"2026-11-29_{p}": True for p in "MCH"}), datetime(2026, 11, 28, 20, 23))

@@ -12,8 +12,8 @@ Uso:
   python3 kit/buffer.py fila            (posts agendados por canal)
 
 E-IDIOMA (B2, 15/12): com --pasta, o arquivo e os textos seguem o idioma do dia (kit/idioma.py arquivo_da_rede e textos_da_rede):
-YouTube em dia PT = upload_pt_yt.mp4 (PT com cama) + titulo_pt/descricao_pt; IG/FB = upload_pt.mp4 (sem cama, E-MUSICA);
-`--fallback` (janela do Chrome falhou) = IG/FB com upload_pt_yt.mp4. Sem --texto/--titulo/--comentario, saem da meta.json.
+YouTube em dia PT = upload_pt_yt.mp4 (PT com cama) + titulo_pt/descricao_pt; IG/FB sem flag = upload_pt.mp4 (sem cama, E-MUSICA);
+`--fallback` = IG/FB com upload_pt_yt.mp4. Desde 18/12 (E-MUSICA parado; FB pelo Buffer, IG de reserva da API) use SEMPRE --fallback no IG/FB. Sem --texto/--titulo/--comentario, saem da meta.json.
 
 Plano grátis: 3 canais, até 10 posts na fila por canal. O script avisa quando a
 fila do canal está cheia (aí usa o caminho 3, Chrome).
@@ -107,7 +107,7 @@ if __name__ == "__main__":
     ap.add_argument("--rede"); ap.add_argument("--video"); ap.add_argument("--imagem")
     ap.add_argument("--quando"); ap.add_argument("--texto", default="")
     ap.add_argument("--titulo"); ap.add_argument("--comentario"); ap.add_argument("--tipo")
-    ap.add_argument("--fallback", action="store_true", help="IG/FB pelo Buffer porque a janela do Chrome falhou: manda a versão PT COM a cama (upload_pt_yt.mp4)")
+    ap.add_argument("--fallback", action="store_true", help="IG/FB com a versão PT COM a cama (upload_pt_yt.mp4); padrão desde 18/12 (FB pelo Buffer, IG de reserva da API)")
     ap.add_argument("--pasta", help="pasta do vídeo na fila (obrigatória para --video: guarda de falha fechada)")
     a = ap.parse_args()
     if a.acao == "agendar" and a.video:

@@ -83,5 +83,6 @@ upload.mp4 (EN) com `docs/sistema/specs/prompt_plateia_en.txt` (5 perfis dos EUA
 - **Atalho declarado:** limitação conhecida vira comentário `atalho: <o limite>, <quando melhorar>` e linha no bilhete.
 - **Fim do bilhete:** 1 ou 2 linhas "não conferi:" e "risco:" (o que ficou sem checar e o que pode dar errado).
 
-## E-MUSICA (a partir de 13/12, decisão do Lucas)
+## E-MUSICA (a partir de 13/12, decisão do Lucas; PARADO desde 18/12, render igual)
+Desde 18/12 IG e FB recebem o upload_pt_yt.mp4 (PT com a cama): IG pela API, FB pelo Buffer (05_CONTINUIDADE.md). O passo abaixo continua, para o experimento poder voltar.
 Depois do cenas.json e ANTES do render: `python3 kit/batida.py WORK --estilo <montagem|leve|serio>` (estilo pelo CLIMA do vídeo: qualquer gênero serve, desde que combine e tenha batida para alinhar; Lucas, 11/12) (põe a cama original `procedural:batida_115` com as batidas alinhadas aos cortes e grava `"e_musica": {"yt": "batida_115", "ig": "em_alta"}` no meta.json). O compose PT sai sem cama sozinho. Não use outra música no YouTube.

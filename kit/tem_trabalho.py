@@ -33,9 +33,10 @@ def agendado_ok(p):
     # 12/12 (Lucas: "não precisa pausar o experimento e pode colocar as músicas"): E-MUSICA ATIVO. IG/FB marcado
     # "publicado": false com motivo de janela/Chrome é trabalho da janela das 12h (áudio em alta pelo Meta Business Suite),
     # não da nuvem: conta como encaminhado. Sem motivo nenhum, volta para a fila de agendamento.
+    # 18/12 (Lucas, ordem API > Buffer > Chrome): motivo "api" (IG esperando o meta_publicar.py do Órion local) também conta.
     if isinstance(ig, dict) and ig.get("publicado") is False and not ig.get("ids"):
         m = str(ig.get("motivo", "")).lower()
-        if not ("chrome" in m or "janela" in m or "e-musica" in m):
+        if not ("chrome" in m or "janela" in m or "e-musica" in m or "api" in m):
             return False
     return bool(a.get("youtube")) and bool(ig)
 
@@ -113,7 +114,8 @@ def nao_publicado(p):
     if isinstance(yt, dict) and not yt.get("id"):
         redes.append("youtube")
     ig = a.get("meta_ig_fb") or a.get("ig_fb")
-    if isinstance(ig, dict) and ig.get("publicado") is False and not (ig.get("ids") or ig.get("instagram") or ig.get("facebook")):
+    # 18/12: com o FB pelo Buffer e o IG pela API, ter só um dos dois não basta; o IG sem id continua parado.
+    if isinstance(ig, dict) and ig.get("publicado") is False and not (ig.get("ids") or (ig.get("instagram") and ig.get("facebook"))):
         redes.append("ig_fb")
     return redes
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Publica o Reel do INSTAGRAM pela API da Meta (backlog D1, 18/12): caminho 1 do IG, com o Chrome (janela) e o Buffer de reserva.
-O Facebook continua pelo Chrome, porque só o Business Suite põe música. Roda no PC do Lucas (Órion local), onde está o token
+"""Publica o Reel do INSTAGRAM pela API da Meta (backlog D1, 18/12): caminho 1 do IG; reserva Buffer e, por último, Chrome
+(ordem do Lucas, 18/12). O Facebook vai pelo Buffer na produção das 13:30. Roda no PC do Lucas (Órion local), onde está o token
 (~/.pipo/meta_token ou META_TOKEN; nunca é impresso). Graph API v21.0, upload resumable (arquivo local, sem URL pública).
 
 Uso:
@@ -17,7 +17,7 @@ upload_pt_yt.mp4 (PT COM a nossa cama, o mesmo do fallback do Buffer); sem ele, 
 
 Nunca publica duas vezes: recusa se o agendado.json já tem id do Instagram (API, Buffer ou janela) ou `publicado: true`.
 Ao publicar, grava em agendado.json `ig_fb.instagram` (media_id), `instagram_via` e `instagram_em`, no formato que as janelas de
-13 a 16/12 já usavam (o FB segue pendente para a janela)
+13 a 16/12 já usavam (o FB já vem do Buffer)
 e põe o comentário da pergunta em docs/diretor/redes/comentarios_pendentes.json com o media_id, para o meta_comentarios.py.
 """
 import json, os, sys, time, urllib.error, urllib.request
