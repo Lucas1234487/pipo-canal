@@ -21,3 +21,9 @@ Escopo real: 264 arquivos .md em docs/sistema/ e docs/diretor/ (sem handovers/ e
 2. Posso **reescrever a seção de publicação** do 05_CONTINUIDADE.md/03_CICLO.md com a cadeia de hoje (Buffer + pendente_api + janela do Chrome), aposentando Metricool como caminho 1?
 3. As rotinas **vigia (09:23/15:23/20:23), publicação em lote 08:41 e semanal de domingo** ainda estão ligadas, ou a produção das 13:30 + janela do PC + rodada de pautas as substituíram? (Se substituíram, tiro do 05_CONTINUIDADE e do ARQUITETURA.)
 4. **Fixar comentário IG/FB**: se a Meta realmente não tem endpoint, o fixado fica para sempre no Chrome; aceita?
+
+## Respostas do Lucas (18/12, "Aprovo tudo")
+1. E-IDIOMA: decidir PT ou EN só quando o teste fechar, em 29/12. Até lá, nada muda nos docs.
+2. Publicação: reescrita no 05_CONTINUIDADE.md e no 03_CICLO.md §3 com a cadeia de hoje; Metricool vira só reserva (cota volta 01/01/2027).
+3. Rotinas: conferidas em 18/12. A publicação em lote das 08:41 e as vigias de 09:23/15:23/20:23 não existem; a vigia é 1x por dia às 10:17 e a semanal de domingo 21:47 segue. 05_CONTINUIDADE e ARQUITETURA corrigidos.
+4. Fixado no IG/FB: só pelo Chrome (a API da Meta só oculta, não fixa); sem Chrome, pula.

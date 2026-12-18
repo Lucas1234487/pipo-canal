@@ -27,3 +27,7 @@ AN1 1º segundo estranho (juiz 1) · AN2/AN3 mito->verdade e inusitado, pico at�
 ## Perguntas só do Lucas (nenhum código mudou por causa delas)
 - Narrador: 1 voz fixa do canal (nucleo/série) ou variada por tema (G2 linha 8)? Hoje os dois estão escritos.
 - AN2b x juiz 3: com mito >= 40% a virada fica depois dos 8 s; o "pico até 10 s" continua valendo?
+
+## Respostas do Lucas (18/12, "Aprovo tudo")
+- Narrador: fixo em série e longo (`idioma.VOZ_PADRAO`), variado nos avulsos. G2_roteiro.md corrigido.
+- AN2b x juiz 3: o juiz cobra "momento forte até 10 s" (imagem estranha ou 1ª prova); a virada do mito pode vir depois dos 40%. juiz.md corrigido.

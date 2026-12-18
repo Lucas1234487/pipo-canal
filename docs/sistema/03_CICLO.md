@@ -38,23 +38,12 @@ HIERARQUIA (obrigatória, BRIEFING_v3): Diretor -> 1 Gerente de Produção por v
 ## 2. Vídeo de reserva
 Manter sempre 2 vídeos evergreen prontos na branch `fila` (pasta reserva/). Se um dia der errado, publica a reserva e produz uma nova no dia seguinte.
 
-## 3. Publicação em lote (decisão do Lucas: agendar em lote quando o PC estiver ligado)
-Uma tarefa agendada que exige o PC pessoal do Lucas (Claude in Chrome no Chrome pessoal, nunca o da EMS) roda todo dia de manhã, e o Lucas também pode pedir "publica a fila" a qualquer hora.
-1. Puxa a branch `fila`, pega tudo que ainda não foi agendado.
-2. G5 sobe cada vídeo no YouTube Studio com o AGENDAMENTO do próprio Studio nos horários da tabela abaixo, preenche título, descrição, "não é para crianças", vídeo relacionado e declaração de IA (GUARDRAILS seção 2), e registra o link.
-3. O comentário fixado é postado depois que o vídeo vai ao ar (próxima sessão com o PC ligado), junto com a rodada de comentários (curtir, responder, ocultar spam).
-4. Se o PC estiver desligado, nada se perde: a fila acumula e a próxima sessão agenda os atrasados nos próximos horários livres.
-Horários (07/12, decisão do Lucas: o canal nasce em inglês para os EUA; Brasília; código em `kit/guardrails.py` SLOTS/slots_do_dia):
-| Vídeo | Todos os dias (braço NOITE) | Braço TARDE do teste |
-|---|---|---|
-| Short M | 20h00 | 15h00 |
-| Short C | 21h00 | 17h00 |
-| Short H | 22h00 | 18h00 |
-| Longo | terça 11h00 (original do C), sexta 13h00 (original do H), domingo 11h00 (compilado) | (longos não entram no teste) |
-Teste de horário: 14 dias a partir de 08/12/2026; dia PAR do mês = NOITE, dia ÍMPAR = TARDE. Grave o braço no meta.json (`"braco_horario": "noite"|"tarde"`); o guardrails avisa se o horário ou o braço não batem com o dia. A partir de 14/03/2027 (horário de verão dos EUA) tudo 1 h mais cedo (o código já faz). IG/FB recebem a versão PT sempre no horário do Brasil à noite (M 20h00, C 21h00, H 22h00), também nos dias do braço TARDE (`guardrails.slot_ig_fb`, meta `horario_ig_fb`).
-(A grade de 26/11, de volta em 05/12 — seg-qui 12h07/18h33/21h17, sex 11h37/17h04/20h43, sáb 10h41/15h52/19h06, dom 11h13/15h38/19h09 — foi encerrada em 07/12. Retry de rede que falhou: 2 h antes do 1º horário do dia, ver 05_CONTINUIDADE.)
-Ordem (07/12): M no 1º horário, C no 2º, H no 3º. Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.
-Instagram (@pipo.pop88): mesmo vídeo, 15 a 45 min depois, quando o login no Chrome pessoal estiver ativo. Se não estiver, deixa a aba de login aberta e segue.
+## 3. Publicação (reescrita em 18/12, aprovada pelo Lucas)
+A cadeia de publicação por rede (YouTube pela API do Órion local, IG/FB pela janela do Chrome das 12h com Buffer de fallback, Metricool só reserva) está em 05_CONTINUIDADE.md, seção Publicação. Não existe mais a publicação em lote das 08:41.
+- Horários: grade CEDO + rodízio, calculada por `kit/guardrails.py` (SLOTS/slots_do_dia); a ordem do dia gira entre M, C e H. O teste NOITE x TARDE foi cancelado em 08/12. Longos: ver longos/README.md.
+- O comentário fixado é postado depois que o vídeo vai ao ar, junto com a rodada de comentários (curtir, responder, ocultar spam). No IG e no FB só pelo Chrome; sem Chrome, pula.
+- Antes de agendar, a sessão confere que avaliacao_gemini.md existe e não tem erro grave; se faltar, roda o G4 ali mesmo.
+- PC desligado não perde nada: o que ficou `pendente_api` ou `publicado: false` volta na próxima janela ou no fallback da produção.
 
 ## 4. Métricas
 - Diário (na sessão de publicação, 5 min): G6 lê no Studio os vídeos de 24 h e 7 dias e atualiza PLACAR.md.

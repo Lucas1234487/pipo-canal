@@ -52,7 +52,7 @@ Nos reels com `"funil": {"tipo": "mimo"}`, o comentarista, além de responder, m
 - Nunca prometer coisa (sorteio, aparecer no vídeo, parceria), nunca passar contato, nunca pedir dado pessoal.
 
 ## 5b. Interação (antigo)
-- Comentário do canal em todo post (firstCommentText = comentario_fixado).
+- Comentário do canal em todo post (firstCommentText = comentario_fixado). No IG e no FB, fixar só pelo Chrome (a API da Meta não fixa); sem Chrome, pula o fixado (Lucas, 18/12).
 - Responder comentários (YouTube, Instagram, Facebook): o Metricool deste conector não responde comentário, então isso é feito pelo Chrome quando ele estiver aberto (sessão de publicação em lote ou qualquer sessão com o Lucas). Tom da Pipo, curto, nunca discutir, nunca responder política, religião ou futebol. Responder primeiro quem perguntou algo.
 - Fixar o comentário no YouTube segue G5.
 
