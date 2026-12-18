@@ -11,7 +11,7 @@ Princípio: o dia a dia NUNCA para por falta de decisão do Lucas ou por uma fer
 | 08:00 | Pautas do dia (aval do Lucas) | grava docs/diretor/aval/<amanhã>.md e avisa o Lucas |
 | 13:30 | Produção diária (desde 15/12; antes 03:37) | principal: produz, aprova e agenda os 3 do DIA SEGUINTE |
 | 19:50 | Produção, 2ª tentativa | só o que a das 13:30 deixou faltando |
-| 22:30 | Backlog técnico | executa docs/diretor/BACKLOG.md (código e docs; não mexe em vídeo em produção) |
+| sáb 22:30 | Backlog técnico (semanal desde 18/12, pedido do Lucas para caber no limite de uso; antes todo dia) | executa docs/diretor/BACKLOG.md (código e docs; não mexe em vídeo em produção) |
 | 10:17 | Vigia (sync + fallback), 1x por dia | confere tudo; produz o pilar do dia que faltar (até 2), agenda o que ficou sem agendar, aciona o próximo caminho se algo falhou, comentários se o Chrome responder |
 | dom 21:47 | Semanal | melhora contínua |
 
