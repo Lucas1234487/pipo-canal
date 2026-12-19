@@ -60,3 +60,13 @@ Link: https://www.youtube.com/watch?v=8XAN_LmliG0&t=628s
 12:48 "Não é questão de você ter gostado agora. Isso eu já falei ontem. Tudo que eu falei ontem, se você não estava anotado, é regra. Já pode pegar e revisar e olhar o que eu falei. Se você não entendeu alguma coisa, você me pergunta e confirma se é isso mesmo. Mas tudo que eu falei é regra. Eu já falei isso ontem."
 
 12:51 "Muito legal a ideia, na verdade, muito legal. E eu acho que esse som pode aparecer em dois momentos. Tanto quando o vídeo inicia, um som de fundo, tipo assim, igual como se fosse o Plim Plim da Globo, com o vídeo rolando de boa. No primeiro segundo ali já solta junto para quando o cara arrastar o reel para baixo, ele fala, eu já ouvi isso em algum lugar. E fica fixo o nosso vídeo. E também quando a view aparece no fundo [provável: quando a Pipo aparece no fundo]. Eu acho isso legal, acho bem legal. No começo eu falo dos shorts, tá? Não dos vídeos longos necessariamente. Pode ser nos vídeos longos também. Mas principalmente no começo dos shorts tem que ter, né? Então, se for para ter uma edição do que eu falei ontem, seria que os shorts são extraídos diretamente dos vídeos longos. Perfeito, isso continua. Mas tanto esses que são extraídos direto do vídeo longo quanto os que são gerados a mais, eles devem conter agora esse no começo, esse somzinho no começo. Eu imagino um som dela tem que ser um som fofo, mas que seja fácil de lembrar e de reproduzir. Porque quando é fácil de reproduzir com a boca ou com alguma parte do corpo, as pessoas vão se sentir tentadas a fazer e vão continuar fazendo. E aí vão, sei lá, mostrar um ou outro organicamente. Igual o Plim Plim ou Tudum da Netflix."
+
+## 19/12, 12:55 a 12:57 (chamada de voz, literal)
+
+"O que eu mais gostei foi o primeiro, tá? Eu acho que dá pra ser um pouquinho mais longo esse grave, só que não tanto, né? Alguma coisa tipo tum, pim, entendeu? Tum, pim. Como se fosse tipo assim, agora você está entrando no lugar, saindo, entrou. Tum, pim."
+
+"É, não ajuste só com uma sugestão, tá? Faça várias sugestões dessa variação para entender a melhor possível."
+
+"Não, vou colocar pro main já, e se eu tiver alguma alteração a gente vai atualizando durante."
+
+"O dropshipping ele tem que entrar em algum momento quando começar a ter venda, entendeu? Por enquanto é estampa sob demanda."

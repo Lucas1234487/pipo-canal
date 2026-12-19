@@ -117,7 +117,10 @@ O Lucas: "Tudo que eu falei ontem, se você não estava anotado, é regra... Se 
 Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas não existe de graça), e se a faixa de áudio em inglês vale também para os shorts.
 
 ### Assinatura sonora da Pipo (chamada de 19/12, 12:51)
-- **R80.** A Pipo tem uma assinatura sonora, como o plim plim da Globo ou o tudum da Netflix: curta, fofa, fácil de lembrar e de reproduzir com a boca ou o corpo, para as pessoas imitarem. Toca no primeiro segundo de TODO short (os cortes dos longos e os extras), por cima do vídeo já rolando, e quando a Pipo aparece no fundo do vídeo. Nos longos pode entrar também. Os shorts continuam saindo dos longos. Opções em `/mnt/project-files/pipopop/previas/som/` (pasta do projeto), para o Lucas escolher. [aberto: escolha do som; depois vira trava no portão]
+- **R80.** A Pipo tem uma assinatura sonora, como o plim plim da Globo ou o tudum da Netflix: curta, fofa, fácil de lembrar e de reproduzir com a boca ou o corpo, para as pessoas imitarem. Toca no primeiro segundo de TODO short (os cortes dos longos e os extras), por cima do vídeo já rolando, e quando a Pipo aparece no fundo do vídeo. Nos longos pode entrar também. Os shorts continuam saindo dos longos. Opções em `/mnt/project-files/pipopop/previas/som/` (pasta do projeto). Em 19/12 (12:55) o Lucas escolheu a base 1 (pi-pô) e pediu um "tum, pim": grave de entrada um pouco mais longo, sem exagerar, e um agudo curto, como quem acabou de entrar num lugar. Ele pediu várias variações (12:56): 24 em `previas/som/tum-pim/`, agrupadas pelo que muda (A tamanho do grave, B timbre do grave, C timbre do pim, D altura do pim, E intervalo, F combinações). Nenhuma é padrão até ele escolher. [aberto: escolha da variação; depois vira trava no portão]
+
+- **R81.** A Pipo não tem bordão nem frase pronta (19/12, chamada: "personagens não funcionam com frase pronta"). Nos shorts ela fica quietinha, como já faz hoje. Alguns vídeos fecham em loop e outros terminam pedindo para seguir e compartilhar, com texto que varia conforme o tema (R13). [Diretor]
+- **R82.** Por enquanto a loja é só estampa sob demanda, sem estoque e sem custo. O dropshipping entra quando começar a ter venda (19/12, 12:57). [Diretor; gatilho: primeira venda registrada]
 
 ## 2. Quadro: decidido e aberto
 
@@ -142,9 +145,10 @@ Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas nã
 | Voz Kokoro | aberto | pode, se for grátis (09:46); instalar e testar |
 | Contas e loja | aberto | passo a passo entregue em 19/12 (pipopop/contas na pasta do projeto); contas são abertas por ele |
 | Amostra do guia | decidido (09:46) | pasta pública do Drive (R78) |
-| Dropshipping | aberto | citado em 18/12; não existe de graça; perguntado em 19/12 |
+| Dropshipping | decidido (19/12, 12:57) | estampa sob demanda agora; dropshipping quando houver venda (R82) |
 | Faixa EN nos shorts | aberto | perguntado em 19/12 |
-| Assinatura sonora | aberto | 5 opções geradas em 19/12; o Lucas escolhe |
+| Assinatura sonora | aberto | base "tum, pim" escolhida (12:55); 24 variações em previas/som/tum-pim; ele escolhe |
+| Bordão da Pipo | decidido (19/12) | sem bordão; quietinha nos shorts (R81) |
 | E-book | decidido em linhas gerais (04:10) | amostra grátis por comentário, completo pago; plataforma aberta |
 | Guardrail semanal | aberto | `kit/guardrail.py` (outra frente) |
 | Higgsfield grátis | aberto | reproduzir com ferramentas grátis (04:13) |
