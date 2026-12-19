@@ -24,6 +24,7 @@ import asyncio, json, subprocess, sys, tempfile
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
+import som_pipo as SP
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(KIT)
@@ -135,6 +136,11 @@ def fundo(E, voice, n):
                 add(sw, f2t(fr) - 0.12, E.get("shot_whoosh_gain", 0.25))
     for name, t, g in E.get("sfx", []):
         add(rd_cut(name), t, g)
+    _sp = SP.momentos(E, E.get("formato", "9:16"))   # R80: o "tum, pim" também na faixa em inglês
+    if _sp:
+        _a = rd_cut(SP.ASSET)
+        for _t in _sp:
+            add(_a, _t, SP.GANHO)
     return out
 
 

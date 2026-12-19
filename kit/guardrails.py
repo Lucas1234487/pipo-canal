@@ -450,6 +450,22 @@ def checa_cenas_grandiosas(R, m, dur_s=None):
     R.ok("cenas_grandiosas", f"{len(c)} cena(s) marcadas")
 
 
+def checa_som_pipo(R, pasta):
+    """R80 (19/12): o "tum, pim" da Pipo toca no 1º segundo de todo short. O kit/compose.py grava WORK/som_pipo.json."""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
+    if not m or m.group(1) < "2026-12-20":
+        return
+    f = os.path.join(pasta, "som_pipo.json")
+    try:
+        em = json.load(open(f, encoding="utf-8")).get("em") or []
+    except Exception:
+        em = None
+    if em and min(em) <= 1.0:
+        R.ok("som_pipo", f"tum, pim em {em} s")
+    else:
+        R.aviso("som_pipo", "sem o tum, pim da Pipo no 1º segundo: renderize com kit/compose.py (sem 'sem_som_pipo')")
+
+
 def checa_idioma_pt(R, pasta, meta):
     """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos."""
     m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
@@ -873,6 +889,7 @@ def checa(pasta, pilar=None):
     checa_marca_clube(R, meta)          # 19/12: futebol liberado, escudo e rosto de jogador em arte não
     checa_idioma_pt(R, pasta, meta)     # 19/12: vídeo em português em todas as redes
     checa_corte_apos_longo(R, pasta, meta)
+    checa_som_pipo(R, pasta)            # R80: tum, pim no 1º segundo de todo short
     texto = " ".join([tit, desc, com]).lower()
     for g in GENERICOS:
         if g in texto:

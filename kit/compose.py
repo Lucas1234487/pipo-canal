@@ -18,6 +18,7 @@ Virada para o ingles (07/12): RENDER DUPLO. O mestre e o idioma do timing.json (
 import json, subprocess, wave, sys, os, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
+import som_pipo as SP
 import idioma
 import legenda as LEG
 from PIL import Image, ImageDraw, ImageFont
@@ -227,6 +228,12 @@ if SW:
             add(sw, f2t(fr) - 0.12, E.get("shot_whoosh_gain", 0.25))
 for name, t, g in E.get("sfx", []):
     add(rd_cut(name), t, g)
+_sp = SP.momentos(E, FORMATO)   # R80 (19/12): "tum, pim" da Pipo no 1º segundo de todo short e quando ela aparece no fundo
+if _sp:
+    _a = rd(SP.ASSET)
+    for _t in _sp:
+        add(_a, _t, SP.GANHO)
+json.dump({"em": _sp, "asset": "assets/som/pipo_tum_pim.wav", "formato": FORMATO}, open(f"{WORK}/som_pipo.json", "w"))
 out = out[:int(TT * SR)]
 out = out / (np.abs(out).max() + 1e-9) * 0.9
 mixp = f"{WORK}/mix{suf}.wav"
