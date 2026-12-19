@@ -98,6 +98,7 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **R65.** A estampa é estilosa e bonita por si: a pessoa compra porque gosta de mitologia grega, de astronomia, ou porque achou bonita. O tema manda no estilo (Zeus: imponente, cores marcantes, raios bem desenhados).
 - **R66.** A Pipo é como o Stan Lee da Marvel: aparece em tudo e liga os universos, mas nunca é a protagonista. Pode ganhar variações no estilo de cada tema (Pipo no estilo Zeus, no estilo terror), sempre pequena.
 - **R67.** O tema da semana é pesquisado e proposto pelo Diretor, não pelo Lucas; ele só ajuda em dúvida severa de tema ou roteiro.
+- **R68.** A pauta não fica presa a mitologia e astronomia. O ponto de partida é o que viralizou recentemente (fofoca, meme, acontecimento): o viral é o gancho, e por trás o vídeo fala do que queremos ensinar (mitologia, ciência, história, qualquer conhecimento). Toda pauta registra o viral, a data da pesquisa e a ponte até o tema educativo.
 
 ## 2. Quadro: decidido e aberto
 

@@ -31,3 +31,4 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 - A Pipo fica pequena, detalhe minúsculo em segundo plano; só uma linha própria é focada nela; pode ter variações por tema, como o Stan Lee nos filmes (R44, R66).
 - A arte da estampa aparece no vídeo em algum momento, para reaproveitar frame (R48); o portão confere `meta.cena_estampa_s`.
 - O Diretor pesquisa e propõe o tema da semana (R67). Texto literal em docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md.
+- Pauta (12:48): o foco é o viral recente (fofoca, meme, acontecimento) como gancho, com conhecimento por trás; não fica só em mitologia e astronomia (R68).
