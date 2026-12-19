@@ -1,0 +1,269 @@
+{
+ "lang": "pt",
+ "pilar": "H",
+ "abertura": "A2",
+ "formato": "mito_verdade",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Desde 20/12 o vídeo nasce em português (Lucas 19/12, idioma.VOLTA_PT): narrador fixo do canal Antonio (idioma.VOZ_PADRAO pt); faixa de áudio EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "infografico_vintage",
+ "estilo_motivo": "Impresso antigo combina com 1914 e com selos, etiquetas e carimbos; tem o lugar 'deposito' com 'balcao', 'formulario' e 'caixa_arq' (kit2d/estilos/infografico_lugares.py), que vira a agência do correio sem cenário novo. Último uso 10/12 C; não repete o mapa_antigo do H de 17/12.",
+ "acessorio_pipo": "canotier",
+ "acessorio_motivo": "chapéu de palha da década de 1910 (kit2d/estilos/acessorios.py), cabe na época da história; último uso 11/12 H, não é usado hoje. O carimbo RETURN TO SENDER cai na testa, abaixo da aba.",
+ "lugar": "agência do correio de 1914 (infografico_vintage 'deposito' com balcão, balança de encomendas, sacos de carta, escaninhos); recorte curto do vagão do correio no trem (mesmo estilo) no trecho da viagem",
+ "titulo": "\"Vou te despachar pra vó!\" Em 1914, despacharam.",
+ "template_titulo": "nenhum",
+ "tema": "May Pierstorff, Idaho, 19/02/1914: os pais mandaram a menina pelo correio (parcel post) à casa dos avós porque saía mais barato que o trem; 53 cents em selos no casaco, 73 milhas no vagão do correio com um parente da equipe do trem. O Postmaster General barrou gente no correio, mas cerca de um ano depois outra menina foi da Flórida à Virgínia por 15 cents.",
+ "angulo": "Primeiro H nosso em que o MITO é 'isso é lenda da internet': o vídeo constrói o ceticismo do espectador com 3 provas verdadeiras (bom senso, fact-check, historiadora) e quebra com a data; e o 2º loop desmonta a 2ª lenda, a de que a proibição acabou com isso na hora.",
+ "aposta": "evolucao",
+ "motor_gancho": "resultado antes do processo (os pais já mandaram a filha pelo correio) + mito e desmentido (o 'é fake' construído até 25 s e quebrado seco)",
+ "mito": {
+  "crenca": "a história da criança mandada pelo correio é lenda de internet, não pode ser real",
+  "provas_que_parecem_confirmar": [
+   "bom senso do espectador: que agência pesa uma criança? e soa como todo post inventado de história bizarra",
+   "fact-checkers deram 'mostly false' ao post 'era legal mandar criança'",
+   "historiadora dos correios: ninguém imaginou alguém fazendo 'such a stupid thing'"
+  ],
+  "quebra": "Só que alguém fez. (fala 8, ~25 s, ~40% do vídeo)",
+  "verdade": "aconteceu em 19/02/1914 (Grangeville -> Lewiston, Idaho); o que era falso era só o 'era legal'"
+ },
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#HistoriaBizarra",
+  "#Curiosidades",
+  "#Correios"
+ ],
+ "pauta": {
+  "tema": "The girl who was mailed to her grandparents (May Pierstorff, Idaho, 1914)",
+  "genero": "absurd-true-history",
+  "tendencia": {
+   "fonte": "aval 2026-12-20 e 2026-12-18 (rodada de pautas); PolitiFact 2015, Lead Stories 2022 e Yahoo Fact Check checaram posts virais sobre mandar criança pelo correio",
+   "sinal": "o post 'Until 1913, children in the United States could be legally sent by mail' volta em ondas no Facebook/Instagram e já gerou fact-checks em 2015 e 2022; tema de família, bom para a semana do Natal (ida à casa dos avós)"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  },
+  "prova_crenca": {
+   "tipo": "post viral checado",
+   "numero": "posts virais checados por PolitiFact (2015) e Lead Stories (2022)",
+   "fonte": "PolitiFact 'think again about mailing your noisy kids' (Mostly False) e Lead Stories 'It Was NOT Legal to Send Kids By Mail in 1913'",
+   "link": "https://www.politifact.com/factchecks/2015/jan/13/facebook-posts/think-again-about-mailing-your-noisy-kids"
+  }
+ },
+ "contrato": {
+  "genero": "absurd-true-history",
+  "modificador": null,
+  "pra_quem": "o pai ou a mãe que ameaça 'vou te mandar pra casa da vó', e o filho que ouviu isso a infância toda",
+  "pra_quem_manda": "a mãe ou o pai que vive ameaçando 'vou te despachar pra casa da vó' (e o filho adulto que cresceu ouvindo isso)",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo pipoca com o carimbo vermelho DEVOLVER AO REMETENTE na testa anda até a porta, para, toca o carimbo, aponta o casaco com selos da menina e inclina a cabeça para a câmera; tela: 'Viu os selos no 1º quadro?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita",
+  "detalhe_rever": "no quadro 0 o casaco da menina (de costas) já tem uma fileira de selos e uma etiqueta; ninguém fala deles até a fala 12 ('cinquenta e três centavos em selos no casaco'), quando a câmera entra no mesmo casaco"
+ },
+ "arco_pipo": {
+  "arco": "A carta da Pipo",
+  "episodio": "2/3",
+  "nesse_video": "Na agência do correio da história, no 2º plano, com medo de a carta ao Papai Noel não chegar: duvida do 'é real' (P1), cola selos em si mesma enquanto o mito é construído e tenta entrar no saco de cartas 'NORTH POLE' / 'POLO NORTE' (gag só dela; a menina nunca em saco ou caixa). Na virada (fala 8, 'Só que alguém fez.'), o carimbo do balcão desce nela: 'RETURN TO SENDER' / 'DEVOLVER AO REMETENTE', e ela estoura em pipoca. Depois, pipoca, com o carimbo na testa, acompanha a viagem e no fim sai pela porta da agência.",
+  "ponta_solta": "sai do correio com o carimbo vermelho RETURN TO SENDER na testa (e a carta dobrada 'EU QUERO UM...' ainda na mão); o C de 20/12 12:13 (ep. 3/3) abre com ela na ceia ainda carimbada",
+  "liga_com_ep1": "a carta dobrada do 19/12 C aparece na mão dela no quadro 0 (só a dobra, sem mostrar o pedido)"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "uma menininha de 1914 e uma família sem dinheiro para o trem; e a confiança do espectador, que já 'sabe' que isso é fake",
+   "grande_pergunta": "a criança mandada pelo correio é lenda de internet ou aconteceu?",
+   "finta": "três provas verdadeiras parecem confirmar que é lenda (bom senso, fact-check 'mostly false', a historiadora); o vídeo até diz 'So, a legend.' e então quebra seco: 'Except somebody did.'",
+   "novo_gancho": "Dezenove de fevereiro de 1914... como se manda uma criança pelo correio? (o limite de ~23 kg e nenhuma regra sobre crianças)",
+   "ate_s": 25
+  },
+  {
+   "em_jogo": "a viagem da May e a reputação do correio",
+   "grande_pergunta": "depois disso, o correio acabou com a história na hora?",
+   "finta": "o Postmaster General barrou gente no correio, parece o fim; mas cerca de um ano depois uma menina foi da Flórida à Virgínia por 15 cents",
+   "novo_gancho": "Então, quando sua mãe ameaçar te despachar pra vó, lembra: -> 'Os pais mandaram ela pra casa da vó pelo correio.'",
+   "ate_s": 60
+  }
+ ],
+ "loop": [
+  "Então, quando sua mãe ameaçar te despachar pra vó, lembra:",
+  "Os pais mandaram ela pra casa da vó pelo correio. Saía mais barato."
+ ],
+ "tela_final": "Viu os selos no 1º quadro?",
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s)",
+   "pt": "PELO CORREIO PRA VÓ",
+   "en": "MAILED TO GRANDMA"
+  },
+  {
+   "quando": "fala 2 (carimbo torto)",
+   "pt": "FAKE?",
+   "en": "FAKE?"
+  },
+  {
+   "quando": "fala 5",
+   "pt": "FALSO, EM GRANDE PARTE",
+   "en": "MOSTLY FALSE"
+  },
+  {
+   "quando": "fala 7",
+   "pt": "LENDA",
+   "en": "LEGEND"
+  },
+  {
+   "quando": "fala 8 (carimbo na Pipo)",
+   "pt": "DEVOLVER AO REMETENTE",
+   "en": "RETURN TO SENDER"
+  },
+  {
+   "quando": "fala 9",
+   "pt": "19 FEV 1914 · IDAHO, EUA",
+   "en": "FEB 19, 1914 · IDAHO"
+  },
+  {
+   "quando": "fala 10 (balança)",
+   "pt": "LIMITE: 23 KG",
+   "sub": "50 lb",
+   "en": "LIMIT: 50 LB"
+  },
+  {
+   "quando": "fala 12 (etiqueta no casaco)",
+   "pt": "53 CENTAVOS DE DÓLAR EM SELOS",
+   "en": "53¢ IN STAMPS"
+  },
+  {
+   "quando": "fala 13 (cartaz do vagão)",
+   "pt": "117 KM",
+   "sub": "73 mi",
+   "en": "73 MILES"
+  },
+  {
+   "quando": "fala 15 (aviso oficial)",
+   "pt": "PROIBIDO MANDAR GENTE",
+   "en": "NO HUMANS IN THE MAIL"
+  },
+  {
+   "quando": "fala 16",
+   "pt": "FLÓRIDA → VIRGÍNIA · 15 CENTAVOS",
+   "en": "FLORIDA → VIRGINIA · 15¢"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "pt": "Viu os selos no 1º quadro?",
+   "en": "Spot the stamps in frame one?"
+  }
+ ],
+ "unidades": "PT mestre: só métrico na fala (117 km, uns 23 kg); na tela o métrico em destaque e o americano em 'sub' apagado (73 mi, 50 lb). Dinheiro de 1914 em centavos de dólar, sem converter para R$ (não faz sentido).",
+ "cast_previsto": [
+  "postal clerk (adult, fictional, 1910s vest, sleeve garters and visor; frame-0 face: eyes wide, eyebrows up, holding a sheet of stamps over the counter)",
+  "May (small girl, stylized, ALWAYS from behind or far away: coat, hat, tag on the back; no face close-up, never in a sack, box or on a scale; never in danger)",
+  "parents (adults, seen from behind or in silhouette at the counter, counting coins)",
+  "relative on the mail crew (adult, fictional, railway mail uniform; sits beside May in the mail car, calm)",
+  "pipo (never speaks; canotier; stamps on herself, NORTH POLE sack, RETURN TO SENDER stamp)"
+ ],
+ "lines": [
+  {
+   "text": "Os pais mandaram ela pra casa da vó pelo correio. Saía mais barato.",
+   "pause": 0.1,
+   "shot": "FRAME 0, 1914 post office counter: the postal clerk leans over the counter, eyes huge, holding a sheet of stamps; below him, a small girl seen from behind in a coat with a paper tag and a row of tiny stamps on the back (rewatch detail); parents' silhouettes counting coins; 'MAILED TO GRANDMA' in by 0.3 s; Pipo on the counter end with her folded letter, eyebrow down, side-eye (doubts)"
+  },
+  {
+   "text": "Você já viu esse post. Não pode ser verdade.",
+   "pause": 0.1,
+   "shot": "the same scene freezes into an old printed card with a crooked 'FAKE?' stamp; Pipo nods hard, arms crossed (myth: she doubts the story)"
+  },
+  {
+   "text": "Pensa bem: que agência de correio pesa criança?",
+   "pause": 0.1,
+   "shot": "the clerk looks at the parcel scale, then at the camera, baffled; the scale is EMPTY (no child on it); Pipo glances at her own letter, worried it won't arrive, and licks a stamp"
+  },
+  {
+   "text": "Parece todo post inventado de história bizarra.",
+   "pause": 0.1,
+   "shot": "vintage cards fan out like a feed, each with the same 'mailed kid' drawing and a big '?' stamp; Pipo sticks a stamp on her own head (arc beat)"
+  },
+  {
+   "text": "Checadores deram 'falso, em grande parte' pro 'era permitido mandar criança'.",
+   "pause": 0.1,
+   "shot": "a big check stamp slams 'MOSTLY FALSE' on a printed post; Pipo covers herself in more stamps, eyeing the 'NORTH POLE' mail sack by the wall"
+  },
+  {
+   "text": "Uma historiadora dos correios disse que ninguém imaginou alguém fazendo 'uma burrice dessas'.",
+   "pause": 0.1,
+   "shot": "a generic historian figure (adult, fictional, no likeness) at a desk of postal files, shaking her head; Pipo tiptoes toward the NORTH POLE sack"
+  },
+  {
+   "text": "Ou seja: lenda de internet.",
+   "pause": 0.15,
+   "shot": "'LEGEND' banner unrolls; Pipo has one foot in the NORTH POLE sack (her gag only), thumbs up, convinced"
+  },
+  {
+   "text": "Só que alguém fez.",
+   "pause": 0.2,
+   "shot": "TURN (~25 s): hard cut back to the counter; the clerk's big rubber stamp comes down on Pipo instead of the sack: red 'RETURN TO SENDER' on her forehead; her eyes go huge, treme, she POPS into popcorn (estouro sfx); stamps fly like confetti"
+  },
+  {
+   "text": "Fevereiro de 1914. Grangeville, Idaho. Uma menininha chamada May.",
+   "pause": 0.1,
+   "fala": "Fevereiro de mil novecentos e catorze. Grêinjvil, Aidarrou. Uma menininha chamada Mêi.",
+   "shot": "wide of the small-town post office exterior in winter, the girl walking in holding a parent's hand, from behind; 'FEB 19, 1914 · IDAHO'; popcorn Pipo, stamped, peeks from the window, now leaning in (proof)"
+  },
+  {
+   "text": "Encomenda tinha limite: uns vinte e três quilos.",
+   "pause": 0.1,
+   "shot": "the parcel scale needle wobbles to a '50 LB' line with a crate of apples on it (no child); 'LIMIT: 50 LB' (sub 23 kg); Pipo hops on the scale, weighs almost nothing, shrugs"
+  },
+  {
+   "text": "Mas nenhuma regra falava de criança.",
+   "pause": 0.1,
+   "shot": "a rule book flips open: rows of rules, a blank space where 'kids' would be; Pipo runs a finger down the page, head tilted"
+  },
+  {
+   "text": "Então os pais colaram cinquenta e três centavos em selos no casaco. Mais barato que o trem.",
+   "pause": 0.1,
+   "shot": "camera pushes into the coat from frame 0 (rewatch paid): the row of stamps, the tag reads 'GRANDMA · LEWISTON'; '53¢ IN STAMPS' (sub US$ 0.53); beside it a train ticket with a bigger price fades out; Pipo compares her own stamps to the coat's, impressed"
+  },
+  {
+   "text": "Cento e dezessete quilômetros no vagão do correio, com um parente do correio de olho nela.",
+   "pause": 0.1,
+   "shot": "inside the railway mail car: the girl sits safely on a bench next to the calm relative in uniform, mail slots around them, snow passing the window; dotted route on a small map '73 MILES' (sub 117 km); Pipo rides on top of a mail slot, swaying"
+  },
+  {
+   "text": "Aí o correio proibiu, né?",
+   "pause": 0.1,
+   "shot": "the clerk pins up a notice board, raising an eyebrow at camera; Pipo nods, confident"
+  },
+  {
+   "text": "O chefe dos correios proibiu mandar gente, sim.",
+   "pause": 0.1,
+   "shot": "official notice 'NO HUMANS IN THE MAIL' stamped onto the board; Pipo points at her own forehead stamp, as if it applies to her"
+  },
+  {
+   "text": "Mas cerca de um ano depois, outra menina foi da Flórida à Virgínia por quinze centavos.",
+   "pause": 0.12,
+   "shot": "the map zooms out: a long dotted rail line runs down the East Coast; 'FLORIDA → VIRGINIA · 15¢'; Pipo's jaw drops, treme"
+  },
+  {
+   "text": "Então, quando sua mãe ameaçar te despachar pra vó, lembra:",
+   "pause": 0.0,
+   "shot": "back to the frame-0 framing at the counter (same place, same camera): clerk with the stamp sheet, the girl's stamped coat from behind; popcorn Pipo with RETURN TO SENDER on her forehead walks to the door, taps the stamp, points at the coat, tilts her head at camera; screen 'Spot the stamps in frame one?'; signature pula + pisca + estouro in the bottom-right corner; hard cut to frame 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: fala 9 com campo 'fala' (Grangeville -> Grêinjvil, Idaho -> Aidarrou, May -> Mêi, 1914 por extenso); a legenda mantém a grafia certa. Flórida e Virgínia são lidas em português.",
+ "titulo_en": "\"I'll mail you to Grandma's!\" In 1914, they did.",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#WeirdHistory",
+  "#HistoryFacts",
+  "#ParcelPost"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)"
+}

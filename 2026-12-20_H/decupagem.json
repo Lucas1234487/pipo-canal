@@ -1,0 +1,2085 @@
+{
+ "pilar": "H",
+ "duracao_s": 61.61,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A1206"
+ },
+ "nota": "MESTRE PT desde 20/12 (Lucas 19/12): falas âncora em português; texto_tela com a chave pt em destaque (a en fica só de referência, o vídeo é um só). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4% +8 do tts), lead 0,15 e as pausas do roteiro; reancorar inicio/fim/em no timing.json (PT) depois do tts. Lugar único 'deposito' (infografico_vintage) vestido de agência de correio de 1914: balcão (vi_balcao), escaninhos, porta de vidro, quadro de avisos; viagem de trem e mapa entram como cartaz/mapa NA PAREDE, sem lugar novo. Menina SEMPRE de costas ou de longe, nunca em saco, caixa ou balança; balança só vazia ou com caixote de maçãs. O saco POLO NORTE é só da gag da Pipo. Historiadora só como desenho genérico num recorte. Pipo espiga com canotier até o T8; pipoca (mesmo tamanho) com o carimbo vermelho DEVOLVER AO REMETENTE na testa do T8 ao fim. Centro livre, sem barras nem molduras nas laterais. REANCORADO 20/12 no timing.json PT real (inicio/fim/em).",
+ "cast": [
+  {
+   "id": "balconista",
+   "nome": "Postal clerk (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa branca, colete marrom #6B4A2B, ligas nas mangas, viseira verde #3E6B4F",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pai",
+   "nome": "Father (de costas)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "sobretudo cinza #5A5A5A e chapéu de feltro, sempre de costas",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "mae",
+   "nome": "Mother (de costas)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "casaco longo vinho #7A2E3A e chapéu de aba, sempre de costas",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "may",
+   "nome": "May (estilizada, sempre de costas)",
+   "especie": "humano",
+   "idade": "crianca",
+   "escala_base": 0.6,
+   "roupa": "casaco azul-marinho #2B3A67 com fileira de selos e etiqueta de papel nas costas, gorro de lã creme",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.3,
+   "roupa": "espiga amarela com canotier até o T8; pipoca do mesmo tamanho com carimbo vermelho DEVOLVER AO REMETENTE na testa depois",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.75,
+   "fala": "Os pais mandaram ela pra casa da vó pelo correio. Saía mais barato.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "debruçado sobre o balcão, segurando uma folha de selos no alto",
+     "expressao": "espantado: olhos arregalados, sobrancelhas no alto",
+     "olhar": "may"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "de costas, contando moedas na mão",
+     "expressao": "não aparece (de costas)",
+     "olhar": "moedas"
+    },
+    {
+     "id": "may",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.93
+     },
+     "pose": "de costas, parada diante do balcão, chapéu de lã",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista",
+     "estado": "casaco azul-marinho com uma fileira de selos pequenos e etiqueta de papel nas costas ('PRA VOVÓ · LEWISTON')"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "em pé na ponta do balcão, segurando a carta dobrada do 19/12, meio passo para trás",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "may"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MAILED TO GRANDMA",
+      "pt": "PELO CORREIO PRA VÓ"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "sino_porta",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('...lembra:' -> 'Os pais mandaram ela pra casa da vó pelo correio.')",
+   "foco_espectador": "terço do meio: o rosto espantado do balconista com a folha de selos; embaixo, os selos e a etiqueta no casaco da menina (detalhe de rever)",
+   "pipo": {
+    "onde": "na ponta direita do balcão, fora do corpo do balconista",
+    "reacao": "duvida (P1): sobrancelha baixa, olhar de lado, meio passo para trás; segura a carta dobrada ao Papai Noel (arco, passo 1: medo de a carta não chegar)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.75,
+   "fim": 8.41,
+   "fala": "Você já viu esse post. Não pode ser verdade.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "congelado como numa gravura, folha de selos no alto",
+     "expressao": "espantado",
+     "olhar": "may"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "may",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.93
+     },
+     "pose": "de costas, parada diante do balcão",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista"
+    },
+    {
+     "id": "carimbo_fake",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "carimbo torto 'FAKE?' batido sobre a cena, que vira um cartão impresso amarelado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "braços cruzados, balança a cabeça concordando",
+     "expressao": "cética, satisfeita",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FAKE?",
+      "pt": "FAKE?"
+     },
+     "em": 5.15,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 5.15
+    }
+   ],
+   "liga_com": "mesma composição do T1; a imagem congela e vira cartão impresso",
+   "foco_espectador": "centro: o carimbo 'FAKE?' sobre a cena congelada",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "concorda com 'é fake', braços cruzados (no mito ela duvida da história)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   },
+   "cena_grandiosa": "a cena inteira congela e vira gravura antiga: textura de papel, poeira dourada no ar, raios de luz da porta de vidro, o carimbo FAKE? cai com tremor de câmera"
+  },
+  {
+   "id": "T3",
+   "inicio": 8.41,
+   "fim": 11.31,
+   "fala": "Pensa bem: que agência de correio pesa criança?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.55
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "olha da balança para a câmera, mãos abertas",
+     "expressao": "confuso",
+     "olhar": "camera"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "balanca",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.69
+     },
+     "estado": "balança de encomendas de prato, VAZIA, ponteiro no zero"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "olha a própria carta, preocupada, e lambe um selo",
+     "expressao": "preocupada",
+     "olhar": "carta"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 8.41
+    }
+   ],
+   "liga_com": "câmera desliza do balconista para a balança vazia no balcão",
+   "foco_espectador": "terço do meio, à esquerda do balconista: a balança vazia (nenhuma criança nela)",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "olha a carta, com medo de não chegar, e lambe o 1º selo (arco, passo 2)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 11.31,
+   "fim": 14.09,
+   "fala": "Parece todo post inventado de história bizarra.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "folheia cartões, cético",
+     "expressao": "cético",
+     "olhar": "cartoes"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "cartoes_feed",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.68
+     },
+     "estado": "cartões impressos abrem em leque sobre o balcão, cada um com o mesmo desenho de 'criança no correio' e um '?' carimbado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "cola um selo na própria cabeça, abaixo do canotier",
+     "expressao": "decidida",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "papel",
+     "em": 11.41
+    }
+   ],
+   "liga_com": "mesmo balcão; os cartões saem da mão do balconista",
+   "foco_espectador": "terço do meio: o leque de cartões com '?'",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "cola um selo em si mesma (arco: vai se mandar junto com a carta)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 14.09,
+   "fim": 18.38,
+   "fala": "Checadores deram 'falso, em grande parte' pro 'era permitido mandar criança'.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "bate o carimbo num cartão",
+     "expressao": "sério",
+     "olhar": "cartao_checado"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "cartao_checado",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.68
+     },
+     "estado": "cartão impresso com o post 'it was legal to mail kids' e o carimbo vermelho MOSTLY FALSE"
+    },
+    {
+     "id": "saco_polo_norte",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "estado": "saco de lona de cartas com 'POLO NORTE' em estêncil, boca aberta, encostado no chão perto da porta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "coberta de selos, espia o saco POLO NORTE lá embaixo",
+     "expressao": "maquinando",
+     "olhar": "saco_polo_norte"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "MOSTLY FALSE",
+      "pt": "FALSO, EM GRANDE PARTE"
+     },
+     "em": 14.59,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 14.59
+    }
+   ],
+   "liga_com": "mesmo balcão; o saco NORTH POLE aparece no chão à direita",
+   "foco_espectador": "terço do meio: o carimbo MOSTLY FALSE; depois o olho desce para o saco à direita",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "já coberta de selos, olha o saco POLO NORTE (arco)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 18.38,
+   "fim": 22.89,
+   "fala": "Uma historiadora dos correios disse que ninguém imaginou alguém fazendo 'uma burrice dessas'.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "segura um recorte de jornal com o retrato desenhado de uma historiadora (genérica, fictícia) balançando a cabeça",
+     "expressao": "incrédulo",
+     "olhar": "recorte"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "recorte",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.62
+     },
+     "estado": "recorte com desenho de historiadora genérica de óculos e a frase 'such a stupid thing' entre aspas"
+    },
+    {
+     "id": "saco_polo_norte",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "estado": "boca aberta, no chão perto da porta"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "pose": "desceu do balcão e anda na ponta dos pés até o saco",
+     "expressao": "travessa",
+     "olhar": "saco_polo_norte",
+     "movimento": {
+      "de": {
+       "x": 0.9,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.83,
+       "y": 0.93
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "passinhos",
+     "em": 18.68
+    }
+   ],
+   "liga_com": "mesmo balcão; a Pipo desce para o chão à direita",
+   "foco_espectador": "terço do meio: o recorte; canto de baixo à direita: a Pipo indo ao saco",
+   "pipo": {
+    "onde": "no chão, à direita, ao lado do saco",
+    "reacao": "na ponta dos pés até o saco (arco)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 22.89,
+   "fim": 25.02,
+   "fala": "Ou seja: lenda de internet.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "abre as mãos, conformado",
+     "expressao": "convencido",
+     "olhar": "camera"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "cartaz_lenda",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.42
+     },
+     "estado": "cartaz LEGEND desenrolando na parede de escaninhos"
+    },
+    {
+     "id": "saco_polo_norte",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "estado": "com a Pipo de um pé dentro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "pose": "um pé dentro do saco POLO NORTE, polegar para cima",
+     "expressao": "convencida",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LEGEND",
+      "pt": "LENDA"
+     },
+     "em": 23.09,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "desenrola",
+     "em": 22.99
+    }
+   ],
+   "liga_com": "mesmo balcão; pausa curta antes da quebra",
+   "foco_espectador": "terço de baixo à direita: a Pipo entrando no saco",
+   "pipo": {
+    "onde": "no chão, entrando no saco POLO NORTE (gag só dela)",
+    "reacao": "polegar para cima, convencida de que é lenda"
+   },
+   "legenda": {
+    "y": 0.62,
+    "motivo": "QA-Claude: legenda cobria a placa LEGEND (y ~0,27-0,37); desce para o balcão"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 25.02,
+   "fim": 26.49,
+   "fala": "Só que alguém fez.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.72,
+     "y": 0.7
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "estica o braço com o carimbo de borracha gigante sobre a Pipo",
+     "expressao": "decidido",
+     "olhar": "pipo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "saco_polo_norte",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "estado": "caído de lado, vazio"
+    },
+    {
+     "id": "carimbo_grande",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.72
+     },
+     "estado": "carimbo de borracha descendo; marca vermelha DEVOLVER AO REMETENTE fica na testa da Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.83,
+      "y": 0.93
+     },
+     "pose": "o carimbo desce na testa dela; olhos enormes, treme, ESTOURA em pipoca; selos voam como confete",
+     "expressao": "espanto total",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "RETURN TO SENDER",
+      "pt": "DEVOLVER AO REMETENTE"
+     },
+     "em": 25.27,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 25.22
+    },
+    {
+     "som": "estouro",
+     "em": 25.47
+    }
+   ],
+   "liga_com": "corte seco de volta ao balcão, câmera fecha no canto da Pipo",
+   "foco_espectador": "terço de baixo à direita: o carimbo na testa da Pipo e o estouro (VIRADA, ~25 s)",
+   "pipo": {
+    "onde": "no chão, à direita, ao lado do saco caído",
+    "reacao": "VIRADA: carimbo DEVOLVER AO REMETENTE na testa, treme e estoura (D3, arco ep 2/3); daqui em diante é pipoca"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede de escaninhos acima do balconista; a ação está embaixo à direita"
+   },
+   "cena_grandiosa": "VIRADA: o carimbo gigante desce em câmera lenta, raios de luz, a Pipo estoura e uma chuva de selos gira no ar como confete, com brilho"
+  },
+  {
+   "id": "T9",
+   "inicio": 26.49,
+   "fim": 32.79,
+   "fala": "Fevereiro de 1914. Grangeville, Idaho. Uma menininha chamada May.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.15,
+     "x": 0.35,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "atrás do balcão, de volta à pose de espera",
+     "expressao": "atento",
+     "olhar": "may"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.8
+     },
+     "pose": "de costas, entra pela porta segurando a mão da filha",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista"
+    },
+    {
+     "id": "may",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.93
+     },
+     "pose": "de costas, entra caminhando de mãos dadas com a mãe",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista",
+     "movimento": {
+      "de": {
+       "x": 0.2,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.36,
+       "y": 0.93
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     },
+     "estado": "casaco azul-marinho com uma fileira de selos pequenos e etiqueta de papel nas costas ('PRA VOVÓ · LEWISTON')"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "pose": "pipoca, com o carimbo na testa, espia de trás do saco e se inclina",
+     "expressao": "curiosa",
+     "olhar": "may"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FEB 19, 1914 · IDAHO",
+      "pt": "19 FEV 1914 · IDAHO, EUA"
+     },
+     "em": 26.69,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "sino_porta",
+     "em": 26.49
+    },
+    {
+     "som": "trem_apito_longe",
+     "em": 27.29
+    }
+   ],
+   "liga_com": "mesma agência, agora com a porta ao fundo; a menina entra de costas (nunca de frente, nunca em risco)",
+   "foco_espectador": "terço do meio à esquerda: a menina de costas entrando, já com os selos no casaco",
+   "pipo": {
+    "onde": "no chão, à direita, atrás do saco",
+    "reacao": "na PROVA se aproxima e inclina a cabeça (P1)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 32.79,
+   "fim": 35.69,
+   "fala": "Encomenda tinha limite: uns vinte e três quilos.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "põe um caixote de maçãs na balança",
+     "expressao": "concentrado",
+     "olhar": "balanca"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "balanca",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.69
+     },
+     "estado": "com um caixote de maçãs, ponteiro tremendo até a marca 50 LB (sem criança)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "pula no prato livre da ponta do balcão, que nem se mexe; dá de ombros",
+     "expressao": "divertida",
+     "olhar": "balanca"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "LIMIT: 50 LB",
+      "pt": "LIMITE: 23 KG"
+     },
+     "em": 33.09,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     },
+     "sub": {
+      "en": "23 kg",
+      "pt": "50 lb"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "rangido_balanca",
+     "em": 33.09
+    }
+   ],
+   "liga_com": "mesmo balcão do T1",
+   "foco_espectador": "terço do meio, à esquerda do balconista: o ponteiro na marca de 50 lb",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "pesa nada, dá de ombros"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 35.69,
+   "fim": 37.85,
+   "fala": "Mas nenhuma regra falava de criança.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "folheia o livro de regras",
+     "expressao": "intrigado",
+     "olhar": "livro_regras"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "livro_regras",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.69
+     },
+     "estado": "aberto: linhas de regras e um espaço em branco onde estaria 'children'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "passa o dedo na página, cabeça inclinada",
+     "expressao": "intrigada",
+     "olhar": "livro_regras"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pagina",
+     "em": 35.79
+    }
+   ],
+   "liga_com": "mesmo balcão",
+   "foco_espectador": "terço do meio: o espaço em branco no livro",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "inclina a cabeça (prova)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 37.85,
+   "fim": 43.37,
+   "fala": "Então os pais colaram cinquenta e três centavos em selos no casaco. Mais barato que o trem.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.4,
+     "y": 0.75
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.4,
+     "y": 0.8
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "may",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.95
+     },
+     "pose": "de costas, de pé, parada; só o casaco e o chapéu",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista",
+     "estado": "casaco azul-marinho com uma fileira de selos pequenos e etiqueta de papel nas costas ('PRA VOVÓ · LEWISTON')"
+    },
+    {
+     "id": "bilhete_trem",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "estado": "bilhete de trem com preço maior, esmaece e some"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.95
+     },
+     "pose": "compara os selos dela com os do casaco, impressionada",
+     "expressao": "impressionada",
+     "olhar": "may"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "53¢ IN STAMPS",
+      "pt": "53 CENTAVOS DE DÓLAR EM SELOS"
+     },
+     "em": 38.15,
+     "posicao": {
+      "x": "centro",
+      "y": 0.42
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "selo",
+     "em": 38.15
+    }
+   ],
+   "liga_com": "câmera entra no MESMO casaco do T1 (chamada de volta)",
+   "foco_espectador": "terço do meio/baixo: a fileira de selos e a etiqueta no casaco (detalhe de rever pago)",
+   "pipo": {
+    "onde": "no chão, à direita da menina, fora do corpo dela",
+    "reacao": "compara os selos dela com os do casaco"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T13",
+   "inicio": 43.37,
+   "fim": 48.05,
+   "fala": "Cento e dezessete quilômetros no vagão do correio, com um parente do correio de olho nela.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.4
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.86
+     },
+     "pose": "aponta o cartaz na parede",
+     "expressao": "orgulhoso",
+     "olhar": "cartaz_vagao"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "cartaz_vagao",
+     "tipo": "objeto",
+     "escala": 0.65,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.45
+     },
+     "estado": "cartaz ilustrado na parede: vagão do correio por dentro, a menina sentada segura num banco ao lado de um parente de uniforme do correio, escaninhos, neve na janela; um trenzinho desenhado anda numa rota pontilhada de 73 milhas no rodapé do cartaz"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "balança de um lado para o outro como no trem",
+     "expressao": "contente",
+     "olhar": "cartaz_vagao"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "73 MILES",
+      "pt": "117 KM"
+     },
+     "em": 43.67,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     },
+     "sub": {
+      "en": "117 km",
+      "pt": "73 mi"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "trem",
+     "em": 43.37
+    }
+   ],
+   "liga_com": "a câmera sobe do balcão para o cartaz na parede (a viagem entra DENTRO do lugar, nunca como slide)",
+   "foco_espectador": "terço de cima/meio: o cartaz do vagão e o trenzinho na rota",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "balança como no trem"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "frente do balcão (gaveteiros), abaixo do cartaz/mapa e da Pipo; reajustado 20/12 ao layout real (balcão à direita, rostos no terço do meio)"
+   },
+   "cena_grandiosa": "o cartaz do vagão ganha vida: o trem desenhado solta vapor, neve cai em partículas, a rota se acende em dourado pelas montanhas"
+  },
+  {
+   "id": "T14",
+   "inicio": 48.05,
+   "fim": 50.0,
+   "fala": "Aí o correio proibiu, né?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "prega um aviso no quadro e ergue a sobrancelha para a câmera",
+     "expressao": "irônico",
+     "olhar": "camera"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "quadro_avisos",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.45
+     },
+     "estado": "quadro de cortiça com um aviso em branco sendo pregado"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "acena que sim, confiante",
+     "expressao": "confiante",
+     "olhar": "quadro_avisos"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "martelinho",
+     "em": 48.25
+    }
+   ],
+   "liga_com": "mesmo balcão; o cartaz do vagão dá lugar ao quadro de avisos",
+   "foco_espectador": "terço de cima: o aviso no quadro",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "acha que acabou: acena que sim"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T15",
+   "inicio": 50.0,
+   "fim": 52.95,
+   "fala": "O chefe dos correios proibiu mandar gente, sim.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "bate o carimbo no aviso",
+     "expressao": "sério",
+     "olhar": "quadro_avisos"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "quadro_avisos",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.45
+     },
+     "estado": "aviso oficial carimbado NO HUMANS IN THE MAIL"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "aponta o próprio carimbo na testa, como se o aviso fosse para ela",
+     "expressao": "culpada",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "NO HUMANS IN THE MAIL",
+      "pt": "PROIBIDO MANDAR GENTE"
+     },
+     "em": 50.3,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 50.3
+    }
+   ],
+   "liga_com": "mesmo quadro de avisos",
+   "foco_espectador": "terço de cima: o aviso; à direita, a Pipo apontando a testa",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "aponta o carimbo da testa (arco)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   }
+  },
+  {
+   "id": "T16",
+   "inicio": 52.95,
+   "fim": 57.81,
+   "fala": "Mas cerca de um ano depois, outra menina foi da Flórida à Virgínia por quinze centavos.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.45
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.45,
+     "y": 0.42
+    }
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.86
+     },
+     "pose": "de boca aberta para o mapa",
+     "expressao": "chocado",
+     "olhar": "mapa_costa"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "mapa_costa",
+     "tipo": "objeto",
+     "escala": 0.65,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.45
+     },
+     "estado": "mapa da Costa Leste pregado na parede: linha pontilhada longa da Flórida até a Virgínia, se desenhando"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.68
+     },
+     "pose": "queixo cai, treme",
+     "expressao": "espantada",
+     "olhar": "mapa_costa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "FLORIDA → VIRGINIA · 15¢",
+      "pt": "FLÓRIDA → VIRGÍNIA · 15 CENTAVOS"
+     },
+     "em": 53.35,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risco_caneta",
+     "em": 53.15
+    }
+   ],
+   "liga_com": "o quadro de avisos vira o mapa na mesma parede",
+   "foco_espectador": "terço de cima/meio: a linha que desce a costa",
+   "pipo": {
+    "onde": "ponta direita do balcão",
+    "reacao": "queixo cai, treme"
+   },
+   "legenda": {
+    "y": 0.76,
+    "motivo": "frente do balcão (gaveteiros), abaixo do cartaz/mapa e da Pipo; reajustado 20/12 ao layout real (balcão à direita, rostos no terço do meio)"
+   }
+  },
+  {
+   "id": "T17",
+   "inicio": 57.81,
+   "fim": 61.61,
+   "fala": "Então, quando sua mãe ameaçar te despachar pra vó, lembra:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "deposito",
+   "luz": "manhã de inverno de 1914, luz fria da porta de vidro e lâmpada amarela sobre o balcão",
+   "elementos": [
+    {
+     "id": "escaninhos",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "parede de escaninhos de madeira com cartas, relógio de parede, porta de vidro à direita com 'POST OFFICE' pintado"
+    },
+    {
+     "id": "balconista",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "pose": "debruçado sobre o balcão, segurando a folha de selos no alto",
+     "expressao": "espantado: olhos arregalados",
+     "olhar": "may"
+    },
+    {
+     "id": "balcao",
+     "tipo": "objeto",
+     "escala": 0.558,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.9
+     },
+     "estado": "balcão de madeira de agência de 1914, tampo com mata-borrão, carimbo de borracha e almofada de tinta"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "pose": "de costas, contando moedas",
+     "expressao": "não aparece (de costas)",
+     "olhar": "moedas"
+    },
+    {
+     "id": "may",
+     "tipo": "personagem",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.93
+     },
+     "pose": "de costas, parada diante do balcão, chapéu de lã",
+     "expressao": "não aparece (de costas)",
+     "olhar": "balconista",
+     "estado": "casaco azul-marinho com uma fileira de selos pequenos e etiqueta de papel nas costas ('PRA VOVÓ · LEWISTON')"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "pose": "pipoca com DEVOLVER AO REMETENTE na testa, a caminho da porta: para, toca o carimbo, aponta o casaco da menina e inclina a cabeça para a câmera; depois pula e pisca",
+     "expressao": "marota",
+     "olhar": "camera",
+     "movimento": {
+      "de": {
+       "x": 0.9,
+       "y": 0.93
+      },
+      "para": {
+       "x": 0.86,
+       "y": 0.93
+      },
+      "velocidade": "lenta",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "en": "Spot the stamps in frame one?",
+      "pt": "Viu os selos no 1º quadro?"
+     },
+     "em": 60.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "sino_porta",
+     "em": 58.01
+    },
+    {
+     "som": "estouro",
+     "em": 61.3
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesmo lugar, mesma câmera, mesmas posições do balconista, do pai e da menina)",
+   "foco_espectador": "a Pipo carimbada no canto de baixo à direita e os selos do casaco (detalhe de rever)",
+   "pipo": {
+    "onde": "no chão, embaixo à direita, perto da porta (mesmo canto da assinatura)",
+    "reacao": "toca o carimbo e aponta o casaco (pedido F3: gesto)",
+    "gesto_final": "toca o carimbo na testa, aponta o casaco com selos e inclina a cabeça (pedido F3); depois pula + pisca com o estouro (assinatura F6); sai pela porta com o carimbo na testa (ponta solta do arco)"
+   },
+   "legenda": {
+    "y": 0.32,
+    "motivo": "parede de escaninhos entre a pílula de texto (y ~0,13) e o rosto do balconista (a partir de y ~0,50)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'...lembra:' emenda em 'Os pais mandaram ela pra casa da vó pelo correio.'; mesmo balcão, mesma câmera parada 1,3 e mesmas posições do T1; corte seco"
+   }
+  }
+ ],
+ "cenas_grandiosas_s": [
+  4.98,
+  24.9,
+  41.5
+ ]
+}

@@ -1,0 +1,3480 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T1 Os pais mandaram ela pra casa da vó pelo correio. Saía mais barato.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "treme",
+       "dur": 1.0,
+       "forca": 0.006
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.5871,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#5A5A5A",
+     "calca": "#33333A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#4A4A4A",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "folha_alto",
+     "tipo": "folha_selos",
+     "x": 0.5556,
+     "y": 0.3958,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "folha de selos erguida pelo balconista",
+     "sombra": false
+    },
+    {
+     "id": "carimbo_balcao",
+     "tipo": "carimbo_borracha",
+     "x": 0.4352,
+     "y": 0.587,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "may",
+     "tipo": "humano",
+     "x": 0.287,
+     "y": 0.6967,
+     "escala": 0.48,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#E8DCB8",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5503,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": -0.3,
+     "boca": "reta",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "t1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "PELO CORREIO PRA VÓ",
+      "en": "MAILED TO GRANDMA"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": "",
+   "brilho": 1.0
+  },
+  {
+   "em": 4.75,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T2 Você já viu esse post. Não pode ser verdade.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "may",
+     "tipo": "humano",
+     "x": 0.287,
+     "y": 0.6967,
+     "escala": 0.48,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#E8DCB8",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5503,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.95,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.3
+      },
+      {
+       "em": 6.75,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 6,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.8,
+     "boca": "reta",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_fake",
+     "tipo": "carimbo",
+     "x": 0.5,
+     "y": 0.2083,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "carimbo FAKE? batido sobre a cena",
+     "texto": "FAKE?",
+     "tam": 120,
+     "inclina": -12,
+     "sombra": false
+    },
+    {
+     "id": "t2",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "FAKE?",
+      "en": "FAKE?"
+     },
+     "tam": 69,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 4.75,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.1783
+       ],
+       "dur": 3.66
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.15,
+     "faz": "congela",
+     "dur": 0.5
+    },
+    {
+     "em": 5.15,
+     "faz": "treme",
+     "dur": 0.5,
+     "forca": 0.02
+    },
+    {
+     "em": 5.15,
+     "faz": "flash"
+    },
+    {
+     "em": 5.15,
+     "faz": "brilho",
+     "para": 1.25,
+     "dur": 0.4
+    },
+    {
+     "em": 5.75,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.8
+    },
+    {
+     "em": 4.75,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 3.66
+    },
+    {
+     "em": 4.75,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 3.66
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 8.41,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T3 Pensa bem: que agência de correio pesa criança?",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "camera"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "balanca",
+     "tipo": "balanca_prato",
+     "x": 0.4815,
+     "y": 0.587,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5503,
+     "escala": 0.247,
+     "olhar": "baixo",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.66,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 0.6,
+     "boca": "o",
+     "sombra_larg": 2.3
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.41,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 2.9
+    },
+    {
+     "em": 8.41,
+     "faz": "pan",
+     "para": [
+      0.45,
+      0.55
+     ],
+     "dur": 2.9
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 11.31,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T4 Parece todo post inventado de história bizarra.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "baixo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "cartao0",
+     "tipo": "cartaz_papel",
+     "x": 0.463,
+     "y": 0.5599,
+     "escala": 0.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.41,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "cartao impresso em leque sobre o balcao",
+     "w": 200,
+     "h": 260,
+     "titulo": "?",
+     "tam": 110,
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "cartao1",
+     "tipo": "cartaz_papel",
+     "x": 0.5139,
+     "y": 0.5599,
+     "escala": 0.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.53,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "cartao impresso em leque sobre o balcao",
+     "w": 200,
+     "h": 260,
+     "titulo": "?",
+     "tam": 110,
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "cartao2",
+     "tipo": "cartaz_papel",
+     "x": 0.5648,
+     "y": 0.5599,
+     "escala": 0.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.65,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "cartao impresso em leque sobre o balcao",
+     "w": 200,
+     "h": 260,
+     "titulo": "?",
+     "tam": 110,
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "cartao3",
+     "tipo": "cartaz_papel",
+     "x": 0.6157,
+     "y": 0.5599,
+     "escala": 0.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.77,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "cartao impresso em leque sobre o balcao",
+     "w": 200,
+     "h": 260,
+     "titulo": "?",
+     "tam": 110,
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5503,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "selo_p0",
+     "tipo": "selo",
+     "x": 0.7093,
+     "y": 0.5557,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 14.09,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T5 Checadores deram 'falso, em grande parte' pro 'era permitido mandar criança'.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "saco",
+     "tipo": "saco_correio",
+     "x": 0.7963,
+     "y": 0.7917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "caido": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.49,
+       "faz": "pula",
+       "altura": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "baixo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "cartao_checado",
+     "tipo": "cartaz_papel",
+     "x": 0.5,
+     "y": 0.5599,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.19,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "cartao com o post e o carimbo",
+     "w": 280,
+     "h": 360,
+     "titulo": "PODIA MANDAR CRIANCA",
+     "tam": 30,
+     "carimbo": "FALSO",
+     "tam_carimbo": 50,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5503,
+     "escala": 0.247,
+     "olhar": "baixo",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.8,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "selo_p0",
+     "tipo": "selo",
+     "x": 0.7093,
+     "y": 0.5557,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_p1",
+     "tipo": "selo",
+     "x": 0.7722,
+     "y": 0.5578,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_p2",
+     "tipo": "selo",
+     "x": 0.737,
+     "y": 0.5714,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_p3",
+     "tipo": "selo",
+     "x": 0.7685,
+     "y": 0.5714,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "selo_p4",
+     "tipo": "selo",
+     "x": 0.713,
+     "y": 0.5693,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "t5",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3985,
+     "texto": {
+      "pt": "FALSO, EM GRANDE PARTE",
+      "en": "MOSTLY FALSE"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.59,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 18.38,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T6 Uma historiadora dos correios disse que ninguém imaginou alguém fazendo 'uma burrice dessas'.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "saco",
+     "tipo": "saco_correio",
+     "x": 0.7963,
+     "y": 0.7917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "caido": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "baixo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "recorte",
+     "tipo": "cartaz_papel",
+     "x": 0.537,
+     "y": 0.5141,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.48,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "recorte de jornal com historiadora desenhada",
+     "w": 260,
+     "h": 320,
+     "titulo": "HISTORIADORA",
+     "tam": 26,
+     "sub": "",
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7037,
+     "y": 0.755,
+     "escala": 0.247,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.28,
+       "faz": "pula",
+       "altura": 0.01
+      },
+      {
+       "em": 20.68,
+       "faz": "pula",
+       "altura": 0.01
+      },
+      {
+       "em": 22.08,
+       "faz": "pula",
+       "altura": 0.01
+      }
+     ],
+     "sobrancelha": 0.5,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "selo_p0",
+     "tipo": "selo",
+     "x": 0.6722,
+     "y": 0.7604,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_p1",
+     "tipo": "selo",
+     "x": 0.7352,
+     "y": 0.7625,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_p2",
+     "tipo": "selo",
+     "x": 0.7,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_p3",
+     "tipo": "selo",
+     "x": 0.7315,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "selo_p4",
+     "tipo": "selo",
+     "x": 0.6759,
+     "y": 0.774,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 22.89,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T7 Ou seja: lenda de internet.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "saco",
+     "tipo": "saco_correio",
+     "x": 0.7963,
+     "y": 0.7917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "caido": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "cartaz_lenda",
+     "tipo": "cartaz_papel",
+     "x": 0.3056,
+     "y": 0.3333,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 22.99,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "preso na parede",
+     "w": 330,
+     "h": 200,
+     "titulo": "LEGEND",
+     "tam": 70,
+     "carimbo": "",
+     "sombra": false
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "baixo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.75,
+     "y": 0.755,
+     "escala": 0.247,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 23.59,
+       "faz": "pula",
+       "altura": 0.02
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "selo_p0",
+     "tipo": "selo",
+     "x": 0.7185,
+     "y": 0.7604,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_p1",
+     "tipo": "selo",
+     "x": 0.7815,
+     "y": 0.7625,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_p2",
+     "tipo": "selo",
+     "x": 0.7463,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_p3",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "selo_p4",
+     "tipo": "selo",
+     "x": 0.7222,
+     "y": 0.774,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "t7",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "LENDA",
+      "en": "LEGEND"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 23.09,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 25.02,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T8 Só que alguém fez.",
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.51,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "saco",
+     "tipo": "saco_correio",
+     "x": 0.7963,
+     "y": 0.7917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.22,
+       "faz": "muda",
+       "prop": "caido",
+       "para": 1.0,
+       "dur": 0.35
+      }
+     ],
+     "caido": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 25.02,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "em_pe",
+       "dur": 0.1
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "carimbo_gigante",
+     "tipo": "carimbo_borracha",
+     "x": 0.7963,
+     "y": 0.3958,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 24.42,
+       "faz": "move",
+       "para": [
+        0.7963,
+        0.651
+       ],
+       "dur": 0.8,
+       "curva": "suave"
+      },
+      {
+       "em": 25.62,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "carimbo de mao gigante descendo sobre a Pipo",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7778,
+     "y": 0.755,
+     "escala": 0.247,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.22,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.012
+      },
+      {
+       "em": 25.47,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "selo_p0",
+     "tipo": "selo",
+     "x": 0.7463,
+     "y": 0.7604,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_p1",
+     "tipo": "selo",
+     "x": 0.8093,
+     "y": 0.7625,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_p2",
+     "tipo": "selo",
+     "x": 0.7741,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_p3",
+     "tipo": "selo",
+     "x": 0.8056,
+     "y": 0.776,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "selo_p4",
+     "tipo": "selo",
+     "x": 0.75,
+     "y": 0.774,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "selo colado na Pipo",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "conf0",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.7037,
+        0.4688
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.7148,
+        0.7292
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#C8422F",
+     "inclina": 0,
+     "sombra": false
+    },
+    {
+     "id": "conf1",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.625,
+        0.4896
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.612,
+        0.7448
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#2C4F7C",
+     "inclina": 20,
+     "sombra": false
+    },
+    {
+     "id": "conf2",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.8056,
+        0.5104
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.8204,
+        0.7604
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#3E8E55",
+     "inclina": 40,
+     "sombra": false
+    },
+    {
+     "id": "conf3",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.6898,
+        0.5312
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.6731,
+        0.7292
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#D9A82B",
+     "inclina": 60,
+     "sombra": false
+    },
+    {
+     "id": "conf4",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.9074,
+        0.4688
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.9259,
+        0.7448
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#C8422F",
+     "inclina": 80,
+     "sombra": false
+    },
+    {
+     "id": "conf5",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.7546,
+        0.4896
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.7343,
+        0.7604
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#2C4F7C",
+     "inclina": 100,
+     "sombra": false
+    },
+    {
+     "id": "conf6",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.9259,
+        0.5104
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.9722,
+        0.7292
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#3E8E55",
+     "inclina": 120,
+     "sombra": false
+    },
+    {
+     "id": "conf7",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.8194,
+        0.5312
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.7954,
+        0.7448
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#D9A82B",
+     "inclina": 140,
+     "sombra": false
+    },
+    {
+     "id": "conf8",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.9259,
+        0.4688
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.9722,
+        0.7604
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#C8422F",
+     "inclina": 160,
+     "sombra": false
+    },
+    {
+     "id": "conf9",
+     "tipo": "selo",
+     "x": 0.7778,
+     "y": 0.6771,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.47,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 25.49,
+       "faz": "move",
+       "para": [
+        0.8843,
+        0.4896
+       ],
+       "dur": 0.5,
+       "curva": "suave"
+      },
+      {
+       "em": 26.02,
+       "faz": "move",
+       "para": [
+        0.8565,
+        0.7292
+       ],
+       "dur": 1.0,
+       "curva": "suave"
+      },
+      {
+       "em": 26.87,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "selo-confete do estouro",
+     "cor": "#2C4F7C",
+     "inclina": 180,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7778,
+     "y": 0.7214,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 25.67,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t8",
+     "tipo": "texto",
+     "x": 0.6,
+     "y": 0.5331,
+     "texto": {
+      "pt": "DEVOLVER AO REMETENTE",
+      "en": "RETURN TO SENDER"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 25.27,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 25.02,
+       "faz": "move",
+       "para": [
+        0.64,
+        0.6231
+       ],
+       "dur": 1.47
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 25.22,
+     "faz": "soco",
+     "forca": 0.05
+    },
+    {
+     "em": 25.47,
+     "faz": "flash"
+    },
+    {
+     "em": 25.47,
+     "faz": "brilho",
+     "para": 1.3,
+     "dur": 0.3
+    },
+    {
+     "em": 25.97,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 1.0
+    },
+    {
+     "em": 25.02,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 1.47
+    },
+    {
+     "em": 25.02,
+     "faz": "pan",
+     "para": [
+      0.64,
+      0.6
+     ],
+     "dur": 1.47
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 26.49,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T9 Fevereiro de 1914. Grangeville, Idaho. Uma menininha chamada May.",
+   "zoom": 1.15,
+   "cx": 0.35,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "saco",
+     "tipo": "saco_correio",
+     "x": 0.7963,
+     "y": 0.7917,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "caido": 1.0,
+     "sombra": true
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.2315,
+     "y": 0.5871,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "vestido": "#7A2E3A",
+     "manga": "longa",
+     "sapato": "#2B2B2B",
+     "bone": "#7A2E3A",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "may",
+     "tipo": "humano",
+     "x": 0.1759,
+     "y": 0.6967,
+     "escala": 0.48,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 26.689999999999998,
+       "faz": "move",
+       "para": [
+        0.3287,
+        0.6967
+       ],
+       "dur": 2.5,
+       "curva": "suave"
+      }
+     ],
+     "idade": "crianca",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#E8DCB8",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.766,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 28.44,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.7214,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t9",
+     "tipo": "texto",
+     "x": 0.35,
+     "y": 0.1383,
+     "texto": {
+      "pt": "19 FEV 1914 · IDAHO, EUA",
+      "en": "FEB 19, 1914 · IDAHO"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 26.69,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 26.49,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2654
+       ],
+       "dur": 6.3
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 26.49,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 6.3
+    },
+    {
+     "em": 26.49,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.55
+     ],
+     "dur": 6.3
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 32.79,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T10 Encomenda tinha limite: uns vinte e três quilos.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "balanca",
+     "tipo": "balanca_prato",
+     "x": 0.4815,
+     "y": 0.587,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 33.09,
+       "faz": "muda",
+       "prop": "u",
+       "para": 0.55,
+       "dur": 0.8
+      }
+     ],
+     "caixote": true,
+     "u": 0.0,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 33.89,
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t10",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "LIMITE: 23 KG",
+      "en": "LIMIT: 50 LB"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 33.09,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 35.69,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T11 Mas nenhuma regra falava de criança.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "baixo"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "x": 0.5,
+     "y": 0.5687,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 35.95,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 37.85,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T12 Então os pais colaram cinquenta e três centavos em selos no casaco. Mais barato que o trem.",
+   "zoom": 1.8,
+   "cx": 0.4,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "may",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6343,
+     "escala": 0.48,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#E8DCB8",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "selo_c0",
+     "tipo": "selo",
+     "x": 0.3704,
+     "y": 0.6641,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_c1",
+     "tipo": "selo",
+     "x": 0.387,
+     "y": 0.6641,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.27,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_c2",
+     "tipo": "selo",
+     "x": 0.4037,
+     "y": 0.6641,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.39,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_c3",
+     "tipo": "selo",
+     "x": 0.4204,
+     "y": 0.6641,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.51,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "selo_c4",
+     "tipo": "selo",
+     "x": 0.3704,
+     "y": 0.6745,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.63,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#C8422F",
+     "sombra": false
+    },
+    {
+     "id": "selo_c5",
+     "tipo": "selo",
+     "x": 0.387,
+     "y": 0.6745,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.75,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#2C4F7C",
+     "sombra": false
+    },
+    {
+     "id": "selo_c6",
+     "tipo": "selo",
+     "x": 0.4037,
+     "y": 0.6745,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.87,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#3E8E55",
+     "sombra": false
+    },
+    {
+     "id": "selo_c7",
+     "tipo": "selo",
+     "x": 0.4204,
+     "y": 0.6745,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.99,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "selo colado no casaco da May",
+     "cor": "#D9A82B",
+     "sombra": false
+    },
+    {
+     "id": "bilhete_trem",
+     "tipo": "cartaz_papel",
+     "x": 0.5926,
+     "y": 0.599,
+     "escala": 0.4,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 41.63,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "flutua": "bilhete de trem que esmaece",
+     "w": 220,
+     "h": 120,
+     "titulo": "TREM $$$",
+     "tam": 40,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5556,
+     "y": 0.6826,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 38.75,
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.5556,
+     "y": 0.6458,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t12",
+     "tipo": "texto",
+     "x": 0.4,
+     "y": 0.5244,
+     "texto": {
+      "pt": "53 CENTAVOS EM SELOS",
+      "en": "53 CENTS IN STAMPS"
+     },
+     "tam": 26,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 38.15,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 43.37,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T13 Cento e dezessete quilômetros no vagão do correio, com um parente do correio de olho nela.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cartaz_vagao",
+     "tipo": "cartaz_papel",
+     "x": 0.3704,
+     "y": 0.375,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 43.77,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 5.0
+      }
+     ],
+     "flutua": "preso na parede",
+     "w": 420,
+     "h": 500,
+     "titulo": "CORREIO FERROVIARIO",
+     "tam": 34,
+     "modo": "vagao",
+     "sub": "73 MILHAS",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6111,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "esq"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 43.87,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.4
+      },
+      {
+       "em": 44.57,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 8,
+       "dur": 0.4
+      },
+      {
+       "em": 45.27,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.4
+      },
+      {
+       "em": 45.97,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 8,
+       "dur": 0.4
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t13",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "117 KM",
+      "en": "73 MILES"
+     },
+     "tam": 58,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 43.67,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 43.37,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2154
+       ],
+       "dur": 4.68
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 43.37,
+     "faz": "brilho",
+     "para": 1.15,
+     "dur": 0.6
+    },
+    {
+     "em": 43.97,
+     "faz": "treme",
+     "dur": 1.5,
+     "forca": 0.004
+    },
+    {
+     "em": 43.37,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 4.68
+    },
+    {
+     "em": 43.37,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 4.68
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 48.05,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T14 Aí o correio proibiu, né?",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "quadro_avisos",
+     "tipo": "cartaz_papel",
+     "x": 0.3056,
+     "y": 0.3646,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "preso na parede",
+     "w": 330,
+     "h": 420,
+     "titulo": "AVISOS",
+     "tam": 40,
+     "modo": "quadro",
+     "sombra": false
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "bravo",
+     "olhar": "camera"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 48.63,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      },
+      {
+       "em": 49.23,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 8,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "sorriso",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 50.0,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T15 O chefe dos correios proibiu mandar gente, sim.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "quadro_avisos",
+     "tipo": "cartaz_papel",
+     "x": 0.3056,
+     "y": 0.3646,
+     "escala": 0.9,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "preso na parede",
+     "w": 330,
+     "h": 420,
+     "titulo": "AVISOS",
+     "tam": 40,
+     "modo": "quadro",
+     "carimbo": "PROIBIDO GENTE NO CORREIO",
+     "tam_carimbo": 24,
+     "sombra": false
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 50.8,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": 8,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": -0.2,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t15",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "PROIBIDO MANDAR GENTE",
+      "en": "NO HUMANS IN THE MAIL"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 50.3,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 52.95,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T16 Mas cerca de um ano depois, outra menina foi da Flórida à Virgínia por quinze centavos.",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mapa_costa",
+     "tipo": "cartaz_papel",
+     "x": 0.3704,
+     "y": 0.3646,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 53.35,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 3.0
+      }
+     ],
+     "flutua": "preso na parede",
+     "w": 420,
+     "h": 500,
+     "titulo": "COSTA LESTE",
+     "tam": 34,
+     "modo": "mapa",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6111,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.5613,
+     "escala": 0.247,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 53.35,
+       "faz": "treme",
+       "dur": 1.5,
+       "forca": 0.01
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.2,
+     "boca": "o",
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.5167,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t16",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.1754,
+     "texto": {
+      "pt": "FLÓRIDA → VIRGÍNIA · 15 CENTAVOS",
+      "en": "FLORIDA → VIRGINIA · 15 CENTS"
+     },
+     "tam": 34,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 53.35,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  },
+  {
+   "em": 57.81,
+   "cenario": "quarto",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "deposito: agencia de correio de 1914 (escaninhos de cartas ate o teto, lampada amarela, balcao de madeira, porta de vidro, cartazes na parede)",
+   "liga_com": "T17 Então, quando sua mãe ameaçar te despachar pra vó, lembra:",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "balconista",
+     "tipo": "humano",
+     "x": 0.6019,
+     "y": 0.5571,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#6B4A2B",
+     "calca": "#3A3A3A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#3E6B4F",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.1574,
+     "y": 0.5871,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "roupa": "#5A5A5A",
+     "calca": "#33333A",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#4A4A4A",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "balcao",
+     "tipo": "vi_balcao",
+     "x": 0.7315,
+     "y": 0.7354,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "w": 760,
+     "sombra": true
+    },
+    {
+     "id": "folha_alto",
+     "tipo": "folha_selos",
+     "x": 0.5556,
+     "y": 0.3958,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "folha de selos erguida pelo balconista",
+     "sombra": false
+    },
+    {
+     "id": "carimbo_balcao",
+     "tipo": "carimbo_borracha",
+     "x": 0.4352,
+     "y": 0.587,
+     "escala": 0.35,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": true
+    },
+    {
+     "id": "may",
+     "tipo": "humano",
+     "x": 0.287,
+     "y": 0.6967,
+     "escala": 0.48,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "crianca",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#2B3A67",
+     "calca": "#2B3A67",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "bone": "#E8DCB8",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.7407,
+     "y": 0.766,
+     "escala": 0.247,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 58.73,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 1.2,
+       "dur": 0.2
+      },
+      {
+       "em": 59.13,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      },
+      {
+       "em": 60.61,
+       "faz": "pula",
+       "altura": 0.03,
+       "som": null
+      },
+      {
+       "em": 60.81,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 60.91,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "sorriso",
+     "aponta_para": [
+      -0.9,
+      -0.3
+     ],
+     "sombra_larg": 2.3
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.7407,
+     "y": 0.7214,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "carimbo DEVOLVER AO REMETENTE na testa da Pipo",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t17",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.1754,
+     "texto": {
+      "pt": "Viu os selos no 1º quadro?",
+      "en": "Spot the stamps in frame one?"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 60.2,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "titulo": "",
+   "numero": "",
+   "carimbo": "",
+   "sub": ""
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/earshot/sino_porta.wav",
+   0.05,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+   4.92,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   8.51,
+   0.2
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   11.36,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+   14.68,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   18.96,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   22.99,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+   25.34,
+   0.3
+  ],
+  [
+   "assets/sfx/earshot/sino_porta.wav",
+   26.54,
+   0.25
+  ],
+  [
+   "assets/sfx/earshot/trem_apito.wav",
+   27.23,
+   0.12
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   35.95,
+   0.25
+  ],
+  [
+   "assets/sfx/escritorio-cc0/folha.wav",
+   38.54,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   40.78,
+   0.25
+  ],
+  [
+   "assets/sfx/earshot/trem.wav",
+   45.24,
+   0.15
+  ],
+  [
+   "assets/sfx/escritorio-cc0/tum.wav",
+   48.88,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+   50.96,
+   0.3
+  ],
+  [
+   "assets/sfx/escritorio-cc0/riscar.wav",
+   53.75,
+   0.3
+  ],
+  [
+   "assets/sfx/earshot/sino_porta.wav",
+   57.86,
+   0.25
+  ]
+ ],
+ "estilo": "infografico_vintage"
+}
