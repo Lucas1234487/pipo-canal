@@ -1,0 +1,90 @@
+{
+ "pilar": "C",
+ "lang_audio": "pt",
+ "abertura": "A2",
+ "titulo": "Seu tio apagou na ceia? Não foi o peru.",
+ "template_titulo": "nenhum",
+ "estilo": "pipopop",
+ "acessorio_pipo": "nenhum",
+ "voz": "pt-BR-AntonioNeural",
+ "arco_pipo": {
+  "arco": "A carta da Pipo",
+  "episodio": "3/3"
+ },
+ "tema": "Turkey makes you sleepy because of tryptophan (myth): turkey has about as much tryptophan as chicken, cheddar/parmesan have more; the post-dinner nap comes from the big meal (too much food, carbs, wine).",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#CeiaDeNatal",
+  "#Curiosidades",
+  "#Peru"
+ ],
+ "fontes": [
+  "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction",
+  "https://www.npr.org/2008/11/27/97449569/a-myth-examined-can-turkey-make-you-tired",
+  "https://www.livescience.com/41543-thanksgiving-myth-busted-eating-turkey-won-t-make-you-sleepy.html",
+  "https://mcgill.ca/x/woH"
+ ],
+ "humor": "nenhum",
+ "charme": "nenhum",
+ "musica": "trilha de ceia/jantar leve (aval 20/12)",
+ "titulo_en": "Uncle passed out after dinner? Not the turkey.",
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "roteiro_en": "roteiro_en.json (faixa EN do YouTube, kit/faixa_en.py)",
+ "cenas_grandiosas_s": [
+  4.25,
+  13.48
+ ],
+ "vs_anterior": "fila/2026-12-17_C",
+ "descricao": "\"O peru dá sono por causa do triptofano.\" Todo Natal alguém repete isso na mesa. O peru tem triptofano, sim, mas não muito mais que outras carnes: o frango tem quase o mesmo tanto e queijos como o parmesão e o cheddar têm até mais, por grama. O sono depois da ceia vem do prato cheio: comida demais, carboidrato e vinho. Reveja o 1º quadro: olha o que tem no prato do tio.\nE a Pipo? Tentou ficar acordada pra ver o Papai Noel e... ganhou o que pediu na carta.\nRecriado em 2D (personagens fictícios). Fontes: Harvard Health, NPR (2008), Live Science, McGill Office for Science and Society.\nSe inscreve pra não perder o próximo mito de família que não para em pé.\n#shorts #PipoPop #CeiaDeNatal #Curiosidades #Peru",
+ "comentario_fixado": "Viu o prato do tio no 1º quadro? Quem na sua família apaga depois da ceia e jura que a culpa é do peru? Se inscreve pra não perder o próximo mito de família.",
+ "horario_sugerido": "2026-12-20T12:13:00-03:00",
+ "horario_yt": "2026-12-20T12:13:00-03:00",
+ "horario_ig_fb": "2026-12-20T12:13:00-03:00",
+ "horario": "2026-12-20T12:13:00-03:00",
+ "musica_rec": {
+  "nome": "Jingle Bells (James Lord Pierpont, 1857), versão instrumental leve de jantar (piano/jazz suave)",
+  "artista": "composição em domínio público; usar gravação instrumental livre (biblioteca de áudio do YouTube/IG)",
+  "por_que": "o aval pede trilha de ceia/jantar leve; jazz de piano natalino é o som de mesa de Natal, sem voz para não brigar com a narração; volume baixo",
+  "busca": "Jingle Bells jazz piano instrumental dinner",
+  "plano_b": "qualquer jazz natalino instrumental de piano em alta no IG; tilintar de talheres ao fundo no T1"
+ },
+ "musica_rec_ig_fb": {
+  "nome": "Jingle Bells (James Lord Pierpont, 1857), versão instrumental leve de jantar (piano/jazz suave)",
+  "artista": "composição em domínio público; usar gravação instrumental livre (biblioteca de áudio do YouTube/IG)",
+  "por_que": "o aval pede trilha de ceia/jantar leve; jazz de piano natalino é o som de mesa de Natal, sem voz para não brigar com a narração; volume baixo",
+  "busca": "Jingle Bells jazz piano instrumental dinner",
+  "plano_b": "qualquer jazz natalino instrumental de piano em alta no IG; tilintar de talheres ao fundo no T1"
+ },
+ "descricao_en": "\"Turkey makes you sleepy. Blame the tryptophan.\" Turkey does have tryptophan, but about as much as chicken, and cheddar has even more. The post-dinner nap comes from the full plate: too much food, carbs, wine. English audio track available.\n#shorts #PipoPop #ChristmasDinner #MythBusting #FoodFacts",
+ "comentario_fixado_en": "Did you spot Uncle's plate in frame one? Who in your family passes out after dinner and blames the turkey?",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#ChristmasDinner",
+  "#MythBusting",
+  "#FoodFacts"
+ ],
+ "cenas_grandiosas": {
+  "T2": "o vapor do peru sobe dourado e vira um rio de 'Zzz' brilhando até o tio, árvore piscando",
+  "T6": "virada: bocejo-estouro da Pipo em câmera lenta, chuva de pipoca e farelo brilhando, CASO ENCERRADO racha"
+ },
+ "duracao_s": 22.87,
+ "melhoria_aplicada": "Ataca o ponto de AN9/AN2b no C de 17/12 (mito com prova de 'alguém disse' e etiqueta): aqui a prova do mito é ciência verdadeira usada errado (triptofano -> melatonina) e a quebra vem da própria mesa (frango e parmesão ao lado do peru), num lugar só (sala_natal) com 2 cenas grandiosas (R83: começo ~4,3 s e meio ~13,5 s); a Pipo vive o fecho do arco 'A carta da Pipo' com os objetos da ceia (prato gigante, caixa com selos, pintinho, carta) e a assinatura vem depois do fecho.",
+ "acessorio_motivo": "testa livre para o carimbo DEVOLVER AO REMETENTE do H (ponta solta do ep. 2/3)",
+ "estilo_motivo": "pipopop = traço da casa (motor misto, kit2d/misto_cen.py), que tem o lugar sala_natal (mesa da ceia com peru); sem escolha às cegas porque só o pipopop/misto tem a ceia pronta na biblioteca",
+ "upload_tamanho_mb": 2.35,
+ "faixa_en": "faixa_en.mp3 (Andrew, kit/faixa_en.py; nenhuma fala estoura, maior aceleração 1,09x); sobe no Studio do YouTube",
+ "qa_gemini": {
+  "media": 6.6,
+  "pontuacao_visual": 5.5,
+  "arquivo": "avaliacao_gemini.md"
+ },
+ "atalhos": [
+  "tio/tia sentam atrás da mesa do cenário (x 640/880, não 0,38/0,74 da decupagem); a câmera sobe 0,08 e vai 0,03 à direita",
+  "peru/panetone/frango/parmesão/taça/lua = kit2d/ceia_c.py (novo, com teste)",
+  "prato-montanha sem lasquinha própria",
+  "estouro da Pipo = chuva de pipoca + flash (ela já é pipoca); sem slow-mo",
+  "pills de T3/T6/T7 viraram etiquetas na toalha; seta \"→\" removida de MELATONINA (fonte sem a glifo)"
+ ]
+}

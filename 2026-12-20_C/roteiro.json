@@ -1,0 +1,222 @@
+{
+ "lang": "pt",
+ "pilar": "C",
+ "abertura": "A2",
+ "formato": "mito_verdade",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Desde 20/12 o vídeo nasce em português (Lucas 19/12, idioma.VOLTA_PT): Antonio, só português, lê 'triptofano', 'melatonina' e 'parmesão' sem trocar fonética; faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "Estilo pipopop (motor misto, kit2d/misto_cen.py): o lugar 'sala_natal' (kit2d/misto_cen.py) já é a ceia: árvore, presentes e a MESA DA CEIA com peru na frente; nenhum cenário novo. Não repete o infografico_vintage do H de hoje nem o pipopop/sala do C de 17/12.",
+ "acessorio_pipo": "nenhum",
+ "acessorio_motivo": "testa livre para o carimbo vermelho DEVOLVER AO REMETENTE que vem do H de hoje (arco 2/3 -> 3/3); chapéu esconderia a ponta solta.",
+ "lugar": "sala_natal (misto_cen, biblioteca fixa): mesa da ceia com peru soltando vapor na frente, árvore e presentes no fundo, janela com lua. Um lugar só do começo ao fim. Adereços pequenos: prato gigante de biscoitos e copo de leite da Pipo, travessa/prato_monte (ceia_m), frango assado e um pedaço de parmesão na mesa, caixa_papelao (sala_vo) com selo (correio_h), bicho galinha em escala de pintinho.",
+ "titulo": "Seu tio apagou na ceia? Não foi o peru.",
+ "template_titulo": "nenhum",
+ "tema": "Mito -> verdade contado como história (AN2/AN2b/AN9): o tio apaga na mesa da ceia e a família culpa o triptofano do peru. O peru tem triptofano, mas não muito mais que outras carnes (frango tem quase o mesmo; cheddar e parmesão têm mais por grama). O sono vem da refeição grande: comida demais, carboidrato e vinho.",
+ "angulo": "Primeiro C nosso em que a prova do mito é ciência VERDADEIRA usada errado (o triptofano vira melatonina mesmo) e a quebra vem de comparação na própria mesa (o frango e o parmesão do lado do peru); o detalhe de rever é o prato do tio, que no quadro 0 já é uma montanha de arroz e farofa com uma lasquinha de peru.",
+ "aposta": "evolucao",
+ "motor_gancho": "crença desmontada com prova (mito construído com 3 provas: a experiência de todo Natal, 'o peru tem triptofano', 'o corpo faz melatonina com ele' -> 'Caso encerrado.' -> quebra seca com o frango e o parmesão)",
+ "mito": {
+  "crenca": "o peru dá sono por causa do triptofano",
+  "provas_que_parecem_confirmar": [
+   "a experiência do espectador: todo Natal, comeu peru, bateu o sono",
+   "um fato verdadeiro: o peru tem triptofano",
+   "a ciência que alguém da mesa sempre cita: o corpo transforma o triptofano em melatonina, a do sono"
+  ],
+  "quebra": "Só que frango tem quase o mesmo tanto. (fala 6, ~13,5 s, ~57% do vídeo)",
+  "verdade": "o peru não tem muito mais triptofano que outras carnes; o sono vem do prato cheio (comida demais, carboidrato, vinho)"
+ },
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#CeiaDeNatal",
+  "#Curiosidades",
+  "#Peru"
+ ],
+ "pauta": {
+  "tema": "Peru dá sono por causa do triptofano (mito -> verdade)",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "aval 2026-12-20 (rodada de pautas 18/12); Harvard Health, NPR (2008), Live Science e McGill OSS têm matéria só para desmentir",
+   "sinal": "frase de toda ceia ('o peru dá sono'), desmentida todo fim de ano pela mídia dos EUA; semana do Natal = peru na mesa; sem Google Trends (limite honesto)"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  },
+  "prova_crenca": {
+   "tipo": "frase que todo mundo fala / desmentido anual",
+   "numero": "4 veículos com matéria só para desmentir (Harvard Health, NPR, Live Science, McGill)",
+   "fonte": "Harvard Health 'The turkey coma: fact or fiction?' chama de 'medical myth'; NPR 'A Myth Examined: Can Turkey Make You Tired?'",
+   "link": "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction"
+  }
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem": "o parente que apaga depois da ceia (no sofá ou na cadeira) e jura que a culpa é do peru",
+  "pra_quem_manda": "o tio (ou o parente) que dorme no sofá depois da ceia e culpa o peru",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo pipoca, com o carimbo na testa e o pintinho aninhado nela, olha o prato do tio, aponta a montanha de arroz e farofa e ergue a sobrancelha para a câmera; tela: 'Viu o prato do tio no 1º quadro?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita",
+  "detalhe_rever": "no quadro 0 o prato do tio é uma montanha de arroz, farofa e panetone com UMA lasquinha de peru por cima; ninguém fala dele até a fala 8 ('o sono vem do prato cheio'), quando a câmera entra no mesmo prato"
+ },
+ "arco_pipo": {
+  "arco": "A carta da Pipo",
+  "episodio": "3/3",
+  "nesse_video": "Na ponta da mesa da ceia, ainda com o carimbo vermelho DEVOLVER AO REMETENTE na testa (H de hoje), a Pipo quer ficar acordada para ver o Papai Noel: prato gigante de biscoitos e copo de leite à frente, olho grudado na janela. No mito duvida do tio (P1) e come; na prova se inclina e come mais, as pálpebras pesando (palpebra 0 -> 0,42), pescando. Na virada (fala 6, 'Só que frango tem quase o mesmo tanto.') o prato gigante dela está vazio: arregala, treme e ESTOURA num bocejo enorme (pipoca voando) e cai dormindo no prato. Na verdade (fala 8) ela é a prova viva: dormiu de prato cheio, sem peru nenhum.",
+  "ponta_solta": "FECHO DO ARCO (último trecho, falas 8-9): uma caixa coberta de selos, com furinhos e 'FRÁGIL, VIVO', aparece ao lado dela e se mexe; ela acorda, abre com medo e sai um pintinho (filhote da galinha do arco 1); a carta dobrada do ep. 1 cai da caixa e desdobra: 'EU QUERO UM AMIGO'; o pintinho se aninha nela. Assinatura (F6) só depois disso. Semente do próximo arco: o pintinho fica com ela (epílogo no M das 18:06).",
+  "liga_com_ep2": "o carimbo DEVOLVER AO REMETENTE na testa desde o quadro 0; a caixa do fecho tem os mesmos selos que ela colou em si no H"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a fama do peru na ceia e a desculpa oficial do tio que apaga na mesa",
+   "grande_pergunta": "o peru dá sono mesmo, ou a família só repete isso todo ano?",
+   "finta": "três provas parecem fechar o caso (todo Natal é igual, o peru tem triptofano, o corpo faz melatonina com ele) e o narrador até diz 'Caso encerrado.'",
+   "paga": "frango tem quase o mesmo tanto de triptofano e o parmesão tem mais; o sono vem do prato cheio: comida demais, carboidrato, vinho",
+   "novo_gancho": "'Ano que vem, alguém vai jurar:' -> 'Seu tio não apagou na mesa à toa. Foi o peru.'",
+   "ate_s": 23.5
+  }
+ ],
+ "loop": [
+  "Ano que vem, alguém vai jurar:",
+  "Seu tio não apagou na mesa à toa. Foi o peru."
+ ],
+ "tela_final": "Viu o prato do tio no 1º quadro?",
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s)",
+   "pt": "CULPA DO PERU",
+   "en": "BLAME THE TURKEY"
+  },
+  {
+   "quando": "fala 2",
+   "pt": "TODO NATAL",
+   "en": "EVERY HOLIDAY"
+  },
+  {
+   "quando": "fala 3 (etiqueta no peru)",
+   "pt": "TRIPTOFANO",
+   "en": "TRYPTOPHAN"
+  },
+  {
+   "quando": "fala 4",
+   "pt": "→ MELATONINA (SONO)",
+   "en": "→ MELATONIN (SLEEP)"
+  },
+  {
+   "quando": "fala 5 (carimbo)",
+   "pt": "CASO ENCERRADO",
+   "en": "CASE CLOSED"
+  },
+  {
+   "quando": "fala 6 (etiqueta no frango)",
+   "pt": "FRANGO: QUASE IGUAL",
+   "en": "CHICKEN: ABOUT THE SAME"
+  },
+  {
+   "quando": "fala 7 (etiqueta no parmesão)",
+   "pt": "PARMESÃO: MAIS",
+   "en": "CHEDDAR: MORE"
+  },
+  {
+   "quando": "fala 8 (prato do tio)",
+   "pt": "O PRATO CHEIO",
+   "en": "THE FULL PLATE"
+  },
+  {
+   "quando": "fala 8-9 (caixa)",
+   "pt": "FRÁGIL, VIVO",
+   "en": "FRAGILE, ALIVE"
+  },
+  {
+   "quando": "fala 9 (carta desdobrada)",
+   "pt": "EU QUERO UM AMIGO",
+   "en": "I WANT A FRIEND"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "pt": "Viu o prato do tio no 1º quadro?",
+   "en": "Spot Uncle's plate in frame one?"
+  }
+ ],
+ "unidades": "Nenhuma unidade na fala; comparação de triptofano sempre 'por grama'/'quase o mesmo', sem número (fatos.md F3-F4).",
+ "cenas_grandiosas_s": [
+  4.25,
+  13.48
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 2 (~4,3 s)": "o vapor do peru sobe dourado e vira um rio de 'Zzz' brilhando por cima da mesa até o tio, com a árvore piscando atrás",
+  "fala 6 (~13,5 s)": "virada: o bocejo-estouro da Pipo em câmera lenta, chuva de pipoca e farelo de biscoito brilhando, o 'CASO ENCERRADO' racha e cai"
+ },
+ "cast_previsto": [
+  "tio (adulto, fictício, suéter de Natal, guardanapo no pescoço; quadro 0: sentado à cabeceira, cabeça para trás, boca aberta, roncando, de FRENTE; prato-montanha à frente)",
+  "tia ou mãe (adulta, fictícia, de frente, ao lado, apontando o peru como quem explica)",
+  "pipo (nunca fala; pipoca desde o H, carimbo vermelho DEVOLVER AO REMETENTE na testa; prato gigante de biscoitos e copo de leite)",
+  "pintinho (bicho galinha em escala de pintinho, amarelo, ~0,06; só no fecho, saindo da caixa com furinhos, nunca em sofrimento)"
+ ],
+ "lines": [
+  {
+   "text": "Seu tio não apagou na mesa à toa. Foi o peru.",
+   "pause": 0.1,
+   "shot": "QUADRO 0, sala_natal: o tio à cabeceira da mesa da ceia, de frente, cabeça para trás, boca aberta, roncando (bolha de ronco), guardanapo no pescoço; à frente dele o PRATO-MONTANHA de arroz, farofa e panetone com uma lasquinha de peru (detalhe de rever); o peru dourado no centro soltando vapor; a tia ao lado, de frente, olhos arregalados e sobrancelhas lá em cima, aponta o peru (rosto com emoção, G1); 'CULPA DO PERU' até 0,3 s; na ponta da mesa, a Pipo pipoca com o carimbo vermelho DEVOLVER AO REMETENTE na testa, prato gigante de biscoitos e copo de leite, sobrancelha baixa, olhar de lado para o tio (duvida)"
+  },
+  {
+   "text": "Todo Natal é igual: comeu peru, bateu sono.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1: o vapor do peru sobe dourado e vira um rio de 'Zzz' brilhando por cima da mesa até a cabeça do tio; a árvore pisca atrás; 'TODO NATAL'; a Pipo, de braços cruzados, morde um biscoito, olho na janela (esperando o Papai Noel)"
+  },
+  {
+   "text": "O peru tem triptofano.",
+   "pause": 0.1,
+   "shot": "close no peru: uma etiqueta de papel espetada num palito sobe: 'TRIPTOFANO'; a Pipo se inclina para ler, cabeça de lado (prova), e pega mais dois biscoitos"
+  },
+  {
+   "text": "E o corpo transforma ele em melatonina, a do sono.",
+   "pause": 0.1,
+   "shot": "seta desenhada sai da etiqueta e vira uma lua sonolenta '→ MELATONINA (SONO)' por cima da mesa; a tia confirma com o dedo em riste; a Pipo come sem parar, pálpebras pesando, cabeça pescando e voltando, olho na janela"
+  },
+  {
+   "text": "Caso encerrado.",
+   "pause": 0.2,
+   "shot": "carimbo 'CASO ENCERRADO' bate na toalha ao lado do peru (som carimbo); a Pipo, meio dormindo, faz joinha, convencida"
+  },
+  {
+   "text": "Só que frango tem quase o mesmo tanto.",
+   "pause": 0.15,
+   "shot": "VIRADA / CENA GRANDIOSA 2 (~13,5 s): corte seco, um frango assado desliza na mesa ao lado do peru com etiqueta 'FRANGO: QUASE IGUAL'; o 'CASO ENCERRADO' racha; a Pipo olha o prato gigante dela: VAZIO; arregala, treme e ESTOURA num bocejo enorme (som estouro), chuva de pipoca e farelo em câmera lenta; cai dormindo de cara no prato"
+  },
+  {
+   "text": "Parmesão, até mais.",
+   "pause": 0.1,
+   "shot": "um pedaço de parmesão entra do outro lado com etiqueta 'PARMESÃO: MAIS' e um brilho; o peru murcha um pouco, ofendido; a Pipo dorme no prato com 'Zzz'; atrás dela, discreta, uma caixa coberta de selos, com furinhos, dá um tranco"
+  },
+  {
+   "text": "O sono vem do prato cheio: comida demais, carboidrato, vinho.",
+   "pause": 0.1,
+   "shot": "a câmera entra no PRATO-MONTANHA do tio (o do quadro 0, rever pago): arroz, farofa, panetone e a lasquinha de peru; uma taça de vinho ao lado; 'O PRATO CHEIO'; corte para a Pipo, que acorda com a caixa 'FRÁGIL, VIVO' se mexendo ao lado dela; abre a aba com medo: sai um pintinho amarelo e pia"
+  },
+  {
+   "text": "Ano que vem, alguém vai jurar:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (mesmo lugar, mesma câmera, tio apagado): a carta dobrada do ep. 1 cai da caixa e desdobra: 'EU QUERO UM AMIGO'; a Pipo arregala, o pintinho se aninha nela; ela aponta o prato-montanha do tio e ergue a sobrancelha para a câmera; tela 'Viu o prato do tio no 1º quadro?'; assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: nenhum nome estrangeiro na fala PT; 'triptofano', 'melatonina', 'parmesão' são palavras do português (Antonio lê sem troca). Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Uncle passed out after dinner? Not the turkey.",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#ChristmasDinner",
+  "#MythBusting",
+  "#FoodFacts"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)"
+}

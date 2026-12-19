@@ -1,0 +1,1532 @@
+{
+ "pilar": "C",
+ "duracao_s": 22.76,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "nota": "MESTRE PT (Lucas 19/12): falas âncora em português; texto_tela com a chave pt em destaque (en só de referência). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4%), lead 0,15 e as pausas do roteiro; reancorar inicio/fim/em no timing.json (PT) depois do tts. Lugar único 'sala_natal' (misto_cen): mesa da ceia na frente (tampo y ~0,58 do mundo), árvore e presentes à esquerda, janela com lua. Todos os humanos de FRENTE, sentados atrás da mesa. Pipo pipoca com o carimbo do H na testa, sempre na ponta direita da mesa (nunca no corpo de ninguém). Pintinho = bicho galinha em escala ~0,06 (não existe pintinho no kit2d); caixa = caixa_papelao (sala_vo) + selo (correio_h); prato-montanha = prato_monte (ceia_m). Centro livre, sem barras nem molduras.",
+ "cast": [
+  {
+   "id": "tio",
+   "nome": "Tio (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal vermelho #C8322E com renas, guardanapo branco no pescoço, barriga redonda, careca com bigode",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "tia",
+   "nome": "Tia (fictícia)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "blusa verde #1F5E3B com brilho, coque, brinco de bolinha de Natal",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho",
+   "especie": "bicho",
+   "escala_base": 0.06,
+   "roupa": "bicho galinha (kit2d/bicho.py) em escala de pintinho, amarelo #FFD84A, bico laranja",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.26,
+   "roupa": "pipoca (estourou no H de hoje) do mesmo tamanho da espiga, carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.57,
+   "fala": "Seu tio não apagou na mesa à toa. Foi o peru.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada atrás da mesa, braço estendido apontando o peru",
+     "expressao": "olhos arregalados, sobrancelhas no alto (certeza)",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.61
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato GIGANTE cheio de biscoitos + copo de leite"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.6
+     },
+     "pose": "em pé na ponta direita da mesa, ao lado do prato gigante, meio passo para trás",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "tio",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "CULPA DO PERU",
+      "en": "BLAME THE TURKEY"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ronco",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('Ano que vem, alguém vai jurar:' -> 'Seu tio não apagou na mesa à toa.')",
+   "foco_espectador": "terço do meio: o tio roncando de boca aberta e a tia apontando o peru; à direita do tio, o prato-montanha com a lasquinha de peru (detalhe de rever)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, fora do corpo do tio",
+    "reacao": "duvida (P1): sobrancelha baixa, olhar de lado para o tio; arco 3/3 passo 1: está de vigia com biscoitos e leite, olho na janela, esperando o Papai Noel"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.57,
+   "fim": 6.78,
+   "fala": "Todo Natal é igual: comeu peru, bateu sono.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada atrás da mesa, dedo em riste",
+     "expressao": "satisfeita, dedo em riste",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "o vapor do peru sobe DOURADO e vira um rio de 'Zzz' brilhando que serpenteia por cima da mesa até a cabeça do tio (cena grandiosa 1)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.61
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato gigante, já com um buraco nos biscoitos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.6
+     },
+     "pose": "de braços cruzados, mordendo um biscoito",
+     "expressao": "cética",
+     "olhar": "janela"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TODO NATAL",
+      "en": "EVERY HOLIDAY"
+     },
+     "em": 3.67,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ooh",
+     "em": 3.87
+    }
+   ],
+   "liga_com": "mesma mesa e mesmas posições do T1; a câmera abre para mostrar a árvore e a janela",
+   "foco_espectador": "terço do meio: o rio dourado de 'Zzz' saindo do peru até o tio (o olho vai do centro para a direita)",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "cruza os braços e morde um biscoito, olhando a janela (arco: vigia do Papai Noel)"
+   },
+   "legenda": {
+    "y": 0.22,
+    "motivo": "parede acima da janela; o rio de Zzz passa entre 0,35 e 0,55"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 6.78,
+   "fim": 8.31,
+   "fala": "O peru tem triptofano.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.8,
+    "x": 0.72,
+    "y": 0.58
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.66
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "etiqueta_tripto",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.5
+     },
+     "estado": "etiqueta de papel espetada num palito, sobe do peru: TRIPTOFANO"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.66
+     },
+     "estado": "prato gigante, metade dos biscoitos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.66
+     },
+     "pose": "inclinada para a etiqueta, pegando mais dois biscoitos",
+     "expressao": "curiosa, cabeça de lado",
+     "olhar": "etiqueta_tripto"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TRIPTOFANO",
+      "en": "TRYPTOPHAN"
+     },
+     "em": 6.83,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 6.88
+    }
+   ],
+   "liga_com": "corte para o close do peru; a Pipo continua à direita, no mesmo lado do T2",
+   "foco_espectador": "terço do meio: a etiqueta TRIPTOFANO subindo do peru",
+   "pipo": {
+    "onde": "na mesa, à direita do peru, fora de qualquer corpo",
+    "reacao": "se aproxima e inclina a cabeça (P1, prova); come mais"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "acima da etiqueta e do rosto da Pipo, sobre a parede"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 8.31,
+   "fim": 11.28,
+   "fala": "E o corpo transforma ele em melatonina, a do sono.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada, dedo em riste",
+     "expressao": "convicta, dedo em riste",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.61
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "lua_melatonina",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.42
+     },
+     "estado": "seta desenhada sai do peru e vira uma lua sonolenta com touca por cima da mesa"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato gigante, só uns biscoitos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.6
+     },
+     "pose": "comendo sem parar, cabeça pescando e voltando",
+     "expressao": "sonolenta: pálpebras pesando (palpebra 0 -> 0,42)",
+     "olhar": "janela"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "→ MELATONINA (SONO)",
+      "en": "→ MELATONIN (SLEEP)"
+     },
+     "em": 8.41,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "slide",
+     "em": 8.51
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1",
+   "foco_espectador": "terço do meio: a lua sonolenta que sai do peru; à direita, a Pipo pescando",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "come e pesca, as pálpebras caindo (arco: lutando contra o sono)"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.28,
+   "fim": 12.58,
+   "fala": "Caso encerrado.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada, braços abertos",
+     "expressao": "triunfante",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.61
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "carimbo_caso",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.64
+     },
+     "estado": "carimbo CASO ENCERRADO batido na toalha ao lado do peru"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato gigante, quase vazio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.6
+     },
+     "pose": "meio dormindo, joinha",
+     "expressao": "convencida, olhos meio fechados",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "CASO ENCERRADO",
+      "en": "CASE CLOSED"
+     },
+     "em": 11.33,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "carimbo",
+     "em": 11.33
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T4",
+   "foco_espectador": "terço do meio: o carimbo CASO ENCERRADO",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "joinha sonolento, quase convencida"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 12.58,
+   "fim": 14.92,
+   "fala": "Só que frango tem quase o mesmo tanto.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.75,
+     "y": 0.57
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada, mão na boca",
+     "expressao": "surpresa, boca aberta",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "frango",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "frango assado desliza na mesa ao lado do peru, com etiqueta FRANGO: QUASE IGUAL; o CASO ENCERRADO racha"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato gigante VAZIO, só farelo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.6
+     },
+     "pose": "arregala, treme e ESTOURA num bocejo enorme; cai dormindo de cara no prato",
+     "expressao": "espanto -> bocejo -> dormindo",
+     "olhar": "prato_pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FRANGO: QUASE IGUAL",
+      "en": "CHICKEN: ABOUT THE SAME"
+     },
+     "em": 12.73,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "impacto",
+     "em": 12.58
+    },
+    {
+     "som": "estouro",
+     "em": 13.18
+    }
+   ],
+   "liga_com": "corte seco no mesmo lugar; a câmera fecha devagar na direita (frango e Pipo)",
+   "foco_espectador": "terço do meio, à direita: o prato vazio da Pipo e o bocejo-estouro em câmera lenta, chuva de pipoca e farelo brilhando (cena grandiosa 2, virada)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, no prato dela",
+    "reacao": "VIRADA (P1 + AN10): olhos enormes, treme e estoura num bocejo; dorme no prato vazio (a virada da história dela: tentou ficar acordada, apagou de prato cheio)"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 14.92,
+   "fim": 16.6,
+   "fala": "Parmesão, até mais.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada, coçando a cabeça",
+     "expressao": "confusa",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru murcho, ofendido"
+    },
+    {
+     "id": "frango",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.62
+     },
+     "estado": "frango assado ao lado do peru"
+    },
+    {
+     "id": "parmesao",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.62
+     },
+     "estado": "pedaço de parmesão com etiqueta PARMESÃO: MAIS e brilho"
+    },
+    {
+     "id": "caixa",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.62
+     },
+     "estado": "caixa de papelão (caixa_papelao do sala_vo) coberta de selos (selo do correio_h), com furinhos, escrita FRÁGIL, VIVO; dá um tranco"
+    },
+    {
+     "id": "prato_pipo",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.61
+     },
+     "estado": "prato vazio, a Pipo dormindo nele"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "dormindo de cara no prato",
+     "expressao": "dormindo, Zzz",
+     "olhar": "prato_pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "PARMESÃO: MAIS",
+      "en": "CHEDDAR: MORE"
+     },
+     "em": 14.97,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop2",
+     "em": 14.97
+    },
+    {
+     "som": "madeira",
+     "em": 15.62
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1; a caixa aparece discreta atrás da Pipo",
+   "foco_espectador": "terço do meio: o parmesão com a etiqueta; à direita, a caixa dando um tranco (plantando o fecho do arco)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, dormindo no prato",
+    "reacao": "dorme (Zzz); a caixa misteriosa aparece ao lado dela"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 16.6,
+   "fim": 18.34,
+   "fala": "O sono vem do prato cheio",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.78,
+     "y": 0.58
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.8,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.9
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.66
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "taca_vinho",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.66
+     },
+     "estado": "taça de vinho pela metade ao lado do prato"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.66
+     },
+     "pose": "dormindo no prato vazio, na borda do quadro",
+     "expressao": "dormindo",
+     "olhar": "prato_pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O PRATO CHEIO",
+      "en": "THE FULL PLATE"
+     },
+     "em": 16.7,
+     "posicao": {
+      "x": "centro",
+      "y": 0.18
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 16.6
+    }
+   ],
+   "liga_com": "a câmera entra no prato do tio do T1 (rever pago)",
+   "foco_espectador": "terço do meio: o PRATO-MONTANHA do quadro 0 (arroz, farofa, panetone, a lasquinha de peru) e a taça de vinho",
+   "pipo": {
+    "onde": "na borda direita da mesa, dormindo",
+    "reacao": "dorme: é a prova viva do prato cheio (sem peru nenhum)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede acima do rosto do tio, que está baixo no close"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 18.34,
+   "fim": 20.94,
+   "fala": "comida demais, carboidrato, vinho.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.8,
+    "x": 0.88,
+    "y": 0.58
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "caixa",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.68
+     },
+     "estado": "caixa FRÁGIL, VIVO coberta de selos, com furinhos; a aba abre devagar (aba 0 -> 1)"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.6
+     },
+     "pose": "sai da caixa (bicho galinha em escala de pintinho, amarelo), pose parado",
+     "expressao": "feliz",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.68
+     },
+     "pose": "acorda num susto, se aproxima da caixa e abre a aba com cuidado",
+     "expressao": "assustada -> curiosa",
+     "olhar": "caixa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FRÁGIL, VIVO",
+      "en": "FRAGILE, ALIVE"
+     },
+     "em": 18.39,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "porta",
+     "em": 18.64
+    },
+    {
+     "som": "fofo",
+     "em": 19.24
+    }
+   ],
+   "liga_com": "corte da direita do prato do tio para a ponta da mesa onde a Pipo dormia (mesmo lado da tela)",
+   "foco_espectador": "terço do meio: a caixa que se abre e o pintinho saindo",
+   "pipo": {
+    "onde": "na ponta direita da mesa, ao lado da caixa (nunca dentro dela)",
+    "reacao": "acorda, abre a caixa com medo e vê o pintinho (fecho do arco, parte 1)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede acima da caixa e da Pipo"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 20.94,
+   "fim": 22.76,
+   "fala": "Ano que vem, alguém vai jurar:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.74
+     },
+     "pose": "sentado à cabeceira, atrás da mesa, cabeça jogada para trás, guardanapo no pescoço",
+     "expressao": "dormindo de boca aberta, roncando (bolha de ronco)",
+     "olhar": "teto"
+    },
+    {
+     "id": "tia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.74
+     },
+     "pose": "sentada atrás da mesa, braço estendido apontando o peru",
+     "expressao": "olhos arregalados, sobrancelhas no alto (certeza)",
+     "olhar": "peru"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com o peru dourado soltando vapor e panetone; tapa da cintura para baixo de quem senta"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.6
+     },
+     "estado": "peru assado dourado na travessa, vapor subindo"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.76,
+      "y": 0.61
+     },
+     "estado": "PRATO-MONTANHA (prato_monte n=9 do ceia_m): arroz, farofa e fatia de panetone, com UMA lasquinha de peru no topo (detalhe de rever)"
+    },
+    {
+     "id": "caixa",
+     "tipo": "objeto",
+     "escala": 0.141,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.62
+     },
+     "estado": "caixa aberta com selos e furinhos"
+    },
+    {
+     "id": "carta",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.5
+     },
+     "estado": "a carta dobrada do ep. 1 cai da caixa e desdobra: EU QUERO UM AMIGO"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.61
+     },
+     "pose": "encostado ao lado da Pipo, aninhado no braço dela (ao lado, nunca em cima)",
+     "expressao": "feliz",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.61
+     },
+     "pose": "arregala para a carta; o pintinho se aninha nela; aponta o prato-montanha do tio e ergue a sobrancelha para a câmera; depois pula e pisca",
+     "expressao": "espanto -> ternura -> marota",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "EU QUERO UM AMIGO",
+      "en": "I WANT A FRIEND"
+     },
+     "em": 20.99,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    },
+    {
+     "texto": {
+      "pt": "Viu o prato do tio no 1º quadro?",
+      "en": "Spot Uncle's plate in frame one?"
+     },
+     "em": 21.73,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ooh",
+     "em": 21.14
+    },
+    {
+     "som": "estouro",
+     "em": 22.71
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesmo lugar, mesma câmera parada 1,3, mesmas posições do tio, da tia e do peru)",
+   "foco_espectador": "terço do meio à direita: a carta EU QUERO UM AMIGO e o pintinho aninhado na Pipo; depois o prato do tio (detalhe de rever)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, ao lado da caixa aberta (mesmo canto da assinatura)",
+    "reacao": "fecho do arco: lê a carta, o pintinho se aninha nela",
+    "gesto_final": "aponta o prato-montanha do tio e ergue a sobrancelha para a câmera (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6), DEPOIS do fecho do arco"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio, a partir de ~0,37)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Ano que vem, alguém vai jurar:' emenda em 'Seu tio não apagou na mesa à toa. Foi o peru.'; mesma mesa, mesma câmera parada 1,3, tio roncando na mesma pose do T1; corte seco"
+   }
+  }
+ ],
+ "cenas_grandiosas_s": [
+  4.25,
+  13.48
+ ]
+}
