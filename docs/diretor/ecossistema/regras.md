@@ -100,6 +100,22 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **R67.** O tema da semana é pesquisado e proposto pelo Diretor, não pelo Lucas; ele só ajuda em dúvida severa de tema ou roteiro.
 - **R68.** A pauta não fica presa a mitologia e astronomia. O ponto de partida é o que viralizou recentemente (fofoca, meme, acontecimento): o viral é o gancho, e por trás o vídeo fala do que queremos ensinar (mitologia, ciência, história, qualquer conhecimento). Toda pauta registra o viral, a data da pesquisa e a ponte até o tema educativo.
 
+### Revisão de tudo o que o Lucas disse em 18 e 19/12 (feita às 12:50 de 19/12)
+O Lucas: "Tudo que eu falei ontem, se você não estava anotado, é regra... Se você não entendeu alguma coisa, você me pergunta e confirma." Pontos que faltavam e entraram agora:
+- **R69.** O canal continua se chamando PipoPop (04:10).
+- **R70.** Referência de estética das estampas e da marca: "as camisetas do Relâmpago Marquinhos e da Shelly Rodas... umas letras bonitas", "uma coisa que você veria um produto na Shopee e os jovens estariam comprando" (04:10). Pega-se só o clima (letreiro bonito, jovem, clean); nada de personagem, número, fonte ou nome de Carros, que é da Disney/Pixar.
+- **R71.** O guia/e-book é divulgado nos vídeos junto com a camiseta, na loja (um "guia educacional da Pipo") e onde as pessoas vendem e-book, como a Amazon (04:10).
+- **R72.** Otimizar o máximo possível, sem perder o timing dos virais (04:10).
+- **R73.** O Diretor é o dono da execução ("Você é o dono do bagulho. Eu só sou o idealista, idealizador", 04:11): segue sem esperar e só chama o Lucas, por notificação no celular, em dúvida muito severa de tema ou ajuste de roteiro (04:10).
+- **R74.** Pesquisa feita da melhor maneira possível, com pelo menos 3 fontes diferentes por ponto; o que não der para analisar ou confirmar é dito, nunca omitido (04:11).
+- **R75.** Reproduzir o Higgsfield com tudo o que for grátis: modelos e serviços grátis, mídia pronta com licença, e um padrão em código em que só se troca o modelo ("se alguém fez, a gente consegue fazer também", 04:13).
+- **R76.** No curta cinematográfico, o Diretor pensa o como e busca referências de como fazer (04:03).
+- **R77.** Antes de começar algo grande, fazer todas as perguntas de uma vez, em lista ("Faça mais perguntas. Você fez muito pouca pergunta", 04:03). Durante o trabalho, vale R73.
+- **R78.** A amostra grátis do guia fica numa pasta pública do Google Drive (09:46: "pode ser qualquer um dos dois, que for mais fácil").
+- **R79.** Tudo o que o Lucas fala, no chat ou em chamada, é regra e entra neste arquivo no mesmo dia, com o texto literal em `docs/diretor/pedidos_lucas/`. O que não ficar claro é confirmado com ele antes de virar código.
+
+Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas não existe de graça), e se a faixa de áudio em inglês vale também para os shorts.
+
 ## 2. Quadro: decidido e aberto
 
 | Assunto | Situação | Decisão ou pendência |
@@ -121,7 +137,10 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 | Estilo do 3D | aberto | o Lucas quer ver prévias antes (09:46) |
 | Estética (paleta, letras) | aberto | o Lucas quer ver opções antes (09:46) |
 | Voz Kokoro | aberto | pode, se for grátis (09:46); instalar e testar |
-| Contas e loja | aberto | o Lucas pediu passo a passo para abrir as contas (09:46) |
+| Contas e loja | aberto | passo a passo entregue em 19/12 (pipopop/contas na pasta do projeto); contas são abertas por ele |
+| Amostra do guia | decidido (09:46) | pasta pública do Drive (R78) |
+| Dropshipping | aberto | citado em 18/12; não existe de graça; perguntado em 19/12 |
+| Faixa EN nos shorts | aberto | perguntado em 19/12 |
 | E-book | decidido em linhas gerais (04:10) | amostra grátis por comentário, completo pago; plataforma aberta |
 | Guardrail semanal | aberto | `kit/guardrail.py` (outra frente) |
 | Higgsfield grátis | aberto | reproduzir com ferramentas grátis (04:13) |
