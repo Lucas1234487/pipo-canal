@@ -433,6 +433,23 @@ def checa_faixa_en_longo(R, pasta, meta):
         R.falha("faixa_en", "longo sem faixa_en.mp3: rode python3 kit/faixa_en.py <pasta> ou grave 'faixa_en_motivo' no meta.json")
 
 
+def checa_cenas_grandiosas(R, m, dur_s=None):
+    """19/12 (Lucas, 13:01): cenas grandiosas e bonitas, efeitos no nível mais alto sem gastar, uma no começo e uma no
+    meio, para segurar a pessoa; podem virar short. meta.cenas_grandiosas_s = [segundos]. AVISO, não trava."""
+    c = [x for x in (m.get("cenas_grandiosas_s") or []) if isinstance(x, (int, float))]
+    if not c:
+        R.aviso("cenas_grandiosas", "meta sem cenas_grandiosas_s: marque ao menos uma cena grandiosa no começo e uma no meio")
+        return
+    d = dur_s or m.get("duracao_s")
+    if isinstance(d, (int, float)) and d > 0:
+        comeco = any(x <= 0.25 * d for x in c)
+        meio = any(0.35 * d <= x <= 0.65 * d for x in c)
+        if not (comeco and meio):
+            R.aviso("cenas_grandiosas", "falta cena grandiosa " + ("no começo" if not comeco else "no meio"))
+            return
+    R.ok("cenas_grandiosas", f"{len(c)} cena(s) marcadas")
+
+
 def checa_idioma_pt(R, pasta, meta):
     """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos."""
     m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
@@ -460,6 +477,7 @@ def checa_longo(pasta, R=None):
     except Exception:
         _m0 = {}
     checa_estampa_em_cena(R, _m0)
+    checa_cenas_grandiosas(R, _m0)
     for f in arquivos_longo(pasta, _m0):
         ok = os.path.exists(os.path.join(pasta, f))
         (R.ok if ok else R.falha)(f"arquivo:{f}", "" if ok else "faltando")
@@ -963,8 +981,8 @@ def checa(pasta, pilar=None):
     if _en:
         checa_idioma_en(R, pasta, _m)
     # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante QUE NASCERAM EM PT).
-    # 19/12 (Lucas, 09:46): o inglês fica só como faixa de áudio dos LONGOS; short nascido em PT desde 20/12 não pede faixa EN.
-    if _dm and "2026-12-06" <= _dm.group(1) < idioma.VOLTA_PT and not _en:
+    # 19/12 (Lucas, 12:57): a faixa de áudio em inglês "vai para os shorts também, com certeza": segue cobrada nos shorts.
+    if _dm and "2026-12-06" <= _dm.group(1) and not _en:
         _mot = str(_m.get("faixa_en_motivo", "")).strip()
         if os.path.exists(os.path.join(pasta, "faixa_en.mp3")):
             R.ok("faixa_en", "faixa_en.mp3 presente")

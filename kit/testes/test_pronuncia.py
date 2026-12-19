@@ -1,37 +1,24 @@
-import os, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-import pronuncia as p
+"""19/12 (Lucas, 13:03): "quando falou Empire State ficou ruim... ficou Imperi State"."""
+from kit import pronuncia
 
 
-def test_igual_sem_suspeita():
-    assert p.suspeitas("Your grandma can't smell her own house.", "your grandma can't smell her own house") == []
+def test_troca_termo_estrangeiro():
+    assert pronuncia.falada("O Empire State tem 102 andares.") == "O Émpaier Stêit tem 102 andares."
 
 
-def test_numero_por_extenso():
-    assert p.suspeitas("It took 3 days", "it took three days") == []
+def test_termo_mais_longo_primeiro():
+    assert "Bíldin" in pronuncia.falada("o Empire State Building")
 
 
-def test_palavra_trocada():
-    s = p.suspeitas("That meme is everywhere", "that mimi is everywhere")
-    assert ("meme", "mimi") in s
+def test_nao_troca_pedaco_de_palavra():
+    assert pronuncia.falada("Zeusinho") == "Zeusinho"
 
 
-def test_palavra_sumiu():
-    s = p.suspeitas("The Voynich manuscript", "the manuscript")
-    assert ("voynich", "") in s
+def test_legenda_volta_para_o_roteiro():
+    ws = [("O", 0.0, 0.1), ("Émpaier", 0.1, 0.3), ("Stêit", 0.4, 0.3)]
+    assert [w for w, _, _ in pronuncia.volta_palavras(ws, "O Empire State")] == ["O", "Empire", "State"]
 
 
-def test_acento_pt():
-    assert p.suspeitas("Você não sabia", "voce nao sabia") == []
-
-
-def test_ano_por_extenso():
-    assert p.suspeitas("in nineteen twenty six", "in 1926") == []
-
-
-def test_grafia_de_nome():
-    assert p.suspeitas("Teresa Neele hid", "Theresa Neal hid") == []
-
-
-def test_troca_real_continua():
-    assert p.suspeitas("a fur coat", "a for code")
+def test_contagem_diferente_mantem():
+    ws = [("Iutúbi", 0.0, 0.3)]
+    assert pronuncia.volta_palavras(ws, "o YouTube") == ws

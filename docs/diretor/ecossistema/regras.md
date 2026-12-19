@@ -14,7 +14,7 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **R05.** Mudança drástica na Pipo: resolvido em 04:10, a Pipo mantém o desenho ("Eu acho que ela pode manter o desenho"). [Diretor]
 - **R06.** A Pipo é mascote, sempre; nunca narradora (04:10). Ela não fala: gesto e som. [trava: `kit/contrato_roteiro.py` fala da Pipo = FALHA]
 - **R07.** O clima de cada vídeo segue o tema. [Diretor]
-- **R08.** Identidade visual própria e reconhecível em todos os estilos. [aberto: o Lucas quer ver opções de estética antes, 09:46]
+- **R08.** Identidade visual própria e reconhecível em todos os estilos. Estética escolhida em 19/12 (13:00): as linhas padrão são a B (Laboratório clean) e a C (Diário de bordo), em `previas/estetica/`. A estampa e a arte também seguem o vídeo: quando o tema pede, ganha um estilo próprio dele (ex. do Lucas: Zeus pede algo grandioso, greco-romano, monumental, aquarelado). [Diretor]
 - **R09.** Checklist de qualidade: simetria, proporção, alinhamento, progressão das cenas, progressão dos temas. [aberto: rubrica a escrever]
 - **R10.** Todo vídeo entrega pelo menos um conhecimento novo e verificável. [trava parcial: fontes em `fatos.md`]
 - **R11.** Foco em conteúdo educativo amplo, para acabar com a mistura de assuntos. [Diretor]
@@ -31,7 +31,7 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 ### Calendário e produção dos longos
 - **R17.** Acabam os 3 shorts por dia gerados do nada. [Diretor]
 - **R18.** 4 longos por semana: quarta, sexta, sábado e domingo. [trava: `guardrails.LONGOS`, `checa_longo_semana`]
-- **R19.** Um longo em 3D. Dia: sábado. [trava] O Lucas quer ver prévias do 3D antes de decidir o estilo (09:46). [aberto]
+- **R19.** Um longo em 3D. Dia: sábado. [trava] Estilos (19/12, 13:00 e 13:01): favoritos do Lucas, em ordem, papercraft isométrico, voxel/cubos e toon com contorno. Não são exclusivos: o 3D tem um repertório amplo de estilos, como o 2D já tem, e cada vídeo usa o mais adequado ao tema. Prévias e scripts em `previas/3d/`. [Diretor]
 - **R20.** Um longo em animação no estilo da Pipo, sério e adulto. Dia: sexta. [trava]
 - **R21.** Um longo "canal dark" (imagens e vídeos da internet que possam ser usados, narrador sem rosto). Dia: quarta. Bancos de imagem liberados (09:46). [trava: `kit/licencas.py`]
 - **A01 resolvida (04:03):** o quarto longo é um **curta cinematográfico**, "uma visão didática e bonita para algum assunto que talvez não seja tão interessante, mas é importante". Dia: domingo. [trava]
@@ -87,7 +87,7 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **R58.** Exemplos são piso. **R59.** Briefing antes de implementar (entregue em 19/12). **R60.** Dúvidas antes de começar. **R61.** Vários agentes com visões que se confrontam. **R62.** Transcrição completa do vídeo de referência. [Diretor]
 
 ### Fora do texto original, decidido em 19/12
-- **Idioma (09:46):** "o vídeo feito em português e a gente tem áudio em inglês, faixa de áudio em inglês". Desde 20/12 todo vídeo nasce em português em todas as redes; o inglês é só faixa de áudio dos longos no YouTube. [trava: `kit/idioma.py` VOLTA_PT, `guardrails.checa_idioma_pt`, `checa_faixa_en_longo`]
+- **Idioma (09:46):** "o vídeo feito em português e a gente tem áudio em inglês, faixa de áudio em inglês". Desde 20/12 todo vídeo nasce em português em todas as redes; o inglês é faixa de áudio no YouTube, nos longos e também nos shorts (12:57: "Vai para os shorts também, com certeza."). [trava: `kit/idioma.py` VOLTA_PT, `guardrails.checa_idioma_pt`, `checa_faixa_en_longo` (FALHA), `checa_faixa_en_short` (AVISO até o corte gerar a faixa sozinho)]
 - **Gasto (04:03):** "tudo de graça", sem exceção (ferramentas, loja, e-book, 3D, voz). Kokoro só se for grátis (09:46). [Diretor]
 - **Comentários (04:11):** responder ao público sem pedir o sim dele. [Diretor]
 - **Ritmo de produção (04:10):** cada dia produz os vídeos de hoje e de amanhã; no dia seguinte revisa. [Diretor]
@@ -114,13 +114,15 @@ O Lucas: "Tudo que eu falei ontem, se você não estava anotado, é regra... Se 
 - **R78.** A amostra grátis do guia fica numa pasta pública do Google Drive (09:46: "pode ser qualquer um dos dois, que for mais fácil").
 - **R79.** Tudo o que o Lucas fala, no chat ou em chamada, é regra e entra neste arquivo no mesmo dia, com o texto literal em `docs/diretor/pedidos_lucas/`. O que não ficar claro é confirmado com ele antes de virar código.
 
-Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas não existe de graça), e se a faixa de áudio em inglês vale também para os shorts.
+Dúvidas levadas a ele em 19/12 e respondidas na chamada: dropshipping só quando houver venda (R82); faixa de áudio em inglês também nos shorts.
 
 ### Assinatura sonora da Pipo (chamada de 19/12, 12:51)
 - **R80.** A Pipo tem uma assinatura sonora, como o plim plim da Globo ou o tudum da Netflix: curta, fofa, fácil de lembrar e de reproduzir com a boca ou o corpo, para as pessoas imitarem. Toca no primeiro segundo de TODO short (os cortes dos longos e os extras), por cima do vídeo já rolando, e quando a Pipo aparece no fundo do vídeo. Nos longos pode entrar também. Os shorts continuam saindo dos longos. Opções em `/mnt/project-files/pipopop/previas/som/` (pasta do projeto). Em 19/12 (12:55) o Lucas escolheu a base 1 (pi-pô) e pediu um "tum, pim": grave de entrada um pouco mais longo, sem exagerar, e um agudo curto, como quem acabou de entrar num lugar. Ele pediu várias variações (12:56): 24 em `previas/som/tum-pim/`, agrupadas pelo que muda (A tamanho do grave, B timbre do grave, C timbre do pim, D altura do pim, E intervalo, F combinações). Nenhuma é padrão até ele escolher. [aberto: escolha da variação; depois vira trava no portão]
 
 - **R81.** A Pipo não tem bordão nem frase pronta (19/12, chamada: "personagens não funcionam com frase pronta"). Nos shorts ela fica quietinha, como já faz hoje. Alguns vídeos fecham em loop e outros terminam pedindo para seguir e compartilhar, com texto que varia conforme o tema (R13). [Diretor]
 - **R82.** Por enquanto a loja é só estampa sob demanda, sem estoque e sem custo. O dropshipping entra quando começar a ter venda (19/12, 12:57). [Diretor; gatilho: primeira venda registrada]
+- **R83.** Todo vídeo tem cenas grandiosas, bonitas mesmo, com efeitos especiais no nível mais alto que der sem gastar nada, em qualquer estilo (19/12, 13:01). Ficam posicionadas para segurar a pessoa: pelo menos uma no começo e uma no meio. Essas cenas são candidatas naturais a corte para short. O longo marca os segundos em `meta.cenas_grandiosas_s`. [trava: `guardrails.checa_cenas_grandiosas`, AVISO]
+- **R84.** Narração (19/12, 13:03): o roteiro é escrito para a voz. Nome estrangeiro que a voz em português lê errado ("Empire State" saiu "Imperi State") ganha grafia falada em `kit/pronuncia.py`, ou a fala ganha o campo "fala" no roteiro; a legenda mantém a grafia certa. Todas as vozes saem um pouco mais rápidas (`tts.VELOCIDADE_EXTRA`, +8 pontos). O Lucas prefere as vozes do edge: elas são o padrão, o Kokoro fica de reserva e pode ser escolhido por vídeo ("tts": "kokoro"); misturar vozes entre vídeos pode. [trava: `kit/tts.py`, `kit/pronuncia.py`]
 
 ## 2. Quadro: decidido e aberto
 
@@ -140,13 +142,14 @@ Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas nã
 | Pipo | decidido (04:10) | mascote, nunca narradora, mantém o desenho |
 | Público | decidido (04:10) | 18 anos que quer aprender e ~35 que se sente com 25 |
 | Gasto | decidido (04:03) | tudo grátis, sem exceção |
-| Estilo do 3D | aberto | o Lucas quer ver prévias antes (09:46) |
-| Estética (paleta, letras) | aberto | o Lucas quer ver opções antes (09:46) |
-| Voz Kokoro | aberto | pode, se for grátis (09:46); instalar e testar |
+| Estilo do 3D | decidido (19/12, 13:00) | favoritos: papercraft isométrico, voxel, toon com contorno; repertório amplo, o tema escolhe (R19) |
+| Estética (paleta, letras) | decidido (19/12, 13:00) | linhas B e C; estilo do tema quando pedir (R08) |
+| Cenas grandiosas | decidido (19/12, 13:01) | no começo e no meio, efeitos sem custo (R83) |
+| Voz da narração | decidido (19/12, 13:03) | edge primeiro, Kokoro de reserva, misturar pode, +8 pontos de velocidade, pronúncia ajustada (R84) |
 | Contas e loja | aberto | passo a passo entregue em 19/12 (pipopop/contas na pasta do projeto); contas são abertas por ele |
 | Amostra do guia | decidido (09:46) | pasta pública do Drive (R78) |
 | Dropshipping | decidido (19/12, 12:57) | estampa sob demanda agora; dropshipping quando houver venda (R82) |
-| Faixa EN nos shorts | aberto | perguntado em 19/12 |
+| Faixa EN nos shorts | decidido (19/12, 12:57) | sim, também nos shorts; AVISO no portão até o corte gerar sozinho |
 | Assinatura sonora | aberto | base "tum, pim" escolhida (12:55); 24 variações em previas/som/tum-pim; ele escolhe |
 | Bordão da Pipo | decidido (19/12) | sem bordão; quietinha nos shorts (R81) |
 | E-book | decidido em linhas gerais (04:10) | amostra grátis por comentário, completo pago; plataforma aberta |

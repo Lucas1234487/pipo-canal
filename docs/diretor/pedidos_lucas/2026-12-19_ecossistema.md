@@ -70,3 +70,13 @@ Link: https://www.youtube.com/watch?v=8XAN_LmliG0&t=628s
 "Não, vou colocar pro main já, e se eu tiver alguma alteração a gente vai atualizando durante."
 
 "O dropshipping ele tem que entrar em algum momento quando começar a ter venda, entendeu? Por enquanto é estampa sob demanda."
+
+"Vai para os shorts também, com certeza." (12:57, sobre a faixa de áudio em inglês)
+
+## 19/12, 13:00 e 13:01 (chamada de voz, literal)
+
+"Dos que eu mais gostei do 3D, em ordem, em primeiro o Papercraft isométrico. Em segundo, o Voxel barra Cubos. E em terceiro, o Toon com contorno, tá? Essas foram as minhas sugestões melhores. Agora, a Pipopop de estética das camisetas ali, eu prefiro a 2 no caso a B, né? A B e a C. Só que eu acho que ele também tem que ser destinado ao vídeo. Então, tipo assim, a gente pode ter essas linhas padrões, mas quando lançar um vídeo de Zeus ali, por exemplo, alguma coisa nesse sentido, ser adequado a uma coisa mais grandiosa, mais bonita, mais arte. Greco-romana mesmo, ou mais tipo assim, um, uma coisa mais monumental, sabe? Uma coisa mais aquarelada, mais bonita."
+
+"Tá, ó, lembrando que esses três nos 3D aí, eles podem ser variáveis, tá? Eu quero que a gente tenha uma vasta quantidade, como se fosse as do 2D, como a gente já faz hoje, né? E aí escolha o que for mais adequado, né? E eu quero que tenhas cenas que sejam grandiosas, assim, tipo, bonitas. Mesmo nesse esquema de escolher, sei lá, o 3D cubo, chega uma cena lá no meio que vai dar vontade da pessoa ver, mas lá no meio mesmo. Né? Ou uma no começo e uma no meio, né? Quero que tenham cenas grandiosas, assim, bonitas mesmo, efeitos especiais, nível nível mais top que a gente conseguir fazer, né? Sem comer. E aí são essas que podem virar shorts também em algum momento. Entendeu?"
+
+"Das três vozes, assim, eu acho que tem que ser melhor escrito o roteiro para adaptar essas vozes. Por exemplo, quando falou Empire State ficou ruim, né, em português. Não ficou Empire State, ficou Imperi State. Né? Ficou feio. Eu acho que isso tem que ser adaptado. E a questão do. E também tem que ser um pouquinho mais rápida essa voz, né? De todos ali. Mas ficou bom, boas vozes. Mas eu ainda prefiro as do Ed, tá? Mas se for a opção do Kokoro, pode usar também. Não tem problema misturar essas vozes todas aí." (13:03; "do Ed" entendido como as vozes do edge-tts)

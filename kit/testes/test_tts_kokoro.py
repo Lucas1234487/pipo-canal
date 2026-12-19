@@ -96,14 +96,15 @@ def test_apara_tira_silencio():
 # ---------- narracao completa ----------
 
 @precisa_ffmpeg
-def test_narra_com_kokoro(tmp_path):
+def test_narra_com_kokoro(tmp_path, monkeypatch):
+    monkeypatch.setenv("PIPO_TTS", "kokoro")   # 19/12 13:03: o padrao passou a ser o edge; Kokoro escolhido no roteiro/env
     w = _work(tmp_path, {"voz": "en-US-AndrewMultilingualNeural", "rate": "+10%",
                          "lines": [{"text": "They say lightning never strikes twice.", "pause": 0.3}, "Wrong."]})
     k = KokoroFalso()
     T = tts.narra(w, "", k)
     assert T["tts"] == "kokoro" and T["voz"] == "am_michael" and T["tempos"] == "estimado"
     assert T["voz_edge"] == "en-US-AndrewMultilingualNeural"
-    assert k.chamadas[0][2] == pytest.approx(1.10)
+    assert k.chamadas[0][2] == pytest.approx(1.18)            # +10% do roteiro + 8 pontos (VELOCIDADE_EXTRA)
     disco = json.load(open(os.path.join(w, "timing.json"), encoding="utf-8"))
     assert [l["i"] for l in disco["lines"]] == [0, 1]
     l0, l1 = disco["lines"]
@@ -130,18 +131,19 @@ def test_faixa_pt_alinha_ao_mestre(tmp_path):
     assert os.path.exists(os.path.join(w, "aud_pt", "l1.wav"))
 
 
-def test_reserva_para_edge_quando_kokoro_falha(tmp_path, monkeypatch):
+def test_auto_usa_edge_primeiro(tmp_path, monkeypatch):
+    """19/12 (Lucas, 13:03): prefere as vozes do edge; o Kokoro fica de reserva."""
     w = _work(tmp_path, {"voz": "pt-BR-AntonioNeural", "lines": ["Oi.", "Tchau."]})
     chamado = {}
 
-    def edge_falso(R, AD, voz, rate, pitch):
-        chamado["voz"] = voz
+    def edge_falso(R, AD, voz, rate, pitch, lg="pt"):
+        chamado["voz"] = voz; chamado["rate"] = rate
         return [(0.5, [("Oi.", 0.0, 0.4)]), (0.6, [("Tchau.", 0.0, 0.5)])]
 
     monkeypatch.setattr(tts, "linhas_edge", edge_falso)
     T = tts.narra(w, "", KokoroFalso(falha=True))
     assert T["tts"] == "edge" and T["voz"] == "pt-BR-AntonioNeural" and T["tempos"] == "edge"
-    assert chamado["voz"] == "pt-BR-AntonioNeural"
+    assert chamado["voz"] == "pt-BR-AntonioNeural" and chamado["rate"].startswith("+")
 
 
 def test_reserva_quando_kokoro_nem_carrega(tmp_path, monkeypatch):
@@ -170,3 +172,17 @@ def test_so_edge_nao_toca_no_kokoro(tmp_path, monkeypatch):
 
 def test_importar_nao_roda_nada():
     assert callable(tts.narra) and not hasattr(tts, "WORK")    # antes o modulo lia sys.argv ao ser importado
+
+
+def test_auto_cai_para_kokoro_quando_edge_falha(tmp_path, monkeypatch):
+    w = _work(tmp_path, {"voz": "en-US-AndrewMultilingualNeural", "lines": ["Wrong."]})
+
+    def edge_quebrado(*a, **k):
+        raise SystemExit("TTS falhou")
+
+    monkeypatch.setattr(tts, "linhas_edge", edge_quebrado)
+    assert tts.narra(w, "", KokoroFalso())["tts"] == "kokoro"
+
+
+def test_acelera_soma_oito_pontos():
+    assert tts.acelera("+6%") == "+14%" and tts.acelera("-10%") == "-2%" and tts.acelera(None) == "+8%"

@@ -14,7 +14,10 @@ Vozes: leve PT = pt-BR-ThalitaMultilingualNeural (+6%,+2Hz) | serio PT = pt-BR-A
        EN leve = en-US-EmmaMultilingualNeural (+10%,+3Hz) | EN serio = en-US-AndrewMultilingualNeural (+5%,-2Hz)
 
 Provedor de voz (19/12, aprovado pelo Lucas: "com esse cocoro pode fazer, mas tem que ser gratuito"):
-  PIPO_TTS=auto (padrao): Kokoro-82M (Apache 2.0, roda na CPU) e, se ele nao carregar ou falhar, edge-tts (o de antes).
+  PIPO_TTS=auto (padrao): edge-tts primeiro (19/12 13:03: o Lucas prefere as vozes do edge) e, se ele falhar,
+  Kokoro-82M (Apache 2.0, roda na CPU). Misturar vozes pode: "tts": "kokoro" no roteiro escolhe o Kokoro no video.
+  Todas as vozes saem VELOCIDADE_EXTRA pontos mais rapidas (19/12: "um pouquinho mais rapida"), salvo "sem_acelerar".
+  O texto falado passa por kit/pronuncia.py (nomes estrangeiros lidos certo em portugues).
   PIPO_TTS=kokoro: so Kokoro (falha se nao der).   PIPO_TTS=edge: so edge-tts, igual a antes de 19/12.
   Tambem vale o arquivo ~/.pipo/tts.json {"provedor": "auto|kokoro|edge", "voz_pt": "pm_alex", "voz_en": "am_michael"}
   e, no roteiro, "tts": "edge|kokoro" e "voz_kokoro": "pf_dora". A variavel de ambiente vence o arquivo; o roteiro vence os dois.
@@ -29,6 +32,7 @@ import asyncio, json, os, re, subprocess, sys, time, wave
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import idioma  # noqa: E402
+import pronuncia  # noqa: E402
 
 KOKORO_SR = 24000
 KOKORO_ARQS = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
@@ -68,6 +72,16 @@ def voz_kokoro(voz_edge, lg, roteiro=None, cfg=None):
         return cfg[f"voz_{lg}"]
     gen = "f" if any(n in (voz_edge or "") for n in KOKORO_FEMININAS) else "m"
     return KOKORO_PADRAO.get(lg, KOKORO_PADRAO["en"])[gen]
+
+
+VELOCIDADE_EXTRA = 8   # pontos percentuais somados ao rate de toda voz (19/12, 13:03)
+
+
+def acelera(rate, extra=VELOCIDADE_EXTRA):
+    """'+6%' -> '+14%' (soma o extra ao rate do edge)."""
+    m = re.match(r"\s*([+-]?\d+(?:\.\d+)?)\s*%", str(rate or ""))
+    v = (float(m.group(1)) if m else 0.0) + extra
+    return f"{'+' if v >= 0 else ''}{int(round(v))}%"
 
 
 def rate_para_speed(rate):
@@ -184,7 +198,9 @@ def linhas_kokoro(R, AD, voz, speed, lg, motor=None):
     k = motor or Kokoro(lg)
     out = []; estimado = False
     for i, ln in enumerate(R["lines"]):
-        a, sr, ws = k.fala(ln["text"], voz, speed)
+        a, sr, ws = k.fala(ln.get("fala") or pronuncia.falada(ln["text"], lg), voz, speed)
+        if ws is not None:
+            ws = pronuncia.volta_palavras(ws, ln["text"])
         if ws is None:
             a = apara(list(a), sr)
             if not len(a):
@@ -219,13 +235,14 @@ async def _edge_um(AD, i, t, voz, rate, pitch):
     return ws
 
 
-def linhas_edge(R, AD, voz, rate, pitch):
+def linhas_edge(R, AD, voz, rate, pitch, lg="pt"):
     """O caminho de antes de 19/12 (edge-tts), com 4 tentativas por fala."""
     out = []
     for i, ln in enumerate(R["lines"]):
         for k in range(4):
             try:
-                ws = asyncio.run(_edge_um(AD, i, ln["text"], voz, rate, pitch)); break
+                ws = asyncio.run(_edge_um(AD, i, ln.get("fala") or pronuncia.falada(ln["text"], lg), voz, rate, pitch))
+                ws = pronuncia.volta_palavras(ws, ln["text"]); break
             except Exception as e:
                 print("retry", i, e); time.sleep(2 + 3 * k)
         else:
@@ -263,25 +280,37 @@ def narra(WORK, lang="", motor_kokoro=None):
     VOICE = R.get("voz") or R.get("voice") or M.get(f"voz_{lang}") or idioma.VOZ_PADRAO.get(lg, "en-US-AndrewMultilingualNeural")
     pad = idioma.VOZES.get(VOICE[:2].lower(), {}).get(VOICE, {})
     RATE = R.get("rate") or M.get(f"rate_{lang}") or pad.get("rate", "+0%")
+    if not R.get("sem_acelerar"):
+        RATE = acelera(RATE)
     PITCH = R.get("pitch") or M.get(f"pitch_{lang}") or pad.get("pitch", "+0Hz")
     AD = f"{WORK}/aud{suf}"
     os.makedirs(AD, exist_ok=True)
     cfg = config(R)
     prov = cfg["provedor"]
     falas = None; usado = "edge"; voz_usada = VOICE; tempos = "edge"
-    if prov in ("auto", "kokoro"):
+    def _kokoro():
         vk = voz_kokoro(VOICE, lg[:2], R, cfg)
-        try:
-            falas, est = linhas_kokoro(R, AD, vk, rate_para_speed(RATE), lg[:2], motor_kokoro)
-            usado, voz_usada, tempos = "kokoro", vk, ("estimado" if est else "kokoro")
-        except Exception as e:
-            if prov == "kokoro":
-                raise SystemExit(f"TTS Kokoro falhou: {e}")
-            print("AVISO: Kokoro falhou, reserva edge-tts:", e)
-    if falas is None:
+        f, est = linhas_kokoro(R, AD, vk, rate_para_speed(RATE), lg[:2], motor_kokoro)
+        return f, vk, ("estimado" if est else "kokoro")
+
+    def _edge():
         if not idioma.voz_valida(VOICE, VOICE[:2].lower()):
             print("AVISO: voz fora da lista de kit/idioma.py:", VOICE)
-        falas = linhas_edge(R, AD, VOICE, RATE, PITCH)
+        return linhas_edge(R, AD, VOICE, RATE, PITCH, lg[:2])
+
+    if prov == "kokoro":
+        try:
+            falas, voz_usada, tempos = _kokoro(); usado = "kokoro"
+        except Exception as e:
+            raise SystemExit(f"TTS Kokoro falhou: {e}")
+    elif prov == "edge":
+        falas = _edge()
+    else:   # auto: edge primeiro (preferencia do Lucas, 19/12), Kokoro de reserva
+        try:
+            falas = _edge()
+        except (Exception, SystemExit) as e:
+            print("AVISO: edge-tts falhou, reserva Kokoro:", e)
+            falas, voz_usada, tempos = _kokoro(); usado = "kokoro"
     ref = None
     if (R.get("align_to_master") or R.get("align_to_pt")) and suf and os.path.exists(f"{WORK}/timing.json"):
         ref = json.load(open(f"{WORK}/timing.json"))["lines"]   # idioma secundario alinhado frase a frase com o mestre (mesmo video)
