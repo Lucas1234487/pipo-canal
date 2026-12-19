@@ -67,10 +67,10 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **R41.** Cada produto é sobre o tema que acabou de sair em vídeo. [Diretor]
 - **R42.** O material didático é prático e ligado ao tema. E-book (04:10): amostra grátis (o começo) por comentário, versão completa paga. [aberto]
 - **R43.** A estampa traduz o tema na estética. [Diretor]
-- **R44.** A Pipo não é obrigatória na arte da camisa; pode ser easter egg. [Diretor]
+- **R44.** A Pipo não é obrigatória na arte da camisa; quando aparece, é detalhe minúsculo num canto, em segundo plano completo (19/12, chamada). Só uma ou outra camiseta, numa linha própria da Pipo, é focada nela. [decidido]
 - **R45.** Loja da marca Pipo. **R46.** A loja é vitrine dos canais. [aberto]
 - **R47.** O e-book serve de base do roteiro: o **documento-mãe** (`mae.md`) vira etapa da produção do longo (`docs/sistema/longos/README.md`). [Diretor]
-- **R48.** A arte da estampa pode aparecer como cena no vídeo. [Diretor]
+- **R48.** A arte da estampa TEM de aparecer no vídeo em algum momento: a estampa sai de um frame bonito do próprio vídeo, para reaproveitar frame (19/12, chamada). O portão confere `meta.cena_estampa_s` em todo longo com `meta.estampa`. [decidido]
 - **R49.** Toda peça aponta para outra do mesmo fio. [aberto: guardrail semanal]
 
 ### Séries e públicos
@@ -91,6 +91,13 @@ Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = 
 - **Gasto (04:03):** "tudo de graça", sem exceção (ferramentas, loja, e-book, 3D, voz). Kokoro só se for grátis (09:46). [Diretor]
 - **Comentários (04:11):** responder ao público sem pedir o sim dele. [Diretor]
 - **Ritmo de produção (04:10):** cada dia produz os vídeos de hoje e de amanhã; no dia seguinte revisa. [Diretor]
+
+### Loja, estampas e a Pipo (chamada de 19/12, por volta das 12:46)
+- **R63.** O foco é o canal. Loja, camisetas e e-book são marketing, o que vem depois; nenhuma pauta é escolhida para servir a loja.
+- **R64.** Nem todo vídeo vira estampa: só quando o título serve de frase de camiseta ("alguém vestiria essa frase?"), com o título e, se couber, a arroba do canal pequena no canto.
+- **R65.** A estampa é estilosa e bonita por si: a pessoa compra porque gosta de mitologia grega, de astronomia, ou porque achou bonita. O tema manda no estilo (Zeus: imponente, cores marcantes, raios bem desenhados).
+- **R66.** A Pipo é como o Stan Lee da Marvel: aparece em tudo e liga os universos, mas nunca é a protagonista. Pode ganhar variações no estilo de cada tema (Pipo no estilo Zeus, no estilo terror), sempre pequena.
+- **R67.** O tema da semana é pesquisado e proposto pelo Diretor, não pelo Lucas; ele só ajuda em dúvida severa de tema ou roteiro.
 
 ## 2. Quadro: decidido e aberto
 

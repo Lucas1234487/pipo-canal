@@ -45,3 +45,12 @@ Link: https://www.youtube.com/watch?v=8XAN_LmliG0&t=628s
 ## 4. Resposta de 09:46
 
 "A gente tem que tentar implementar o quanto antes. Se não for possível ainda, a gente implementa na próxima, mas se já for, melhor ainda. Eu quero no mínimo 8 minutos a todos, né? Então de 8 a 10 e meio, tá certo. Eu acho que pode ser tudo em português, o vídeo feito em português e a gente tem áudio em inglês, faixa de áudio em inglês, não o vídeo ser feito para inglês. Eu quero ver essas prévias dos 3D antes, para eu tomar essa decisão. Mesma coisa com a estética. Perfeito sobre os cortes, pode ser 20 por semana. Se for possível, com esse cocoro pode fazer, mas tem que ser gratuito. Tudo liberado os bancos de imagem. Comentários políticos tudo igual. Me faz um documento com passo a passo para abrir em todas as contas que eu preciso. Pode ser qualquer um dos dois, que for mais fácil. Sobre a última aí."
+
+
+---
+
+## 5. Chamada de voz, 12:46 e 12:47 (transcrição do reconhecimento de voz; pode ter palavras trocadas)
+
+12:46 "Perfeito, né? Mas acho que a gente tem que continuar com a Pipo pequena, né? Ela pode ter uma ou outra camiseta da nossa coleção ali que de fato seja ela focada, né? Mas ela, assim, ela tem que ser segundo plano completamente, um detalhezinho minúsculo, comparado com os Zeus ali, né? E aí, de novo, lembrando, anota aí o que eu falei. Essas imagens, elas têm que estar presentes nos vídeos em algum momento, né? Então, a estampa da camisa tem que sair diretamente no vídeo. A gente tem que ter alguma forma de ter essa imagem bonita dentro do vídeo, entendeu? Só pra gente reaproveitar frame."
+
+12:47 "Não, eu não sei qual vai ser o primeiro tema. É justamente você que tem que pesquisar, o diretor que tem que pesquisar e fazer essa proposta aí. Né? E não é tema da coleção, lembrando, o nosso enfoque ainda é o canal. As outras coisas são marketing, né? São o que vai ser depois ali. Eu quero que seja estiloso, entendeu? Eu quero que seja um negócio bonito, que a pessoa compre porque ela gosta de mitologia grega, ou ela compra porque ela gosta de astronomia, ou porque ela ficou bonita. Entendeu? É esse o negócio. A Picon [a Pipo], ela já está ali só para ter um funcionador de marketing do negócio, e é isso."

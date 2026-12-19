@@ -459,6 +459,7 @@ def checa_longo(pasta, R=None):
         _m0 = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
     except Exception:
         _m0 = {}
+    checa_estampa_em_cena(R, _m0)
     for f in arquivos_longo(pasta, _m0):
         ok = os.path.exists(os.path.join(pasta, f))
         (R.ok if ok else R.falha)(f"arquivo:{f}", "" if ok else "faltando")
@@ -728,6 +729,19 @@ def checa_bloco_idioma(R, pasta, meta):
         R.ok("experimento_idioma", "dia de bloco PT marcado")
     else:
         R.falha("experimento_idioma", f'{m.group(1)} é dia de bloco PT do E-IDIOMA: grave meta.experimento_idioma = "pt" (está {v!r})')
+
+
+def checa_estampa_em_cena(R, m):
+    """19/12 (Lucas, chamada): "a estampa da camisa tem que sair diretamente no vídeo... só pra gente reaproveitar frame".
+    Longo com estampa (meta.estampa) precisa dizer em que segundo a arte aparece em cena (meta.cena_estampa_s).
+    A Pipo na estampa é detalhe minúsculo (meta.pipo_na_estampa: "detalhe"); estampa focada nela só na linha própria (meta.linha_pipo)."""
+    if not m.get("estampa"):
+        return
+    ok = isinstance(m.get("cena_estampa_s"), (int, float))
+    (R.ok if ok else R.falha)("estampa_em_cena", "" if ok else "meta.estampa sem meta.cena_estampa_s: a arte da estampa tem de aparecer no vídeo (reaproveitar frame)")
+    pipo = m.get("pipo_na_estampa", "detalhe")
+    if pipo not in ("detalhe", "nenhuma") and not m.get("linha_pipo"):
+        R.aviso("pipo_na_estampa", f"Pipo {pipo!r} na estampa: fora da linha própria da Pipo ela é só um detalhe minúsculo no canto")
 
 
 def checa(pasta, pilar=None):

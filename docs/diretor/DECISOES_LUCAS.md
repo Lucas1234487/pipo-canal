@@ -25,3 +25,9 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 | 09:46 | "Eu quero ver essas prévias dos 3D antes... Mesma coisa com a estética." | Estilo do 3D e estética esperam as prévias para ele escolher | - |
 | 09:46 | "com esse cocoro pode fazer, mas tem que ser gratuito" | Kokoro liberado (grátis) | Instalação do Kokoro esperando o sim (03/12) |
 | 09:46 | "Comentários políticos tudo igual." | Responder comentário político como os outros, sem pedir o sim dele (04:11: "você pode e deve responder os comentários") | - |
+
+## 19/12/2026, chamada de voz (12:46): loja, estampa e Pipo
+- O canal é o foco; loja e camisetas são marketing (R63). Estampa só quando o título vira frase de camiseta (R64), estilosa por si (R65).
+- A Pipo fica pequena, detalhe minúsculo em segundo plano; só uma linha própria é focada nela; pode ter variações por tema, como o Stan Lee nos filmes (R44, R66).
+- A arte da estampa aparece no vídeo em algum momento, para reaproveitar frame (R48); o portão confere `meta.cena_estampa_s`.
+- O Diretor pesquisa e propõe o tema da semana (R67). Texto literal em docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md.
