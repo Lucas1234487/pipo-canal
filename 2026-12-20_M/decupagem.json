@@ -1,0 +1,1129 @@
+{
+ "pilar": "M",
+ "duracao_s": 22.61,
+ "legenda_cores": {
+  "ativa": "#FFB347",
+  "base": "#FFFFFF",
+  "contorno": "#1B1840"
+ },
+ "nota": "MESTRE PT (Lucas 19/12): falas âncora em português; texto_tela com pt em destaque (en de referência). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4%), lead 0,15 e pausas do roteiro; reancorar no timing.json (PT) depois do tts. Lugar único 'sala' do isometrico_lofi (lofi_lugares, biblioteca fixa; o M de 16/12 usou: ver fila/2026-12-16_M/gen_cenas.py). Peças existentes: mesa_centro (lofi_presente), prato_monte (ceia_m) com n descendo 5->0 para os biscoitos, presente/etiqueta_presente (lofi_presente), bicho galinha ~0,06 = pintinho (como no C), humano com barba: true branca = barba postiça. Farelo = pontinhos (círculos pequenos) desenhados simples, sem peça nova obrigatória; a 2ª trilha sai pela borda de baixo (a sala lofi não tem porta). Luz dividida do T2 = dois retângulos de luz translúcida (dourado/azul) no cenário + neve brilhante; não é barra lateral. Estouro = chuva de pipoca + flash (ela já é pipoca), câmera lenta = congela + treme. Todos os humanos de FRENTE; nenhuma criança. Centro livre, sem barras, molduras ou vinheta.",
+ "cast": [
+  {
+   "id": "pai",
+   "nome": "Pai (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter vermelho #C8322E, calça escura #2B2B38, barba postiça branca cheia (barba: true branca), cabelo curto castanho",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "mae",
+   "nome": "Mãe (fictícia)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "cardigã verde #2F6F5E, calça jeans #3F5F8F, rabo de cavalo",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho",
+   "especie": "bicho",
+   "escala_base": 0.06,
+   "roupa": "bicho galinha (kit2d/bicho.py) em escala de pintinho, amarelo #FFD84A, bico laranja",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "pipoca (estourou no H) do mesmo tamanho da espiga, carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "cenas_grandiosas_s": [
+  3.57,
+  13.03
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.57,
+   "fala": "Você jura que o Papai Noel existe: é magia ou mentira?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=5 (um biscoito já falta)"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.9
+     },
+     "pose": "em pé no meio da sala, flagrado, segurando um presente com as duas mãos na altura do peito",
+     "expressao": "assustado: olhos arregalados, boca aberta",
+     "olhar": "camera",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo; FARELO de biscoito na barba (detalhe de rever)"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.9
+     },
+     "pose": "em pé, braços cruzados",
+     "expressao": "desconfiada: sobrancelha erguida",
+     "olhar": "pai"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "presente vermelho com laço dourado nas mãos do pai, etiqueta 'DO PAPAI NOEL'"
+    },
+    {
+     "id": "meia_farelo",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.5
+     },
+     "estado": "meia da lareira com FARELO na boca (detalhe de rever)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.11,
+      "y": 0.7
+     },
+     "pose": "sentada no braço do sofá, o pintinho ao lado",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "pai",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "pose": "sentado no sofá ao lado da Pipo (encostado, nunca em cima)",
+     "expressao": "feliz",
+     "olhar": "pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MAGIA OU MENTIRA?",
+      "en": "MAGIC OR A LIE?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('Todo dezembro, a dúvida volta:' -> 'Você jura que o Papai Noel existe')",
+   "foco_espectador": "terço do meio: o pai flagrado de barba postiça com o presente e a mãe de braços cruzados; farelo na barba dele e na meia da lareira (detalhe de rever)",
+   "pipo": {
+    "onde": "no braço do sofá, à esquerda, no fundo (fora do corpo de todos)",
+    "reacao": "duvida (P1): sobrancelha baixa, olhar de lado para o pai; epílogo passo 1: vigia o prato de biscoitos deixado para o Papai Noel, com o pintinho ao lado"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.57,
+   "fim": 5.96,
+   "fala": "Na sua casa, isso divide o casal.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=4"
+    },
+    {
+     "id": "luz_divide",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.9
+     },
+     "estado": "linha de luz vertical fina que corta a sala ao meio: lado direito (árvore, lareira) dourado com neve brilhante caindo DENTRO da sala; lado esquerdo (janela) azul frio; é luz do cenário, não barra nem faixa"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.9
+     },
+     "pose": "no lado dourado, aponta a mãe",
+     "expressao": "indignado",
+     "olhar": "mae",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "no lado azul, aponta o pai",
+     "expressao": "indignada",
+     "olhar": "pai"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.11,
+      "y": 0.7
+     },
+     "pose": "no braço do sofá",
+     "expressao": "curiosa",
+     "olhar": "mae",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "pose": "no sofá, imitando a Pipo",
+     "expressao": "feliz",
+     "olhar": "mae"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MAGIA",
+      "en": "MAGIC"
+     },
+     "em": 3.87,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "MENTIRA",
+      "en": "LIE"
+     },
+     "em": 4.07,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 3.62
+    },
+    {
+     "som": "ooh",
+     "em": 3.97
+    }
+   ],
+   "liga_com": "mesma sala e câmera; o casal troca de lado e a luz divide a sala (CENA GRANDIOSA 1)",
+   "foco_espectador": "terço do meio: a sala partida em dourado e azul, o pai de um lado e a mãe do outro",
+   "pipo": {
+    "onde": "no braço do sofá, à esquerda",
+    "reacao": "olha de um para o outro; epílogo passo 2: corte, um biscoito a menos no prato e ela vira a cabeça rápido para o prato"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.96,
+   "fim": 9.6,
+   "fala": "Mentira, diz um: quando descobrir, vai confiar em você?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=3"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "ergue o dedo indicador, quem tem razão",
+     "expressao": "confiante",
+     "olhar": "camera"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.9
+     },
+     "pose": "murcha e esconde o presente atrás das costas",
+     "expressao": "envergonhado",
+     "olhar": "chao",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.11,
+      "y": 0.7
+     },
+     "pose": "inclina o corpo para a mãe, cabeça de lado",
+     "expressao": "curiosa",
+     "olhar": "mae",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "pose": "inclina a cabeça igual",
+     "expressao": "feliz",
+     "olhar": "mae"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VAI CONFIAR EM VOCÊ?",
+      "en": "WILL THEY TRUST YOU?"
+     },
+     "em": 6.26,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tique",
+     "em": 6.26
+    }
+   ],
+   "liga_com": "mesma sala; a luz dividida some, posições do T2",
+   "foco_espectador": "terço do meio à esquerda: a mãe de dedo erguido",
+   "pipo": {
+    "onde": "no braço do sofá, à esquerda",
+    "reacao": "prova (P1): se inclina e inclina a cabeça; epílogo: corte, mais um biscoito some"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.6,
+   "fim": 13.03,
+   "fala": "Magia, diz o outro: faz de conta prepara pro real.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=2"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.9
+     },
+     "pose": "ajeita a barba postiça e abre os braços para a árvore",
+     "expressao": "confiante, sorriso",
+     "olhar": "arvore",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "braços cruzados",
+     "expressao": "cética",
+     "olhar": "pai"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.11,
+      "y": 0.7
+     },
+     "pose": "vira a cabeça para a lareira, depois para o prato",
+     "expressao": "desconfiada",
+     "olhar": "mesinha",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "pose": "olha a lareira",
+     "expressao": "feliz",
+     "olhar": "lareira"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FAZ DE CONTA TEM FUNÇÃO",
+      "en": "MAKE-BELIEVE HAS A JOB"
+     },
+     "em": 9.9,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 10.0
+    }
+   ],
+   "liga_com": "mesma sala; o pisca-pisca da árvore dispara e as meias balançam",
+   "foco_espectador": "terço do meio à direita: o pai de braços abertos e a árvore piscando; depois o prato com só 2 biscoitos (terço de baixo à esquerda)",
+   "pipo": {
+    "onde": "no braço do sofá, à esquerda",
+    "reacao": "olha a lareira desconfiada e volta ao prato: só restam dois"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 13.03,
+   "fim": 17.07,
+   "fala": "E quem já descobriu? A maioria seguiu confiando nos pais.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.25,
+     "x": 0.42,
+     "y": 0.66
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=0 VAZIO, girando de leve"
+    },
+    {
+     "id": "farelo_lareira",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "trilha de farelo da mesinha até a lareira: 8 a 10 pontinhos dourados no piso (adereço simples, círculos pequenos), acendendo douradas (brilho) da mesinha para os dois lados"
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.88
+     },
+     "estado": "trilha de farelo da mesinha saindo do quadro pela parte de baixo à esquerda (rumo à porta, fora de cena): 8 a 10 pontinhos dourados no piso, acendendo douradas (brilho) da mesinha para os dois lados"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.9
+     },
+     "pose": "parado",
+     "expressao": "surpreso",
+     "olhar": "farelo_lareira",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "parada",
+     "expressao": "surpresa",
+     "olhar": "farelo_saida"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.92
+     },
+     "pose": "pula do sofá para o tapete e vem para a frente",
+     "expressao": "espanto: olhos enormes, treme",
+     "olhar": "mesinha",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório",
+     "movimento": {
+      "de": {
+       "x": 0.11,
+       "y": 0.7
+      },
+      "para": {
+       "x": 0.16,
+       "y": 0.92
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.7
+     },
+     "pose": "voa do sofá de susto e cai de volta (asinhas abertas)",
+     "expressao": "assustado",
+     "olhar": "pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A MAIORIA SEGUIU CONFIANDO",
+      "en": "MOST STILL TRUSTED"
+     },
+     "em": 14.23,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "impacto",
+     "em": 13.08
+    },
+    {
+     "som": "estouro",
+     "em": 13.93
+    }
+   ],
+   "liga_com": "corte seco no mesmo quadro: o prato está vazio e as duas trilhas acendem; o fogo da lareira sobe (CENA GRANDIOSA 2)",
+   "foco_espectador": "terço do meio: o prato vazio girando e as duas trilhas douradas no chão, uma até a lareira (direita) e outra saindo por baixo à esquerda",
+   "pipo": {
+    "onde": "salta do sofá para o tapete, à esquerda, na frente (só agora vem para a frente), longe do corpo dos pais",
+    "reacao": "VIRADA: arregala, treme e ESTOURA numa chuva de pipoca com flash (ela já é pipoca; câmera lenta = congela + treme); epílogo: o prato vazio e as duas trilhas, sem mostrar quem pegou"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 17.07,
+   "fim": 20.52,
+   "fala": "Mas quanto mais os pais capricharam na história, mais tristeza.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.25,
+     "x": 0.42,
+     "y": 0.66
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=0 vazio"
+    },
+    {
+     "id": "farelo_lareira",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "trilha de farelo da mesinha até a lareira: 8 a 10 pontinhos dourados no piso (adereço simples, círculos pequenos), acesas"
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.88
+     },
+     "estado": "trilha de farelo da mesinha saindo do quadro pela parte de baixo à esquerda (rumo à porta, fora de cena): 8 a 10 pontinhos dourados no piso, acesas"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.9
+     },
+     "pose": "tira a barba postiça devagar",
+     "expressao": "sem graça",
+     "olhar": "mae",
+     "estado": "suéter vermelho #C8322E, barba postiça na mão"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "pose": "descruza os braços",
+     "expressao": "pensativa",
+     "olhar": "pai"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.92
+     },
+     "pose": "no tapete, olha a trilha da lareira, depois a outra",
+     "expressao": "confusa",
+     "olhar": "farelo_lareira",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.92
+     },
+     "pose": "ao lado dela no tapete, olha a outra trilha",
+     "expressao": "desconfiado",
+     "olhar": "farelo_saida"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+ HISTÓRIA = + TRISTEZA",
+      "en": "BIGGER STORY = SADDER"
+     },
+     "em": 17.37,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "slide",
+     "em": 17.37
+    }
+   ],
+   "liga_com": "mesma sala; a câmera volta devagar para o quadro do T1",
+   "foco_espectador": "terço do meio: o pai tirando a barba; embaixo à esquerda, Pipo e pintinho olhando cada um para uma trilha",
+   "pipo": {
+    "onde": "no tapete, embaixo à esquerda, fora do corpo dos pais",
+    "reacao": "olha uma trilha, depois a outra, depois o pintinho: sem vencedor"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 20.52,
+   "fim": 22.61,
+   "fala": "Todo dezembro, a dúvida volta:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.15,
+    "x": 0.5,
+    "y": 0.6
+   },
+   "lugar": "sala",
+   "luz": "noite de Natal: fogo da lareira e pisca-pisca da árvore, janela azul com a cidade",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala lofi isométrica (lofi_lugares 'sala'): janela azul com a cidade à noite na parede esquerda, lareira acesa com 3 meias na parede direita (x ~0,55-0,73), árvore com pisca-pisca no fundo à direita, sofá verde à esquerda, tapete; tela cheia"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.28,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "mesa_centro (lofi_presente) na frente do sofá; em cima, prato de biscoitos para o Papai Noel = prato_monte (ceia_m) com n=0 vazio"
+    },
+    {
+     "id": "farelo_lareira",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "trilha de farelo da mesinha até a lareira: 8 a 10 pontinhos dourados no piso (adereço simples, círculos pequenos), acesas"
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "frente",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.88
+     },
+     "estado": "trilha de farelo da mesinha saindo do quadro pela parte de baixo à esquerda (rumo à porta, fora de cena): 8 a 10 pontinhos dourados no piso, acesas"
+    },
+    {
+     "id": "pai",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.9
+     },
+     "pose": "em pé, de volta à pose do T1, barba no queixo, presente nas mãos",
+     "expressao": "assustado",
+     "olhar": "camera",
+     "estado": "suéter vermelho #C8322E, barba postiça branca cheia (humano barba: true, cor branca) puxada no queixo; farelo na barba"
+    },
+    {
+     "id": "mae",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.9
+     },
+     "pose": "braços cruzados como no T1",
+     "expressao": "desconfiada",
+     "olhar": "pai"
+    },
+    {
+     "id": "presente",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "presente vermelho com laço dourado nas mãos do pai, etiqueta 'DO PAPAI NOEL'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.16,
+      "y": 0.92
+     },
+     "pose": "aponta uma trilha, depois a outra, cruza os braços e ergue a sobrancelha; depois pula e pisca",
+     "expressao": "marota",
+     "olhar": "camera",
+     "estado": "pipoca (desde o H) com o carimbo vermelho DEVOLVER AO REMETENTE na testa, sem acessório"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 4.5,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.92
+     },
+     "pose": "ao lado da Pipo, com farelo no bico, olha para ela como a galinha do arco 1 olhava",
+     "expressao": "desconfiado",
+     "olhar": "pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Farelo na barba do pai… ou na lareira?",
+      "en": "Crumbs in Dad's beard… or by the fireplace?"
+     },
+     "em": 20.72,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 20.82
+    },
+    {
+     "som": "estouro",
+     "em": 22.33
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesmo lugar, mesma câmera parada 1,15, pai e mãe nas posições do T1)",
+   "foco_espectador": "terço do meio: pai e mãe como no quadro 0; embaixo à esquerda, a Pipo apontando as trilhas e o pintinho com farelo no bico",
+   "pipo": {
+    "onde": "no tapete, embaixo à esquerda (mesmo canto da assinatura), longe dos pais",
+    "reacao": "epílogo fechado: o pintinho com farelo no bico vira suspeito número 3 (semente do arco 3)",
+    "gesto_final": "aponta uma trilha, depois a outra, cruza os braços e ergue a sobrancelha para a câmera (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6)"
+   },
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede vazia entre a pílula de texto (y ~0,13) e o topo da lareira/cabeças (a partir de ~0,38)"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Todo dezembro, a dúvida volta:' emenda em 'Você jura que o Papai Noel existe'; o último quadro repete o T1 (pai flagrado com o presente, mãe de braços cruzados, mesma câmera); a Pipo volta ao sofá no corte"
+   }
+  }
+ ]
+}

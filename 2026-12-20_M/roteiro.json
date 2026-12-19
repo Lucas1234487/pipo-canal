@@ -1,0 +1,155 @@
+{
+ "lang": "pt",
+ "pilar": "M",
+ "formato": "polemica",
+ "abertura": "A2",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Desde 20/12 o vídeo nasce em português (Lucas 19/12, idioma.VOLTA_PT); o brief pede Antonio (só português, nenhuma palavra estrangeira na fala). Faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "isometrico_lofi",
+ "estilo_motivo": "A sala de Natal do isometrico_lofi (lugar 'sala', kit2d/estilos/lofi_lugares.py, biblioteca fixa) é o único lugar da biblioteca com SOFÁ + LAREIRA com meias + árvore no mesmo quadro: o epílogo do arco pede a Pipo no sofá e a trilha de farelo até a lareira. Não repete o pipopop/sala_natal do C de hoje (12:13) nem o infografico do H; o último lofi/sala foi o M de 16/12 (o M anterior, 18/12, foi hq_quadrinho).",
+ "acessorio_pipo": "nenhum (o gorro_lofi padrão do estilo sai)",
+ "acessorio_motivo": "testa livre para o carimbo vermelho DEVOLVER AO REMETENTE, continuidade do arco (H e C de hoje).",
+ "lugar": "sala (isometrico_lofi, biblioteca fixa): sala de Natal à noite, janela com cortina vermelha, lareira acesa com 3 meias na parede direita, sofá verde na parede esquerda, árvore com pisca-pisca no canto, tapete. Um lugar só do começo ao fim. Adereços pequenos: prato de biscoitos (prato_monte, n 6 -> 0) na mesinha (lofi_mesinha) na frente do sofá, presente com etiqueta, bicho galinha em escala de pintinho, trilhas de farelo (pontinhos dourados no chão; adereço pequeno novo, permitido pela BIBLIOTECA).",
+ "titulo": "O casal briga: Papai Noel é magia ou mentira?",
+ "template_titulo": "nenhum",
+ "tema": "Polêmica de costume (AN4b), tradição cultural sem religião: dizer às crianças que o Papai Noel existe é magia ou mentira? Lado 'mentira': dois pesquisadores, num ensaio de opinião na Lancet Psychiatry (2016), perguntaram se a criança que descobre a mentira vai confiar nos pais no resto. Lado 'magia': psicólogos dizem que o faz de conta tem função no desenvolvimento. Os estudos com quem já descobriu: a maioria seguiu confiando nos pais, mas a tristeza foi maior onde os pais promoveram mais a história. Sem vencedor.",
+ "angulo": "Primeiro M nosso em que os DOIS lados ganham um ponto com dado de quem já passou por isso (a maioria seguiu confiando / quanto mais os pais capricharam, mais tristeza), e a gag da Pipo é o debate em miniatura: os biscoitos somem sem ninguém ver quem pega e sobram duas trilhas de farelo, uma para a lareira (magia) e uma para fora da sala (o pai). Detalhe de rever: no quadro 0 já tem farelo na barba postiça do pai E na boca de uma meia da lareira.",
+ "aposta": "evolucao",
+ "motor_gancho": "dilema com dois lados fortes (would-you-rather): a 1ª fala é a frase que o casal já falou em dezembro; finta: o lado 'mentira' parece ganhar ('vai confiar em você?'), o dado vira para a 'magia' e a última virada devolve um ponto à 'mentira'.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#PapaiNoel",
+  "#Natal",
+  "#CriacaoDeFilhos"
+ ],
+ "pauta": {
+  "tema": "Você jura que o Papai Noel existe: é magia ou mentira? (polêmica de costume, AN4b; aval 2026-12-20, pendente = usar)",
+  "genero": "would-you-rather",
+  "polemica": true,
+  "tendencia": {
+   "fonte": "aval docs/diretor/aval/2026-12-20.md linha M; Exeter/EurekAlert (2016) e CBS sobre o ensaio da Lancet Psychiatry; UT Dallas (2023) sobre o estudo de Mills et al.; McGill OSS e Psychology Today repercutindo",
+   "sinal": "debate que volta todo dezembro na mídia (2016 Lancet; 2023 estudo da UT Dallas; colunas de terapia familiar todo ano); semana do Natal; sem Google Trends (limite honesto)"
+  },
+  "prova_crenca": {
+   "tipo": "discussão recorrente / briga de casal em dezembro",
+   "fonte": "ensaio 'A wonderful lie' (Boyle e McKay, Lancet Psychiatry, 2016) virou notícia em CBS, ScienceDaily e EurekAlert; a UT Dallas voltou ao tema com estudo em 2023; colunas 'should parents lie about Santa' todo ano (Psychology Today, Fatherly, GoodTherapy)",
+   "link": "https://www.eurekalert.org/news-releases/845734"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem": "o casal que discorda se conta ou não a verdade sobre o Papai Noel para o filho",
+  "pra_quem_manda": "o marido ou a esposa que está do outro lado dessa briga (e o amigo que descobriu cedo e diz que 'nunca superou')",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo, no sofá com o pintinho no colo, aponta uma trilha de farelo, depois a outra, cruza os braços e ergue a sobrancelha para a câmera; tela: 'Farelo na barba do pai… ou na lareira?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita",
+  "detalhe_rever": "no quadro 0 já tem farelo de biscoito na barba postiça do pai E na boca de uma meia da lareira, e o prato da mesinha já começa com um biscoito a menos; ninguém fala disso até a tela final"
+ },
+ "arco_pipo": {
+  "arco": "A carta da Pipo",
+  "episodio": "epílogo",
+  "nesse_video": "No sofá ao fundo, ainda com o carimbo DEVOLVER AO REMETENTE na testa e o pintinho do C no colo, a Pipo vigia o prato de biscoitos da mesinha (deixado para o Papai Noel). A cada corte some um biscoito, sem mostrar quem pega. No lado 'mentira' ela desconfia do pai de barba postiça (olhar de lado, sobrancelha baixa); no lado 'magia' se inclina para a lareira, cabeça de lado. Na virada (fala 5) o prato está vazio e duas trilhas de farelo brilham no chão, uma até a lareira e outra saindo da sala pela borda do quadro: ela arregala, treme e ESTOURA (chuva de pipoca), o pintinho pula do susto. Na fala 6 os dois olham uma trilha, depois a outra: sem vencedor, como o debate.",
+  "ponta_solta": "O pintinho fica com ela: no último quadro ele está com farelo no bico (suspeito número 3) e olha a Pipo do jeito que a galinha do arco 1 olhava. Semente do arco 3.",
+  "liga_com_ep3": "o pintinho e a caixa de selos com furinhos (agora vazia, encostada no sofá) vêm do fecho do C de hoje; o carimbo na testa vem do H"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a briga do casal em dezembro: manter a história do Papai Noel ou contar a verdade",
+   "grande_pergunta": "é magia ou é mentira? (dois lados plausíveis, perto de 50/50)",
+   "finta": "o lado 'mentira' parece fechar ('quando descobrir, vai confiar em você?') e o dado vira para a 'magia' ('a maioria seguiu confiando'), mas a última virada devolve um ponto à 'mentira' ('quanto mais capricharam, mais tristeza')",
+   "paga": "os dois lados têm base: a confiança costuma ficar, a tristeza cresce com o tamanho da história; sem vencedor",
+   "novo_gancho": "'Todo dezembro, a dúvida volta:' -> 'Você jura que o Papai Noel existe: é magia ou mentira?'",
+   "ate_s": 23.4
+  }
+ ],
+ "loop": [
+  "Todo dezembro, a dúvida volta:",
+  "Você jura que o Papai Noel existe: é magia ou mentira?"
+ ],
+ "tela_final": "Farelo na barba do pai… ou na lareira?",
+ "textos_tela": [
+  {"quando": "quadro 0 (entra até 0,3 s)", "pt": "MAGIA OU MENTIRA?", "en": "MAGIC OR A LIE?"},
+  {"quando": "fala 2 (cada lado da sala)", "pt": "MAGIA  |  MENTIRA", "en": "MAGIC  |  LIE"},
+  {"quando": "fala 3", "pt": "VAI CONFIAR EM VOCÊ?", "en": "WILL THEY TRUST YOU?"},
+  {"quando": "fala 4", "pt": "FAZ DE CONTA TEM FUNÇÃO", "en": "MAKE-BELIEVE HAS A JOB"},
+  {"quando": "fala 5", "pt": "A MAIORIA SEGUIU CONFIANDO", "en": "MOST STILL TRUSTED"},
+  {"quando": "fala 6", "pt": "+ HISTÓRIA = + TRISTEZA", "en": "BIGGER STORY = SADDER"},
+  {"quando": "últimos ~1,5 s", "pt": "Farelo na barba do pai… ou na lareira?", "en": "Crumbs in Dad's beard… or by the fireplace?"}
+ ],
+ "unidades": "Nenhuma unidade nem número na fala; 'a maioria' e 'mais tristeza' sem porcentagem (fatos.md F4-F5).",
+ "cenas_grandiosas_s": [
+  4.25,
+  14.0
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 2 (~4,3 s)": "a câmera sobe e uma linha de luz corta a sala ao meio: o lado da árvore e da lareira vira dourado, com neve brilhante caindo dentro da sala (MAGIA); o lado da janela vira azul frio, com a sombra do pai de barba postiça (MENTIRA); o casal, um de cada lado",
+  "fala 5 (~14 s)": "virada: o fogo da lareira sobe, as duas trilhas de farelo acendem douradas no chão como pista de pouso, o prato vazio gira na mesinha e a Pipo estoura numa chuva de pipoca com o pintinho voando do colo em câmera lenta (congela + treme + flash)"
+ },
+ "cast_previsto": [
+  "pai (adulto, fictício, suéter vermelho, barba postiça branca de Papai Noel puxada no queixo, de FRENTE; quadro 0: flagrado no meio da sala com um presente na mão, olhos arregalados; farelo na barba = detalhe de rever)",
+  "mãe (adulta, fictícia, de FRENTE, braços cruzados, sobrancelha erguida: 'você vai mentir pra ele?')",
+  "pipo (nunca fala; pipoca, carimbo vermelho DEVOLVER AO REMETENTE na testa; no sofá ao fundo, 2º plano; só vem para a frente no estouro)",
+  "pintinho (bicho galinha em escala de pintinho, amarelo, ~0,06; no colo da Pipo; nunca em sofrimento)",
+  "nenhuma criança em cena (a criança só é falada; nada de criança chorando ou triste na tela)"
+ ],
+ "lines": [
+  {
+   "text": "Você jura que o Papai Noel existe: é magia ou mentira?",
+   "pause": 0.1,
+   "shot": "QUADRO 0, sala lofi de Natal à noite: o pai, de frente, flagrado no meio da sala de barba postiça branca puxada no queixo e suéter vermelho, um presente na mão, olhos arregalados (rosto com emoção, G1); a mãe ao lado, de frente, braços cruzados, sobrancelha lá em cima; 'MAGIA OU MENTIRA?' até 0,3 s; ao fundo, no sofá, a Pipo pipoca com o carimbo na testa e o pintinho no colo, sobrancelha baixa, olhar de lado para o pai (duvida); na mesinha, o prato de biscoitos com um a menos; farelo na barba do pai e na boca de uma meia (detalhe de rever)"
+  },
+  {
+   "text": "Na sua casa, isso divide o casal.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1: a câmera sobe e uma linha de luz corta a sala ao meio: lado da árvore e da lareira dourado, com neve brilhante caindo dentro da sala ('MAGIA'); lado de lá azul frio ('MENTIRA'); o pai de um lado, a mãe do outro, os dois apontando um para o outro; a Pipo olha de um para o outro; corte: um biscoito a menos no prato"
+  },
+  {
+   "text": "Mentira, diz um: quando descobrir, vai confiar em você?",
+   "pause": 0.1,
+   "shot": "lado azul: a mãe, de frente, ergue o dedo como quem tem razão; 'VAI CONFIAR EM VOCÊ?' em balão; o pai murcha e esconde o presente atrás das costas; a Pipo se inclina para a mãe, cabeça de lado (prova); o pintinho imita; corte: outro biscoito a menos"
+  },
+  {
+   "text": "Magia, diz o outro: faz de conta prepara pro real.",
+   "pause": 0.1,
+   "shot": "lado dourado: o pai se recompõe, ajeita a barba postiça e abre os braços para a árvore acesa, o pisca-pisca dispara; 'FAZ DE CONTA TEM FUNÇÃO'; as meias da lareira balançam; a Pipo vira a cabeça para a lareira, desconfiada, e de volta ao prato: só restam dois biscoitos"
+  },
+  {
+   "text": "E quem já descobriu? A maioria seguiu confiando nos pais.",
+   "pause": 0.1,
+   "shot": "VIRADA / CENA GRANDIOSA 2 (~14 s): corte seco para o prato: VAZIO; o fogo da lareira sobe e duas trilhas de farelo acendem douradas no chão, uma até a lareira, outra saindo da sala pela borda do quadro; a Pipo arregala, treme e ESTOURA numa chuva de pipoca (som estouro), o pintinho voa do colo e cai de volta, o prato gira na mesinha; 'A MAIORIA SEGUIU CONFIANDO'"
+  },
+  {
+   "text": "Mas quanto mais os pais capricharam na história, mais tristeza.",
+   "pause": 0.1,
+   "shot": "o pai, de frente, tira a barba postiça devagar, sem graça; a mãe descruza os braços; '+ HISTÓRIA = + TRISTEZA' (tom leve, nenhuma criança em cena); a Pipo e o pintinho olham a trilha da lareira, depois a que sai da sala, depois um para o outro: sem vencedor"
+  },
+  {
+   "text": "Todo dezembro, a dúvida volta:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (mesmo lugar, mesma câmera, pai de barba no queixo, mãe de braços cruzados): o pintinho tem farelo no bico e olha a Pipo como a galinha do arco 1 olhava (semente do arco 3); a Pipo aponta uma trilha, depois a outra, cruza os braços e ergue a sobrancelha para a câmera; tela 'Farelo na barba do pai… ou na lareira?'; assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: nenhum nome estrangeiro na fala PT ('Papai Noel', 'faz de conta' são português). Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Telling kids Santa is real: magic or a lie?",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Santa",
+  "#Parenting",
+  "#ChristmasDebate"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)"
+}

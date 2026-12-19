@@ -1,0 +1,1658 @@
+{
+ "paleta": "noite",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T1 Você jura que o Papai Noel existe: é magia ou mentira?",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.6296,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "mao_d": [
+      62,
+      -74
+     ],
+     "mao_e": [
+      -62,
+      -74
+     ]
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.8333,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": -0.4,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 5,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "presente",
+     "tipo": "presente",
+     "x": 0.6296,
+     "y": 0.6094,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: presente",
+     "cor": "#C8322E",
+     "fita": "#FFD21F",
+     "sombra": false
+    },
+    {
+     "id": "farelo_barba",
+     "tipo": "farelo_trilha",
+     "x": 0.6296,
+     "y": 0.5339,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_barba",
+     "n": 4,
+     "larg": 40,
+     "sombra": false
+    },
+    {
+     "id": "meia_farelo",
+     "tipo": "farelo_trilha",
+     "x": 0.7463,
+     "y": 0.5208,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "apoiado/solto: meia_farelo",
+     "n": 3,
+     "larg": 30,
+     "sombra": false
+    },
+    {
+     "id": "t1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "MAGIA OU MENTIRA?",
+      "en": "MAGIC OR A LIE?"
+     },
+     "tam": 52,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 3.57,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T2 Na sua casa, isso divide o casal.",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "luz_dourada",
+     "tipo": "luz_lado",
+     "x": 0.7315,
+     "y": 0.651,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.67,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "apoiado/solto: luz_dourada",
+     "largura": 560,
+     "altura": 1500,
+     "cor": "#FFD58A",
+     "alfa": 0.3,
+     "neve": 1,
+     "sombra": false
+    },
+    {
+     "id": "luz_azul",
+     "tipo": "luz_lado",
+     "x": 0.2315,
+     "y": 0.651,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.67,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "flutua": "apoiado/solto: luz_azul",
+     "largura": 560,
+     "altura": 1500,
+     "cor": "#5A8CFF",
+     "alfa": 0.28,
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "apontando",
+     "aponta_para": [
+      -0.9,
+      -0.2
+     ],
+     "expressao": "bravo",
+     "olhar": "esq"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3519,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "apontando",
+     "aponta_para": [
+      0.9,
+      -0.2
+     ],
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.47,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.1
+      },
+      {
+       "em": 5.17,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.47,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 4,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t2_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "MAGIA",
+      "en": "MAGIC"
+     },
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.87,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.57,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.13
+       ],
+       "dur": 2.39
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t2_1",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.3041,
+     "texto": {
+      "pt": "MENTIRA",
+      "en": "LIE"
+     },
+     "tam": 47,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 4.07,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.57,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2
+       ],
+       "dur": 2.39
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.67,
+     "faz": "brilho",
+     "para": 1.1,
+     "dur": 0.4
+    },
+    {
+     "em": 4.77,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.5
+    },
+    {
+     "em": 3.57,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 2.39
+    },
+    {
+     "em": 3.57,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.5
+     ],
+     "dur": 2.39
+    }
+   ]
+  },
+  {
+   "em": 5.96,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T3 Mentira, diz um: quando descobrir, vai confiar em você?",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.56,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.004
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "apontando",
+     "aponta_para": [
+      0.15,
+      -0.9
+     ],
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 6.46,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "triste",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "em_pe",
+     "expressao": "envergonhado",
+     "olhar": "baixo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.46,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -6,
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.3,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.46,
+       "faz": "muda",
+       "prop": "inclina",
+       "para": -8,
+       "dur": 0.3
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 3,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t3_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "VAI CONFIAR EM VOCÊ?",
+      "en": "WILL THEY TRUST YOU?"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 6.26,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 9.6,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T4 Magia, diz o outro: faz de conta prepara pro real.",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.8,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.1
+      },
+      {
+       "em": 12.0,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": -0.3,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 2,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t4_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "FAZ DE CONTA TEM FUNÇÃO",
+      "en": "MAKE-BELIEVE HAS A JOB"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 9.9,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.03,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T5 E quem já descobriu? A maioria seguiu confiando nos pais.",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "farelo_lareira",
+     "tipo": "farelo_trilha",
+     "x": 0.7315,
+     "y": 0.8047,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.23,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.6
+      }
+     ],
+     "flutua": "apoiado/solto: farelo_lareira",
+     "n": 9,
+     "larg": 330,
+     "incl": -0.25,
+     "acesa": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "farelo_trilha",
+     "x": 0.3056,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.23,
+       "faz": "muda",
+       "prop": "acesa",
+       "para": 1.0,
+       "dur": 0.6
+      }
+     ],
+     "flutua": "apoiado/solto: farelo_saida",
+     "n": 9,
+     "larg": 520,
+     "incl": 0.35,
+     "acesa": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "em_pe",
+     "expressao": "surpreso",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.99,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 0.01
+      },
+      {
+       "em": 13.59,
+       "faz": "pula",
+       "altura": 0.05
+      },
+      {
+       "em": 13.94,
+       "faz": "pula",
+       "altura": 0.025
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.69,
+       "faz": "pula",
+       "altura": 0.06
+      },
+      {
+       "em": 13.69,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "surpreso",
+     "olhar": "dir",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.13,
+       "faz": "gira",
+       "para": 0.4,
+       "dur": 1.2
+      }
+     ],
+     "flutua": "apoiado/solto: prato",
+     "n": 0,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 12.99,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 0.01
+      },
+      {
+       "em": 13.59,
+       "faz": "pula",
+       "altura": 0.05
+      },
+      {
+       "em": 13.94,
+       "faz": "pula",
+       "altura": 0.025
+      }
+     ],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "chuva_pipoca",
+     "tipo": "pipoca_chuva",
+     "x": 0.1759,
+     "y": 0.6927,
+     "escala": 1.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.59,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.4
+      }
+     ],
+     "flutua": "apoiado/solto: chuva_pipoca",
+     "u": 0.0,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "t5_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "A MAIORIA SEGUIU CONFIANDO",
+      "en": "MOST STILL TRUSTED"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.23,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 13.03,
+       "faz": "move",
+       "para": [
+        0.42,
+        0.304
+       ],
+       "dur": 4.04
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.03,
+     "faz": "flash"
+    },
+    {
+     "em": 13.59,
+     "faz": "treme",
+     "dur": 0.5,
+     "forca": 0.02
+    },
+    {
+     "em": 13.59,
+     "faz": "flash"
+    },
+    {
+     "em": 13.59,
+     "faz": "brilho",
+     "para": 1.25,
+     "dur": 0.2
+    },
+    {
+     "em": 14.09,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.6
+    },
+    {
+     "em": 13.03,
+     "faz": "zoom",
+     "para": 1.25,
+     "dur": 4.04
+    },
+    {
+     "em": 13.03,
+     "faz": "pan",
+     "para": [
+      0.42,
+      0.6
+     ],
+     "dur": 4.04
+    }
+   ]
+  },
+  {
+   "em": 17.07,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T6 Mas quanto mais os pais capricharam na história, mais tristeza.",
+   "zoom": 1.25,
+   "cx": 0.42,
+   "cy": 0.6,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "farelo_lareira",
+     "tipo": "farelo_trilha",
+     "x": 0.7315,
+     "y": 0.8047,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_lareira",
+     "n": 9,
+     "larg": 330,
+     "incl": -0.25,
+     "acesa": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "farelo_trilha",
+     "x": 0.3056,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_saida",
+     "n": 9,
+     "larg": 520,
+     "incl": 0.35,
+     "acesa": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.7315,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.87,
+       "faz": "muda",
+       "prop": "barba",
+       "para": false,
+       "dur": 0.1
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "em_pe",
+     "expressao": "envergonhado",
+     "olhar": "baixo"
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.3981,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.3148,
+     "y": 0.7916,
+     "escala": 0.201,
+     "olhar": "dir",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 18.07,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.1
+      },
+      {
+       "em": 19.07,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.4,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.4167,
+     "y": 0.8151,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 0,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.3148,
+     "y": 0.7604,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "t6_0",
+     "tipo": "texto",
+     "x": 0.42,
+     "y": 0.304,
+     "texto": {
+      "pt": "+ HISTÓRIA = + TRISTEZA",
+      "en": "BIGGER STORY = SADDER"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.37,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 17.07,
+       "faz": "move",
+       "para": [
+        0.5,
+        0.2433
+       ],
+       "dur": 3.45
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.07,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 3.45
+    },
+    {
+     "em": 17.07,
+     "faz": "pan",
+     "para": [
+      0.5,
+      0.565
+     ],
+     "dur": 3.45
+    }
+   ]
+  },
+  {
+   "em": 20.52,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala: sala de Natal isometrica a noite (arvore com pisca-pisca, tapete, lareira com meias, janela com cortina, sofa) com mesinha e prato de biscoitos",
+   "liga_com": "T7 Todo dezembro, a dúvida volta:",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.565,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "farelo_lareira",
+     "tipo": "farelo_trilha",
+     "x": 0.7315,
+     "y": 0.8047,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_lareira",
+     "n": 9,
+     "larg": 330,
+     "incl": -0.25,
+     "acesa": 0.6,
+     "sombra": false
+    },
+    {
+     "id": "farelo_saida",
+     "tipo": "farelo_trilha",
+     "x": 0.3056,
+     "y": 0.8854,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_saida",
+     "n": 9,
+     "larg": 520,
+     "incl": 0.35,
+     "acesa": 0.6,
+     "sombra": false
+    },
+    {
+     "id": "pai",
+     "tipo": "humano",
+     "x": 0.6296,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "branco",
+     "pele": "media",
+     "roupa": "#C8322E",
+     "calca": "#2B2B38",
+     "sapato": "#2B2B2B",
+     "manga": "longa",
+     "barba": true,
+     "pose": "em_pe",
+     "expressao": "nervoso",
+     "olhar": "camera",
+     "mao_d": [
+      62,
+      -74
+     ],
+     "mao_e": [
+      -62,
+      -74
+     ]
+    },
+    {
+     "id": "mae",
+     "tipo": "humano",
+     "x": 0.8333,
+     "y": 0.6404,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "rabo",
+     "cabelo_cor": "castanho_escuro",
+     "pele": "clara",
+     "roupa": "#2F6F5E",
+     "calca": "#3F5F8F",
+     "sapato": "#F2F2F2",
+     "manga": "longa",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.1759,
+     "y": 0.7343,
+     "escala": 0.201,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.61,
+       "faz": "pula",
+       "altura": 0.03
+      },
+      {
+       "em": 21.81,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 21.91,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "reta",
+     "sombra_larg": 1.4
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.2639,
+     "y": 0.75,
+     "escala": 0.12,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "flutua": "pintinho no sofa/chao"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesa_centro",
+     "x": 0.5185,
+     "y": 0.8281,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: mesinha",
+     "sombra": false
+    },
+    {
+     "id": "prato",
+     "tipo": "prato_biscoitos",
+     "x": 0.5278,
+     "y": 0.7612,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: prato",
+     "n": 0,
+     "sombra": false
+    },
+    {
+     "id": "carimbo_testa",
+     "tipo": "cartaz_papel",
+     "x": 0.1759,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.61,
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "flutua": "apoiado/solto: carimbo_testa",
+     "w": 96,
+     "h": 24,
+     "papel": "#F7E9E4",
+     "carimbo": "DEVOLVER AO REMETENTE",
+     "tam_carimbo": 11,
+     "sombra": false
+    },
+    {
+     "id": "presente",
+     "tipo": "presente",
+     "x": 0.6296,
+     "y": 0.6094,
+     "escala": 0.55,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: presente",
+     "cor": "#C8322E",
+     "fita": "#FFD21F",
+     "sombra": false
+    },
+    {
+     "id": "farelo_barba",
+     "tipo": "farelo_trilha",
+     "x": 0.6296,
+     "y": 0.5339,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_barba",
+     "n": 4,
+     "larg": 40,
+     "sombra": false
+    },
+    {
+     "id": "farelo_bico",
+     "tipo": "farelo_trilha",
+     "x": 0.2528,
+     "y": 0.7312,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "flutua": "apoiado/solto: farelo_bico",
+     "n": 3,
+     "larg": 24,
+     "sombra": false
+    },
+    {
+     "id": "t7_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2433,
+     "texto": {
+      "pt": "Farelo na barba do pai… ou na lareira?",
+      "en": "Crumbs in Dad's beard… or by the fireplace?"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.72,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   0.0,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.62,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   3.97,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   6.26,
+   0.3
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   10.0,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   13.08,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   17.37,
+   0.15
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   20.82,
+   0.35
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}
