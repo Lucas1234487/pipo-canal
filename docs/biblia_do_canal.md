@@ -1,5 +1,16 @@
 # Bíblia do Canal Pipo (antigo ShoShortz)
 
+> **AVISO (19/12/2026): mudança grande, leia antes.** O Lucas virou o canal para um ecossistema de longos e cortes. Valem por cima desta Bíblia: `docs/diretor/DECISOES_LUCAS.md` (seção de 19/12), `docs/diretor/ecossistema/regras.md` (R01 a R62) e o texto literal em `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md`. Em resumo:
+> - **Temas:** política, religião e futebol LIBERADOS (cai o "Temas proibidos" da seção 0). Escudo de clube e rosto de jogador fora de estampa e miniatura.
+> - **Idioma:** desde 20/12 tudo nasce em português em todas as redes; inglês só como faixa de áudio dos longos no YouTube.
+> - **Grade:** 4 longos por semana (quarta dark, sexta animação séria, sábado 3D, domingo curta cinematográfico), 8 a 10,5 min, desde 23/12; 20 cortes por semana, piso de 2 por dia; 1 short extra em loop nos dias sem longo.
+> - **Chamada:** só na cena final de 3 s dos cortes (uma por corte, sem "curte" falado no Facebook).
+> - **Gasto:** tudo grátis, sem exceção. Bancos de imagem grátis liberados com licença guardada.
+> - **Pipo:** mascote, nunca narradora, mantém o desenho.
+>
+> O que continua valendo desta Bíblia: a qualidade, as fontes por fato, as regras de plataforma e de monetização, a Pipo muda e o resto que não bate com a lista acima.
+
+
 Versão 1.0, 21/11/2026. Consolidação dos relatórios 01 a 15 e das decisões do Lucas.
 Este é o documento que todas as skills e agentes seguem. Se algum relatório antigo contradisser esta Bíblia, vale a Bíblia. Se a Bíblia contradisser uma decisão nova do Lucas, vale o Lucas, e a Bíblia é atualizada.
 

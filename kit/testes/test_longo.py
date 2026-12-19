@@ -95,7 +95,7 @@ def test_capitulos_descolados_e_duracao():
     for c in ind["capitulos"]:
         c["inicio"] /= 2; c["fim"] /= 2
     f, _, _ = _roda(ind)
-    assert any("6 a 9 min" in x for x in f), f
+    assert any("8 a 10,5 min" in x for x in f), f            # 19/12 (Lucas): 8 a 10,5 min (antes 6 a 9)
 
 
 def test_tipo_e_formato():

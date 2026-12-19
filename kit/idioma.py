@@ -1,4 +1,13 @@
-"""Idioma do PipoPop (virada para o inglês, decisão do Lucas 07/12).
+"""Idioma do PipoPop.
+
+VOLTA AO PORTUGUÊS (19/12, Lucas, 09:46): "Eu acho que pode ser tudo em português, o vídeo feito em português e a gente tem
+áudio em inglês, faixa de áudio em inglês, não o vídeo ser feito para inglês." Desde VOLTA_PT (20/12) o vídeo NASCE EM PT em todas
+as redes (YouTube, Instagram, Facebook): roteiro, fala, tela, título e descrição em PT, um upload.mp4 só. O inglês existe apenas
+como faixa de áudio adicional dos LONGOS no YouTube (kit/faixa_en.py -> faixa_en.mp3). Shorts e cortes não têm faixa EN.
+O E-IDIOMA (blocos PT/EN no YouTube) acabou em 19/12 por decisão do Lucas. O texto abaixo descreve o período EN (08 a 19/12):
+as pastas desse período continuam sendo lidas como nascidas em EN (nasce_en pela data).
+
+Período EN (virada para o inglês, decisão do Lucas 07/12):
 
 Desde 08/12 os vídeos NASCEM EM INGLÊS: roteiro, fala, texto na tela, título e descrição em EN (idioma mestre).
 O YouTube recebe a faixa de áudio em português (faixa_pt.mp3) e o Instagram/Facebook recebem a versão PT do
@@ -19,9 +28,10 @@ Vídeos antigos em PT ficam como estão (rode com PIPO_LANG=pt se precisar refaz
 """
 import json, os, re
 
-MESTRE = "en"
+MESTRE = "pt"              # 19/12: o mestre volta a ser o português (de 08 a 19/12 foi "en")
 IDIOMAS = ("en", "pt")
-INICIO_EN = "2026-12-08"   # 1º dia de vídeos que nascem em inglês (pastas AAAA-MM-DD_X a partir daqui)
+INICIO_EN = "2026-12-08"   # 1º dia de vídeos que nasceram em inglês (pastas AAAA-MM-DD_X a partir daqui)
+VOLTA_PT = "2026-12-20"    # 1º dia de vídeos que nascem de novo em português (decisão do Lucas em 19/12)
 
 # Vozes do motor atual (edge-tts; mesmas do Azure). Fonte: docs/pesquisa/14_som_vozes_neurais.md e doc 05 (07/12).
 # rate/pitch sugeridos; o roteirista pode ajustar no roteiro.json ("rate", "pitch" / "rate_pt", "pitch_pt").
@@ -61,14 +71,14 @@ def secundario(mestre=MESTRE):
 
 
 def nasce_en(pasta=None, meta=None, roteiro=None):
-    """O vídeo nasceu em inglês? meta.lang_audio / roteiro.lang mandam; senão, a data da pasta (>= 08/12)."""
+    """O vídeo nasceu em inglês? meta.lang_audio / roteiro.lang mandam; senão, a data da pasta (de 08/12 a 19/12)."""
     for d in (meta or {}, roteiro or {}):
         v = d.get("lang_audio") or d.get("lang")
         if v:
             return str(v).lower().startswith("en")
     nome = os.path.basename(os.path.normpath(pasta or ""))
     m = re.match(r"(\d{4}-\d{2}-\d{2})_", nome)
-    return bool(m and m.group(1) >= INICIO_EN)
+    return bool(m and INICIO_EN <= m.group(1) < VOLTA_PT)
 
 
 def eh_bilingue(v):
@@ -147,7 +157,8 @@ def parece_portugues(texto):
 
 # E-IDIOMA (12/12, Lucas: "testar" a volta ao português). Blocos de 2 dias a partir de 14/12: PT, PT, EN, EN, ...
 # Dois dias por bloco para não coincidir com o E-APRES (par/ímpar). Só muda o que vai para o YouTube; IG/FB já é PT.
-E_IDIOMA = ("2026-12-14", 16)   # (início, dias): 8 dias PT e 8 EN, até 29/12
+# ENCERRADO em 19/12 por decisão do Lucas (volta ao português): o teste ia até 29/12 (16 dias) e ficou com 6 (14 a 19/12).
+E_IDIOMA = ("2026-12-14", 6)    # (início, dias): 14-15 PT, 16-17 EN, 18-19 PT
 
 
 def bloco_idioma(d):
@@ -160,12 +171,33 @@ def bloco_idioma(d):
     return "pt" if ((d - ini).days // 2) % 2 == 0 else "en"
 
 
+def _nasceu_pt(pasta, quando):
+    """Vídeo da fase PT (pasta de VOLTA_PT em diante e sem lang_audio "en")? Sem data no nome da pasta, vale meta.lang_audio;
+    sem pasta, a data de publicação. Pastas de antes de 20/12 seguem a regra antiga."""
+    if pasta:
+        try:
+            meta = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
+        except Exception:
+            meta = {}
+        if nasce_en(pasta, meta):
+            return False
+        m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
+        if m:
+            return m.group(1) >= VOLTA_PT
+        if meta.get("lang_audio"):
+            return str(meta["lang_audio"]).lower().startswith("pt")
+    return str(quando or "")[:10] >= VOLTA_PT
+
+
 def arquivo_da_rede(rede, quando, pasta=None, fallback=False):
-    """Vídeo nascido em EN: qual mp4 a rede recebe no dia de publicação. IG/FB sempre PT; YouTube EN,
+    """Qual mp4 a rede recebe. Nascido em PT (desde 20/12): upload.mp4 em todas as redes (a faixa EN do longo é áudio adicional
+    do YouTube, não outro vídeo). Nascido em EN (08 a 19/12): IG/FB sempre PT; YouTube EN,
     menos nos blocos PT do E-IDIOMA (14 a 29/12).
     B2 (15/12): COM a cama é `upload_pt_yt.mp4` (E-MUSICA: o upload_pt.mp4 do IG/FB sai SEM cama, para a janela subir com áudio em alta).
     Por isso: YouTube em dia PT e o FALLBACK do IG/FB pelo Buffer (Chrome falhou, PAUTAS 15/12) usam `upload_pt_yt.mp4` quando a
     pasta o tem; sem a pasta (ou sem o arquivo), vale o upload_pt.mp4 de sempre."""
+    if _nasceu_pt(pasta, quando):
+        return "upload.mp4"
     yt_pt = rede == "youtube" and bloco_idioma(quando) == "pt"
     if rede in ("instagram", "facebook") or yt_pt:
         com_cama = yt_pt or fallback
@@ -177,7 +209,10 @@ def arquivo_da_rede(rede, quando, pasta=None, fallback=False):
 
 def textos_da_rede(meta, rede, quando):
     """(titulo, descricao, comentario_fixado) da rede no dia: IG/FB e YouTube em dia PT = textos _pt (o fixado do YouTube
-    PT tem `comentario_fixado_pt_yt` quando a pasta o traz); YouTube em dia EN = textos EN. B2 (15/12)."""
+    PT tem `comentario_fixado_pt_yt` quando a pasta o traz); YouTube em dia EN = textos EN. B2 (15/12).
+    Nascido em PT (meta.lang_audio = "pt", desde 20/12): os textos principais (titulo, descricao, comentario_fixado) em todas as redes."""
+    if str(meta.get("lang_audio") or "").lower().startswith("pt"):
+        return meta.get("titulo", ""), meta.get("descricao", ""), meta.get("comentario_fixado", "")
     pt = rede in ("instagram", "facebook") or bloco_idioma(quando) == "pt"
     if not pt:
         return meta.get("titulo", ""), meta.get("descricao", ""), meta.get("comentario_fixado", "")

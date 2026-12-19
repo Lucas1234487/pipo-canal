@@ -13,6 +13,13 @@ LONGO (07/12, docs/sistema/roteiro/nucleo_longo.md): roteiro.json com bloco "con
 gênero de docs/sistema/roteiro/cartoes_longo/INDICE.md (coluna "tipo" diz oC/oH/comp), tipo, capítulos ligados (bool),
 narrador da lista de kit/idioma.py (nunca a voz infantil), SEM loop (LF3) e sem verbo de pedido em NENHUMA fala (F4 inteiro).
 Roteiro sem "contrato_longo" segue a regra dos shorts, sem mudança.
+
+CENA FINAL DOS CORTES (19/12, Lucas; R31 e R32 de docs/diretor/ecossistema/regras.md): a regra de 06/12 (nenhum verbo de pedido
+no vídeo) cai SÓ para a "cena_final" de 3 s no fim de cada corte de longo (roteiro com "corte_de"):
+  "cena_final": {"dur_s": 3, "chamada": "siga"|"curtir"|"comentar"|"guia"|"loja", "fala": "...", "tela": "...", "fala_fb": "..."}
+Uma chamada por corte (comentar é aceito junto de guia ou loja, porque é o jeito de receber). O gancho e o corpo do corte
+continuam sem verbo de pedido. A versão do Facebook não fala "curte/curtir/like" (a Meta rebaixa isca de engajamento,
+inclusive no áudio): use "fala_fb". Corte não precisa de loop (R30). Short extra em loop e longo não têm cena final.
 """
 import os, re
 
@@ -55,7 +62,8 @@ def ler_indice(caminho=INDICE):
 
 
 INDICE_LONGO = os.path.join(RAIZ, "docs", "sistema", "roteiro", "cartoes_longo", "INDICE.md")
-TIPOS_LONGO = ("oC", "oH", "comp")
+TIPOS_LONGO = ("oC", "oH", "comp", "dark", "animacao", "3d", "curta")   # os 4 últimos: grade de 19/12
+TIPOS_GRADE4 = ("dark", "animacao", "3d", "curta")
 CAMPOS_LONGO = ("genero", "tipo", "capitulos_ligados", "short_origem", "promessa_0_10", "loop_grande", "pipo_trama",
                 "narrador", "proximo_longo")
 NARRADOR_PROIBIDO = ("en-US-AnaNeural",)   # infantil: só personagem pontual, nunca narrador (kit/idioma.py)
@@ -146,12 +154,50 @@ def _pipo_fala(r):
             any(PIPO.search(str(l.get(k) or "")) for k in ("quem", "personagem", "speaker", "fala_de"))]
 
 
-def _vozes_en():
+def _vozes_en(lang="en"):
+    """Vozes do motor para o idioma (o nome ficou por compatibilidade; desde 19/12 o longo nasce em PT)."""
     try:
         import idioma
-        return set(idioma.VOZES.get("en", {}))
+        return set(idioma.VOZES.get(lang or "en", {}))
     except Exception:
         return None
+
+
+# ---------------------------------------------------------------- cena final dos cortes (19/12)
+CENA_FINAL_S = (2.5, 3.5)            # "cena final de 3 s"; meio segundo de folga para o corte na fala
+CHAMADAS = {
+    "siga": re.compile(r"\b(?:sig(?:a|am)|segue|seguir|follow)\b", re.I),
+    "curtir": re.compile(r"\b(?:curt(?:e|a|am|ir)|like|deixa o like|d[áa] o like)\b", re.I),
+    "comentar": re.compile(r"\b(?:coment\w*|comment\w*)\b", re.I),
+    "guia": re.compile(r"\b(?:guia|e-?book|guide|material)\b", re.I),
+    "loja": re.compile(r"\b(?:loja|estampa|camiseta|store|shop)\b", re.I),
+}
+CURTIR_FALADO = re.compile(r"\b(?:curt(?:e|a|am|ir|iu)|like)\b", re.I)
+
+
+def cena_final_falhas(cf, rede=None):
+    """Falhas da cena final de um corte. rede="facebook" confere a fala que vai ao Facebook (fala_fb, senão fala)."""
+    F = []
+    if not isinstance(cf, dict):
+        return ["cena_final tem que ser objeto {dur_s, chamada, fala, tela}"]
+    d = cf.get("dur_s")
+    if not isinstance(d, (int, float)) or not CENA_FINAL_S[0] <= d <= CENA_FINAL_S[1]:
+        F.append(f"cena_final com {d} s: tem que ter 3 s (Lucas 19/12)")
+    ch = str(cf.get("chamada") or "").strip().lower()
+    if ch not in CHAMADAS:
+        F.append(f"cena_final.chamada '{ch}' fora de {list(CHAMADAS)}: uma chamada por corte")
+    else:
+        txt = " ".join(str(cf.get(k) or "") for k in ("fala", "tela"))
+        achadas = {k for k, rx in CHAMADAS.items() if rx.search(txt)}
+        extra = achadas - {ch} - ({"comentar"} if ch in ("guia", "loja") else set())
+        if extra:
+            F.append(f"cena_final com mais de uma chamada ({ch} + {', '.join(sorted(extra))}): uma chamada por corte")
+    if rede == "facebook":
+        fb = str(cf.get("fala_fb") or cf.get("fala") or "")
+        m = CURTIR_FALADO.search(fb)
+        if m:
+            F.append(f"cena_final do Facebook fala '{m.group(0)}': a Meta rebaixa isca de engajamento no áudio; grave 'fala_fb' sem curtir")
+    return F
 
 
 def checa_longo(r, cenas=None, lang=None):
@@ -170,11 +216,13 @@ def checa_longo(r, cenas=None, lang=None):
         falhas.append("contrato_longo.short_origem: id do short ligado ou null")
     tipo = c.get("tipo")
     if tipo not in TIPOS_LONGO:
-        falhas.append(f"contrato_longo.tipo '{tipo}' fora de {TIPOS_LONGO} (terça oC, sexta oH, domingo comp)")
+        falhas.append(f"contrato_longo.tipo '{tipo}' fora de {TIPOS_LONGO} (19/12: quarta dark, sexta animacao, sábado 3d, domingo curta)")
     idx = ler_indice_longo()
     g = c.get("genero")
     if g and idx and g not in idx:
         falhas.append(f"contrato_longo.genero '{g}' fora da lista de longos (docs/sistema/roteiro/cartoes_longo/INDICE.md)")
+    elif g and idx and tipo in TIPOS_GRADE4:
+        avisos.append(f"contrato_longo.tipo {tipo}: os cartões de longo ainda não marcam os formatos de 19/12; gênero '{g}' não conferido pelo tipo")
     elif g and idx and tipo in TIPOS_LONGO and idx[g] and tipo not in idx[g]:
         falhas.append(f"contrato_longo.genero '{g}' não serve ao tipo {tipo} (o cartão diz {', '.join(sorted(idx[g]))})")
     elif g and idx:
@@ -182,11 +230,11 @@ def checa_longo(r, cenas=None, lang=None):
     elif g:
         avisos.append("cartoes_longo/INDICE.md ilegível: gênero do longo não conferido")
     nar = c.get("narrador")
-    vozes = _vozes_en()
+    vozes = _vozes_en(lang or "en")
     if nar in NARRADOR_PROIBIDO:
         falhas.append(f"contrato_longo.narrador '{nar}' é voz infantil: nunca narrador (LN1)")
     elif nar and vozes is not None and nar not in vozes:
-        falhas.append(f"contrato_longo.narrador '{nar}' fora da lista de kit/idioma.py (VOZES en) (LN1)")
+        falhas.append(f"contrato_longo.narrador '{nar}' fora da lista de kit/idioma.py (VOZES {lang or 'en'}) (LN1)")
     for k in ("proximo_longo", "loop_grande", "promessa_0_10"):
         v = verbo_proibido(c.get(k))
         if v:
@@ -209,6 +257,8 @@ def checa_longo(r, cenas=None, lang=None):
             break
     if r.get("loop"):
         falhas.append('longo com "loop": o longo termina, não emenda no começo (LF3)')
+    if r.get("cena_final"):
+        falhas.append("longo com cena_final: a chamada de 3 s é só dos cortes (Lucas 19/12); o longo fecha na tela final")
     if not any("verbo" in x for x in falhas):
         oks.append("longo sem verbo de pedido")
     return falhas, avisos, oks
@@ -305,9 +355,18 @@ def checa(r, cenas=None, pilar="", lang=None):
     quem = _pipo_fala(r)
     if quem:
         falhas.append(f"{len(quem)} fala(s) da Pipo: a Pipo NÃO fala (só gesto e som); passe para o narrador ou para a tela (núcleo F3)")
-    # fala final (as 2 últimas falas cobrem os últimos ~1,5 s) e fecho_pipo antigo, se vier
+    # corte de longo (19/12): a chamada só pode estar na cena_final; gancho e corpo inteiros sem verbo de pedido
+    corte = bool(r.get("corte_de")) or pilar.startswith("K")
+    cf = r.get("cena_final")
+    if cf and not corte:
+        falhas.append("cena_final só existe em corte de longo (roteiro com \"corte_de\"); o short extra em loop não tem cena final (Lucas 19/12)")
+    elif cf:
+        falhas += cena_final_falhas(cf)
+        if not str(cf.get("fala_fb") or "").strip():
+            falhas += [x for x in cena_final_falhas(cf, "facebook") if "Facebook" in x]
+    # fala final (as 2 últimas falas cobrem os últimos ~1,5 s) e fecho_pipo antigo, se vier; no corte, todas as falas
     falas = _falas(r)
-    for f in falas[-2:] + [str((r.get("fecho_pipo") or {}).get("fala") or "")]:
+    for f in (falas if corte else falas[-2:]) + [str((r.get("fecho_pipo") or {}).get("fala") or "")]:
         v = verbo_proibido(f)
         if v:
             falhas.append(f"fala final com verbo de pedido proibido ('{v}' em '{f[:60]}'): troque por gesto, pergunta de rever ou conselho (F4)")
@@ -324,8 +383,8 @@ def checa(r, cenas=None, pilar="", lang=None):
             break
     if (c or {}).get("genero") == "spot-the-clue":
         falhas += checa_spot_the_clue(r, cenas)
-    if not r.get("loop"):
+    if not r.get("loop") and not corte:
         falhas.append('sem "loop": todo vídeo fecha em loop e o pedido da Pipo vai dentro dele (núcleo L1, F3)')
     if not any("verbo" in x for x in falhas):
-        oks.append("sem verbo de pedido no final")
+        oks.append("sem verbo de pedido " + ("no gancho e no corpo do corte" if corte else "no final"))
     return falhas, avisos, oks

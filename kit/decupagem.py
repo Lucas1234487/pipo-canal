@@ -61,8 +61,10 @@ CAMPOS_TRECHO = ("id", "inicio", "fim", "fala", "enquadramento", "camera", "luga
 CAMPOS_ELEMENTO = ("id", "tipo", "escala", "plano", "camada", "posicao")
 
 # ---------------------------------------------------------------- longo (juiz_longo.md, "Decupagem por capítulo")
-TIPOS_LONGO = {"oC": "16:9", "oH": "16:9", "comp": "9:16"}   # terça, sexta, domingo (compilado vertical)
-DUR_LONGO = (360.0, 540.0)        # LX1 (12/12, Lucas): 6 a 9 min enquanto o canal não monetiza
+TIPOS_LONGO = {"oC": "16:9", "oH": "16:9", "comp": "9:16",   # grade antiga: terça, sexta, domingo (compilado vertical)
+               # grade de 19/12 (Lucas): quarta dark, sexta animação séria, sábado 3D, domingo curta cinematográfico
+               "dark": "16:9", "animacao": "16:9", "3d": "16:9", "curta": "16:9"}
+DUR_LONGO = (480.0, 630.0)        # 19/12 (Lucas): "no mínimo 8 minutos a todos... de 8 a 10 e meio" (12/12 era 6 a 9 min)
 CAPS_CONTEUDO = (4, 6)            # LC1: 4 a 6 capítulos (fora o cap00 e um capítulo "final" separado)
 TRECHO_LONGO_S = (3.0, 8.0)       # LN2: a tela muda a cada ~3 a 8 s (fora disso é aviso)
 CAMPOS_TRECHO_LONGO = tuple(k for k in CAMPOS_TRECHO if k != "pipo")   # a Pipo é trama secundária: não está em todo trecho
@@ -685,7 +687,7 @@ def valida_capitulos(ci):
         F.append(f"{len(conteudo)} capítulos de conteúdo: tem que ter {CAPS_CONTEUDO[0]} a {CAPS_CONTEUDO[1]} (LC1)")
     total = caps[-1]["fim"]
     if not DUR_LONGO[0] <= total <= DUR_LONGO[1]:
-        F.append(f"o longo tem {total:.0f} s: tem que ter {DUR_LONGO[0]:.0f} a {DUR_LONGO[1]:.0f} s (6 a 9 min, LX1)")
+        F.append(f"o longo tem {total:.0f} s: tem que ter {DUR_LONGO[0]:.0f} a {DUR_LONGO[1]:.0f} s (8 a 10,5 min, Lucas 19/12)")
     if not F:
         O.append(f"capitulos.json: {tipo}, {formato}, {len(conteudo)} capítulos de conteúdo, {total / 60:.1f} min")
     return F, A, O, caps

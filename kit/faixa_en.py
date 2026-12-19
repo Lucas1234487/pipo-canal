@@ -1,6 +1,8 @@
 """Faixa de áudio em inglês para o YouTube (pedido do Lucas, 05/12: "faixas em inglês a partir de hoje").
-Vale para os vídeos que NASCERAM EM PT (até 07/12). Desde 08/12 o mestre é EN e a faixa adicional é a PT:
+Vale para os vídeos que NASCERAM EM PT (até 07/12). De 08 a 19/12 o mestre foi EN e a faixa adicional era a PT:
 kit/faixa_pt.py, que usa este mesmo código com os papéis trocados (main(W, "pt")).
+19/12 (Lucas): o vídeo volta a nascer em português. Desde 20/12 esta faixa EN é OBRIGATÓRIA nos LONGOS (guardrails
+checa_faixa_en_longo) e não se faz para shorts nem cortes: "inglês só como faixa de áudio dos longos no YouTube".
 
 Uso: python3 kit/faixa_en.py WORK        (saída 3 = alguma fala estoura a janela mesmo a 1,3x)
 Precisa de WORK/roteiro_en.json: {"voice": "en-US-AndrewMultilingualNeural", "rate": "+5%", "pitch": "+0Hz",

@@ -2,6 +2,40 @@
 
 Tudo o que o Lucas decidiu sobre longos em 07/12, com o caminho de cada fonte. Quem for implementar ou produzir um longo começa AQUI.
 
+## VIRADA DE 19/12 (Lucas): 4 longos por semana; vale ACIMA de tudo o que está abaixo
+Texto literal: `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md`. Regras: `docs/diretor/ecossistema/regras.md`. Decisões: `docs/diretor/DECISOES_LUCAS.md`.
+
+### Grade (a partir de quarta 23/12; `kit/guardrails.py` LONGOS, GRADE4_DESDE)
+| dia | formato | pasta | horário (Brasília) | o que é |
+|---|---|---|---|---|
+| quarta | dark | `AAAA-MM-DD_LD` | 11:00 | imagens e vídeos da internet com licença, narrador sem rosto (o formato de 15/12: imagem real 80%+) |
+| sexta | animação séria | `_LA` | 11:00 | motor 2D da Pipo em 16:9, tom sério e adulto |
+| sábado | 3D | `_L3` | 11:00 | Blender por script; o Lucas escolhe o estilo depois de ver as prévias |
+| domingo | curta cinematográfico | `_LF` | 11:00 | "visão didática e bonita para algum assunto que talvez não seja tão interessante, mas é importante" |
+- `checa_longo_semana`: até 4 longos por semana ISO, um por dia da grade, cada pasta com o sufixo do formato do dia. Antes de 23/12 vale a regra de 12/12 (1 por semana).
+- **Duração:** 8 a 10,5 min (480 a 630 s) em todos os formatos (Lucas, 09:46: "no mínimo 8 minutos a todos"). `LIMITES_LONGO` e `decupagem.DUR_LONGO`.
+- **Idioma:** o longo nasce em português (upload.mp4 PT em todas as redes) e o YouTube recebe a **faixa de áudio EN** (`python3 kit/faixa_en.py WORK` -> `faixa_en.mp3`; sem ela, FALHA, ou AVISO com `faixa_en_motivo`). Não há mais `upload_pt.mp4`.
+- **meta.json do longo:** `"rotatividade": "alta" | "normal"` (obrigatório desde 23/12), `"lang_audio": "pt"`, horário 11:00 do dia.
+- **Temas:** política, religião e futebol liberados; miniatura e arte sem escudo de clube nem rosto de jogador (AVISO).
+- **Mídia:** domínio público, CC0, CC BY com crédito e os bancos grátis (Pexels, Pixabay, Unsplash, Coverr, Mixkit) com URL, data e licença guardadas (`kit/licencas.py`). Nunca Giphy, Tenor, Google sem licença ou ESA.
+- **Tudo grátis**, sem exceção (ferramentas, voz, 3D).
+
+### Produção de cada longo (ordem)
+1. **Pauta:** tema, ângulo do momento, rotatividade (alta se o gancho é viral do dia), série e público.
+2. **Documento-mãe `mae.md`** (um texto, quatro saídas; seção 3.4 de `/mnt/project-files/pipopop/ecossistema/43_ecossistema_loja.md`). Um arquivo por tema na pasta do longo, com os blocos: `pauta`, `fatos` (2 fontes por fato), `capitulos` (3 a 6; cada um marca se tem corte candidato e a duração alvo), `pratica` (só no guia), `arte` (estampa que vira cena), `chamada` (texto da cena final dos cortes, uma chamada só) e `legenda` (título, descrição, fixado). Dele saem o guia/e-book, o roteiro do longo, a cena de arte e a estampa. Pesquisa e fatos são escritos uma vez só.
+3. **Roteiro** a partir do `mae.md`, com os **6 cortes candidatos** já marcados em `cortes_candidatos`.
+4. Produção, render, compose, faixa EN, QA (Gemini + QA-Claude amostrado) e portão `kit/guardrails.py` (checa_longo).
+5. **Cortes:** `kit/cortes.py registra WORK` depois do longo aprovado.
+
+### Cortes (`kit/cortes.py`, `kit/contrato_roteiro.py`)
+- 6 marcados, 5 publicados por longo (o 6º é reserva, sem data). Meta de 20 cortes por semana e piso de 2 por dia (`checa_grade`).
+- Alta rotatividade: 2 cortes no dia do lançamento e o resto até +3, um por dia. Normal: 1 no dia e o resto até +6, um por dia.
+- O 1º corte só sai depois do longo público (`checa_corte_apos_longo`).
+- **Cena final de 3 s** só no corte (roteiro com `"corte_de"` e `"cena_final": {"dur_s": 3, "chamada", "fala", "tela", "fala_fb"}`): UMA chamada (siga, curtir, comentar, guia ou loja; comentar vale junto de guia ou loja). No Facebook sem "curte/curtir" falado (`fala_fb`). Gancho e corpo do corte sem verbo de pedido. Corte não precisa de loop.
+- Dias sem longo (segunda, terça, quinta): 1 short extra em loop, sem cena final.
+
+O texto abaixo é histórico (grades de 07/12 e 12/12). Onde contradisser esta seção, vale esta seção.
+
 ## AVALIAÇÃO DO 1º LONGO (15/12, Lucas: "péssimo"); vale ACIMA da virada de 12/12
 O 1º longo (2026-12-15_LC) foi reprovado. Daqui em diante o longo é um **vídeo de informação sério**, no tom de documentário/canal de curiosidades:
 - **Imagem real o tempo todo**: foto, documento, mapa, arquivo histórico, vídeo de domínio público, cobrindo a tela inteira (sem moldura). Troca de imagem a cada 3 a 6 s, com zoom/pan lento. Meta: 80%+ do tempo com imagem real; o que não existir com licença livre é criado em estilo realista/infográfico limpo, NÃO no nosso traço de desenho.

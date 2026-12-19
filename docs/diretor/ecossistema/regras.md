@@ -1,0 +1,119 @@
+# Regras do ecossistema PipoPop (Lucas, 19/12/2026)
+
+Fonte: o texto literal do Lucas em `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md` ("anota tudo que eu estou falando. Tudo isso que eu estou falando é regra"). A lista R01 a R62 vem da análise `20_regras_e_frentes.md` (pasta `/mnt/project-files/pipopop/ecossistema/`), com as ambiguidades resolvidas pelas respostas dele das 04:03, 04:10 e 09:46. Exemplos do Lucas são piso, não pauta (R58).
+
+Marcas: **[trava]** = conferido por código (arquivo indicado); **[Diretor]** = cumprido por processo e revisão; **[aberto]** = depende de decisão ou de implementação futura.
+
+## 1. Regras
+
+### Identidade, tom e qualidade
+- **R01.** Todo vídeo conta uma história, com início, desenvolvimento e desfecho. [Diretor]
+- **R02.** Tema de história real (astronomia, ciência, matemática) ou fictícia (mitos, deuses, lendas). [Diretor]
+- **R03.** Sem lista de temas proibidos pela linha editorial; o filtro é "dá para contar como história com conteúdo relevante". Resolvido em 04:03: caem as proibições de política, religião e futebol. Posição: canal à direita, anarcocapitalista; futebol de todos, a Pipo torce pelo Manchester City; a Pipo é agnóstica. Em 04:10: não fomentar pauta de esquerda ou woke; tema político só se viralizar e a Pipo tiver de citar. Em 09:46: "Comentários políticos tudo igual" (responder comentário político como os outros). [trava: `kit/guardrails.py` PROIBIDAS vazia] [Diretor: pauta]
+- **R04.** Tom sai do infantil: sério e realista, nunca impróprio. Público (04:10): o jovem de 18 que quer aprender e o adulto de uns 35 que se sente com 25. Estética clean, "instagramável". [Diretor]
+- **R05.** Mudança drástica na Pipo: resolvido em 04:10, a Pipo mantém o desenho ("Eu acho que ela pode manter o desenho"). [Diretor]
+- **R06.** A Pipo é mascote, sempre; nunca narradora (04:10). Ela não fala: gesto e som. [trava: `kit/contrato_roteiro.py` fala da Pipo = FALHA]
+- **R07.** O clima de cada vídeo segue o tema. [Diretor]
+- **R08.** Identidade visual própria e reconhecível em todos os estilos. [aberto: o Lucas quer ver opções de estética antes, 09:46]
+- **R09.** Checklist de qualidade: simetria, proporção, alinhamento, progressão das cenas, progressão dos temas. [aberto: rubrica a escrever]
+- **R10.** Todo vídeo entrega pelo menos um conhecimento novo e verificável. [trava parcial: fontes em `fatos.md`]
+- **R11.** Foco em conteúdo educativo amplo, para acabar com a mistura de assuntos. [Diretor]
+
+### Gancho, título e miniatura
+- **R12.** Gancho nos primeiros segundos, pago com conteúdo até o fim. [trava parcial: `kit/gancho.py`]
+- **R13.** Título e miniatura feitos junto com o roteiro. [Diretor] Miniatura e estampa não levam escudo de clube nem rosto ou nome de jogador. [trava: `guardrails.checa_marca_clube`, AVISO]
+- **R14.** Todo estilo junta potencial viral e conteúdo que ensina. [Diretor]
+
+### Pauta e tendências
+- **R15.** Pauta pesquisada no que está em alta, com data registrada. [aberto: guardrail semanal]
+- **R16.** Assunto viral como porta para tema educativo (Rodrygo e o raio). [Diretor]
+
+### Calendário e produção dos longos
+- **R17.** Acabam os 3 shorts por dia gerados do nada. [Diretor]
+- **R18.** 4 longos por semana: quarta, sexta, sábado e domingo. [trava: `guardrails.LONGOS`, `checa_longo_semana`]
+- **R19.** Um longo em 3D. Dia: sábado. [trava] O Lucas quer ver prévias do 3D antes de decidir o estilo (09:46). [aberto]
+- **R20.** Um longo em animação no estilo da Pipo, sério e adulto. Dia: sexta. [trava]
+- **R21.** Um longo "canal dark" (imagens e vídeos da internet que possam ser usados, narrador sem rosto). Dia: quarta. Bancos de imagem liberados (09:46). [trava: `kit/licencas.py`]
+- **A01 resolvida (04:03):** o quarto longo é um **curta cinematográfico**, "uma visão didática e bonita para algum assunto que talvez não seja tão interessante, mas é importante". Dia: domingo. [trava]
+- **Duração (09:46):** "no mínimo 8 minutos a todos... de 8 a 10 e meio". 480 a 630 s nos 4 formatos. [trava: `LIMITES_LONGO`, `decupagem.DUR_LONGO`]
+- **R22.** O longo é a peça principal; o resto deriva dele. [Diretor]
+
+### Shorts e distribuição
+- **R23.** Todo longo sai com shorts extraídos dele. [trava: `kit/cortes.py`]
+- **R24.** O corte é um trecho real do longo. [trava: `cortes.registra` lê os trechos da decupagem]
+- **R25.** O roteiro do longo já marca os trechos que viram corte. 6 marcados, 5 publicados (1 de reserva). [trava: `cortes.MARCADOS`, `PUBLICADOS`]
+- **R26.** Short todos os dias, sem exceção, no mínimo 2 por dia vindos de longos. 09:46: "pode ser 20 por semana". [trava: `cortes.checa_grade` (piso 2 por dia = FALHA, meta 20 = AVISO)]
+- **R27 e A02 resolvidas:** alta rotatividade, todos os cortes em até 3 dias (2 no dia do lançamento); fluxo normal, 1 no dia e o resto até +6, no máximo 1 por dia do mesmo longo depois do 1º dia. O prazo vale até o ÚLTIMO corte. [trava: `cortes.datas_alvo`]
+- **R28.** Todo longo grava `rotatividade: alta | normal` no meta.json. [trava: `guardrails.checa_rotatividade`]
+- O 1º corte só sai depois do longo público. [trava: `guardrails.checa_corte_apos_longo`]
+- **R29.** Todo corte leva ao longo (vídeo relacionado no YouTube, fixado nas outras redes). [aberto: aviso no guardrail]
+- **R30.** Corte de longo não precisa de loop. [trava: `contrato_roteiro.checa` com `corte_de`]
+- **R31.** Corte termina numa cena final padrão da Pipo, com leve variação pelo tema ("Siga para valorizar a ciência"). 3 s, uma chamada por corte, narrador fala e a Pipo gesticula. [trava: `contrato_roteiro.cena_final_falhas`]
+- **R32.** A cena final cita a loja ou o e-book do momento quando houver produto ativo (comentar para receber é o meio da chamada "guia"). Sem produto, fica o seguir. [trava parcial]
+- No Facebook a cena final não fala "curte/curtir": a Meta rebaixa isca de engajamento, inclusive no áudio. [trava: `fala_fb`]
+- **R33.** Nos dias sem longo (segunda, terça, quinta), 1 short extra com conteúdo próprio. [Diretor]
+- **R34.** O short extra é em loop. [trava: loop obrigatório fora de corte]
+- **A13 resolvida:** o short extra em loop NÃO tem cena final (ela quebraria o loop). [trava: cena_final fora de corte = FALHA]
+- **R35.** O short extra também tem atrativo e conhecimento. [Diretor]
+
+### Pipo e conexão
+- **R36.** A Pipo segue com histórias paralelas nos longos e nos shorts. [Diretor]
+- **R37.** As histórias paralelas costuram as peças. [Diretor]
+- **R38.** Os vídeos da semana se respondem (real e mítico: raio e Zeus no 3D). [Diretor]
+
+### Ecossistema e loja
+- **R39.** O PipoPop vira ecossistema, com a Pipo como personagem. [aberto: contas e loja; o Lucas pediu passo a passo para abrir as contas, 09:46]
+- **R40.** A engenharia reversa do Higgsfield entra na produção, só com ferramentas grátis (04:03 e 04:13). [aberto]
+- **R41.** Cada produto é sobre o tema que acabou de sair em vídeo. [Diretor]
+- **R42.** O material didático é prático e ligado ao tema. E-book (04:10): amostra grátis (o começo) por comentário, versão completa paga. [aberto]
+- **R43.** A estampa traduz o tema na estética. [Diretor]
+- **R44.** A Pipo não é obrigatória na arte da camisa; pode ser easter egg. [Diretor]
+- **R45.** Loja da marca Pipo. **R46.** A loja é vitrine dos canais. [aberto]
+- **R47.** O e-book serve de base do roteiro: o **documento-mãe** (`mae.md`) vira etapa da produção do longo (`docs/sistema/longos/README.md`). [Diretor]
+- **R48.** A arte da estampa pode aparecer como cena no vídeo. [Diretor]
+- **R49.** Toda peça aponta para outra do mesmo fio. [aberto: guardrail semanal]
+
+### Séries e públicos
+- **R50.** Séries temáticas fixas podem existir (o exemplo da quinta não é para seguir). [Diretor]
+- **R51.** Cada semana de série lança uma estampa que fica à venda para sempre. [aberto]
+- **R52.** Conteúdo de crescimento, não só viral do dia. [Diretor]
+- **R53.** Três públicos: curioso, aprendiz e o que chega pelos Shorts/Reels. Leitura adotada (A15): a grade da semana cobre os três. [Diretor]
+
+### Melhoria contínua
+- **R54.** `guardrail.py` semanal que diz se o canal está melhorando. [aberto: `kit/guardrail.py`, feito por outra frente]
+- **R55.** Melhorar não é só views ou vendas. **R56.** Toda semana, pelo menos uma mudança registrada. **R57.** Regra permanente. [aberto: `kit/guardrail.py` e `kit/mudanca.py`]
+
+### Processo
+- **R58.** Exemplos são piso. **R59.** Briefing antes de implementar (entregue em 19/12). **R60.** Dúvidas antes de começar. **R61.** Vários agentes com visões que se confrontam. **R62.** Transcrição completa do vídeo de referência. [Diretor]
+
+### Fora do texto original, decidido em 19/12
+- **Idioma (09:46):** "o vídeo feito em português e a gente tem áudio em inglês, faixa de áudio em inglês". Desde 20/12 todo vídeo nasce em português em todas as redes; o inglês é só faixa de áudio dos longos no YouTube. [trava: `kit/idioma.py` VOLTA_PT, `guardrails.checa_idioma_pt`, `checa_faixa_en_longo`]
+- **Gasto (04:03):** "tudo de graça", sem exceção (ferramentas, loja, e-book, 3D, voz). Kokoro só se for grátis (09:46). [Diretor]
+- **Comentários (04:11):** responder ao público sem pedir o sim dele. [Diretor]
+- **Ritmo de produção (04:10):** cada dia produz os vídeos de hoje e de amanhã; no dia seguinte revisa. [Diretor]
+
+## 2. Quadro: decidido e aberto
+
+| Assunto | Situação | Decisão ou pendência |
+|---|---|---|
+| Política, religião, futebol | decidido (04:03) | liberados; escudo e jogador fora de estampa e miniatura (aviso) |
+| Linha política | decidido (04:03, 04:10) | à direita, anarcocapitalista; sem fomentar pauta de esquerda/woke; político só se viralizar |
+| 4º longo | decidido (04:03) | curta cinematográfico, domingo |
+| Dia de cada longo | decidido pelo Diretor (19/12) | quarta dark, sexta animação séria, sábado 3D, domingo curta, 11:00 |
+| Duração dos longos | decidido (09:46) | 8 a 10,5 min (480 a 630 s), todos os formatos |
+| Início da grade de 4 longos | decidido pelo Diretor | a partir de quarta 23/12 (o Lucas: "o quanto antes") |
+| Cortes por semana | decidido (09:46) | 20 por semana; 6 marcados e 5 publicados por longo; piso de 2 por dia |
+| Prazo dos cortes (A02) | decidido pelo Diretor | alta: até +3 (2 no dia); normal: até +6, 1 por dia |
+| Cena final do corte (A05, A13) | decidido pelo Diretor | 3 s colada só no corte; 1 chamada; sem curtir falado no Facebook; short extra sem cena final |
+| Idioma | decidido (09:46) | tudo em português; faixa de áudio EN só nos longos; E-IDIOMA encerrado |
+| Bancos de imagem | decidido (09:46) | Pexels, Pixabay, Unsplash, Coverr e Mixkit liberados, com URL, data e licença guardadas |
+| Pipo | decidido (04:10) | mascote, nunca narradora, mantém o desenho |
+| Público | decidido (04:10) | 18 anos que quer aprender e ~35 que se sente com 25 |
+| Gasto | decidido (04:03) | tudo grátis, sem exceção |
+| Estilo do 3D | aberto | o Lucas quer ver prévias antes (09:46) |
+| Estética (paleta, letras) | aberto | o Lucas quer ver opções antes (09:46) |
+| Voz Kokoro | aberto | pode, se for grátis (09:46); instalar e testar |
+| Contas e loja | aberto | o Lucas pediu passo a passo para abrir as contas (09:46) |
+| E-book | decidido em linhas gerais (04:10) | amostra grátis por comentário, completo pago; plataforma aberta |
+| Guardrail semanal | aberto | `kit/guardrail.py` (outra frente) |
+| Higgsfield grátis | aberto | reproduzir com ferramentas grátis (04:13) |

@@ -1,5 +1,7 @@
 # Cortes dos longos (decisão 20; item 3 do A FAZER dos longos, parte 2)
 
+> **19/12 (Lucas): as datas mudaram.** 6 cortes marcados, 5 publicados; alta rotatividade: 2 no dia do longo e o resto até +3; normal: 1 no dia e o resto até +6, um por dia; meta de 20 por semana e piso de 2 por dia; o 1º corte só depois do longo público; cena final de 3 s com uma chamada. O item 4 abaixo ("1º em +3, nunca 2 no mesmo dia") e a publicação "YouTube em EN com faixa PT" estão superados: ver `README.md` (seção de 19/12) e `kit/cortes.py`.
+
 Projeto de 07/12. Base: `README.md` desta pasta ("Cortes dos longos"), `juiz_longo.md` ("Marcação dos cortes"), `decisoes_sabatina_0712.md` item 20 e `motor_16x9.md`.
 
 ## Decisão

@@ -18,14 +18,15 @@ G0 = cr.generos()[0][0]
 
 
 # ---------------------------------------------------------------- idioma.py
-def test_lang_padrao_en_e_pipo_lang():
+def test_lang_padrao_pt_e_pipo_lang():
+    # 19/12 (Lucas): o vídeo volta a nascer em português; o padrão do PIPO_LANG passa de "en" para "pt"
     v = os.environ.pop("PIPO_LANG", None)
     try:
-        assert idioma.lang() == "en"
-        os.environ["PIPO_LANG"] = "pt"
         assert idioma.lang() == "pt"
-        os.environ["PIPO_LANG"] = "xx"
+        os.environ["PIPO_LANG"] = "en"
         assert idioma.lang() == "en"
+        os.environ["PIPO_LANG"] = "xx"
+        assert idioma.lang() == "pt"
     finally:
         os.environ.pop("PIPO_LANG", None)
         if v is not None:
@@ -225,9 +226,10 @@ def test_sem_shorts_falha_e_ig_fb_fora_da_noite_avisa():
     assert guardrails.slot_ig_fb(date(2026, 12, 9), "H") == "21:17"      # IG/FB no MESMO horário do YouTube (grade original deste dia)
 
 
-def test_tema_proibido_em_ingles():
+def test_tema_politico_liberado_em_ingles():
+    # 19/12 (Lucas, 04:03): "Libera as 3 regras." Política, religião e futebol deixam de ser tema proibido (antes: FALHA)
     d = _pasta("2026-12-08_C", dict(META_EN, titulo="What Trump eats for breakfast"), ("faixa_pt.mp3", "upload_pt.mp4"))
-    assert "FALHA" in _st(d, "tema_proibido")
+    assert "FALHA" not in _st(d, "tema_proibido")
 
 
 def test_video_antigo_pt_nao_cobra_versao_pt():
@@ -309,13 +311,14 @@ def test_faixa_en_monta_timing_do_idioma_sem_rede():
 
 
 def test_bloco_idioma():
+    # E-IDIOMA encerrado em 19/12 pelo Lucas (volta ao português): os blocos param no dia 19 (antes iam até 29/12)
     import idioma as I
     assert I.bloco_idioma("2026-12-13") is None
-    assert [I.bloco_idioma(f"2026-12-{d}") for d in range(14, 22)] == ["pt", "pt", "en", "en", "pt", "pt", "en", "en"]
-    assert I.bloco_idioma("2026-12-29") == "en" and I.bloco_idioma("2026-12-30") is None
+    assert [I.bloco_idioma(f"2026-12-{d}") for d in range(14, 22)] == ["pt", "pt", "en", "en", "pt", "pt", None, None]
+    assert I.bloco_idioma("2026-12-29") is None and I.bloco_idioma("2026-12-30") is None
     # não coincide com o E-APRES (par/ímpar): cada idioma tem dias pares e ímpares
     pt = [d for d in range(14, 30) if I.bloco_idioma(f"2026-12-{d}") == "pt"]
-    assert {d % 2 for d in pt} == {0, 1} and len(pt) == 8
+    assert {d % 2 for d in pt} == {0, 1} and len(pt) == 4
 
 
 if __name__ == "__main__":

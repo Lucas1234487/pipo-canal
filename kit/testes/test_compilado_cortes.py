@@ -146,7 +146,9 @@ def test_registra_consenso_datas_e_base():
     k = novas[1]; g = novas[0]
     assert g["marcacoes"] == ["k3"] and g["revisores"] == ["short"] and not g["consenso"]
     assert k["consenso"] and k["revisores"] == ["longo", "short"] and (k["inicio_s"], k["fim_s"]) == (100.0, 175.0)
-    assert g["data_alvo"] == "2026-12-14" and k["data_alvo"] == "2026-12-16"          # +3 e +5 dias do longo (11/12), espaço >= 2
+    # 19/12 (Lucas): rotatividade normal = 1 corte no dia do longo (11/12) e o resto a partir de +1 (antes: +3 e +5)
+    assert g["data_alvo"] == "2026-12-11" and k["data_alvo"] == "2026-12-12"
+    assert any("marque 6" in a for a in av)                   # 2 cortes depois do consenso: pede os 6 candidatos
     assert all(l["status"] == "candidato" and l["related_video"] is None for l in novas)
     assert [l["corte"] for l in C.ler(arq)] == ["2026-12-11_LH#k3", "2026-12-11_LH#k1"] or len(C.ler(arq)) == 2
     C.muda("2026-12-11_LH#k1", arq, status="aprovado", redes=["yt", "ig"])
@@ -164,10 +166,11 @@ def test_corte_com_capitulo_final_e_recusado():
         assert "capítulo final" in str(e)
 
 
-def test_datas_alvo_nunca_no_mesmo_dia_e_dentro_da_janela():
+def test_datas_alvo_normal_um_por_dia_dentro_da_janela():
+    # 19/12 (Lucas): normal = 1 no dia do longo, o resto até +6, no máximo 1 por dia (antes: 1º em +3, de 2 em 2 dias)
     ds = C.datas_alvo("2026-12-11", 5)
-    assert ds[0] == "2026-12-14" and ds[1] == "2026-12-16" and ds[2] == "2026-12-18"
-    assert max(ds) <= "2026-12-18"                           # +7 dias é o teto
+    assert ds[0] == "2026-12-11" and len(set(ds)) == 5
+    assert max(ds) <= "2026-12-17"                           # +6 dias é o teto
 
 
 def test_gera_pasta_com_corte_json_e_exige_aprovacao():
@@ -184,7 +187,7 @@ def test_gera_pasta_com_corte_json_e_exige_aprovacao():
         assert "aprove" in str(e)
     C.muda("2026-12-11_LH#k1", arq, status="aprovado")
     p = C.gera("2026-12-11_LH#k1", arq, fila=fila)
-    assert os.path.basename(p) == "2026-12-16_K1"
+    assert os.path.basename(p) == "2026-12-12_K1"                       # 19/12: normal, 2º corte em +1
     cj = json.load(open(os.path.join(p, "corte.json")))
     assert cj["longo"] == "2026-12-11_LH" and cj["abertura"] == "What if?"
     cfg = json.load(open(os.path.join(p, "cenas.json")))

@@ -16,6 +16,8 @@ de kit/idioma.py; a Pipo não fala; verbos de pedido proibidos em PT e EN.
 Roteirista novo (06/12, docs/sistema/roteiro/): cobra o bloco "contrato" (gênero da lista fechada), o "loop" em todo pilar
 e reprova verbo de pedido (comenta, curte, compartilha, marca, salva, manda pra quem, vota...) na fala final,
 no texto de tela da última cena e no pedido_pipo (kit/contrato_roteiro.py).
+19/12 (Lucas): corte de longo (roteiro com "corte_de") pode ter UMA chamada na "cena_final" de 3 s (siga, curtir, comentar,
+guia ou loja), sem loop; o gancho e o corpo continuam sem verbo de pedido. Short extra em loop não tem cena final.
 Decupagem (06/12, docs/sistema/roteiro/decupagem.md): com WORK/decupagem.json, roda kit/decupagem.py (FALHA se inválida);
 sem ele, AVISO (o roteirista entrega na 2ª passada, depois do juiz).
 Rode duas vezes: com só o roteiro.json (antes do produtor) e de novo com o cenas.json (antes do render)."""
@@ -88,8 +90,9 @@ ABERTURA_LONGO_S = 10             # a promessa vem até 0:10 (LX1): ~28 palavras
 
 
 def eh_longo(pasta):
-    """AAAA-MM-DD_LH | _LC | _LK, ou pasta com capitulos.json (09/12). Os shorts nunca passam por aqui."""
-    return bool(re.search(r"_L[HCK]$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+    """AAAA-MM-DD_LH | _LC | _LK (grade antiga), _LD | _LA | _L3 | _LF (grade de 19/12), ou pasta com capitulos.json (09/12).
+    Os shorts nunca passam por aqui."""
+    return bool(re.search(r"_L(?:[HCK]|D|A|3|F)$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
 
 
 def checa_longo(pasta):

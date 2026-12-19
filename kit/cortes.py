@@ -9,8 +9,16 @@ Uso:
 
 Marcação (WORK/capitulos.json, "cortes_candidatos"): {"id","de","ate","revisor": "longo"|"short","por_que","abertura","fecho"}; `de`/`ate` são
 ids de trecho (CnTk) das decupagem_capNN.json. Os tempos vêm dos trechos (inicio/fim em segundos do longo). Status: candidato -> aprovado -> na_fila ->
-publicado | descartado. Regras: o corte não contém o capítulo final (o payoff do loop grande); data_alvo = longo + 3 a 7 dias, 1º em +3, os seguintes
-espaçados >= 2 dias, nunca 2 no mesmo dia.
+publicado | descartado. Regra fixa: o corte não contém o capítulo final (o payoff do loop grande).
+
+Datas (19/12, Lucas: "Perfeito sobre os cortes, pode ser 20 por semana"; regras R23 a R28 e 42_shorts_distribuicao.md §1.3):
+- cada longo marca 6 cortes candidatos e publica 5 (o 6º é reserva, sem data, para quando o QA reprovar um);
+- meta.json do longo grava "rotatividade": "alta" (viral do momento) ou "normal";
+- alta: 2 cortes no dia do lançamento e os outros até +3 dias, um por dia;
+- normal: 1 corte no dia do lançamento e os outros espalhados até +6, no máximo 1 por dia do mesmo longo depois do 1º dia;
+- o 1º corte só sai depois do longo público (antes_do_longo, conferido no kit/guardrails.py);
+- a grade da semana tem meta de 20 cortes e piso de 2 cortes por dia (checa_grade).
+Antes (09/12): 1º corte em +3, espaçados de 2 dias, nunca 2 no mesmo dia. Isso não cumpria os 3 dias da alta rotatividade.
 """
 import argparse, glob, json, os, re, sys
 from datetime import date, datetime, timedelta
@@ -22,8 +30,11 @@ sys.path.insert(0, AQUI)
 ARQ = os.path.join(RAIZ, "dados", "cortes.jsonl")
 STATUS = ("candidato", "aprovado", "na_fila", "publicado", "descartado")
 CONSENSO_MIN = 0.5          # sobreposição entre marcações de revisores diferentes
-DIAS = (3, 7)               # janela da data_alvo depois do longo
-ESPACO = 2                  # dias entre cortes do mesmo longo
+MARCADOS, PUBLICADOS = 6, 5  # 19/12: 6 candidatos no roteiro, 5 publicados (1 de reserva)
+ROTATIVIDADES = ("alta", "normal")
+PRAZO = {"alta": 3, "normal": 6}   # último corte até +3 (alta) ou +6 (normal; o teto do Lucas é uma semana)
+NO_DIA = {"alta": 2, "normal": 1}  # cortes no dia do lançamento do longo
+META_SEMANA, PISO_DIA = 20, 2
 MUNDO_LARGO = (3413.0, 1920.0)
 COLUNA = (1080.0, 1920.0)
 
@@ -77,14 +88,71 @@ def junta_marcacoes(marcas):
     return sorted(cortes, key=lambda c: c["ini"])
 
 
-def datas_alvo(data_longo, n, hoje=None):
-    """n datas: a 1ª em +3 dias, as seguintes com >= 2 dias de espaço, todas dentro de +3..+7 (se não couber, encosta no +7 e o Diretor decide)."""
+def datas_alvo(data_longo, n, rotatividade="normal"):
+    """n datas (AAAA-MM-DD) para os cortes de um longo, em ordem. alta: 2 no dia e o resto em +1, +2, +3; normal: 1 no dia e o resto
+    espalhado de +1 a +6, um por dia. Se n passar da capacidade, os excedentes encostam no último dia do prazo (o Diretor decide)."""
+    if rotatividade not in ROTATIVIDADES:
+        raise SystemExit(f"rotatividade '{rotatividade}' fora de {ROTATIVIDADES}")
     d0 = data_longo if isinstance(data_longo, date) else datetime.strptime(str(data_longo)[:10], "%Y-%m-%d").date()
-    out, dia = [], DIAS[0]
-    for _ in range(n):
-        out.append((d0 + timedelta(days=min(dia, DIAS[1]))).isoformat())
-        dia += ESPACO
-    return out
+    prazo, hoje_n = PRAZO[rotatividade], NO_DIA[rotatividade]
+    dias = [0] * min(n, hoje_n)
+    k = n - len(dias)
+    if k > 0:
+        if rotatividade == "alta":
+            resto = list(range(1, prazo + 1))[:k]
+        elif k == 1:
+            resto = [1]
+        else:
+            resto = sorted({min(prazo, int(1 + i * (prazo - 1) / (k - 1) + 0.5)) for i in range(k)})
+        resto += [prazo] * (k - len(resto))
+        dias += resto
+    return [(d0 + timedelta(days=x)).isoformat() for x in dias]
+
+
+def escolhe_publicados(cortes, n=PUBLICADOS):
+    """(publicados, reserva): prioridade para o consenso dos 2 revisores, depois a ordem do longo; os publicados voltam na ordem da história."""
+    pri = sorted(cortes, key=lambda c: (not c.get("consenso"), c["ini"]))
+    pub = sorted(pri[:n], key=lambda c: c["ini"])
+    return pub, pri[n:]
+
+
+def rotatividade(work):
+    """'alta' ou 'normal', de WORK/meta.json (ou capitulos.json); sem o campo, 'normal'. Valor fora da lista: SystemExit."""
+    for arq in ("meta.json", "capitulos.json"):
+        p = os.path.join(work, arq)
+        if os.path.exists(p):
+            try:
+                v = json.load(open(p, encoding="utf-8")).get("rotatividade")
+            except Exception:
+                v = None
+            if v:
+                v = str(v).strip().lower()
+                if v not in ROTATIVIDADES:
+                    raise SystemExit(f"{arq}: rotatividade '{v}' fora de {ROTATIVIDADES}")
+                return v
+    return "normal"
+
+
+def antes_do_longo(horario_corte, horario_longo):
+    """True se o corte sairia antes (ou junto) do longo de origem: o 1º corte só depois do longo público."""
+    f = lambda h: datetime.fromisoformat(str(h).replace("Z", "+00:00"))
+    return f(horario_corte) <= f(horario_longo)
+
+
+def checa_grade(linhas, segunda):
+    """Grade de cortes da semana que começa em `segunda` (date). (falhas, avisos): FALHA para dia com menos de PISO_DIA cortes;
+    AVISO se a semana ficar abaixo da META_SEMANA. Conta os cortes não descartados com data_alvo."""
+    d0 = segunda if isinstance(segunda, date) else date.fromisoformat(str(segunda)[:10])
+    dias = [(d0 + timedelta(days=i)).isoformat() for i in range(7)]
+    cont = {d: 0 for d in dias}
+    for l in linhas:
+        d = str(l.get("data_alvo") or "")[:10]
+        if d in cont and l.get("status") != "descartado":
+            cont[d] += 1
+    falhas = [f"{d}: {c} corte(s) (piso de {PISO_DIA} por dia)" for d, c in cont.items() if c < PISO_DIA]
+    tot = sum(cont.values())
+    avisos = [f"{tot} cortes na semana (meta de {META_SEMANA})"] if tot < META_SEMANA else []
+    return falhas, avisos
 
 
 def data_do_longo(work):
@@ -128,14 +196,19 @@ def registra(work, arq=ARQ):
             avisos.append(f"corte {c['id']}: {ate[2] - de[1]:.0f} s (um short tem ~15 a 60 s)")
     cortes = junta_marcacoes(marcas)
     longo = os.path.basename(os.path.normpath(work)); d0 = data_do_longo(work)
-    alvos = datas_alvo(d0, len(cortes))
+    rot = rotatividade(work)
+    if len(cortes) < MARCADOS:
+        avisos.append(f"{len(cortes)} corte(s) depois do consenso: marque {MARCADOS} candidatos ({PUBLICADOS} publicam, 1 de reserva)")
+    pub, reserva = escolhe_publicados(cortes)
+    alvos = {id(c): a for c, a in zip(pub, datas_alvo(d0, len(pub), rot))}
     base = ler(arq); por_id = {l["corte"]: l for l in base}
     novas = []
-    for k, (c, alvo) in enumerate(zip(cortes, alvos)):
+    for c in sorted(cortes, key=lambda c: c["ini"]):
+        alvo = alvos.get(id(c))
         b = c["base"]; cid = f"{longo}#{c['ids'][0]}"
         linha = {"corte": cid, "longo": longo, "de": b["de"], "ate": b["ate"], "inicio_s": round(c["ini"], 2), "fim_s": round(c["fim"], 2),
                  "revisores": c["revisores"], "consenso": c["consenso"], "marcacoes": c["ids"], "status": "candidato", "data_alvo": alvo,
-                 "redes": None, "short": None, "related_video": None,
+                 "redes": None, "short": None, "related_video": None, "rotatividade": rot, "reserva": alvo is None,
                  "abertura": b["c"].get("abertura"), "fecho": b["c"].get("fecho"), "por_que": b["c"].get("por_que")}
         ant = por_id.get(cid)
         if ant:                  # reregistrar não desfaz a decisão do Diretor
@@ -237,7 +310,7 @@ def main():
     if x.cmd == "registra":
         novas, av = registra(x.work)
         for n in novas:
-            print(f"{n['corte']}  {n['inicio_s']}-{n['fim_s']} s  alvo {n['data_alvo']}  {'CONSENSO' if n['consenso'] else n['revisores']}")
+            print(f"{n['corte']}  {n['inicio_s']}-{n['fim_s']} s  alvo {n['data_alvo'] or 'reserva'}  {'CONSENSO' if n['consenso'] else n['revisores']}")
         for v in av:
             print("AVISO", v)
     elif x.cmd == "lista":

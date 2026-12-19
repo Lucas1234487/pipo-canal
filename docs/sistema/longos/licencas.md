@@ -1,5 +1,7 @@
 # Licenças da mídia pronta dos longos (item 4 do A FAZER)
 
+> **19/12 (Lucas: "Tudo liberado os bancos de imagem").** Nova categoria `BANCO` no `kit/licencas.py`: Pexels, Pixabay, Unsplash, Coverr e Mixkit, com `banco`, `data` (AAAA-MM-DD do download), `fonte_url` na página do item no próprio banco e `licenca_url` ou `licenca_texto` guardados. Continuam proibidos: Giphy, Tenor, imagem do Google sem licença na página de origem e ESA (CC BY-SA 3.0 IGO). Exemplo: `python3 kit/licencas.py adicionar <pasta> --id p1 --arquivo raio.mp4 --url https://www.pexels.com/video/... --autor X --licenca Pexels --banco pexels --data 2026-12-19 --licenca-url https://www.pexels.com/license/`. Atenção do Pexels: nada de pessoa identificável em contexto negativo nem sugestão de endosso.
+
 Pesquisa de 07/12/2026. Regra do Lucas: só entra mídia de **domínio público (PD), CC0 ou CC BY (com crédito na descrição)**. Regras LM1 a LM4 em `docs/sistema/roteiro/nucleo_longo.md`. Os pacotes 3D/SFX/música CC0 já usados continuam em `assets/LICENCAS.md`.
 
 ## Princípio: a licença vale para o ITEM, não para o site

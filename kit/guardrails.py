@@ -50,8 +50,19 @@ NOITE = TARDE = None      # teste de horário de 07/12 cancelado em 08/12
 TESTE_HORARIO = ("2026-12-08", 0)
 # Longos (16:9; não entram no teste): terça 11:00 (original vindo do C), sexta 13:00 (original vindo do H), domingo 11:00 (compilado)
 # 12/12 (Lucas, diagnóstico): 1 longo por semana enquanto o fluxo novo é validado; terça 11:00, alternando L-LISTA e L-ENSAIO.
-# Antes: terça original_C, sexta 13:00 original_H, domingo 11:00 compilado (volta quando o Lucas subir o ritmo).
-LONGOS = {1: ("11:00", "original_C")}
+# Fica como LONGOS_ANTES para as pastas antigas (até GRADE4_DESDE).
+LONGOS_ANTES = {1: ("11:00", "original_C")}
+# 19/12 (Lucas, 04:03 e 09:46): 4 longos por semana. "um vídeo longo feito se seja lançado de quarta, sexta, sábado e domingo"
+# e "Eu acho que o quarto tem que ser um curta cinematográfico". Quarta dark (imagens e vídeos da internet, narrador sem rosto),
+# sexta animação séria, sábado 3D, domingo curta cinematográfico. 11:00 é o horário que os longos já usavam.
+# Começa na 1ª quarta depois da decisão (23/12), para a semana nascer inteira. Sem ajuste de horário de verão dos EUA: o vídeo
+# volta a nascer em português (o público principal é o Brasil).
+GRADE4_DESDE = "2026-12-23"
+LONGOS = {2: ("11:00", "dark"), 4: ("11:00", "animacao"), 5: ("11:00", "3d"), 6: ("11:00", "curta")}
+# sufixo da pasta de cada formato novo (AAAA-MM-DD_<sufixo>); os antigos LH, LC e LK continuam reconhecidos
+SUFIXO_LONGO = {"dark": "LD", "animacao": "LA", "3d": "L3", "curta": "LF"}
+ESTILO_DO_SUFIXO = {v: k for k, v in SUFIXO_LONGO.items()}
+MAX_LONGOS_SEMANA = 4
 # Horário de verão dos EUA (Brasília = ET+1 em vez de ET+2): tudo 1 h mais cedo em Brasília nesse intervalo
 VERAO_EUA = (("2027-03-14", "2027-11-07"), ("2028-03-12", "2028-11-05"))
 
@@ -118,26 +129,56 @@ def slot_ig_fb(d, pilar):
 
 
 def slot_longo(d):
-    """(horário, tipo) do longo do dia, ou None (terça, sexta, domingo)."""
+    """(horário, estilo) do longo do dia, ou None. Desde GRADE4_DESDE: quarta dark, sexta animacao, sábado 3d, domingo curta,
+    todos 11:00. Antes: a grade de 12/12 (só terça, com o ajuste do horário de verão dos EUA)."""
     d = _data(d)
-    x = LONGOS.get(d.weekday())
+    if d >= _data(GRADE4_DESDE):
+        return LONGOS.get(d.weekday())
+    x = LONGOS_ANTES.get(d.weekday())
     if not x:
         return None
     hm = _menos_1h(x[0]) if any(a <= d.isoformat() < b for a, b in VERAO_EUA) else x[0]
     return hm, x[1]
 
 
-# GUARDRAILS §1: temas proibidos (palavra inteira, sem acento comparado em minúsculas)
-PROIBIDAS = [
-    r"\bbolsonaro\b", r"\blula\b", r"\bpt\b(?=.*elei)", r"\belei[cç][aã]o\b", r"\bpartido\b",
-    r"\bigreja\b", r"\bjesus\b", r"\bdeus\b", r"\bpastor\b", r"\bbiblia\b", r"\bb[ií]blia\b",
-    r"\bflamengo\b", r"\bcorinthians\b", r"\bpalmeiras\b", r"\bs[aã]o paulo fc\b", r"\bneymar\b",
-    r"\bsele[cç][aã]o brasileira\b", r"\bcbf\b",
-    # inglês (07/12, público EUA): política, religião, esporte de time
-    r"\btrump\b", r"\bbiden\b", r"\bkamala\b", r"\bharris\b(?=.*(vote|elect|president))", r"\belections?\b",
-    r"\bdemocrats?\b", r"\brepublicans?\b", r"\bgop\b", r"\bmaga\b", r"\bcongress\b", r"\bchurch\b", r"\bgospel\b",
-    r"\bnfl\b", r"\bnba\b", r"\bsuper bowl\b",
-]
+# GUARDRAILS §1: temas proibidos. 19/12 (Lucas, 04:03): "Libera as 3 regras." Caem as proibições de política, religião e
+# futebol (eram as únicas da lista, desde 21/11). Posição do canal: à direita, anarcocapitalista; futebol de todos, a Pipo torce
+# pelo Manchester City; a Pipo é agnóstica. Tema político só se viralizar, sem fomentar pauta de esquerda ou woke (04:10): isso
+# é escolha de pauta do Diretor, não trava de palavra. A lista fica vazia, mas continua aqui para um veto novo do Lucas.
+PROIBIDAS = []
+
+# 19/12: liberar futebol não libera marca de clube nem pessoa real em produto. Escudo, logo ou nome com o visual do clube e rosto
+# ou nome de jogador em estampa ou miniatura dão AVISO (43_ecossistema_loja.md §4.3: marca registrada e direito de imagem).
+CLUBES = (r"manchester city|man city|city(?:zens)?|flamengo|corinthians|palmeiras|s[aã]o paulo|santos|vasco|botafogo|fluminense|"
+          r"gr[eê]mio|internacional|cruzeiro|atl[eé]tico|real madrid|barcelona|bar[cç]a|liverpool|arsenal|chelsea|"
+          r"manchester united|psg|juventus|milan|bayern|premier league|sele[cç][aã]o")
+_MARCA_ARTE = re.compile(r"\b(?:escudo|logo\w*|emblema|bras[aã]o|crest|badge|uniforme oficial|camisa oficial)\b[^.;\n]{0,40}?\b(?:" + CLUBES + r")\b"
+                         r"|\b(?:" + CLUBES + r")\b[^.;\n]{0,20}?\b(?:escudo|logo\w*|emblema|crest|badge)\b"
+                         r"|\b(?:rosto|foto|cara|retrato|nome)\s+d[oae]s?\s+(?:jogador\w*|craque|rodrygo|neymar|vin[ií]cius|messi|cristiano|"
+                         r"haaland|mbapp[eé]|endrick|raphinha|pel[eé])\b", re.I)
+CAMPOS_ARTE = ("miniatura", "thumbnail", "thumb", "estampa", "arte", "arte_estampa")
+
+
+def _texto_arte(v):
+    if isinstance(v, dict):
+        return " ".join(_texto_arte(x) for x in v.values())
+    if isinstance(v, (list, tuple)):
+        return " ".join(_texto_arte(x) for x in v)
+    return str(v or "")
+
+
+def checa_marca_clube(R, meta):
+    """AVISO (não trava) para escudo/logo de clube ou rosto/nome de jogador descrito na miniatura ou na arte de estampa."""
+    if not isinstance(meta, dict):
+        return
+    for k in CAMPOS_ARTE:
+        m = _MARCA_ARTE.search(_texto_arte(meta.get(k)))
+        if m:
+            R.aviso("marca_clube", f"{k}: '{m.group(0)[:60]}': escudo, logo de clube ou rosto/nome de jogador não vão em estampa nem "
+                                   "miniatura (marca registrada e direito de imagem; 43 §4.3). Use cor e símbolo genérico")
+            return
+
+
 GENERICOS = ["deixa o like", "se inscreve", "se inscreva", "comenta aí", "ativa o sininho",
              "smash that like", "like and subscribe", "hit the bell", "comment below", "don't forget to subscribe"]
 
@@ -298,40 +339,112 @@ def checa_idioma_en(R, pasta, m):
 
 
 # ---------------------------------------------------------------- LONGO (09/12; docs/sistema/longos/README.md)
-LIMITES_LONGO = {"duracao": (360.0, 540.0),   # 12/12 (Lucas): 6 a 9 min enquanto não monetiza
-                  "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
-                 "tela": {"LH": (1920, 1080), "LC": (1920, 1080), "LK": (1080, 1920)}, "titulo_max": 100, "titulo_ideal": 70,
-                 "capitulos": (4, 6), "fontes_min": 4}
+# 19/12 (Lucas, 09:46): "Eu quero no mínimo 8 minutos a todos, né? Então de 8 a 10 e meio, tá certo." Vale para os 4 formatos.
+# (12/12 era 6 a 9 min enquanto não monetiza.) 8 min é o mínimo para o YouTube aceitar anúncio no meio do vídeo.
+LIMITES_LONGO = {"duracao": (480.0, 630.0),
+                 "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
+                 "tela": {"LH": (1920, 1080), "LC": (1920, 1080), "LK": (1080, 1920),
+                          "LD": (1920, 1080), "LA": (1920, 1080), "L3": (1920, 1080), "LF": (1920, 1080)},
+                 "titulo_max": 100, "titulo_ideal": 70, "capitulos": (4, 6), "fontes_min": 4}
+_SUF = r"L(?:[HCK]|D|A|3|F)"
+ROTATIVIDADES = ("alta", "normal")   # 19/12 (R27, R28): alta = cortes em até 3 dias; normal = em até 7
 
 
 def eh_longo(pasta):
-    """Pasta de longo: AAAA-MM-DD_LH / _LC / _LK (original história, original ciência, compilado) ou com capitulos.json."""
-    return bool(re.search(r"_L[HCK]$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+    """Pasta de longo: AAAA-MM-DD_LH / _LC / _LK (grade antiga), _LD / _LA / _L3 / _LF (grade de 19/12), ou com capitulos.json."""
+    return bool(re.search(r"_" + _SUF + r"$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
 
 
 def _tipo_longo(pasta):
-    m = re.search(r"_(L[HCK])$", os.path.basename(os.path.normpath(pasta)))
+    m = re.search(r"_(" + _SUF + r")$", os.path.basename(os.path.normpath(pasta)))
     return m.group(1) if m else "LH"
 
 
 def checa_longo_semana(R, pasta):
-    """E3 (backlog 17/12; decisão do Lucas 12/12: 1 longo por semana): FALHA se outra pasta de longo (_LH/_LC/_LK) cai na mesma
-    semana ISO desta."""
+    """Quantos longos na semana ISO e em que dia.
+    Antes de GRADE4_DESDE (E3, backlog 17/12; Lucas 12/12): no máximo 1 por semana.
+    Desde GRADE4_DESDE (Lucas 19/12): até 4 por semana, um por dia da grade, cada um no estilo do dia
+    (quarta _LD dark, sexta _LA animação séria, sábado _L3 3D, domingo _LF curta)."""
     nome = os.path.basename(os.path.normpath(pasta))
-    m = re.match(r"(\d{4}-\d{2}-\d{2})_L[HCK]$", nome)
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_(" + _SUF + r")$", nome)
     if not m:
         return
-    sem = datetime.fromisoformat(m.group(1)).isocalendar()[:2]
+    dia = datetime.fromisoformat(m.group(1))
+    sem = dia.isocalendar()[:2]
     pai = os.path.dirname(os.path.abspath(pasta))
     outros = []
     for irmao in sorted(os.listdir(pai)) if os.path.isdir(pai) else []:
-        mm = re.match(r"(\d{4}-\d{2}-\d{2})_L[HCK]$", irmao)
+        mm = re.match(r"(\d{4}-\d{2}-\d{2})_" + _SUF + r"$", irmao)
         if mm and irmao != nome and datetime.fromisoformat(mm.group(1)).isocalendar()[:2] == sem:
             outros.append(irmao)
-    if outros:
-        R.falha("longo_semana", f"já existe longo na mesma semana ({', '.join(outros)}): máx. 1 por semana (Lucas 12/12)")
+    if m.group(1) < GRADE4_DESDE:
+        if outros:
+            R.falha("longo_semana", f"já existe longo na mesma semana ({', '.join(outros)}): máx. 1 por semana (Lucas 12/12)")
+        else:
+            R.ok("longo_semana", "1º longo da semana")
+        return
+    erros = []
+    slot = LONGOS.get(dia.weekday())
+    if not slot:
+        erros.append(f"{m.group(1)} não é dia de longo (quarta, sexta, sábado e domingo; Lucas 19/12)")
+    elif SUFIXO_LONGO[slot[1]] != m.group(2):
+        erros.append(f"{m.group(1)} é dia de longo {slot[1]} (pasta _{SUFIXO_LONGO[slot[1]]}), não _{m.group(2)}")
+    mesmo_dia = [o for o in outros if o[:10] == m.group(1)]
+    if mesmo_dia:
+        erros.append(f"outro longo no mesmo dia ({', '.join(mesmo_dia)})")
+    if len(outros) + 1 > MAX_LONGOS_SEMANA:
+        erros.append(f"{len(outros) + 1} longos na semana (máx. {MAX_LONGOS_SEMANA})")
+    for e in erros:
+        R.falha("longo_semana", e)
+    if not erros:
+        R.ok("longo_semana", f"longo {slot[1]} no dia certo; {len(outros) + 1} de {MAX_LONGOS_SEMANA} na semana")
+
+
+def checa_rotatividade(R, pasta, meta):
+    """19/12 (R27, R28): todo longo da grade nova grava meta.rotatividade = "alta" | "normal"; define o prazo dos cortes."""
+    rot = str((meta or {}).get("rotatividade") or "").strip().lower()
+    if rot in ROTATIVIDADES:
+        R.ok("rotatividade", rot)
+        return
+    nome = os.path.basename(os.path.normpath(pasta))
+    novo = nome[:10] >= GRADE4_DESDE or not re.match(r"\d{4}-\d{2}-\d{2}", nome)
+    (R.falha if novo else R.aviso)("rotatividade", f"meta.json sem 'rotatividade' válida ({rot or 'vazia'}): use alta ou normal "
+                                                    "(alta: cortes em até 3 dias; normal: em até 7)")
+
+
+def arquivos_longo(pasta, meta):
+    """Arquivos obrigatórios do longo. Nascido em inglês (08 a 19/12): upload.mp4 EN + upload_pt.mp4. Nascido em português
+    (desde 20/12): só upload.mp4 PT; o inglês vai como faixa de áudio (faixa_en.mp3, checa_faixa_en_longo)."""
+    base = ["upload.mp4", "meta.json", "fatos.md", "qa_claude.md", "capitulos.json"]
+    return base[:1] + ["upload_pt.mp4"] + base[1:] if idioma.nasce_en(pasta, meta) else base
+
+
+def checa_faixa_en_longo(R, pasta, meta):
+    """19/12 (Lucas, 09:46): "o vídeo feito em português e a gente tem áudio em inglês, faixa de áudio em inglês". Longo nascido
+    em PT precisa de faixa_en.mp3 (python3 kit/faixa_en.py WORK). Sem ela: FALHA, ou AVISO se meta.faixa_en_motivo explicar."""
+    if idioma.nasce_en(pasta, meta):
+        return
+    mot = str((meta or {}).get("faixa_en_motivo") or "").strip()
+    if os.path.exists(os.path.join(pasta, "faixa_en.mp3")):
+        R.ok("faixa_en", "faixa_en.mp3 presente (faixa de áudio EN do YouTube)")
+    elif mot:
+        R.aviso("faixa_en", f"sem faixa_en.mp3, motivo: {mot[:90]} (a próxima sessão refaz)")
     else:
-        R.ok("longo_semana", "1º longo da semana")
+        R.falha("faixa_en", "longo sem faixa_en.mp3: rode python3 kit/faixa_en.py <pasta> ou grave 'faixa_en_motivo' no meta.json")
+
+
+def checa_idioma_pt(R, pasta, meta):
+    """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos."""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
+    if not m or m.group(1) < idioma.VOLTA_PT:
+        return
+    lg = str((meta or {}).get("lang_audio") or "").lower()
+    if lg.startswith("en"):
+        R.falha("idioma", "lang_audio = en: desde 20/12 o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos (Lucas 19/12)")
+    elif lg == "pt":
+        R.ok("idioma", "português")
+    else:
+        R.aviso("idioma", "meta.json sem 'lang_audio': \"pt\" (dados.py separa as métricas por idioma)")
 
 
 def checa_longo(pasta, R=None):
@@ -342,7 +455,11 @@ def checa_longo(pasta, R=None):
     checa_longo_semana(R, pasta)
     if os.path.exists(os.path.join(pasta, "segurar.json")):
         R.falha("veto", "segurar.json presente: o Lucas vetou, não agendar")
-    for f in ["upload.mp4", "upload_pt.mp4", "meta.json", "fatos.md", "qa_claude.md", "capitulos.json"]:
+    try:
+        _m0 = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
+    except Exception:
+        _m0 = {}
+    for f in arquivos_longo(pasta, _m0):
         ok = os.path.exists(os.path.join(pasta, f))
         (R.ok if ok else R.falha)(f"arquivo:{f}", "" if ok else "faltando")
     (R.ok if os.path.exists(os.path.join(pasta, "avaliacao_gemini.md")) else R.aviso)(
@@ -363,7 +480,7 @@ def checa_longo(pasta, R=None):
         (R.ok if a else R.falha)(f"audio:{arq}", "tem trilha" if a else "sem áudio")
         dur = float(info.get("format", {}).get("duration", 0)); durs[arq] = dur
         lo, hi = L["duracao"]
-        (R.ok if lo <= dur <= hi else R.falha)(f"duracao:{arq}", f"{dur:.0f} s ({dur / 60:.1f} min; longo = {lo / 60:.0f} a {hi / 60:.0f} min)")
+        (R.ok if lo <= dur <= hi else R.falha)(f"duracao:{arq}", f"{dur:.0f} s ({dur / 60:.1f} min; longo = {lo / 60:g} a {hi / 60:g} min)")
         if arq == "upload.mp4" and a:
             lufs, pk = loudness(pa)
             if lufs is not None:
@@ -410,16 +527,23 @@ def checa_longo(pasta, R=None):
     (R.ok if str(meta.get("melhoria_aplicada", "")).strip() else R.falha)("melhoria_aplicada", "ok" if str(meta.get("melhoria_aplicada", "")).strip() else "meta.json sem 'melhoria_aplicada'")
     if str(meta.get("formato", "")) not in ("longo", "long"):
         R.falha("formato", "meta.json sem \"formato\": \"longo\" (separa as métricas de longo e de short)")
+    checa_marca_clube(R, meta)
+    checa_rotatividade(R, pasta, meta)
     if idioma.nasce_en(pasta, meta):
         checa_idioma_en(R, pasta, meta)
-    # horário: slot do longo da grade (terça 11:00 LC, sexta 13:00 LH, domingo 11:00 LK; 1 h antes no horário de verão dos EUA)
+    else:
+        checa_faixa_en_longo(R, pasta, meta)
+        checa_idioma_pt(R, pasta, meta)
+    # horário: slot do longo da grade (19/12: quarta dark, sexta animação, sábado 3D, domingo curta, 11:00;
+    # antes: terça 11:00 LC com o ajuste do horário de verão dos EUA)
     h = meta.get("horario_sugerido") or meta.get("horario")
     if h:
         try:
             dt = datetime.fromisoformat(str(h).replace("Z", "+00:00"))
             lg = slot_longo(dt)
             hm = dt.strftime("%H:%M")
-            ok_h = bool(lg and lg[0] == hm and {"original_C": "LC", "original_H": "LH", "compilado": "LK"}.get(lg[1]) == tipo)
+            _suf = {"original_C": "LC", "original_H": "LH", "compilado": "LK", **SUFIXO_LONGO}
+            ok_h = bool(lg and lg[0] == hm and _suf.get(lg[1]) == tipo)
             (R.ok if ok_h else R.falha)("horario", f"{hm} ({'slot do longo ' + tipo if ok_h else 'fora da grade dos longos (guardrails.LONGOS): ' + str(lg)})")
         except Exception:
             R.aviso("horario", f"não entendi '{h}'")
@@ -471,7 +595,7 @@ def checa_longo(pasta, R=None):
         try:
             import contrato_roteiro as _cr
             R_ = json.load(open(rp, encoding="utf-8"))
-            cf, cw, co = _cr.checa(R_, None, tipo[-1], "en")
+            cf, cw, co = _cr.checa(R_, None, tipo[-1], "en" if idioma.nasce_en(pasta, meta) else "pt")
             for x in cf:
                 R.falha("contrato_longo", x[:200])
             for x in cw:
@@ -517,6 +641,28 @@ def checa_fixado_por_rede(R, meta):
             R.falha("fixado_por_rede", "comentario_fixado e comentario_fixado_pt são iguais: escreva cada um no idioma da rede (AN6)")
         else:
             R.ok("fixado_por_rede", "EN e PT diferentes")
+
+
+def checa_corte_apos_longo(R, pasta, meta):
+    """19/12 (42 §1.3 regra 5): pasta de corte (AAAA-MM-DD_K<n>, com corte.json) só publica depois do longo de origem público.
+    FALHA se o horário do corte não for depois do horário do longo (meta.json do longo na mesma fila)."""
+    cj = os.path.join(pasta, "corte.json")
+    if not re.search(r"_K\d+$", os.path.basename(os.path.normpath(pasta))) or not os.path.exists(cj):
+        return
+    try:
+        import cortes as _ct
+        longo = json.load(open(cj, encoding="utf-8")).get("longo")
+        ml = json.load(open(os.path.join(os.path.dirname(os.path.abspath(pasta)), longo, "meta.json"), encoding="utf-8"))
+    except Exception as e:
+        R.aviso("corte_apos_longo", f"não achei o meta.json do longo de origem: {type(e).__name__}")
+        return
+    hc, hl = (meta or {}).get("horario_sugerido") or (meta or {}).get("horario"), ml.get("horario_sugerido") or ml.get("horario")
+    if not hc or not hl:
+        R.aviso("corte_apos_longo", "sem horário no meta do corte ou do longo")
+    elif _ct.antes_do_longo(hc, hl):
+        R.falha("corte_apos_longo", f"o corte ({hc}) sai antes do longo {longo} ({hl}): o 1º corte só depois do longo público")
+    else:
+        R.ok("corte_apos_longo", f"depois do longo {longo}")
 
 
 def checa_aval(R, pasta, pilar, meta, raiz=None):
@@ -586,6 +732,18 @@ def checa_bloco_idioma(R, pasta, meta):
 
 def checa(pasta, pilar=None):
     R = Res()
+    # Guardrail semanal (kit/guardrail.py, 19/12): com dados/trava_semanal.json (N3), segura só NOVIDADE (meta.novidade).
+    # Cortes, extras e longo do calendário sem novidade nunca são travados: a publicação diária não para (R26).
+    try:
+        import guardrail as _semanal
+        _mp = os.path.join(pasta, "meta.json")
+        _meta_trava = json.load(open(_mp, encoding="utf-8")) if os.path.exists(_mp) else {}
+        _trava, _motivo = _semanal.checa_trava(_meta_trava, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    except Exception as _e:
+        _trava, _motivo = False, ""
+        R.aviso("semanal_trava", f"não consegui ler a trava semanal: {_e}")
+    if _trava:
+        R.falha("semanal_reprovado", _motivo)
     nome = os.path.basename(os.path.normpath(pasta))
     if eh_longo(pasta):
         return checa_longo(pasta, R)       # portão do longo (09/12): 16:9, 8 a 12 min, licenças, capítulos
@@ -680,6 +838,9 @@ def checa(pasta, pilar=None):
     com = meta.get("comentario_fixado", "")
     (R.ok if com else R.falha)("comentario_fixado", com or "vazio")
     checa_fixado_por_rede(R, meta)
+    checa_marca_clube(R, meta)          # 19/12: futebol liberado, escudo e rosto de jogador em arte não
+    checa_idioma_pt(R, pasta, meta)     # 19/12: vídeo em português em todas as redes
+    checa_corte_apos_longo(R, pasta, meta)
     texto = " ".join([tit, desc, com]).lower()
     for g in GENERICOS:
         if g in texto:
@@ -787,8 +948,9 @@ def checa(pasta, pilar=None):
     _en = idioma.nasce_en(pasta, _m)
     if _en:
         checa_idioma_en(R, pasta, _m)
-    # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante QUE NASCERAM EM PT)
-    if _dm and _dm.group(1) >= "2026-12-06" and not _en:
+    # faixa em inglês (Lucas, 05/12: obrigatória; vale para vídeos de 06/12 em diante QUE NASCERAM EM PT).
+    # 19/12 (Lucas, 09:46): o inglês fica só como faixa de áudio dos LONGOS; short nascido em PT desde 20/12 não pede faixa EN.
+    if _dm and "2026-12-06" <= _dm.group(1) < idioma.VOLTA_PT and not _en:
         _mot = str(_m.get("faixa_en_motivo", "")).strip()
         if os.path.exists(os.path.join(pasta, "faixa_en.mp3")):
             R.ok("faixa_en", "faixa_en.mp3 presente")
