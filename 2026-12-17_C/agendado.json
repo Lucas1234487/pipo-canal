@@ -2,10 +2,14 @@
  "upload_sha256": "b3fd832d11c10a62522482719ac43d6fb9df22ce88f54c9bcda647a510785d44",
  "upload_pt_sha256": "e146ecaf831050580e57c1dee0cfe614de5c55ee139efd73afefefc9fd891937",
  "youtube": {
-  "via": "pendente_api",
-  "horario": "2026-12-17T12:07:00-03:00",
-  "video": "upload.mp4",
-  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia"
+  "via": "buffer_vigia_19-12",
+  "horario": "2026-12-19T10:55:00-03:00",
+  "video": "upload_pt.mp4",
+  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia",
+  "ids": {
+   "youtube": "6b26856bfdcc6cf3848a13ab"
+  },
+  "status": "agendado (buffer, vigia 19/12; limite 1 YT/dia)"
  },
  "ig_fb": {
   "publicado": false,
