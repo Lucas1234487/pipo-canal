@@ -24,4 +24,4 @@ Ele mandou 3 referências (camisetas de costas): nome gigante + imagem + ficha (
 Archivo Expanded (grotesca larga), Space Grotesk, IBM Plex Mono, Playfair Display, UnifrakturCook (gótica para citação), DM Serif Display, Bebas Neue, Barlow Condensed, Poppins. Ficam junto de cada pasta de estampas, com a licença.
 
 ## Primeira coleção
-`/mnt/project-files/pipopop/loja/estampas_aura_v2/` (pasta do projeto): AURA, HALO, HÉLIO (bootleg) e LUZ PRÓPRIA (serifada).
+`/mnt/project-files/pipopop/loja/estampas_aura_v2/` (pasta do projeto): AURA, HALO, HÉLIO (bootleg) e LUZ PRÓPRIA (serifada). O Lucas aprovou as 4 em 19/12 (13:02).
