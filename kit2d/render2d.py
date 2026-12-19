@@ -186,6 +186,8 @@ import tregua_h as _TR
 _TR.registra(B, BASE_SOMBRA)   # Trégua de Natal (H 16/12): bola_couro, bone_chao, lanterna_chao, fileira_luzes, soldados_miudos, foto_sepia, jornal_antigo, cartas_barbante, guardanapo_placar, barra_choco, lata_cigarros
 import central_h as _CH
 _CH.registra(B, BASE_SOMBRA)   # sala de defesa aérea (H 17/12): telefone_preto, fone_preto, treno_pin, radar, recorte_casa, icones_toque, linha_telefone
+import correio_h as _COH
+_COH.registra(B, BASE_SOMBRA)   # agência de correio 1914 (H 20/12): balanca_prato, saco_correio, carimbo_borracha, folha_selos, selo, cartaz_papel
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC
