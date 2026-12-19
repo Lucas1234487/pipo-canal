@@ -2,14 +2,22 @@
  "upload_sha256": "b3fd832d11c10a62522482719ac43d6fb9df22ce88f54c9bcda647a510785d44",
  "upload_pt_sha256": "e146ecaf831050580e57c1dee0cfe614de5c55ee139efd73afefefc9fd891937",
  "youtube": {
-  "via": "buffer_vigia_19-12",
-  "horario": "2026-12-19T10:55:00-03:00",
+  "via": "api_direta",
+  "id": "PwQoOyV-4JE",
+  "horario": "2026-12-19T12:03:05-03:00",
   "video": "upload_pt.mp4",
-  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia",
-  "ids": {
-   "youtube": "6b26856bfdcc6cf3848a13ab"
+  "status": "publico na hora (Buffer falhou 19/12 10:55: limite diario)",
+  "obs": "post com erro segue na fila do Buffer: NAO clicar em Retry",
+  "related_video": {
+   "feito": true,
+   "data": "2026-12-19",
+   "alvo": "hfZcknhtOLg (longo mais recente)"
   },
-  "status": "agendado (buffer, vigia 19/12; limite 1 YT/dia)"
+  "fixado": {
+   "feito": true,
+   "via": "api+chrome",
+   "data": "2026-12-19"
+  }
  },
  "ig_fb": {
   "publicado": false,
@@ -25,5 +33,20 @@
  "faixa_adicional_youtube": {
   "publicada": false,
   "motivo": "janela do Chrome"
+ },
+ "youtube_buffer_antigo": {
+  "via": "buffer_vigia_19-12",
+  "horario": "2026-12-19T10:55:00-03:00",
+  "video": "upload_pt.mp4",
+  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia",
+  "ids": {
+   "youtube": "6b26856bfdcc6cf3848a13ab"
+  },
+  "status": "agendado (buffer, vigia 19/12; limite 1 YT/dia)"
+ },
+ "janela": {
+  "1": "2026-12-19",
+  "2": "2026-12-19",
+  "4d": "2026-12-19"
  }
 }

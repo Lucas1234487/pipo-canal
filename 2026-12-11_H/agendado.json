@@ -18,8 +18,10 @@
   "video": "upload_pt.mp4"
  },
  "faixa_pt": {
-  "publicada": false,
-  "motivo": "espera Chrome; janela falhou: upload de arquivo pelo Chrome negado pelo classificador do modo auto (Undermining Oversight), 15/12 12:12"
+  "publicada": true,
+  "em": "2026-12-19",
+  "via": "chrome_studio",
+  "obs": "PT-BR titulo+descricao (API) + audio faixa_pt.mp3 (Studio)"
  },
  "stories": "nao agendado (economia)",
  "falhas": [
@@ -31,6 +33,11 @@
    "publicado": true,
    "via_final": "api_direta",
    "confirmado_em": "2026-12-13T10:25:00-03:00"
+  },
+  {
+   "rede": "facebook",
+   "erro": "reel com 0 a 3 plays (publicacao quebrada, passo 4c); nao republicado: Meta Business Suite deslogado no Chrome",
+   "em": "2026-12-19"
   }
  ],
  "youtube_buffer_antigo": {
@@ -39,5 +46,8 @@
   "horario": "2026-12-11T20:43:00-03:00",
   "status": "NAO agendado: Buffer LimitReachedError (YouTube max 3 posts/dia; longo + C + M ocupam)",
   "obs": "subir upload.mp4 pelo Studio (Chrome) com titulo/descricao EN do meta.json, depois faixa_pt e comentario fixado"
+ },
+ "janela": {
+  "3": "2026-12-19"
  }
 }

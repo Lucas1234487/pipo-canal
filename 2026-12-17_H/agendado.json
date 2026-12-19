@@ -6,7 +6,17 @@
   "id": "6b22d69e61e2a2aa1186a534",
   "horario": "2026-12-17T07:33:00-03:00",
   "video": "upload.mp4",
-  "status": "agendado (buffer, scheduled)"
+  "status": "agendado (buffer, scheduled)",
+  "related_video": {
+   "feito": true,
+   "data": "2026-12-19",
+   "alvo": "hfZcknhtOLg (longo mais recente)"
+  },
+  "fixado": {
+   "feito": true,
+   "via": "api+chrome",
+   "data": "2026-12-19"
+  }
  },
  "ig_fb": {
   "publicado": false,
@@ -20,7 +30,14 @@
   "status": "agendado (buffer, vigia 17/12)"
  },
  "faixa_adicional_youtube": {
-  "publicada": false,
-  "motivo": "janela do Chrome"
+  "publicada": true,
+  "em": "2026-12-19",
+  "via": "chrome_studio",
+  "obs": "PT-BR titulo+descricao (API) + audio faixa_pt.mp3 (Studio)"
+ },
+ "janela": {
+  "3": "2026-12-19",
+  "2": "2026-12-19",
+  "4d": "2026-12-19"
  }
 }
