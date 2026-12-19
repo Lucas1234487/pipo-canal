@@ -190,6 +190,8 @@ import correio_h as _COH
 _COH.registra(B, BASE_SOMBRA)   # agência de correio 1914 (H 20/12): balanca_prato, saco_correio, carimbo_borracha, folha_selos, selo, cartaz_papel
 import ceia_c as _CEC
 _CEC.registra(B, BASE_SOMBRA)   # mito do peru (C 20/12): frango_assado, parmesao, taca_vinho, lua_sono
+import biscoitos_m as _BM
+_BM.registra(B, BASE_SOMBRA)   # Papai Noel (M 20/12): prato_biscoitos, farelo_trilha
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC
