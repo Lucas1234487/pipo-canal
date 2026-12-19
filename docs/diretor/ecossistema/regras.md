@@ -116,6 +116,9 @@ O Lucas: "Tudo que eu falei ontem, se você não estava anotado, é regra... Se 
 
 Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas não existe de graça), e se a faixa de áudio em inglês vale também para os shorts.
 
+### Assinatura sonora da Pipo (chamada de 19/12, 12:51)
+- **R80.** A Pipo tem uma assinatura sonora, como o plim plim da Globo ou o tudum da Netflix: curta, fofa, fácil de lembrar e de reproduzir com a boca ou o corpo, para as pessoas imitarem. Toca no primeiro segundo de TODO short (os cortes dos longos e os extras), por cima do vídeo já rolando, e quando a Pipo aparece no fundo do vídeo. Nos longos pode entrar também. Os shorts continuam saindo dos longos. Opções em `/mnt/project-files/pipopop/previas/som/` (pasta do projeto), para o Lucas escolher. [aberto: escolha do som; depois vira trava no portão]
+
 ## 2. Quadro: decidido e aberto
 
 | Assunto | Situação | Decisão ou pendência |
@@ -141,6 +144,7 @@ Dúvidas levadas a ele em 19/12: dropshipping (citado no texto de 18/12, mas nã
 | Amostra do guia | decidido (09:46) | pasta pública do Drive (R78) |
 | Dropshipping | aberto | citado em 18/12; não existe de graça; perguntado em 19/12 |
 | Faixa EN nos shorts | aberto | perguntado em 19/12 |
+| Assinatura sonora | aberto | 5 opções geradas em 19/12; o Lucas escolhe |
 | E-book | decidido em linhas gerais (04:10) | amostra grátis por comentário, completo pago; plataforma aberta |
 | Guardrail semanal | aberto | `kit/guardrail.py` (outra frente) |
 | Higgsfield grátis | aberto | reproduzir com ferramentas grátis (04:13) |
