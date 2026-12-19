@@ -82,3 +82,13 @@ Link: https://www.youtube.com/watch?v=8XAN_LmliG0&t=628s
 "Das três vozes, assim, eu acho que tem que ser melhor escrito o roteiro para adaptar essas vozes. Por exemplo, quando falou Empire State ficou ruim, né, em português. Não ficou Empire State, ficou Imperi State. Né? Ficou feio. Eu acho que isso tem que ser adaptado. E a questão do. E também tem que ser um pouquinho mais rápida essa voz, né? De todos ali. Mas ficou bom, boas vozes. Mas eu ainda prefiro as do Ed, tá? Mas se for a opção do Kokoro, pode usar também. Não tem problema misturar essas vozes todas aí." (13:03; "do Ed" entendido como as vozes do edge-tts)
 
 "Decidido Q110_inv100_x1.5" (14:32, som da Pipo)
+
+## 19/12, 15:02 a 15:04 (texto, literal)
+
+"Tem que ser melhor, as cenas épicas dos vídeos, quando produzidos, devem também ser estampa
+
+E as estampas não estão modernas"
+
+"Algo bem próximo do Streetwear e um poucodo Bootleg" (com 3 imagens de referência)
+
+"Pesquise sobre os estilo que mandei também"

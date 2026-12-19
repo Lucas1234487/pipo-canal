@@ -123,6 +123,7 @@ Dúvidas levadas a ele em 19/12 e respondidas na chamada: dropshipping só quand
 - **R82.** Por enquanto a loja é só estampa sob demanda, sem estoque e sem custo. O dropshipping entra quando começar a ter venda (19/12, 12:57). [Diretor; gatilho: primeira venda registrada]
 - **R83.** Todo vídeo tem cenas grandiosas, bonitas mesmo, com efeitos especiais no nível mais alto que der sem gastar nada, em qualquer estilo (19/12, 13:01). Ficam posicionadas para segurar a pessoa: pelo menos uma no começo e uma no meio. Essas cenas são candidatas naturais a corte para short. O longo marca os segundos em `meta.cenas_grandiosas_s`. [trava: `guardrails.checa_cenas_grandiosas`, AVISO]
 - **R84.** Narração (19/12, 13:03): o roteiro é escrito para a voz. Nome estrangeiro que a voz em português lê errado ("Empire State" saiu "Imperi State") ganha grafia falada em `kit/pronuncia.py`, ou a fala ganha o campo "fala" no roteiro; a legenda mantém a grafia certa. Todas as vozes saem um pouco mais rápidas (`tts.VELOCIDADE_EXTRA`, +8 pontos). O Lucas prefere as vozes do edge: elas são o padrão, o Kokoro fica de reserva e pode ser escolhido por vídeo ("tts": "kokoro"); misturar vozes entre vídeos pode. [trava: `kit/tts.py`, `kit/pronuncia.py`]
+- **R85.** Toda cena épica (grandiosa, R83) de vídeo produzido também vira estampa, e as estampas seguem o estilo streetwear com um pouco de bootleg (19/12, 15:02: "as cenas épicas dos vídeos, quando produzidos, devem também ser estampa. E as estampas não estão modernas"; "Algo bem próximo do Streetwear e um poucodo Bootleg"). Guia e pesquisa em `docs/diretor/ecossistema/estampas_estilo.md`. As linhas B e C (R08) ficam para miniatura, cartela e capa. [Diretor]
 
 ## 2. Quadro: decidido e aberto
 
@@ -144,7 +145,8 @@ Dúvidas levadas a ele em 19/12 e respondidas na chamada: dropshipping só quand
 | Gasto | decidido (04:03) | tudo grátis, sem exceção |
 | Estilo do 3D | decidido (19/12, 13:00) | favoritos: papercraft isométrico, voxel, toon com contorno; repertório amplo, o tema escolhe (R19) |
 | Estética (paleta, letras) | decidido (19/12, 13:00) | linhas B e C; estilo do tema quando pedir (R08) |
-| Cenas grandiosas | decidido (19/12, 13:01) | no começo e no meio, efeitos sem custo (R83) |
+| Cenas grandiosas | decidido (19/12, 13:01) | no começo e no meio, efeitos sem custo (R83); cada uma vira estampa (R85) |
+| Estilo das estampas | decidido (19/12, 15:02) | streetwear com um pouco de bootleg (R85, estampas_estilo.md) |
 | Voz da narração | decidido (19/12, 13:03) | edge primeiro, Kokoro de reserva, misturar pode, +8 pontos de velocidade, pronúncia ajustada (R84) |
 | Contas e loja | aberto | passo a passo entregue em 19/12 (pipopop/contas na pasta do projeto); contas são abertas por ele |
 | Amostra do guia | decidido (09:46) | pasta pública do Drive (R78) |

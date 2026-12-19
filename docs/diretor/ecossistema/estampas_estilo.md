@@ -1,0 +1,27 @@
+# Estampas do PipoPop: estilo streetwear (19/12/2026)
+
+Pedido do Lucas (19/12, 15:02): "Tem que ser melhor, as cenas épicas dos vídeos, quando produzidos, devem também ser estampa. E as estampas não estão modernas." "Algo bem próximo do Streetwear e um pouco do Bootleg." (15:04) "Pesquise sobre os estilo que mandei também."
+Ele mandou 3 referências (camisetas de costas): nome gigante + imagem + ficha (bootleg), frase serifada em blocos abraçando uma gravura P&B, e "AURA" em grotesca vermelha com repetição em contorno, figura P&B em retícula, citação curta e bloco de texto miúdo. Delas copiamos só layout e linguagem visual, nunca personagem, marca, texto ou tema.
+
+## Regra
+1. Toda cena épica (grandiosa) de vídeo produzido também vira estampa (R85). A estampa nasce de um quadro do vídeo (R48).
+2. Estilo padrão: streetwear gráfico de costas, com um pouco de bootleg. As linhas B e C ficam para miniatura, cartela e capa; a camiseta segue este guia.
+3. Três esquemas, escolha pelo tema:
+   - **Palavra-título:** palavra gigante em grotesca pesada e larga, repetida embaixo só em contorno; figura P&B em retícula por cima; citação curta em itálico ou gótica acima; bloco de texto miúdo justificado embaixo que ensina o tema; 1 cor de destaque.
+   - **Bootleg:** nome grande + subtítulo, figura recortada no meio, fichas técnicas em volta (como carta de colecionável), barras e números; cara de merch de turnê dos anos 90 relida hoje.
+   - **Serifada:** frase em serifa clássica em blocos dos dois lados da gravura, palavra-fecho grande embaixo.
+4. Costas grandes, frente com detalhe pequeno no peito. Camiseta oversized, preta ou creme. 2 a 3 cores de tinta no máximo, tinta clara em tecido escuro e escura em tecido claro.
+5. A Pipo é easter egg minúsculo (pipoca), a @pipopop pequena. Frases nossas, curtas, que um jovem vestiria. Fato escrito na estampa só com 3 fontes.
+6. Arquivo de impressão: PNG transparente 4500x5400 a 300 dpi, retícula em pontos reais. Teste reduzindo a 10%: se não se lê, refazer.
+
+## O que a pesquisa mostrou
+- **Bootleg rap tee:** nasceu como camiseta não oficial vendida na porta de shows nos EUA dos anos 90, com colagem, capas exageradas e impressão barata; hoje é peça de colecionador e virou referência de merch oficial e de camiseta personalizada. Fontes: [Highsnobiety, linha do tempo do rap tee](https://highsnobiety.com/p/rap-tee-timeline); [inkl/The Guardian, "the 90s hip hop t-shirt is back with a twist"](https://www.inkl.com/news/the-90s-hip-hop-t-shirt-is-back-with-a-twist); oferta ampla de "bootleg rap tee" como serviço de design hoje (ex.: [Fiverr](https://fiverr.com/mxherr/design-a-professional-90s-vintage-style-bootleg-rap-tshirt)).
+- **Streetwear gráfico:** arte grande nas costas com frente limpa lê como design intencional; slogan curto (até 5 palavras) em fonte pesada; 2 a 3 cores; oversized em malha pesada; alto contraste funciona melhor no feed. Fontes: [Printful](https://www.printful.com/blog/streetwear-design-ideas), [Printify](https://printify.com/blog/streetwear-fashion-trends/), [Gelato](https://www.gelato.com/custom-streetwear).
+- **Retícula (halftone):** pontos simulam tons de uma foto com uma cor só de tinta, o que barateia e dá a cara de impresso; pede imagem em alta resolução (300 dpi) e contraste tinta/tecido. Fontes: [Custom Ink](https://www.customink.com/help_center/what-is-halftone-printing), [RushOrderTees](https://www.rushordertees.com/help-center/halftone-printing/), [Ninja Transfers](https://ninjatransfers.com/pages/how-to-halftone-graphics).
+- **Não confirmado com 3 fontes:** a serifa "abraçando" a gravura como tendência nomeada. Seguimos a referência do Lucas, sem dado de mercado.
+
+## Fontes de letra (todas livres para uso comercial, OFL)
+Archivo Expanded (grotesca larga), Space Grotesk, IBM Plex Mono, Playfair Display, UnifrakturCook (gótica para citação), DM Serif Display, Bebas Neue, Barlow Condensed, Poppins. Ficam junto de cada pasta de estampas, com a licença.
+
+## Primeira coleção
+`/mnt/project-files/pipopop/loja/estampas_aura_v2/` (pasta do projeto): AURA, HALO, HÉLIO (bootleg) e LUZ PRÓPRIA (serifada).
