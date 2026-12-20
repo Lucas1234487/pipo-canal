@@ -3,13 +3,15 @@
  "upload_pt_sha256": "1e2b4c296ed80446740998e5066f6be8161c66e2d3e6e79da862c54feb1e03d0",
  "youtube": {
   "via": "buffer_vigia_19-12",
+  "id": "ND5X91kNzq8",
   "horario": "2026-12-20T12:13:00-03:00",
   "video": "upload.mp4",
-  "motivo": "janela 17/12 perdida: API do YouTube pelo Python bloqueada por inspeção TLS da rede (CA local sem 'Basic Constraints critical'; curl: CRYPT_E_NO_REVOCATION_CHECK) e Claude in Chrome sem a extensão conectada (2 tentativas), 12:02-12:05. Antes: Buffer com limite de 1 post de YouTube por dia",
-  "ids": {
-   "youtube": "6b26857d31210491e3473d20"
-  },
-  "status": "agendado (buffer, vigia 19/12; limite 1 YT/dia)"
+  "status": "publico (conferido pela API na janela 20/12)",
+  "fixado": {
+   "feito": true,
+   "comment_id": "UgzCerddaNmRaq_s2hJ4AaABAg",
+   "convite_inscricao": true
+  }
  },
  "ig_fb": {
   "publicado": false,
@@ -23,14 +25,23 @@
   "status": "agendado (buffer, vigia 17/12)"
  },
  "faixa_adicional_youtube": {
-  "publicada": false,
-  "motivo": "janela do Chrome"
+  "publicada": true,
+  "em": "2026-12-20",
+  "via": "chrome_studio",
+  "faixa": "faixa_pt.mp3"
  },
  "falhas": [
   {
    "rede": "youtube",
    "erro": "na fila do Buffer para 20/12 12:13 com upload.mp4 (EN) em dia de bloco PT; conferir se o Buffer publica (limite diario)",
-   "em": "2026-12-19"
+   "em": "2026-12-19",
+   "publicado": true,
+   "confirmado_em": "2026-12-20T13:20:00-03:00"
   }
- ]
+ ],
+ "janela": {
+  "1": "2026-12-20",
+  "3": "2026-12-20",
+  "2": "2026-12-20"
+ }
 }
