@@ -1,0 +1,1900 @@
+{
+ "pilar": "H",
+ "duracao_s": 45.85,
+ "legenda_cores": {
+  "ativa": "#FFD61E",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "nota": "MESTRE PT: falas âncora em português; texto_tela com pt em destaque (en só de referência). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4%), lead 0,15 e as pausas do roteiro; reancorar inicio/fim/em no timing.json (PT) depois do tts. IMPARCIALIDADE (cartão spot-the-clue): T6/T7/T8 = mesma câmera, mesma duração, mesma posição do suspeito, mesmo gesto da Pipo; no T9 o pan é constante e os 3 objetos (presente C, pano B, saco de gelo A) têm o mesmo tamanho; o cupom 20:14 é desenhado no objeto (NÃO é texto_tela), letra pequena, legível só pausando, sem zoom/brilho/som; música sem acento no T9. Pano e presente JÁ aparecem no T2 (20h); o saco de gelo NÃO. Lugares da biblioteca (misto_cen): sala_natal, rua, cozinha, quarto. Netos de pé atrás da mesa da ceia, lado a lado, mesma escala (se a mesa tapar demais, o produtor sobe os 3 juntos, nunca um só). Pintinho enorme (0,55) sempre AO LADO da Pipo; a asa em leque cobre a Pipo sem o corpo encostar. Centro livre, sem barras nem molduras. Cores dos cartões: A amarelo #F2C14E, B laranja #E8792A, C roxo #7A4FC8.",
+ "cast": [
+  {
+   "id": "vovo",
+   "nome": "Vovó (fictícia, a mesma do ep. 1)",
+   "especie": "humano",
+   "idade": "idoso",
+   "escala_base": 0.95,
+   "roupa": "base elenco vovo_turbo (pele escura, coque branco) SEM óculos escuros: óculos de leitura na ponta do nariz, vestido azul #2747C9, avental vermelho",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "bruna",
+   "nome": "A · Bruna (fictícia)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "pele clara, cabelo castanho liso em coque baixo, regata amarela #F2C14E, calça jeans; calma, sorriso prestativo",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "davi",
+   "nome": "B · Davi (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "pele escura, cabelo crespo curto, camiseta laranja #E8792A, bermuda cinza; calmo, mãos nos bolsos",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "katia",
+   "nome": "C · Kátia (fictícia)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "pele média, cabelo preto liso chanel, óculos redondos, blusa roxa #7A4FC8, saia preta; calma",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho (o do arco, agora enorme)",
+   "especie": "bicho",
+   "escala_base": 0.55,
+   "roupa": "bicho galinha (kit2d/bicho.py) amarelo #FFD84A, bico laranja; nunca bica, nunca em sofrimento",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "PIPOCA do mesmo tamanho da espiga (desde o M de hoje), chapéu de detetive (chapeu_detetive), lupa (segura='lupa')",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 2.58,
+   "fala": "O vento não quebrou a bola de vidro da sua vó.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "ventilador",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.72
+     },
+     "estado": "ventilador de mesa (ceia_m) LIGADO, girando, num banquinho ao lado da árvore, apontado para ela"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.86
+     },
+     "pose": "de joelhos ao pé da árvore, mãos no rosto",
+     "expressao": "chocada: olhos arregalados, boca aberta",
+     "olhar": "cacos"
+    },
+    {
+     "id": "cacos",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.88
+     },
+     "estado": "cacos dourados da bola de vidro antiga no tapete, com o ganchinho de metal solto"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.95
+     },
+     "pose": "em pé, pescoço esticado, um olho só virado para a Pipo",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.95
+     },
+     "pose": "segura a lupa erguida para os cacos (segura='lupa', lupa_lado -1)",
+     "expressao": "concentrada, olho apertado",
+     "olhar": "cacos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "QUEM QUEBROU A BOLA DA VOVÓ?",
+      "en": "WHO BROKE GRANDMA'S ORNAMENT?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "A",
+      "en": "A"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.27
+     }
+    },
+    {
+     "texto": {
+      "pt": "B",
+      "en": "B"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.27
+     }
+    },
+    {
+     "texto": {
+      "pt": "C",
+      "en": "C"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.27
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vidro_tilintar_leve",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T12 volta a este enquadramento)",
+   "foco_espectador": "terço do meio à esquerda: a vovó chocada diante dos cacos; o ventilador girando ao lado (a suspeita que a fala descarta)",
+   "pipo": {
+    "onde": "no chão, embaixo à direita, longe dos corpos",
+    "reacao": "ergue a lupa para os cacos, 'hmm'; o pintinho gigante a olha de lado (arco 3/3: ele a vigia como galinha vigia milho)"
+   },
+   "legenda": {
+    "y": 0.22,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 2.58,
+   "fim": 7.5,
+   "fala": "Era a mais antiga da árvore, da mãe dela. Às oito, estava inteira.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.35,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "20h, mesma luz quente",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "relogio",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.22
+     },
+     "estado": "relógio de parede (sala_vo) marcando 8:00"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "pose": "de pé, pendurando a bola num galho de baixo da árvore",
+     "expressao": "sorriso terno",
+     "olhar": "bola"
+    },
+    {
+     "id": "bola_vidro",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.62
+     },
+     "estado": "bola de vidro antiga INTEIRA, dourada com purpurina, pendurada no galho de baixo"
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.14,
+      "y": 0.76
+     },
+     "estado": "presente embrulhado em papel roxo de estrelinhas, etiqueta 'DA KÁTIA', debaixo da árvore, SEM destaque (já está lá às 20h)"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "fundo",
+     "camada": 3.5,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.7
+     },
+     "estado": "pano de prato listrado de laranja no encosto de uma cadeira ao lado da árvore, SEM destaque (já está lá às 20h)"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "pose": "dá um passo atrás da Pipo",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.97
+     },
+     "pose": "atravessa o chão na ponta dos pés com a lupa",
+     "expressao": "concentrada",
+     "olhar": "bola_vidro",
+     "movimento": {
+      "de": {
+       "x": 0.92,
+       "y": 0.97
+      },
+      "para": {
+       "x": 0.88,
+       "y": 0.97
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VÉSPERA DE NATAL · 20H",
+      "en": "CHRISTMAS EVE · 8 PM"
+     },
+     "em": 2.68,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "tique_relogio",
+     "em": 2.68
+    }
+   ],
+   "liga_com": "mesma sala, mais perto da árvore; a bola dos cacos do T1 aparece inteira no mesmo galho",
+   "foco_espectador": "terço do meio à esquerda: a bola inteira na mão da vovó (o presente e o pano estão no fundo, sem destaque, mesmo peso de cenário)",
+   "pipo": {
+    "onde": "no chão, embaixo à direita",
+    "reacao": "anda na ponta dos pés com a lupa; o pintinho a segue um passo atrás"
+   },
+   "legenda": {
+    "y": 0.28,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.5,
+   "fim": 9.87,
+   "fala": "Mas às nove, só cacos no tapete.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.6,
+    "x": 0.25,
+    "y": 0.75
+   },
+   "lugar": "sala_natal",
+   "luz": "21h, mesma luz",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "cacos",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.22,
+      "y": 0.8
+     },
+     "estado": "cacos dourados no tapete (mesmo desenho do T1) e o ganchinho solto"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.86
+     },
+     "pose": "entra pela direita e congela, mãos no ar",
+     "expressao": "chocada",
+     "olhar": "cacos",
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.86
+      },
+      "para": {
+       "x": 0.4,
+       "y": 0.86
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.92
+     },
+     "pose": "encosta a lupa num caco",
+     "expressao": "concentrada",
+     "olhar": "cacos"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 8.3
+    }
+   ],
+   "liga_com": "corte seco do galho (T2) para o tapete, no mesmo lugar da árvore",
+   "foco_espectador": "terço de baixo à esquerda: os cacos",
+   "pipo": {
+    "onde": "no chão, à esquerda dos cacos, longe da vovó",
+    "reacao": "encosta a lupa num caco, 'hmm' (mesmo gesto que fará em tudo)"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T4",
+   "inicio": 9.87,
+   "fim": 13.79,
+   "fala": "Então a vovó cobriu o peru: ninguém ceia antes de saber quem foi.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.65,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "peru",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.58
+     },
+     "estado": "peru da ceia na travessa, sendo coberto por um pano de mesa branco que a vovó joga por cima"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 8.5,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.86
+     },
+     "pose": "joga o pano sobre o peru e cruza os braços",
+     "expressao": "brava, sobrancelha baixa",
+     "olhar": "camera"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "pose": "estica o pescoço para o peru coberto",
+     "expressao": "decepcionado",
+     "olhar": "peru"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.97
+     },
+     "pose": "ajeita o chapéu de detetive",
+     "expressao": "séria",
+     "olhar": "vovo"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "pano_whoosh",
+     "em": 10.47
+    }
+   ],
+   "liga_com": "a vovó sai dos cacos (T3) e vai até a mesa da ceia, à direita",
+   "foco_espectador": "terço do meio: a vovó de braços cruzados e o peru coberto (a ceia suspensa)",
+   "pipo": {
+    "onde": "no chão, embaixo à direita",
+    "reacao": "ajeita o chapéu, séria; o pintinho estica o pescoço para o peru"
+   },
+   "legenda": "topo"
+  },
+  {
+   "id": "T5",
+   "inicio": 13.79,
+   "fim": 15.82,
+   "fala": "Só que os três netos têm álibi.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.86
+     },
+     "pose": "de pé, de costas para a câmera em 3/4, braços cruzados, encarando os netos",
+     "expressao": "brava",
+     "olhar": "bruna"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "'não fui eu' (mesma cara séria para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "'não fui eu' (mesma cara séria para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "'não fui eu' (mesma cara séria para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.97
+     },
+     "pose": "atrás da Pipo, segue com a cabeça",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.97
+     },
+     "pose": "passa a lupa na frente dos 3, um por um, mesmo tempo em cada",
+     "expressao": "concentrada",
+     "olhar": "bruna",
+     "movimento": {
+      "de": {
+       "x": 0.64,
+       "y": 0.97
+      },
+      "para": {
+       "x": 0.88,
+       "y": 0.97
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A",
+      "en": "A"
+     },
+     "em": 13.89,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.27
+     }
+    },
+    {
+     "texto": {
+      "pt": "B",
+      "en": "B"
+     },
+     "em": 13.89,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.27
+     }
+    },
+    {
+     "texto": {
+      "pt": "C",
+      "en": "C"
+     },
+     "em": 13.89,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.27
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a câmera abre do peru coberto para a sala inteira; os 3 netos no mesmo lugar do T1",
+   "foco_espectador": "terço do meio: os 3 netos lado a lado, com A/B/C, mesmo tamanho",
+   "pipo": {
+    "onde": "no chão, embaixo, andando da esquerda para a direita",
+    "reacao": "passa a lupa na frente de A, B e C com o mesmo tempo em cada"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 15.82,
+   "fim": 21.78,
+   "fala": "A, Bruna: foi comprar gelo. Pegou fila até quase nove, diz ela.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "rua",
+   "luz": "noite de véspera, rua com pisca-pisca nas casas",
+   "elementos": [
+    {
+     "id": "rua_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "rua à noite: porta de uma padaria sem nome nem marca, vitrine com pisca-pisca, fila de gente ao fundo (silhuetas)"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.8
+     },
+     "pose": "de pé na fila, segura um saco de gelo cheio de cubos",
+     "expressao": "calma, neutra (a mesma dos outros 2)",
+     "olhar": "camera"
+    },
+    {
+     "id": "saco_gelo_cheio",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.66
+     },
+     "estado": "saco plástico transparente com cubos de gelo, cheio, na mão da Bruna (a alegação dela)"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "espia ao fundo, atrás da Pipo, só cabeça e pescoço à vista (igual nos 3 álibis)",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.96
+     },
+     "pose": "entra pelo canto de baixo à direita, ergue a lupa, aperta o olho (gesto IDÊNTICO nos 3 álibis)",
+     "expressao": "concentrada",
+     "olhar": "saco_gelo_cheio",
+     "movimento": {
+      "de": {
+       "x": 0.95,
+       "y": 0.96
+      },
+      "para": {
+       "x": 0.88,
+       "y": 0.96
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A · BRUNA, foi à padaria",
+      "en": "A · BRUNA, went to the bakery"
+     },
+     "em": 15.97,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.16
+     },
+     "cor": "#F2C14E"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 17.02
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   },
+   "liga_com": "corte seco, mesma câmera média parada e mesma duração dos outros 2 álibis (imparcialidade)",
+   "foco_espectador": "terço do meio: bruna e o objeto do álibi, na mão (mesmo peso nos 3)",
+   "pipo": {
+    "onde": "canto de baixo à direita, fora do corpo de quem fala",
+    "reacao": "ergue a lupa, aperta o olho, 'hmm' (idêntico nos 3; a cabeça do pintinho aparece atrás dela)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 21.78,
+   "fim": 27.73,
+   "fala": "B, Davi: na cozinha, lavando a louça. A hora toda, diz ele.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "cozinha",
+   "luz": "noite, luz branca da cozinha",
+   "elementos": [
+    {
+     "id": "cozinha_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "cozinha à noite: pia com louça empilhada, janela escura"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.8
+     },
+     "pose": "na pia, ensaboando um prato",
+     "expressao": "calma, neutra (a mesma dos outros 2)",
+     "olhar": "camera"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.6
+     },
+     "estado": "pano de prato listrado de laranja no ombro do Davi"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "espia ao fundo, atrás da Pipo, só cabeça e pescoço à vista (igual nos 3 álibis)",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.96
+     },
+     "pose": "entra pelo canto de baixo à direita, ergue a lupa, aperta o olho (gesto IDÊNTICO nos 3 álibis)",
+     "expressao": "concentrada",
+     "olhar": "pano_davi",
+     "movimento": {
+      "de": {
+       "x": 0.95,
+       "y": 0.96
+      },
+      "para": {
+       "x": 0.88,
+       "y": 0.96
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "B · DAVI, na louça",
+      "en": "B · DAVI, on dish duty"
+     },
+     "em": 21.93,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.16
+     },
+     "cor": "#E8792A"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 22.98
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   },
+   "liga_com": "corte seco, mesma câmera média parada e mesma duração dos outros 2 álibis (imparcialidade)",
+   "foco_espectador": "terço do meio: davi e o objeto do álibi, na mão (mesmo peso nos 3)",
+   "pipo": {
+    "onde": "canto de baixo à direita, fora do corpo de quem fala",
+    "reacao": "ergue a lupa, aperta o olho, 'hmm' (idêntico nos 3; a cabeça do pintinho aparece atrás dela)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 27.73,
+   "fim": 33.69,
+   "fala": "C, Kátia: no quarto, embrulhando os presentes. A hora toda, diz ela.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "lugar": "quarto",
+   "luz": "noite, abajur do quarto",
+   "elementos": [
+    {
+     "id": "quarto_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "quarto à noite: cama com caixas, rolo de papel roxo de estrelinhas e fita"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.8
+     },
+     "pose": "sentada na cama, embrulhando uma caixa",
+     "expressao": "calma, neutra (a mesma dos outros 2)",
+     "olhar": "camera"
+    },
+    {
+     "id": "presente_embrulhando",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.72
+     },
+     "estado": "caixa sendo embrulhada em papel roxo de estrelinhas, rolo e fita ao lado"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "espia ao fundo, atrás da Pipo, só cabeça e pescoço à vista (igual nos 3 álibis)",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.96
+     },
+     "pose": "entra pelo canto de baixo à direita, ergue a lupa, aperta o olho (gesto IDÊNTICO nos 3 álibis)",
+     "expressao": "concentrada",
+     "olhar": "presente_embrulhando",
+     "movimento": {
+      "de": {
+       "x": 0.95,
+       "y": 0.96
+      },
+      "para": {
+       "x": 0.88,
+       "y": 0.96
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "C · KÁTIA, nos presentes",
+      "en": "C · KÁTIA, wrapping gifts"
+     },
+     "em": 27.88,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.16
+     },
+     "cor": "#7A4FC8"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "hmm_pipo",
+     "em": 28.93
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   },
+   "liga_com": "corte seco, mesma câmera média parada e mesma duração dos outros 2 álibis (imparcialidade)",
+   "foco_espectador": "terço do meio: katia e o objeto do álibi, na mão (mesmo peso nos 3)",
+   "pipo": {
+    "onde": "canto de baixo à direita, fora do corpo de quem fala",
+    "reacao": "ergue a lupa, aperta o olho, 'hmm' (idêntico nos 3; a cabeça do pintinho aparece atrás dela)"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 33.69,
+   "fim": 37.2,
+   "fala": "Às nove e cinco, a sala estava assim.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.22,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.8,
+     "y": 0.62
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "21h05, mesma luz quente",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "relogio",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.22
+     },
+     "estado": "relógio de parede (sala_vo) marcando 9:05"
+    },
+    {
+     "id": "cacos",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6.1,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "estado": "cacos dourados no tapete"
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6.2,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.79
+     },
+     "estado": "presente em papel roxo de estrelinhas, etiqueta 'DA KÁTIA', encostado nos cacos (pista falsa C)"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6.3,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.7
+     },
+     "estado": "pano de prato laranja no encosto da cadeira ao lado da árvore (pista falsa B)"
+    },
+    {
+     "id": "peru_coberto",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.58
+     },
+     "estado": "peru coberto com o pano de mesa branco"
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 7.1,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.6
+     },
+     "estado": "saco de gelo da Bruna na ponta da mesa, suando, com um cupom pequeno preso no nó: 'PADARIA · GELO · 20:14' (PISTA DECISIVA: letra pequena, legível só pausando; mesmo tamanho dos outros 2 objetos; sem zoom, brilho ou som)"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa, ao fundo, lado a lado",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa, ao fundo, lado a lado",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa, ao fundo, lado a lado",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "pose": "no meio do chão, lupa apontada para os cacos (não para um objeto)",
+     "expressao": "concentrada",
+     "olhar": "cacos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "21H05",
+      "en": "9:05 PM"
+     },
+     "em": 33.79,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "volta à sala; a câmera atravessa da árvore à ponta da mesa em velocidade CONSTANTE (~1 s por objeto)",
+   "foco_espectador": "o olho corre da esquerda (árvore, presente) para o meio (cadeira, pano) e a direita (mesa, saco de gelo), com o mesmo tempo em cada; o cupom 20:14 é o detalhe de rever, sem destaque",
+   "pipo": {
+    "onde": "no chão, no centro, longe dos corpos",
+    "reacao": "lupa nos cacos, mesmo gesto de sempre; não olha nenhum dos 3 objetos"
+   },
+   "legenda": {
+    "y": 0.26,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 37.2,
+   "fim": 41.51,
+   "fala": "Uma das três histórias não fecha. E a prova aparece no vídeo.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.86
+     },
+     "pose": "de pé, braços cruzados",
+     "expressao": "séria, olha os 3 por igual",
+     "olhar": "davi"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.54,
+      "y": 0.97
+     },
+     "pose": "abaixa a cabeça até a Pipo e a olha de lado, um olho só (como a galinha do arco 1 olhava milho)",
+     "expressao": "olhar fixo de galinha",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.96
+     },
+     "pose": "engole seco e sai na ponta dos pés para a borda direita",
+     "expressao": "assustada",
+     "olhar": "pintinho",
+     "movimento": {
+      "de": {
+       "x": 0.82,
+       "y": 0.96
+      },
+      "para": {
+       "x": 0.9,
+       "y": 0.96
+      },
+      "velocidade": "lenta",
+      "easing": "entra"
+     }
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "gole_pipo",
+     "em": 38.7
+    }
+   ],
+   "liga_com": "a câmera abre do pan para o enquadramento do quadro 0 (sem a vovó de joelhos)",
+   "foco_espectador": "terço de baixo à direita: o pintinho gigante encarando a Pipo (o caso fica com os 3 netos lado a lado no meio)",
+   "pipo": {
+    "onde": "no chão, embaixo à direita, ao lado do pintinho (sem encostar)",
+    "reacao": "engole seco e tenta fugir na ponta dos pés (arco: ela teme ser comida, como no arco 1)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 41.51,
+   "fim": 44.22,
+   "fala": "Então: Bruna, Davi ou Kátia?",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.86
+     },
+     "pose": "de pé, braços cruzados",
+     "expressao": "séria",
+     "olhar": "camera"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "olham para a câmera, um de cada vez, na ordem A, B, C (mesmo tempo)",
+     "olhar": "camera"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "olham para a câmera, um de cada vez, na ordem A, B, C (mesmo tempo)",
+     "olhar": "camera"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "olham para a câmera, um de cada vez, na ordem A, B, C (mesmo tempo)",
+     "olhar": "camera"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.97
+     },
+     "pose": "abre a asa direita como um leque por cima da Pipo (a asa cobre, o corpo não encosta); depois fecha os olhos e se acomoda, chocando",
+     "expressao": "satisfeito, olhos fechados",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.96
+     },
+     "pose": "some debaixo do leque de penas; um instante depois a lupa e os olhos saem entre as penas",
+     "expressao": "olhos arregalados -> relaxa",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "penas_whoosh_macio",
+     "em": 41.81
+    }
+   ],
+   "liga_com": "mesmo enquadramento do T10",
+   "foco_espectador": "terço do meio: os 3 netos (A, B, C) olhando a câmera; embaixo à direita, a asa cobrindo a Pipo",
+   "pipo": {
+    "onde": "no chão, embaixo à direita, debaixo da asa estendida do pintinho (ao lado do corpo dele)",
+    "reacao": "é coberta pela asa (o pintinho a protege em vez de bicar: fecho do arco 3, ela queria um amigo e ganhou uma mãe-galinha); espia com a lupa"
+   },
+   "legenda": {
+    "y": 0.22,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 44.22,
+   "fim": 45.85,
+   "fala": "Só uma coisa é certa:",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de véspera: luz quente da sala, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal à noite: parede azul-marinho, janela com lua (centro-alto), árvore de triângulos teal com estrela e presentes à esquerda (x ~0,21), chão a partir de y ~0,73"
+    },
+    {
+     "id": "ventilador",
+     "tipo": "objeto",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.72
+     },
+     "estado": "ventilador de mesa (ceia_m) LIGADO, girando, num banquinho ao lado da árvore, apontado para ela"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.75,
+      "y": 0.7
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral, travessa com peru e panetone"
+    },
+    {
+     "id": "vovo",
+     "tipo": "personagem",
+     "escala": 0.95,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.26,
+      "y": 0.86
+     },
+     "pose": "de joelhos ao pé da árvore, mãos no rosto",
+     "expressao": "chocada: olhos arregalados, boca aberta",
+     "olhar": "cacos"
+    },
+    {
+     "id": "cacos",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6.5,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.88
+     },
+     "estado": "cacos dourados no tapete"
+    },
+    {
+     "id": "bruna",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "davi",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "katia",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3.2,
+     "posicao": {
+      "x": 0.84,
+      "y": 0.72
+     },
+     "pose": "de pé, atrás da mesa da ceia, braços ao lado do corpo",
+     "expressao": "sério, neutro (o mesmo para os 3)",
+     "olhar": "vovo"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.95
+     },
+     "pose": "asa estendida em leque por cima da Pipo, olhos fechados, chocando; pisca no fim",
+     "expressao": "satisfeito",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.88,
+      "y": 0.95
+     },
+     "pose": "debaixo da asa, ergue a lupa para os cartões A/B/C, sobrancelha levantada; no último segundo salta de debaixo da asa: pula + pisca",
+     "expressao": "marota",
+     "olhar": "camera"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A    B    C",
+      "en": "A    B    C"
+     },
+     "em": 44.27,
+     "posicao": {
+      "x": "centro",
+      "y": 0.22
+     }
+    },
+    {
+     "texto": {
+      "pt": "Quem está mentindo?",
+      "en": "Who's lying?"
+     },
+     "em": 44.32,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "RESPOSTA AMANHÃ",
+      "en": "ANSWER TOMORROW"
+     },
+     "em": 44.52,
+     "posicao": {
+      "x": "centro",
+      "y": 0.3
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 45.69
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesma câmera, vovó de joelhos, ventilador, 3 netos), agora com a Pipo debaixo da asa e os cartões A/B/C",
+   "foco_espectador": "terço de cima: os 3 cartões A/B/C e a pergunta; embaixo à direita, a Pipo saindo da asa",
+   "pipo": {
+    "onde": "no chão, embaixo à direita (mesmo canto da assinatura), ao lado do corpo do pintinho",
+    "reacao": "ergue a lupa para os cartões, sobrancelha levantada",
+    "gesto_final": "pula e pisca (assinatura F6), com o estouro (chuva de pipoca + flash), saindo de debaixo da asa"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Só uma coisa é certa:' emenda em 'O vento não quebrou a bola de vidro da sua vó.'; mesmo enquadramento do T1 (vovó de joelhos diante dos cacos, ventilador, os 3 netos)"
+   },
+   "legenda": {
+    "y": 0.175,
+    "motivo": "produtor 21/12: faixa livre de rosto/objeto-pista entre a etiqueta/tarja e os rostos"
+   }
+  }
+ ]
+}

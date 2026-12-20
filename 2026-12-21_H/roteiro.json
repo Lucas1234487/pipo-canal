@@ -1,0 +1,237 @@
+{
+ "lang": "pt",
+ "pilar": "H",
+ "abertura": "A2",
+ "formato": "spot_the_clue",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Série (Spot the clue) = narrador fixo do canal (núcleo I2, exceção de 12/12): Antonio em PT, como no ep. 1 (13/12); vídeo nasce em PT desde 20/12 (Lucas 19/12). Faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py), o mesmo do ep. 1.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "pipopop (motor misto, kit2d/misto_cen.py) porque os 4 lugares do caso já existem nele: sala_natal (árvore, presentes, mesa da ceia com peru, janela) + rua, cozinha e quarto para os 3 álibis. Mesmo traço do C e do M de hoje (arco 3 da Pipo contínuo). Não uso quadro_investigacao: exigiria quadro de cortiça e cartões polaroide (o ep. 1 usou), e aqui os álibis viram cenas no lugar (explicação nunca vira slide, decupagem.md).",
+ "acessorio_pipo": "chapeu_detetive",
+ "acessorio_motivo": "o aval pede a Pipo detetive de lupa no fecho do arco; o chapéu de detetive já existe (usado no ep. 1 do Spot the clue) e a lupa é a de kit2d/biblioteca.py (segura='lupa'). A Pipo é PIPOCA desde o estouro do M de hoje (12:07), continuidade do arco.",
+ "lugar": "sala_natal (misto_cen, biblioteca fixa) como lugar principal: árvore com presentes à esquerda, mesa da ceia com peru à direita, janela com lua. Três cortes curtos, um por álibi, em lugares da mesma biblioteca: rua (A, porta da padaria), cozinha (B, pia), quarto (C, cama com papel de presente). Nenhum lugar novo. Adereços: ventilador_mesa e pisca (ceia_m), relogio_parede (sala_vo), panetone/peru (ceia_c); NOVOS pequenos: bola de vidro dourada antiga e cacos, saco de gelo com cupom, pano de prato, presente com etiqueta, papel de presente em rolo.",
+ "titulo": "Já sabe quem foi? Três álibis, uma mentira.",
+ "template_titulo": "nenhum",
+ "tema": "Spot the clue ep. 2 (parte 1): na véspera de Natal, a bola de vidro mais antiga da árvore da vovó aparece quebrada entre 20h e 21h. Três netos adultos, três álibis, um mente. A pista é um objeto com horário (cupom da padaria preso no saco de gelo, impresso 20:14), visto UMA vez, no fundo, sem destaque. Parte 2 (solução) no C de 22/12.",
+ "angulo": "Diferente do ep. 1 (neve sem pegada = 'trabalho lá fora que não deixou marca'): aqui os 3 suspeitos deixaram UM objeto cada na sala, e os 3 parecem culpa. Só um objeto tem relógio. O tipo que 'parece culpado' não é ninguém pela aparência: são o pano de prato perto da árvore (B) e o presente ao lado dos cacos (C), com o mesmo peso do saco de gelo (A).",
+ "motor_gancho": "descarta A e B, deixa C no ar (descarta o vento logo na 1ª fala; a lacuna 'quem foi' fica aberta entre 3 álibis que soam iguais)",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Misterio",
+  "#Desafio",
+  "#Natal"
+ ],
+ "pauta": {
+  "tema": "Spot the clue ep. 2: A bola de vidro da vovó (caso leve e doméstico, sem crime)",
+  "genero": "spot-the-clue",
+  "tendencia": {
+   "fonte": "reel 'Caso 06: O acampamento' de @apistaestaaqui enviado pelo Lucas em 11/12 (PAUTAS 12/12 b; aval 2026-12-21, linha H)",
+   "sinal": "17,6 mil curtidas em 1 dia, com comentários resolvendo o caso; o Lucas pediu o ep. 2 no próximo H livre. Limite honesto: o ep. 1 (13 e 14/12) ainda sem métrica em dados/metricas.jsonl."
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "spot-the-clue",
+  "modificador": null,
+  "pra_quem": "o amigo que se acha detetive e já disse 'foi o fulano' antes de ver a pista",
+  "pra_quem_manda": "o amigo que se acha detetive e já disse 'foi o fulano' sem ver a pista",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo (pipoca, chapéu de detetive) espia debaixo da asa do pintinho gigante e ergue a lupa na direção dos 3 cartões A/B/C, sobrancelha levantada; tela: 'Quem está mentindo?' + tarja pequena 'RESPOSTA AMANHÃ'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita",
+  "detalhe_rever": "no corte das 21h05 (fala 9), na ponta direita da mesa da ceia, o saco de gelo da Bruna tem um cupom da padaria preso no nó, impresso 20:14; a Bruna disse que pegou fila até quase nove. Aparece uma vez, no fundo, do mesmo tamanho e tempo que o pano de prato do Davi e o presente da Kátia.",
+  "culpado": "A",
+  "culpado_sorteio": "sorteado pelo Diretor (A). NUNCA na fala nem na tela; só aqui e em solucao.md.",
+  "pista_decisiva": "20:14",
+  "pista_decisiva_descricao": "cupom da padaria preso no nó do saco de gelo, com a hora '20:14' impressa (objeto + horário); 0 vezes na fala, 1 vez desenhada no objeto (fala 9)",
+  "pistas_falsas": {
+   "B": "pano de prato listrado de laranja (cor do Davi) pendurado no encosto da cadeira ao lado da árvore, a um passo dos cacos: parece que ele saiu da cozinha. Não fecha: pano não tem hora, e ele já está lá no plano das 20h (fala 2).",
+   "C": "presente com etiqueta 'DA KÁTIA', no mesmo papel do quarto dela, encostado nos cacos debaixo da árvore: parece que ela veio à árvore. Não fecha: presente não tem hora, e ele já está lá no plano das 20h (fala 2)."
+  },
+  "suspeitos": {
+   "A": 4.56,
+   "B": 4.56,
+   "C": 4.56
+  },
+  "suspeitos_nota": "tempo de tela INDIVIDUAL (corte do álibi de cada um, falas 6, 7, 8; 12 palavras cada, mesma câmera média parada, mesma duração). Nos planos de grupo (quadro 0, fala 5, 21h05 e final) os 3 estão juntos, lado a lado, mesma escala e mesma luz.",
+  "imparcialidade": "1 fala por suspeito, mesma estrutura ('X: onde, fazendo o quê. ..., diz ele/ela.'); o narrador não aponta, não absolve e não acusa; a pista e as 2 falsas aparecem no MESMO plano (pan das 21h05), cada uma ~1 s, sem zoom, brilho ou som; a Pipo faz o MESMO gesto (ergue a lupa, aperta o olho, 'hmm') nos 3 cortes de álibi e no pan olha os cacos, não um objeto; nenhum close a mais em ninguém."
+ },
+ "arco_pipo": {
+  "arco": "O pintinho cresce",
+  "episodio": "3/3",
+  "nesse_video": "A Pipo, já pipoca (desde o estouro do M de hoje), de chapéu de detetive e lupa, investiga a sala no 2º plano; o pintinho, agora ENORME (escala ~0,55, mais que o dobro dela), segue cada passo dela e a olha de lado, de um olho só, como a galinha do arco 1 olhava milho. Nos 3 álibis ela faz o mesmo gesto (lupa erguida, olho apertado, 'hmm') e a cabeça do pintinho aparece atrás dela, igual nas 3 vezes. Na fala 10 ('Uma das três histórias não fecha'), o pintinho abaixa a cabeça até ela: ela engole seco e sai na ponta dos pés para fugir. Na fala 11, a asa gigante desce por cima dela (whoosh macio) e ela some debaixo das penas; um segundo depois a cabeça dela e a lupa saem entre as penas, o pintinho fecha os olhos satisfeito e se acomoda, chocando-a como mãe-galinha. Ela, de olho arregalado, acaba relaxando e se aninha.",
+  "ponta_solta": "FECHO DO ARCO (sem ponta para o 4º episódio): o que ela queria (um amigo, a carta do arco 2) x o que ganhou (uma mãe-galinha). Ela temia ser comida, como no arco 1, e foi aninhada. Único fio: na parte 2 (C de 22/12) ela pode reaparecer ainda debaixo da asa, investigando de lá (ponte, não episódio).",
+  "liga_com_ep2": "no M de hoje o pintinho, já maior que ela, a olhou de lado depois que ela virou pipoca; aqui ele está ainda maior e paga o olhar: em vez de bicar, cobre. Quem não viu entende sozinho: uma pipoca detetive fugindo de um pintinho gigante, que a protege com a asa.",
+  "estouro": "o estouro da Pipo vai SÓ na assinatura do último segundo (a pipoca salta de debaixo da asa: pula + pisca + estouro); nenhuma reação maior na pista (cartão spot-the-clue, imparcialidade)."
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a bola de vidro mais antiga da árvore, que era da mãe da vovó, quebrada na véspera de Natal; a ceia está suspensa (a vovó cobriu o peru) até alguém assumir",
+   "grande_pergunta": "quem quebrou: a Bruna, o Davi ou a Kátia? os 3 álibis soam igualmente bons",
+   "finta": "a 1ª suspeita óbvia (o vento do ventilador apontado para a árvore) cai na 1ª fala; depois, cada álibi parece fechar sozinho",
+   "paga": "a sala às 21h05 mostra um objeto de cada suspeito perto do estrago (pano, presente, saco de gelo)",
+   "novo_gancho": "'Às nove e cinco, a sala estava assim.' -> o pan pela sala abre a pergunta: qual desses objetos entrega alguém?",
+   "ate_s": 33.1
+  },
+  {
+   "em_jogo": "uma das 3 histórias é mentira, e a prova está no vídeo; no 2º plano, a Pipo tenta fugir do pintinho gigante que a olha como galinha olha milho",
+   "grande_pergunta": "qual história não fecha? (e o pintinho vai comer a Pipo?)",
+   "finta": "o pano do Davi ao lado da árvore e o presente da Kátia encostado nos cacos parecem as provas; o pintinho parece que vai bicar a Pipo, e a cobre com a asa",
+   "paga": "a parte 2 (C de 22/12) paga o caso; o arco da Pipo fecha aqui: ela queria um amigo e ganhou uma mãe-galinha",
+   "novo_gancho": "'Então: Bruna, Davi ou Kátia? Só uma coisa é certa:' -> emenda em 'O vento não quebrou a bola de vidro da sua vó.'",
+   "ate_s": 46.0
+  }
+ ],
+ "loop": [
+  "Só uma coisa é certa:",
+  "O vento não quebrou a bola de vidro da sua vó."
+ ],
+ "tela_final": {
+  "pt": "Quem está mentindo?",
+  "faixa": "RESPOSTA AMANHÃ"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s)",
+   "pt": "QUEM QUEBROU A BOLA DA VOVÓ?",
+   "en": "WHO BROKE GRANDMA'S ORNAMENT?"
+  },
+  {
+   "quando": "quadro 0 e fala 5, etiquetas coloridas sobre a cabeça de cada suspeito (sem cobrir rosto)",
+   "pt": "A / B / C",
+   "en": "A / B / C"
+  },
+  {
+   "quando": "fala 2 (tarja de lugar e hora)",
+   "pt": "VÉSPERA DE NATAL · 20H",
+   "en": "CHRISTMAS EVE · 8 PM"
+  },
+  {
+   "quando": "fala 6 (etiqueta, cor A amarela)",
+   "pt": "A · BRUNA, foi à padaria",
+   "en": "A · BRUNA, went to the bakery"
+  },
+  {
+   "quando": "fala 7 (etiqueta, cor B laranja)",
+   "pt": "B · DAVI, na louça",
+   "en": "B · DAVI, on dish duty"
+  },
+  {
+   "quando": "fala 8 (etiqueta, cor C roxa)",
+   "pt": "C · KÁTIA, nos presentes",
+   "en": "C · KÁTIA, wrapping gifts"
+  },
+  {
+   "quando": "fala 9 (tarja de hora)",
+   "pt": "21H05",
+   "en": "9:05 PM"
+  },
+  {
+   "quando": "últimos ~2,5 s: 3 cartões A/B/C lado a lado + pergunta",
+   "pt": "Quem está mentindo?",
+   "en": "Who's lying?"
+  },
+  {
+   "quando": "últimos ~2,5 s, tarja pequena (F7, série)",
+   "pt": "RESPOSTA AMANHÃ",
+   "en": "ANSWER TOMORROW"
+  }
+ ],
+ "textos_em_objeto": "desenhados no objeto, NÃO como texto_tela: etiqueta 'DA KÁTIA' no presente (fala 2 e fala 9), cupom com 'PADARIA · GELO · 20:14' no saco de gelo (só fala 9), mostrador do relógio (8:00 na fala 2; 9:05 na fala 9). Sem marca.",
+ "unidades": "nenhuma unidade na fala; só horários (oito, nove, nove e cinco). Na faixa EN, 'eight', 'nine', 'five past nine'.",
+ "cast_previsto": [
+  "vovó (idosa, fictícia; base elenco vovo_turbo: pele escura, coque branco, SEM óculos escuros, óculos de leitura na ponta do nariz, avental vermelho; a mesma vovó do ep. 1)",
+  "A · BRUNA (adulta, ~30, fictícia; pele clara, cabelo castanho liso preso em coque baixo, regata amarela #F2C14E, calma, sorriso prestativo; segura nada nos planos de grupo)",
+  "B · DAVI (adulto, ~30, fictício; pele escura, cabelo crespo curto, camiseta laranja #E8792A; calmo, mãos nos bolsos; NÃO é o 'nervoso')",
+  "C · KÁTIA (adulta, ~30, fictícia; pele média, cabelo preto liso chanel, óculos redondos, blusa roxa #7A4FC8; calma, braços cruzados leve)",
+  "pipo (nunca fala; PIPOCA do mesmo tamanho da espiga, chapéu de detetive, lupa; 2º plano, no chão; só vem para a frente na assinatura)",
+  "pintinho (o MESMO do arco: bicho galinha amarelo #FFD84A, kit2d/bicho.py, agora ENORME, escala ~0,55; segue a Pipo; nunca em sofrimento, nunca bica)",
+  "nenhuma criança em cena"
+ ],
+ "lines": [
+  {
+   "text": "O vento não quebrou a bola de vidro da sua vó.",
+   "pause": 0.15,
+   "shot": "QUADRO 0, sala_natal à noite: a vovó de joelhos ao pé da árvore, mãos no rosto, boca aberta, olhos arregalados (rosto com emoção, de frente), diante dos cacos dourados de uma bola de vidro antiga no tapete; ao lado da árvore, o ventilador de mesa girando, apontado para ela (a 1ª suspeita, descartada pela fala); atrás, de pé e lado a lado, os 3 netos com etiquetas coloridas A (Bruna), B (Davi), C (Kátia), mesma escala, mesma luz, todos sérios; 'QUEM QUEBROU A BOLA DA VOVÓ?' até 0,3 s; no chão à direita, a Pipo pipoca de chapéu de detetive ergue a lupa para os cacos; atrás dela, o pintinho gigante a olha de lado"
+  },
+  {
+   "text": "Era a mais antiga da árvore, da mãe dela. Às oito, estava inteira.",
+   "pause": 0.15,
+   "shot": "plano médio, mesma sala, 20h (relógio de parede 8:00; tarja 'VÉSPERA DE NATAL · 20H'): a vovó pendura a bola dourada inteira num galho de baixo e sorri; ao fundo, sem destaque, já estão o presente 'DA KÁTIA' debaixo da árvore e o pano de prato laranja no encosto da cadeira ao lado; a mesa da ceia à direita sem saco nenhum na ponta; a Pipo atravessa o chão na ponta dos pés com a lupa, o pintinho dá um passo atrás dela"
+  },
+  {
+   "text": "Mas às nove, só cacos no tapete.",
+   "pause": 0.15,
+   "shot": "corte seco para o tapete: os cacos dourados (mesmo desenho do quadro 0) e o ganchinho de metal solto; a vovó entra no quadro e congela de boca aberta; a Pipo encosta a lupa num caco, 'hmm'"
+  },
+  {
+   "text": "Então a vovó cobriu o peru: ninguém ceia antes de saber quem foi.",
+   "pause": 0.2,
+   "shot": "a vovó, brava, joga um pano de mesa por cima do peru da ceia e cruza os braços (a ceia está suspensa); o pintinho gigante estica o pescoço para o peru coberto, decepcionado; a Pipo ajeita o chapéu"
+  },
+  {
+   "text": "Só que os três netos têm álibi.",
+   "pause": 0.15,
+   "shot": "plano de grupo: os 3 netos lado a lado diante da vovó, etiquetas A/B/C, mesma escala e luz, todos com cara de 'não fui eu' (mesma expressão neutra-séria); a Pipo passa a lupa na frente dos 3, um por um, mesmo tempo em cada"
+  },
+  {
+   "text": "A, Bruna: foi comprar gelo. Pegou fila até quase nove, diz ela.",
+   "pause": 0.97,
+   "suspeito": "A",
+   "shot": "corte do álibi A (rua, noite, porta de uma padaria sem nome com pisca-pisca): a Bruna na fila, segurando um saco de gelo cheio de cubos; etiqueta 'A · BRUNA, foi à padaria'; câmera média parada; a Pipo entra pelo canto de baixo à direita, ergue a lupa, aperta o olho, 'hmm'; a cabeça do pintinho aparece atrás dela"
+  },
+  {
+   "text": "B, Davi: na cozinha, lavando a louça. A hora toda, diz ele.",
+   "pause": 0.613,
+   "suspeito": "B",
+   "shot": "corte do álibi B (cozinha, noite): o Davi na pia, ensaboando um prato, pano de prato laranja no ombro; etiqueta 'B · DAVI, na louça'; mesma câmera média parada, mesma duração; a Pipo entra pelo MESMO canto, MESMO gesto (lupa, olho apertado, 'hmm'); a cabeça do pintinho aparece atrás dela, igual"
+  },
+  {
+   "text": "C, Kátia: no quarto, embrulhando os presentes. A hora toda, diz ela.",
+   "pause": 0.2,
+   "suspeito": "C",
+   "shot": "corte do álibi C (quarto, noite): a Kátia sentada na cama, embrulhando uma caixa em papel roxo de estrelinhas, rolo de papel e fita ao lado; etiqueta 'C · KÁTIA, nos presentes'; mesma câmera média parada, mesma duração; a Pipo entra pelo MESMO canto, MESMO gesto; a cabeça do pintinho atrás dela, igual"
+  },
+  {
+   "text": "Às nove e cinco, a sala estava assim.",
+   "pause": 1.3,
+   "shot": "PAN LENTO E CONSTANTE da esquerda para a direita pela sala_natal (tarja '21H05'; relógio 9:05), mesmo zoom, sem parar em nada: (1) a árvore com o presente 'DA KÁTIA' (papel roxo de estrelinhas) encostado nos cacos; (2) a cadeira ao lado com o pano de prato laranja no encosto; (3) a mesa da ceia com o peru coberto e, na ponta direita, o saco de gelo da Bruna com um cupom preso no nó ('PADARIA · GELO · 20:14', letra pequena, legível só pausando). Os 3 objetos do mesmo tamanho na tela, ~1 s cada, sem zoom, brilho ou som; os 3 netos ao fundo, lado a lado. A Pipo no chão, no centro, olha os cacos (não um objeto)"
+  },
+  {
+   "text": "Uma das três histórias não fecha. E a prova aparece no vídeo.",
+   "pause": 0.2,
+   "shot": "plano geral da sala, enquadramento do quadro 0 (sem a vovó de joelhos: ela de pé, braços cruzados, olhando os 3 netos por igual); os 3 lado a lado; no 2º plano, o pintinho gigante abaixa a cabeça até a Pipo e a olha de lado, de um olho só (como a galinha olhava milho); ela engole seco e sai na ponta dos pés em direção à borda do quadro"
+  },
+  {
+   "text": "Então: Bruna, Davi ou Kátia?",
+   "pause": 0.3,
+   "shot": "mesmo enquadramento; os 3 netos olham para a câmera, um de cada vez, na ordem A, B, C (mesmo tempo); no chão, a asa gigante do pintinho desce por cima da Pipo (whoosh macio de penas) e ela some; um instante depois, a lupa e os olhos dela saem entre as penas; o pintinho fecha os olhos, satisfeito, e se acomoda por cima dela, chocando"
+  },
+  {
+   "text": "Só uma coisa é certa:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (vovó de joelhos diante dos cacos, ventilador girando, os 3 netos atrás): os 3 cartões A/B/C lado a lado no alto (amarelo, laranja, roxo); 'Quem está mentindo?' + tarja pequena 'RESPOSTA AMANHÃ'; debaixo da asa, a Pipo ergue a lupa para os cartões, sobrancelha levantada; no último segundo, ela salta de debaixo da asa no canto de baixo à direita: pula + pisca + estouro (chuva de pipoca + flash); o pintinho pisca; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: nomes Bruna, Davi, Kátia são lidos sem troca pelo Antonio; no EN, Andrew lê 'Bruna', 'Davi' ('DAH-vee'), 'Katia' (sem acento na faixa EN). Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Three alibis, one lie. Who did it?",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Mystery",
+  "#Riddle",
+  "#Christmas"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "solucao": "solucao.md (culpado, pista, pistas falsas e guia da parte 2). NÃO vai para fala nem tela."
+}
