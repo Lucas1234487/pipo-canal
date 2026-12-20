@@ -1,3 +1,5 @@
+VEREDITO: APROVA
+(1ª passada: CORRIGE por "NOVA ALTURA" sobre o rosto do tio; corrigido pelo produtor, qa_check pt aprovado, quadro t=13,64 reconferido.)
 APROVA (após 1 correção: NOVA ALTURA movido, qa_check pt aprovado, reconferido pelo produtor; veredito original: CORRIGE)
 QA-Claude (só técnico) 2026-12-21_C, upload.mp4 720x1280, 22,13 s. Sem barras laterais; pico real -3,3 dBFS (ok); Pipo não fala; fatos F1-F6 batem com a fala (sem número de distância, "uns três por cento" = CA/CB); verbo de pedido: nenhum; legenda (y~0,30) não cobre rosto em nenhum trecho.
 CORREÇÃO ÚNICA (defeito objetivo, texto de tela cobrindo rosto): T7, t=13,38-14,7 s, "NOVA ALTURA" (t7_1, 43 px amarelo) fica sobre o bigode/boca/queixo do tio (alerta do qa_check: 18% do rosto, confirmado no quadro t=13,64: só os olhos ficam livres). Pior: o rótulo não está na fita (que está embaixo, no pintinho), flutua no rosto do tio.
