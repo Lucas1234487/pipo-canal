@@ -1,0 +1,165 @@
+{
+ "lang": "pt",
+ "pilar": "C",
+ "abertura": "A2",
+ "formato": "mito_verdade",
+ "serie": {"nome": "Mito ou verdade?", "nome_en": "Myth or true?", "episodio": 1, "onde_aparece_ep": "só na descrição (G4: nunca 'parte N' na fala)"},
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Short de SÉRIE (Mito ou verdade?): narrador fixo do canal (nucleo I2, exceção de 12/12; idioma.VOZ_PADRAO), Antonio em PT; faixa EN com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "Estilo pipopop (motor misto, kit2d/misto_cen.py): o lugar 'praia' já tem sol amarelo grande, mar, areia, guarda-sol e cadeira de praia (âncora 'cadeira'); é o verão começando no dia do solstício, sem cenário novo. Não repete a sala_natal do C de 20/12.",
+ "acessorio_pipo": "canotier",
+ "acessorio_motivo": "chapéu de palha existente (kit2d/estilos/acessorios.py): lê 'praia e sol' de relance; sem código novo.",
+ "lugar": "praia (misto_cen, biblioteca fixa; NÃO é lugar novo): areia, mar, sol, guarda-sol coral, cadeira de praia do tio. Um lugar só do começo ao fim. Adereços pequenos: isopor com um GLOBO DE NEVE em cima (detalhe de rever), graveto para desenhar na areia, bola de praia como 'Terra' (num palito inclinado na fala 8), fita métrica da Pipo, bicho galinha em escala de pintinho que cresce. Desvio consciente do aval: o ep. 1 do arco previa a cozinha; aqui a história da Pipo acontece na areia, atrás do tio, porque o tema é o verão e o pra_quem é o tio que explica o Sol no churrasco/na praia; a ação dela (medir o pintinho com a fita, ele maior a cada plano) é a mesma.",
+ "titulo": "Mito ou verdade? Verão é a Terra perto do Sol",
+ "template_titulo": "nenhum",
+ "tema": "Mito -> verdade contado como história (AN2/AN2b/AN9), ep. 1 da série 'Mito ou verdade?': o tio, na praia, jura que é verão porque a Terra chega mais perto do Sol. Duas provas verdadeiras parecem dar razão a ele (a órbita não é um círculo perfeito; em janeiro a Terra passa mesmo mais perto). Quebra: nesse mesmo janeiro, Nova York está no inverno; a distância muda só uns 3%; o que faz a estação é a inclinação do eixo (o Sol bate mais de frente no hemisfério que está de cara para ele).",
+ "angulo": "Primeiro C nosso em que o mito é derrubado por uma prova que ESTÁ CERTA (a Terra fica mesmo mais perto em janeiro): o fato verdadeiro que o tio usa é o que o desmente, porque janeiro mais perto é o nosso verão e o inverno do norte ao mesmo tempo; o detalhe de rever é o globo de neve no isopor do tio desde o quadro 0.",
+ "aposta": "evolucao",
+ "motor_gancho": "crença desmontada com prova (mito construído com 3 provas: a pele do espectador na areia quente, 'a órbita nem é redondinha', 'em janeiro ela passa mesmo mais perto' -> 'Ponto pro tio.' -> quebra seca com Nova York no inverno no mesmo janeiro)",
+ "mito": {
+  "crenca": "o verão é quente porque a Terra chega mais perto do Sol",
+  "provas_que_parecem_confirmar": [
+   "a experiência do espectador: dezembro chega e a areia pega fogo",
+   "um fato verdadeiro: a órbita da Terra não é um círculo perfeito",
+   "outro fato verdadeiro: em janeiro a Terra passa mesmo mais perto do Sol (periélio)"
+  ],
+  "quebra": "Só que, nesse janeiro, Nova York está no inverno. (fala 6, ~12,4 s, ~52% do vídeo)",
+  "verdade": "a distância muda pouco (uns 3%); a estação vem da inclinação do eixo, que faz o Sol bater mais de frente no hemisfério que está no verão"
+ },
+ "hashtags": ["#shorts", "#PipoPop", "#MitoOuVerdade", "#Verao", "#Curiosidades"],
+ "pauta": {
+  "tema": "O verão é quente porque a Terra chega mais perto do Sol (mito -> verdade), ep. 1 de 'Mito ou verdade?'",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "aval 2026-12-21 (rodada de pautas de 20/12); Correio Braziliense 15/12/2026 desmentindo o mesmo mito; CSMonitor o lista entre os 10 equívocos científicos mais comuns",
+   "sinal": "o verão começa no Brasil em 21/12 (solstício) e o periélio é no começo de janeiro: a mídia repete o desmentido todo ano; sem Google Trends (limite honesto)"
+  },
+  "atencao": {"aposta": 2, "provado": 2, "nome": 1, "bar": 2, "virada": 2},
+  "prova_crenca": {
+   "tipo": "levantamento de crença + desmentido anual",
+   "numero": "cerca de metade de 3.256 questionários (Bélgica, 2012) atribui o calor do verão à menor distância Terra-Sol; só ~30% rejeitam",
+   "fonte": "arXiv 1308.3963 (levantamento astronômico, Bélgica francófona, 1º semestre de 2012); Correio Braziliense 15/12/2026",
+   "link": "https://arxiv.org/pdf/1308.3963"
+  }
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem": "o tio que explica no churrasco (ou na praia) que 'é verão porque a gente está perto do Sol'",
+  "pra_quem_manda": "o tio que jura, no churrasco ou na praia, que é verão porque a Terra está perto do Sol",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo, com a fita na mão e o pintinho já mais alto que ela ao lado, aponta o globo de neve em cima do isopor do tio e ergue a sobrancelha para a câmera; tela: 'Viu o globo de neve no 1º quadro?'; cartão do próximo episódio 'SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?' no canto de cima; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita",
+  "detalhe_rever": "no quadro 0 há um globo de neve (com prédios de cidade dentro) em cima do isopor do tio, na praia quente; ninguém fala dele até a fala 6, quando a câmera mergulha nele e é Nova York no inverno de janeiro"
+ },
+ "arco_pipo": {
+  "arco": "O pintinho cresce",
+  "episodio": "1/3",
+  "nesse_video": "Na areia, atrás do tio (2º plano), a Pipo de canotier mede com fita métrica o pintinho que ganhou no arco 2 e que a segue por todo lado. Quadro 0: ele bate no joelho dela; a cada plano está um pouco maior (joelho -> cintura -> ombro) e ela remede, cada vez mais desconfiada (P1: no mito duvida, sobrancelha baixa; na prova se aproxima, inclina a cabeça e estica a fita). Na virada (fala 6, 'Só que, nesse janeiro, Nova York está no inverno.'), quando a neve do globo cai na praia, ela arregala, treme e ESTOURA (som estouro), e a fita, presa no pintinho, dispara para cima e marca a altura nova: acima da cabeça dela.",
+  "ponta_solta": "No fim, o pintinho está mais alto que a Pipo e a olha de cima, do mesmo jeito que a galinha do arco 1 olhava; abre um pouco a asa sobre ela (sombra). A fita fica pendurada com a marca 'NOVA ALTURA' lá em cima. O ep. 2/3 (M de 21/12 12:07) começa com ele já maior que ela.",
+  "liga_com_arco_2": "é o pintinho que saiu da caixa de selos no C de 20/12 ('EU QUERO UM AMIGO'); quem não viu entende: uma pipoca mede um pintinho que não para de crescer"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a explicação do tio na praia e o calor que todo mundo sente em dezembro",
+   "grande_pergunta": "é verão porque a Terra chega perto do Sol, ou isso é só o que a família repete?",
+   "finta": "duas provas VERDADEIRAS parecem fechar o caso (a órbita nem é redondinha; em janeiro a Terra passa mesmo mais perto) e o narrador concede: 'Ponto pro tio.'",
+   "paga": "no mesmo janeiro em que a Terra está mais perto, Nova York está no inverno; a distância muda só uns 3%; é a inclinação: aqui o Sol bate mais de frente",
+   "novo_gancho": "'Mesmo assim, todo dezembro,' -> 'Seu tio jura: no verão, a Terra chega mais perto do Sol.'",
+   "ate_s": 23.6
+  }
+ ],
+ "loop": [
+  "Mesmo assim, todo dezembro,",
+  "Seu tio jura: no verão, a Terra chega mais perto do Sol."
+ ],
+ "tela_final": "Viu o globo de neve no 1º quadro?",
+ "cartao_proximo_episodio": {
+  "regra": "F7: últimos ~1,5 s, junto da assinatura, por cima do último quadro, sem cortar o loop; sem verbo de pedido",
+  "pt": "SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+  "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?",
+  "nota": "o próximo mito (ep. 2, 28/12) não estava definido no aval nem em PAUTAS; proposta do roteirista (tempestade de verão, ditado que todo mundo repete). O Diretor confirma ou troca antes do render."
+ },
+ "textos_tela": [
+  {"quando": "quadro 0 inteiro até a fala 6 (carimbo da série, canto de cima à esquerda, mesmo lugar e cor toda semana)", "pt": "MITO?", "en": "MYTH?"},
+  {"quando": "quadro 0 (entra até 0,3 s, fora do centro)", "pt": "PERTO DO SOL", "en": "CLOSER TO THE SUN"},
+  {"quando": "fala 2", "pt": "DEZEMBRO", "en": "DECEMBER"},
+  {"quando": "fala 3 (escrito na areia ao lado da órbita)", "pt": "ÓRBITA OVAL", "en": "OVAL ORBIT"},
+  {"quando": "fala 4", "pt": "JANEIRO: MAIS PERTO", "en": "JANUARY: CLOSEST"},
+  {"quando": "fala 6 (dentro do globo de neve)", "pt": "NOVA YORK, JANEIRO: INVERNO", "en": "NEW YORK, JANUARY: WINTER"},
+  {"quando": "fala 6 (o carimbo da série bate de novo, mesmo canto)", "pt": "MITO", "en": "MYTH"},
+  {"quando": "fala 6 (na fita da Pipo)", "pt": "NOVA ALTURA", "en": "NEW HEIGHT"},
+  {"quando": "fala 7", "pt": "SÓ UNS 3%", "en": "ONLY ABOUT 3%"},
+  {"quando": "fala 8 (na bola-Terra inclinada)", "pt": "INCLINAÇÃO", "en": "THE TILT"},
+  {"quando": "últimos ~1,5 s (pergunta de rever, fora do centro)", "pt": "Viu o globo de neve no 1º quadro?", "en": "Spot the snow globe in frame one?"},
+  {"quando": "últimos ~1,5 s (cartão F7, canto de cima)", "pt": "SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?", "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?"}
+ ],
+ "unidades": "Nenhuma unidade de distância na fala; só a porcentagem ('uns três por cento', fatos.md F4). Sem graus na fala (23,5° só em fatos.md e na descrição).",
+ "cenas_grandiosas_s": [8.45, 12.39],
+ "cenas_grandiosas_plano": {
+  "fala 4 (~8,5 s, pico até 10 s)": "a bola-Terra da órbita desenhada na areia corre para o lado do Sol e, no céu, o sol amarelo da praia incha e desce até quase tocar o guarda-sol, brilhando; todo mundo sua; 'JANEIRO: MAIS PERTO'",
+  "fala 6 (~12,4 s, virada)": "a câmera mergulha no globo de neve do isopor: Nova York soterrada de neve; o globo 'estoura' e a neve cai em câmera lenta sobre a praia quente, em cima do tio de bermuda; o carimbo 'MITO?' do canto bate de novo e vira 'MITO'; a Pipo estoura junto"
+ },
+ "cast_previsto": [
+  "tio (adulto, fictício, camisa florida aberta, óculos escuros na testa, vermelho de sol; quadro 0: na cadeira de praia, de FRENTE, suando, apontando para o sol enorme com cara de 'eu avisei', boca aberta explicando)",
+  "pipo (nunca fala; canotier; fita métrica amarela; 2º plano na areia, atrás e à direita do tio; só vem para a frente no estouro)",
+  "pintinho (bicho galinha amarelo, cresce a cada plano: ~0,06 no quadro 0, na altura do joelho da Pipo, até um pouco mais alto que ela no fim; segue a Pipo; nunca em sofrimento, nunca maltratado)"
+ ],
+ "lines": [
+  {
+   "text": "Seu tio jura: no verão, a Terra chega mais perto do Sol.",
+   "pause": 0.1,
+   "shot": "QUADRO 0, praia: o tio na cadeira de praia, de frente, vermelho e suando, aponta para cima com cara de certeza; o SOL está enorme e baixo, logo acima do guarda-sol (a teoria dele desenhada no céu: estranho e entendível no mudo); ao lado da cadeira, um isopor com um GLOBO DE NEVE em cima (detalhe de rever, sem destaque); carimbo 'MITO?' no canto de cima à esquerda; 'PERTO DO SOL' até 0,3 s fora do centro; atrás, à direita, na areia, a Pipo de canotier, agachada, mede com fita métrica o pintinho que bate no joelho dela, sobrancelha baixa, olhar de lado para o tio (duvida)"
+  },
+  {
+   "text": "Prova: a areia pega fogo.",
+   "pause": 0.1,
+   "shot": "a areia solta fumacinha sob os pés do tio, que encolhe os dedos e levanta os pés; 'DEZEMBRO'; ao fundo a Pipo também pula de um pé para o outro; o pintinho, já na cintura dela, nem liga; ela remede com a fita, de lado"
+  },
+  {
+   "text": "A órbita nem é redondinha.",
+   "pause": 0.1,
+   "shot": "o tio desenha com um graveto na areia uma órbita oval com um solzinho fora do centro e põe uma bola de praia (a Terra) no traço; 'ÓRBITA OVAL' escrito na areia; a Pipo se aproxima e inclina a cabeça (prova); o pintinho chega ao ombro dela; a fita não chega mais"
+  },
+  {
+   "text": "Em janeiro, ela passa mesmo mais perto.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1 / PICO (~8,5 s): a bola-Terra corre no traço para o lado do solzinho e, no céu, o sol da praia incha e desce brilhando quase até o guarda-sol; o tio abre os braços, vitorioso, suando mais; 'JANEIRO: MAIS PERTO'; a Pipo olha o céu de boca aberta, quase convencida, a fita esticada no pintinho"
+  },
+  {
+   "text": "Ponto pro tio.",
+   "pause": 0.2,
+   "shot": "o tio cruza os braços, satisfeito, e se recosta na cadeira; o carimbo 'MITO?' do canto treme; a Pipo faz joinha meio sem vontade; o pintinho, imitando o tio, cruza as asas"
+  },
+  {
+   "text": "Só que, nesse janeiro, Nova York está no inverno.",
+   "pause": 0.15,
+   "shot": "VIRADA / CENA GRANDIOSA 2 (~12,4 s): corte seco, a câmera mergulha no GLOBO DE NEVE do isopor (o do quadro 0, rever pago): dentro, prédios de cidade soterrados de neve, 'NOVA YORK, JANEIRO: INVERNO'; o globo estoura e a neve cai em câmera lenta na praia quente, em cima do tio de bermuda, que congela no meio do gesto; o carimbo do canto bate de novo: 'MITO'; a Pipo arregala, treme e ESTOURA (som estouro), e a fita, presa no pintinho, dispara para cima e marca 'NOVA ALTURA' acima da cabeça dela"
+  },
+  {
+   "text": "A distância muda uns três por cento.",
+   "pause": 0.1,
+   "shot": "de volta à órbita na areia: o tio, com neve no cabelo, risca de novo e o traço vira quase um círculo; a bola-Terra anda quase sem mudar de distância; 'SÓ UNS 3%'; a Pipo, coberta de pipoca e neve, olha para cima: o pintinho, agora mais alto que ela, a olha de cima, igual à galinha"
+  },
+  {
+   "text": "É a inclinação: aqui, o Sol bate mais de frente.",
+   "pause": 0.1,
+   "shot": "a bola-Terra espetada num palito INCLINADO na areia; o raio de sol bate de frente na metade de baixo (a praia, aqui) e de lado na de cima (onde fica a neve); 'INCLINAÇÃO'; o tio coça a cabeça; ao fundo, o pintinho abre a asa por cima da Pipo e a sombra cobre ela"
+  },
+  {
+   "text": "Mesmo assim, todo dezembro,",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (mesmo lugar, mesma câmera): a neve some, o tio já aponta o sol de novo, teimoso; a Pipo, com a fita e o pintinho mais alto que ela ao lado, aponta o globo de neve no isopor e ergue a sobrancelha para a câmera; tela 'Viu o globo de neve no 1º quadro?' fora do centro; cartão 'SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?' no canto de cima; assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: 'Nova York' é como o português fala (Antonio lê sem troca fonética); nenhum outro nome estrangeiro na fala PT. 'três por cento' por extenso. Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Myth or true? Summer = Earth closer to the Sun",
+ "hashtags_en": ["#shorts", "#PipoPop", "#MythOrTrue", "#Summer", "#Science"],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "musica": "instrumental leve de verão/praia, sem voz (aval 21/12)"
+}

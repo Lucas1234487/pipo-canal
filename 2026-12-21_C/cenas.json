@@ -1,0 +1,1874 @@
+{
+ "paleta": "mostarda",
+ "musica": null,
+ "musica_inicio": 0,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T1 Seu tio jura: no verão, a Terra chega mais perto do Sol.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol_perto",
+     "tipo": "sol_perto",
+     "x": 0.6523,
+     "y": 0.3362,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sol enorme da teoria do tio",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "aponta_para": [
+      0.5,
+      -1.0
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": -0.4,
+     "boca": "reta",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_joelho",
+     "tipo": "bicho",
+     "x": 0.7392,
+     "y": 0.8414,
+     "escala": 0.095,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6815,
+     "y": 0.8454,
+     "escala": 0.2439,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "t1_1",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.2515,
+     "texto": {
+      "pt": "PERTO DO SOL",
+      "en": "CLOSER TO THE SUN"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ]
+  },
+  {
+   "em": 3.76,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T2 Prova: a areia pega fogo.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol_perto",
+     "tipo": "sol_perto",
+     "x": 0.6523,
+     "y": 0.3362,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sol enorme da teoria do tio",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 4.36,
+       "faz": "treme",
+       "dur": 0.6,
+       "forca": 0.006
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "nervoso",
+     "olhar": "cima",
+     "aponta_para": [
+      0.5,
+      -1.0
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.26,
+       "faz": "pula",
+       "altura": 0.025
+      },
+      {
+       "em": 4.66,
+       "faz": "pula",
+       "altura": 0.025
+      },
+      {
+       "em": 5.06,
+       "faz": "pula",
+       "altura": 0.025
+      }
+     ],
+     "sobrancelha": 0.3,
+     "boca": "o",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_cintura",
+     "tipo": "bicho",
+     "x": 0.7292,
+     "y": 0.8364,
+     "escala": 0.141,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6715,
+     "y": 0.8444,
+     "escala": 0.3176,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "fumaca_areia",
+     "tipo": "fumaca_areia",
+     "x": 0.6876,
+     "y": 0.7416,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 4.06,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      }
+     ],
+     "sombra": false
+    },
+    {
+     "id": "t2_1",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.2515,
+     "texto": {
+      "pt": "DEZEMBRO",
+      "en": "DECEMBER"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 3.8,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.76,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ]
+  },
+  {
+   "em": 5.76,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T3 A órbita nem é redondinha.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "orbita_areia",
+     "tipo": "orbita_areia",
+     "x": 0.5201,
+     "y": 0.8029,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.96,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.8
+      }
+     ],
+     "flutua": "orbita riscada na areia",
+     "ov": 1.0,
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "feliz",
+     "olhar": "baixo",
+     "aponta_para": [
+      -0.9,
+      0.6
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.8,
+     "boca": "reta",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_ombro",
+     "tipo": "bicho",
+     "x": 0.7154,
+     "y": 0.8297,
+     "escala": 0.204,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6577,
+     "y": 0.8432,
+     "escala": 0.4186,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "bola_terra",
+     "x": 0.4138,
+     "y": 0.79,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 6.66,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ]
+    },
+    {
+     "id": "t3_1",
+     "tipo": "texto",
+     "x": 0.4831,
+     "y": 0.2515,
+     "texto": {
+      "pt": "ÓRBITA OVAL",
+      "en": "OVAL ORBIT"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.88,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 5.76,
+       "faz": "move",
+       "para": [
+        0.4831,
+        0.2915
+       ],
+       "dur": 1.84
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.76,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      },
+      {
+       "em": 5.76,
+       "faz": "move",
+       "para": [
+        0.3215,
+        0.2531
+       ],
+       "dur": 1.84
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.76,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 1.84
+    },
+    {
+     "em": 5.76,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.53
+     ],
+     "dur": 1.84
+    }
+   ]
+  },
+  {
+   "em": 7.6,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T4 Em janeiro, ela passa mesmo mais perto.",
+   "zoom": 1.3,
+   "cx": 0.48,
+   "cy": 0.56,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "orbita_areia",
+     "tipo": "orbita_areia",
+     "x": 0.5201,
+     "y": 0.8029,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "orbita riscada na areia",
+     "ov": 1.0,
+     "u": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "sol_perto",
+     "x": 0.6523,
+     "y": 0.3362,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 7.65,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2
+      },
+      {
+       "em": 7.65,
+       "faz": "move",
+       "para": [
+        0.5185,
+        0.4523
+       ],
+       "dur": 1.4
+      }
+     ],
+     "flutua": "sol enorme da teoria do tio",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "comemorando",
+     "expressao": "feliz",
+     "olhar": "cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.1,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 1.2,
+       "dur": 0.3
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_cabeca",
+     "tipo": "bicho",
+     "x": 0.7023,
+     "y": 0.8229,
+     "escala": 0.268,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6446,
+     "y": 0.8419,
+     "escala": 0.5212,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "bola_terra",
+     "x": 0.4138,
+     "y": 0.79,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "t4_1",
+     "tipo": "texto",
+     "x": 0.48,
+     "y": 0.3215,
+     "texto": {
+      "pt": "JANEIRO: MAIS PERTO",
+      "en": "JANUARY: CLOSEST"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.7,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 7.6,
+       "faz": "move",
+       "para": [
+        0.54,
+        0.1704
+       ],
+       "dur": 2.53
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.2415,
+     "y": 0.2831,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 7.6,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      },
+      {
+       "em": 7.6,
+       "faz": "move",
+       "para": [
+        0.2704,
+        0.127
+       ],
+       "dur": 2.53
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 8.0,
+     "faz": "brilho",
+     "para": 1.15,
+     "dur": 0.6
+    },
+    {
+     "em": 9.6,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.6
+    },
+    {
+     "em": 7.6,
+     "faz": "zoom",
+     "para": 1.15,
+     "dur": 2.53
+    },
+    {
+     "em": 7.6,
+     "faz": "pan",
+     "para": [
+      0.54,
+      0.44
+     ],
+     "dur": 2.53
+    }
+   ],
+   "brilho": 1.0
+  },
+  {
+   "em": 10.13,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T5 Ponto pro tio.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol_perto",
+     "tipo": "sol_perto",
+     "x": 0.6523,
+     "y": 0.3362,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sol enorme da teoria do tio",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "feliz",
+     "olhar": "camera"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "sobrancelha": 0.2,
+     "boca": "sorriso_torto",
+     "palpebra": 0.3,
+     "aponta_para": [
+      1,
+      -0.9
+     ],
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_igual",
+     "tipo": "bicho",
+     "x": 0.6915,
+     "y": 0.8179,
+     "escala": 0.315,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6338,
+     "y": 0.8409,
+     "escala": 0.5966,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.13,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      },
+      {
+       "em": 10.38,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ]
+  },
+  {
+   "em": 11.39,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T6 Só que, nesse janeiro,",
+   "zoom": 1.3,
+   "cx": 0.52,
+   "cy": 0.43,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.79,
+       "faz": "treme",
+       "dur": 0.9,
+       "forca": 0.008
+      }
+     ],
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 0
+    },
+    {
+     "id": "globo_neve_grande",
+     "tipo": "globo_neve",
+     "x": 0.56,
+     "y": 0.6939,
+     "escala": 1.1,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.44,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop"
+      }
+     ],
+     "sombra": false
+    },
+    {
+     "id": "t6_0",
+     "tipo": "texto",
+     "x": 0.52,
+     "y": 0.1915,
+     "texto": {
+      "pt": "NOVA YORK, JANEIRO: INVERNO",
+      "en": "NEW YORK, JANUARY: WINTER"
+     },
+     "tam": 34,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.5,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 11.39,
+       "faz": "move",
+       "para": [
+        0.6,
+        0.2386
+       ],
+       "dur": 1.79
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 11.39,
+     "faz": "flash"
+    },
+    {
+     "em": 11.39,
+     "faz": "zoom",
+     "para": 1.4,
+     "dur": 1.79
+    },
+    {
+     "em": 11.39,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.46
+     ],
+     "dur": 1.79
+    }
+   ]
+  },
+  {
+   "em": 13.18,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T7 Nova York está no inverno.",
+   "zoom": 1.4,
+   "cx": 0.6,
+   "cy": 0.46,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 13.38,
+       "faz": "treme",
+       "dur": 0.4,
+       "forca": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "surpreso",
+     "olhar": "cima",
+     "aponta_para": null
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7951,
+     "escala": 0.2471,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.28,
+       "faz": "pula",
+       "altura": 0.05
+      },
+      {
+       "em": 13.63,
+       "faz": "pula",
+       "altura": 0.025
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.1,
+     "boca": "o",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "bicho",
+     "x": 0.6646,
+     "y": 0.8045,
+     "escala": 0.44,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "fita",
+     "tipo": "fita_metrica",
+     "x": 0.6069,
+     "y": 0.8404,
+     "escala": 0.6376,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.58,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.7
+      }
+     ],
+     "u": 0.25,
+     "altura": 240
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 0
+    },
+    {
+     "id": "neve",
+     "tipo": "neve_cai",
+     "x": 0.56,
+     "y": 0.49,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.23,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "flutua": "neve do globo estourado",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "chuva_pipoca",
+     "tipo": "pipoca_chuva",
+     "x": 0.8184,
+     "y": 0.7218,
+     "escala": 1.6,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.28,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.2
+      }
+     ],
+     "flutua": "chuva de pipoca do estouro",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "t7_1",
+     "tipo": "texto",
+     "x": 0.7571,
+     "y": 0.4171,
+     "texto": {
+      "pt": "NOVA ALTURA",
+      "en": "NEW HEIGHT"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 13.38,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 13.18,
+       "faz": "move",
+       "para": [
+        0.7292,
+        0.4438
+       ],
+       "dur": 1.55
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3786,
+     "y": 0.2029,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 13.23,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      },
+      {
+       "em": 13.18,
+       "faz": "move",
+       "para": [
+        0.3215,
+        0.2131
+       ],
+       "dur": 1.55
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.23,
+     "faz": "flash"
+    },
+    {
+     "em": 13.28,
+     "faz": "treme",
+     "dur": 0.5,
+     "forca": 0.02
+    },
+    {
+     "em": 13.28,
+     "faz": "brilho",
+     "para": 1.2,
+     "dur": 0.2
+    },
+    {
+     "em": 13.78,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.6
+    },
+    {
+     "em": 13.18,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 1.55
+    },
+    {
+     "em": 13.18,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.49
+     ],
+     "dur": 1.55
+    }
+   ]
+  },
+  {
+   "em": 14.73,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T8 A distância muda uns três por cento.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "orbita_areia",
+     "tipo": "orbita_areia",
+     "x": 0.5201,
+     "y": 0.8029,
+     "escala": 0.6,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.13,
+       "faz": "muda",
+       "prop": "ov",
+       "para": 0.12,
+       "dur": 1.0
+      }
+     ],
+     "flutua": "orbita riscada na areia",
+     "ov": 1.0,
+     "u": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "aponta_para": [
+      -0.9,
+      0.6
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7951,
+     "escala": 0.2471,
+     "olhar": "cima",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "reta",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "bicho",
+     "x": 0.6646,
+     "y": 0.8045,
+     "escala": 0.44,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 0
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "bola_terra",
+     "x": 0.4292,
+     "y": 0.7862,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "neve",
+     "tipo": "neve_cai",
+     "x": 0.56,
+     "y": 0.49,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 15.33,
+       "faz": "muda",
+       "prop": "u",
+       "para": 0.0,
+       "dur": 1.5
+      }
+     ],
+     "flutua": "neve ainda caindo",
+     "u": 0.5,
+     "sombra": false
+    },
+    {
+     "id": "t8_1",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.2515,
+     "texto": {
+      "pt": "SÓ UNS 3%",
+      "en": "ONLY ABOUT 3%"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.89,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 14.73,
+       "faz": "move",
+       "para": [
+        0.56,
+        0.2915
+       ],
+       "dur": 2.21
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.73,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      },
+      {
+       "em": 14.73,
+       "faz": "move",
+       "para": [
+        0.3215,
+        0.2531
+       ],
+       "dur": 2.21
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.73,
+     "faz": "zoom",
+     "para": 1.3,
+     "dur": 2.21
+    },
+    {
+     "em": 14.73,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.53
+     ],
+     "dur": 2.21
+    }
+   ]
+  },
+  {
+   "em": 16.94,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T9 É a inclinação: aqui, o Sol bate mais de frente.",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.34,
+       "faz": "pula",
+       "altura": 0.0
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "neutro",
+     "olhar": "baixo",
+     "aponta_para": null
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7951,
+     "escala": 0.2471,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.2,
+     "boca": "sorriso",
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "bicho",
+     "x": 0.6646,
+     "y": 0.8045,
+     "escala": 0.44,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 0
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "bola_terra",
+     "x": 0.4985,
+     "y": 0.7823,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.34,
+       "faz": "muda",
+       "prop": "incl",
+       "para": 24,
+       "dur": 0.5
+      },
+      {
+       "em": 17.84,
+       "faz": "muda",
+       "prop": "luz",
+       "para": 1,
+       "dur": 0.2
+      }
+     ],
+     "palito": 70,
+     "incl": 0,
+     "luz": 0
+    },
+    {
+     "id": "t9_1",
+     "tipo": "texto",
+     "x": 0.4985,
+     "y": 0.5669,
+     "texto": {
+      "pt": "INCLINAÇÃO",
+      "en": "THE TILT"
+     },
+     "tam": 46,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 17.13,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.94,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.94,
+     "faz": "brilho",
+     "para": 1.1,
+     "dur": 0.4
+    },
+    {
+     "em": 18.54,
+     "faz": "brilho",
+     "para": 1.0,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "em": 20.2,
+   "cenario": "praia",
+   "luz": "dia",
+   "paleta": "mostarda",
+   "lugar": "praia de dezembro (sol, mar teal, areia clara, guarda-sol coral, cadeira de praia do tio)",
+   "liga_com": "T10 Mesmo assim, todo dezembro,",
+   "zoom": 1.3,
+   "cx": 0.56,
+   "cy": 0.49,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "sol_perto",
+     "tipo": "sol_perto",
+     "x": 0.6523,
+     "y": 0.3362,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "sol enorme da teoria do tio",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "tio",
+     "tipo": "humano",
+     "ancora": "cadeira",
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "gordo",
+     "cabelo": "careca",
+     "cabelo_cor": "castanho",
+     "pele": "#E8795F",
+     "barba": "bigode",
+     "roupa": "#F28C28",
+     "calca": "#2B3A67",
+     "sapato": "#2B3A67",
+     "manga": "curta",
+     "oculos": false,
+     "pose": "sentado",
+     "expressao": "feliz",
+     "olhar": "cima",
+     "aponta_para": [
+      0.5,
+      -1.0
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8369,
+     "y": 0.7841,
+     "escala": 0.2471,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.2,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 21.0,
+       "faz": "pula",
+       "altura": 0.03
+      }
+     ],
+     "sobrancelha": 1.0,
+     "boca": "sorriso_torto",
+     "aponta_para": [
+      -1.0,
+      -0.4
+     ],
+     "sombra_larg": 1.6
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "bicho",
+     "x": 0.6646,
+     "y": 0.8045,
+     "escala": 0.44,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "cor": "#FFD84A",
+     "cor2": "#FFE98A",
+     "expressao": "feliz",
+     "olhar": "dir"
+    },
+    {
+     "id": "isopor",
+     "tipo": "isopor",
+     "x": 0.56,
+     "y": 0.7239,
+     "escala": 0.45,
+     "camada": "topo",
+     "acoes": [],
+     "globo": 1
+    },
+    {
+     "id": "t10_1",
+     "tipo": "texto",
+     "x": 0.56,
+     "y": 0.2515,
+     "texto": {
+      "pt": "SEGUNDA: RAIO NÃO\nCAI DUAS VEZES NO\nMESMO LUGAR?",
+      "en": "NEXT MONDAY:\nLIGHTNING NEVER\nSTRIKES TWICE?"
+     },
+     "tam": 31,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.25,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t10_2",
+     "tipo": "texto",
+     "x": 0.5215,
+     "y": 0.5823,
+     "texto": {
+      "pt": "Viu o globo de\nneve no 1º quadro?",
+      "en": "Spot the snow\nglobe in frame\none?"
+     },
+     "tam": 31,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 20.35,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "carimbo_mito",
+     "tipo": "carimbo",
+     "x": 0.3215,
+     "y": 0.2131,
+     "escala": 0.17,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 20.2,
+       "faz": "entra",
+       "jeito": "carimba",
+       "som": "carimbo"
+      }
+     ],
+     "flutua": "carimbo da serie",
+     "texto": "MITO?",
+     "cor": "#E8352A",
+     "tam": 110,
+     "inclina": -8,
+     "sombra": false
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.9,
+   0.1
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   5.88,
+   0.12
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   7.65,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   8.2,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   10.28,
+   0.25
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   11.39,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   11.5,
+   0.1
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   13.2,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+   13.23,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   13.28,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   14.89,
+   0.12
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   18.03,
+   0.2
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   21.2,
+   0.35
+  ]
+ ]
+}

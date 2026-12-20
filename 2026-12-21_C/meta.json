@@ -1,0 +1,75 @@
+{
+ "pilar": "C",
+ "lang_audio": "pt",
+ "abertura": "A2",
+ "serie": "Mito ou verdade?",
+ "episodio": 1,
+ "titulo": "Mito ou verdade? Verão é a Terra perto do Sol",
+ "template_titulo": "nenhum",
+ "estilo": "pipopop",
+ "acessorio_pipo": "canotier",
+ "voz": "pt-BR-AntonioNeural",
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "arco_pipo": {
+  "arco": "O pintinho cresce",
+  "episodio": "1/3"
+ },
+ "tema": "Myth: summer is hot because Earth gets closer to the Sun. Earth is closest in January, when it is summer in Brazil and winter in New York; distance changes ~3%; seasons come from the axial tilt.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#MitoOuVerdade",
+  "#Verao",
+  "#Curiosidades"
+ ],
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#MythOrTrue",
+  "#Summer",
+  "#Science"
+ ],
+ "titulo_en": "Myth or true? Summer = Earth closer to the Sun",
+ "fontes": [
+  "https://spaceplace.nasa.gov/seasons/en",
+  "https://www.popsci.com/perihelion-solstice-seasons/",
+  "https://www.calacademy.org/explore-science/why-is-it-cold-during-perihelion",
+  "https://www.correiobraziliense.com.br/cbradar/existem-estacoes-ano-inclinacao-eixo-terra-nao-distancia/"
+ ],
+ "humor": "nenhum",
+ "charme": "nenhum",
+ "musica": "instrumental leve de verão/praia, sem voz (aval 21/12)",
+ "descricao": "Mito ou verdade? ep. 1. \"O verão é quente porque a Terra chega mais perto do Sol.\" Muita gente jura isso no churrasco. E a Terra passa mesmo mais perto do Sol em janeiro... no mesmo mês em que Nova York está no inverno. A distância muda só uns 3%; quem faz a estação é a inclinação do eixo da Terra (cerca de 23,5 graus): no verão, o Sol bate mais de frente no nosso lado do planeta. Reveja o 1º quadro: olha o que tem em cima do isopor do tio.\nE a Pipo? Mediu o pintinho com a fita... e a fita não deu conta.\nRecriado em 2D (personagens fictícios). Fontes: NASA Space Place, Popular Science, California Academy of Sciences, Correio Braziliense.\nToda segunda tem Mito ou verdade? Se inscreve pra não perder o ep. 2.\n#shorts #PipoPop #MitoOuVerdade #Verao #Curiosidades",
+ "comentario_fixado": "Viu o globo de neve no 1º quadro? Quem é o tio da sua família que explica o verão pelo Sol perto? Toda segunda tem Mito ou verdade?: se inscreve pra não perder o próximo.",
+ "descricao_en": "Myth or true? ep. 1. \"Summer is hot because Earth gets closer to the Sun.\" Earth really is closest to the Sun in January... the same month New York is in winter. The distance only changes about 3%; the seasons come from Earth's tilted axis (about 23.5 degrees). English audio track available.\n#shorts #PipoPop #MythOrTrue #Summer #Science",
+ "comentario_fixado_en": "Did you spot the snow globe in frame one? Who's the uncle in your family who blames summer on the Sun being closer?",
+ "horario_sugerido": "2026-12-21T07:33:00-03:00",
+ "horario_yt": "2026-12-21T07:33:00-03:00",
+ "horario_ig_fb": "2026-12-21T07:33:00-03:00",
+ "horario": "2026-12-21T07:33:00-03:00",
+ "cenas_grandiosas_s": [
+  7.65,
+  13.18
+ ],
+ "vs_anterior": "fila/2026-12-20_C",
+ "estilo_motivo": "pipopop (motor misto, kit2d/misto_cen.py): o lugar 'praia' da biblioteca fixa já tem sol, mar, areia, guarda-sol e cadeira de praia; é o verão começando no solstício, sem cenário novo e sem repetir a sala_natal do C de 20/12; adereços novos pequenos em kit2d/verao_c.py (com teste).",
+ "melhoria_aplicada": "Escada (ESCADA_DE_MELHORIA, ponto fraco do C de 20/12: personagem e objeto pouco legíveis em cena parada, quadro final sem ação): o mito vira ação física contínua numa praia só, com o pintinho crescendo a cada plano (a fita mede) e a virada por mergulho no globo de neve plantado no quadro 0 (detalhe de rever), com 2 cenas grandiosas (~7,6 s e ~13,2 s).",
+ "duracao_s": 22.13,
+ "upload_tamanho_mb": 2.39,
+ "faixa_en": "faixa_en.mp3 (Andrew, kit/faixa_en.py; maior aceleração 1,19x na fala 6, nenhuma estoura); sobe no Studio do YouTube",
+ "musica_rec": {
+  "nome": "instrumental leve de verão/praia (bossa nova ou ukulele/violão com percussão suave), sem voz",
+  "artista": "gravação livre da biblioteca de áudio do YouTube/IG; licença a conferir na hora de escolher",
+  "por_que": "o aval de 21/12 pede instrumental leve de verão/praia sem voz; bossa/ukulele combina com a praia do vídeo e não briga com a narração; volume bem baixo",
+  "busca": "bossa nova summer beach instrumental no vocals",
+  "plano_b": "ukulele feliz de praia, instrumental, em alta no IG; ou ondas do mar bem baixas"
+ },
+ "musica_rec_ig_fb": {
+  "nome": "instrumental leve de verão/praia (bossa nova ou ukulele/violão com percussão suave), sem voz",
+  "artista": "gravação livre da biblioteca de áudio do YouTube/IG; licença a conferir na hora de escolher",
+  "por_que": "o aval de 21/12 pede instrumental leve de verão/praia sem voz; bem baixo para não cobrir a narração",
+  "busca": "bossa nova summer beach instrumental no vocals",
+  "plano_b": "ukulele feliz de praia, instrumental, em alta no IG"
+ },
+ "qa_check": "APROVADO (pt)"
+}

@@ -1,0 +1,1716 @@
+{
+ "pilar": "C",
+ "duracao_s": 22.0,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "nota": "MESTRE PT: falas âncora em português; tempos REANCORADOS em 20/12 no timing.json PT real (antes ESTIMADOS) a 2,75 palavras/s (Antonio +4%), lead 0,15 e as pausas do roteiro; reancorar inicio/fim/em no timing.json (PT) depois do tts. Lugar único 'praia' (misto_cen, biblioteca): cadeira de praia do frente_praia (x ~0,69, assento y ~0,66), guarda-sol à esquerda, sol do fundo em (800,300). Adereços novos pequenos: sol extra grande (sol_perto), globo de neve, neve caindo, fita métrica (reaproveitar fita_magica de kit2d/cozinha_c.py), órbita riscada na areia, bola-Terra no palito. Pintinho = bicho galinha (kit2d/bicho.py) crescendo por trecho (0,06 -> 0,28; a Pipo é 0,244): é o MESMO bicho, com um id de cast por estágio (pintinho_joelho ... pintinho_grande) porque o validador exige escala fixa por id; o crescimento é a história, não erro de escala. Ele fica sempre à esquerda da Pipo, colado mas sem encostar (Pipo x 0,93). Pipo sempre embaixo à direita, no chão, fora do corpo do tio; carimbo da série MITO? no canto de cima à esquerda (x 0,25, y 0,13), vira MITO no T7. Legenda cor ciano para contrastar com o amarelo do sol e da areia. Centro livre, sem barras, molduras nem vinheta.",
+ "cast": [
+  {
+   "id": "tio",
+   "nome": "Tio (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camisa florida aberta laranja #F28C28 com flores brancas, bermuda azul #2B3A67, óculos escuros na testa, pele vermelha de sol, bigode",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_joelho",
+   "nome": "Pintinho (estágio joelho)",
+   "especie": "bicho",
+   "escala_base": 0.06,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_cintura",
+   "nome": "Pintinho (estágio cintura)",
+   "especie": "bicho",
+   "escala_base": 0.09,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_ombro",
+   "nome": "Pintinho (estágio ombro)",
+   "especie": "bicho",
+   "escala_base": 0.13,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_cabeca",
+   "nome": "Pintinho (estágio cabeca)",
+   "especie": "bicho",
+   "escala_base": 0.17,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_igual",
+   "nome": "Pintinho (estágio igual)",
+   "especie": "bicho",
+   "escala_base": 0.2,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho_grande",
+   "nome": "Pintinho (estágio grande)",
+   "especie": "bicho",
+   "escala_base": 0.28,
+   "roupa": "o MESMO pintinho (bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja) num estágio de crescimento; um id por estágio porque o crescimento é a história (o validador exige mesma escala por id)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela com canotier (chapéu de palha); pipoca do mesmo tamanho depois do estouro no T7",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.76,
+   "fala": "Seu tio jura: no verão, a Terra chega mais perto do Sol.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "SOL extra ENORME e baixo, por cima do sol do fundo, logo acima do guarda-sol/da cabeça do tio, brilhando (a teoria do tio desenhada no céu); adereço, não cenário novo"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "sentado na cadeira de praia, de FRENTE, braço esticado apontando o sol, camisa florida aberta, óculos escuros na testa",
+     "expressao": "certeza, boca aberta explicando, vermelho e suando (gotas)",
+     "olhar": "sol_perto"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_joelho",
+     "tipo": "personagem",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.833428677839851,
+      "y": 0.97
+     },
+     "pose": "atrás da Pipo, na altura do joelho dela, seguindo-a",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "agachada medindo o pintinho com a fita, meio passo para trás",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "tio",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "esticada do chão até a cabeça do pintinho: marca no joelho da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 0.0
+    },
+    {
+     "texto": {
+      "pt": "PERTO DO SOL",
+      "en": "CLOSER TO THE SUN"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ondas",
+     "em": 0.0
+    }
+   ],
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda ('Mesmo assim, todo dezembro,' -> 'Seu tio jura: ...')",
+   "foco_espectador": "terço do meio à direita: o tio suando apontando o sol enorme e baixo; à esquerda dele, o globo de neve no isopor (detalhe de rever, sem destaque)",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "duvida (P1): sobrancelha baixa, olhar de lado para o tio; arco 3 ep. 1 passo 1: mede o pintinho (no joelho dela) com a fita"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.76,
+   "fim": 5.76,
+   "fala": "Prova: a areia pega fogo.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "SOL extra ENORME e baixo, por cima do sol do fundo, logo acima do guarda-sol/da cabeça do tio, brilhando (a teoria do tio desenhada no céu); adereço, não cenário novo"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "sentado, levanta os dois pés da areia, dedos encolhidos",
+     "expressao": "careta de quente, 'viu?'",
+     "olhar": "camera"
+    },
+    {
+     "id": "fumaca_areia",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.8
+     },
+     "estado": "fumacinha subindo da areia sob os pés do tio"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_cintura",
+     "tipo": "personagem",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.8201430167597765,
+      "y": 0.97
+     },
+     "pose": "parado, na cintura da Pipo, nem liga para o calor",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "pulando de um pé para o outro na areia quente, remedindo com a fita",
+     "expressao": "desconfiada, de lado",
+     "olhar": "pintinho",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "remedida: a marca agora na cintura da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 3.76
+    },
+    {
+     "texto": {
+      "pt": "DEZEMBRO",
+      "en": "DECEMBER"
+     },
+     "em": 3.8,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "chiado",
+     "em": 3.9
+    }
+   ],
+   "liga_com": "mesma praia e câmera do T1; o olho desce do braço do tio para os pés dele",
+   "foco_espectador": "terço de baixo à direita: os pés do tio fugindo da areia fumegando",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "pula de um pé para o outro (a areia quente vale para ela também), remede o pintinho que cresceu: na cintura"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.76,
+   "fim": 7.6,
+   "fala": "A órbita nem é redondinha.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.62
+    }
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "inclinado para a frente, desenhando na areia com um graveto",
+     "expressao": "professor convicto",
+     "olhar": "orbita_areia"
+    },
+    {
+     "id": "orbita_areia",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "estado": "o tio risca uma órbita OVAL com um solzinho fora do centro; 'ÓRBITA OVAL' escrito na areia"
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.88
+     },
+     "estado": "bola de praia (a Terra) posta no traço da órbita"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_ombro",
+     "tipo": "personagem",
+     "escala": 0.13,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.8024288019863439,
+      "y": 0.97
+     },
+     "pose": "chegando ao ombro da Pipo",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "chega mais perto e inclina a cabeça; estica a fita, que não chega mais",
+     "expressao": "curiosa (prova)",
+     "olhar": "orbita_areia",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "esticada no máximo, a marca já no ombro da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 5.76
+    },
+    {
+     "texto": {
+      "pt": "ÓRBITA OVAL",
+      "en": "OVAL ORBIT"
+     },
+     "em": 5.88,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risco_areia",
+     "em": 5.88
+    }
+   ],
+   "liga_com": "o olho vem dos pés do tio para o graveto, no mesmo terço de baixo",
+   "foco_espectador": "terço de baixo, centro-esquerda: a órbita oval riscada na areia com a bola de praia",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "na prova se aproxima e inclina a cabeça (P1); o pintinho já no ombro dela"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 7.6,
+   "fim": 10.13,
+   "fala": "Em janeiro, ela passa mesmo mais perto.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.15,
+     "x": 0.58,
+     "y": 0.5
+    }
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "CENA GRANDIOSA 1: o sol extra INCHA e desce brilhando quase até o guarda-sol, raios pulsando; tudo fica mais quente (cor)",
+     "movimento": {
+      "de": {
+       "x": 0.62,
+       "y": 0.25
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.36
+      },
+      "velocidade": "media",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "de pé ao lado da cadeira, braços abertos, vitorioso",
+     "expressao": "triunfo, suando em bicas",
+     "olhar": "camera"
+    },
+    {
+     "id": "orbita_areia",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "estado": "órbita oval na areia"
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.9
+     },
+     "estado": "a bola-Terra corre no traço para o lado do solzinho"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_cabeca",
+     "tipo": "personagem",
+     "escala": 0.17,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7847145872129112,
+      "y": 0.97
+     },
+     "pose": "do tamanho da Pipo, olhando o céu",
+     "expressao": "curioso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "olha o céu de boca aberta, a fita esticada no pintinho",
+     "expressao": "quase convencida",
+     "olhar": "sol_perto",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "esticada: marca na altura da cabeça da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 7.6
+    },
+    {
+     "texto": {
+      "pt": "JANEIRO: MAIS PERTO",
+      "en": "JANUARY: CLOSEST"
+     },
+     "em": 7.7,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 7.65
+    },
+    {
+     "som": "brilho",
+     "em": 8.2
+    }
+   ],
+   "liga_com": "o olho sobe da bola na areia para o sol que desce do céu (terço de cima); PICO até 10 s",
+   "foco_espectador": "terço de cima, centro-direita: o sol enorme descendo perto do guarda-sol",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "boca aberta para o céu, quase convencida; o pintinho já do tamanho dela"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "T4: o tio fica de pé com os braços abertos e o rosto sobe para ~0,5; faixa do céu (0,3) livre; antes 0,55 cobria o rosto (anotado no bilhete)"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 10.13,
+   "fim": 11.39,
+   "fala": "Ponto pro tio.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "SOL extra ENORME e baixo, por cima do sol do fundo, logo acima do guarda-sol/da cabeça do tio, brilhando (a teoria do tio desenhada no céu); adereço, não cenário novo"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "recostado na cadeira, braços cruzados",
+     "expressao": "satisfeito, olhos fechados",
+     "olhar": "camera"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_igual",
+     "tipo": "personagem",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7714289261328368,
+      "y": 0.97
+     },
+     "pose": "imitando o tio: asas cruzadas",
+     "expressao": "convencido",
+     "olhar": "tio"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "faz joinha sem vontade",
+     "expressao": "meio convencida",
+     "olhar": "camera",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "pendurada no pintinho"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 10.13
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ding",
+     "em": 10.28
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1",
+   "foco_espectador": "terço do meio à direita: o tio satisfeito e o pintinho imitando de asas cruzadas; o carimbo MITO? treme no canto",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "joinha meio sem vontade (o mito quase pega ela)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 11.39,
+   "fim": 13.18,
+   "fala": "Só que, nesse janeiro,",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.75
+    },
+    "para": {
+     "zoom": 2.2,
+     "x": 0.5,
+     "y": 0.62
+    }
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "globo_neve",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "o GLOBO DE NEVE do isopor (o do T1) em close: dentro, prédios de cidade soterrados de neve, flocos girando; texto 'NOVA YORK, JANEIRO: INVERNO' no vidro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "arregala, olhos grandes, começa a tremer (treme)",
+     "expressao": "espanto (verdade)",
+     "olhar": "globo_neve",
+     "estado": "espiga com canotier, fita métrica amarela na mão"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NOVA YORK, JANEIRO: INVERNO",
+      "en": "NEW YORK, JANUARY: WINTER"
+     },
+     "em": 11.5,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "corte_seco",
+     "em": 11.39
+    },
+    {
+     "som": "vento_frio",
+     "em": 11.5
+    }
+   ],
+   "liga_com": "VIRADA: corte seco e a câmera mergulha no globo de neve do isopor (mesma posição do T1: rever pago)",
+   "foco_espectador": "terço do meio, centro: o globo de neve com a cidade no inverno (detalhe de rever do T1)",
+   "pipo": {
+    "onde": "embaixo à direita, ao pé do isopor, fora do globo",
+    "reacao": "arregala e treme (P1, verdade)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "acima do globo, abaixo da pílula; nenhum rosto no alto"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 13.18,
+   "fim": 14.73,
+   "fala": "Nova York está no inverno.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 2.2,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "neve",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "o globo 'estoura' e a NEVE cai em câmera lenta sobre a praia quente (flocos esparsos, sem tapar rostos)"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "sentado, congelado no meio do gesto de apontar, neve no cabelo",
+     "expressao": "pasmo",
+     "olhar": "neve"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor com o globo de neve vazio, aberto"
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7360004965859714,
+      "y": 0.97
+     },
+     "pose": "esticado, agora MAIS ALTO que a Pipo",
+     "expressao": "surpreso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "ESTOURA: vira pipoca (do mesmo tamanho da espiga) com o canotier",
+     "expressao": "espanto -> estouro",
+     "olhar": "camera",
+     "estado": "pipoca com canotier, a fita escapa da mão"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.86,
+      "y": 0.93
+     },
+     "estado": "a fita, presa no pintinho, DISPARA para cima e marca 'NOVA ALTURA' acima da cabeça da Pipo"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO",
+      "en": "MYTH"
+     },
+     "em": 13.23,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "NOVA ALTURA",
+      "en": "NEW HEIGHT"
+     },
+     "em": 13.38,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.44
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "vidro_plim",
+     "em": 13.2
+    },
+    {
+     "som": "carimbo",
+     "em": 13.23
+    },
+    {
+     "som": "estouro",
+     "em": 13.28
+    }
+   ],
+   "liga_com": "a câmera sai do globo de volta ao enquadramento do T1, com a neve caindo; CENA GRANDIOSA 2",
+   "foco_espectador": "terço do meio à direita: o tio congelado sob a neve; embaixo à direita a Pipo estourando e a fita disparando (o olho desce do globo para eles)",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "ESTOURA na virada (D3/AN10): a fita marca a altura nova do pintinho, acima da cabeça dela"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto e o rosto do tio (como T1)"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 14.73,
+   "fim": 16.94,
+   "fala": "A distância muda uns três por cento.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.52,
+     "y": 0.62
+    }
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "agachado, risca de novo a órbita com o graveto, neve no cabelo",
+     "expressao": "sem graça",
+     "olhar": "orbita_areia"
+    },
+    {
+     "id": "orbita_areia",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.9
+     },
+     "estado": "o traço oval vira QUASE UM CÍRCULO"
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.88
+     },
+     "estado": "a bola-Terra anda no traço quase sem mudar de distância do solzinho"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor com o globo vazio"
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7360004965859714,
+      "y": 0.97
+     },
+     "pose": "mais alto que a Pipo, olha para ela de cima (igual à galinha do arco 1)",
+     "expressao": "sério",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "olha para cima, para o pintinho, coberta de neve",
+     "expressao": "desconfiada de outro jeito",
+     "olhar": "pintinho",
+     "estado": "pipoca com canotier e flocos de neve"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO",
+      "en": "MYTH"
+     },
+     "em": 14.73,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "SÓ UNS 3%",
+      "en": "ONLY ABOUT 3%"
+     },
+     "em": 14.89,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "risco_areia",
+     "em": 14.89
+    }
+   ],
+   "liga_com": "o olho desce da Pipo para a órbita na areia, no mesmo terço de baixo",
+   "foco_espectador": "terço de baixo, centro-esquerda: a órbita que vira quase círculo",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "olha o pintinho de baixo para cima: ele a olha como a galinha olhava (ponta solta)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 16.94,
+   "fim": 20.2,
+   "fala": "É a inclinação: aqui, o Sol bate mais de frente.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "sentado, coça a cabeça",
+     "expressao": "entendendo, sem graça",
+     "olhar": "bola_terra"
+    },
+    {
+     "id": "bola_terra",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.86
+     },
+     "estado": "bola-Terra espetada num palito INCLINADO na areia; raio de sol bate de frente na metade de baixo (amarela, quente) e de lado na de cima (azulada, com neve)"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor com o globo vazio"
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7360004965859714,
+      "y": 0.97
+     },
+     "pose": "abre a asa por cima da Pipo (sombra cobre ela), sem encostar",
+     "expressao": "protetor",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "acena que sim com a cabeça, embaixo da sombra da asa",
+     "expressao": "entendeu; depois olha a asa com desconfiança",
+     "olhar": "bola_terra",
+     "estado": "pipoca com canotier"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO",
+      "en": "MYTH"
+     },
+     "em": 16.94,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "INCLINAÇÃO",
+      "en": "THE TILT"
+     },
+     "em": 17.13,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 18.03
+    }
+   ],
+   "liga_com": "a bola-Terra fica no mesmo terço de baixo da órbita do T8",
+   "foco_espectador": "terço de baixo, centro-esquerda: a bola-Terra inclinada com o sol batendo de frente embaixo",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "concorda com a cabeça; a sombra da asa do pintinho a cobre (semente do ep. 2/3)"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre a pílula de texto (y ~0,13) e o rosto do tio (a partir de ~0,40); o sol fica à direita, acima"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 20.2,
+   "fim": 22.0,
+   "fala": "Mesmo assim, todo dezembro,",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "praia",
+   "luz": "dia de sol forte de dezembro, céu creme, mar teal, areia clara",
+   "elementos": [
+    {
+     "id": "praia_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "praia do misto_cen: céu creme, sol amarelo (800,300), mar teal com marolas, areia a partir de y ~0,64, guarda-sol coral à esquerda (pé em x ~0,21)"
+    },
+    {
+     "id": "sol_perto",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.3
+     },
+     "estado": "SOL extra ENORME e baixo, por cima do sol do fundo, logo acima do guarda-sol/da cabeça do tio, brilhando (a teoria do tio desenhada no céu); adereço, não cenário novo"
+    },
+    {
+     "id": "cadeira",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "estado": "cadeira de praia teal do frente_praia (âncora 'cadeira'), ocupada pelo tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.69,
+      "y": 0.76
+     },
+     "pose": "sentado na cadeira de praia, de FRENTE, braço esticado apontando o sol de novo, teimoso",
+     "expressao": "certeza, boca aberta, suando",
+     "olhar": "sol_perto"
+    },
+    {
+     "id": "isopor",
+     "tipo": "objeto",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "isopor branco fechado com um GLOBO DE NEVE em cima (prédios de cidade dentro), sem destaque"
+    },
+    {
+     "id": "pintinho_grande",
+     "tipo": "personagem",
+     "escala": 0.28,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.7360004965859714,
+      "y": 0.97
+     },
+     "pose": "mais alto que a Pipo, de pé ao lado dela, olhando-a de cima",
+     "expressao": "sério",
+     "olhar": "pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.93
+     },
+     "pose": "aponta o globo de neve no isopor e ergue a sobrancelha para a câmera; depois pula e pisca",
+     "expressao": "marota",
+     "olhar": "camera",
+     "estado": "pipoca com canotier, fita pendurada"
+    },
+    {
+     "id": "fita",
+     "tipo": "objeto",
+     "escala": 0.05,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.94
+     },
+     "estado": "pendurada no pintinho, marca 'NOVA ALTURA' lá em cima"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MITO?",
+      "en": "MYTH?"
+     },
+     "posicao": {
+      "x": 0.25,
+      "y": 0.13
+     },
+     "em": 20.2
+    },
+    {
+     "texto": {
+      "pt": "SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+      "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?"
+     },
+     "em": 20.25,
+     "posicao": {
+      "x": "centro",
+      "y": 0.19
+     }
+    },
+    {
+     "texto": {
+      "pt": "Viu o globo de neve no 1º quadro?",
+      "en": "Spot the snow globe in frame one?"
+     },
+     "em": 20.35,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.62
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ondas",
+     "em": 20.2
+    },
+    {
+     "som": "estouro",
+     "em": 21.2
+    }
+   ],
+   "liga_com": "volta ao enquadramento do T1 (mesma praia, mesma câmera parada 1,3, tio na mesma pose do T1); a neve sumiu",
+   "foco_espectador": "terço do meio à direita: o tio apontando o sol de novo; embaixo à direita a Pipo apontando o globo de neve (detalhe de rever) e o pintinho mais alto que ela",
+   "pipo": {
+    "onde": "na areia, embaixo à direita, ao lado do pintinho, fora do corpo do tio (mesmo canto da assinatura)",
+    "reacao": "aponta o globo de neve; o pintinho a olha de cima (ponta solta para o ep. 2/3)",
+    "gesto_final": "aponta o globo de neve no isopor e ergue a sobrancelha para a câmera (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6) no canto de baixo à direita"
+   },
+   "legenda": {
+    "y": 0.3,
+    "motivo": "céu vazio entre o cartão do próximo episódio (y ~0,19) e o rosto do tio"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Mesmo assim, todo dezembro,' emenda em 'Seu tio jura: no verão, a Terra chega mais perto do Sol.'; mesma praia, câmera parada 1,3, tio apontando o sol na pose do T1; carimbo MITO? de volta no canto; corte seco"
+   }
+  }
+ ],
+ "cenas_grandiosas_s": [
+  7.65,
+  13.18
+ ]
+}
