@@ -32,3 +32,13 @@ Planejado para 4 vídeos (ep003 a ep006), parou no 2º quando a produção mudou
 |---|---|---|---|---|
 | ep003 dinossauros parte 2 | 22/11/2026 | quintal (primeiro plano na gag) e fundo do plano final | foge da galinha, porque galinha come milho; perseguição em loop | ela aparece no próximo vídeo com uma pena de galinha presa na cabeça (escapou, mas por pouco) |
 | ep004 ossinho da sorte (parte 2) | 24/11/2026 | mesa da ceia, fundo desfocado | espiga com uma pena de galinha na cabeça; estoura em pipoca no estalo do osso | não houve próximo |
+
+## Arco 3: "O pintinho cresce" (21/12, 3 episódios; aberto na produção de 20/12)
+
+Ordem de publicação 21/12: C 07:33, M 12:07, H 18:03. Desfecho planejado: o pintinho cresce e a olha como a galinha do arco 1; ela queria um amigo e ganhou uma mãe-galinha: no fim ele a aninha sob a asa.
+
+| Vídeo | Episódio | O que a Pipo faz | Como saiu |
+|---|---|---|---|
+| 21/12 C "Mito ou verdade? Verão é a Terra perto do Sol" | 1/3 | mede o pintinho com fita; ele cresce a cada plano; estoura na virada e a fita marca NOVA ALTURA | Saiu (praia; pintinho em 6 ids de escala; asa sobre a Pipo não feita) |
+| 21/12 M "O tio que cata a fruta do panetone tem razão?" | 2/3 | pintinho (maior que ela) cata FRUTINHAS (chocolate faz mal à ave); ela joga o milho para fora da mesa; estoura em "empate"; ele a olha de lado | Saiu |
+| 21/12 H "Já sabe quem foi? Três álibis, uma mentira." | 3/3 | detetive de lupa, reage igual às 3 pistas; pintinho enorme a cobre com a asa; estouro só na assinatura | Saiu |

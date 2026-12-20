@@ -192,6 +192,10 @@ import ceia_c as _CEC
 _CEC.registra(B, BASE_SOMBRA)   # mito do peru (C 20/12): frango_assado, parmesao, taca_vinho, lua_sono
 import biscoitos_m as _BM
 _BM.registra(B, BASE_SOMBRA)   # Papai Noel (M 20/12): prato_biscoitos, farelo_trilha
+import pista_h as _PH2
+_PH2.registra(B, BASE_SOMBRA)   # spot the clue ep. 2 (H 21/12): bola_vidro, cacos, saco_gelo, cadeira_pano, pano_ombro, presente_etiqueta, embrulho, relogio_hora
+import verao_c as _VC
+_VC.registra(B, BASE_SOMBRA)   # mito do verão (C 21/12): sol_perto, globo_neve, isopor, neve_cai, orbita_areia, bola_terra, fumaca_areia
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC

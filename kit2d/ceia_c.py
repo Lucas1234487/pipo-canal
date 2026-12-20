@@ -74,8 +74,34 @@ def desenha_panetone(ctx, st, t, pal, seed):
     return {"corpo": (-50, -92, 50, 2)}
 
 
-DESENHOS_CEIA_C = {"peru_assado": desenha_peru_assado, "panetone": desenha_panetone, "frango_assado": desenha_frango_assado, "parmesao": desenha_parmesao, "taca_vinho": desenha_taca_vinho, "lua_sono": desenha_lua_sono}
-BASE_SOMBRA = {"peru_assado": (0, 140), "panetone": (0, 50), "frango_assado": (0, 124), "parmesao": (0, 94), "taca_vinho": (0, 50)}
+
+FRUTAS = ("#3E8E55", "#C8322E", "#F2C14E", "#E8801F", "#8E1B3A")
+
+
+def desenha_torre_doce(ctx, st, t, pal, seed):
+    """M 21/12 (panetone): TORRE de montinho. `doce` "fruta" (cubinhos verde/vermelho/amarelo, cristalizados) ou 'gota' (gotas de chocolate); `h` 0..1 = quantas das 8 fileiras
+    (3 peças cada, a de baixo mais larga) ja subiram; `topo`: 1 poe a gota de chocolate escondida no meio da torre de frutas. Base em y 0, ~34 px por peça."""
+    h = max(0.0, min(1.0, float(st.get("h", 1.0)))) * 8
+    gota = st.get("doce") == "gota"
+    for r in range(int(math.ceil(h - 1e-6))):
+        k = min(1.0, h - r)                                  # a fileira que ainda sobe aparece pela metade
+        n = 3 if r % 2 == 0 else 2
+        for j in range(n):
+            x = (j - (n - 1) / 2) * 38 + (4 if r % 2 else -3)
+            y = -18 - r * 30 * k
+            q = seed + r * 7 + j
+            if gota:
+                forma(ctx, [(x - 15, y + 12), (x - 12, y - 4), (x, y - 16), (x + 12, y - 4), (x + 15, y + 12), (x, y + 16)], hexc("#5A2E18"), sombra=False, lw=3, seed=q, amp=0.3)
+                traco(ctx, [(x - 6, y - 4), (x - 1, y - 9)], lw=3, cor=hexc("#9A6A48"), seed=q + 1, amp=0)
+            else:
+                cor = hexc("#3E2418") if (st.get("topo") and r == 3 and j == 1) else hexc(FRUTAS[(r * 2 + j) % 3 if r % 2 == 0 else 3 - (j % 2)])
+                forma(ctx, pts_ret(x, y, 17, 14, 4), cor, sombra=False, lw=3, seed=q, amp=0.3)
+                traco(ctx, [(x - 9, y - 6), (x - 2, y - 8)], lw=3, cor=hexc("#FFFFFF"), alpha=0.5, seed=q + 1, amp=0)
+    return {"corpo": (-70, -8 - 30 * 8, 70, 4)}
+
+
+DESENHOS_CEIA_C = {"peru_assado": desenha_peru_assado, "panetone": desenha_panetone, "frango_assado": desenha_frango_assado, "parmesao": desenha_parmesao, "taca_vinho": desenha_taca_vinho, "lua_sono": desenha_lua_sono, "torre_doce": desenha_torre_doce}
+BASE_SOMBRA = {"peru_assado": (0, 140), "panetone": (0, 50), "frango_assado": (0, 124), "parmesao": (0, 94), "taca_vinho": (0, 50), "torre_doce": (0, 60)}
 
 
 def registra(B, BASE):
