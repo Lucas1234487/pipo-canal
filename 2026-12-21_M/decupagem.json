@@ -1,0 +1,1333 @@
+{
+ "pilar": "M",
+ "duracao_s": 21.46,
+ "legenda_cores": {
+  "ativa": "#7FE3FF",
+  "base": "#FFFFFF",
+  "contorno": "#1A0824"
+ },
+ "nota": "MESTRE PT (Lucas 19/12): falas âncora em português; texto_tela com pt em destaque (en de referência). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4%), lead 0,15 e pausas 0,1; reancorar inicio/fim/em no timing.json (PT) depois do tts (o estouro da Pipo cai na palavra 'empate'). Lugar único 'sala_natal' (misto_cen), MESMO layout do fila/2026-12-20_C (gen_cenas.py reaproveitável): mesa da ceia na frente (tampo y ~0,58 do mundo), humanos sentados atrás, de FRENTE; Pipo sempre na ponta direita da mesa (x 0,95), nunca no corpo de ninguém. Peças existentes: panetone (ceia_c), prato_monte (ceia_m) para os dois montinhos, GOTA (biscoitos_m) para as gotas catadas, bicho galinha (bicho.py) escala 0,32 para o pintinho, MILHO_GRAO (biblioteca.py) para o grão. Torres do T4/T5 = prato_monte esticado na vertical (pilha), sem infográfico. Pinça = item de mão do humano2 (ou garfo). Pintinho NUNCA come chocolate. Centro livre, sem barras, molduras ou vinheta. | REANCORADO no timing.json PT real (Antonio): T4/T5 cortam em 12,45 (estouro na palavra \"empate\" 12,57).",
+ "cast": [
+  {
+   "id": "tio",
+   "nome": "Tio (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "suéter de Natal verde #1F6B45 com flocos, guardanapo branco no pescoço, bigode, cabelo grisalho",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "prima",
+   "nome": "Prima (fictícia)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "blusa vermelha #C8322E, cabelo cacheado preso, brinco de bolinha de Natal, pele morena",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho (grande)",
+   "especie": "bicho",
+   "escala_base": 0.32,
+   "roupa": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), amarelo #FFD84A, bico laranja; já maior que a Pipo (o C de hoje terminou em 0,28)",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.26,
+   "roupa": "espiga amarela sem acessório; pipoca do mesmo tamanho depois do estouro no T5",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "cenas_grandiosas_s": [
+  4.4,
+  10.0
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.38,
+   "fala": "Você cata a frutinha do panetone? Não é frescura, é briga.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada atrás da mesa, faca de sobremesa erguida no ar, gotas catadas na borda do prato",
+     "expressao": "sobrancelha erguida, boca torta (julgando)",
+     "olhar": "tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado atrás da mesa, guardanapo no pescoço, segura uma PINÇA de cozinha com uma frutinha vermelha arrancada da fatia, língua no canto da boca",
+     "expressao": "olhos apertados de concentração",
+     "olhar": "pinça"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'; UMA gota de chocolate escondida no meio do montinho (detalhe de rever, sem destaque)"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.6
+     },
+     "pose": "pescoço esticado para o montinho do tio, bico aberto",
+     "expressao": "guloso",
+     "olhar": "prato_tio",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "em pé, mãos na cintura",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "pintinho",
+     "estado": "espiga sem acessório"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FRUTINHA OU GOTA?",
+      "en": "FRUIT OR CHIPS?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "plim",
+     "em": 0.31
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio/prima, a partir de ~0,37)"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T7 volta a esta mesma mesa, câmera e poses)",
+   "foco_espectador": "o tio com a pinça e o montinho colorido no prato dele (terço do meio, à direita); a gota escondida no montinho é o detalhe de rever",
+   "pipo": {
+    "onde": "na ponta direita da mesa, fora do corpo do tio, ao lado do pintinho",
+    "reacao": "duvida (P1): sobrancelha baixa, olhar de lado para o pintinho que bica o montinho; arco ep. 2/3 passo 1: o pintinho, maior que ela, está atacando a ceia"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.38,
+   "fim": 7.22,
+   "fala": "O tio faz montinho: 'fruta parece borracha'.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.7,
+     "y": 0.5
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela; as frutinhas da montanha brilham como joias",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada, braços cruzados",
+     "expressao": "revirando os olhos",
+     "olhar": "tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, morde a fatia 'limpa' com orgulho, pinça na outra mão",
+     "expressao": "satisfeito, olhos fechados",
+     "olhar": "fatia"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'"
+    },
+    {
+     "id": "montanha_frutas",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.6
+     },
+     "estado": "CENA GRANDIOSA 1: o montinho do tio CRESCE até virar uma montanha de frutinhas coloridas que brilham como joias (prato_monte escalado + brilhos do ceia_m)",
+     "movimento": {
+      "de": {
+       "x": 0.55,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.55,
+       "y": 0.6
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.6
+     },
+     "pose": "pescoço esticado, bica uma frutinha do topo da montanha",
+     "expressao": "guloso",
+     "olhar": "montanha_frutas",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "puxando o prato do tio para longe do bico do pintinho, com esforço",
+     "expressao": "esforço, bochechas infladas",
+     "olhar": "pintinho",
+     "estado": "espiga sem acessório"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TIME FRUTA? NÃO.",
+      "en": "TEAM FRUIT? NOPE."
+     },
+     "em": 4.48,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 4.44
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio/prima, a partir de ~0,37)"
+   },
+   "liga_com": "mesma mesa do T1; a câmera aproxima do tio e da montanha que cresce no prato dele",
+   "foco_espectador": "a montanha de frutinhas brilhando no prato do tio (terço do meio, à direita); o pintinho bicando o topo",
+   "pipo": {
+    "onde": "na ponta direita da mesa, fora do corpo do tio",
+    "reacao": "lado do tio: puxa o prato para longe do bico do pintinho (arco: tenta proteger a ceia)"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.22,
+   "fim": 9.97,
+   "fala": "A prima rebate: 'chocolate tem o ano todo'.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.45,
+     "x": 0.7,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada, come a fruta da fatia dela com prazer e aponta a árvore com a faca (Natal)",
+     "expressao": "feliz, olhos fechados de gosto",
+     "olhar": "arvore"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, pinça parada no ar",
+     "expressao": "ofendido, boca aberta",
+     "olhar": "prima"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia; ela empurra as gotas para a borda com a faca"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.6
+     },
+     "pose": "larga a frutinha e vira o pescoço para o grão na mão da Pipo",
+     "expressao": "curioso, cabeça de lado",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "inclinada, cabeça de lado; tira UM grão de milho de si mesma (plim, sem dor) e o mostra ao pintinho na palma",
+     "expressao": "cara de sacrifício, olho apertado",
+     "olhar": "pintinho",
+     "estado": "espiga sem acessório, com UM buraquinho onde estava o grão; grão de milho (MILHO_GRAO, biblioteca.py) na mão"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TIME GOTA!",
+      "en": "TEAM CHIPS!"
+     },
+     "em": 7.32,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "plim",
+     "em": 8.38
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio/prima, a partir de ~0,37)"
+   },
+   "liga_com": "a câmera desliza do tio para a prima; a montanha do T2 voltou a montinho",
+   "foco_espectador": "a prima comendo a fruta e apontando a árvore (terço do meio, à esquerda); depois o grão na mão da Pipo",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "prova (P1): se inclina, cabeça de lado; arco: tira um grão de milho de si mesma e o oferece ao pintinho para tirá-lo da mesa"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.97,
+   "fim": 12.45,
+   "fala": "Só que, nas compras do Brasil, dá quase empate:",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.55
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.55,
+     "y": 0.48
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela; a árvore pisca mais rápido",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada, de queixo caído, olhando para cima",
+     "expressao": "espantada",
+     "olhar": "torre_gotas"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, pinça caindo da mão, olhando para cima",
+     "expressao": "espantado",
+     "olhar": "torre_frutas"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia"
+    },
+    {
+     "id": "torre_frutas",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.58
+     },
+     "estado": "CENA GRANDIOSA 2: o montinho de frutinhas sobe da mesa como uma torre de cubinhos coloridos (prato_monte empilhado), subindo",
+     "movimento": {
+      "de": {
+       "x": 0.38,
+       "y": 0.58
+      },
+      "para": {
+       "x": 0.38,
+       "y": 0.58
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "torre_gotas",
+     "tipo": "objeto",
+     "escala": 0.53,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.58
+     },
+     "estado": "o montinho de gotas sobe ao lado como torre de gotas de chocolate, quase da mesma altura (um tiquinho mais baixa)",
+     "movimento": {
+      "de": {
+       "x": 0.5,
+       "y": 0.58
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.58
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.6
+     },
+     "pose": "pula da mesa atrás do grão jogado",
+     "expressao": "animado",
+     "olhar": "grao",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate",
+     "movimento": {
+      "de": {
+       "x": 0.74,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.72,
+       "y": 0.97
+      },
+      "velocidade": "media",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "braço esticado depois de jogar o grão para fora da mesa; depois olha as torres",
+     "expressao": "olhos se arregalando",
+     "olhar": "torre_frutas",
+     "estado": "espiga sem acessório"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 10.02
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede entre a pílula de texto (topo) e os rostos (a partir de ~0,45); o pintinho no chão fica abaixo, fora da faixa"
+   },
+   "liga_com": "a câmera abre para caber as duas torres que sobem da mesa; o pintinho desce da mesa atrás do grão",
+   "foco_espectador": "as duas torres subindo lado a lado no centro (terço de cima, no meio)",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "arco: joga o grão para fora da mesa e o pintinho desce atrás; vira para as torres e arregala"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 12.45,
+   "fim": 15.74,
+   "fala": "quarenta e quatro contra quarenta e dois vírgula seis.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.05,
+    "x": 0.55,
+    "y": 0.48
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela; flash no estouro",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada, olhando a torre do tio e a dela",
+     "expressao": "boquiaberta",
+     "olhar": "torre_gotas"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, olhando a torre dela e a dele",
+     "expressao": "boquiaberto",
+     "olhar": "torre_frutas"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia"
+    },
+    {
+     "id": "torre_frutas",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.58
+     },
+     "estado": "torre parada, '44%' no topo"
+    },
+    {
+     "id": "torre_gotas",
+     "tipo": "objeto",
+     "escala": 0.53,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.58
+     },
+     "estado": "torre parada, '42,6%' no topo, um tiquinho mais baixa"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.97
+     },
+     "pose": "no chão, na frente da mesa, catando o grão",
+     "expressao": "feliz",
+     "olhar": "grao",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "ESTOURA: congela, treme e vira pipoca numa chuva de pipoca (flash)",
+     "expressao": "olhos enormes, espanto",
+     "olhar": "camera",
+     "estado": "espiga -> pipoca do MESMO tamanho no estouro (12,5 s)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FRUTAS 44%  x  GOTAS 42,6%",
+      "en": "FRUIT 44%  x  CHIPS 42.6%"
+     },
+     "sub": {
+      "pt": "do volume comprado no Brasil, nov/24 a jan/25",
+      "en": "of volume bought in Brazil, Nov '24 to Jan '25"
+     },
+     "em": 12.5,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 12.47
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede entre a pílula de texto (topo) e os rostos (a partir de ~0,45); o pintinho no chão fica abaixo, fora da faixa"
+   },
+   "liga_com": "mesma câmera do fim do T4; as torres param quase na mesma altura",
+   "foco_espectador": "os dois números no topo das torres, quase iguais (terço de cima, no meio); a Pipo estourando na ponta da mesa",
+   "pipo": {
+    "onde": "na ponta direita da mesa",
+    "reacao": "VERDADE (P1): espanto, treme e ESTOURA na virada do quase empate; arco: o estouro a transforma em pipoca"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 15.74,
+   "fim": 18.88,
+   "fala": "Ninguém ganha: o montinho de um é a sobremesa do outro.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.55,
+     "y": 0.48
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.55
+    }
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada, estica o braço por cima da mesa trocando o prato com o tio; depois ergue a gota escondida entre os dedos",
+     "expressao": "sobrancelha erguida para o tio, sorrisinho",
+     "olhar": "tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, estica o braço trocando o prato com a prima; come as gotas dela",
+     "expressao": "sem graça, pego no flagra",
+     "olhar": "prima"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.61
+     },
+     "estado": "o prato do tio (montinho de frutinhas + a gota escondida) indo para a prima"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.48,
+      "y": 0.61
+     },
+     "estado": "o prato da prima (montinho de gotas) indo para o tio"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.97
+     },
+     "pose": "no chão, grão no bico, cabeça virada de lado olhando para cima",
+     "expressao": "olhar de lado, UM olho só (como galinha olha milho)",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "em pé, encolhida",
+     "expressao": "nervosa, suor",
+     "olhar": "pintinho",
+     "estado": "pipoca do mesmo tamanho da espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NINGUÉM GANHA",
+      "en": "NOBODY WINS"
+     },
+     "em": 15.84,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "ooh",
+     "em": 17.9
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio/prima, a partir de ~0,37)"
+   },
+   "liga_com": "as torres baixam de volta a montinhos; a câmera volta ao enquadramento médio do T1",
+   "foco_espectador": "a troca de pratos no centro da mesa (terço do meio) e a gota escondida na mão da prima (chamada de volta do detalhe de rever)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, acima do pintinho que está no chão",
+    "reacao": "arco: o pintinho, lá embaixo com o grão no bico, a olha de lado; ela, agora pipoca, se encolhe (sem vencedor no debate; a ameaça dela só cresce)"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 18.88,
+   "fim": 21.46,
+   "fala": "E, na sua ceia, sobra a pergunta:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.6,
+    "y": 0.55
+   },
+   "lugar": "sala_natal",
+   "luz": "noite de ceia: luz quente da mesa, árvore piscando, lua na janela",
+   "elementos": [
+    {
+     "id": "sala_fundo",
+     "tipo": "cenario",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "sala_natal (misto_cen): parede azul-marinho com janela e lua (centro-alto), árvore de triângulos com estrela e presentes à esquerda"
+    },
+    {
+     "id": "prima",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.27,
+      "y": 0.74
+     },
+     "pose": "sentada atrás da mesa, faca de sobremesa erguida no ar (pose do T1)",
+     "expressao": "sobrancelha erguida, boca torta",
+     "olhar": "tio"
+    },
+    {
+     "id": "tio",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.74
+     },
+     "pose": "sentado, guardanapo no pescoço, pinça com uma frutinha (pose do T1)",
+     "expressao": "olhos apertados de concentração",
+     "olhar": "pinça"
+    },
+    {
+     "id": "mesa_ceia",
+     "tipo": "objeto",
+     "escala": 0.456,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.72
+     },
+     "estado": "mesa da ceia (frente do sala_natal): toalha coral; tapa da cintura para baixo de quem senta; o peru do cenário fica coberto pelo panetone/pratos"
+    },
+    {
+     "id": "panetone",
+     "tipo": "objeto",
+     "escala": 0.09,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.6
+     },
+     "estado": "aberto, fatia tirada, frutinhas cristalizadas à vista (ceia_c panetone)"
+    },
+    {
+     "id": "prato_tio",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.61
+     },
+     "estado": "PRATO DO TIO = prato_monte (ceia_m) n=9: montinho de frutinhas cristalizadas catadas (cubinhos verde/vermelho/amarelo; ou as passas do prato_monte) na borda + fatia 'limpa'"
+    },
+    {
+     "id": "prato_prima",
+     "tipo": "objeto",
+     "escala": 0.07,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.61
+     },
+     "estado": "PRATO DA PRIMA = prato_monte (ceia_m) com as gotas de chocolate catadas (GOTA do biscoitos_m) num montinho na borda + fatia"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.32,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.6
+     },
+     "pose": "de volta à borda da mesa, cabeça na altura da Pipo, olhando-a de lado",
+     "expressao": "olhar de lado, um olho só",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), já maior que a Pipo; nunca come chocolate"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.26,
+     "plano": "frente",
+     "camada": 12,
+     "posicao": {
+      "x": 0.95,
+      "y": 0.6
+     },
+     "pose": "aponta o montinho de frutinhas, depois o de gotas, cruza os braços; no último ~1 s pula e pisca",
+     "expressao": "sobrancelha erguida para a câmera",
+     "olhar": "camera",
+     "estado": "pipoca do mesmo tamanho da espiga"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "E o seu montinho, é de quê?",
+      "en": "So what's in your pile?"
+     },
+     "em": 19.08,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 20.46
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/janela entre a pílula de texto (y ~0,13) e o rosto mais alto (tio/prima, a partir de ~0,37)"
+   },
+   "liga_com": "volta ao enquadramento e às poses do T1 (mesma mesa, mesma câmera parada 1,3)",
+   "foco_espectador": "a Pipo apontando os dois montinhos e o pintinho olhando-a de lado (terço do meio, à direita)",
+   "pipo": {
+    "onde": "na ponta direita da mesa, ao lado do pintinho (mesmo canto da assinatura)",
+    "reacao": "ponta solta do ep. 3/3: o pintinho não tira o olho dela",
+    "gesto_final": "aponta o montinho de frutinhas, depois o de gotas, cruza os braços e ergue a sobrancelha para a câmera (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6) no canto de baixo à direita"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'E, na sua ceia, sobra a pergunta:' emenda em 'Você cata a frutinha do panetone?'; mesma mesa, mesma câmera parada 1,3, tio com a pinça e prima de faca erguida como no T1; corte seco"
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "pilar": "M",
+ "lang_audio": "pt",
+ "abertura": "A2",
+ "titulo": "O tio que cata a fruta do panetone tem razão?",
+ "titulo_en": "Uncle picks the fruit out of panettone. Fair?",
+ "template_titulo": "nenhum",
+ "estilo": "pipopop",
+ "acessorio_pipo": "nenhum",
+ "voz": "pt-BR-AntonioNeural",
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "arco_pipo": {
+  "arco": "O pintinho cresce",
+  "episodio": "2/3"
+ },
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Panetone",
+  "#Natal",
+  "#CeiaDeNatal"
+ ],
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Panettone",
+  "#Christmas",
+  "#ChristmasDebate"
+ ],
+ "fontes": [
+  "https://www.infomoney.com.br/consumo/batalha-do-panetone-frutas-ou-chocolate-quem-ganha/",
+  "https://gkpb.com.br/182661/panetone-frutas-pesquisa-worldpanel/",
+  "https://worldpanelbynumerator.com/insights/panetone-assume-protagonismo-no-cafe-da-manha-e-impulsiona-crescimento-da-categoria-no-brasil",
+  "https://forbes.com.br/forbes-life/2025/12/testados-e-aprovados-os-20-melhores-panetones-de-2025/"
+ ],
+ "humor": "leve (briga de mesa)",
+ "charme": "nenhum",
+ "musica": "instrumental natalino alegre, sem voz, baixo (aval 21/12)",
+ "horario_sugerido": "2026-12-21T12:07:00-03:00",
+ "horario": "2026-12-21T12:07:00-03:00",
+ "vs_anterior": "fila/2026-12-20_M",
+ "tema": "Polêmica de mesa de Natal (AN4b): panetone de frutas cristalizadas x gotas de chocolate; nas compras do Brasil, quase empate (frutas 44% x gotas 42,6% do volume, Worldpanel by Numerator, nov/2024 a jan/2025). Sem vencedor.",
+ "descricao": "Você cata a frutinha do panetone? Não é frescura, é briga. O tio faz montinho de frutinha no prato (\"fruta parece borracha\"); a prima cata as gotas de chocolate (\"chocolate tem o ano todo\"). Só que, nas compras do Brasil, dá quase empate: frutas 44% x gotas 42,6% do volume comprado entre nov/2024 e jan/2025 (Worldpanel by Numerator). Ninguém ganha: o montinho de um é a sobremesa do outro. Reveja o 1º quadro: tem UMA gota de chocolate escondida no montinho de frutas do tio.\nE a Pipo? Virou pipoca e o pintinho grande não tira o olho dela (ep. 2/3, o pintinho cresce).\nRecriado em 2D (personagens fictícios). Fontes: InfoMoney (20/09/2025), GKPB (12/09/2025), Worldpanel by Numerator, Forbes Brasil (09/12/2025).\nE o seu montinho, é de quê? Qual é o seu time?\n#shorts #PipoPop #Panetone #Natal #CeiaDeNatal",
+ "descricao_en": "\"You pick the fruit out of panettone? Not picky. It's war.\" Brazil's shopping carts are nearly tied: candied fruit 44% vs chocolate chips 42.6% of volume (Worldpanel by Numerator, Nov 2024 to Jan 2025). Nobody wins: one person's pile is the other's dessert. English audio track available.\n#shorts #PipoPop #Panettone #Christmas #ChristmasDebate",
+ "comentario_fixado": "Viu o 1º quadro? Tem UMA gota de chocolate escondida no montinho de frutas do tio. E o seu montinho, é de quê: fruta ou gota? Conta aqui!",
+ "comentario_fixado_en": "Spot the single chocolate chip hiding in Uncle's fruit pile in frame one? So what's in YOUR pile: fruit or chips?",
+ "horario_yt": "2026-12-21T12:07:00-03:00",
+ "horario_ig_fb": "2026-12-21T12:07:00-03:00",
+ "estilo_motivo": "pipopop = traço da casa (motor misto, kit2d/misto_cen.py), lugar sala_natal da biblioteca fixa: a mesa da ceia de frente, árvore e janela prontas; o tema é a briga à mesa da ceia, então o lugar é a própria mesa. Não repete a praia do C de 21/12 nem a sala lofi do M de 20/12.",
+ "melhoria_aplicada": "Ataca o ponto fraco do C de 20/12 na escada (texto de tela sobre rosto e Pipo pequena): texto e legenda só em zona livre (qa_check com 0 alertas de rosto coberto), Pipo em escala 0,30 (>= 0,28), tempos reancorados no timing.json real e 2 cenas grandiosas novas (torre_doce: montinho que sobe como torre, kit2d/ceia_c.py).",
+ "duracao_s": 21.47,
+ "upload_tamanho_mb": 2.32,
+ "faixa_en": "faixa_en.mp3 (Andrew, kit/faixa_en.py; maior aceleração 1,09x); sobe no Studio do YouTube",
+ "musica_rec": {
+  "nome": "Jingle Bells (James Lord Pierpont, 1857), versão instrumental alegre (piano/ukulele/glockenspiel)",
+  "artista": "composição em domínio público; gravação instrumental livre da biblioteca de áudio do YouTube/IG",
+  "por_que": "o aval pede instrumental natalino alegre, sem voz, bem baixo; casa com a briga leve de mesa e não brigaria com a narração",
+  "busca": "Jingle Bells upbeat instrumental ukulele glockenspiel",
+  "plano_b": "Deck the Halls instrumental alegre (domínio público)"
+ },
+ "cenas_grandiosas_s": [
+  4.4,
+  10.0
+ ],
+ "atalhos": [
+  "frutinhas/gotas no prato = passas do prato_monte (sem cubinhos coloridos no prato); só nas torres há cubinhos coloridos e gotas (torre_doce, novo em kit2d/ceia_c.py)",
+  "'pinça' = garfo do ceia_m com frutinha espetada",
+  "panetone grande do cenário coberto por objeto panetone",
+  "pintinho amarelo (bicho galinha com cor), no chão a partir do T4",
+  "câmeras da decupagem fechadas x1,27 e deslocadas à direita"
+ ],
+ "musica_rec_ig_fb": {
+  "nome": "Jingle Bells (James Lord Pierpont, 1857), versão instrumental alegre (piano/ukulele/glockenspiel)",
+  "artista": "composição em domínio público; gravação instrumental livre da biblioteca de áudio do YouTube/IG",
+  "por_que": "o aval pede instrumental natalino alegre, sem voz, bem baixo; casa com a briga leve de mesa e não brigaria com a narração",
+  "busca": "Jingle Bells upbeat instrumental ukulele glockenspiel",
+  "plano_b": "Deck the Halls instrumental alegre (domínio público)"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "lang": "pt",
+ "pilar": "M",
+ "formato": "polemica",
+ "abertura": "A2",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Regime de 19/12 (Lucas): o vídeo nasce em português com o narrador fixo Antonio; faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "Estilo pipopop (motor misto, kit2d/misto_cen.py), lugar 'sala_natal' da biblioteca fixa: a mesa da ceia de frente (tampo y ~0,58), árvore e janela já prontas, usada no C de 20/12 (gen_cenas.py e decupagem.json reaproveitáveis). O tema é a briga à mesa da ceia, então o lugar é a própria mesa. Não repete o lugar de hoje (C 21/12 = praia) nem o M de ontem (lofi sala).",
+ "acessorio_pipo": "nenhum",
+ "acessorio_motivo": "a gag dela é ser milho dando milho ao pintinho: a espiga tem de estar limpa e reconhecível (o canotier era da praia do ep. 1); depois do estouro, a pipoca do mesmo tamanho da espiga.",
+ "lugar": "sala_natal (misto_cen, biblioteca fixa; NÃO é lugar novo): mesa da ceia de frente com toalha coral, árvore e presentes à esquerda, janela com lua. Um lugar só do começo ao fim. Adereços que já existem: panetone (kit2d/ceia_c.py, com frutas cristalizadas), prato_monte (kit2d/ceia_m.py, o prato com montinho de passas catadas, n 0..9) para o montinho de frutinhas do tio, gotas de chocolate = as GOTA do kit2d/biscoitos_m.py num 2º prato_monte (montinho da prima), bicho galinha (kit2d/bicho.py) para o pintinho grande. Adereço pequeno novo, opcional: cubinhos coloridos de fruta cristalizada (verde/vermelho/amarelo) no lugar das passas.",
+ "titulo": "O tio que cata a fruta do panetone tem razão?",
+ "template_titulo": "nenhum",
+ "tema": "Polêmica de mesa de Natal (AN4b): panetone de frutas cristalizadas x de gotas de chocolate, contada como o choque que já acontece na ceia: o tio que cata as frutinhas e faz montinho no prato x a prima que cata as gotas. Cada lado com seu ponto (textura x 'chocolate tem o ano todo'). Virada: nas compras do Brasil, quase empate, frutas 44% x gotas 42,6% do volume (Worldpanel by Numerator, nov/2024 a jan/2025). Sem vencedor: o montinho de um é a sobremesa do outro.",
+ "angulo": "Não é 'qual é mais gostoso' (gosto não é polêmica, AN4b): é a cena que toda família já viveu, o montinho catado na borda do prato e a cara de quem está do outro lado da mesa. O número não decide a briga, ele a empata; e o fim mostra que a briga se resolve sozinha na troca de montinhos. Detalhe de rever: no quadro 0, escondida no montinho de FRUTAS do tio, há UMA gota de chocolate.",
+ "aposta": "evolucao",
+ "motor_gancho": "dilema com dois lados fortes (would-you-rather): a 1ª fala é o gesto que a pessoa já fez na ceia (catar a frutinha) + contradição 'não é frescura, é briga'; finta: o número parece que vai dar um vencedor e dá quase empate; paga: a troca de montinhos (sem vencedor).",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Panetone",
+  "#Natal",
+  "#CeiaDeNatal"
+ ],
+ "pauta": {
+  "tema": "Panetone: frutas cristalizadas ou gotas de chocolate? (polêmica leve de mesa de Natal; aval 2026-12-21 linha M, pendente = usar)",
+  "genero": "would-you-rather",
+  "polemica": true,
+  "tendencia": {
+   "fonte": "aval docs/diretor/aval/2026-12-21.md linha M; InfoMoney 'Batalha do panetone' (20/09/2025); GKPB (12/09/2025) e a própria Worldpanel by Numerator (26/09/2025) com os números; Forbes Brasil (09/12/2025) testando os panetones separados em 'de frutas' e 'de gotas de chocolate'",
+   "sinal": "briga que volta todo dezembro, semana do Natal; sem Google Trends (limite honesto)"
+  },
+  "prova_crenca": {
+   "tipo": "briga de família recorrente na ceia / 'batalha' na imprensa",
+   "fonte": "InfoMoney: 'Batalha do panetone: Frutas ou chocolate, quem ganha?' (20/09/2025); Forbes Brasil divide o teste anual nos dois times",
+   "link": "https://www.infomoney.com.br/consumo/batalha-do-panetone-frutas-ou-chocolate-quem-ganha/"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem": "o tio que cata as frutinhas do panetone e deixa um montinho na borda do prato",
+  "pra_quem_manda": "o primo ou a prima do outro lado da mesa, que cata as gotas de chocolate (e o tio do montinho, para provocar)",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo (já pipoca), na ponta direita da mesa, aponta o montinho de frutinhas, depois o de gotas, cruza os braços e ergue a sobrancelha para a câmera; tela: 'E o seu montinho, é de quê?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita. Sem verbo de pedido.",
+  "detalhe_rever": "no quadro 0, escondida no meio do montinho de FRUTAS catadas do tio, há UMA gota de chocolate (o 'time gota' não é tão puro); ninguém fala disso; na troca de pratos (fala 5) ela aparece de novo, agora no prato da prima"
+ },
+ "arco_pipo": {
+  "arco": "O pintinho cresce",
+  "episodio": "2/3",
+  "nesse_video": "Na ponta direita da mesa da ceia (2º plano), o pintinho, já MAIOR que a Pipo (escala ~0,32 x Pipo 0,244), cata as FRUTINHAS do montinho do tio, uma por uma (frutinha e não gota: chocolate faz mal a ave, e o vídeo não mostra o bicho comendo chocolate). A Pipo, espiga sem acessório, tenta afastá-lo da mesa: no lado do tio (fala 2) puxa o prato para longe dele; no lado da prima (fala 3) tira UM grão de milho de si mesma (plim, sem dor, cara de sacrifício) e o mostra; ele larga a frutinha e olha o grão. Enquanto o narrador fala do número (fala 4), ela joga o grão para fora da mesa e o pintinho desce atrás. Na virada (o 'quase empate'), as duas torres de montinho ficam quase da mesma altura, ela arregala, treme e ESTOURA (som estouro), virando pipoca. Na fala 5, o pintinho, lá embaixo com o grão no bico, vira a cabeça e a olha DE LADO, de um olho só, do jeito que galinha olha milho.",
+  "ponta_solta": "A Pipo agora é pipoca, e o pintinho enorme não tira o olho dela (de lado, um olho só): no último quadro ele está de volta à borda da mesa, com a cabeça na altura dela. O ep. 3/3 (H de 21/12, 18:03) paga: ele a cobre com a asa quando ela tenta fugir.",
+  "liga_com_ep1": "no C de hoje (praia) o pintinho passou da altura dela e a fita marcou 'NOVA ALTURA'; aqui ele começa já maior que ela. Quem não viu entende sozinho: um pintinho grande demais beliscando a ceia e uma espiga tentando tirá-lo dali com milho."
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a paz da ceia: o tio que cata as frutinhas x a prima que cata as gotas, cada um com seu montinho e sua razão",
+   "grande_pergunta": "quem tem razão, time fruta ou time gota? (dois lados plausíveis, perto de 50/50)",
+   "finta": "o número entra como se fosse dar um vencedor ('só que, nas compras do Brasil...') e dá quase empate",
+   "paga": "ninguém ganha: o montinho de um é a sobremesa do outro (a troca de pratos resolve a briga sem vencedor)",
+   "novo_gancho": "'E, na sua ceia, sobra a pergunta:' -> 'Você cata a frutinha do panetone? Não é frescura, é briga.'",
+   "ate_s": 22.5
+  }
+ ],
+ "loop": [
+  "E, na sua ceia, sobra a pergunta:",
+  "Você cata a frutinha do panetone? Não é frescura, é briga."
+ ],
+ "tela_final": "E o seu montinho, é de quê?",
+ "textos_tela": [
+  {"quando": "quadro 0 (entra até 0,3 s)", "pt": "FRUTINHA OU GOTA?", "en": "FRUIT OR CHIPS?"},
+  {"quando": "fala 2 (sobre o tio)", "pt": "TIME FRUTA? NÃO.", "en": "TEAM FRUIT? NOPE."},
+  {"quando": "fala 3 (sobre a prima)", "pt": "TIME GOTA!", "en": "TEAM CHIPS!"},
+  {"quando": "fala 4 (virada)", "pt": "FRUTAS 44%  x  GOTAS 42,6%", "en": "FRUIT 44%  x  CHIPS 42.6%", "sub": {"pt": "do volume comprado no Brasil, nov/24 a jan/25", "en": "of volume bought in Brazil, Nov '24 to Jan '25"}},
+  {"quando": "fala 5", "pt": "NINGUÉM GANHA", "en": "NOBODY WINS"},
+  {"quando": "últimos ~1,5 s", "pt": "E o seu montinho, é de quê?", "en": "So what's in your pile?"}
+ ],
+ "unidades": "Só porcentagens, iguais nas duas línguas (fala: 'quarenta e quatro contra quarenta e dois vírgula seis'; tela com '%' e a base 'do volume comprado, nov/24 a jan/25'). Nenhuma unidade de medida.",
+ "cenas_grandiosas_s": [
+  4.25,
+  9.2
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 2 (~4,3 s)": "o montinho de frutinhas do tio cresce na borda do prato até virar uma montanha de pedrinhas coloridas que brilham como joias à luz da árvore, com o tio de pinça na mão orgulhoso no pé dela; o pintinho enorme estica o pescoço para o topo",
+  "fala 4 (~9,2 s)": "virada: os dois montinhos (frutinhas do tio e gotas da prima) sobem da mesa como duas torres, lado a lado, e param QUASE na mesma altura (a de frutas um tiquinho maior), com '44%' e '42,6%' no topo; a luz da árvore pisca; a Pipo arregala, treme e estoura numa chuva de pipoca (congela + treme + flash)"
+ },
+ "cast_previsto": [
+  "tio (adulto, fictício, suéter de Natal verde #1F6B45, bigode, guardanapo no pescoço; atrás da mesa, à esquerda, de FRENTE; pinça de cozinha catando frutinha da fatia de panetone; prato com o MONTINHO de frutinhas)",
+  "prima (adulta, fictícia, ~30 anos, blusa vermelha #C8322E, cabelo cacheado preso, brinco de bolinha; atrás da mesa, à direita, de FRENTE; cata as gotas da fatia dela com a ponta da faca; prato com o montinho de gotas)",
+  "pintinho (o MESMO do arco: bicho galinha, kit2d/bicho.py, amarelo #FFD84A, bico laranja, escala ~0,32, maior que a Pipo; na ponta direita da mesa / no chão; nunca come chocolate, nunca em sofrimento)",
+  "pipo (nunca fala; espiga sem acessório, vira pipoca do mesmo tamanho no estouro da fala 4; ponta direita da mesa, 2º plano; só vem para a frente no estouro)",
+  "nenhuma criança em cena"
+ ],
+ "lines": [
+  {
+   "text": "Você cata a frutinha do panetone? Não é frescura, é briga.",
+   "pause": 0.1,
+   "shot": "QUADRO 0, sala_natal, mesa da ceia de frente: o tio, de frente, olhos apertados de concentração, segura com uma PINÇA uma frutinha vermelha arrancada da fatia de panetone, a língua no canto da boca; na borda do prato dele, um montinho de frutinhas coloridas (com UMA gota de chocolate escondida no meio = detalhe de rever); do outro lado, a prima, de frente, faca no ar, encara o tio de sobrancelha erguida, com o montinho de gotas no prato dela; panetone aberto no centro da mesa; 'FRUTINHA OU GOTA?' até 0,3 s; ponta direita da mesa: o pintinho, maior que a Pipo, estica o bico para o montinho do tio; a Pipo, espiga, olha o pintinho de sobrancelha baixa (duvida)"
+  },
+  {
+   "text": "O tio faz montinho: 'fruta parece borracha'.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1: o montinho de frutinhas cresce até virar uma montanha de pedrinhas que brilham como joias; o tio, orgulhoso, morde a fatia 'limpa'; 'TIME FRUTA? NÃO.'; o pintinho estica o pescoço e bica uma frutinha do topo; a Pipo puxa o prato do tio para longe do bico dele, com esforço"
+  },
+  {
+   "text": "A prima rebate: 'chocolate tem o ano todo'.",
+   "pause": 0.1,
+   "shot": "lado da prima: ela empurra as gotas catadas para a borda e come a fruta da fatia dela com prazer, olho fechado, apontando a árvore (Natal); 'TIME FRUTA!'; a Pipo se inclina, cabeça de lado (prova), tira UM grão de milho de si mesma (plim, cara de sacrifício, sem dor) e mostra ao pintinho; ele larga a frutinha e olha o grão"
+  },
+  {
+   "text": "Só que, nas compras do Brasil, dá quase empate: quarenta e quatro contra quarenta e dois vírgula seis.",
+   "pause": 0.1,
+   "shot": "VIRADA / CENA GRANDIOSA 2 (~9,2 s): a Pipo joga o grão para fora da mesa e o pintinho desce atrás; os dois montinhos sobem da mesa como duas torres lado a lado e param quase na mesma altura (frutas um tiquinho mais alta); 'FRUTAS 44% x GOTAS 42,6%' com a base pequena embaixo; tio e prima, de frente, olham as torres, boquiabertos; a Pipo arregala, treme e ESTOURA (som estouro) numa chuva de pipoca, virando pipoca"
+  },
+  {
+   "text": "Ninguém ganha: o montinho de um é a sobremesa do outro.",
+   "pause": 0.1,
+   "shot": "as torres baixam de volta a montinhos; o tio e a prima, de frente, se olham, e trocam os pratos por cima da mesa: o tio come as gotas da prima, a prima come as frutinhas do tio (a gota escondida aparece de novo, agora no prato dela; ela a ergue, sobrancelha erguida para o tio); 'NINGUÉM GANHA'; lá embaixo, o pintinho, com o grão no bico, vira a cabeça e olha a Pipo-pipoca DE LADO, um olho só"
+  },
+  {
+   "text": "E, na sua ceia, sobra a pergunta:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (mesma mesa, mesma câmera; o tio retoma a pinça, a prima a faca): o pintinho volta à ponta da mesa, cabeça na altura da Pipo, ainda a olhando de lado (ponta solta do ep. 3/3); a Pipo, pipoca, aponta o montinho de frutinhas, depois o de gotas, cruza os braços e ergue a sobrancelha para a câmera; tela 'E o seu montinho, é de quê?'; assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: nenhum nome estrangeiro na fala PT ('panetone' é português). 'quarenta e dois vírgula seis' por extenso para o TTS não ler '42,6' errado. Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Uncle picks the fruit out of panettone. Fair?",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Panettone",
+  "#Christmas",
+  "#ChristmasDebate"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "musica": "instrumental natalino alegre, sem voz, baixo (aval 21/12)"
+}
