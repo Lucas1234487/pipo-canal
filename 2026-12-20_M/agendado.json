@@ -1,27 +1,34 @@
 {
- "upload_sha256": "f95b284d25547d68ea0a0918db8fc9cbf2a12f8c7357ff82abd638709bdec294",
- "youtube": {
-  "via": "studio_web_chrome",
-  "id": "lHb15TSSIwM",
-  "horario": "2026-12-20T18:06:00-03:00",
-  "video": "upload.mp4",
-  "status": "agendado (YouTube Studio, privado até o horário)",
-  "obs": "Buffer falhou no YouTube em 19/12; agendado pelo Studio no Chrome do Lucas em 19/12, com o pedido dele"
- },
- "ig_fb": {
-  "publicado": false,
-  "motivo": "agendado pelo Buffer web (Chrome do Lucas) em 19/12",
-  "horario": "2026-12-20T18:06:00-03:00",
-  "video": "upload.mp4",
-  "instagram": "buffer_web",
-  "instagram_via": "buffer",
-  "facebook": "buffer_web",
-  "facebook_via": "buffer",
-  "tipo": "Reel"
- },
- "faixa_adicional_youtube": {
-  "publicada": false,
-  "motivo": "janela do Chrome",
-  "faixa": "faixa_en.mp3"
- }
+  "upload_sha256": "f95b284d25547d68ea0a0918db8fc9cbf2a12f8c7357ff82abd638709bdec294",
+  "youtube": {
+    "via": "studio_web_chrome",
+    "id": "lHb15TSSIwM",
+    "horario": "2026-12-20T18:06:00-03:00",
+    "video": "upload.mp4",
+    "status": "agendado (YouTube Studio, privado até o horário)",
+    "obs": "Buffer falhou no YouTube em 19/12; agendado pelo Studio no Chrome do Lucas em 19/12, com o pedido dele"
+  },
+  "ig_fb": {
+    "publicado": false,
+    "motivo": "agendado pelo Buffer web (Chrome do Lucas) em 19/12",
+    "horario": "2026-12-20T18:06:00-03:00",
+    "video": "upload.mp4",
+    "instagram": "buffer_web",
+    "instagram_via": "buffer",
+    "facebook": "buffer_web",
+    "facebook_via": "buffer",
+    "tipo": "Reel"
+  },
+  "faixa_adicional_youtube": {
+    "publicada": true,
+    "em": "2026-12-20T03:15:52+00:00",
+    "faixa": "faixa_en.mp3",
+    "via": "studio_web_chrome",
+    "idioma_video": "pt-BR",
+    "titulo_descricao_en": true
+  },
+  "faixa_en": {
+    "publicada": true,
+    "em": "2026-12-20T03:15:52+00:00"
+  }
 }
