@@ -692,9 +692,14 @@ def pos_camada(ctx, t, camada, cena, tag):
             lx, ly = iso(0.5, 0.12, 300); I._halo(ctx, lx, ly, 560, 0.22)
         elif tag == "sala":
             lx, ly = iso(0.74, 0.3, 200); I._halo(ctx, lx, ly, 520, 0.22 + 0.03 * math.sin(t * 5))
-        K.vinheta(ctx, 0.5, (0.02, 0.0, 0.08))
+        if not (tag == "museu" and cena.get("sem_vinheta")):
+            K.vinheta(ctx, 0.5, (0.02, 0.0, 0.08))
     elif camada == "primeiro_plano":
-        ctx.save(); ctx.rectangle(-MARG, H * 0.9, W + 2 * MARG, H); ctx.clip(); K.vinheta(ctx, 0.35, (0.02, 0.0, 0.08)); ctx.restore()
+        if tag == "museu" and cena.get("luz_museu") == "1938":      # H 22/12: luz ambar/sepia de verao de 1938 sobre o fundo e quem esta no plano do meio
+            ctx.save(); ctx.rectangle(-MARG, -MARG, W + 2 * MARG, H + 2 * MARG); ctx.set_source_rgba(1.0, 0.62, 0.22, 0.30); ctx.fill(); ctx.restore()
+            ctx.save(); ctx.rectangle(-MARG, -MARG, W + 2 * MARG, H + 2 * MARG); ctx.set_source_rgba(0.45, 0.25, 0.05, 0.10); ctx.fill(); ctx.restore()
+        if not (tag == "museu" and cena.get("sem_vinheta")):
+            ctx.save(); ctx.rectangle(-MARG, H * 0.9, W + 2 * MARG, H); ctx.clip(); K.vinheta(ctx, 0.35, (0.02, 0.0, 0.08)); ctx.restore()
 
 
 # M 2026-12-08 (Natal no calor ou na neve): quintal, duas_casas, praca, cozinha (lofi_natal.py)

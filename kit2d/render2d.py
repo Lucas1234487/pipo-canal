@@ -194,8 +194,14 @@ import biscoitos_m as _BM
 _BM.registra(B, BASE_SOMBRA)   # Papai Noel (M 20/12): prato_biscoitos, farelo_trilha
 import pista_h as _PH2
 _PH2.registra(B, BASE_SOMBRA)   # spot the clue ep. 2 (H 21/12): bola_vidro, cacos, saco_gelo, cadeira_pano, pano_ombro, presente_etiqueta, embrulho, relogio_hora
+import pista_c as _PC2
+_PC2.registra(B, BASE_SOMBRA)   # spot the clue ep. 2 parte 2 (C 22/12): balao_alibi, interrogacao, ponta_asa, fila_padaria, circulo_marca
 import verao_c as _VC
 _VC.registra(B, BASE_SOMBRA)   # mito do verão (C 21/12): sol_perto, globo_neve, isopor, neve_cai, orbita_areia, bola_terra, fumaca_areia
+import fogos_m as _FM
+_FM.registra(B, BASE_SOMBRA)   # rojão no quintal (M 22/12): bateria_fogos, caixa_luz, leques_fogos, chuva_prata, carimbo_multa, mesinha_plastico, tampa_panela, abafador
+import celacanto_h as _CH2
+_CH2.registra(B, BASE_SOMBRA)   # museu do celacanto (H 22/12): celacanto, aquario_vitrine, placa_fossil, carrinho_mao, desenho_lapis, trilha_farelo
 BASE_SOMBRA.update(_OX.BASE_SOMBRA)   # objetos do ep028 (oxigênio)
 BASE_SOMBRA.update(_CC.BASE_SOMBRA)   # panela e colher da cozinha do gato (04/12)
 import schrodinger_c as _SC
@@ -819,7 +825,8 @@ class Filme:
                 bx = B.desenha_pipo(ctx, st, t, el.seed)
                 acc = el.d.get("acessorio", self.estilo.ACESSORIO_PIPO if self.estilo else None)
                 if acc:   # UM acessorio por cima do mesmo modelo da Pipo (kit2d/estilos/acessorios.py)
-                    ACC.desenhar(ctx, acc, ACC.ancora_pipo(st, t), 1.0)
+                    for _a in str(acc).split("+"):   # 'chapeu_detetive+rolhas_espuma' = chapeu e rolhas juntos (C 22/12)
+                        ACC.desenhar(ctx, _a, ACC.ancora_pipo(st, t), 1.0)
             elif el.tipo == "humano":
                 bx = B.desenha_humano(ctx, st, t, el.seed)
             elif el.tipo in B.DESENHOS:

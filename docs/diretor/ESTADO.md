@@ -1,7 +1,7 @@
-# ESTADO do PipoPop (gerado por kit/estado.py em 20/12 15:08; não editar)
+# ESTADO do PipoPop (gerado por kit/estado.py em 21/12 15:21; não editar)
 
 ## Agora
-- produzir: - · agendar: - · trava ativa: False · comentários pendentes: 2
+- produzir: - · agendar: - · trava ativa: True · comentários pendentes: 2
 
 ## Pauta (07/12: banco brasileiro aposentado; o canal nasce em inglês para os EUA)
 - O Diretor escolhe o GÊNERO (docs/sistema/roteiro/cartoes/INDICE.md); o pesquisador de tendências (G1) acha o TEMA em alta nos EUA dentro dele.
@@ -10,9 +10,6 @@
 ## Fila, últimos 7 dias (evite repetir tema)
 | pasta | tema | aposta | Gemini | QA-Claude | agendado |
 |---|---|---|---|---|---|
-| 2026-12-13_C | The earliest sunset of the year comes ~2 weeks BEFORE the wi | - | 6.4 | APROVA | sim |
-| 2026-12-13_H | Everyone blames the nervous one. Wrong? | - | 6.4 | CORRIGE | sim |
-| 2026-12-13_M | When to open presents: Christmas Eve vs Christmas morning. I | - | 6.2 | APROVA | sim |
 | 2026-12-14_C | Who took the pie? The snow knows | - | 6.0 | CORRIGE | sim |
 | 2026-12-14_H | ? | - | - | - | NÃO |
 | 2026-12-14_M | Holiday tip for the mail carrier: the $20 in the mailbox loo | - | - | APROVA | sim |
@@ -31,6 +28,9 @@
 | 2026-12-21_C | Myth: summer is hot because Earth gets closer to the Sun. Ea | - | 7.7 | CORRIGE | sim |
 | 2026-12-21_H | Spot the clue ep. 2, parte 1: Grandma's oldest glass ornamen | - | 7.1 | APROVA | sim |
 | 2026-12-21_M | Polêmica de mesa de Natal (AN4b): panetone de frutas cristal | - | 7.9 | APROVA | sim |
+| 2026-12-22_C | Spot the clue ep. 2, solução de 'A bola de vidro da vovó': o | - | 5.4 | APROVA | sim |
+| 2026-12-22_H | Absurd true history (aval 22/12 linha H): o celacanto, 'exti | - | 7.2 | APROVA | sim |
+| 2026-12-22_M | Polêmica real do Réveillon (AN4b, aval 22/12 linha M): solta | - | - | APROVA | sim |
 
 ## Pedidos do Lucas (prioridade)
 - 18/12 (Diretor, para proteger o arco pedido pelo Lucas): **AVAL QUE JÁ EXISTE NÃO É REESCRITO.** A rodada de pautas das 08:00, antes de gravar `docs/diretor/aval/<dia alvo>.md`, olha se o arquivo já existe: se existe, mantém as pautas, a seção "História paralela da Pipo" e as notas, e só acrescenta pilar que não tem linha na tabela. Quem produz o dia X (produção, 2ª tentativa ou vigia) usa `aval/X.md` e o episódio do arco de `docs/diretor/arco_pipo.md`. Vale para 19 e 20/12, preparados à mão em 18/12 com o arco "A carta da Pipo".
@@ -48,6 +48,6 @@
 - 12/12 (Lucas, diagnóstico, 6ª leva): **longo de 6 a 9 min** (kit/decupagem.py DUR_LONGO; sobe para 8+ quando monetizar) · **1 narrador fixo do canal** nos longos e nos shorts de série: en-US-AndrewMultilingualNeural / pt-BR-AntonioNeural (VOZ_PADRAO de kit/idioma.py) · **Pipo curiosa e cética**: duvida do mito (sobrancelha baixa, olhar de lado), se aproxima na prova, espanta e estoura na verdade · **React, por prioridade**: 1) comentários do público, 2) notícia/caso real com mídia de licença livre, 3) trecho curto de viral (no máximo 5 s, crédito na tela e na descrição, comentário nosso ocupa a maior parte, sem música; claim de Content ID = trocar por recriação), 4) por último, viral recriado em 2D. Outras fontes a testar: perguntas que chegam por DM, fotos e documentos históricos de domínio público, dados e gráficos oficiais. PENDENTE: levar narrador fixo e personalidade para nucleo.md/nucleo_longo.md e testar o longo de 6 a 9 min no test_longo.py.
 - 12/12 (Lucas, diagnóstico, 5ª leva): **META DOS PRÓXIMOS 30 DIAS = INSCRITOS** (53 em 12/12 -> 500 em ~12/01; conversão de 1,1 para 3+ inscritos por mil views). Motivo: em 01/02/2027 a entrada no YPP passa a 1.000 inscritos + 8.000 h de longo ou 20 mi de views de shorts em 90 dias; inscrito é o gargalo de todo caminho. Alavancas: séries com "próximo episódio" (nucleo F7), convite a se inscrever no fixado e na descrição (textos_por_rede.md), short aponta para o longo ("Related video") e playlists por série (janela 4d), descrição do canal reescrita com a agenda das séries (feito em 12/12 pela API). **Assinatura da Pipo** em todo vídeo: `pula` + `pisca` com o som `estouro` no último segundo (nucleo F6). **Ritual de domingo: conversa ao vivo** com o Lucas (ele chama; o Órion roda orion-pipo:semanal e traz inscritos/mil views, views 72 h, stayed, por pilar e série, e 1 mudança proposta).
 - 12/12 (Lucas, diagnóstico, 4ª leva): (a) **Facebook investigado** pela API da Meta: o piso é ~200 a 350 plays por reel; só os 3 reels de 03/12 foram a ~6.600 a 7.000 (os 3 do mesmo dia, de conteúdos diferentes: foi um empurrão do Facebook naquele dia, não o vídeo). FB fica como cópia do IG; a janela republica reel com 0 plays (11/12 H 'Ata ficou com 0). (b) **Reel de teste no IG 1 por semana, toda QUARTA, no M**: o roteirista escreve um gancho B (1ª fala e quadro 0 diferentes, resto igual) e o produtor gera também `upload_pt_b.mp4`; a janela das 12h publica o B como Reel de teste (docs/diretor/prompts/janela_chrome.md 4b). (c) **Comentários: responder todos, com pergunta de volta** (janela, passo 4).
-- 12/12 (Lucas, diagnóstico, 3ª leva): **série semanal fixa "My
+- 12/12 (Lucas, diagnóstico, 3ª leva): **série
 
 [CORTADO: passou do teto de 14000 caracteres; enxugue a fonte maior]

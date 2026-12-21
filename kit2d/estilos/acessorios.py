@@ -337,6 +337,20 @@ def oculos_3d(ctx, escala):
 ACESSORIOS["oculos_3d"] = oculos_3d
 
 
+def rolhas_espuma(ctx, escala):
+    """Duas rolhas de espuma laranja (cilindros curtos com ponta arredondada) nos ouvidos da Pipo (M 22/12). Origem = topo da cabeca; ouvidos a +180 (pipoca) ou +150 (espiga)."""
+    dy = 190 if _ULT[1] <= -261 else 150
+    lar, esc = hexc("#FF8A2B"), hexc("#D9631A")
+    for sx in (-1, 1):
+        cx = sx * 124
+        forma(ctx, [(cx - sx * 14, dy - 22), (cx + sx * 26, dy - 18), (cx + sx * 32, dy), (cx + sx * 26, dy + 18), (cx - sx * 14, dy + 22)], lar, sombra=False, lw=5, seed=231 + sx, amp=0.3)
+        traco(ctx, [(cx + sx * 4, dy - 14), (cx + sx * 4, dy + 14)], lw=3, cor=esc, seed=233 + sx, amp=0.2)
+        traco(ctx, [(cx - sx * 4, dy - 14), (cx - sx * 2, dy - 2)], lw=4, cor=clareia(lar, 0.5), seed=235 + sx, amp=0.1, alpha=0.8)
+
+
+ACESSORIOS["rolhas_espuma"] = rolhas_espuma
+
+
 def desenhar(ctx, nome, ancora_cabeca=TOPO_ESPIGA, escala=1.0):
     if nome in (None, False, "nenhum", "nenhuma"):
         return

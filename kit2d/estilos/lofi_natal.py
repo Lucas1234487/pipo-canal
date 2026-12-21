@@ -28,7 +28,7 @@ def _fios_luz(ctx, t, lado, u0, u1, z, queda=60, acesas=True):
             _el(ctx, x, y + 8, 5, 5, cor if acesas else "#6A6A7A", 1.0 if on or not acesas else 0.45)
 
 
-def _relogio(ctx, cx, cy, r, h, m, digital=True):
+def _relogio(ctx, cx, cy, r, h, m, digital=True, pt=False):
     _el(ctx, cx, cy, r + 5, r + 5, "#5A3F32"); _el(ctx, cx, cy, r, r, "#FFF4DC")
     for k in range(12):
         a = k * math.pi / 6
@@ -41,7 +41,10 @@ def _relogio(ctx, cx, cy, r, h, m, digital=True):
     _el(ctx, cx, cy, 4, 4, "#C0362C")
     if digital:
         _ret(ctx, cx - r * 1.05, cy + r + 10, r * 2.1, r * 0.7, "#1A1535", r=4)
-        _texto(ctx, f"{h if h <= 12 else h - 12}:{m:02d} {'AM' if h == 12 and m < 30 and False else 'PM'}", cx, cy + r + 10 + r * 0.52, r * 0.46, "#FFD58A")
+        if pt:   # 22/12: relogio em PT (24 h, sem AM/PM): 23:58
+            _texto(ctx, f"{h:02d}:{m:02d}", cx, cy + r + 10 + r * 0.52, r * 0.46, "#FFD58A")
+        else:
+            _texto(ctx, f"{h if h <= 12 else h - 12}:{m:02d} {'AM' if h == 12 and m < 30 and False else 'PM'}", cx, cy + r + 10 + r * 0.52, r * 0.46, "#FFD58A")
 
 
 def _arvorinha(ctx, cx, base_y, alt, neve=True):
@@ -105,7 +108,7 @@ def fundo_quintal(ctx, t, cena):
         g = cairo.LinearGradient(0, jy, 0, jy + jh); g.add_color_stop_rgb(0, *_rgb("#FFE9A8")); g.add_color_stop_rgb(1, *_rgb("#FFC66E"))
         ctx.rectangle(jx, jy, jw, jh); ctx.set_source(g); ctx.fill()
         _ret(ctx, jx + jw * 0.34, jy + 120, jw * 0.62, 12, "#C99A62", 0.6)    # prateleira
-        _relogio(ctx, jx + jw * 0.20, jy + 92, 44, 11, 58)
+        _relogio(ctx, jx + jw * 0.20, jy + 92, 44, 23 if _flag(cena, "relogio_24h") else 11, 58, pt=_flag(cena, "relogio_24h"))   # lugar "quintal relogio_24h" = 23:58 (PT, 22/12)
         _arvorinha(ctx, jx + jw * 0.74, jy + jh - 8, 168, True)
         _ret(ctx, jx - 20, jy + jh + 10, jw + 40, 16, "#E2D3B8")             # peitoril
     _halo(ctx, iso(0.66, 0.02, 420)[0], iso(0.66, 0.02, 420)[1], 480, 0.30)

@@ -25,6 +25,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio_estilo as AE
 import som_pipo as SP
+import pronuncia as PR   # 22/12: termos que a voz errada (coelacanth, Latimeria chalumnae)
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(KIT)
@@ -190,7 +191,7 @@ def main(W, lang="en", teto=1.3):
     for k, (l, txt) in enumerate(zip(L, linhas)):
         mp3 = f"{AD}/l{k}.mp3"
         vl = (R.get("voz_linhas") or {}).get(str(k), {})      # voz propria por fala (ex.: grito da mae)
-        ws = asyncio.run(tts(txt, vl.get("voice", voice), vl.get("rate", rate), vl.get("pitch", pitch), mp3))
+        ws = asyncio.run(tts(PR.falada(txt, lang), vl.get("voice", voice), vl.get("rate", rate), vl.get("pitch", pitch), mp3))
         a, off = trim_off(rd(mp3))
         fim = L[k + 1]["start"] if k + 1 < len(L) else T["total"]
         jan = max(0.4, fim - l["start"] - 0.06)

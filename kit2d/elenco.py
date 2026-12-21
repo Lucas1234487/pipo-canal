@@ -49,4 +49,10 @@ ELENCO = {
                             corpo="magro", roupa="#C8844A", estampa="xadrez", bone="#2B2440", expressao="nervoso"),
 }
 
+# H 22/12 (celacanto, 1938/39): a curadora Marjorie Courtenay-Latimer (vestido verde-musgo de gola branca e cloche) e o professor J.L.B. Smith (terno cinza, gravata escura, oculos redondos, chapeu de feltro)
+ELENCO["marjorie_1938"] = dict(idade="adulto", cabelo="curto", cabelo_cor="castanho", pele="clara", corpo="curvilineo", roupa="#5E7A4A", vestido="#5E7A4A", cloche="#6B4A2E",
+                               gola="canoa", colar="#F7F3E8", sapato="#2B1D16", manga="curta", expressao="feliz")
+ELENCO["smith_1939"] = dict(idade="adulto", cabelo="curto", cabelo_cor="castanho", pele="clara", corpo="magro", roupa="#6B6B70", gravata="#2A2A3A", manga="longa", calca="#6B6B70",
+                            oculos=True, oculos_tipo="redondo", chapeu_aba="#8A8478", sapato="#2B2B2B", expressao="neutro")
+
 ELENCO["esportista"] = ELENCO["marombeiro"]   # nome antigo continua valendo

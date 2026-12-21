@@ -26,9 +26,17 @@ PT = {
     "iPhone": "Ai Fôni",
     "Wi-Fi": "Uai Fai",
     "Zeus": "Zêus",
+    "Smith": "Esmíth",              # H 22/12 (celacanto): o professor J.L.B. Smith
+    "Latimeria chalumnae": "Latimêria chalúmnê",
 }
 
-_TABELAS = {"pt": PT}
+# Falas EN (faixa_en.py): termos que a voz en-US costuma errar. Grafia falada, sem mudar o roteiro.
+EN = {
+    # "coelacanth": o Andrew ja le certo (testado 22/12: "seelakanth" ficou PIOR no Whisper); so nomes cientificos longos entram aqui
+    "Latimeria chalumnae": "Luh-tih-MEER-ee-uh chuh-LUM-nee",
+}
+
+_TABELAS = {"pt": PT, "en": EN}
 
 
 def falada(texto, lg="pt"):

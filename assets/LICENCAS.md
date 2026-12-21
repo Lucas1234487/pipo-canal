@@ -71,3 +71,5 @@ Páginas recusadas por não serem CC0 (não usar sem crédito): bubble-pop, cork
 | sfx/earshot | despertador_toca.wav: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros (13_C, QA) | nosso |
 | sfx/earshot (17/12) | telefone_tocando, maquina_escrever, radar_ping, sino_treno: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros (17_H) | nosso |
 | sfx/earshot (20/12) | sino_porta, trem, trem_apito: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros (20_H) | nosso |
+| sfx/earshot (22/12) | pavio_chiado, pow_baixo, tampa_clang, carimbo_thump, brilho_cintila: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros; cortados/limitados com ffmpeg (22_M) | nosso |
+| sfx/earshot (22/12) | buzina_antiga, bolhas, agua_escorrendo, plim: earshot 1.0.0, Leonxlnx/earshot @7a7f7c5, MIT; som gerado, sem gravação de terceiros; cortados/limitados com ffmpeg (22_H) | nosso |
