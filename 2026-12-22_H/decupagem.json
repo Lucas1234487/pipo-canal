@@ -1,0 +1,1892 @@
+{
+ "pilar": "H",
+ "duracao_s": 47.53,
+ "estilo": "isometrico_lofi",
+ "legenda_cores": {
+  "ativa": "#FFB347",
+  "base": "#FFFFFF",
+  "contorno": "#0B1F3A"
+ },
+ "legenda_motivo": "museu azul-noite e âmbar de 1938, com o peixe azul: palavra ativa laranja-tangerina (a cor das rolhas da Pipo), que contrasta com o azul do aquário e com o sépia",
+ "nota": "MESTRE PT (Lucas 19/12): falas âncora em português; texto_tela com pt em destaque (en de referência). Tempos ESTIMADOS a ~2,9 palavras/s (anos = 6 palavras faladas), lead 0,15 e pausas; reancorar no timing.json PT depois do tts (o estouro da Pipo cai em 'Só que ele nunca esteve extinto', T10). Lugar único 'museu' (isometrico_lofi, lofi_lugares.fundo_museu), duas luzes: 1938 (âmbar) e hoje (azul-noite). Posições fixas: aquário no canto da frente à esquerda (x 0,24), pedestal com a placa de pedra (x 0,40, meio), carrinho no tapete à direita (x 0,62), porta de luz quente à esquerda no fundo. Pipo nunca no corpo de ninguém: atrás do aquário (chão) ou no topo do pedestal. Adereços NOVOS pequenos: celacanto (azul #4A6FA5, pintinhas brancas, 4 nadadeiras grossas, cauda com lobo no meio; 2º igual; 3º marrom #6B4A2E com pintinhas douradas), aquário-vitrine, placa de pedra com o contorno do peixe, carrinho de mão de madeira, rede de pesca, folha com desenho a lápis, trilha de farelo. Já existem: pedestal_museu, telefone_preto, carro (predio_h), termometro_rua (lofi_natal), bicho galinha. Capitão Goosen sem corpo (só etiqueta). Peixe nunca cortado, aberto ou estragado; o do aquário só olha, mexe a nadadeira e pisca. Centro livre, sem barras, molduras ou vinheta.",
+ "cast": [
+  {
+   "id": "marjorie",
+   "nome": "Marjorie Courtenay-Latimer (curadora, 1938)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "vestido de 1938 verde-musgo #5E7A4A com gola branca, chapéu cloche marrom #6B4A2E, cabelo castanho curto ondulado, pele clara",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "smith",
+   "nome": "J.L.B. Smith (professor, 1939)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "terno cinza #6B6B70, gravata escura, óculos redondos, chapéu de feltro, magro, pele clara",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho gigante (arco da Pipo)",
+   "especie": "bicho",
+   "idade": "adulto",
+   "escala_base": 0.55,
+   "roupa": "bicho galinha amarelo #FFD84A (kit2d/bicho.py), escala ~0,55",
+   "folha_poses": "kit2d/bicho.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "pipoca (mesmo tamanho da espiga), duas rolhas de espuma laranja #FF8C2A nos ouvidos",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "cenas_grandiosas_s": [
+  4.14,
+  37.52
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 3.12,
+   "fala": "Esse peixe estava extinto há sessenta e seis milhões de anos.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.66
+   },
+   "lugar": "museu",
+   "luz": "de hoje: azul-noite do museu, spots quentes nos quadros",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de hoje"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) coberto por uma rede de pesca molhada; só a cauda azul enorme sai pela ponta"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "em pé ao lado do carrinho, mãos na boca",
+     "expressao": "espantada: olhos arregalados, boca aberta",
+     "olhar": "carrinho",
+     "estado": "vestido de 1938 verde-musgo, chapéu cloche"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "espia de trás do aquário, só a cabeça e as rolhas",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "pedestal",
+     "estado": "pipoca, rolhas laranja nos ouvidos"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.58
+     },
+     "pose": "anda devagar no fundo, esticando o pescoço para os cantos",
+     "expressao": "curioso, cabeça inclinada",
+     "olhar": "pedestal",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), enorme; nunca bica"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "EXTINTO HÁ 66 MILHÕES DE ANOS?",
+      "en": "EXTINCT FOR 66 MILLION YEARS?"
+     },
+     "em": 0.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/quadros entre a pílula (0,13) e a cabeça da Marjorie (~0,50)"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T13 volta a ele)",
+   "foco_espectador": "a curadora espantada diante da cauda azul saindo da rede (terço do meio, à direita); a trilha de farelo no tapete está lá, sem destaque",
+   "pipo": {
+    "onde": "no chão, atrás do aquário (canto da frente à esquerda)",
+    "reacao": "MITO: duvida da plaquinha 'EXTINTO?' (sobrancelha baixa); some atrás do vidro quando o pintinho olha para lá"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.12,
+   "fim": 5.24,
+   "fala": "Só que um pescador puxou um na rede.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.66
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.7
+    }
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938 (corte seco de luz)"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) a rede SOBE escorrendo água e revela o peixe inteiro de lado: azul, pintinhas brancas, 4 nadadeiras grossas abertas"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.8
+     },
+     "pose": "dá um passo para trás",
+     "expressao": "espanto encantado, boca aberta",
+     "olhar": "carrinho",
+     "estado": "vestido de 1938",
+     "movimento": {
+      "de": {
+       "x": 0.7,
+       "y": 0.8
+      },
+      "para": {
+       "x": 0.76,
+       "y": 0.8
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "encolhida atrás do aquário",
+     "expressao": "apreensiva",
+     "olhar": "pintinho",
+     "estado": "pipoca, rolhas"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.58
+     },
+     "pose": "anda devagar no fundo, esticando o pescoço para os cantos",
+     "expressao": "curioso, cabeça inclinada",
+     "olhar": "aquario",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), enorme; nunca bica"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 4.24
+    },
+    {
+     "som": "agua_escorrendo",
+     "em": 4.44
+    }
+   ],
+   "legenda": {
+    "y": 0.19,
+    "motivo": "produtor: o pintinho ocupa a faixa 0,27 no fim do T2; legenda mais alta, na parede"
+   },
+   "liga_com": "mesma sala e enquadramento; a luz vira 1938 num corte seco",
+   "foco_espectador": "o peixe inteiro saindo da rede (cena grandiosa 1, terço de baixo à direita)",
+   "pipo": {
+    "onde": "atrás do aquário",
+    "reacao": "se encolhe: o pintinho olhou para o aquário"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 5.24,
+   "fim": 9.92,
+   "fala": "Em 1938, um capitão chamou uma curadora de museu para ver a pesca.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.45,
+    "y": 0.62
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão; ventilador de teto parado",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2.5,
+     "posicao": {
+      "x": 0.58,
+      "y": 0.72
+     },
+     "estado": "mesinha de madeira junto da porta (adereço simples) com o telefone_preto (kit2d/central_h.py) e um bloco de notas"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.74
+     },
+     "pose": "ao telefone, anota; depois pega o chapéu e vai à porta",
+     "expressao": "atenta, curiosa",
+     "olhar": "telefone",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "sobe no pedestal ao lado da placa de pedra e congela em pose de 'fóssil' (braços colados, um olho fechado)",
+     "expressao": "fingindo-se de pedra, tensa",
+     "olhar": "camera",
+     "estado": "pipoca, rolhas",
+     "movimento": {
+      "de": {
+       "x": 0.3,
+       "y": 0.9
+      },
+      "para": {
+       "x": 0.4,
+       "y": 0.62
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.58
+     },
+     "pose": "anda devagar no fundo, esticando o pescoço para os cantos",
+     "expressao": "curioso, cabeça inclinada",
+     "olhar": "pedestal",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), enorme; nunca bica"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "22/12/1938 · ÁFRICA DO SUL",
+      "en": "DEC 22, 1938 · SOUTH AFRICA"
+     },
+     "em": 5.34,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "CAPITÃO HENDRIK GOOSEN, ao telefone",
+      "en": "CAPTAIN HENDRIK GOOSEN, on the phone"
+     },
+     "em": 5.74,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.5
+     }
+    },
+    {
+     "texto": {
+      "pt": "MARJORIE COURTENAY-LATIMER, a curadora",
+      "en": "MARJORIE COURTENAY-LATIMER, the curator"
+     },
+     "em": 7.89,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.38
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "telefone_antigo",
+     "em": 7.15
+    }
+   ],
+   "legenda": {
+    "y": 0.24,
+    "motivo": "acima das etiquetas e da cabeça da Marjorie; a tarja de data fica em 0,13"
+   },
+   "liga_com": "mesma sala; câmera abre para a porta e a mesinha do telefone",
+   "foco_espectador": "Marjorie ao telefone (terço do meio, à direita); a Pipo virando 'fóssil' no pedestal",
+   "pipo": {
+    "onde": "sobe do chão para o topo do pedestal, ao lado da placa de pedra (nunca no corpo de ninguém)",
+    "reacao": "vê o pintinho chegando e congela de 'fóssil'"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.92,
+   "fim": 13.97,
+   "fala": "Ela viu um peixe azul, de um metro e meio, com nadadeiras feito pernas.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.7
+    },
+    "para": {
+     "zoom": 1.7,
+     "x": 0.6,
+     "y": 0.78
+    }
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) rede aberta: o peixe azul de lado, pintinhas brancas, as 4 nadadeiras grossas 'feito pernas' em destaque; régua desenhada no chão ao lado"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.82
+     },
+     "pose": "agachada, mede o peixe com a palma da mão",
+     "expressao": "encantada",
+     "olhar": "carrinho",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "'fóssil' no pedestal, abre UM olho",
+     "expressao": "curiosa (prova): inclina a cabeça um dedo",
+     "olhar": "carrinho",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1,5 M",
+      "en": "5 FT"
+     },
+     "em": 11.41,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.6
+     },
+     "sub": {
+      "pt": "",
+      "en": "1.5 m"
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.76,
+    "motivo": "produtor: rosto/Pipo no alto da tela; legenda no espaco vazio de baixo (mesa), como o padrao"
+   },
+   "liga_com": "volta pela porta com o carrinho; zoom no peixe",
+   "foco_espectador": "as nadadeiras 'feito pernas' (terço de baixo, centro-direita), no mesmo terço em que o olho estava no T3",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "PROVA: abre um olho e inclina a cabeça para o peixe"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 13.97,
+   "fim": 17.12,
+   "fala": "Só que era verão, e ninguém quis guardar o peixe no frio.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.66
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão mais forte; ondinhas de calor sobem do piso",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938, mais quente"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) o peixe deitado sob a rede, inteiro"
+    },
+    {
+     "id": "termometro",
+     "tipo": "objeto",
+     "escala": 0.25,
+     "plano": "meio",
+     "camada": 1.5,
+     "posicao": {
+      "x": 0.66,
+      "y": 0.55
+     },
+     "estado": "termometro_rua (lofi_natal) na parede, coluna subindo no vermelho"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "ao telefone (fio comprido), afasta o fone da orelha e balança a cabeça; depois se abana com o chapéu",
+     "expressao": "preocupada",
+     "olhar": "telefone",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "'fóssil' imóvel no pedestal, uma gota de suor escorre",
+     "expressao": "tensa, segurando o riso",
+     "olhar": "pintinho",
+     "estado": "pipoca, rolhas"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.58
+     },
+     "pose": "espia cada pedestal no fundo",
+     "expressao": "curioso, cabeça inclinada",
+     "olhar": "pedestal",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), enorme; nunca bica"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "telefone_desliga",
+     "em": 19.74
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima do termômetro e da cabeça da Marjorie"
+   },
+   "liga_com": "mesma sala; esquenta",
+   "foco_espectador": "o 'não' ao telefone e o termômetro no vermelho (terço do meio, à direita)",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "fica imóvel enquanto o pintinho passa perto; suor"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 17.12,
+   "fim": 20.85,
+   "fala": "Então ela correu de táxi até um especialista em conservar animais.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.4,
+     "y": 0.6
+    }
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão; a porta clareia",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "taxi",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.5
+     },
+     "estado": "frente de um táxi preto de 1938 na porta de luz quente (carro do kit2d/predio_h.py, só a frente)"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) empurrado até a porta; depois volta: o peixe MONTADO numa base de madeira, inteiro e brilhante, sem corte à vista"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.72
+     },
+     "pose": "empurra o carrinho até a porta, decidida; volta com o peixe montado",
+     "expressao": "determinada",
+     "olhar": "taxi",
+     "estado": "vestido de 1938, chapéu",
+     "movimento": {
+      "de": {
+       "x": 0.66,
+       "y": 0.78
+      },
+      "para": {
+       "x": 0.22,
+       "y": 0.56
+      },
+      "velocidade": "rapida",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "'fóssil', espia com um olho",
+     "expressao": "curiosa",
+     "olhar": "taxi",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 23.87
+    },
+    {
+     "som": "buzina_antiga",
+     "em": 23.27
+    }
+   ],
+   "legenda": {
+    "y": 0.22,
+    "motivo": "produtor: a cabeca do Smith entra na faixa 0,30 no inicio do T7 (a legenda fica 1,2 s); mais alta, na parede"
+   },
+   "liga_com": "a câmera anda para a porta seguindo o carrinho",
+   "foco_espectador": "o táxi na porta e o peixe voltando montado (terço do meio, à esquerda; o olho é levado pelo carrinho)",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "acompanha a corrida com um olho só, sem se mexer"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 20.85,
+   "fim": 23.2,
+   "fala": "E mandou um desenho para o professor Smith.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.66
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.45,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.72
+     },
+     "estado": "mesinha com o telefone; Marjorie desenha"
+    },
+    {
+     "id": "desenho",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "meio",
+     "camada": 6.5,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.62
+     },
+     "estado": "folha com o peixe a lápis (NOVO), mesmo contorno da placa de pedra; vai para um envelope"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.76
+     },
+     "pose": "desenha, dobra e põe no envelope",
+     "expressao": "concentrada",
+     "olhar": "desenho",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "smith",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.64
+     },
+     "pose": "entra pela porta com a folha na mão",
+     "expressao": "intrigado",
+     "olhar": "desenho",
+     "estado": "terno cinza, óculos redondos",
+     "movimento": {
+      "de": {
+       "x": 0.24,
+       "y": 0.6
+      },
+      "para": {
+       "x": 0.32,
+       "y": 0.64
+      },
+      "velocidade": "media",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto, parado, vira o olho devagar para a Pipo (sem susto)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.44,
+      "y": 0.62
+     },
+     "pose": "'fóssil' no pedestal",
+     "expressao": "inclina a cabeça para o peixe, desconfiada",
+     "olhar": "aquario",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "J.L.B. SMITH, o professor de peixes",
+      "en": "J.L.B. SMITH, the fish professor"
+     },
+     "em": 22.09,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.4
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.76,
+    "motivo": "produtor: rosto/Pipo no alto da tela; legenda no espaco vazio de baixo (mesa), como o padrao"
+   },
+   "liga_com": "mesma sala; o desenho passa da mão dela para a dele",
+   "foco_espectador": "o desenho a lápis (terço do meio) e o olho do peixe no aquário virando",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "PROVA: o peixe do aquário a olha; ela inclina a cabeça"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 23.2,
+   "fim": 28.09,
+   "fala": "Ele desconfiou: parecia um peixe que, nos livros, sumiu com os dinossauros.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.6
+    }
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão; spot sobre o quadro",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938; num quadro da parede direita a pintura vira a silhueta de um dinossauro de pescoço longo (dentro do quadro)"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "smith",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.7
+     },
+     "pose": "segura o desenho ao lado da placa de pedra: os contornos encaixam; ajeita os óculos",
+     "expressao": "olhos arregalados, desconfiado",
+     "olhar": "pedestal",
+     "estado": "terno cinza, óculos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "colada à placa de pedra, prende a respiração",
+     "expressao": "bochechas cheias, imóvel",
+     "olhar": "smith",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "plim",
+     "em": 31.63
+    }
+   ],
+   "legenda": {
+    "y": 0.24,
+    "motivo": "parede acima do quadro do dinossauro"
+   },
+   "liga_com": "zoom no pedestal: desenho ao lado da pedra",
+   "foco_espectador": "o desenho encaixando no fóssil (terço do meio, centro) e o dinossauro no quadro",
+   "pipo": {
+    "onde": "topo do pedestal, ao lado da placa",
+    "reacao": "MITO no auge: fica mais 'fóssil' ainda, prende a respiração"
+   }
+  },
+  {
+   "id": "T9",
+   "inicio": 28.09,
+   "fim": 31.37,
+   "fala": "Em fevereiro, Smith viu o peixe: era um celacanto.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.66
+   },
+   "lugar": "museu",
+   "luz": "de 1938: âmbar/sépia quente, ar parado de verão",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de 1938"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "peixe_montado",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.8
+     },
+     "estado": "o celacanto montado na base de madeira, inteiro, brilhante"
+    },
+    {
+     "id": "smith",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.56,
+      "y": 0.8
+     },
+     "pose": "tira o chapéu diante do peixe",
+     "expressao": "sorriso largo, sem dúvida",
+     "olhar": "peixe_montado",
+     "estado": "terno cinza, óculos"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 7.5,
+     "posicao": {
+      "x": 0.82,
+      "y": 0.8
+     },
+     "pose": "ao lado, mãos juntas",
+     "expressao": "orgulhosa",
+     "olhar": "smith",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): o celacanto azul de pintinhas brancas parado na água azul-escura, de lado; plaquinha 'CELACANTO · EXTINTO?'"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 9,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "'fóssil', imóvel",
+     "expressao": "encara o aquário",
+     "olhar": "aquario",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FEV. 1939: É UM CELACANTO",
+      "en": "FEB 1939: IT'S A COELACANTH"
+     },
+     "em": 28.23,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     },
+     "sub": {
+      "pt": "nome: Latimeria chalumnae, em homenagem a ela",
+      "en": "named Latimeria chalumnae, after her"
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "abaixo da pílula com a base, acima das cabeças"
+   },
+   "liga_com": "mesma sala, os dois de frente para o peixe",
+   "foco_espectador": "Smith e Marjorie diante do peixe (terço do meio)",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "imóvel, encara o aquário (a tensão sobe)"
+   }
+  },
+  {
+   "id": "T10",
+   "inicio": 31.37,
+   "fim": 33.26,
+   "fala": "Só que ele nunca esteve extinto.",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.32,
+     "y": 0.75
+    },
+    "para": {
+     "zoom": 1.8,
+     "x": 0.32,
+     "y": 0.75
+    }
+   },
+   "lugar": "museu",
+   "luz": "de hoje: azul-noite do museu, spots quentes nos quadros (corte seco de volta a hoje)",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de hoje"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): CLOSE: o celacanto, parado, mexe uma nadadeira e PISCA para a Pipo, calmo, sem boca aberta; bolhas sobem"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 8,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "ESTOURA em pipoca (flash, chuva de pipoca)",
+     "expressao": "olhos enormes, treme",
+     "olhar": "aquario",
+     "estado": "pipoca, rolhas"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.58
+     },
+     "pose": "vira a cabeça para o som",
+     "expressao": "curioso, cabeça inclinada",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco (bicho galinha, kit2d/bicho.py), enorme; nunca bica"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 38.42
+    },
+    {
+     "som": "bolhas",
+     "em": 37.82
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede escura acima do aquário e do pedestal"
+   },
+   "liga_com": "corte seco de luz (1938 -> hoje); zoom no aquário",
+   "foco_espectador": "o piscar do peixe e o estouro da Pipo (terço de baixo, à esquerda)",
+   "pipo": {
+    "onde": "topo do pedestal, ao lado do aquário",
+    "reacao": "VERDADE: o 'fóssil' é ela e o peixe está vivo: ESTOURA"
+   }
+  },
+  {
+   "id": "T11",
+   "inicio": 33.26,
+   "fim": 39.78,
+   "fala": "O fóssil mais recente tinha sessenta e seis milhões de anos. Ele, não: estava vivo no fundo do mar.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.5,
+     "x": 0.38,
+     "y": 0.62
+    },
+    "para": {
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.78
+    }
+   },
+   "lugar": "museu",
+   "luz": "de hoje: azul-noite do museu, spots quentes nos quadros; raios de luz de cima dentro do aquário",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de hoje"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): a água se aprofunda (raios de luz, pedras vulcânicas escuras no fundo); o peixe nada devagar, calmo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "meio",
+     "camada": 8,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.62
+     },
+     "pose": "ainda tremendo, encosta a mão no vidro",
+     "expressao": "encantada",
+     "olhar": "aquario",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FÓSSIL MAIS RECENTE: 66 MILHÕES DE ANOS. ELE: VIVO.",
+      "en": "LATEST FOSSIL: 66 MILLION YEARS OLD. HIM: ALIVE."
+     },
+     "em": 33.41,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "bolhas",
+     "em": 41.79
+    }
+   ],
+   "legenda": {
+    "y": 0.3,
+    "motivo": "parede acima do aquário, abaixo da pílula"
+   },
+   "liga_com": "a câmera desce da placa de pedra para o aquário",
+   "foco_espectador": "a placa de pedra e depois o peixe vivo (terço de baixo, à esquerda)",
+   "pipo": {
+    "onde": "topo do pedestal",
+    "reacao": "encosta a mão no vidro, encantada"
+   }
+  },
+  {
+   "id": "T12",
+   "inicio": 39.78,
+   "fim": 45.8,
+   "fala": "E não era o único: teve outro em 1952, e outra espécie em 1997.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.45,
+    "y": 0.68
+   },
+   "lugar": "museu",
+   "luz": "de hoje: azul-noite do museu, spots quentes nos quadros",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de hoje"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "trilha de pegadas de farelo de pipoca no tapete vermelho, da porta (esq., fundo) até atrás do aquário (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): entra um 2º celacanto azul (1952) e depois um 3º, marrom de pintinhas douradas (1997, outra espécie); os três param, calmos"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "desce do pedestal e se encolhe atrás do aquário",
+     "expressao": "apreensiva",
+     "olhar": "pintinho",
+     "estado": "pipoca, rolhas",
+     "movimento": {
+      "de": {
+       "x": 0.4,
+       "y": 0.62
+      },
+      "para": {
+       "x": 0.3,
+       "y": 0.9
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.66
+     },
+     "pose": "bico baixo, segue a trilha de farelo pegada por pegada",
+     "expressao": "curioso, farejando",
+     "olhar": "farelo",
+     "estado": "o mesmo pintinho, enorme; nunca bica",
+     "movimento": {
+      "de": {
+       "x": 0.74,
+       "y": 0.62
+      },
+      "para": {
+       "x": 0.66,
+       "y": 0.72
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1952 · COMORES",
+      "en": "1952 · COMOROS"
+     },
+     "em": 41.44,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    },
+    {
+     "texto": {
+      "pt": "1997 · INDONÉSIA · OUTRA ESPÉCIE",
+      "en": "1997 · INDONESIA · ANOTHER SPECIES"
+     },
+     "em": 51.14,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede acima do pintinho"
+   },
+   "liga_com": "mesmo museu; o aquário ganha peixes",
+   "foco_espectador": "os peixes novos no aquário e o pintinho seguindo o farelo (chamada de volta do detalhe de rever, terço de baixo)",
+   "pipo": {
+    "onde": "no chão, atrás do aquário",
+    "reacao": "se esconde de novo, mas o farelo entrega"
+   }
+  },
+  {
+   "id": "T13",
+   "inicio": 45.8,
+   "fim": 47.53,
+   "fala": "E tem gente que ainda jura:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.66
+   },
+   "lugar": "museu",
+   "luz": "de hoje: azul-noite do museu, spots quentes nos quadros",
+   "elementos": [
+    {
+     "id": "museu",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "lofi 'museu' existente (lofi_lugares.fundo_museu): lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de luz quente à esquerda, placa SALA 47, banco; luz de hoje"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.7
+     },
+     "estado": "pedestal_museu (lofi) com a PLACA DE PEDRA do fóssil em cima (NOVO: laje cinza com o contorno do mesmo peixe); plaquinha 'FÓSSIL'"
+    },
+    {
+     "id": "farelo",
+     "tipo": "objeto",
+     "escala": 0.02,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.8
+     },
+     "estado": "a trilha de farelo termina atrás do aquário (chamada de volta)"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.84
+     },
+     "estado": "carrinho de mão de madeira (NOVO) com o celacanto deitado (~1,5 m) coberto pela rede, cauda azul saindo (como no T1)"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.8
+     },
+     "pose": "mãos na boca diante do carrinho (pose do T1)",
+     "expressao": "espantada",
+     "olhar": "carrinho",
+     "estado": "vestido de 1938"
+    },
+    {
+     "id": "aquario",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.24,
+      "y": 0.84
+     },
+     "estado": "aquário-vitrine do museu (NOVO: tanque de vidro baixo, base de madeira): UM celacanto parado (como no T1)"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.36,
+      "y": 0.76
+     },
+     "pose": "cabeça por cima do aquário, bico apontado para baixo, no fim da trilha",
+     "expressao": "contente: achou",
+     "olhar": "pipo",
+     "estado": "o mesmo pintinho, enorme; nunca bica"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.9
+     },
+     "pose": "olha para cima, dá de ombros, aponta o peixe; no último ~1 s pula e pisca",
+     "expressao": "sobrancelha erguida para a câmera",
+     "olhar": "camera",
+     "estado": "pipoca, rolhas"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "QUE OUTRO \"EXTINTO\" SÓ ESTÁ ESCONDIDO?",
+      "en": "WHAT ELSE IS \"EXTINCT\"... JUST HIDING?"
+     },
+     "em": 46.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 57.51
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede entre a pílula e a cabeça da Marjorie"
+   },
+   "liga_com": "volta ao enquadramento e às poses do T1 (câmera parada 1,3)",
+   "foco_espectador": "o bico do pintinho em cima da Pipo no fim da trilha (terço de baixo, à esquerda) e a pergunta no topo",
+   "pipo": {
+    "onde": "no chão, atrás do aquário (canto de baixo; a assinatura é no canto de baixo à direita: ela salta para lá)",
+    "reacao": "ponta solta: o pintinho a achou pelo farelo",
+    "gesto_final": "olha o bico em cima dela, dá de ombros e aponta o peixe parado (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6) no canto de baixo à direita"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'E tem gente que ainda jura:' emenda em 'Esse peixe estava extinto há sessenta e seis milhões de anos.'; mesma câmera parada 1,3, Marjorie de mãos na boca, rede com a cauda, aquário com um peixe; corte seco"
+   }
+  }
+ ]
+}

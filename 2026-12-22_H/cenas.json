@@ -1,0 +1,2370 @@
+{
+ "paleta": "noite",
+ "musica": "procedural:trilha_serio_84",
+ "musica_inicio": 0.48,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T1 Esse peixe estava extinto há sessenta e seis milhões de anos.",
+   "zoom": 1.3,
+   "cx": 0.535,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6481,
+     "y": 0.5351,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 0.3,
+       "faz": "move",
+       "para": [
+        0.6019,
+        0.5352
+       ],
+       "dur": 3.5
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8056,
+     "y": 0.6409,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "surpreso",
+     "pose": "maos_na_cabeca",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7281,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 2.0,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": -0.5,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.7222,
+     "y": 0.7656,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "peixe": "rede",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "pisca": 0,
+     "sombra": false
+    },
+    {
+     "id": "t1_0",
+     "tipo": "texto",
+     "x": 0.535,
+     "y": 0.3254,
+     "texto": {
+      "pt": "EXTINTO HÁ 66 MILHÕES\nDE ANOS?",
+      "en": "EXTINCT FOR 66 MILLION\nYEARS?"
+     },
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.0,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 3.02,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "hoje",
+   "sem_vinheta": true
+  },
+  {
+   "em": 3.12,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T2 Só que um pescador puxou um na rede.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6111,
+     "y": 0.5424,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8241,
+     "y": 0.6409,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "surpreso",
+     "pose": "em_pe",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7281,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 3.32,
+       "faz": "move",
+       "para": [
+        0.512,
+        0.7302
+       ],
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.7222,
+     "y": 0.7656,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 3.47,
+       "faz": "muda",
+       "prop": "rede",
+       "para": 1.0,
+       "dur": 1.8
+      },
+      {
+       "em": 3.47,
+       "faz": "muda",
+       "prop": "gotas",
+       "para": 1.0,
+       "dur": 0.1
+      }
+     ],
+     "peixe": "rede",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 3.12,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 2.12
+    },
+    {
+     "em": 3.12,
+     "faz": "pan",
+     "para": [
+      0.6,
+      0.65
+     ],
+     "dur": 2.12
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 5.24,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T3 Em 1938, um capitão chamou uma curadora de museu para ver a pesca.",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_madeira",
+     "x": 0.7407,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.3704,
+     "y": 0.5716,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 5.54,
+       "faz": "move",
+       "para": [
+        0.4074,
+        0.5794
+       ],
+       "dur": 5.5
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.6253,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "neutro",
+     "pose": "em_pe",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7281,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 8.64,
+       "faz": "move",
+       "para": [
+        0.52,
+        0.5417
+       ],
+       "dur": 0.8
+      },
+      {
+       "em": 8.64,
+       "faz": "pula",
+       "altura": 0.05
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "telefone",
+     "tipo": "telefone_preto",
+     "x": 0.737,
+     "y": 0.6479,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "fone": 0.0,
+     "toca": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "fone",
+     "tipo": "fone_preto",
+     "x": 0.687,
+     "y": 0.5547,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "rot": 75,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    },
+    {
+     "id": "t3_0",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.2854,
+     "texto": {
+      "pt": "22/12/1938 · ÁFRICA DO SUL",
+      "en": "DEC 22, 1938 · SOUTH AFRICA"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.34,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.82,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t3_1",
+     "tipo": "texto",
+     "x": 0.5423,
+     "y": 0.4508,
+     "texto": {
+      "pt": "CAPITÃO HENDRIK GOOSEN,\nao telefone",
+      "en": "CAPTAIN HENDRIK GOOSEN,\non the phone"
+     },
+     "tam": 26,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 5.74,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 7.79,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t3_2",
+     "tipo": "texto",
+     "x": 0.5423,
+     "y": 0.4508,
+     "texto": {
+      "pt": "MARJORIE COURTENAY-LATIMER,\na curadora",
+      "en": "MARJORIE COURTENAY-LATIMER,\nthe curator"
+     },
+     "tam": 26,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 7.89,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.82,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 9.92,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T4 Ela viu um peixe azul, de um metro e meio, com nadadeiras feito pernas.",
+   "zoom": 1.3,
+   "cx": 0.55,
+   "cy": 0.66,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8056,
+     "y": 0.6409,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "feliz",
+     "pose": "apontando",
+     "olhar": "esq",
+     "aponta_para": [
+      -0.5,
+      0.55
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 10.32,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "o",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.7222,
+     "y": 0.7656,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "peixe": "aberto",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    },
+    {
+     "id": "t4_0",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.6754,
+     "texto": {
+      "pt": "1,5 M",
+      "en": "5 FT"
+     },
+     "tam": 49,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 11.41,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 13.87,
+       "faz": "sai",
+       "jeito": "pop"
+      },
+      {
+       "em": 9.92,
+       "faz": "move",
+       "para": [
+        0.58,
+        0.6725
+       ],
+       "dur": 4.05
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 9.92,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 4.05
+    },
+    {
+     "em": 9.92,
+     "faz": "pan",
+     "para": [
+      0.58,
+      0.66
+     ],
+     "dur": 4.05
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 13.97,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T5 Só que era verão, e ninguém quis guardar o peixe no frio.",
+   "zoom": 1.3,
+   "cx": 0.55,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_madeira",
+     "x": 0.7407,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "termometro",
+     "tipo": "termometro_rua",
+     "x": 0.838,
+     "y": 0.6927,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "u": 1.0,
+     "rotulo": "C",
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.3704,
+     "y": 0.5716,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.6253,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.57,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "maos_na_cabeca",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "nervoso",
+     "pose": "em_pe",
+     "olhar": "dir"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.2,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.4815,
+     "y": 0.7917,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "peixe": "rede",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "telefone",
+     "tipo": "telefone_preto",
+     "x": 0.737,
+     "y": 0.6479,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "fone": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "fone",
+     "tipo": "fone_preto",
+     "x": 0.687,
+     "y": 0.5547,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 14.87,
+       "faz": "move",
+       "para": [
+        0.7315,
+        0.5625
+       ],
+       "dur": 0.3
+      }
+     ],
+     "rot": 75,
+     "sombra": false,
+     "permite_sobre_rosto": true
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 14.370000000000001,
+     "faz": "brilho",
+     "para": 1.08,
+     "dur": 1.5
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 17.12,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T6 Então ela correu de táxi até um especialista em conservar animais.",
+   "zoom": 1.0,
+   "cx": 0.55,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "taxi",
+     "tipo": "carro_rua",
+     "x": 0.2778,
+     "y": 0.603,
+     "escala": 0.7,
+     "camada": "meio",
+     "acoes": [],
+     "cor": "#1E1E24",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8611,
+     "y": 0.6461,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 17.52,
+       "faz": "move",
+       "para": [
+        0.4167,
+        0.5731
+       ],
+       "dur": 3.2
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "neutro",
+     "pose": "correndo",
+     "olhar": "esq",
+     "passo": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.7222,
+     "y": 0.7656,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.52,
+       "faz": "move",
+       "para": [
+        0.3333,
+        0.6667
+       ],
+       "dur": 3.2
+      }
+     ],
+     "peixe": "rede",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 17.12,
+     "faz": "zoom",
+     "para": 1.0,
+     "dur": 3.73
+    },
+    {
+     "em": 17.12,
+     "faz": "pan",
+     "para": [
+      0.4,
+      0.55
+     ],
+     "dur": 3.73
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 20.85,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T7 E mandou um desenho para o professor Smith.",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "mesinha",
+     "tipo": "mesinha_madeira",
+     "x": 0.7407,
+     "y": 0.7031,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.6389,
+     "y": 0.6253,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "neutro",
+     "pose": "em_pe",
+     "olhar": "dir"
+    },
+    {
+     "id": "smith",
+     "tipo": "humano",
+     "x": 0.3704,
+     "y": 0.5576,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.05,
+       "faz": "move",
+       "para": [
+        0.3889,
+        0.6356
+       ],
+       "dur": 2.3
+      }
+     ],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "magro",
+     "roupa": "#6B6B70",
+     "gravata": "#2A2A3A",
+     "manga": "longa",
+     "calca": "#6B6B70",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "chapeu_aba": "#8A8478",
+     "sapato": "#2B2B2B",
+     "expressao": "surpreso",
+     "pose": "em_pe",
+     "olhar": "camera",
+     "passo": true
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.8,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "telefone",
+     "tipo": "telefone_preto",
+     "x": 0.737,
+     "y": 0.6479,
+     "escala": 0.95,
+     "camada": "meio",
+     "acoes": [],
+     "fone": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "desenho",
+     "tipo": "desenho_lapis",
+     "x": 0.7352,
+     "y": 0.6406,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 21.05,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 1.0
+      },
+      {
+       "em": 22.45,
+       "faz": "muda",
+       "prop": "envelope",
+       "para": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "u": 0.0,
+     "envelope": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.85,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": 1.0,
+       "dur": 0.6
+      }
+     ],
+     "n": 1,
+     "olhar": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "t7_0",
+     "tipo": "texto",
+     "x": 0.4077,
+     "y": 0.3792,
+     "texto": {
+      "pt": "J.L.B. SMITH,\no professor de peixes",
+      "en": "J.L.B. SMITH,\nthe fish professor"
+     },
+     "tam": 31,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 22.09,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 23.1,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 23.2,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T8 Ele desconfiou: parecia um peixe que, nos livros, sumiu com os dinossauros.",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.57,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "smith",
+     "tipo": "humano",
+     "x": 0.6528,
+     "y": 0.6123,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "magro",
+     "roupa": "#6B6B70",
+     "gravata": "#2A2A3A",
+     "manga": "longa",
+     "calca": "#6B6B70",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "chapeu_aba": "#8A8478",
+     "sapato": "#2B2B2B",
+     "expressao": "surpreso",
+     "pose": "apontando",
+     "olhar": "esq",
+     "aponta_para": [
+      -0.6,
+      -0.2
+     ]
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "desenho",
+     "tipo": "desenho_lapis",
+     "x": 0.5667,
+     "y": 0.5677,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "u": 1.0,
+     "envelope": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 27.14,
+     "faz": "brilho",
+     "para": 1.1,
+     "dur": 0.4
+    },
+    {
+     "em": 23.2,
+     "faz": "zoom",
+     "para": 1.6,
+     "dur": 4.89
+    },
+    {
+     "em": 23.2,
+     "faz": "pan",
+     "para": [
+      0.45,
+      0.55
+     ],
+     "dur": 4.89
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 28.09,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T9 Em fevereiro, Smith viu o peixe: era um celacanto.",
+   "zoom": 1.3,
+   "cx": 0.55,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "smith",
+     "tipo": "humano",
+     "x": 0.6157,
+     "y": 0.6565,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "magro",
+     "roupa": "#6B6B70",
+     "gravata": "#2A2A3A",
+     "manga": "longa",
+     "calca": "#6B6B70",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "chapeu_aba": "#8A8478",
+     "sapato": "#2B2B2B",
+     "expressao": "feliz",
+     "pose": "comemorando",
+     "olhar": "esq"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8056,
+     "y": 0.6435,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "feliz",
+     "pose": "em_pe",
+     "olhar": "esq"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.3,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "peixe_montado",
+     "tipo": "celacanto",
+     "x": 0.7176,
+     "y": 0.7786,
+     "escala": 0.5,
+     "camada": "topo",
+     "acoes": [],
+     "base": 1,
+     "ondula": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    },
+    {
+     "id": "t9_0",
+     "tipo": "texto",
+     "x": 0.55,
+     "y": 0.3254,
+     "texto": {
+      "pt": "FEV. 1939:\nÉ UM CELACANTO",
+      "en": "FEB 1939:\nIT'S A COELACANTH"
+     },
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 28.23,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 31.27,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "1938",
+   "sem_vinheta": true
+  },
+  {
+   "em": 31.37,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T10 Só que ele nunca esteve extinto.",
+   "zoom": 1.5,
+   "cx": 0.32,
+   "cy": 0.75,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.52,
+     "y": 0.5417,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 31.6,
+       "faz": "treme",
+       "dur": 0.5,
+       "forca": 0.004
+      },
+      {
+       "em": 32.1,
+       "faz": "estoura",
+       "som": "estouro"
+      },
+      {
+       "em": 31.8,
+       "faz": "pisca",
+       "dur": 0.25
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 31.67,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": 1.0,
+       "dur": 0.3
+      },
+      {
+       "em": 31.87,
+       "faz": "muda",
+       "prop": "pisca",
+       "para": 1.0,
+       "dur": 0.01
+      },
+      {
+       "em": 32.12,
+       "faz": "muda",
+       "prop": "pisca",
+       "para": 0.0,
+       "dur": 0.01
+      },
+      {
+       "em": 32.27,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 1.0,
+       "dur": 0.1
+      }
+     ],
+     "n": 1,
+     "pisca": 0,
+     "sombra": false
+    }
+   ],
+   "acoes": [
+    {
+     "em": 32.1,
+     "faz": "treme",
+     "dur": 0.4,
+     "forca": 0.015
+    },
+    {
+     "em": 32.1,
+     "faz": "flash"
+    },
+    {
+     "em": 31.37,
+     "faz": "zoom",
+     "para": 1.8,
+     "dur": 1.89
+    },
+    {
+     "em": 31.37,
+     "faz": "pan",
+     "para": [
+      0.32,
+      0.75
+     ],
+     "dur": 1.89
+    }
+   ],
+   "luz_museu": "hoje",
+   "sem_vinheta": true
+  },
+  {
+   "em": 33.26,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T11 O fóssil mais recente tinha sessenta e seis milhões de anos. Ele, não: estava vivo no fundo do mar.",
+   "zoom": 1.5,
+   "cx": 0.38,
+   "cy": 0.62,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7271,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 37.02,
+       "faz": "muda",
+       "prop": "fundo",
+       "para": 1.0,
+       "dur": 2.0
+      },
+      {
+       "em": 33.26,
+       "faz": "muda",
+       "prop": "bolhas",
+       "para": 1.0,
+       "dur": 0.2
+      }
+     ],
+     "n": 1,
+     "fundo": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "t11_0",
+     "tipo": "texto",
+     "x": 0.38,
+     "y": 0.38,
+     "texto": {
+      "pt": "FÓSSIL MAIS RECENTE:\n66 MILHÕES DE ANOS.\nELE: VIVO.",
+      "en": "LATEST FOSSIL:\n66 MILLION YEARS OLD.\nHIM: ALIVE."
+     },
+     "tam": 31,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 33.41,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 39.68,
+       "faz": "sai",
+       "jeito": "pop"
+      },
+      {
+       "em": 33.26,
+       "faz": "move",
+       "para": [
+        0.3,
+        0.54
+       ],
+       "dur": 6.52
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 33.26,
+     "faz": "zoom",
+     "para": 1.5,
+     "dur": 6.52
+    },
+    {
+     "em": 33.26,
+     "faz": "pan",
+     "para": [
+      0.3,
+      0.78
+     ],
+     "dur": 6.52
+    }
+   ],
+   "luz_museu": "hoje",
+   "sem_vinheta": true
+  },
+  {
+   "em": 39.78,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T12 E não era o único: teve outro em 1952, e outra espécie em 1997.",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.63,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.4074,
+     "y": 0.5638,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 40.08,
+       "faz": "move",
+       "para": [
+        0.338,
+        0.6289
+       ],
+       "dur": 6.5
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7281,
+     "escala": 0.34,
+     "olhar": "dir",
+     "camada": "meio",
+     "acoes": [],
+     "forma": "pipoca",
+     "sobrancelha": 0.6,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 41.44,
+       "faz": "muda",
+       "prop": "u2",
+       "para": 1.0,
+       "dur": 1.4
+      },
+      {
+       "em": 44.04,
+       "faz": "muda",
+       "prop": "u3",
+       "para": 1.0,
+       "dur": 1.4
+      }
+     ],
+     "n": 3,
+     "u2": 0.0,
+     "u3": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "t12_0",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.3454,
+     "texto": {
+      "pt": "1952 · COMORES",
+      "en": "1952 · COMOROS"
+     },
+     "tam": 42,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 41.44,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 43.94,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t12_1",
+     "tipo": "texto",
+     "x": 0.45,
+     "y": 0.3454,
+     "texto": {
+      "pt": "1997 · INDONÉSIA\nOUTRA ESPÉCIE",
+      "en": "1997 · INDONESIA\nANOTHER SPECIES"
+     },
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 44.04,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 45.7,
+       "faz": "sai",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "hoje",
+   "sem_vinheta": true
+  },
+  {
+   "em": 45.8,
+   "cenario": "quarto",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "museu: salao com lambri, piso xadrez, tapete vermelho, quadros, porta de luz quente e placa SALA 47",
+   "liga_com": "T13 E tem gente que ainda jura:",
+   "zoom": 1.3,
+   "cx": 0.535,
+   "cy": 0.61,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "pedestal",
+     "tipo": "pedestal_museu",
+     "x": 0.4885,
+     "y": 0.6766,
+     "escala": 1.3,
+     "camada": "meio",
+     "acoes": [],
+     "item": "nenhum",
+     "placa": "FÓSSIL",
+     "placa2": "",
+     "sombra": false
+    },
+    {
+     "id": "placa",
+     "tipo": "placa_fossil",
+     "x": 0.4904,
+     "y": 0.5948,
+     "escala": 1.014,
+     "camada": "meio",
+     "acoes": [],
+     "placa": "",
+     "sombra": false
+    },
+    {
+     "id": "farelo",
+     "tipo": "trilha_farelo",
+     "x": 0.3565,
+     "y": 0.7688,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": [],
+     "de": [
+      40,
+      -360
+     ],
+     "n": 16,
+     "sombra": false
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.338,
+     "y": 0.6289,
+     "escala": 0.5,
+     "camada": "meio",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "esq",
+     "cor": "#FFD84A",
+     "cor2": "#F2BE3A"
+    },
+    {
+     "id": "marjorie",
+     "tipo": "humano",
+     "x": 0.8056,
+     "y": 0.6409,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "cabelo": "curto",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "corpo": "curvilineo",
+     "roupa": "#5E7A4A",
+     "vestido": "#5E7A4A",
+     "cloche": "#6B4A2E",
+     "gola": "canoa",
+     "colar": "#F7F3E8",
+     "sapato": "#2B1D16",
+     "manga": "curta",
+     "expressao": "surpreso",
+     "pose": "maos_na_cabeca",
+     "olhar": "esq"
+    },
+    {
+     "id": "carrinho",
+     "tipo": "carrinho_mao",
+     "x": 0.7222,
+     "y": 0.7656,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "peixe": "rede",
+     "rede": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "aquario",
+     "tipo": "aquario_vitrine",
+     "x": 0.3102,
+     "y": 0.7656,
+     "escala": 0.8,
+     "camada": "topo",
+     "acoes": [],
+     "n": 1,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.5213,
+     "y": 0.7281,
+     "escala": 0.34,
+     "olhar": "camera",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 45.95,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "cima",
+       "dur": 0.1
+      },
+      {
+       "em": 46.6,
+       "faz": "muda",
+       "prop": "aponta_para",
+       "para": [
+        -1.0,
+        0.0
+       ],
+       "dur": 0.25
+      },
+      {
+       "em": 46.6,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.1
+      },
+      {
+       "em": 46.03,
+       "faz": "muda",
+       "prop": "aponta_para",
+       "para": [
+        0.0,
+        0.0
+       ],
+       "dur": 0.1
+      },
+      {
+       "em": 46.08,
+       "faz": "move",
+       "para": [
+        0.7407,
+        0.7771
+       ],
+       "dur": 0.3
+      },
+      {
+       "em": 46.53,
+       "faz": "pula",
+       "altura": 0.03
+      },
+      {
+       "em": 46.73,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 46.83,
+       "faz": "estoura",
+       "som": "estouro"
+      }
+     ],
+     "forma": "pipoca",
+     "sobrancelha": 1.0,
+     "boca": "reta",
+     "sombra_larg": 1.2,
+     "acessorio": "rolhas_espuma"
+    },
+    {
+     "id": "t13_0",
+     "tipo": "texto",
+     "x": 0.535,
+     "y": 0.3254,
+     "texto": {
+      "pt": "QUE OUTRO \"EXTINTO\"\nSÓ ESTÁ ESCONDIDO?",
+      "en": "WHAT ELSE IS \"EXTINCT\"...\nJUST HIDING?"
+     },
+     "tam": 37,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 46.0,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "luz_museu": "hoje",
+   "sem_vinheta": true
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/earshot/agua_escorrendo.wav",
+   3.42,
+   0.35
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   3.32,
+   0.2
+  ],
+  [
+   "assets/sfx/earshot/telefone_tocando.wav",
+   5.29,
+   0.35
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_switch_01.ogg",
+   14.87,
+   0.3
+  ],
+  [
+   "assets/sfx/earshot/buzina_antiga.wav",
+   17.82,
+   0.3
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   18.32,
+   0.2
+  ],
+  [
+   "assets/sfx/earshot/plim.wav",
+   26.94,
+   0.3
+  ],
+  [
+   "assets/sfx/earshot/bolhas.wav",
+   31.67,
+   0.3
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   32.120000000000005,
+   0.4
+  ],
+  [
+   "assets/sfx/earshot/bolhas.wav",
+   35.26,
+   0.25
+  ],
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_hit_02.ogg",
+   46.98,
+   0.3
+  ]
+ ],
+ "estilo": "isometrico_lofi"
+}

@@ -1,0 +1,275 @@
+{
+ "lang": "pt",
+ "pilar": "H",
+ "abertura": "A2",
+ "formato": "mito_verdade",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Regime de 19/12 (Lucas): o vídeo nasce em português com o narrador fixo Antonio; faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "isometrico_lofi",
+ "estilo_motivo": "O aval põe o episódio da Pipo 'no museu da história do peixe', e a biblioteca já tem o lofi 'museu' (kit2d/estilos/lofi_lugares.py fundo_museu): salão com lambri, piso xadrez, tapete vermelho no corredor, 3 quadros na parede direita, porta de entrada com luz quente à esquerda, placa 'SALA 47', banco no canto. A história de 1938 também é de museu (a curadora era do museu de East London, e o peixe foi levado para lá e está exposto lá até hoje), então UM lugar só do começo ao fim, sem lugar novo. Não repete o de hoje cedo (M 22/12 = quintal) nem o de ontem (H 21/12 = sala_natal).",
+ "acessorio_pipo": "duas rolhas de espuma laranja nos ouvidos (continuidade do M de hoje, ep. 1/3)",
+ "acessorio_motivo": "a Pipo saiu do M de 22/12 (07:33) com as rolhas nos ouvidos; ela é pipoca desde o M de 21/12. Nenhum chapéu de época (o cartão sugere, mas o arco pede continuidade e ela está escondida, não fantasiada).",
+ "lugar": "museu (isometrico_lofi, biblioteca fixa; NÃO é lugar novo), um lugar só. Duas luzes: '1938' (âmbar/sépia quente, ventilador de teto parado, calor) nos trechos da história e 'hoje' (azul-noite do museu) no quadro 0, na virada e no fim. Adereços que JÁ existem: pedestal_museu (lofi_lugares; aqui com uma placa de pedra), telefone_preto (kit2d/central_h.py), carro (kit2d/predio_h.py, como táxi preto de 1938, só a frente na porta), cordao_veludo (lofi_lugares). Adereços NOVOS pequenos: (1) celacanto: peixe azul-acinzentado #4A6FA5 com pintinhas brancas, ~1,5 m (escala 0,9 deitado), 4 nadadeiras grossas 'feito pernas' e cauda com um lobo no meio; (2) aquário-vitrine do museu (tanque de vidro baixo, água azul-escura, base de madeira) com o celacanto dentro, no canto esquerdo da frente; (3) placa de pedra com o fóssil do mesmo peixe (cinza, contorno do mesmo desenho) em cima do pedestal_museu; (4) carrinho de mão de madeira com o peixe e uma rede de pesca por cima; (5) folha de desenho a lápis do peixe; (6) trilha de farelo de pipoca no tapete (pegadas de farelo).",
+ "titulo": "Extinto há 66 milhões de anos. Pescaram um vivo.",
+ "template_titulo": "nenhum",
+ "tema": "Absurd true history (aval 22/12 linha H): o celacanto, 'extinto há 66 milhões de anos', pescado vivo na África do Sul em 22/12/1938. A curadora Marjorie Courtenay-Latimer vê um peixe azul de 1,5 m na pesca do capitão Hendrik Goosen; é verão e ninguém aceita guardar o peixe no frio; ela leva de táxi a um especialista em conservar animais e manda um desenho ao professor J.L.B. Smith, que vê o peixe em fevereiro de 1939: é um celacanto. Quebra: ele nunca esteve extinto; o fóssil mais recente é que tinha 66 milhões de anos. Outro em 1952 (Comores) e outra espécie em 1997 (Indonésia).",
+ "angulo": "Não é 'peixe pré-histórico curioso' (aula): é a frase que todo mundo repete, 'estava extinto e voltou', levada a sério com 3 provas (o fóssil em pedra, os livros que o davam como sumido com os dinossauros, o especialista que reconhece o peixe pelo desenho) até a quebra seca: 'extinto' era só o que as pedras diziam. A corrida da curadora contra o calor é o 'em jogo' humano. Detalhe de rever: a trilha de farelo de pipoca no tapete desde o quadro 0, que ninguém comenta, é por onde o pintinho acha a Pipo no fim.",
+ "motor_gancho": "mito e desmentido logo depois (mito na 1ª fala em tom de certeza: 'estava extinto há 66 milhões de anos'; o 'só que um pescador puxou um na rede' abre a lacuna do como; o desmentido de verdade, 'nunca esteve extinto', fica para a virada)",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Celacanto",
+  "#Historia",
+  "#Animais"
+ ],
+ "pauta": {
+  "tema": "O celacanto, o peixe 'extinto há 66 milhões de anos' pescado vivo em 22/12/1938 (aval 2026-12-22, linha H, status ok)",
+  "genero": "absurd-true-history",
+  "tendencia": {
+   "fonte": "aval docs/diretor/aval/2026-12-22.md linha H; aniversário de 88 anos em 22/12/2026; O Povo Trends 5/11/2026 e Catraca Livre (cobertura recorrente na mídia BR)",
+   "sinal": "a história volta todo ano na mídia brasileira com a frase 'extinto há 66 milhões de anos' (O Povo Trends, 5/11/2026); data redonda do dia do vídeo; limite honesto: sem nº de buscas nem views (o aval não achou)"
+  },
+  "prova_crenca": {
+   "tipo": "frase repetida pela mídia: 'dado como extinto há 66 milhões de anos' / 'o peixe que voltou da extinção'",
+   "fonte": "O Povo Trends, 5/11/2026 ('sua linhagem era dada como extinta havia 66 milhões de anos'); IFLScience ('a species thought to be extinct for 66 million years'); Catraca Livre ('considerado extinto com os dinossauros')",
+   "link": "https://www.opovo.com.br/trends/peixe-retirado-do-mar-em-1938-parecia-impossivel-sua-linhagem-era-dada-como-extinta-havia-66-milhoes-de-anos/"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "absurd-true-history",
+  "modificador": null,
+  "pra_quem": "o amigo que ama bicho e vive mandando 'fato absurdo de animal'",
+  "pra_quem_manda": "o amigo que ama bicho e 'fato absurdo de animal' (e quem ainda acha que o celacanto 'voltou da extinção')",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo (pipoca, rolhas nos ouvidos), encolhida atrás do aquário, olha para cima: o bico do pintinho gigante já está por cima dela, no fim da trilha de farelo; ela dá de ombros para a câmera, sobrancelha erguida, e aponta o celacanto parado no aquário; tela: 'QUE OUTRO \"EXTINTO\" SÓ ESTÁ ESCONDIDO?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita. Sem verbo de pedido.",
+  "detalhe_rever": "desde o quadro 0, uma trilha de farelo de pipoca (pegadas) atravessa o tapete vermelho da porta até atrás do aquário, onde a Pipo se escondeu; ninguém fala dela; no fim, é por ela que o pintinho gigante a acha. Bônus: a placa de pedra no pedestal tem o mesmo contorno do peixe vivo do aquário."
+ },
+ "arco_pipo": {
+  "arco": "Rumo ao Réveillon",
+  "episodio": "2/3",
+  "nesse_video": "No museu (luz de hoje), a Pipo (pipoca, rolhas de espuma nos ouvidos) foge do pintinho gigante (o mesmo do arco 3, ~0,55) e se esconde atrás do aquário do celacanto, no canto da frente à esquerda, deixando sem perceber uma trilha de farelo no tapete. Nos trechos da história (luz de 1938) ela fica ali e, quando o pintinho passa no fundo, sobe no pedestal ao lado da placa de pedra e congela em pose de 'fóssil' (braços colados, olho fechado, imóvel). No MITO ela duvida da placa 'EXTINTO' (sobrancelha baixa, olhar de lado). Na PROVA (o desenho, os dinossauros), o celacanto no aquário vira o olho devagar para ela, parado, sem susto, e ela inclina a cabeça. Na VIRADA ('nunca esteve extinto'), o peixe mexe uma nadadeira e pisca para ela, calmo: ela ESTOURA (som estouro, flash), olhos enormes, e o pintinho, no fundo, vira a cabeça para o som. Em 1952/1997 ela desce do pedestal e se encolhe atrás do aquário de novo; o pintinho abaixa o bico e segue a trilha de farelo, pegada por pegada.",
+  "ponta_solta": "No último trecho o bico do pintinho chega por cima do aquário, exatamente onde a trilha de farelo termina: ele a achou. O ep. 3/3 (23/12) paga: a mãe-galinha gigante tapa os ouvidos dela com as asas, fogos só de luz, e os dois dormem antes da virada.",
+  "liga_com_ep1": "No M de hoje ela saiu da panela com as rolhas nos ouvidos; aqui continua com elas, ainda fugindo de susto e do pintinho grudento. Quem não viu entende sozinho: uma pipoca se finge de fóssil num museu para não ser achada por um pintinho gigante, e um peixe 'extinto' é o único que a vê.",
+  "estouro": "na virada do vídeo ('Só que ele nunca esteve extinto'), quando o peixe 'de museu' pisca para ela: é também a virada da história dela (o 'fóssil' é ela, e o peixe está vivo).",
+  "cuidado": "o peixe nunca assusta: só olha, mexe uma nadadeira e pisca; nada de dente, boca aberta ou susto. O aquário é a vitrine do museu (encenação da gag da Pipo); nenhum texto diz que celacanto vive em aquário (nunca foi mantido vivo em cativeiro, fatos.md)."
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a curadora Marjorie com um peixe azul enorme e desconhecido nas mãos, no verão, sem ninguém que aceite guardá-lo no frio: se ele estragar, ninguém nunca vai saber o que era",
+   "grande_pergunta": "que peixe é esse, e ela consegue salvá-lo antes do calor? (dois lados: peixe raro de verdade x peixe esquisito qualquer)",
+   "finta": "o peixe 'extinto' não volta por mágica: quem o salva é uma corrida de táxi até um especialista em conservar animais",
+   "paga": "o peixe é conservado (fala 6)",
+   "novo_gancho": "'E mandou um desenho para o professor Smith.' -> abre: o que o especialista vai dizer?",
+   "ate_s": 26.9
+  },
+  {
+   "em_jogo": "a palavra do maior conhecedor por perto: o desenho bate com um peixe que só existia em pedra",
+   "grande_pergunta": "é mesmo o bicho dos dinossauros que voltou dos mortos?",
+   "finta": "Smith confirma: é um celacanto. Parece que o mito ganhou ('voltou da extinção'), e a quebra vira o jogo: ele nunca esteve extinto; o fóssil mais recente é que tinha 66 milhões de anos",
+   "paga": "estava vivo no fundo do mar o tempo todo (fala 11)",
+   "novo_gancho": "'E não era o único' -> abre: quantos mais estavam escondidos?",
+   "ate_s": 46.5
+  },
+  {
+   "em_jogo": "a ideia de que foi um milagre de um peixe só",
+   "grande_pergunta": "foi um peixe perdido ou existe um monte deles?",
+   "finta": "não só outro (1952, Comores): uma espécie inteira diferente, do outro lado do oceano (1997, Indonésia)",
+   "paga": "o 'extinto' estava só escondido",
+   "novo_gancho": "'E tem gente que ainda jura:' -> emenda em 'Esse peixe estava extinto há sessenta e seis milhões de anos.'",
+   "ate_s": 58.1
+  }
+ ],
+ "mito": {
+  "frase": "o celacanto estava extinto havia 66 milhões de anos e 'voltou'",
+  "provas": [
+   "a frase de certeza do narrador e a placa do museu: 'extinto há sessenta e seis milhões de anos' (fala 1)",
+   "o fóssil em pedra e os livros: 'nos livros, sumiu com os dinossauros' (fala 8)",
+   "alguém que 'sabe': o professor Smith reconhece pelo desenho e confirma 'era um celacanto' (falas 8 e 9)"
+  ],
+  "quebra_s": 37.5,
+  "fracao": 0.65
+ },
+ "loop": [
+  "E tem gente que ainda jura:",
+  "Esse peixe estava extinto há sessenta e seis milhões de anos."
+ ],
+ "tela_final": {
+  "pt": "QUE OUTRO \"EXTINTO\" SÓ ESTÁ ESCONDIDO?",
+  "en": "WHAT ELSE IS \"EXTINCT\"... JUST HIDING?"
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s)",
+   "pt": "EXTINTO HÁ 66 MILHÕES DE ANOS?",
+   "en": "EXTINCT FOR 66 MILLION YEARS?"
+  },
+  {
+   "quando": "fala 3 (tarja de lugar e data)",
+   "pt": "22/12/1938 · ÁFRICA DO SUL",
+   "en": "DEC 22, 1938 · SOUTH AFRICA"
+  },
+  {
+   "quando": "fala 3 (etiqueta perto do telefone, 1,5 s)",
+   "pt": "CAPITÃO HENDRIK GOOSEN, ao telefone",
+   "en": "CAPTAIN HENDRIK GOOSEN, on the phone"
+  },
+  {
+   "quando": "fala 3 (etiqueta perto dela, 1,5 s)",
+   "pt": "MARJORIE COURTENAY-LATIMER, a curadora",
+   "en": "MARJORIE COURTENAY-LATIMER, the curator"
+  },
+  {
+   "quando": "fala 4",
+   "pt": "1,5 M",
+   "en": "5 FT",
+   "sub": {
+    "pt": "",
+    "en": "1.5 m"
+   }
+  },
+  {
+   "quando": "fala 7 (etiqueta perto dele, 1,5 s)",
+   "pt": "J.L.B. SMITH, o professor de peixes",
+   "en": "J.L.B. SMITH, the fish professor"
+  },
+  {
+   "quando": "fala 9",
+   "pt": "FEV. 1939: É UM CELACANTO",
+   "en": "FEB 1939: IT'S A COELACANTH",
+   "sub": {
+    "pt": "nome: Latimeria chalumnae, em homenagem a ela",
+    "en": "named Latimeria chalumnae, after her"
+   }
+  },
+  {
+   "quando": "fala 11 (virada)",
+   "pt": "FÓSSIL MAIS RECENTE: 66 MILHÕES DE ANOS. ELE: VIVO.",
+   "en": "LATEST FOSSIL: 66 MILLION YEARS OLD. HIM: ALIVE."
+  },
+  {
+   "quando": "fala 12, 1ª metade",
+   "pt": "1952 · COMORES",
+   "en": "1952 · COMOROS"
+  },
+  {
+   "quando": "fala 12, 2ª metade",
+   "pt": "1997 · INDONÉSIA · OUTRA ESPÉCIE",
+   "en": "1997 · INDONESIA · ANOTHER SPECIES"
+  },
+  {
+   "quando": "últimos ~1,5 s",
+   "pt": "QUE OUTRO \"EXTINTO\" SÓ ESTÁ ESCONDIDO?",
+   "en": "WHAT ELSE IS \"EXTINCT\"... JUST HIDING?"
+  }
+ ],
+ "textos_em_objeto": "desenhados no objeto, NÃO como texto_tela: plaquinha do aquário 'CELACANTO · EXTINTO?' (o ponto de interrogação já está lá: detalhe de rever leve), plaquinha do pedestal 'FÓSSIL'. Sem marca.",
+ "unidades": "Na fala PT: 'um metro e meio' (métrico). Tela PT '1,5 M' em destaque; na faixa EN, 'five feet' e tela EN '5 FT' com '1.5 m' apagado. Anos por extenso pelo TTS (mil novecentos e ...). Nenhum dinheiro.",
+ "cenas_grandiosas_s": [
+  4.1,
+  37.5
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 2 (~4,1 s)": "a rede de pesca sobe do carrinho como se acabasse de sair do mar, escorrendo água, e o peixe azul enorme se revela inteiro de lado, nadadeiras 'feito pernas' abertas, pintinhas brancas brilhando; a curadora dá um passo para trás, mãos na boca; a luz vira o âmbar de 1938",
+  "fala 10 (~37,5 s)": "corte seco para a luz de hoje: a câmera fecha no aquário; o celacanto, parado na água azul-escura, mexe uma nadadeira e pisca para a Pipo, calmo; a Pipo, congelada de 'fóssil' no pedestal ao lado, ESTOURA em pipoca (flash, som estouro); bolhas sobem no aquário"
+ },
+ "cast_previsto": [
+  "marjorie (Marjorie Courtenay-Latimer, adulta, ~31 anos em 1938; cabelo castanho curto ondulado, vestido de 1938 verde-musgo #5E7A4A com gola branca, chapéu cloche marrom; expressiva, decidida; nunca toca em nada nojento, só empurra o carrinho e desenha)",
+  "smith (J.L.B. Smith, adulto, ~41 anos; magro, óculos redondos, terno cinza #6B6B70, gravata escura; aparece nas falas 7 a 9)",
+  "capitão Goosen: NÃO aparece em corpo (só a etiqueta perto do telefone na fala 3); evita um 2º lugar (o cais) e não mostra ninguém fazendo o que as fontes não descrevem",
+  "pipo (nunca fala; pipoca do tamanho da espiga, rolhas laranja nos ouvidos; atrás do aquário ou congelada no pedestal; 2º plano; só vem para a frente no estouro e na assinatura)",
+  "pintinho (o MESMO do arco: bicho galinha amarelo #FFD84A, kit2d/bicho.py, ENORME ~0,55; no fundo, procurando; curioso, nunca bica, nunca assusta)",
+  "celacanto (bicho/objeto novo: no aquário, vivo e calmo; no carrinho de 1938, deitado sob a rede; nenhum corte, nenhuma parte aberta, nada estragado)",
+  "nenhuma criança em cena; nenhum bicho sofrendo"
+ ],
+ "lines": [
+  {
+   "text": "Esse peixe estava extinto há sessenta e seis milhões de anos.",
+   "pause": 0.1,
+   "shot": "QUADRO 0, lofi 'museu', luz de hoje (azul-noite): no meio do tapete vermelho, a curadora Marjorie (vestido de 1938) de olhos arregalados e mãos na boca diante de um carrinho de mão de madeira coberto por uma rede de pesca molhada, com uma cauda azul enorme saindo pela ponta; atrás, no pedestal, a placa de pedra com o contorno de um peixe; no canto da frente à esquerda, o aquário do museu com um peixe igual, parado na água escura (plaquinha 'CELACANTO · EXTINTO?'); uma trilha de farelo de pipoca atravessa o tapete até atrás do aquário (detalhe de rever); de trás do aquário espia a Pipo (pipoca, rolhas laranja nos ouvidos), sobrancelha baixa para a placa (duvida); no fundo, o pintinho gigante passa procurando alguém; 'EXTINTO HÁ 66 MILHÕES DE ANOS?' até 0,3 s"
+  },
+  {
+   "text": "Só que um pescador puxou um na rede.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1 (~4,1 s): a luz vira âmbar de 1938 num corte seco; a rede sobe do carrinho escorrendo água e o peixe azul se revela inteiro, de lado, ~1,5 m, pintinhas brancas, 4 nadadeiras grossas abertas; Marjorie dá um passo para trás, boca aberta; a Pipo se encolhe atrás do aquário (o pintinho olhou para lá)"
+  },
+  {
+   "text": "Em 1938, um capitão chamou uma curadora de museu para ver a pesca.",
+   "pause": 0.1,
+   "shot": "plano médio, mesma sala, luz de 1938 (ventilador de teto parado, calor): Marjorie numa mesinha junto da porta atende um telefone preto de 1938 (telefone_preto) e anota; tarja '22/12/1938 · ÁFRICA DO SUL'; etiquetas 'MARJORIE COURTENAY-LATIMER, a curadora' e 'CAPITÃO HENDRIK GOOSEN, ao telefone' (essa perto do fone, sem o corpo dele); ela pega o chapéu e sai pela porta de luz quente; atrás do aquário, a Pipo vê o pintinho se aproximar no fundo e sobe no pedestal, ao lado da placa de pedra, e congela em pose de 'fóssil' (braços colados, um olho fechado)"
+  },
+  {
+   "text": "Ela viu um peixe azul, de um metro e meio, com nadadeiras feito pernas.",
+   "pause": 0.1,
+   "shot": "Marjorie volta pela porta empurrando o carrinho; levanta a rede: close no peixe azul de pintinhas brancas, as 4 nadadeiras grossas 'feito pernas' em destaque (as de baixo parecem pezinhos); régua de altura desenhada no chão ao lado, '1,5 M'; ela se agacha e mede com a mão, encantada; a Pipo, 'fóssil' no pedestal, abre um olho só e olha a régua (prova: inclina a cabeça um dedo)"
+  },
+  {
+   "text": "Só que era verão, e ninguém quis guardar o peixe no frio.",
+   "pause": 0.1,
+   "shot": "luz de 1938 mais quente; ondinhas de calor sobem do chão; Marjorie ao telefone outra vez, ouve 'não' (ela afasta o fone da orelha e balança a cabeça); um termômetro de parede (termometro_rua do lofi_natal) sobe no vermelho; ela se abana com o chapéu ao lado do carrinho; a Pipo no pedestal, imóvel, com uma gota de suor escorrendo; o pintinho passa no fundo, olhando cada pedestal"
+  },
+  {
+   "text": "Então ela correu de táxi até um especialista em conservar animais.",
+   "pause": 0.1,
+   "shot": "na porta de luz quente, a frente de um táxi preto de 1938 (carro do predio_h, só a frente); Marjorie empurra o carrinho até ele, decidida, chapéu na cabeça; whoosh e a porta clareia (eles saíram); um momento depois ela volta com o peixe já montado numa base de madeira, inteiro e brilhante (conservado, sem corte nenhum à vista), e o põe no salão; a Pipo, 'fóssil', espia com um olho"
+  },
+  {
+   "text": "E mandou um desenho para o professor Smith.",
+   "pause": 0.1,
+   "shot": "Marjorie na mesinha desenha o peixe a lápis numa folha (o mesmo contorno), dobra e põe num envelope; entra pela porta o professor Smith (óculos redondos, terno cinza) com a folha na mão; etiqueta 'J.L.B. SMITH, o professor de peixes'; no aquário, o celacanto vira o olho devagar para a Pipo, parado (prova; ela inclina a cabeça para ele, desconfiada)"
+  },
+  {
+   "text": "Ele desconfiou: parecia um peixe que, nos livros, sumiu com os dinossauros.",
+   "pause": 0.1,
+   "shot": "Smith segura o desenho ao lado da placa de pedra do pedestal: o contorno do desenho e o do fóssil são iguais (encaixam); atrás dele, num dos quadros da parede direita, a pintura vira um dinossauro de pescoço longo em silhueta (dentro do quadro, não slide); Smith arregala os olhos e ajeita os óculos; a Pipo, colada à placa de pedra, prende a respiração e fica mais 'fóssil' ainda"
+  },
+  {
+   "text": "Em fevereiro, Smith viu o peixe: era um celacanto.",
+   "pause": 0.15,
+   "shot": "Smith diante do peixe montado, Marjorie ao lado, os dois de frente; ele tira o chapéu e sorri, sem dúvida; 'FEV. 1939: É UM CELACANTO' com a base pequena 'nome: Latimeria chalumnae, em homenagem a ela'; Marjorie sorri orgulhosa; a Pipo, imóvel, encara o aquário"
+  },
+  {
+   "text": "Só que ele nunca esteve extinto.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 2 / VIRADA (~37 s): corte seco para a luz de hoje e close no aquário: o celacanto, parado na água azul-escura, mexe uma nadadeira e PISCA para a Pipo, calmo (sem boca aberta, sem susto); bolhas sobem; a Pipo, congelada de 'fóssil' no pedestal ao lado, ESTOURA (som estouro, flash, chuva de pipoca), olhos enormes; no fundo, o pintinho gigante vira a cabeça para o som"
+  },
+  {
+   "text": "O fóssil mais recente tinha sessenta e seis milhões de anos. Ele, não: estava vivo no fundo do mar.",
+   "pause": 0.1,
+   "shot": "a câmera desce do pedestal (placa de pedra) para o aquário: a água do aquário se aprofunda (raios de luz de cima, fundo escuro de pedras vulcânicas) e o peixe nada devagar, de cabeça para baixo um instante, calmo; 'FÓSSIL MAIS RECENTE: 66 MILHÕES DE ANOS. ELE: VIVO.'; a Pipo, ainda tremendo depois do estouro, encosta a mão no vidro, encantada"
+  },
+  {
+   "text": "E não era o único: teve outro em 1952, e outra espécie em 1997.",
+   "pause": 0.0,
+   "shot": "luz de hoje: no aquário, um segundo celacanto azul entra nadando ('1952 · COMORES'), depois um terceiro, marrom com pintinhas douradas, do outro lado ('1997 · INDONÉSIA · OUTRA ESPÉCIE'); os três param, calmos; a Pipo desce do pedestal e se encolhe atrás do aquário; no tapete, o pintinho gigante abaixa o bico e segue a trilha de farelo, pegada por pegada, na direção dela"
+  },
+  {
+   "text": "E tem gente que ainda jura:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento do quadro 0 (Marjorie de mãos na boca diante do carrinho com a rede, placa de pedra no pedestal, aquário no canto com UM celacanto, trilha de farelo no tapete); o bico do pintinho gigante aparece por cima do aquário, no fim da trilha: achou a Pipo; ela olha para cima, dá de ombros para a câmera, sobrancelha erguida, e aponta o peixe parado no aquário; tela 'QUE OUTRO \"EXTINTO\" SÓ ESTÁ ESCONDIDO?'; no último segundo, assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: 'celacanto' (ce-la-CAN-to), 'Smith' (Antonio lê 'Ismit', aceitável) e 'Goosen' só na tela (não falado). Na faixa EN, 'coelacanth' (SEE-luh-kanth) e 'Courtenay-Latimer' só na tela. Anos por extenso pelo TTS. Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Extinct for 66 million years. Then one got caught.",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Coelacanth",
+  "#History",
+  "#Animals"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "musica": "tema de mistério suave / oceano (aval 22/12): pads graves e harpa leve, sem voz, baixo; some na virada (fala 10) por 0,5 s para o estouro e volta com bolhas",
+ "musica_rec": "trilha ambiente submarina calma de assets/musica (pad + sino/harpa); sfx: telefone antigo tocando baixo (fala 3), whoosh do táxi (fala 6), bolhas (falas 10 e 11)"
+}
