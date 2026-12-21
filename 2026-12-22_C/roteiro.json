@@ -1,0 +1,246 @@
+{
+ "lang": "pt",
+ "pilar": "C",
+ "abertura": "A2",
+ "formato": "spot_the_clue",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Série (Spot the clue) = narrador fixo do canal (núcleo I2, exceção de 12/12; G2 18/12): Antonio em PT, o mesmo da parte 1 (H 21/12); vídeo nasce em PT (Lucas 19/12). Faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py), o mesmo da parte 1.",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "Mesmo estilo, lugar, elenco e peças da parte 1 (fila/2026-12-21_H): pipopop (kit2d/misto_cen.py), sala_natal + rua (padaria) e as peças de kit2d/pista_h.py (cacos, saco_gelo com cupom, cadeira_pano, presente_etiqueta, relogio_hora, asa_leque, pano_cobre). Quem viu a parte 1 reconhece a sala no 1º quadro; nenhum lugar novo.",
+ "acessorio_pipo": "chapeu_detetive",
+ "acessorio_motivo": "a Pipo detetive de lupa e chapéu da parte 1 (continuidade do caso) + as duas rolhas de espuma laranja nos ouvidos que ela ganhou no M de hoje e manteve no H de hoje (continuidade do arco 4). Lupa = kit2d/biblioteca.py segura='lupa'.",
+ "lugar": "sala_natal (misto_cen, biblioteca fixa) do começo ao fim, nos mesmos planos da parte 1 (geral do quadro 0, plano das 20h com relógio 8:00, ponta direita da mesa às 21h05) + 1 corte curto na rua (porta da padaria, a do álibi A da parte 1). Nenhum lugar novo. Peças já existentes em kit2d/pista_h.py; nenhuma peça nova obrigatória (opcional: fila da padaria 'esvaziando', que pode ser só os figurantes saindo de quadro).",
+ "titulo": "Quem quebrou a bola da vovó? O cupom entregou.",
+ "titulo_en": "Who broke Grandma's ornament? The receipt knows.",
+ "template_titulo": "nenhum",
+ "tema": "Spot the clue ep. 2, a solução do caso 'A bola de vidro da vovó' (H de 21/12). Mito construído: a culpa é do Davi ou da Kátia, porque o pano e o presente estavam colados no estrago e ninguém lava louça ou embrulha presente na sala. Quebra seca: os dois objetos já estavam lá às oito (antes de a bola cair). Só um objeto tem hora: o cupom do saco de gelo, 20:14. Quem pagou às 20h14 não ficou na fila até quase nove: foi a Bruna. Ela pede desculpa com um gesto e a vovó libera a ceia.",
+ "angulo": "A solução não aponta o culpado de cara: primeiro dá razão a quem errou (pano e presente 'no estrago', álibis de cozinha e quarto que não explicam objeto na sala) e só depois quebra com a imagem das 20h. A frase-mãe é 'só um dos três objetos tem relógio'. Diferente do ep. 1 (14/12, 'You blamed Tess? The snow blames Marco.', que entregava o culpado na 1ª fala).",
+ "aposta": "evolucao",
+ "motor_gancho": "contradição (mito -> verdade, AN2b) em 2ª pessoa: a 1ª fala é o palpite que o espectador já deu na parte 1; 3 provas a favor do palpite errado; quebra seca pela imagem das 20h; a pista com hora paga; o loop devolve a pergunta.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Misterio",
+  "#Desafio",
+  "#Natal"
+ ],
+ "pauta": {
+  "tema": "Spot the clue ep. 2, solução: A bola de vidro da vovó (aval 2026-12-22, linha C, status ok)",
+  "genero": "spot-the-clue",
+  "tendencia": {
+   "fonte": "reel 'Caso 06: O acampamento' de @apistaestaaqui enviado pelo Lucas em 11/12 (cartão spot-the-clue.md); aval 2026-12-22 linha C; parte 1 = fila/2026-12-21_H",
+   "sinal": "17,6 mil curtidas em 1 dia, com comentários resolvendo o caso; a parte 1 passou no juiz às cegas (deu para 2 suspeitos). Limite honesto: ep. 1 e parte 1 do ep. 2 ainda sem métrica em dados/metricas.jsonl."
+  },
+  "prova_crenca": {
+   "tipo": "palpite que o próprio espectador deu na parte 1 (o juiz às cegas da parte 1 apostou em B ou C, exatamente pelo pano e pelo presente)",
+   "fonte": "fila/2026-12-21_H/juiz.md (teste às cegas: 'C (Kátia) ou B (Davi), sem certeza')",
+   "link": "fila/2026-12-21_H/juiz.md"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "spot-the-clue",
+  "modificador": null,
+  "parte": 2,
+  "pra_quem": "o amigo que se acha detetive e cravou 'foi o Davi' ou 'foi a Kátia' por causa do pano ou do presente",
+  "pra_quem_manda": "o amigo que se acha detetive e culpou o pano ou o presente sem olhar a hora",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo (pipoca, chapéu de detetive, rolhas nos ouvidos) põe a cabeça para fora da asa do pintinho gigante, aponta a lupa para a ponta direita da mesa (o saco de gelo) e ergue a sobrancelha para a câmera; tela: 'Viu o cupom no fundo?'; cartão F7 'PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?' no alto, nos últimos ~1,5 s, por cima do último quadro; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita, saindo de debaixo da asa. Sem verbo de pedido.",
+  "detalhe_rever": "no quadro 0 (sala às 21h05), o saco de gelo com o cupom JÁ está na ponta direita da mesa da ceia, pequeno, no mesmo lugar da parte 1, antes de o vídeo dar zoom nele no T6; e no plano das 20h (T5) a ponta da mesa está vazia.",
+  "culpado": "A",
+  "culpado_sorteio": "sorteado pelo Diretor na parte 1 (A, Bruna); aqui é revelado (é a parte 2, a solução).",
+  "pista_decisiva": "20:14",
+  "pista_decisiva_descricao": "parte 2 = solução: a pista é REVELADA com zoom no T6 (a virada só existe aqui). A fala diz 'oito e catorze' (por extenso, 0 vezes '20:14'); a tela mostra '20:14' UMA vez (T6, 'CUPOM: 20:14'), além do número desenhado no próprio cupom. Assim a trava A4 conta 1.",
+  "pistas_falsas": {
+   "B": "pano de prato laranja do Davi no encosto da cadeira ao lado da árvore: já estava lá às 20h (T5); pano não tem hora.",
+   "C": "presente 'DA KÁTIA' encostado nos cacos: já estava debaixo da árvore às 20h (T5); presente não tem hora."
+  },
+  "suspeitos": {
+   "A": 3.06,
+   "B": 2.69,
+   "C": 2.7
+  },
+  "suspeitos_nota": "tempo de tela INDIVIDUAL estimado (fala + pausa): B = fala 2 (o pano do Davi), C = fala 3 (o presente da Kátia), A = fala 7 (a Bruna, cartão A acende). Maior/menor = 1,14 (±20% OK). Nos planos de grupo os 3 seguem lado a lado, mesma escala e luz. Reancorar no timing.json depois do TTS; se A passar de 1,2x, o produtor encurta a pausa da fala 7.",
+  "imparcialidade": "parte 2: o narrador agora revela (cartão: 'mostra a pista com zoom e paga em 1 frase'). Cuidados que valem: a pista é FÍSICA (papel com hora), nada de aparência; a Bruna não é humilhada (enfeite e susto, ela pede desculpa com um gesto, a vovó libera a ceia); ninguém diz 'era óbvio'; Davi e Kátia são inocentados pela mesma regra (objeto sem hora, já estava lá às 20h), com o mesmo tempo."
+ },
+ "mito": {
+  "frase": "foi o Davi ou a Kátia: o pano e o presente estavam no estrago",
+  "provas": [
+   "o pano do Davi, junto aos cacos (fala 2)",
+   "o presente da Kátia, encostado neles (fala 3)",
+   "os álibis não explicam objeto na sala: 'ninguém lava louça ou embrulha presente na sala' (fala 4)"
+  ],
+  "quebra_s": 11.3,
+  "fracao": 0.47
+ },
+ "arco_pipo": {
+  "arco": "Rumo ao Réveillon",
+  "episodio": "ponte",
+  "nesse_video": "PONTE (aval 22/12): a Pipo (pipoca, chapéu de detetive, rolhas laranja nos ouvidos, do M e do H de hoje) está DEBAIXO da asa do pintinho gigante (o mesmo, ~0,55), no chão à direita, só a cabeça e a lupa para fora: o pintinho a achou (ponta do H de hoje) e não solta mais. Gag de um vídeo só: ela investiga 'de carona'. No mito (falas 1 a 4) ela aponta a lupa para o pano e para o presente e o pintinho, obediente, anda até onde ela aponta, carregando-a debaixo da asa como uma barraca (os pezinhos dela aparecem andando); no plano das 20h (fala 5, quebra) ela baixa a lupa e franze a sobrancelha (duvida do próprio palpite); no zoom do cupom (fala 6) ela estica o pescoço para fora da asa, olhos enormes, treme (SEM estouro: o estouro fica para a assinatura, ordem do Diretor e do aval); na fala 8, quando a vovó tira o pano do peru, o pintinho sai correndo para a mesa com ela debaixo da asa, que balança. No fim, ela sai de debaixo da asa no estouro da assinatura.",
+  "ponta_solta": "termina ainda grudada no pintinho, com as rolhas nos ouvidos e a asa por cima: o ep. 3/3 (23/12) paga com a mãe-galinha tapando os ouvidos dela com as asas nos fogos só de luz.",
+  "liga_com_arco": "no H de hoje o pintinho a achou pela trilha de farelo; aqui ela está de volta debaixo da asa (o estado do fim do arco 3, H de 21/12, o mesmo caso). Quem não viu entende sozinho: uma pipoca detetive investigando de dentro da asa de um pintinho gigante.",
+  "estouro": "só na assinatura do último segundo (pula + pisca + estouro, saindo de debaixo da asa); na pista, reação grande sem estouro."
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a sua resposta da parte 1 e a ceia da vovó, suspensa até alguém assumir",
+   "grande_pergunta": "foi quem você culpou (Davi pelo pano, Kátia pelo presente) ou não? dois palpites plausíveis",
+   "finta": "o pano e o presente parecem fechar o caso (estavam no estrago, e ninguém lava louça ou embrulha presente na sala), mas já estavam lá às oito",
+   "paga": "só o cupom tem hora (20:14): a Bruna não estava na fila até quase nove; ela pede desculpa e a vovó libera a ceia",
+   "novo_gancho": "'Fica a pergunta:' -> 'Você culpou o pano ou o presente?'",
+   "ate_s": 23.9
+  }
+ ],
+ "loop": [
+  "Fica a pergunta:",
+  "Você culpou o pano ou o presente?"
+ ],
+ "tela_final": {
+  "pt": "Viu o cupom no fundo?",
+  "faixa": "PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?"
+ },
+ "cartao_proximo_episodio": {
+  "regra": "F7: últimos ~1,5 s (T9), por cima do último quadro, junto da assinatura, sem cortar o loop; sem verbo de pedido",
+  "pt": "PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+  "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?",
+  "justificativa": "mesmo mito já prometido no cartão F7 do C de 21/12 (Mito ou verdade?, 28/12): manter a promessa; é ditado que todo brasileiro repete e é falso (o Cristo Redentor leva vários raios por ano; JB 09/12/2026, Canaltech)."
+ },
+ "textos_tela": [
+  {
+   "quando": "quadro 0 (entra até 0,3 s), cartões sobre a cabeça de cada neto, sem cobrir rosto",
+   "pt": "A · B · C",
+   "en": "A · B · C"
+  },
+  {
+   "quando": "quadro 0, alto",
+   "pt": "QUEM QUEBROU A BOLA DA VOVÓ?",
+   "en": "WHO BROKE GRANDMA'S ORNAMENT?"
+  },
+  {
+   "quando": "fala 2 (etiqueta B, laranja)",
+   "pt": "B · O PANO DO DAVI",
+   "en": "B · DAVI'S DISH TOWEL"
+  },
+  {
+   "quando": "fala 3 (etiqueta C, roxa)",
+   "pt": "C · O PRESENTE DA KÁTIA",
+   "en": "C · KÁTIA'S GIFT"
+  },
+  {
+   "quando": "fala 5 (tarja de hora)",
+   "pt": "20H · A BOLA AINDA INTEIRA",
+   "en": "8 PM · ORNAMENT STILL WHOLE"
+  },
+  {
+   "quando": "fala 6 (zoom no cupom; ÚNICA vez de '20:14' em tela)",
+   "pt": "CUPOM: 20:14",
+   "en": "RECEIPT: 8:14 PM"
+  },
+  {
+   "quando": "fala 7 (etiqueta A, amarela, acende)",
+   "pt": "A · BRUNA: \"FILA ATÉ QUASE NOVE\"",
+   "en": "A · BRUNA: \"IN LINE TILL NEARLY NINE\""
+  },
+  {
+   "quando": "últimos ~1,5 s, fora do centro",
+   "pt": "Viu o cupom no fundo?",
+   "en": "Did you spot the receipt?"
+  },
+  {
+   "quando": "últimos ~1,5 s, alto (F7, série)",
+   "pt": "PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+   "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?"
+  }
+ ],
+ "textos_em_objeto": "desenhados no objeto, NÃO como texto_tela: cupom 'PADARIA · GELO · 20:14' no nó do saco (pequeno no quadro 0 e no T9; grande no zoom do T6), etiqueta 'DA KÁTIA' no presente, relógio de parede 8:00 (T5) e 9:05 (quadro 0, T9). Sem marca.",
+ "unidades": "nenhuma medida; só horários ('oito', 'oito e catorze', 'quase nove'). Tela em 24 h ('20H', '20:14'). Faixa EN: 'eight', 'eight fourteen', 'nearly nine'.",
+ "cenas_grandiosas_s": [
+  14.35
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 6 (~14,4 s)": "a câmera parte do plano da ponta da mesa e mergulha no saco de gelo até o cupom ocupar a tela inteira: papel branco amassado, gotas de gelo escorrendo, e '20:14' enorme no centro; um carimbo de lupa (círculo amarelo) bate em volta do número; a Pipo, no canto de baixo, estica o pescoço para fora da asa, olhos enormes"
+ },
+ "cast_previsto": [
+  "vovó (a mesma da parte 1: base vovo_turbo, pele escura, coque branco, óculos de leitura na ponta do nariz, vestido azul #2747C9, avental vermelho)",
+  "A · BRUNA (a mesma: adulta ~30, pele clara, cabelo castanho em coque baixo, regata amarela #F2C14E); na fala 7 baixa os olhos e junta as mãos em desculpa; nunca humilhada",
+  "B · DAVI (o mesmo: adulto ~30, pele escura, cabelo crespo curto, camiseta laranja #E8792A); calmo",
+  "C · KÁTIA (a mesma: adulta ~30, pele média, chanel preto, óculos redondos, blusa roxa #7A4FC8); calma",
+  "pipo (nunca fala; pipoca do tamanho da espiga, chapéu de detetive, lupa, rolhas laranja nos ouvidos; debaixo da asa do pintinho, no chão à direita; só sai na assinatura)",
+  "pintinho (o MESMO do arco: bicho galinha amarelo #FFD84A, kit2d/bicho.py, escala ~0,55; carrega a Pipo debaixo da asa; nunca bica, nunca em sofrimento)",
+  "nenhuma criança em cena"
+ ],
+ "lines": [
+  {
+   "text": "Você culpou o pano ou o presente?",
+   "pause": 0.15,
+   "shot": "QUADRO 0, sala_natal às 21h05 (relógio 9:05), mesmo enquadramento geral da parte 1: a vovó de pé ao lado da mesa da ceia, braços cruzados, cara brava (sobrancelha baixa, boca apertada, de frente), a mão sobre o peru COBERTO com o pano de mesa; atrás, lado a lado, os 3 netos com cartões A (amarelo), B (laranja), C (roxo) sobre a cabeça, mesma escala e luz; no tapete, os cacos dourados com o presente 'DA KÁTIA' encostado; o pano laranja na cadeira ao lado da árvore; na ponta direita da mesa, pequeno, o saco de gelo com o cupom (detalhe de rever, sem destaque); 'QUEM QUEBROU A BOLA DA VOVÓ?' até 0,3 s; no chão à direita, o pintinho gigante com a asa em leque, e debaixo dela só a cabeça da Pipo (chapéu, rolhas) e a lupa para fora"
+  },
+  {
+   "text": "O pano do Davi, junto aos cacos.",
+   "pause": 0.5,
+   "suspeito": "B",
+   "shot": "zoom rápido na cadeira ao lado da árvore: o pano de prato laranja no encosto, a um passo dos cacos; o Davi ao fundo, mãos nos bolsos; etiqueta 'B · O PANO DO DAVI' (laranja); a Pipo aponta a lupa para o pano e o pintinho, obediente, anda até a cadeira com ela debaixo da asa (pezinhos aparecendo)"
+  },
+  {
+   "text": "E o presente da Kátia, encostado neles.",
+   "pause": 0.3,
+   "suspeito": "C",
+   "shot": "mesmo zoom, mesma duração, no pé da árvore: o presente 'DA KÁTIA' em papel roxo de estrelinhas encostado nos cacos; a Kátia ao fundo, braços cruzados leve; etiqueta 'C · O PRESENTE DA KÁTIA' (roxa); a Pipo aponta a lupa para o presente e o pintinho a leva até lá, igual"
+  },
+  {
+   "text": "Ninguém lava louça ou embrulha presente na sala.",
+   "pause": 0.15,
+   "shot": "plano de grupo na sala: sobre a cabeça do Davi e da Kátia surgem dois balões de pensamento redondos com os álibis da parte 1 (ele na pia ensaboando um prato; ela na cama embrulhando em papel roxo); o pano e o presente piscam no chão da sala, longe dos balões; entre os balões, um grande '?' cai e quica; a Bruna ao lado, neutra; a Pipo, debaixo da asa, concorda com a cabeça, convencida (prova)"
+  },
+  {
+   "text": "Mas às oito, os dois já estavam lá.",
+   "pause": 0.15,
+   "shot": "QUEBRA (~11,3 s): corte seco para o plano das 20h da parte 1 (relógio 8:00; tarja '20H · A BOLA AINDA INTEIRA'): a vovó pendura a bola dourada inteira e sorri; ao fundo, JÁ no lugar, o presente 'DA KÁTIA' debaixo da árvore e o pano laranja no encosto da cadeira; a ponta direita da mesa VAZIA (sem saco de gelo); a Pipo baixa a lupa e franze a sobrancelha, desconfiada do próprio palpite; o pintinho inclina a cabeça"
+  },
+  {
+   "text": "Só o cupom tem hora: oito e catorze.",
+   "pause": 0.3,
+   "shot": "CENA GRANDIOSA (~14,4 s): volta à sala às 21h05, câmera na ponta direita da mesa e ZOOM contínuo no saco de gelo até o cupom preso no nó ocupar a tela: 'PADARIA · GELO · 20:14', gotas escorrendo; um círculo amarelo de lupa bate em volta do '20:14' (sfx carimbo); tela 'CUPOM: 20:14'; no canto de baixo à direita, a Pipo estica o pescoço para fora da asa, olhos enormes, treme (sem estouro)"
+  },
+  {
+   "text": "Fila até quase nove? Bruna já tinha voltado.",
+   "pause": 0.0,
+   "suspeito": "A",
+   "shot": "corte para a porta da padaria (rua, noite, pisca-pisca; o álibi A da parte 1): a fila some de uma vez e a Bruna sai com o saco de gelo; a câmera volta à sala: o cartão A acende (amarelo), etiqueta 'A · BRUNA: \"FILA ATÉ QUASE NOVE\"'; a Bruna, de pé ao lado dos outros dois, baixa os olhos e junta as mãos em desculpa para a vovó (sem choro, sem humilhação); Davi e Kátia soltam o ar, aliviados; a Pipo segue com a lupa"
+  },
+  {
+   "text": "A vovó liberou a ceia.",
+   "pause": 0.3,
+   "shot": "a vovó descruza os braços, suspira, dá um meio sorriso para a Bruna e puxa o pano de cima do peru (whoosh); os 3 netos se aproximam da mesa; o pintinho sai correndo para a mesa com a Pipo debaixo da asa, que balança"
+  },
+  {
+   "text": "Fica a pergunta:",
+   "pause": 0.0,
+   "shot": "de volta ao enquadramento e às poses do quadro 0 (vovó brava de braços cruzados, peru coberto, os 3 netos com os cartões A/B/C, cacos, pano, presente, saco de gelo pequeno na ponta da mesa; relógio 9:05): a Pipo põe a cabeça para fora da asa, aponta a lupa para o saco de gelo e ergue a sobrancelha para a câmera; tela 'Viu o cupom no fundo?' fora do centro; cartão F7 'PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?' no alto, por cima do quadro; no último ~1 s ela salta de debaixo da asa no canto de baixo à direita: pula + pisca + estouro (chuva de pipoca + flash); o pintinho pisca; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: Davi, Kátia e Bruna são lidos sem troca pelo Antonio (como na parte 1); 'oito e catorze' por extenso. No EN, Andrew lê 'Davi' ('DAH-vee') e 'Katia'. Conferir com kit/pronuncia.py depois do TTS.",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Mystery",
+  "#Riddle",
+  "#Christmas"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "musica": "trilha de ceia leve, instrumental, baixa (aval 22/12); sobe um pouco só no zoom do cupom (fala 6), que na parte 2 pode ter destaque",
+ "musica_rec": "instrumental natalino leve (sinos/piano), sem voz",
+ "parte1": "fila/2026-12-21_H (solucao.md, roteiro-guia desta parte 2)",
+ "trava_a4_ajuste": "TTS real: fala 7 = 3,33 s vs fala 2 = 2,36 e fala 3 = 2,59 (1,41x). Pausa da fala 7 encurtada 0,15->0, pausas das falas 2 e 3 alongadas 0,15->0,50 e 0,30 (igual ao que o H de 21/12 fez nos 3 alibis): A 3,33 / B 2,86 / C 2,89 = 1,16x"
+}

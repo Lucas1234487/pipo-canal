@@ -1,0 +1,3009 @@
+{
+ "paleta": "noite",
+ "musica": "procedural:trilha_leve_96",
+ "musica_inicio": 0.41,
+ "whoosh_nos_cortes": false,
+ "volume_whoosh": 0.12,
+ "cauda": 0.1,
+ "silencios": [],
+ "sombra_contato": true,
+ "cenas": [
+  {
+   "em": 0.0,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T1 Você culpou o pano ou o presente?",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "camera"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 1.6,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.4
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 0.8,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 0.4,
+       "dur": 0.3
+      },
+      {
+       "em": 1.2,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.3
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0
+    },
+    {
+     "id": "t1_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": {
+      "pt": "QUEM QUEBROU A BOLA DA VOVÓ?",
+      "en": "WHO BROKE GRANDMA'S ORNAMENT?"
+     },
+     "tam": 54,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.5463,
+     "y": 0.385,
+     "texto": "A",
+     "tam": 60,
+     "cor": "#F2C14E",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_B",
+     "tipo": "texto",
+     "x": 0.6713,
+     "y": 0.385,
+     "texto": "B",
+     "tam": 60,
+     "cor": "#E8792A",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_C",
+     "tipo": "texto",
+     "x": 0.7963,
+     "y": 0.385,
+     "texto": "C",
+     "tam": 60,
+     "cor": "#7A4FC8",
+     "acoes": [
+      {
+       "em": 0.1,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 2.16,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T2 O pano do Davi, junto aos cacos.",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.66,
+       "faz": "move",
+       "para": [
+        0.3333,
+        0.8519
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      },
+      {
+       "em": 2.71,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 3.05,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 3.4,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.46,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      },
+      {
+       "em": 2.66,
+       "faz": "move",
+       "para": [
+        0.5509,
+        0.9177
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 2.66,
+       "faz": "move",
+       "para": [
+        0.5509,
+        0.9635
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      }
+     ],
+     "u": 1.0
+    },
+    {
+     "id": "t2_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": {
+      "pt": "B · O PANO DO DAVI",
+      "en": "B · DAVI'S DISH TOWEL"
+     },
+     "tam": 54,
+     "cor": "#E8792A",
+     "acoes": [
+      {
+       "em": 2.26,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 2.16,
+       "faz": "move",
+       "para": [
+        0.56,
+        0.2917
+       ],
+       "dur": 2.86
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 2.16,
+     "faz": "zoom",
+     "para": 1.2,
+     "dur": 2.86
+    },
+    {
+     "em": 2.16,
+     "faz": "pan",
+     "para": [
+      0.56,
+      0.6
+     ],
+     "dur": 2.86
+    }
+   ]
+  },
+  {
+   "em": 5.02,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T3 E o presente da Kátia, encostado neles.",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "camera"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.52,
+       "faz": "move",
+       "para": [
+        0.3333,
+        0.8519
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      },
+      {
+       "em": 5.57,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 5.91,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 6.26,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.32,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      },
+      {
+       "em": 5.52,
+       "faz": "move",
+       "para": [
+        0.5509,
+        0.9177
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 5.52,
+       "faz": "move",
+       "para": [
+        0.5509,
+        0.9635
+       ],
+       "dur": 1.1,
+       "curva": "suave"
+      }
+     ],
+     "u": 1.0
+    },
+    {
+     "id": "t3_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.13,
+     "texto": {
+      "pt": "C · O PRESENTE DA KÁTIA",
+      "en": "C · KÁTIA'S GIFT"
+     },
+     "tam": 54,
+     "cor": "#7A4FC8",
+     "acoes": [
+      {
+       "em": 5.12,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      },
+      {
+       "em": 5.02,
+       "faz": "move",
+       "para": [
+        0.44,
+        0.2917
+       ],
+       "dur": 2.9
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 5.02,
+     "faz": "zoom",
+     "para": 1.2,
+     "dur": 2.9
+    },
+    {
+     "em": 5.02,
+     "faz": "pan",
+     "para": [
+      0.44,
+      0.6
+     ],
+     "dur": 2.9
+    }
+   ]
+  },
+  {
+   "em": 7.92,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T4 Ninguém lava louça ou embrulha presente na sala.",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "dir"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 10.34,
+       "faz": "muda",
+       "prop": "palpebra",
+       "para": 0.45,
+       "dur": 0.2
+      },
+      {
+       "em": 10.44,
+       "faz": "pula",
+       "altura": 0.015
+      },
+      {
+       "em": 10.74,
+       "faz": "pula",
+       "altura": 0.015
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.27,
+       "faz": "pisca",
+       "dur": 0.5
+      }
+     ],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.82,
+       "faz": "pisca",
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "balao_davi",
+     "tipo": "balao_alibi",
+     "x": 0.5926,
+     "y": 0.3333,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.37,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ],
+     "flutua": "balao de pensamento",
+     "quem": "davi",
+     "lado": 1,
+     "sombra": false
+    },
+    {
+     "id": "balao_katia",
+     "tipo": "balao_alibi",
+     "x": 0.8333,
+     "y": 0.3333,
+     "escala": 0.9,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 8.92,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ],
+     "flutua": "balao de pensamento",
+     "quem": "katia",
+     "lado": -1,
+     "sombra": false
+    },
+    {
+     "id": "interrogacao",
+     "tipo": "interrogacao",
+     "x": 0.713,
+     "y": 0.2083,
+     "escala": 1.3,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 9.74,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 9.79,
+       "faz": "move",
+       "para": [
+        0.713,
+        0.3385
+       ],
+       "dur": 0.28,
+       "curva": "suave"
+      },
+      {
+       "em": 10.07,
+       "faz": "move",
+       "para": [
+        0.713,
+        0.1614
+       ],
+       "dur": 0.2,
+       "curva": "suave"
+      },
+      {
+       "em": 10.27,
+       "faz": "move",
+       "para": [
+        0.713,
+        0.2552
+       ],
+       "dur": 0.18,
+       "curva": "suave"
+      },
+      {
+       "em": 10.45,
+       "faz": "move",
+       "para": [
+        0.713,
+        0.1901
+       ],
+       "dur": 0.12,
+       "curva": "suave"
+      },
+      {
+       "em": 10.57,
+       "faz": "move",
+       "para": [
+        0.713,
+        0.2265
+       ],
+       "dur": 0.1,
+       "curva": "suave"
+      }
+     ],
+     "flutua": "? que cai e quica",
+     "sombra": false
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0
+    }
+   ]
+  },
+  {
+   "em": 10.7,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T5 Mas às oito, os dois já estavam lá.",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.58,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.3194,
+     "y": 0.7204,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "em_pe",
+     "expressao": "feliz",
+     "olhar": "cima"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6111,
+     "y": 0.8467,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.7,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.3
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "esq",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8287,
+     "y": 0.9136,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 11.4,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 0.2,
+       "dur": 0.3
+      },
+      {
+       "em": 11.4,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "reta",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.9,
+     "boca": "o",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "bola",
+     "tipo": "bola_vidro",
+     "x": 0.1574,
+     "y": 0.6198,
+     "escala": 0.55,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "bola pendurada no galho",
+     "sombra": false
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 8,
+     "m": 0,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8287,
+     "y": 0.9583,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0
+    },
+    {
+     "id": "t5_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.2583,
+     "texto": {
+      "pt": "20H · A BOLA AINDA INTEIRA",
+      "en": "8 PM · ORNAMENT STILL WHOLE"
+     },
+     "tam": 43,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 10.8,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 13.24,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T6 Só o cupom tem hora: oito e catorze.",
+   "zoom": 1.3,
+   "cx": 0.6,
+   "cy": 0.52,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.838,
+     "y": 0.5792,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 40
+    },
+    {
+     "id": "marca_lupa",
+     "tipo": "circulo_marca",
+     "x": 0.863,
+     "y": 0.4984,
+     "escala": 0.3125,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.89,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.4
+      }
+     ],
+     "flutua": "anel de lupa",
+     "rx": 190,
+     "ry": 110,
+     "u": 0.0,
+     "rot": 9,
+     "sombra": false
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.9259,
+     "y": 0.6516,
+     "escala": 0.17,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.24,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": null
+      },
+      {
+       "em": 14.94,
+       "faz": "treme",
+       "dur": 0.9,
+       "forca": 0.02
+      },
+      {
+       "em": 15.04,
+       "faz": "muda",
+       "prop": "boca",
+       "para": "o",
+       "dur": 0.1
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive+rolhas_espuma",
+     "sobrancelha": 1.0,
+     "boca": "o",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "ponta_asa",
+     "tipo": "ponta_asa",
+     "x": 0.9954,
+     "y": 0.6719,
+     "escala": 0.42,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 14.14,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop3"
+      }
+     ],
+     "flutua": "ponta da asa do pintinho",
+     "lado": 1,
+     "u": 1.0,
+     "sombra": false
+    },
+    {
+     "id": "t6_0",
+     "tipo": "texto",
+     "x": 0.844,
+     "y": 0.3844,
+     "texto": {
+      "pt": "CUPOM: 20:14",
+      "en": "RECEIPT: 8:14 PM"
+     },
+     "tam": 17,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 14.84,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 13.24,
+     "faz": "zoom",
+     "para": 3.2,
+     "dur": 1.6
+    },
+    {
+     "em": 13.24,
+     "faz": "pan",
+     "para": [
+      0.844,
+      0.5
+     ],
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "em": 15.84,
+   "cenario": "rua",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "rua a noite (porta da padaria, o alibi A da parte 1)",
+   "liga_com": "T7 Fila até quase nove? Bruna já tinha voltado. (inserto rua)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "fila_padaria",
+     "tipo": "fila_padaria",
+     "x": 0.28,
+     "y": 0.745,
+     "escala": 1.15,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 15.96,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.45,
+       "curva": "rapido"
+      }
+     ],
+     "n": 4,
+     "u": 0.0
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.46,
+     "y": 0.6504,
+     "escala": 0.85,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 16.29,
+       "faz": "move",
+       "para": [
+        0.74,
+        0.8
+       ],
+       "dur": 0.5
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "pose": "em_pe"
+    },
+    {
+     "id": "saco_gelo_cheio",
+     "tipo": "saco_gelo",
+     "x": 0.58,
+     "y": 0.8,
+     "escala": 0.7,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 16.29,
+       "faz": "move",
+       "para": [
+        0.88,
+        0.755
+       ],
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": 16.84,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T7 Fila até quase nove? Bruna já tinha voltado. (sala)",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.04,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "neutro",
+       "dur": 0.2
+      }
+     ],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 18.44,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "baixo",
+       "dur": 0.3
+      },
+      {
+       "em": 18.44,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "envergonhado",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.34,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz",
+       "dur": 0.4
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.34,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz",
+       "dur": 0.4
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 17.24,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0
+    },
+    {
+     "id": "t7_0",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": {
+      "pt": "A · BRUNA: \"FILA ATÉ QUASE NOVE\"",
+      "en": "A · BRUNA: \"IN LINE TILL NEARLY NINE\""
+     },
+     "tam": 40,
+     "cor": "#F2C14E",
+     "acoes": [
+      {
+       "em": 17.84,
+       "faz": "entra",
+       "jeito": "pop",
+       "som": "pop2"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.5463,
+     "y": 0.385,
+     "texto": "A",
+     "tam": 60,
+     "cor": "#F2C14E",
+     "acoes": [
+      {
+       "em": 17.84,
+       "faz": "entra",
+       "jeito": "pop"
+      },
+      {
+       "em": 18.14,
+       "faz": "pisca",
+       "dur": 0.5
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ]
+  },
+  {
+   "em": 19.17,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T8 A vovó liberou a ceia.",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.55,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.42,
+       "faz": "muda",
+       "prop": "pose",
+       "para": "em_pe",
+       "dur": 0.2
+      },
+      {
+       "em": 19.42,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz",
+       "dur": 0.3
+      },
+      {
+       "em": 19.47,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "dir",
+       "dur": 0.2
+      }
+     ],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "neutro",
+     "olhar": "dir"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 19.57,
+       "faz": "muda",
+       "prop": "expressao",
+       "para": "feliz",
+       "dur": 0.3
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.07,
+       "faz": "pula",
+       "altura": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [
+      {
+       "em": 20.17,
+       "faz": "pula",
+       "altura": 0.01
+      }
+     ],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.87,
+       "faz": "move",
+       "para": [
+        0.6019,
+        0.8519
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      },
+      {
+       "em": 19.92,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 20.2,
+       "faz": "pula",
+       "altura": 0.012
+      },
+      {
+       "em": 20.48,
+       "faz": "pula",
+       "altura": 0.012
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "neutro",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.67,
+       "faz": "muda",
+       "prop": "sobrancelha",
+       "para": 0.3,
+       "dur": 0.2
+      },
+      {
+       "em": 19.87,
+       "faz": "move",
+       "para": [
+        0.8195,
+        0.9177
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 0.7,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.72,
+       "faz": "move",
+       "para": [
+        0.6598,
+        0.6102
+       ],
+       "dur": 0.4,
+       "curva": "rapido"
+      },
+      {
+       "em": 19.72,
+       "faz": "gira",
+       "para": -12,
+       "dur": 0.4
+      },
+      {
+       "em": 19.87,
+       "faz": "sai",
+       "jeito": "aparece",
+       "dur": 0.3
+      }
+     ],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 19.87,
+       "faz": "move",
+       "para": [
+        0.8195,
+        0.9635
+       ],
+       "dur": 0.9,
+       "curva": "suave"
+      }
+     ],
+     "u": 1.0
+    }
+   ]
+  },
+  {
+   "em": 20.88,
+   "cenario": "sala_natal",
+   "luz": "noite",
+   "paleta": "noite",
+   "lugar": "sala de Natal de casa a noite (arvore com luzes, janela com lua, presentes, mesa da ceia com peru em primeiro plano)",
+   "liga_com": "T9 Fica a pergunta:",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "deriva": 0.0,
+   "elementos": [
+    {
+     "id": "chuva_pipoca",
+     "tipo": "pipoca_chuva",
+     "x": 0.8889,
+     "y": 0.8854,
+     "escala": 1.5,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.19,
+       "faz": "muda",
+       "prop": "u",
+       "para": 1.0,
+       "dur": 0.9
+      }
+     ],
+     "flutua": "chuva de pipoca do estouro",
+     "u": 0.0,
+     "sombra": false
+    },
+    {
+     "id": "vovo",
+     "tipo": "humano",
+     "x": 0.2639,
+     "y": 0.7308,
+     "escala": 0.76,
+     "camada": "meio",
+     "acoes": [],
+     "preset": "vovo_turbo",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "faixa": null,
+     "manga": "longa",
+     "roupa": "#2747C9",
+     "avental": "#C8323A",
+     "calca": "#4A3A5C",
+     "sapato": "#2B2B2B",
+     "pose": "bracos_cruzados",
+     "expressao": "bravo",
+     "olhar": "camera"
+    },
+    {
+     "id": "bruna",
+     "tipo": "humano",
+     "x": 0.5463,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "coque",
+     "cabelo_cor": "castanho",
+     "pele": "clara",
+     "roupa": "#F2C14E",
+     "calca": "#3F6FC8",
+     "sapato": "#2B2B2B",
+     "manga": "regata",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "davi",
+     "tipo": "humano",
+     "x": 0.6713,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "medio",
+     "cabelo": "curto",
+     "cabelo_cor": "preto",
+     "pele": "escura",
+     "roupa": "#E8792A",
+     "calca": "#7A7F8C",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "katia",
+     "tipo": "humano",
+     "x": 0.7963,
+     "y": 0.5504,
+     "escala": 0.72,
+     "camada": "meio",
+     "acoes": [],
+     "idade": "adulto",
+     "corpo": "curvilineo",
+     "cabelo": "franja_reta",
+     "cabelo_cor": "preto",
+     "pele": "media",
+     "oculos": true,
+     "oculos_tipo": "redondo",
+     "roupa": "#7A4FC8",
+     "calca": "#2B2B33",
+     "sapato": "#2B2B2B",
+     "manga": "curta",
+     "pose": "em_pe",
+     "expressao": "neutro",
+     "olhar": "esq"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "bicho",
+     "x": 0.6389,
+     "y": 0.8519,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.49,
+       "faz": "pisca",
+       "dur": 0.3
+      }
+     ],
+     "especie": "galinha",
+     "vista": "frente",
+     "expressao": "feliz",
+     "olhar": "dir",
+     "cor": "#FFD84A",
+     "cor2": "#FFE88A"
+    },
+    {
+     "id": "pipo",
+     "tipo": "pipo",
+     "x": 0.8565,
+     "y": 0.9177,
+     "escala": 0.34,
+     "olhar": "esq",
+     "camada": "topo",
+     "acoes": [
+      {
+       "em": 21.08,
+       "faz": "muda",
+       "prop": "olhar",
+       "para": "esq",
+       "dur": 0.2
+      },
+      {
+       "em": 21.19,
+       "faz": "pula",
+       "altura": 0.05
+      },
+      {
+       "em": 21.39,
+       "faz": "pisca",
+       "dur": 0.3
+      },
+      {
+       "em": 21.69,
+       "faz": "pula",
+       "altura": 0.02
+      }
+     ],
+     "forma": "pipoca",
+     "segura": "lupa",
+     "lupa_lado": -1,
+     "acessorio": "chapeu_detetive",
+     "sobrancelha": 1.0,
+     "boca": "reta",
+     "sombra_larg": 2.0
+    },
+    {
+     "id": "cacos",
+     "tipo": "cacos",
+     "x": 0.2639,
+     "y": 0.8099,
+     "escala": 1.0,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "ventilador",
+     "tipo": "ventilador_mesa",
+     "x": 0.4278,
+     "y": 0.7175,
+     "escala": 0.62,
+     "camada": "meio",
+     "acoes": []
+    },
+    {
+     "id": "relogio",
+     "tipo": "relogio_hora",
+     "x": 0.3657,
+     "y": 0.3229,
+     "escala": 0.8,
+     "camada": "meio",
+     "acoes": [],
+     "flutua": "relogio de parede",
+     "h": 9,
+     "m": 5,
+     "sombra": false
+    },
+    {
+     "id": "presente_katia",
+     "tipo": "presente_etiqueta",
+     "x": 0.1574,
+     "y": 0.7812,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "etiqueta": "DA KÁTIA"
+    },
+    {
+     "id": "pano_davi",
+     "tipo": "cadeira_pano",
+     "x": 0.4815,
+     "y": 0.8333,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": []
+    },
+    {
+     "id": "panetone",
+     "tipo": "panetone",
+     "x": 0.5556,
+     "y": 0.5802,
+     "escala": 0.95,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "peru",
+     "tipo": "peru_assado",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.05,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "pano_cobre",
+     "tipo": "pano_cobre",
+     "x": 0.6898,
+     "y": 0.5802,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "sombra": false
+    },
+    {
+     "id": "saco_gelo",
+     "tipo": "saco_gelo",
+     "x": 0.8796,
+     "y": 0.5792,
+     "escala": 0.85,
+     "camada": "topo",
+     "acoes": [],
+     "cupom": "20:14",
+     "tam_cupom": 35
+    },
+    {
+     "id": "asa",
+     "tipo": "asa_leque",
+     "x": 0.8565,
+     "y": 0.9635,
+     "escala": 1.0,
+     "camada": "topo",
+     "acoes": [],
+     "u": 1.0
+    },
+    {
+     "id": "t9_f7a",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.105,
+     "texto": {
+      "pt": "PRÓXIMA SEGUNDA:",
+      "en": "NEXT MONDAY:"
+     },
+     "tam": 48,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.59,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t9_f7b",
+     "tipo": "texto",
+     "x": 0.5,
+     "y": 0.14,
+     "texto": {
+      "pt": "RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+      "en": "LIGHTNING NEVER STRIKES TWICE?"
+     },
+     "tam": 38,
+     "cor": "#FFFFFF",
+     "acoes": [
+      {
+       "em": 20.59,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "t9_q",
+     "tipo": "texto",
+     "x": 0.72,
+     "y": 0.337,
+     "texto": {
+      "pt": "Viu o cupom no fundo?",
+      "en": "Did you spot the receipt?"
+     },
+     "tam": 40,
+     "cor": "#FFD23F",
+     "acoes": [
+      {
+       "em": 21.03,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_A",
+     "tipo": "texto",
+     "x": 0.5463,
+     "y": 0.385,
+     "texto": "A",
+     "tam": 60,
+     "cor": "#F2C14E",
+     "acoes": [
+      {
+       "em": 20.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_B",
+     "tipo": "texto",
+     "x": 0.6713,
+     "y": 0.385,
+     "texto": "B",
+     "tam": 60,
+     "cor": "#E8792A",
+     "acoes": [
+      {
+       "em": 20.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    },
+    {
+     "id": "tag_C",
+     "tipo": "texto",
+     "x": 0.7963,
+     "y": 0.385,
+     "texto": "C",
+     "tam": 60,
+     "cor": "#7A4FC8",
+     "acoes": [
+      {
+       "em": 20.93,
+       "faz": "entra",
+       "jeito": "pop"
+      }
+     ],
+     "pode_sobrepor": true
+    }
+   ],
+   "acoes": [
+    {
+     "em": 21.19,
+     "faz": "flash"
+    },
+    {
+     "em": 21.19,
+     "faz": "treme",
+     "dur": 0.4,
+     "forca": 0.015
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "assets/sfx/100-cc0-sfx-2/sfx100v2_glass_01.ogg",
+   0.0,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   2.21,
+   0.16
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   5.07,
+   0.16
+  ],
+  [
+   "assets/sfx/earshot/plim.wav",
+   8.37,
+   0.2
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop3.ogg",
+   10.07,
+   0.18
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   13.24,
+   0.16
+  ],
+  [
+   "assets/sfx/earshot/carimbo_thump.wav",
+   14.89,
+   0.32
+  ],
+  [
+   "assets/sfx/earshot/plim.wav",
+   18.14,
+   0.2
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   19.37,
+   0.16
+  ],
+  [
+   "assets/sfx/3-pop-sounds/pop2.ogg",
+   21.19,
+   0.4
+  ],
+  [
+   "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+   16.39,
+   0.1
+  ]
+ ]
+}

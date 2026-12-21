@@ -1,0 +1,88 @@
+{
+ "pilar": "C",
+ "lang_audio": "pt",
+ "abertura": "A2",
+ "titulo": "Quem quebrou a bola da vovó? O cupom entregou.",
+ "titulo_en": "Who broke Grandma's ornament? The receipt knows.",
+ "template_titulo": "nenhum",
+ "estilo": "pipopop",
+ "acessorio_pipo": "chapeu_detetive + rolhas_espuma (continuidade do M e do H de 22/12)",
+ "voz": "pt-BR-AntonioNeural",
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "serie": {
+  "id": "clue-02",
+  "parte": 2
+ },
+ "parte1": "fila/2026-12-21_H",
+ "arco_pipo": {
+  "arco": "Rumo ao Réveillon",
+  "episodio": "ponte"
+ },
+ "proximo_episodio": {
+  "pt": "PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?",
+  "en": "NEXT MONDAY: LIGHTNING NEVER STRIKES TWICE?",
+  "justificativa": "Ditado que todo brasileiro repete e é falso (o Cristo Redentor leva vários raios por ano; JB 09/12/2026, Canaltech), e é o mesmo mito já prometido no cartão F7 do C de 21/12 (Mito ou verdade?, 28/12): manter a promessa em vez de anunciar outro."
+ },
+ "tema": "Spot the clue ep. 2, solução de 'A bola de vidro da vovó': o pano e o presente já estavam lá às 20h; só o cupom do gelo tem hora (20:14), e quem pagou às 20h14 não ficou na fila até quase nove: foi a Bruna. Ela pede desculpa e a vovó libera a ceia.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Misterio",
+  "#Desafio",
+  "#Natal"
+ ],
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#Mystery",
+  "#Riddle",
+  "#Christmas"
+ ],
+ "fontes": [
+  "https://www.sefaz.rr.gov.br/Manual_do_DANFE_NFC-e_QR_Code.pdf",
+  "https://blog.tecnospeed.com.br/?p=24209"
+ ],
+ "humor": "leve",
+ "charme": "nenhum",
+ "musica": "trilha de ceia leve, instrumental, baixa (aval 22/12)",
+ "musica_rec": {
+  "nome": "instrumental natalino leve (sinos/piano), sem voz",
+  "artista": "biblioteca de áudio livre do YouTube/IG",
+  "por_que": "o aval pede trilha de ceia leve; a solução fecha com a ceia liberada",
+  "busca": "christmas dinner light piano bells instrumental",
+  "plano_b": "jazz natalino suave instrumental (o mesmo clima da parte 1, mais claro)"
+ },
+ "e_musica": {
+  "yt": "trilha_leve_96",
+  "estilo": "leve",
+  "ig": "em_alta"
+ },
+ "horario_sugerido": "2026-12-22T18:03:00-03:00",
+ "horario": "2026-12-22T18:03:00-03:00",
+ "horario_yt": "2026-12-22T18:03:00-03:00",
+ "horario_ig_fb": "2026-12-22T18:03:00-03:00",
+ "descricao": "A resposta do caso da bola de vidro da vovó (Spot the clue, ep. 2, parte 2; a parte 1 saiu ontem). O pano do Davi e o presente da Kátia estavam colados no estrago, mas já estavam lá às 20h. Só um objeto tem hora: o cupom do saco de gelo, 20:14. Quem pagou às 20h14 não ficou na fila até quase nove. Reveja o 1º quadro: o saco de gelo já está na ponta da mesa.\nE a Pipo? Investigou de dentro da asa do pintinho gigante.\nRecriado em 2D, caso e personagens fictícios.\nSegunda que vem tem Mito ou verdade?: raio cai duas vezes no mesmo lugar?\n#shorts #PipoPop #Misterio #Desafio #Natal",
+ "comentario_fixado": "Viu o cupom na parte 1? Você culpou o pano, o presente ou acertou a Bruna? Segunda tem Mito ou verdade?: se inscreve pra não perder.",
+ "descricao_en": "The answer to Grandma's broken ornament (Spot the clue, ep. 2, part 2). Davi's towel and Kátia's gift were right by the shards, but they were already there at 8 PM. Only one thing has a time on it: the ice bag receipt, 8:14 PM. English audio track available.\n#shorts #PipoPop #Mystery #Riddle #Christmas",
+ "comentario_fixado_en": "Did you spot the receipt in part 1? Towel, gift, or did you nail it?",
+ "duracao_s": 22.2,
+ "vs_anterior": "2026-12-21_C",
+ "melhoria_aplicada": "Ataca o ponto fraco do C de 21/12 (rosto coberto, Pipo pequena): solução do Spot the clue com cupom 20:14 em zoom 3,2x legível, legenda fora de rosto/Pipo (qa_check 0 alertas), tempos reancorados, 5 peças novas (kit2d/pista_c.py); Pipo ainda pequena (0,34), alvo do próximo.",
+ "upload_tamanho_mb": 1.83,
+ "faixa_en": "faixa_en.mp3 (Andrew, kit/faixa_en.py); sobe no Studio do YouTube",
+ "cenas_grandiosas_s": [
+  14.4
+ ],
+ "pecas_novas": [
+  "kit2d/pista_c.py: balao_alibi, interrogacao, ponta_asa, fila_padaria, circulo_marca (teste kit2d/testes/pista_c/teste_pista_c.py)",
+  "render2d.py: acessorio 'a+b' (chapeu_detetive+rolhas_espuma)"
+ ],
+ "loudness": {
+  "lufs": -15.0,
+  "pico_dbfs": -2.8
+ },
+ "atalhos": [
+  "Pipo no zoom do cupom = elemento de mundo no canto (sem netos nesse trecho)",
+  "pausas das falas 2 e 3 alongadas (0,5/0,3) e da 7 zerada p/ trava A4 (1,16x)"
+ ]
+}

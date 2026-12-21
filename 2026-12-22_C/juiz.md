@@ -1,0 +1,25 @@
+# Juiz do roteiro: 2026-12-22_C "Quem quebrou a bola da vovó? O cupom entregou." (Spot the clue ep. 2, solução; rubrica de 8 itens)
+
+Aplicado pelo próprio roteirista, em passada separada (lendo só o roteiro.json PT, o núcleo, a espinha E20 e o cartão spot-the-clue), sobre o MESTRE EM PT. Tempo estimado a ~2,75 palavras/s (Antonio +4%), lead 0,15 e as pausas: ~23,9 s; 61 palavras pelo kit/gancho.py (teto 62).
+
+## Conferência da solução contra a parte 1
+- A solução bate com fila/2026-12-21_H/solucao.md e com o que a parte 1 mostrou: pano e presente no plano das 20h (fala 2 da parte 1), saco de gelo só no pan das 21h05, cupom 20:14, álibi "fila até quase nove". Nenhuma prova nova entra na solução (o corte da padaria esvaziando e o pedido de desculpa só ilustram a conclusão).
+- Davi e Kátia inocentados pela MESMA regra (objeto sem hora, já estava lá às 20h), com o mesmo tempo (~2,7 s cada). A Bruna não é humilhada: baixa os olhos, junta as mãos, a vovó dá meio sorriso e libera a ceia. Ninguém diz "era óbvio".
+- Trava A4: "20:14" 0 vezes na fala ("oito e catorze" por extenso) e 1 vez na tela (T6); tempos A 3,06 / B 2,69 / C 2,70 (1,14x, dentro de ±20%); nenhuma frase de condução.
+
+## 1ª passada
+1. Arregala no 1º segundo? **SIM**: quadro 0 = a vovó brava de braços cruzados com a mão no peru coberto, 3 netos com cartões A/B/C, cacos no tapete e uma pipoca detetive espiando de debaixo da asa de um pintinho gigante (entendível no mudo: alguém está encrencado). 1ª fala "Você culpou o pano ou o presente?" (7 palavras, "você", é o palpite que o espectador da parte 1 já deu: AN11). Ressalva honesta: o gancho.py avisa "abertura sem contradição"; a rubrica aceita mito, e a contradição vem na quebra (fala 5).
+2. Esse é você? **SIM**: pra_quem_manda = o amigo que se acha detetive e culpou o pano ou o presente sem olhar a hora; a 1ª fala e o título ("O cupom entregou") falam com ele.
+3. Tem virada? **SIM, com 1 ressalva**: momento forte até 10 s (zooms no pano e no presente com etiquetas, e os balões dos álibis com o "?" em ~8 s); mito construído em ~47% (3 provas: pano no estrago, presente no estrago, álibis que não explicam objeto na sala), quebra seca "Mas às oito, os dois já estavam lá." (~11,3 s), e a virada visual (zoom no cupom 20:14, cena grandiosa) em ~14,4 s. A Pipo tem a gag dela ligada ao tema (investiga de carona debaixo da asa, aponta e o pintinho a leva) e ao arco (ponte do "Rumo ao Réveillon"). Ressalva: o estouro dela NÃO cai na virada, só na assinatura, por ordem expressa do Diretor e do aval (ponte; na virada ela arregala e treme). Conta como SIM porque a ordem vem de cima do núcleo nesta rodada; registrado para o Diretor.
+4. Ninguém desliza? **SIM**: palpite -> pano -> "e" o presente -> "ninguém lava louça na sala" (parece fechar) -> "mas" às oito já estavam lá -> "só" o cupom tem hora -> então a fila não fecha -> então a ceia volta -> a pergunta, que é a fala 1. Cortar o último quinto tiraria o desfecho da ceia e o loop (faria falta).
+5. Paga e fecha em loop, com assinatura? **SIM**: o gancho pergunta se o palpite estava certo e o final responde (não: foi a Bruna, pelo cupom); "Fica a pergunta:" emenda em "Você culpou o pano ou o presente?"; último quadro = enquadramento e poses do quadro 0; assinatura pula + pisca + estouro; cartão F7 "PRÓXIMA SEGUNDA: RAIO NÃO CAI DUAS VEZES NO MESMO LUGAR?" nos últimos ~1,5 s, por cima do último quadro, sem cortar o loop.
+6. Fato com fonte? **SIM**: o único fato do mundo real é "cupom tem a hora da compra impressa" (fatos.md F1, SEFAZ-RR + TecnoSpeed); o resto é ficção declarada e coerente com a parte 1. O cartão F7 só pergunta (não afirma nada sobre raio).
+7. O título cumpre? **SIM**: 46 caracteres, escrito antes da fala; o vídeo diz quem foi e mostra o cupom que entregou.
+8. Regra dura limpa? **SIM**: sem verbo de pedido na fala nem na tela ("Viu o cupom no fundo?" é pergunta de rever; F7 é promessa); sem "parte 2" na fala (só na descrição); a Pipo não fala; caso leve sem crime, criança ou violência; pista física, nunca aparência; sem frase de IA; pintinho nunca bica nem sofre.
+
+## Revisão
+Nenhum NÃO. Sem revisão.
+
+**Resultado: APROVADO.** `python3 kit/gancho.py fila/2026-12-22_C` = 0 (avisos: abertura sem "não é X, é Y"; decupagem/cenas ainda não existiam na 1ª rodada); `python3 kit/story_loop.py` = 0. 2ª passada: `python3 -I kit/decupagem.py fila/2026-12-22_C` = 0 (0 falhas, 0 avisos); gancho.py de novo = 0 (avisos: abertura sem "não é X, é Y"; cenas.json do produtor); trava A4 (checa_spot_the_clue) = sem falhas.
+
+Riscos para o produtor: (1) reusar os planos da parte 1 (mesma sala, mesmas poses, mesmo cupom de kit2d/pista_h.py) para o espectador reconhecer; (2) o zoom do T6 precisa que o cupom seja desenhado em alta resolução (ou redesenhado grande) para "20:14" ficar nítido em tela cheia; (3) o T5 (20h) tem de ter pano e presente e a ponta da mesa vazia, como na parte 1; (4) o cartão F7 é longo (55 caracteres): 2 linhas no alto, fora do rosto da vovó; (5) tempos dos suspeitos: se o TTS deixar a fala 7 >1,2x as falas 2/3, encurtar a pausa.
