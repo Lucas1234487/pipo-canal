@@ -1,0 +1,1627 @@
+{
+ "pilar": "M",
+ "duracao_s": 20.41,
+ "estilo": "isometrico_lofi",
+ "legenda_cores": {
+  "ativa": "#FFB347",
+  "base": "#FFFFFF",
+  "contorno": "#140A2E"
+ },
+ "legenda_motivo": "noite azul-marinho com fogos coloridos e depois prateados: palavra ativa laranja-tangerina (a cor das rolhas da Pipo), que contrasta com o céu e com a chuva prata",
+ "nota": "MESTRE PT (Lucas 19/12): falas âncora em português; texto_tela com pt em destaque (en de referência). Tempos ESTIMADOS a 2,75 palavras/s (Antonio +4%), lead 0,15 e pausas 0,1; reancorar no timing.json PT depois do tts (o estouro da Pipo cai na palavra 'multa'; T4/T5 cortam logo antes dela). Lugar único 'quintal' (isometrico_lofi, lofi_natal.fundo_quintal), o mesmo do C de 12/12. Posições: vizinho no meio da grama; porta da casa ~x 0,60 y 0,56 (iso u 0,08-0,28 da parede direita), moço sentado no degrau; mesinha de plástico na base da parede direita, à frente da janela; Pipo sempre na mesinha, nunca no corpo de ninguém. Adereços NOVOS pequenos: bateria de fogos, caixa azul 'só luz', leques de cor com 'POW', chuva prateada, carimbo MULTA, mesinha de plástico, rolhas de espuma. Já existem: panela (predio_h), cachorro (cachorro.py), pintinho (bicho galinha 0,55), abafador (fone do sala_sofa). Os 'POW' são baixos (o vídeo não reproduz o susto que critica). Nenhum bicho sofrendo, nenhuma pessoa em crise, nenhuma criança, sem polícia. Centro livre, sem barras, molduras ou vinheta.",
+ "cast": [
+  {
+   "id": "vizinho",
+   "nome": "Vizinho (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "camiseta branca de Réveillon #F4F1EA, bermuda azul #2B3A67, chinelo, barba curta, pele morena",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "moco",
+   "nome": "Moço autista (fictício)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.0,
+   "roupa": "moletom verde-água #5FB8A8, calça cinza, abafador de ruído preto (fone do sala_sofa), pele clara, cabelo castanho; sempre calmo",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "cachorro",
+   "nome": "Cachorro caramelo",
+   "especie": "bicho",
+   "escala_base": 0.3,
+   "roupa": "vira-lata caramelo #DC9A44 (kit2d/cachorro.py), orelha esquerda dobrada",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pintinho",
+   "nome": "Pintinho (o do arco, enorme)",
+   "especie": "bicho",
+   "escala_base": 0.55,
+   "roupa": "bicho galinha (kit2d/bicho.py) amarelo #FFD84A, bico laranja; nunca bica a Pipo",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "pipoca do mesmo tamanho da espiga (desde o M de 21/12); rolhas de espuma laranja nos ouvidos a partir do T6",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "cenas_grandiosas_s": [
+  4.18,
+  13.52
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0.0,
+   "fim": 4.18,
+   "fala": "No seu quintal, você solta o rojão que quiser. Certo?",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.6
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; faísca do pavio brilhando no chão",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado no degrau da porta, abafador de ruído preto no pescoço",
+     "expressao": "desconfiado, sobrancelha franzida",
+     "olhar": "bateria"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado ao lado do moço, orelhas para trás",
+     "expressao": "desconfiado, olhar de lado",
+     "olhar": "bateria",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "bateria vermelha de fogos com estampido (adereço novo): tubinhos no topo, pavio ACESO com faísca correndo"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa AZUL de fogos 'só luz' com estrelinha na tampa, FECHADA (DETALHE DE REVER, sem destaque)"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "em pé no meio da grama, agachando para acender o pavio com isqueiro",
+     "expressao": "sorriso largo e confiante",
+     "olhar": "bateria",
+     "acao": "acende o pavio"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "panela tampada da ceia (kit2d/predio_h.py desenha_panela), tampa como peça separada"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "de pé ao lado da mesinha, cochilando",
+     "expressao": "olhos fechados, sereno",
+     "olhar": "chao",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.635
+     },
+     "pose": "sentada na mesinha, braços cruzados",
+     "expressao": "desconfiada: sobrancelha baixa, olhar de lado",
+     "olhar": "bateria",
+     "estado": "pipoca (mesmo tamanho da espiga)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O QUINTAL É SEU?",
+      "en": "YOUR YARD, YOUR RULES?"
+     },
+     "em": 0.1,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pavio_chiado",
+     "em": 0.05
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu entre a pílula (y ~0,13) e a cabeça do vizinho (topo ~0,40); os leques de fogos ficam atrás, no céu"
+   },
+   "liga_com": "abre o vídeo; é o quadro em que o loop emenda (T8 volta a este enquadramento e a estas poses)",
+   "foco_espectador": "o vizinho acendendo o pavio, confiante (terço do meio, à esquerda); quem rever acha a caixa azul fechada ao pé dele e o relógio 11:58 na janela",
+   "pipo": {
+    "onde": "sentada na mesinha de plástico junto à parede da casa, fora do corpo de todos",
+    "reacao": "duvida (P1): sobrancelha baixa para a bateria; arco ep. 1/3 passo 1: uma pipoca com medo de estouro ao lado de uma panela"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 4.18,
+   "fim": 7.4,
+   "fala": "Uma noite por ano, é festa, e tem quem viva disso.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; o céu se acende em vermelho, dourado e verde",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "leques",
+     "tipo": "objeto",
+     "escala": 1.8,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.35
+     },
+     "estado": "CENA GRANDIOSA 1: rojões sobem da bateria e abrem leques enormes de cor que enchem o céu, com balões 'POW' (adereço/efeito novo)",
+     "movimento": {
+      "de": {
+       "x": 0.33,
+       "y": 0.79
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.35
+      },
+      "velocidade": "rapida",
+      "easing": "sai"
+     }
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado no degrau, põe o abafador nos ouvidos",
+     "expressao": "calmo, olhos semicerrados",
+     "olhar": "ceu"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, encostado na perna do moço, orelhas baixas",
+     "expressao": "desconfiado",
+     "olhar": "ceu",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "disparando: tubinhos soltando rojões, fumacinha"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul fechada no chão"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "braços abertos, olhando os fogos",
+     "expressao": "feliz, boca aberta de festa",
+     "olhar": "ceu"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "tampa batendo: a Pipo acabou de entrar e puxou a tampa"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "de pé ao lado da mesinha, cochilando ainda",
+     "expressao": "olhos fechados",
+     "olhar": "chao",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.635
+     },
+     "pose": "no 1º POW pula para dentro da panela e puxa a tampa sobre si",
+     "expressao": "susto, olhos enormes",
+     "olhar": "ceu",
+     "estado": "pipoca (mesmo tamanho da espiga); some dentro da panela a partir de ~4,3 s"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "É FESTA. É TRABALHO.",
+      "en": "IT'S A PARTY. IT'S A JOB."
+     },
+     "em": 4.28,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pow_baixo",
+     "em": 4.39
+    },
+    {
+     "som": "pow_baixo",
+     "em": 5.29
+    },
+    {
+     "som": "clang",
+     "em": 4.64
+    }
+   ],
+   "legenda": {
+    "y": 0.25,
+    "motivo": "céu logo abaixo da pílula; os leques ficam atrás, a cabeça do vizinho bem abaixo em zoom 1,0"
+   },
+   "liga_com": "mesmo quintal; a câmera abre para caber o céu que explode",
+   "foco_espectador": "os leques de cor enchendo o céu (terço de cima, no meio) e o vizinho de braços abertos embaixo",
+   "pipo": {
+    "onde": "na mesinha, junto à parede",
+    "reacao": "arco: no 1º POW mergulha na panela e puxa a tampa"
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 7.4,
+   "fim": 9.72,
+   "fala": "Quem não gostou, que feche a janela.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.6
+    }
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; restos de fumaça colorida no céu",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado, abafador nos ouvidos",
+     "expressao": "calmo",
+     "olhar": "vizinho"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, orelhas baixas",
+     "expressao": "desconfiado",
+     "olhar": "vizinho",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "soltando os últimos rojões"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul fechada no chão"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "dá de ombros e aponta com o polegar para a janela da cozinha",
+     "expressao": "sorrisinho de quem tem razão",
+     "olhar": "janela"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "tampa aberta um dedo; um olho da Pipo espia pela fresta"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "acordou, inclina o pescoço e encosta a ponta do bico na tampa da panela",
+     "expressao": "curioso, cabeça de lado",
+     "olhar": "panela",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.635
+     },
+     "pose": "dentro da panela, só o olho na fresta da tampa",
+     "expressao": "olho de lado, cabeça inclinada",
+     "olhar": "pintinho",
+     "estado": "pipoca (mesmo tamanho da espiga); só o olho aparece na fresta"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "INCOMODOU? FECHA A JANELA.",
+      "en": "DON'T LIKE IT? CLOSE THE WINDOW."
+     },
+     "em": 7.5,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "toc",
+     "em": 8.71
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu entre a pílula (y ~0,13) e a cabeça do vizinho (topo ~0,40); os leques de fogos ficam atrás, no céu"
+   },
+   "liga_com": "a câmera volta ao médio, do vizinho para a mesinha (o olho segue o polegar dele até a janela e desce à panela)",
+   "foco_espectador": "o polegar do vizinho apontando a janela (terço do meio) e o bico do pintinho na tampa (terço do meio, à direita)",
+   "pipo": {
+    "onde": "dentro da panela na mesinha",
+    "reacao": "prova (P1): espia de lado pela fresta; arco: o pintinho encosta o bico na tampa para ver"
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 9.72,
+   "fim": 11.95,
+   "fala": "Só que, na capital paulista, isso dá",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.6
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; os fogos param no ar",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "carimbo_multa",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.62
+     },
+     "estado": "carimbo gigante 'MULTA' descendo do céu sobre a grama entre o vizinho e a bateria; papel de auto de infração voando (adereço novo; sem polícia)",
+     "movimento": {
+      "de": {
+       "x": 0.42,
+       "y": 0.2
+      },
+      "para": {
+       "x": 0.42,
+       "y": 0.62
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado, abafador nos ouvidos",
+     "expressao": "surpreso, sobrancelhas erguidas",
+     "olhar": "carimbo_multa"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, orelhas em pé",
+     "expressao": "curioso",
+     "olhar": "carimbo_multa",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "parada, fumaça congelada no ar"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul fechada no chão"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "congela agachado, isqueiro no ar",
+     "expressao": "boca aberta, olhos arregalados",
+     "olhar": "carimbo_multa"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "tampa tremendo"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.72,
+      "y": 0.86
+     },
+     "pose": "bico ainda na tampa, cabeça de lado",
+     "expressao": "curioso",
+     "olhar": "panela",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.635
+     },
+     "pose": "dentro da panela, tremendo",
+     "expressao": "olho arregalado na fresta",
+     "olhar": "carimbo_multa",
+     "estado": "pipoca (mesmo tamanho da espiga)"
+    }
+   ],
+   "texto_tela": [],
+   "sfx": [
+    {
+     "som": "whoosh",
+     "em": 9.78
+    },
+    {
+     "som": "carimbo",
+     "em": 11.28
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu entre a pílula (y ~0,13) e a cabeça do vizinho (topo ~0,40); os leques de fogos ficam atrás, no céu"
+   },
+   "liga_com": "corte seco para o enquadramento do quadro 0; o carimbo desce no meio da grama",
+   "foco_espectador": "o carimbo MULTA descendo (terço do meio, no centro) e a cara do vizinho",
+   "pipo": {
+    "onde": "dentro da panela na mesinha",
+    "reacao": "a tampa treme: o estouro vem na palavra seguinte"
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 11.95,
+   "fim": 13.52,
+   "fala": "multa de dois mil reais.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.6
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; flash no estouro",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "carimbo_multa",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.42,
+      "y": 0.62
+     },
+     "estado": "carimbo 'MULTA' pousado na grama, papel do auto ao lado"
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado, abafador nos ouvidos",
+     "expressao": "surpreso",
+     "olhar": "pipo"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, orelhas em pé",
+     "expressao": "surpreso",
+     "olhar": "pipo",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "apagada"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul fechada no chão"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "agachado, isqueiro caindo da mão",
+     "expressao": "espantado",
+     "olhar": "carimbo_multa"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "a TAMPA PULA alto e gira no ar",
+     "movimento": {
+      "de": {
+       "x": 0.815,
+       "y": 0.635
+      },
+      "para": {
+       "x": 0.83,
+       "y": 0.45
+      },
+      "velocidade": "rapida",
+      "easing": "salto"
+     }
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "recua a cabeça de susto",
+     "expressao": "olhos enormes",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.635
+     },
+     "pose": "ESTOURA: sai da panela num estouro de pipoca (flash), congela e treme",
+     "expressao": "olhos enormes, espanto",
+     "olhar": "camera",
+     "estado": "pipoca (mesmo tamanho da espiga); estouro em ~13,6 s ('multa')"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "MULTA DE R$ 2.000. ATÉ NO QUINTAL.",
+      "en": "R$ 2,000 FINE. EVEN IN YOUR YARD."
+     },
+     "sub": {
+      "pt": "capital de SP, Lei 16.897/2018; o estado de SP tem lei própria",
+      "en": "São Paulo city, Law 16,897/2018; the state has its own law"
+     },
+     "em": 12.0,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 12.05
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu entre a pílula (y ~0,13) e a cabeça do vizinho (topo ~0,40); os leques de fogos ficam atrás, no céu"
+   },
+   "liga_com": "mesma câmera do T4",
+   "foco_espectador": "o número R$ 2.000 no topo e a tampa voando (terço do meio, à direita)",
+   "pipo": {
+    "onde": "na mesinha, saindo da panela",
+    "reacao": "VERDADE (P1): espanto, treme e ESTOURA na palavra 'multa'; arco: a tampa pula"
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 13.52,
+   "fim": 16.44,
+   "fala": "Mas só se estourar: o fogo de luz é liberado.",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.3,
+     "x": 0.55,
+     "y": 0.6
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "quintal",
+   "luz": "noite azul-prata: a chuva de luz acende tudo de prateado, calma",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "chuva_prata",
+     "tipo": "objeto",
+     "escala": 1.8,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.35
+     },
+     "estado": "CENA GRANDIOSA 2: chuva prateada silenciosa descendo do céu como um véu de estrelas, sem nenhum balão de som (efeito novo)",
+     "movimento": {
+      "de": {
+       "x": 0.49,
+       "y": 0.79
+      },
+      "para": {
+       "x": 0.5,
+       "y": 0.35
+      },
+      "velocidade": "lenta",
+      "easing": "entra_sai"
+     }
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado, abaixa o abafador para o pescoço",
+     "expressao": "sorriso leve",
+     "olhar": "ceu"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, orelhas em pé, rabo abanando devagar",
+     "expressao": "curioso",
+     "olhar": "ceu",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "apagada, de lado"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul ABERTA, soltando a chuva prateada"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "acende a caixa azul e dá um passo para trás",
+     "expressao": "sorriso de lado",
+     "olhar": "ceu"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "vazia, tampa caída na mesinha"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "olha para cima junto com a Pipo",
+     "expressao": "encantado",
+     "olhar": "ceu",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.635
+     },
+     "pose": "sai da panela de vez e senta na borda da mesinha olhando o céu",
+     "expressao": "encantada, boca aberta",
+     "olhar": "ceu",
+     "estado": "pipoca (mesmo tamanho da espiga); DUAS ROLHAS DE ESPUMA LARANJA nos ouvidos (novo, ponta solta)"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ESTOURO: NÃO. SÓ LUZ: PODE.",
+      "en": "BANG: NO. JUST LIGHTS: YES."
+     },
+     "em": 13.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 13.82
+    }
+   ],
+   "legenda": {
+    "y": 0.25,
+    "motivo": "céu logo abaixo da pílula; a chuva prateada fica atrás, a cabeça do vizinho bem abaixo em zoom 1,0"
+   },
+   "liga_com": "o carimbo some; a câmera abre de novo para o céu, agora prateado",
+   "foco_espectador": "a chuva prateada descendo (terço de cima, no meio) e a caixa azul aberta (a mesma do quadro 0)",
+   "pipo": {
+    "onde": "na borda da mesinha",
+    "reacao": "arco: sai da panela com rolhas nos ouvidos e olha a chuva de luz, encantada"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 16.44,
+   "fim": 19.4,
+   "fala": "E do outro lado tem cachorro e autista.",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.45,
+     "x": 0.66,
+     "y": 0.55
+    }
+   },
+   "lugar": "quintal",
+   "luz": "noite azul-prata, chuva de luz ainda caindo",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado no degrau, abafador no pescoço, olha a chuva de luz",
+     "expressao": "calmo, sorriso pequeno",
+     "olhar": "ceu"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado, orelhas meio em pé",
+     "expressao": "desconfiado (a mesma cara da Pipo)",
+     "olhar": "pipo",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "apagada"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa azul aberta, brilhando"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "olhando o céu",
+     "expressao": "satisfeito",
+     "olhar": "ceu"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "vazia"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "de pé ao lado da mesinha",
+     "expressao": "sereno",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.635
+     },
+     "pose": "na borda da mesinha, olha para o cachorro; depois aponta o céu",
+     "expressao": "desconfiada (igual ao cachorro)",
+     "olhar": "cachorro",
+     "estado": "pipoca (mesmo tamanho da espiga); rolhas nos ouvidos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1 EM 5 QUER PROIBIR TUDO. 1 EM 5 NÃO QUER REGRA.",
+      "en": "1 IN 5 WANT A TOTAL BAN. 1 IN 5 WANT NO RULES."
+     },
+     "sub": {
+      "pt": "pesquisa Sebrae/IEL com 2 mil pessoas",
+      "en": "Sebrae/IEL survey, 2,000 people in Brazil"
+     },
+     "em": 16.54,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "parede/céu acima da cabeça do moço sentado (topo ~0,33 em zoom 1,45)"
+   },
+   "liga_com": "a câmera desliza do céu para a porta da casa (o olho desce com a chuva até o moço e o cachorro)",
+   "foco_espectador": "o moço calmo de abafador e o cachorro desconfiado na porta (terço do meio, à direita)",
+   "pipo": {
+    "onde": "na borda da mesinha",
+    "reacao": "olha o cachorro, que faz a mesma cara desconfiada dela; começa o gesto: aponta o céu"
+   }
+  },
+  {
+   "id": "T8",
+   "inicio": 19.4,
+   "fim": 20.41,
+   "fala": "Fica a pergunta:",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.3,
+    "x": 0.55,
+    "y": 0.6
+   },
+   "lugar": "quintal",
+   "luz": "noite de Réveillon: céu azul-marinho, varal de luzinhas aceso, luz quente da janela da cozinha; faísca do pavio brilhando no chão (como no T1)",
+   "elementos": [
+    {
+     "id": "quintal",
+     "tipo": "cenario",
+     "escala": 2.4,
+     "plano": "meio",
+     "camada": 0,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.78
+     },
+     "estado": "lofi 'quintal' existente (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira"
+    },
+    {
+     "id": "moco",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.6
+     },
+     "pose": "sentado no degrau da porta, abafador no pescoço (pose do T1)",
+     "expressao": "desconfiado",
+     "olhar": "bateria"
+    },
+    {
+     "id": "cachorro",
+     "tipo": "personagem",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.615
+     },
+     "pose": "sentado ao lado do moço, orelhas para trás (pose do T1)",
+     "expressao": "desconfiado",
+     "olhar": "bateria",
+     "estado": "cachorro caramelo (kit2d/cachorro.py); nunca em sofrimento, nunca fugindo"
+    },
+    {
+     "id": "bateria",
+     "tipo": "objeto",
+     "escala": 0.12,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.33,
+      "y": 0.79
+     },
+     "estado": "bateria vermelha, pavio aceso (como no T1)"
+    },
+    {
+     "id": "caixa_luz",
+     "tipo": "objeto",
+     "escala": 0.08,
+     "plano": "frente",
+     "camada": 11,
+     "posicao": {
+      "x": 0.49,
+      "y": 0.79
+     },
+     "estado": "caixa AZUL fechada (como no T1)"
+    },
+    {
+     "id": "vizinho",
+     "tipo": "personagem",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.76
+     },
+     "pose": "agachado acendendo o pavio com isqueiro (pose do T1)",
+     "expressao": "sorriso largo e confiante",
+     "olhar": "bateria"
+    },
+    {
+     "id": "mesinha",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.7
+     },
+     "estado": "mesinha de plástico branca de quintal, encostada na parede da casa (adereço novo pequeno)"
+    },
+    {
+     "id": "panela",
+     "tipo": "objeto",
+     "escala": 0.06,
+     "plano": "frente",
+     "camada": 8,
+     "posicao": {
+      "x": 0.815,
+      "y": 0.635
+     },
+     "estado": "panela tampada (como no T1)"
+    },
+    {
+     "id": "pintinho",
+     "tipo": "personagem",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.9
+     },
+     "pose": "de pé ao lado da mesinha, olhando a Pipo",
+     "expressao": "curioso",
+     "olhar": "pipo",
+     "estado": "o MESMO pintinho do arco 3 (bicho galinha, kit2d/bicho.py), enorme; nunca bica a Pipo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 10,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.635
+     },
+     "pose": "aponta o céu, tapa os ouvidos com as duas mãos, dá de ombros; no último ~1 s pula e pisca",
+     "expressao": "sobrancelha erguida para a câmera",
+     "olhar": "camera",
+     "estado": "pipoca (mesmo tamanho da espiga); rolhas nos ouvidos"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VIRADA COM ESTOURO OU SÓ COM LUZ?",
+      "en": "NEW YEAR'S WITH A BANG, OR JUST LIGHTS?"
+     },
+     "em": 19.45,
+     "posicao": {
+      "x": "centro",
+      "y": 0.13
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 19.9
+    }
+   ],
+   "legenda": {
+    "y": 0.27,
+    "motivo": "céu entre a pílula (y ~0,13) e a cabeça do vizinho (topo ~0,40); os leques de fogos ficam atrás, no céu"
+   },
+   "liga_com": "volta ao enquadramento e às poses do T1 (mesmo quintal, câmera parada 1,3)",
+   "foco_espectador": "a Pipo fazendo a escolha com gestos (terço do meio, à direita) e a pergunta no topo",
+   "pipo": {
+    "onde": "na mesinha, junto à parede (mesmo canto da assinatura)",
+    "reacao": "ponta solta do ep. 1/3: rolhas nos ouvidos, de olho no céu",
+    "gesto_final": "aponta o céu (luz), tapa os ouvidos (estouro), dá de ombros e ergue a sobrancelha para a câmera (pedido F3, gesto); depois pula + pisca com o estouro (assinatura F6) no canto de baixo à direita"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "'Fica a pergunta:' emenda em 'No seu quintal, você solta o rojão que quiser. Certo?'; mesma câmera parada 1,3, vizinho acendendo o pavio, caixa azul fechada, panela tampada; corte seco"
+   }
+  }
+ ]
+}

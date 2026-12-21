@@ -1,0 +1,164 @@
+{
+ "lang": "pt",
+ "pilar": "M",
+ "formato": "polemica",
+ "abertura": "A2",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "Regime de 19/12 (Lucas): o vídeo nasce em português com o narrador fixo Antonio; faixa EN do YouTube com Andrew (roteiro_en.json, kit/faixa_en.py).",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "isometrico_lofi",
+ "estilo_motivo": "O tema é o quintal na virada, e a biblioteca já tem o lofi 'quintal' (lofi_natal.fundo_quintal): céu noturno, cerca à esquerda, parede da casa com porta e janela da cozinha à direita, varal de luzinhas, palmeira. É um quintal brasileiro de fim de ano pronto, sem lugar novo. Não repete o lugar de ontem (M 21/12 = sala_natal) nem o de hoje (H 22/12 = museu do celacanto). O relógio da janela da cozinha já marca 11:58, a 2 minutos da virada (detalhe de rever de graça).",
+ "acessorio_pipo": "duas rolhas de espuma nos ouvidos (só a partir do T5, ponta solta do ep. 1/3)",
+ "acessorio_motivo": "o aval pede que ela saia da panela com rolhas de espuma nos ouvidos; antes disso, nenhum acessório (ela é pipoca desde o M de 21/12).",
+ "lugar": "quintal (isometrico_lofi, biblioteca fixa; NÃO é lugar novo): grama, caminho de pedra até a porta, cerca à esquerda, parede da casa à direita com porta e janela da cozinha (relógio 11:58), varal de luzinhas, palmeira, céu noturno. Um lugar só do começo ao fim. Adereços pequenos NOVOS: (1) bateria de fogos com estampido (caixa de papelão vermelha com tubinhos e pavio; ao acender, rojões sobem e abrem leques coloridos com balão 'POW'); (2) caixa de fogos de vista ('só luz': caixa azul com estrelinha, fechada no quadro 0; ao abrir, chuva prateada silenciosa no céu, sem balão de som); (3) mesinha de plástico branca de quintal; (4) duas rolhas de espuma laranja. Já existem: panela com tampa (kit2d/predio_h.py desenha_panela), cachorro caramelo (kit2d/cachorro.py / bicho 'cachorro'), bicho galinha (kit2d/bicho.py) para o pintinho enorme, fone/abafador (kit2d/sala_sofa.py 'fone').",
+ "titulo": "Rojão no seu quintal: direito seu ou multa?",
+ "template_titulo": "nenhum",
+ "tema": "Polêmica real do Réveillon (AN4b, aval 22/12 linha M): soltar rojão no próprio quintal. Mito construído: 'no meu quintal eu solto o que eu quiser' (é festa, é uma noite por ano, tem quem viva disso, quem não gostou fecha a janela). Quebra seca: na capital paulista isso dá multa de dois mil reais, inclusive em local privado (Lei municipal 16.897/2018). Segunda virada: a lei só pega o fogo que estoura; fogo só de luz é liberado. Do outro lado, cachorro e autista. Sem vencedor: a pergunta volta ao começo.",
+ "angulo": "Não é 'fogos: sim ou não' (gosto): é a frase que o vizinho da virada já fala, 'o quintal é meu', levada a sério até ser quebrada pela lei, que também não dá razão a ninguém por inteiro (luz pode, estouro não). A escolha final vira um would-you-rather de verdade: virada com estouro ou só com luz? Detalhe de rever: no quadro 0, ao pé do vizinho, já está a caixa azul de fogos 'só luz', fechada; ninguém fala dela até o T5.",
+ "aposta": "evolucao",
+ "motor_gancho": "contradição (mito -> verdade, AN2b) dentro de um dilema (would-you-rather): a 1ª fala é a frase que a pessoa já diz na virada, em tom de certeza; 2 provas do lado da festa; quebra seca pela lei; finta: a lei parece proibir tudo e só proíbe o estouro; paga: luz liberada, o outro lado existe, ninguém ganha.",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Reveillon",
+  "#AnoNovo",
+  "#FogosDeArtificio"
+ ],
+ "pauta": {
+  "tema": "Fogos no Réveillon: tradição x pets e autistas; 'no meu quintal eu solto o que eu quiser' (aval 2026-12-22, linha M, status ok)",
+  "genero": "would-you-rather",
+  "polemica": true,
+  "tendencia": {
+   "fonte": "aval docs/diretor/aval/2026-12-22.md linha M; JB 12/12/2026 (regras de fogos em SP e multa ao vizinho); NC News 17/12/2026 (regras do Réveillon 2027 em SP, BH e DF)",
+   "sinal": "reportagens de dezembro de 2026 sobre multa a vizinho por fogos com estampido, a 10 dias da virada; briga que volta todo fim de ano; sem Google Trends (limite honesto)"
+  },
+  "prova_crenca": {
+   "tipo": "frase que todo mundo ouve na virada ('o quintal é meu') + debate nacional dividido",
+   "fonte": "Pesquisa Sebrae/IEL (CNN Brasil, 31/12/2024): 20% querem proibir tudo, 19,9% são contra qualquer limite; o resto quer regra. Mesma pesquisa citada no Senado (notas taquigráficas de 29/10/2024).",
+   "link": "https://www.cnnbrasil.com.br/nacional/fogos-de-artificio-maioria-reconhece-incomodo-mas-e-contra-proibicao/"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "would-you-rather",
+  "modificador": null,
+  "pra_quem": "o vizinho que solta rojão às 23:59 e diz 'o quintal é meu'",
+  "pra_quem_manda": "quem passa a virada no banheiro abraçado com o cachorro (e o vizinho do rojão, para provocar)",
+  "pedido_pipo": "de volta ao enquadramento do quadro 0, a Pipo (pipoca, com as rolhas nos ouvidos), na mesinha de plástico, aponta para o céu (a chuva prateada), depois tapa os ouvidos com as duas mãos, e dá de ombros para a câmera, sobrancelha erguida; tela: 'VIRADA COM ESTOURO OU SÓ COM LUZ?'; depois a assinatura (pula + pisca + estouro) no canto de baixo à direita. Sem verbo de pedido.",
+  "detalhe_rever": "no quadro 0, ao pé do vizinho, ao lado da bateria vermelha, já está a caixa AZUL de fogos 'só luz' (estrelinha na tampa), fechada; ninguém fala dela; no T5 é ela que ele acende. Bônus: o relógio da janela da cozinha marca 11:58."
+ },
+ "arco_pipo": {
+  "arco": "Rumo ao Réveillon",
+  "episodio": "1/3",
+  "nesse_video": "Na mesinha de plástico do quintal, encostada na parede da casa (2º plano, à direita), a Pipo (pipoca) está ao lado de uma panela tampada da ceia; o pintinho, agora ENORME (o mesmo do arco 3, ~0,55), dorme de pé ao lado da mesinha. No mito (falas 1 a 3) ela duvida da bateria do vizinho (sobrancelha baixa); no 1º POW do céu (fala 2) ela pula para dentro da panela e puxa a tampa; na fala 3 o pintinho acorda e encosta o bico na tampa, curioso, e a tampa abre um dedo: um olho dela espia. Na quebra (fala 4, 'multa'), a tampa PULA alto (som estouro) e ela sai num estouro de pipoca, olhos enormes. Na fala 5, quando o vizinho troca para os fogos só de luz, ela sai da panela de vez com duas rolhas de espuma laranja nos ouvidos e olha a chuva prateada, encantada. Na fala 6, ela olha para o cachorro na porta, que tem a mesma cara desconfiada dela.",
+  "ponta_solta": "Ela termina com as duas rolhas nos ouvidos, de olho no céu: quer ver os fogos sem estourar de susto. O ep. 2/3 (H de 22/12, museu do celacanto) a mostra fugindo do pintinho; o 3/3 (23/12) paga: a mãe-galinha tapa os ouvidos dela com as asas, fogos só de luz, e os dois dormem antes da virada.",
+  "liga_com_arco3": "no H de 21/12 o pintinho enorme a aninhou sob a asa; aqui ele está ao lado dela, protetor e curioso (bico na tampa). Quem não viu entende sozinho: uma pipoca com medo de estouro se esconde numa panela, e um pintinho gigante quer ver o que tem dentro.",
+  "por_que_mudou": "O aval pedia a Pipo 'no sofá, ouvindo pela janela'. O lugar do debate é o quintal (lofi, já pronto); a mesinha de plástico do quintal faz o papel do sofá e põe a gag dela no mesmo quadro dos fogos, sem segundo lugar."
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a virada em paz: o vizinho e a festa dele x quem está do outro lado do muro (cachorro, autista)",
+   "grande_pergunta": "o quintal é seu, então você solta o que quiser? (dois lados plausíveis: propriedade e festa x barulho no vizinho)",
+   "finta": "a lei entra como se proibisse tudo ('dá multa de dois mil reais') e só pega o fogo que estoura; o de luz é liberado",
+   "paga": "nem o 'pode tudo' nem o 'proíbe tudo': estouro não, luz sim, e o outro lado existe; ninguém ganha por inteiro",
+   "novo_gancho": "'Fica a pergunta:' -> 'No seu quintal, você solta o rojão que quiser. Certo?'",
+   "ate_s": 22.8
+  }
+ ],
+ "mito": {
+  "frase": "no meu quintal eu solto o que eu quiser",
+  "provas": [
+   "propriedade: 'no SEU quintal' (fala 1)",
+   "festa e trabalho: 'uma noite por ano, é festa, e tem quem viva disso' (fala 2)",
+   "quem 'sabe' resolve: 'quem não gostou, que feche a janela' (fala 3)"
+  ],
+  "quebra_s": 10.6,
+  "fracao": 0.46
+ },
+ "loop": [
+  "E do outro lado tem cachorro e autista. Fica a pergunta:",
+  "No seu quintal, você solta o rojão que quiser. Certo?"
+ ],
+ "tela_final": "VIRADA COM ESTOURO OU SÓ COM LUZ?",
+ "textos_tela": [
+  {"quando": "quadro 0 (entra até 0,3 s)", "pt": "O QUINTAL É SEU?", "en": "YOUR YARD, YOUR RULES?"},
+  {"quando": "fala 2", "pt": "É FESTA. É TRABALHO.", "en": "IT'S A PARTY. IT'S A JOB."},
+  {"quando": "fala 3", "pt": "INCOMODOU? FECHA A JANELA.", "en": "DON'T LIKE IT? CLOSE THE WINDOW."},
+  {"quando": "fala 4 (quebra)", "pt": "MULTA DE R$ 2.000. ATÉ NO QUINTAL.", "en": "R$ 2,000 FINE. EVEN IN YOUR YARD.", "sub": {"pt": "capital de SP, Lei 16.897/2018; o estado de SP tem lei própria", "en": "São Paulo city, Law 16,897/2018; the state has its own law"}},
+  {"quando": "fala 5", "pt": "ESTOURO: NÃO. SÓ LUZ: PODE.", "en": "BANG: NO. JUST LIGHTS: YES."},
+  {"quando": "fala 6", "pt": "1 EM 5 QUER PROIBIR TUDO. 1 EM 5 NÃO QUER REGRA.", "en": "1 IN 5 WANT A TOTAL BAN. 1 IN 5 WANT NO RULES.", "sub": {"pt": "pesquisa Sebrae/IEL com 2 mil pessoas", "en": "Sebrae/IEL survey, 2,000 people in Brazil"}},
+  {"quando": "últimos ~1,5 s", "pt": "VIRADA COM ESTOURO OU SÓ COM LUZ?", "en": "NEW YEAR'S WITH A BANG, OR JUST LIGHTS?"}
+ ],
+ "unidades": "Dinheiro em reais, em destaque na tela e na fala PT ('dois mil reais' por extenso para o TTS). Na faixa EN, 'two thousand reais' (moeda do lugar onde a lei vale; sem conversão para dólar, que mudaria com o câmbio). Porcentagens da pesquisa como '1 em 5' (20% e 19,9%) na tela. Nenhuma medida.",
+ "cenas_grandiosas_s": [
+  4.0,
+  15.2
+ ],
+ "cenas_grandiosas_plano": {
+  "fala 2 (~4,0 s)": "a bateria do vizinho dispara: uma coluna de rojões sobe do quintal e abre leques enormes de cor (vermelho, dourado, verde) que enchem o céu inteiro do diorama, com balões 'POW' e o varal de luzinhas tremendo; o vizinho de braços abertos, iluminado de baixo; a Pipo mergulha na panela",
+  "fala 5 (~15,2 s)": "o vizinho abre a caixa azul: uma chuva prateada silenciosa desce do céu como cortina de estrelas (sem nenhum balão de som), cintilando sobre a palmeira e a casa; tudo fica azul-prata e calmo; a Pipo sai da panela com as rolhas nos ouvidos, boquiaberta de encanto"
+ },
+ "cast_previsto": [
+  "vizinho (adulto, fictício, ~40 anos, camiseta branca de Réveillon #F4F1EA, bermuda azul #2B3A67, chinelo, barba curta, pele morena; no meio da grama, de FRENTE; isqueiro na mão, bateria de fogos no chão)",
+  "moço autista (adulto, fictício, ~25 anos, moletom verde-água #5FB8A8, abafador de ruído preto no pescoço e depois nos ouvidos, pele clara, cabelo castanho; sentado no degrau da porta da casa, à direita; calmo, nunca em crise)",
+  "cachorro (caramelo, kit2d/cachorro.py; sentado ao lado do moço, orelhas para trás, olhar desconfiado; nunca em sofrimento, nunca fugindo)",
+  "pintinho (o MESMO do arco, bicho galinha, kit2d/bicho.py, amarelo #FFD84A, escala ~0,55; ao lado da mesinha; curioso, nunca bica a Pipo)",
+  "pipo (nunca fala; pipoca do mesmo tamanho da espiga; na mesinha de plástico, 2º plano à direita; dentro da panela entre as falas 2 e 4; rolhas laranja a partir da fala 5)",
+  "nenhuma criança em cena; nenhum animal sofrendo; nenhuma pessoa em crise"
+ ],
+ "lines": [
+  {
+   "text": "No seu quintal, você solta o rojão que quiser. Certo?",
+   "pause": 0.1,
+   "shot": "QUADRO 0, lofi 'quintal' à noite: o vizinho, de frente no meio da grama, sorriso largo e confiante, acende com um isqueiro o pavio de uma bateria vermelha de fogos aos pés dele (faísca já correndo); ao lado da bateria, a caixa AZUL de fogos 'só luz', fechada (detalhe de rever); na porta da casa, o moço com o abafador no pescoço e o cachorro caramelo, os dois olhando a faísca de lado, desconfiados; relógio da janela 11:58; 'O QUINTAL É SEU?' até 0,3 s; na mesinha de plástico junto à parede, a Pipo (pipoca) ao lado de uma panela tampada, sobrancelha baixa para a bateria (duvida); o pintinho enorme cochila de pé ao lado"
+  },
+  {
+   "text": "Uma noite por ano, é festa, e tem quem viva disso.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 1 (~4,0 s): a bateria dispara, rojões sobem e abrem leques de cor que enchem o céu, balões 'POW'; o vizinho de braços abertos, feliz; 'É FESTA. É TRABALHO.'; no 1º POW a Pipo pula para dentro da panela e puxa a tampa; o cachorro abaixa as orelhas e encosta no moço, que põe o abafador nos ouvidos"
+  },
+  {
+   "text": "Quem não gostou, que feche a janela.",
+   "pause": 0.1,
+   "shot": "o vizinho, de frente, dá de ombros e aponta com o polegar para a janela da cozinha; 'INCOMODOU? FECHA A JANELA.'; o pintinho acorda com o barulho, inclina a cabeça e encosta o bico na tampa da panela, curioso; a tampa abre um dedo e um olho da Pipo espia, cabeça de lado (prova)"
+  },
+  {
+   "text": "Só que, na capital paulista, isso dá multa de dois mil reais.",
+   "pause": 0.1,
+   "shot": "QUEBRA (~10,6 s): corte seco, os fogos param no ar; um carimbo enorme 'MULTA' desce sobre a grama entre o vizinho e a bateria (papel de auto de infração voando, sem polícia nem pessoa em cena); 'MULTA DE R$ 2.000. ATÉ NO QUINTAL.' com a base pequena; o vizinho congela de isqueiro no ar, boca aberta; na palavra 'multa' a tampa da panela PULA alto e a Pipo sai num ESTOURO de pipoca (som estouro, flash), olhos enormes, treme"
+  },
+  {
+   "text": "Mas só se estourar: o fogo de luz é liberado.",
+   "pause": 0.1,
+   "shot": "CENA GRANDIOSA 2 (~15,2 s): o vizinho olha a caixa azul ao pé dele, sorri de lado e a acende: uma chuva prateada silenciosa desce do céu como cortina de estrelas, sem nenhum 'POW'; 'ESTOURO: NÃO. SÓ LUZ: PODE.'; a Pipo sai da panela de vez com duas rolhas de espuma laranja nos ouvidos e olha o céu, encantada; o pintinho olha para cima junto"
+  },
+  {
+   "text": "E do outro lado tem cachorro e autista. Fica a pergunta:",
+   "pause": 0.0,
+   "shot": "a câmera desliza para a porta da casa: o moço, de abafador, olha a chuva prateada com calma; o cachorro levanta as orelhas, ainda desconfiado; '1 EM 5 QUER PROIBIR TUDO. 1 EM 5 NÃO QUER REGRA.' com a base pequena; a Pipo olha para o cachorro, que tem a mesma cara desconfiada dela; volta ao enquadramento do quadro 0 (o vizinho de isqueiro na mão sobre a bateria vermelha, caixa azul ao lado); a Pipo aponta o céu, tapa os ouvidos, dá de ombros para a câmera; tela 'VIRADA COM ESTOURO OU SÓ COM LUZ?'; assinatura pula + pisca + estouro no canto de baixo à direita; corte seco para o quadro 0"
+  }
+ ],
+ "voz_en": "en-US-AndrewMultilingualNeural",
+ "pronuncia": "R84: 'capital paulista' e 'autista' são palavras comuns; 'dois mil reais' por extenso. Nenhum nome estrangeiro na fala PT. Conferir com kit/pronuncia.py depois do TTS.",
+ "titulo_en": "Fireworks in your own yard: your right, or a fine?",
+ "hashtags_en": [
+  "#shorts",
+  "#PipoPop",
+  "#NewYearsEve",
+  "#Fireworks",
+  "#Brazil"
+ ],
+ "roteiro_en": "roteiro_en.json (faixa de áudio EN do YouTube, Andrew; kit/faixa_en.py)",
+ "musica": "instrumental de fim de ano, calmo, sem voz, baixo (aval 22/12); corta nos POW da fala 2 e volta mais suave na chuva prateada da fala 5",
+ "musica_rec": "trilha lofi calma de fim de ano (piano/sinos leves) de assets/musica; os sons de fogos ('POW') são sfx curtos e baixos, nunca altos (o vídeo não reproduz o susto que critica)"
+}
