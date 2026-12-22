@@ -13,6 +13,8 @@ import math, os, shutil, subprocess, sys
 from base import *
 from espiguinha import mascaras, linhas
 
+AMARELO = hexrgb("#F2C230")   # pedido do Lucas (13:34): o tom amarelado no lugar do vermelho
+
 SAIDA = os.path.join(MARCA, "marca_dagua")
 os.makedirs(SAIDA, exist_ok=True)
 FPS = 30
@@ -159,7 +161,7 @@ def quadro(t, s=360, k=2, estatico=False):
             ang = n / 12 * 2 * math.pi + 0.26
             r0, r1 = r * 1.05, min(W * 0.48, r * (1.28 + 0.18 * (n % 2)))
             d.line([(cx + r0 * math.cos(ang), cy + r0 * math.sin(ang)), (cx + r1 * math.cos(ang), cy + r1 * math.sin(ang))],
-                   fill=(VERM if n % 2 else BRANCO) + (int(255 * forca),), width=int(5 * k))
+                   fill=(AMARELO if n % 2 else BRANCO) + (int(255 * forca),), width=int(5 * k))
         mini = sil_mask(W * 0.07)
         for n in range(0):
             ang = n / 6 * 2 * math.pi + 0.7
@@ -178,7 +180,7 @@ def quadro(t, s=360, k=2, estatico=False):
             c.alpha_composite(massa(borda, PRETO))
             c.alpha_composite(massa(frente_sil, PRETO))         # frestas pretas
             c.alpha_composite(massa(frente_corpo, BRANCO))
-            c.alpha_composite(massa(frente_laco, VERM))
+            c.alpha_composite(massa(frente_laco, AMARELO))
         else:
             c.alpha_composite(massa(borda, PRETO))
             c.alpha_composite(massa(pip, BRANCO))
@@ -240,7 +242,7 @@ def estatica_studio(s=600, k=2):
     c.alpha_composite(massa(dil(esp_s, int(W * 0.018)), PRETO))
     c.alpha_composite(massa(esp_s, PRETO))
     c.alpha_composite(massa(esp_d, BRANCO))
-    c.alpha_composite(massa(laco, VERM))
+    c.alpha_composite(massa(laco, AMARELO))
     pip = colar(W, sil_mask(W * 0.50), W * 0.33, W * 0.62)
     ocl = dil(pip, int(W * 0.022))
     c.alpha_composite(massa(dil(ocl, int(W * 0.012)), PRETO))

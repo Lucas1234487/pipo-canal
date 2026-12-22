@@ -2,6 +2,12 @@
 
 No repo ficam o código, os PNG e os WebM; os .mov (ProRes) e as prévias ficam só na pasta do projeto (pipopop/marca). O código usa a biblioteca das estampas: defina PIPO_LIB_ESTAMPAS se ela estiver em outro lugar.
 
+## FINAL (22/12, 13:34): escolha do Lucas, tudo em `final/`
+- Perfil: o Estouro (espiguinha atrás, Pipo pipoca preta na frente) sobre o fundo do perfil PIPO POP (nome em contorno), em amarelo-manteiga. `final/perfil_<conta>.png` em 5 tamanhos (`kit2.py`, opção `final`).
+- Marca d'água: a Eco da rodada 3 com o tom amarelado #F2C230 no lugar do vermelho (laço e raios do estouro). `final/marca_animada_eco.webm` e `.mov`, estática do Studio `final/marca_dagua_eco_studio_600.png`.
+- Capas: amarelo claro como padrão em todas (`final/*_capa_*.jpg`); a do YouTube em amarelo forte fica como alternativa.
+- Prévia: `previa_final.jpg` e `previa_animada_eco.mp4`. Nada subido ainda: espera o sim do Lucas.
+
 ## Rodada 3 (22/12, fim da tarde): o que vale agora
 - Pedidos do Lucas (13:11): texto "PIPO POP"; no eco, a Pipo antes de estourar é uma espiguinha de milho reconhecível, não o grão; o estouro sincronizado com o FIM do som; iterar com inspiração e revisão.
 - Som: `assets/som/pipo_tum_pim.wav` termina em 990 ms (tum em 0, pim em 480 ms, gota invertida até 985 ms). Estouro no quadro 30 (1,000 s a 30 fps). No short, o tum-pim já toca no 0 s (R80), então a marca começa no 0 s.

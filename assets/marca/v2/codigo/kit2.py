@@ -135,7 +135,14 @@ def perfil(tam, opcao, pal_nome="sol"):
         from eco3 import estatica_studio
         art = estatica_studio(s=int(W * 0.70), k=1)
         c.alpha_composite(art, (int((W - art.width) / 2), int((W - art.height) / 2 + W * 0.02)))
-    elif opcao == "pipopop":
+    elif opcao == "final":
+        # escolha do Lucas (13:34): o Estouro na frente, com o fundo do perfil PIPO POP atrás
+        perfil_fundo = perfil(tam, "pipopop_fundo", pal_nome)
+        c = perfil_fundo.convert("RGBA").resize((W, W), Image.LANCZOS)
+        from eco3 import estatica_studio
+        art = estatica_studio(s=int(W * 0.66), k=1)
+        c.alpha_composite(art, (int((W - art.width) / 2), int((W - art.height) / 2 + W * 0.02)))
+    elif opcao in ("pipopop", "pipopop_fundo"):
         # PIPO em cima, POP embaixo com a Pipo branca no lugar do O, repetição em contorno
         larg = W * 0.74
         f, tr = ajustar_largura("PIPO", GROT, larg, tracking_em=0.01)
@@ -151,9 +158,16 @@ def perfil(tam, opcao, pal_nome="sol"):
             a = max(0.18, 1 - 0.3 * i)
             colar_mascara(c, c1, PRETO, ((W - c1.width) // 2, y1 - i * passo - esp), alpha=a)
             colar_mascara(c, c2, PRETO, ((W - c2.width) // 2, y2 + i * passo - esp), alpha=a)
-        colar_mascara(c, m1, PRETO, ((W - m1.width) // 2, y1))
         x2 = (W - m2.width) // 2
+        if opcao == "pipopop_fundo":
+            # como fundo, o nome fica todo em contorno para a arte da frente respirar
+            colar_mascara(c, c1, PRETO, ((W - c1.width) // 2, y1 - esp), alpha=0.85)
+            colar_mascara(c, c2, PRETO, ((W - c2.width) // 2, y2 - esp), alpha=0.85)
+            return c.resize((tam, tam), Image.LANCZOS).convert("RGB")
+        colar_mascara(c, m1, PRETO, ((W - m1.width) // 2, y1))
         colar_mascara(c, m2, PRETO, (x2, y2))
+        if opcao == "pipopop_fundo":
+            return c.resize((tam, tam), Image.LANCZOS).convert("RGB")
         # Pipo no lugar do O de POP
         f_o = f.getlength("P") + tr
         o_cx = x2 + f_o + f.getlength("O") / 2
