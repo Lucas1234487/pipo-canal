@@ -14,3 +14,4 @@ Frontão com a palavra LIBERTY no lugar do Senado romano (trocado por desenho de
 - O cartaz de Hogarth fica um pouco mole no zoom (imagem de 1686 px), mas dá para ler.
 - O painel pequeno de Carlos IX mostra um homem adulto com barba; o retrato grande é uma gravura datada de 1569, cinco anos depois do édito.
 - Sem avaliação do Gemini.
+- Faixa EN: 70 falas nos mesmos instantes da PT, nenhuma passa da janela; mesma trilha.
