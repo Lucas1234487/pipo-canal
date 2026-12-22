@@ -78,9 +78,10 @@ def quadro(t, s=360, k=2, estatico=False):
             m = s_.resize((max(1, int(s_.width * esc)), max(1, int(s_.height * esc))), Image.LANCZOS)
             cheia = dil(m, esp)
             ln = ImageChops.subtract(cheia, m)
-            off = (1 - e) * W * 0.42
-            a = (0.15 + 0.35 * e) * (1 - ease_in((u - 0.85) / 0.15))
-            ecos.append((i, colar(W, ln, cx, cy + off), colar(W, cheia, cx, cy + off), a))
+            off = (1 - e) * W * 0.40          # vem na diagonal, de baixo e de trás (canto inferior direito)
+            a = (0.45 + 0.50 * e) * (1 - ease_in((u - 0.85) / 0.15))
+            ox, oy = cx + off * 0.80, cy + off * 0.80
+            ecos.append((i, colar(W, ln, ox, oy), colar(W, cheia, ox, oy), a))
 
     # ---------- frente
     frente_sil = frente_corpo = frente_laco = None
@@ -136,7 +137,7 @@ def quadro(t, s=360, k=2, estatico=False):
             traco = traco.point(lambda v: int(v * a))
             sombra = sombra.point(lambda v: int(v * a))
         c.alpha_composite(massa(sombra, PRETO))
-        c.alpha_composite(massa(traco, BRANCO))
+        c.alpha_composite(massa(traco, AMARELO))
 
     # ---------- estouro: anel em retícula, raios e pipoquinhas voando
     tb = (t - T_POP) / 0.38
@@ -237,13 +238,27 @@ def estatica_studio(s=600, k=2):
     sm, dm, lm = mascaras(W * 0.86)
     ang = -20
     sm, dm, lm = [m.rotate(ang, resample=Image.BICUBIC, expand=True) for m in (sm, dm, lm)]
-    ex, ey = W * 0.64, W * 0.46
+    ex, ey = W * 0.60, W * 0.42
     esp_s, esp_d, laco = colar(W, sm, ex, ey), colar(W, dm, ex, ey), colar(W, lm, ex, ey)
+    smb = sm.point(lambda v: 255 if v > 127 else 0).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.MinFilter(9))
+    e_esp = max(3, int(W * 0.010))
+    ecos = [colar(W, smb, ex + W * 0.075 * i, ey + W * 0.075 * i) for i in (1, 2)]
+    tapa = dil(esp_s, int(W * 0.018))
+    pip_pre = dil(colar(W, sil_mask(W * 0.50), W * 0.31, W * 0.60), int(W * 0.034))
+    tapa = ImageChops.lighter(tapa, pip_pre)
+    for i in (2, 1):
+        e = ecos[i - 1]
+        cont = ImageChops.subtract(dil(e, e_esp), e)
+        cont = ImageChops.subtract(cont, tapa)
+        if i == 2:
+            cont = ImageChops.subtract(cont, dil(ecos[0], e_esp))
+        c.alpha_composite(massa(dil(cont, int(W * 0.006)), PRETO))
+        c.alpha_composite(massa(cont, AMARELO))
     c.alpha_composite(massa(dil(esp_s, int(W * 0.018)), PRETO))
     c.alpha_composite(massa(esp_s, PRETO))
     c.alpha_composite(massa(esp_d, BRANCO))
     c.alpha_composite(massa(laco, AMARELO))
-    pip = colar(W, sil_mask(W * 0.50), W * 0.33, W * 0.62)
+    pip = colar(W, sil_mask(W * 0.50), W * 0.31, W * 0.60)
     ocl = dil(pip, int(W * 0.022))
     c.alpha_composite(massa(dil(ocl, int(W * 0.012)), PRETO))
     c.alpha_composite(massa(ocl, BRANCO))
