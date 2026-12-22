@@ -28,3 +28,6 @@ Archivo Expanded (grotesca larga), Space Grotesk, IBM Plex Mono, Playfair Displa
 
 ## Segunda coleção
 `/mnt/project-files/pipopop/loja/estampas_superlua/` (pasta do projeto): THEIA, da cena da batida que formou a Lua no longo de 23/12 (NASA PIA13347, domínio público). Com o ok do Lucas (22/12, 11:02: "pode agendar e subir tudo que sugeriu"), cadastrada na Uma Penca em 22/12 como camiseta (#509749, R$ 89,70), blusa de moletom (#509750, R$ 185,70) e caneca (#509751, R$ 60,70), as três com R$ 10 de lucro e esperando a aprovação da Uma Penca. A arte da caneca é própria (faixa de 2421x1122, `codigo/theia_caneca.py`).
+
+## Outros produtos (22/12)
+Com o ok do Lucas (22/12, "As duas"), as 4 estampas Aura entraram na Uma Penca também em pôster, ecobag, caneca e blusa de moletom (16 peças, R$ 10 de lucro e R$ 1 de doação cada, como a THEIA; moletom preto em AURA e HÉLIO, off-white em HALO e LUZ PRÓPRIA), todas aguardando aprovação em 22/12. A Uma Penca não oferece adesivo. Artes e código em `/mnt/project-files/pipopop/loja/produtos_extra/` (LEIA.md), com rascunhos para Colab55 e YouDraw.
