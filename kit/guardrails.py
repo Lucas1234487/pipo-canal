@@ -345,9 +345,11 @@ LIMITES_LONGO = {"duracao": (480.0, 630.0),
                  "tamanho_max_mb": 95.0,        # GitHub recusa arquivo > 100 MB
                  "tela": {"LH": (1920, 1080), "LC": (1920, 1080), "LK": (1080, 1920),
                           "LD": (1920, 1080), "LA": (1920, 1080), "L3": (1920, 1080), "LF": (1920, 1080)},
-                 "titulo_max": 100, "titulo_ideal": 70, "capitulos": (4, 6), "fontes_min": 4}
+                 "titulo_max": 100, "titulo_ideal": 70, "capitulos": (4, 6),
+                 # 22/12 (Lucas, resposta 10a): 3 fontes por ponto na PAUTA; no roteiro, 2 por fato quando o fatos.md é numerado; senão 4 no total
+                 "fontes_por_fato": 2, "fontes_min": 4}
 _SUF = r"L(?:[HCK]|D|A|3|F)"
-ROTATIVIDADES = ("alta", "normal")   # 19/12 (R27, R28): alta = cortes em até 3 dias; normal = em até 7
+ROTATIVIDADES = ("alta", "normal")   # 19/12 (R27, R28): alta = cortes em até 3 dias; normal = até +6 (kit/cortes.py PRAZO)
 
 
 def eh_longo(pasta):
@@ -400,6 +402,34 @@ def checa_longo_semana(R, pasta):
         R.ok("longo_semana", f"longo {slot[1]} no dia certo; {len(outros) + 1} de {MAX_LONGOS_SEMANA} na semana")
 
 
+_LINK = r"https?://[^\s)>\]]+"
+
+
+def fontes_por_fato(texto):
+    """[(rótulo do fato, nº de links distintos)] de um fatos.md numerado ("1." / "2)" no começo da linha, ou "## " por fato).
+    Lista vazia quando não dá para contar por fato (texto corrido ou lista solta)."""
+    blocos, atual = [], None
+    for l in texto.splitlines():
+        m = re.match(r"\s*(?:(\d+)[.)]\s|#{2,4}\s+(.+))", l)
+        if m:
+            atual = [(m.group(1) or m.group(2) or "").strip()[:40], set()]
+            blocos.append(atual)
+        if atual is not None:
+            atual[1].update(re.findall(_LINK, l))
+    return [(r, len(ls)) for r, ls in blocos] if len(blocos) >= 2 else []
+
+
+def checa_fontes_longo(R, texto, por_fato=2, minimo=4):
+    fatos = fontes_por_fato(texto)
+    if fatos:
+        poucos = [f"{r} ({n})" for r, n in fatos if n < por_fato]
+        (R.falha if poucos else R.ok)("fontes", f"fatos com menos de {por_fato} links: {', '.join(poucos[:6])}" if poucos
+                                      else f"{len(fatos)} fatos, todos com {por_fato}+ links")
+        return
+    n = len(set(re.findall(_LINK, texto)))
+    (R.ok if n >= minimo else R.falha)("fontes", f"{n} links em fatos.md (mín {minimo} no longo; numere os fatos para contar {por_fato} por fato)")
+
+
 def checa_rotatividade(R, pasta, meta):
     """19/12 (R27, R28): todo longo da grade nova grava meta.rotatividade = "alta" | "normal"; define o prazo dos cortes."""
     rot = str((meta or {}).get("rotatividade") or "").strip().lower()
@@ -409,7 +439,7 @@ def checa_rotatividade(R, pasta, meta):
     nome = os.path.basename(os.path.normpath(pasta))
     novo = nome[:10] >= GRADE4_DESDE or not re.match(r"\d{4}-\d{2}-\d{2}", nome)
     (R.falha if novo else R.aviso)("rotatividade", f"meta.json sem 'rotatividade' válida ({rot or 'vazia'}): use alta ou normal "
-                                                    "(alta: cortes em até 3 dias; normal: em até 7)")
+                                                    "(alta: cortes em até +3 dias; normal: até +6)")
 
 
 def arquivos_longo(pasta, meta):
@@ -467,13 +497,13 @@ def checa_som_pipo(R, pasta):
 
 
 def checa_idioma_pt(R, pasta, meta):
-    """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos."""
+    """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio (longo e shorts)."""
     m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
     if not m or m.group(1) < idioma.VOLTA_PT:
         return
     lg = str((meta or {}).get("lang_audio") or "").lower()
     if lg.startswith("en"):
-        R.falha("idioma", "lang_audio = en: desde 20/12 o vídeo nasce em português em todas as redes; inglês só como faixa de áudio dos longos (Lucas 19/12)")
+        R.falha("idioma", "lang_audio = en: desde 20/12 o vídeo nasce em português em todas as redes; inglês só como faixa de áudio, no longo e nos shorts (Lucas 19/12)")
     elif lg == "pt":
         R.ok("idioma", "português")
     else:
@@ -482,7 +512,7 @@ def checa_idioma_pt(R, pasta, meta):
 
 def checa_longo(pasta, R=None):
     """Portão do longo. Mesmo espírito do `checa` dos shorts (veto, arquivos, vídeo, meta, fontes, idioma), com os números do longo:
-    16:9 1920x1080 (compilado 1080x1920), 8 a 12 min, <= 95 MB, 4 a 6 capítulos, licenças da mídia pronta validadas, decupagem de longo válida."""
+    16:9 1920x1080 (compilado 1080x1920), 8 a 10,5 min (480 a 630 s), <= 95 MB, 4 a 6 capítulos, licenças da mídia pronta validadas, decupagem de longo válida."""
     R = R or Res()
     tipo = _tipo_longo(pasta); L = LIMITES_LONGO
     checa_longo_semana(R, pasta)
@@ -584,12 +614,11 @@ def checa_longo(pasta, R=None):
             R.aviso("horario", f"não entendi '{h}'")
     else:
         R.falha("horario", "sem horário no meta.json (o longo tem slot fixo)")
-    # fontes (H e C: não ficção; 2 por fato central, mínimo geral)
+    # fontes (22/12, Lucas 10a): 2 links por fato no roteiro quando der para contar por fato; senão 4 no total
     fp = os.path.join(pasta, "fatos.md")
     if os.path.exists(fp):
-        n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp, encoding="utf-8").read())))
-        (R.ok if n >= L["fontes_min"] else R.falha)("fontes", f"{n} links em fatos.md (mín {L['fontes_min']} no longo)")
-    # decupagem de longo (capítulos 4 a 6, colados, 8 a 12 min, cast, Pipo com arco, cortes marcados)
+        checa_fontes_longo(R, open(fp, encoding="utf-8").read(), L["fontes_por_fato"], L["fontes_min"])
+    # decupagem de longo (capítulos 4 a 6, colados, 8 a 10,5 min, cast, Pipo com arco, cortes marcados; 22/12: LD/LA/L3/LF com 6 cortes candidatos)
     try:
         import decupagem as _dc
         df, dw, do = _dc.valida_longo(pasta)
@@ -616,8 +645,10 @@ def checa_longo(pasta, R=None):
             if not erros:
                 R.ok("licencas", f"{len(_lic.carrega(pasta))} item(ns) com licença permitida")
                 cred = _lic.bloco_creditos(_lic.carrega(pasta))
-                if any(_lic.normaliza(i.get("licenca") or "").startswith("CC-BY") for i in _lic.carrega(pasta)) and "Credits:" not in desc:
-                    R.falha("licencas_credito", "há item CC BY mas a descrição do meta.json não tem o bloco 'Credits:' (python3 kit/licencas.py creditos <pasta>)")
+                if any(_lic.exige_credito(i) for i in _lic.carrega(pasta)) and "Credits:" not in desc:
+                    R.falha("licencas_credito", "há item CC BY ou foto de notícia mas a descrição do meta.json não tem o bloco 'Credits:' (python3 kit/licencas.py creditos <pasta>)")
+                for w in _lic.avisos(_lic.carrega(pasta)):
+                    R.aviso("licencas", w)
         elif usa_midia:
             R.falha("licencas", "a decupagem usa `midia` mas não há licencas.json (kit/licencas.py adicionar)")
         else:
@@ -630,7 +661,7 @@ def checa_longo(pasta, R=None):
         try:
             import contrato_roteiro as _cr
             R_ = json.load(open(rp, encoding="utf-8"))
-            cf, cw, co = _cr.checa(R_, None, tipo[-1], "en" if idioma.nasce_en(pasta, meta) else "pt")
+            cf, cw, co = _cr.checa(R_, None, tipo[-1] if tipo in ("LH", "LC") else "", "en" if idioma.nasce_en(pasta, meta) else "pt")
             for x in cf:
                 R.falha("contrato_longo", x[:200])
             for x in cw:
@@ -765,6 +796,80 @@ def checa_bloco_idioma(R, pasta, meta):
         R.falha("experimento_idioma", f'{m.group(1)} é dia de bloco PT do E-IDIOMA: grave meta.experimento_idioma = "pt" (está {v!r})')
 
 
+FONTES_SHORT = 2   # 22/12 (Lucas 10a): 2 por fato no roteiro; 3 por ponto fica na pauta
+
+
+def checa_proveniencia_short(R, pasta):
+    """Foto em short (22/12): aceita o mesmo que o longo, pelo kit/licencas.py. Fonte: WORK/licencas.json (formato do longo) ou
+    WORK/img/proveniencia.tsv (arquivo, título, autor, licença, url[, chave=valor ...]). Na TSV valem: PD/CC0/NASA (o de sempre),
+    banco grátis (Pexels, Pixabay, Unsplash, Coverr, Mixkit; com data=AAAA-MM-DD e licenca_url= ou licenca_texto=) e
+    foto de notícia com crédito (licença noticia_credito; com fonte= e autor ou veiculo=; AVISO de risco). Giphy, Tenor, busca do
+    Google e ESA continuam proibidos."""
+    import licencas as _lic
+    imgd = os.path.join(pasta, "img")
+    tem_foto = os.path.isdir(imgd) and any(f.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) for f in os.listdir(imgd))
+    lj = os.path.join(pasta, "licencas.json")
+    if os.path.exists(lj):
+        try:
+            itens = _lic.carrega(pasta)
+        except Exception as e:
+            R.falha("proveniencia", f"licencas.json ilegível: {e}")
+            return
+        erros = _lic.valida(itens)
+        for e in erros:
+            R.falha("proveniencia", e)
+        for w in _lic.avisos(itens):
+            R.aviso("proveniencia", w)
+        if not erros:
+            R.ok("proveniencia", f"{len(itens)} item(ns) em licencas.json")
+        return
+    if not tem_foto:
+        return
+    pv = os.path.join(imgd, "proveniencia.tsv")
+    if not os.path.exists(pv):
+        R.falha("proveniencia", "foto sem img/proveniencia.tsv (ou licencas.json) com licença")
+        return
+    erros, avisos, n = [], [], 0
+    for l in open(pv, encoding="utf-8").read().splitlines():
+        if not l.strip() or l.lstrip().startswith("#"):
+            continue
+        n += 1
+        e, w = _lic.valida_linha_tsv(l)
+        erros += e; avisos += w
+    for e in erros:
+        R.falha("proveniencia", e)
+    for w in avisos:
+        R.aviso("proveniencia", w)
+    if not n:
+        R.falha("proveniencia", "img/proveniencia.tsv vazio")
+    elif not erros:
+        R.ok("proveniencia", f"{n} foto(s) com licença registrada")
+
+
+def checa_grade_dia(R, pasta, meta, arq=None):
+    """22/12: piso de 2 shorts por dia (kit/cortes.py checa_grade). Ao checar um corte ou short extra, confere o dia dele na base
+    dados/cortes.jsonl. AVISO (não FALHA): o portão roda vídeo a vídeo e o dia ainda pode encher."""
+    nome = os.path.basename(os.path.normpath(pasta))
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_", nome)
+    corte = bool(re.search(r"_K\d+$", nome)) or (meta or {}).get("origem") == "corte" or bool((meta or {}).get("longo_pai"))
+    extra = (meta or {}).get("origem") == "extra" or not re.search(r"_[MHC]$", nome)
+    if not m or not (corte or extra):
+        return
+    try:
+        import cortes as _ct
+        from datetime import date as _date, timedelta as _td
+        dia = _date.fromisoformat(m.group(1))
+        f, _ = _ct.checa_grade(_ct.ler(arq or _ct.ARQ), dia - _td(days=dia.weekday()))
+    except Exception as e:
+        R.aviso("grade_dia", f"não consegui ler a grade de cortes: {type(e).__name__}: {e}")
+        return
+    do_dia = [x for x in f if x.startswith(m.group(1))]
+    if do_dia:
+        R.aviso("grade_dia", f"{do_dia[0]}: o dia ainda está abaixo do piso de shorts (kit/cortes.py checa_grade)")
+    else:
+        R.ok("grade_dia", f"{m.group(1)}: piso de 2 shorts no dia")
+
+
 def checa_estampa_em_cena(R, m):
     """19/12 (Lucas, chamada): "a estampa da camisa tem que sair diretamente no vídeo... só pra gente reaproveitar frame".
     Longo com estampa (meta.estampa) precisa dizer em que segundo a arte aparece em cena (meta.cena_estampa_s).
@@ -794,7 +899,7 @@ def checa(pasta, pilar=None):
         R.falha("semanal_reprovado", _motivo)
     nome = os.path.basename(os.path.normpath(pasta))
     if eh_longo(pasta):
-        return checa_longo(pasta, R)       # portão do longo (09/12): 16:9, 8 a 12 min, licenças, capítulos
+        return checa_longo(pasta, R)       # portão do longo (09/12): 16:9, 8 a 10,5 min, licenças, capítulos
     if pilar is None:
         m = re.search(r"_([MHC])$", nome)
         pilar = m.group(1) if m else "_"
@@ -889,6 +994,7 @@ def checa(pasta, pilar=None):
     checa_marca_clube(R, meta)          # 19/12: futebol liberado, escudo e rosto de jogador em arte não
     checa_idioma_pt(R, pasta, meta)     # 19/12: vídeo em português em todas as redes
     checa_corte_apos_longo(R, pasta, meta)
+    checa_grade_dia(R, pasta, meta)     # 22/12: piso de 2 shorts por dia (AVISO)
     checa_som_pipo(R, pasta)            # R80: tum, pim no 1º segundo de todo short
     texto = " ".join([tit, desc, com]).lower()
     for g in GENERICOS:
@@ -940,12 +1046,11 @@ def checa(pasta, pilar=None):
     else:
         R.aviso("quadro1", "sem cenas.json na pasta (copie para checar o quadro 1)")
 
-    # fatos: pilar C e H precisam de 2 fontes por fato central (pelo menos 2 links)
+    # fatos (22/12, Lucas: 3 fontes em tudo; era 2): pelo menos 3 links distintos em fatos.md, em todo short (corte e extra também)
     fp = os.path.join(pasta, "fatos.md")
     if os.path.exists(fp):
-        n = len(set(re.findall(r"https?://[^\s)>\]]+", open(fp, encoding="utf-8").read())))
-        if pilar in ("C", "H", "M"):
-            (R.ok if n >= 2 else R.falha)("fontes", f"{n} links em fatos.md (mín 2)")
+        n = len(set(re.findall(_LINK, open(fp, encoding="utf-8").read())))
+        (R.ok if n >= FONTES_SHORT else R.falha)("fontes", f"{n} links em fatos.md (mín {FONTES_SHORT})")
 
     # escada de melhoria (30/11): todo vídeo declara a melhoria sobre o anterior
     try:
@@ -1053,12 +1158,8 @@ def checa(pasta, pilar=None):
         if re.search(r"erro grave|fato errado|ofensiv", g, re.I) and not re.search(r"sem erro grave|nenhum erro grave|falso positivo", g, re.I):
             R.aviso("gemini_grave", "o Gemini citou erro grave: confirmar no qa_claude.md")
 
-    # foto real: proveniência
-    imgd = os.path.join(pasta, "img")
-    if os.path.isdir(imgd) and any(f.lower().endswith((".jpg", ".jpeg", ".png")) for f in os.listdir(imgd)):
-        pv = os.path.join(imgd, "proveniencia.tsv")
-        ok = os.path.exists(pv) and re.search(r"\b(cc0|pdm|public domain|dom[ií]nio p[uú]blico|nasa)\b", open(pv, encoding="utf-8").read(), re.I)
-        (R.ok if ok else R.falha)("proveniencia", "licença registrada" if ok else "foto sem proveniencia.tsv com licença livre")
+    # foto real: proveniência (22/12: os mesmos bancos do longo e foto de notícia com crédito, pelo kit/licencas.py)
+    checa_proveniencia_short(R, pasta)
     return R
 
 
@@ -1072,13 +1173,22 @@ def imprime(nome, R, js=False):
             print(f"  [{st}] {k}: {m}")
 
 
+def uso():
+    print(__doc__.strip())
+    sys.exit(2)
+
+
 if __name__ == "__main__":
+    if len(sys.argv) < 2 or "-h" in sys.argv or "--help" in sys.argv:
+        uso()
     a = [x for x in sys.argv[1:] if not x.startswith("-")]
     js = "--json" in sys.argv
     pil = None
     if "--pilar" in sys.argv:
         pil = sys.argv[sys.argv.index("--pilar") + 1]
         a = [x for x in a if x != pil]
+    if not a:
+        uso()
     if "--marca" in sys.argv:
         marca(a[0]); sys.exit(0)
     if "--todas" in sys.argv:

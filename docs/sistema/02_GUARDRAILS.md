@@ -1,4 +1,6 @@
-# 02. Guardrails do PipoPop (regras duras para Diretor, gerentes, organizadores, QA e Gemini)
+# 02. Guardrails do PipoPop (HISTÓRICO desde 22/12/2026)
+
+> **Substituído por `docs/diretor/ecossistema/REGRAS.md`.** Várias regras daqui caíram (temas proibidos, 3 pilares por dia, só CC0, Pipo protagonista, nenhum pedido no vídeo). Não use este arquivo para decidir nada.
 
 Atualizado em 24/11/2026 com as decisões do Lucas. Este arquivo vale acima de qualquer spec. Mudar uma regra daqui só com o Lucas.
 

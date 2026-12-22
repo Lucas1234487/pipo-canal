@@ -2,7 +2,8 @@
 Vale para os vídeos que NASCERAM EM PT (até 07/12). De 08 a 19/12 o mestre foi EN e a faixa adicional era a PT:
 kit/faixa_pt.py, que usa este mesmo código com os papéis trocados (main(W, "pt")).
 19/12 (Lucas): o vídeo volta a nascer em português. Desde 20/12 esta faixa EN é OBRIGATÓRIA nos LONGOS (guardrails
-checa_faixa_en_longo) e não se faz para shorts nem cortes: "inglês só como faixa de áudio dos longos no YouTube".
+checa_faixa_en_longo) e também nos shorts e cortes (19/12, 12:57: "vai para os shorts também, com certeza"; guardrails.checa
+cobra faixa_en.mp3 no short). Inglês só como faixa de áudio, no longo e nos shorts; o vídeo nasce em PT.
 
 Uso: python3 kit/faixa_en.py WORK        (saída 3 = alguma fala estoura a janela mesmo a 1,3x)
 Precisa de WORK/roteiro_en.json: {"voice": "en-US-AndrewMultilingualNeural", "rate": "+5%", "pitch": "+0Hz",

@@ -3,7 +3,8 @@
 VOLTA AO PORTUGUÊS (19/12, Lucas, 09:46): "Eu acho que pode ser tudo em português, o vídeo feito em português e a gente tem
 áudio em inglês, faixa de áudio em inglês, não o vídeo ser feito para inglês." Desde VOLTA_PT (20/12) o vídeo NASCE EM PT em todas
 as redes (YouTube, Instagram, Facebook): roteiro, fala, tela, título e descrição em PT, um upload.mp4 só. O inglês existe apenas
-como faixa de áudio adicional dos LONGOS no YouTube (kit/faixa_en.py -> faixa_en.mp3). Shorts e cortes não têm faixa EN.
+como faixa de áudio adicional no YouTube, no longo e nos shorts (kit/faixa_en.py -> faixa_en.mp3; 19/12, 12:57: "vai para os
+shorts também"). O corte gera a faixa junto; short sem faixa_en.mp3 é FALHA no guardrails.py.
 O E-IDIOMA (blocos PT/EN no YouTube) acabou em 19/12 por decisão do Lucas. O texto abaixo descreve o período EN (08 a 19/12):
 as pastas desse período continuam sendo lidas como nascidas em EN (nasce_en pela data).
 

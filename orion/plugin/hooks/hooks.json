@@ -1,5 +1,5 @@
 {
-  "description": "Ganchos do Órion do PipoPop. guard.py: modelos, orçamento de agentes, git (sem add amplo, commit -a, push forçado), segredos, buffer.py sem --pasta, vídeo da fila nunca se apaga, Chrome só pessoal e sem fechar aba de login, e-mail pergunta. regras.py: aposentar por contexto (60/70), lições na sessão, lembrete de veto e de reclamação. vivo.py: agentes ao vivo. Interpretador: python3 e, se faltar, python (Windows).",
+  "description": "Ganchos do Órion do PipoPop. guard.py: modelos, orçamento de agentes, git (sem add amplo, commit -a, push forçado), segredos, buffer.py sem --pasta, pasta da fila nunca se apaga (todo sufixo, cortes, a fila), commit só com a autoria do Lucas, e-mail/telefone/CPF fora do repo, Metricool pergunta, Chrome só pessoal e sem fechar aba de login, e-mail pergunta. regras.py: aposentar por contexto (60/70), lições na sessão, lembrete de veto e de reclamação. vivo.py: agentes ao vivo. Interpretador: python3 e, se faltar, python (Windows).",
   "hooks": {
     "PreToolUse": [
       {
@@ -48,6 +48,16 @@
           {
             "type": "command",
             "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" envio 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" envio",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*Metricool.*__(createScheduledPost|updateScheduledPost)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" metricool 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" metricool",
             "timeout": 10
           }
         ]

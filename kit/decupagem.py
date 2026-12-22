@@ -693,10 +693,27 @@ def valida_capitulos(ci):
     return F, A, O, caps
 
 
-def _cortes(ci, ordem):
-    """cortes_candidatos (item 20, docs/sistema/longos/cortes.md). ordem = {id do trecho: (índice global, inicio, fim)}."""
+CORTES_MIN_NOVO = 6                  # 19/12: cada longo marca 6 candidatos (5 publicados + 1 reserva; kit/cortes.py MARCADOS)
+TIPOS_CORTE_JOGO = ("quiz", "detetive")
+SUF_LONGO_NOVO = re.compile(r"_(LD|LA|L3|LF)$")
+
+
+def eh_corte_jogo(c):
+    """Candidato marcado como quiz ou detetive (R86): "quiz": {...} ou "tipo": "quiz" | "detetive"."""
+    return isinstance(c, dict) and (bool(c.get("quiz")) or bool(c.get("detetive")) or str(c.get("tipo") or "").lower() in TIPOS_CORTE_JOGO)
+
+
+def _cortes(ci, ordem, novo=False):
+    """cortes_candidatos (item 20, docs/sistema/longos/cortes.md). ordem = {id do trecho: (índice global, inicio, fim)}.
+    novo = longo da grade de 19/12 (pasta _LD/_LA/_L3/_LF): 22/12 exige 6 candidatos (FALHA) e avisa sem quiz/detetive (R86)."""
     F, A = [], []
     cs = ci.get("cortes_candidatos")
+    if novo:
+        n = len(cs) if isinstance(cs, list) else 0
+        if n < CORTES_MIN_NOVO:
+            F.append(f"cortes_candidatos: {n} marcado(s); o longo novo marca {CORTES_MIN_NOVO} (5 publicados + 1 reserva)")
+        if not (isinstance(cs, list) and any(eh_corte_jogo(c) for c in cs)):
+            A.append('nenhum corte candidato de quiz ou detetive (R86): marque um com "tipo": "quiz" ou "detetive"')
     if cs in (None, []):
         return F, A
     if not isinstance(cs, list):
@@ -760,7 +777,7 @@ def valida_longo(pasta):
                 if t["id"] in ordem:
                     F.append(f"{pre}: id de trecho '{t['id']}' repetido no longo")
                 ordem[t["id"]] = (k, t.get("inicio") or 0.0, t.get("fim") or 0.0); k += 1
-    fc, ac = _cortes(ci, ordem)
+    fc, ac = _cortes(ci, ordem, novo=bool(SUF_LONGO_NOVO.search(os.path.basename(os.path.normpath(pasta)))))
     F += fc; A += ac
     return F, A, O
 

@@ -1,4 +1,6 @@
-# Regras do ecossistema PipoPop (Lucas, 19/12/2026)
+# Regras do ecossistema PipoPop (Lucas, 19/12/2026) (HISTÓRICO desde 22/12)
+
+> **Substituído por `REGRAS.md` (nesta pasta), aprovado pelo Lucas em 22/12.** Este arquivo fica como registro de R01 a R87 e das falas de 18 e 19/12.
 
 Fonte: o texto literal do Lucas em `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md` ("anota tudo que eu estou falando. Tudo isso que eu estou falando é regra"). A lista R01 a R62 vem da análise `20_regras_e_frentes.md` (pasta `/mnt/project-files/pipopop/ecossistema/`), com as ambiguidades resolvidas pelas respostas dele das 04:03, 04:10 e 09:46. Exemplos do Lucas são piso, não pauta (R58).
 

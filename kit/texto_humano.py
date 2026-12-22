@@ -9,10 +9,14 @@ Duas camadas, calibradas nos nossos 14 roteiros e 14 descrições de 08 a 12/12:
 A abertura A2 ("não é X, é Y") é exceção conhecida: o detector conta como tique de IA, mas é a abertura de melhor
 retenção nos nossos dados (G2). Ela vale na 1ª fala; no resto do texto, evite o tique.
 
+Português (22/12, revisão das travas): o detector acima é do inglês. Para roteiro e meta em PT, checa_pt(texto) só AVISA
+(não trava): frases batidas de IA em português (IA_PT) e as marcas tipográficas do detector (travessão, aspas curvas...).
+
 Uso: python3 kit/texto_humano.py arquivo.txt [arquivo2.txt ...]   (0 = passa, 1 = trava)
      checa(texto) -> (falhas, avisos, notas)
+     checa_pt(texto, rotulo, falas=None) -> avisos
 """
-import json, os, sys
+import json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "antislop"))
@@ -39,6 +43,28 @@ def checa(texto, rotulo="texto"):
                     else "varie o tamanho das frases (uma curta, uma longa)")
             avisos.append(f"{rotulo}: {k.lower()} {res[k][0]:.0f}/100 ({res[k][1]}); {dica}")
     return falhas, avisos, notas
+
+
+# frases com cara de IA em português (22/12): AVISO. "você sabia" só conta abrindo uma fala.
+IA_PT = ("fascinante", "mergulhar", "é importante notar", "vale ressaltar", "no mundo de hoje", "em suma")
+_IA_PT = re.compile(r"\b(" + "|".join(re.escape(x) for x in IA_PT) + r")\b", re.I)
+_ABRE_IA_PT = re.compile(r"^\W*voc[eê] sabia\b", re.I)
+
+
+def checa_pt(texto, rotulo="texto", falas=None):
+    """Avisos de texto com cara de IA em português. `falas`: lista das falas, para achar fala que abre com 'você sabia'."""
+    avisos = []
+    achou = sorted({m.group(1).lower() for m in _IA_PT.finditer(texto or "")})
+    if achou:
+        avisos.append(f"{rotulo}: frase com cara de IA em português ({', '.join(achou)}); diga do jeito que você falaria")
+    abre = [i for i, f in enumerate(falas or []) if _ABRE_IA_PT.match(str(f or ""))]
+    if abre:
+        avisos.append(f"{rotulo}: fala {abre[0]} abre com 'você sabia' (tique de IA): comece no fato")
+    if (texto or "").strip():
+        res, _, _ = _d.run(texto, _LEX)
+        if res["FINGERPRINT"][0] < 100.0:
+            avisos.append(f"{rotulo}: marcas tipográficas de IA ({res['FINGERPRINT'][1]}); tire travessão, aspas curvas e reticências de 1 caractere")
+    return avisos
 
 
 def main(arqs):

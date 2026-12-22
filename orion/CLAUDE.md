@@ -14,7 +14,7 @@ Sessões do Órion são abertas nesta pasta (`orion/`). Os comandos do kit rodam
 
 ## O que vale sobre o quê
 1. A mensagem do Lucas nesta conversa.
-2. `docs/sistema/02_GUARDRAILS.md` (regras duras do canal).
+2. `docs/diretor/ecossistema/REGRAS.md` (regras do Lucas, versão única de 22/12; o `02_GUARDRAILS.md` é histórico).
 3. Este arquivo (como o Órion trabalha).
 4. `docs/sistema/` (ciclo, specs, crescimento, dados) e `docs/diretor/` (decisões, cadernos, handovers).
 
@@ -54,9 +54,9 @@ Detalhe e porquês: [ARQUITETURA.md](ARQUITETURA.md).
 | pergunta rápida | você mesmo, até ~5 chamadas |
 
 ## Regras inegociáveis (⚙ = guarda em `plugin/hooks/` reforça)
-- **As regras do canal mandam**: `docs/sistema/02_GUARDRAILS.md` inteiro. Nunca política, religião ou futebol (só a
-  exceção escrita do "Neymaro"); nunca fato falso; nunca conteúdo protegido de terceiros; Pipo aparece e estoura em todo
-  vídeo; piso mínimo antes de agendar.
+- **As regras do canal mandam**: `docs/diretor/ecossistema/REGRAS.md` inteiro (versão única aprovada pelo Lucas em 22/12):
+  nunca gasto, nunca fato falso, nunca conteúdo protegido sem licença, nunca "made for kids", commits só com a autoria do
+  Lucas ⚙, segredo, e-mail, telefone e CPF nunca no repo ⚙; piso mínimo antes de agendar.
 - **Nenhum vídeo é agendado sem `kit/guardrails.py <pasta>` = 0** ⚙ (`kit/buffer.py agendar` exige `--pasta`).
 - **Veto do Lucas é imediato**: "segura" vira `segurar.json` na pasta e, se já agendado, o vídeo sai do ar ou da fila.
 - **Segredos nunca no git nem no chat** ⚙: chaves ficam em `~/.pipo/` (chmod 600), lidas do Drive "PipoPop - segredos".

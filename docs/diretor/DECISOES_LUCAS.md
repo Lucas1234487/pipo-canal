@@ -32,3 +32,15 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 - A arte da estampa aparece no vídeo em algum momento, para reaproveitar frame (R48); o portão confere `meta.cena_estampa_s`.
 - O Diretor pesquisa e propõe o tema da semana (R67). Texto literal em docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md.
 - Pauta (12:48): o foco é o viral recente (fofoca, meme, acontecimento) como gancho, com conhecimento por trás; não fica só em mitologia e astronomia (R68).
+
+## 22/12/2026: revisão das regras (texto literal em `docs/diretor/pedidos_lucas/2026-12-22_revisao_regras.md`)
+- Vale acima de tudo `docs/diretor/ecossistema/REGRAS.md`, versão única; `regras.md` (R01 a R87) e `docs/sistema/02_GUARDRAILS.md` viram histórico.
+- Terror liberado. Pauta neutra; tema político que viralizar entra com o ponto de vista da direita.
+- Foto de notícia com crédito pode; mostrar rosto ou vídeo da pessoa, quando der, é melhor.
+- Cena final do corte: narrador fala, Pipo gesticula; chamadas: seguir e o produto do momento, sempre que houver produto ou amostra grátis.
+- No mínimo 1 estampa por vídeo, mais se houver mais cenas boas.
+- Duração do longo livre entre 8 e 10,5 min. Fontes: 3 por ponto na pauta, 2 por fato no roteiro.
+- O estouro da Pipo no fim continua junto do "tum, pim". Pipo "charmosa" aposentada.
+- Publicação: YouTube e Instagram pela API do Órion local, Buffer de reserva, Chrome por último.
+- Pauta Aura de 24 e 25/12 é exceção única; daqui em diante o produto vem depois do vídeo.
+- As 4 rotinas velhas (pautas, 2ª tentativa, vigia, semanal) ganham o texto novo de `docs/diretor/prompts/`.

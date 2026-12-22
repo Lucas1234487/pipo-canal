@@ -223,20 +223,33 @@ def test_R18_completo_passa_e_R26_dia_sem_2_cortes_falha(R):
 
 
 # 10 -----------------------------------------------------------------------------------------------------------
-def test_R27_corte_de_alta_no_4o_dia_falha_e_normal_no_7o_passa(R):
+def test_R27_corte_de_alta_no_4o_dia_falha_e_normal_no_6o_passa(R):
     R.post("2027-03-10_L", "youtube", "2027-03-10T09:00:00-03:00")
     R.meta("2027-03-10_L", {"formato": "longo", "rotatividade": "alta"})
     R.corte({"corte": "2027-03-14_K1", "longo": "2027-03-10_L", "status": "publicado"})
     R.post("2027-03-14_K1", "youtube", "2027-03-14T12:00:00-03:00")       # 4º dia depois do longo
     R.post("2027-03-06_L", "youtube", "2027-03-06T09:00:00-03:00")
     R.meta("2027-03-06_L", {"formato": "longo", "rotatividade": "normal"})
-    R.meta("2027-03-13_K2", {"origem": "corte", "longo_pai": "2027-03-06_L"})
-    R.post("2027-03-13_K2", "instagram", "2027-03-13T12:00:00-03:00")     # 7º dia: dentro do prazo normal
+    R.meta("2027-03-12_K2", {"origem": "corte", "longo_pai": "2027-03-06_L"})
+    R.post("2027-03-12_K2", "instagram", "2027-03-12T12:00:00-03:00")     # 6º dia: dentro do prazo normal (22/12: até +6)
     ctx = G.carregar(R.p)
     itens = G.regras(ctx, "2027-W10", datetime(2027, 3, 14, 21, 47), date(2027, 1, 4))
     r27 = {i[2].split()[0]: i[0] for i in _item(itens, "R27-R28")}
     assert r27["2027-03-10_L"] == "FALHA"
     assert r27["2027-03-06_L"] == "OK"
+
+
+def test_R27_corte_normal_no_7o_dia_falha(R):
+    """22/12: o prazo normal é +6 (igual ao kit/cortes.py PRAZO); o 7º dia já é atraso."""
+    assert G.PRAZO_CORTE == {"alta": 3, "normal": 6}
+    R.post("2027-03-06_L", "youtube", "2027-03-06T09:00:00-03:00")
+    R.meta("2027-03-06_L", {"formato": "longo", "rotatividade": "normal"})
+    R.meta("2027-03-13_K2", {"origem": "corte", "longo_pai": "2027-03-06_L"})
+    R.post("2027-03-13_K2", "instagram", "2027-03-13T12:00:00-03:00")     # 7º dia
+    ctx = G.carregar(R.p)
+    itens = G.regras(ctx, "2027-W10", datetime(2027, 3, 14, 21, 47), date(2027, 1, 4))
+    r27 = {i[2].split()[0]: i[0] for i in _item(itens, "R27-R28")}
+    assert r27["2027-03-06_L"] == "FALHA"
 
 
 # 11 -----------------------------------------------------------------------------------------------------------

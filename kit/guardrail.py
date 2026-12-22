@@ -63,7 +63,7 @@ ESTILO_ALIAS = {"dark": "dark", "animacao": "animacao", "animação": "animacao"
                 "3d": "3d", "curta": "curta"}
 EXTRA_DIAS = (0, 1, 3)               # seg, ter, qui: short extra em loop
 CORTES_DIA, CORTES_SEMANA = 2, 20
-PRAZO_CORTE = {"alta": 3, "normal": 7}
+PRAZO_CORTE = {"alta": 3, "normal": 6}   # 22/12: igual ao kit/cortes.py PRAZO (normal até +6; era 7)
 DURACAO_LONGO = (480.0, 630.0)       # 8:00 a 10:30 (19/12); a curta pode ser menor
 CHECKLIST = ("simetria", "proporcao", "alinhamento", "progressao_cenas", "progressao_temas")
 PAGAS = ("elevenlabs", "midjourney", "runway", "pika", "heygen", "synthesia", "sora", "kling", "suno pro", "canva pro", "epidemic")
@@ -465,7 +465,7 @@ def regras(ctx, w, agora, inicio):
     if not any(i[1] == "R33" for i in itens) and any(seg + timedelta(days=k) <= hoje for k in EXTRA_DIAS):
         add("OK", "R33", "short extra em seg, ter e qui")
 
-    # R27/R28: prazo de corte (alta 3 dias, normal 7) contado até o último corte; longos da semana passada e desta
+    # R27/R28: prazo de corte (alta 3 dias, normal 6) contado até o último corte; longos da semana passada e desta
     pais = {}
     for c in ctx["cortes"]:
         if c.get("longo") and c.get("corte"):

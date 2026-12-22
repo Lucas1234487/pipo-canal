@@ -1,0 +1,80 @@
+# Regras do PipoPop (versão única, 22/12/2026)
+
+Aprovada pelo Lucas em 22/12 (respostas 0 a 13 da revisão, `revisao_2212/relatorio.md` §3). Substitui: `regras.md` (R01 a R87), `docs/sistema/02_GUARDRAILS.md`, os "Pedidos do Lucas" de `PAUTAS.md` e as regras soltas em nucleo, juiz, specs e skills. O texto literal e o histórico ficam em `pedidos_lucas/` e no `regras.md` antigo, que vira arquivo.
+
+Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Diretor confere. (Pn) = resposta do Lucas à pergunta n da revisão de 22/12. Horas das falas em UTC, como no texto literal.
+
+## 0. Ordem de valor
+1. A palavra do Lucas mais recente, numa conversa.
+2. Este arquivo.
+3. `docs/sistema/longos/README.md` (como produzir longo e corte).
+4. O resto é manual de execução. Onde contradisser 1 a 3, vale 1 a 3 e o doc é corrigido na mesma semana.
+
+## 1. Nunca
+1. Gastar dinheiro, conta paga ou assinatura. Tudo grátis, sem exceção (04:03). [D]
+2. Fato falso ou exagerado como verdade. Hipótese é hipótese; ficção é declarada. [T fatos.md]
+3. Material protegido: personagem, logo, música, trecho de filme, série ou jogo, escudo de clube, rosto ou nome de jogador em miniatura e estampa. [T licencas.py, checa_marca_clube]
+4. Pessoa real exposta (pessoa privada, ou rosto e voz de alguém sem licença). Viral de pessoa pública: foto de notícia com crédito (fonte, autor e link) pode, e mostrar o rosto ou o vídeo dela, quando der, é melhor (P8). O portão avisa o risco de reivindicação de direitos.
+5. "Made for kids". Público: 18 anos que quer aprender e o de ~35 que se sente com 25. [T buffer.py]
+6. Senha, chave, e-mail, telefone ou documento no repo, no painel ou em mensagem. [T guard.py, a ampliar]
+7. Commit, PR ou comentário com autoria que não seja "Lucas Costa Oliveira" + noreply do GitHub, ou com Co-Authored-By, "Claude" ou "Generated with Claude Code". [T gancho de commit, a criar]
+8. Chrome do PC da EMS, ou digitar senha em site.
+
+## 2. O que o canal é
+1. Canal PipoPop, em português nas 3 redes; o YouTube leva faixa de áudio EN em todo vídeo, longo e short (09:46, 12:57). [T checa_idioma_pt, faixa EN = FALHA]
+2. Todo vídeo conta uma história (início, desenvolvimento, desfecho) e entrega pelo menos 1 conhecimento novo e verificável. [D]
+3. Tom sério e realista, nunca impróprio; estética clean. O clima segue o tema. [D]
+4. Temas livres: o filtro é "dá para contar como história com conteúdo relevante". Política, religião e futebol liberados (04:03). Não fomentar pauta de esquerda ou woke. A pauta é neutra; quando um tema político viralizar e entrar, o canal fala do ponto de vista da direita (P7). Terror liberado (P2).
+5. Foco é o canal. Loja, camiseta e e-book são marketing e nunca escolhem a pauta (12:46). A pauta Aura de 24 e 25/12 é exceção única; daqui em diante o produto vem depois do vídeo (P13).
+
+## 3. Grade
+1. 4 longos por semana às 11:00, 8 a 10,5 min (480 a 630 s): quarta dark (`_LD`), sexta animação séria (`_LA`), sábado 3D simples e bonito (`_L3`), domingo curta cinematográfico (`_LF`). [T LONGOS, LIMITES_LONGO] Dentro da faixa a duração é livre (P9).
+2. Shorts todo dia, sem exceção, no mínimo 2 por dia; meta 20 por semana. Acabaram os 3 shorts por dia gerados do nada. [T checa_grade, a ligar no portão]
+3. Todo longo marca 6 cortes e publica 5. Cada corte é trecho real do longo. Rotatividade alta: 2 no dia e o resto até +3; normal: 1 no dia e o resto até +6, 1 por dia. O 1º corte só depois do longo público. [T cortes.py]
+4. Segunda, terça e quinta: 1 short extra próprio, em loop, sem cena final. Pelo menos 1 por semana em formato quiz ou detetive (22/12). [T contrato_roteiro]
+5. Transição: até a base de cortes cobrir o piso, completa-se com short extra em loop. Sábado sem pipeline 3D pronta = 2D sério, até a data que o Diretor marcar no ESTADO. [D]
+
+## 4. Longo
+1. O longo é a peça principal; tudo deriva do documento-mãe `mae.md` (pauta, fatos, capítulos, cortes, arte, chamada, legenda). [D]
+2. Gancho nos primeiros segundos e pago até o fim; título e miniatura nascem com o roteiro. [T gancho.py]
+3. Cenas grandiosas, efeito no nível mais alto que der de graça: pelo menos 1 no começo e 1 no meio (`meta.cenas_grandiosas_s`). [T AVISO]
+4. Pelo menos 1 momento-quiz ABC entre os 6 cortes; detetive quando houver pista visual. Pista nunca é a aparência de uma pessoa; o narrador não induz ("você vai achar que é tal", 12/12). [T a criar]
+5. Dark: imagem e vídeo real de licença livre a maior parte do tempo (bancos liberados com URL, data e licença). [T licencas.py]
+6. Fontes: 3 por ponto na pesquisa de pauta; 2 por fato central no `fatos.md` (P10). [T guardrails.py]
+
+## 5. Corte (short que sai do longo)
+1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
+2. Na cena final o narrador fala e a Pipo gesticula (P3); chamadas: seguir e o produto do momento (P4). No Facebook nunca "curte/curtir" falado. Gancho e corpo sem verbo de pedido. [T fala_fb]
+3. Cita o produto sempre que houver produto ou amostra grátis ativa (P5). Sem produto, fica o seguir. [D]
+4. Todo corte aponta para o longo (vídeo relacionado no YouTube; fixado nas outras redes). [T a criar, AVISO]
+
+## 6. Pipo
+1. Mascote, sempre; nunca narradora; mantém o desenho (04:10). Sem bordão nem frase pronta. [T contrato_roteiro]
+2. Pequena, em segundo plano, como o Stan Lee: liga as peças, nunca protagonista. Pode ganhar a variação do estilo do tema. [D]
+3. Histórias paralelas dela costuram os vídeos da semana (arco_pipo.md). No dark e no curta, só abertura e fecho. [D]
+4. Assinatura sonora "tum, pim" (Q110_inv100_x1.5) no 1º segundo de todo short e quando ela aparece no fundo; no longo é opcional. [T compose.py, checa_som_pipo] O estouro do fim (pula + pisca + som "estouro") continua junto (P1). [T decupagem.py]
+5. A Pipo "charmosa" de 12/12 foi aposentada (P11).
+
+## 7. Pauta
+1. O Diretor pesquisa e propõe; o Lucas só entra em dúvida séria de tema ou roteiro (R67, R73).
+2. Ponto de partida = o que viralizou recentemente (fofoca, meme, notícia), como gancho para o conhecimento. Toda pauta registra viral, data da pesquisa e ponte. [T pauta.py, a criar]
+3. Tema que a pessoa já pensa: prova de que as pessoas falam, buscam ou brigam por isso (18/12). [D]
+4. Os vídeos da semana se respondem (real e mítico). [D]
+
+## 8. Loja e produtos
+1. Estampa sob demanda, sem estoque; dropshipping só depois da 1ª venda. [D]
+2. Estilo das estampas: streetwear com um pouco de bootleg (15:02). A estampa sai de um frame do próprio vídeo (`meta.cena_estampa_s`). No mínimo 1 estampa por vídeo; mais se houver mais cenas boas (P6). [T cena_estampa_s]
+3. A Pipo é detalhe minúsculo na camiseta; só uma linha própria é focada nela. [D]
+4. E-book: amostra grátis por comentário (pasta pública do Drive), completo pago, também na Amazon. [D]
+
+## 9. Publicação e voz
+1. YouTube pela API do Órion local e Instagram pela API da Meta; Buffer de reserva; Chrome por último (P12). Nunca publicar 2 vezes a mesma rede; nunca deixar vídeo sem registro em `agendado.json`. [T]
+2. Narração pelas vozes do edge, +8 de velocidade, roteiro escrito para a voz (grafia falada em `pronuncia.py`); Kokoro de reserva; misturar vozes entre vídeos pode. [T tts.py]
+3. Comentários: responder sem pedir o sim do Lucas, na voz do canal, em português; político igual aos outros. [D]
+
+## 10. Processo
+1. Tudo o que o Lucas fala, no chat ou em chamada, entra aqui no mesmo dia, com o texto literal em `pedidos_lucas/`. O que não ficar claro é perguntado antes de virar código.
+2. Antes de algo grande, todas as perguntas de uma vez, em lista. Durante a execução, o Diretor decide e segue.
+3. Exemplos do Lucas são piso, não pauta.
+4. Toda semana pelo menos 1 mudança registrada e o `guardrail.py` semanal diz se o canal melhorou.
+5. Rotinas: o texto de toda rotina é cópia de `docs/diretor/prompts/` e cita este arquivo como fonte. Mudou a regra, muda a rotina no mesmo dia.

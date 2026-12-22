@@ -85,14 +85,27 @@ def _falas(r):
     return out
 
 
-PALAVRAS_LONGO = (850, 1450)      # 12/12: 6 a 9 min a ~2,4 a 2,7 palavras/s (nucleo_longo LX2; calibrar com o 1º longo)
+PALAVRAS_LONGO = (1250, 1800)     # 22/12: 8 a 10,5 min (480 a 630 s, Lucas 19/12) a ~2,6 a 2,85 palavras/s; era 850 a 1450 (6 a 9 min)
+SUF_LONGO = r"L(?:[HCK]|D|A|3|F)"  # LH/LC/LK (grade antiga) e LD/LA/L3/LF (grade de 19/12)
+TIPOS_LONGO_NOVOS = ("LD", "LA", "L3", "LF")
 ABERTURA_LONGO_S = 10             # a promessa vem até 0:10 (LX1): ~28 palavras no máximo na 1ª fala + 2ª
 
 
 def eh_longo(pasta):
     """AAAA-MM-DD_LH | _LC | _LK (grade antiga), _LD | _LA | _L3 | _LF (grade de 19/12), ou pasta com capitulos.json (09/12).
     Os shorts nunca passam por aqui."""
-    return bool(re.search(r"_L(?:[HCK]|D|A|3|F)$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+    return bool(re.search(r"_" + SUF_LONGO + r"$", os.path.basename(os.path.normpath(pasta)))) or os.path.exists(os.path.join(pasta, "capitulos.json"))
+
+
+def tipo_longo(pasta):
+    """Sufixo do longo (LH, LC, LK, LD, LA, L3, LF). Pasta sem sufixo (só capitulos.json): "L" (genérico, nunca cobrado como pilar H)."""
+    m = re.search(r"_(" + SUF_LONGO + r")$", os.path.basename(os.path.normpath(pasta)))
+    return m.group(1) if m else "L"
+
+
+def pilar_do_longo(tipo):
+    """Pilar que as regras de short herdam: só os longos antigos LH/LC carregam pilar (H/C). Os novos e o genérico, nenhum ("")."""
+    return tipo[-1] if tipo in ("LH", "LC") else ""
 
 
 def checa_longo(pasta):
@@ -103,7 +116,7 @@ def checa_longo(pasta):
     if not os.path.exists(rp):
         return ["sem roteiro.json"], [], []
     r = json.load(open(rp, encoding="utf-8"))
-    tipo = (re.search(r"_(L[HCK])$", os.path.basename(os.path.normpath(pasta))) or [None, "LH"])[1]
+    tipo = tipo_longo(pasta)
     lang = "en" if idioma.nasce_en(pasta, {}, r) else "pt"
     RG = REGRAS[lang]
     falas = _falas(r)
@@ -112,7 +125,7 @@ def checa_longo(pasta):
     oks.append(f"longo {tipo}, idioma do roteiro: {lang}")
     cp = os.path.join(pasta, "cenas.json")
     cenas = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else None
-    cf, cw, co = contrato_roteiro.checa(r, cenas, tipo[-1], lang)      # com contrato_longo desvia para checa_longo
+    cf, cw, co = contrato_roteiro.checa(r, cenas, pilar_do_longo(tipo), lang)      # com contrato_longo desvia para checa_longo
     falhas += cf; avisos += cw; oks += co
     f0 = falas[0].strip()
     if f0.lower().startswith(RG["proibido_inicio"]):
@@ -121,9 +134,12 @@ def checa_longo(pasta):
     (avisos if prom > 40 else oks).append(f"promessa nas 2 primeiras falas: {prom} palavras (~{prom / 2.8:.0f} s; a promessa tem que caber em {ABERTURA_LONGO_S} s)")
     tot = sum(len(x.split()) for x in falas)
     lo, hi = PALAVRAS_LONGO
-    (oks if lo <= tot <= hi else falhas).append(f"{tot} palavras na fala ({lo} a {hi} para 8 a 12 min)")
+    (oks if lo <= tot <= hi else falhas).append(f"{tot} palavras na fala ({lo} a {hi} para 8 a 10,5 min, 480 a 630 s)")
     if any(m in falas[-1].lower() for m in RG["fecho_morto"]):
         falhas.append("fecho morto na última fala (subscribe/bye): a tela final aponta o próximo vídeo")
+    if lang == "pt":
+        import texto_humano as _th
+        avisos += _th.checa_pt(" ".join(falas), "fala", falas)
     if lang == "en":
         for campo, lg in (("voz", "en"), ("voz_pt", "pt")):
             v = r.get(campo) or (r.get("voice") if campo == "voz" else None)
@@ -134,7 +150,7 @@ def checa_longo(pasta):
             else:
                 oks.append(f"{campo}: {v}")
     import pauta as _pauta
-    pf, pw, po = _pauta.checa_roteiro(r, tipo[-1] if tipo[-1] in "HC" else "H")
+    pf, pw, po = _pauta.checa_roteiro(r, pilar_do_longo(tipo) or tipo)    # longo novo: pauta não é cobrada como pilar H
     falhas += pf; avisos += pw; oks += po
     if os.path.exists(os.path.join(pasta, "capitulos.json")):
         df, dw, do = decupagem.checa_pasta(pasta)
@@ -184,8 +200,16 @@ def checa(pasta, pilar=None):
     if RG["parte"].search(" ".join(falas[:2]).lower()):
         falhas.append("'parte N' falado nos primeiros segundos (lição 29/11): só pequeno na tela")
     abertura = " ".join(falas[:2])
+    # 22/12: os pilares M/C/H acabaram. Corte de longo (roteiro com "corte_de" ou pasta _K<n>) não tem a regra de 2ª pessoa;
+    # short extra (pasta sem pilar M/C/H) só recebe AVISO; as pastas _M/_C/_H antigas seguem como eram.
+    nome = os.path.basename(os.path.normpath(pasta))
+    corte = bool(r.get("corte_de")) or bool(re.search(r"_K\d+$", nome)) or meta.get("origem") == "corte"
     if RG["segunda"].search(abertura):
         oks.append("2ª pessoa na abertura")
+    elif corte:
+        oks.append("corte de longo: sem a regra de 2ª pessoa na abertura")
+    elif pilar not in ("M", "C", "H"):
+        avisos.append("short extra sem 2ª pessoa na abertura (seu/sua/você): ajuda a reter, mas não trava")
     elif pilar in ("C", "M"):
         falhas.append("C/M sem 2ª pessoa na abertura (seu/sua/você; you/your): fale do corpo, da casa ou da família DE QUEM ASSISTE")
     else:
@@ -215,10 +239,14 @@ def checa(pasta, pilar=None):
     falhas += sf; avisos += sw; oks += so
     # texto com cara de gente (11/12, kit/texto_humano.py): trava vocabulário/marcas de IA; avisa especificidade e ritmo
     import texto_humano as _th
+    _txt_meta = " ".join(str(meta.get(k) or "") for k in ("titulo", "descricao", "comentario_fixado"))
     if lang == "en":
-        for rot, txt in (("fala", " ".join(_falas(r))), ("meta", " ".join(str(meta.get(k) or "") for k in ("titulo", "descricao", "comentario_fixado")))):
+        for rot, txt in (("fala", " ".join(_falas(r))), ("meta", _txt_meta)):
             tf, tw, _ = _th.checa(txt, rot)
             falhas += tf; avisos += tw
+    else:   # 22/12: em português também, só AVISO (lista PT curta + marcas tipográficas)
+        avisos += _th.checa_pt(" ".join(falas), "fala", falas)
+        avisos += _th.checa_pt(_txt_meta, "meta")
     # virada para o inglês (07/12): vozes escolhidas pelo roteirista; texto de tela com as duas línguas
     if lang == "en":
         for campo, lg in (("voz", "en"), ("voz_pt", "pt")):

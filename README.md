@@ -4,7 +4,7 @@ Canal de vídeos curtos (YouTube Shorts @pipopo.88, Instagram Reels @pipo.pop88,
 
 ## Comece aqui (qualquer agente)
 1. `docs/sistema/00_LEIA_PRIMEIRO.md` (índice de tudo)
-2. `docs/sistema/02_GUARDRAILS.md` (o que nunca, o que sempre, piso de qualidade)
+2. `docs/diretor/ecossistema/REGRAS.md` (as regras do Lucas, versão única de 22/12; vale acima de tudo)
 3. `docs/sistema/ARQUITETURA.md` (o mapa: peças, fluxo do dia, dados, publicação)
 4. O briefing/spec do seu papel em `docs/sistema/specs/` + o seu caderno em `docs/diretor/cadernos/`
 5. Diretor: o último handover em `docs/diretor/handovers/` e `docs/diretor/DECISOES_LUCAS.md`

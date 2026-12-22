@@ -25,7 +25,7 @@ def _pasta(nome="2026-12-11_LH", dur=500, res=(1920, 1080), com_midia=False, lic
             "formato": "longo", "lang_audio": "en", "horario_sugerido": "2026-12-15T11:00:00-03:00", "titulo_pt": "Como um marinheiro venceu o gelo", "descricao_pt": "A história...\n#PipoPop #historia #conto",
             "estilo": "x"}
     json.dump(meta, open(os.path.join(d, "meta.json"), "w", encoding="utf-8"))
-    open(os.path.join(d, "fatos.md"), "w").write("\n".join(f"- fato https://exemplo.org/{i}" for i in range(5)))
+    open(os.path.join(d, "fatos.md"), "w").write("\n".join(f"- fato https://exemplo.org/{i}" for i in range(4)))   # 22/12: 4 links (2 por fato no roteiro)
     open(os.path.join(d, "qa_claude.md"), "w").write("APROVA")
     return d
 
@@ -108,7 +108,7 @@ def test_gancho_longo_checa_roteiro():
          "contrato_longo": {"tipo": "oH", "genero": "true-story-long", "capitulos_ligados": True, "short_origem": None, "narrador": "en-US-AndrewMultilingualNeural",
                             "proximo_longo": "The map that lied", "loop_grande": "Did he make it home?", "promessa_0_10": "He walked out alive"},
          "pauta": {"tema": "x", "tendencia": {"fonte": "y", "sinal": "z"}, "atencao": {}},
-         "lines": [{"text": "In 1911 a man walked out of the ice alive."}, {"text": " ".join(["word"] * 1200)}]}
+         "lines": [{"text": "In 1911 a man walked out of the ice alive."}, {"text": " ".join(["word"] * 1400)}]}
     json.dump(r, open(os.path.join(d, "roteiro.json"), "w"))
     f, a, o = GA.checa(d)
     assert not any("palavras na fala" in x for x in f), f
@@ -117,7 +117,7 @@ def test_gancho_longo_checa_roteiro():
     f, a, o = GA.checa(d)
     assert any("palavras na fala" in x for x in f)
     r["lines"][0]["text"] = "Did you know that something happened."
-    r["lines"][1]["text"] = " ".join(["word"] * 1200)
+    r["lines"][1]["text"] = " ".join(["word"] * 1400)
     json.dump(r, open(os.path.join(d, "roteiro.json"), "w"))
     assert any("abertura morta" in x for x in GA.checa(d)[0])
     r["lines"].append({"text": "Subscribe for more"}); json.dump(r, open(os.path.join(d, "roteiro.json"), "w"))

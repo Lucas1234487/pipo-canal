@@ -37,8 +37,22 @@ def decisao(r):
     return ((r or {}).get("hookSpecificOutput") or {}).get("permissionDecision") or "allow"
 
 
-def shell(cmd, env):
-    return decisao(rodar("guard.py", "shell", {"tool_name": "Bash", "tool_input": {"command": cmd}}, env))
+def shell(cmd, env, cwd=None):
+    ev = {"tool_name": "Bash", "tool_input": {"command": cmd}}
+    if cwd:
+        ev["cwd"] = cwd
+    return decisao(rodar("guard.py", "shell", ev, env))
+
+
+def repo_git(pasta, email="Lucas1234487@users.noreply.github.com", nome="Lucas Costa Oliveira"):
+    """Repositório git de teste com identidade LOCAL (o gancho de commit lê git config user.email/user.name)."""
+    os.makedirs(pasta, exist_ok=True)
+    subprocess.run(["git", "init", "-q", pasta], check=True, capture_output=True)
+    if email is not None:
+        subprocess.run(["git", "-C", pasta, "config", "--local", "user.email", email], check=True)
+    if nome is not None:
+        subprocess.run(["git", "-C", pasta, "config", "--local", "user.name", nome], check=True)
+    return pasta
 
 
 def esperar(nome, obtido, esperado):
@@ -56,9 +70,10 @@ def _(env, raiz):
 
 @caso("git_commit_a_e_push_forcado_negam")
 def _(env, raiz):
-    esperar("commit -am", shell('git commit -am "x"', env), "deny")
-    esperar("commit -m", shell('git commit -m "handover 0030: órion"', env), "allow")
-    esperar("commit --amend", shell("git commit --amend --no-edit", env), "allow")
+    repo = repo_git(os.path.join(raiz, "repo_ok"))
+    esperar("commit -am", shell('git commit -am "x"', env, repo), "deny")
+    esperar("commit -m", shell('git commit -m "handover 0030: órion"', env, repo), "allow")
+    esperar("commit --amend", shell("git commit --amend --no-edit", env, repo), "allow")
     for c in ["git push -f origin main", "git push --force-with-lease origin fila", "git push origin +main"]:
         esperar(c, shell(c, env), "deny")
     esperar("push normal", shell("git pull --rebase && git push origin main", env), "allow")
@@ -82,6 +97,9 @@ def _(env, raiz):
 def _(env, raiz):
     esperar("sem pasta", shell("python3 kit/buffer.py agendar --video fila/2026-12-06_C/upload.mp4", env), "deny")
     esperar("com pasta", shell("python3 kit/buffer.py agendar --pasta fila/2026-12-06_C --video x.mp4", env), "allow")
+    esperar("windows sem pasta", shell(r"python kit\buffer.py agendar --video fila\2026-12-06_C\upload.mp4", env), "deny")
+    esperar("windows sem pasta 2", shell(r"py .\kit\buffer.py agendar", env), "deny")
+    esperar("windows com pasta", shell(r"python kit\buffer.py agendar --pasta fila\2026-12-06_C", env), "allow")
 
 
 @caso("apagar_video_da_fila_nega")
@@ -90,6 +108,75 @@ def _(env, raiz):
         esperar(c, shell(c, env), "deny")
     esperar("frames", shell("rm -rf fila/2026-12-05_H/frames", env), "allow")
     esperar("tmp", shell("rm -rf /tmp/claude-0/heavy", env), "allow")
+
+
+@caso("apagar_qualquer_pasta_da_fila_nega")
+def _(env, raiz):
+    for c in ["rm -rf fila/2026-12-23_LD", "rm -rf fila/2026-12-25_LA", "rm -rf ./fila/2026-12-26_L3/", "rm -rf fila/2026-12-27_LF",
+              "rm -rf fila/2026-12-09_LC", "rm -rf fila/2026-12-11_LH", "rm -rf fila/2026-12-14_LK", "rm -rf fila/2026-12-23_K3",
+              "rm -rf fila/2026-12-22_X", "rm -rf fila", "rm -rf fila/", "rm -rf fila/*", "rm -rf fila/2026-*",
+              "git rm -r fila/2026-12-23_LD", "git -C fila rm -r 2026-12-23_K1", r"Remove-Item -Recurse fila\2026-12-23_LD",
+              "rm fila/2026-12-23_K1/corte.json", "find fila -name x -delete",
+              "python3 -c \"import shutil; shutil.rmtree('fila/2026-12-23_LD')\"",
+              "python -c \"import os; os.remove('fila/2026-12-23_LA/upload.mp4')\""]:
+        esperar(c, shell(c, env), "deny")
+    for c in ["rm -rf fila/2026-12-23_LD/frames", "rm -rf fila/2026-12-23_K1/tmp", "python3 -c \"import shutil; shutil.rmtree('/tmp/x')\"",
+              "rm -rf episodios/ep020/frames"]:
+        esperar(c, shell(c, env), "allow")
+
+
+@caso("commit_autoria_so_do_lucas")
+def _(env, raiz):
+    ok = repo_git(os.path.join(raiz, "repo_ok"))
+    esperar("normal", shell('git commit -m "fila: 2026-12-23_LD"', env, ok), "allow")
+    esperar("co-authored", shell('git commit -m "x\n\nCo-Authored-By: Claude <noreply@anthropic.com>"', env, ok), "deny")
+    esperar("generated", shell('git commit -m "x" -m "Generated with [Claude Code](https://claude.com/claude-code)"', env, ok), "deny")
+    esperar("heredoc", shell("git commit -m \"$(cat <<'EOF'\nx\n\nCo-authored-by: Claude <noreply@anthropic.com>\nEOF\n)\"", env, ok), "deny")
+    msg = os.path.join(ok, "msg.txt")
+    with open(msg, "w", encoding="utf-8") as f:
+        f.write("x\n\nCo-Authored-By: alguém\n")
+    esperar("-F arquivo", shell("git commit -F msg.txt", env, ok), "deny")
+    esperar("--author claude", shell('git commit --author="Claude <noreply@anthropic.com>" -m x', env, ok), "deny")
+    esperar("-c user.email", shell('git -c user.email=outra@empresa.example.com commit -m x', env, ok), "deny")
+    errado = repo_git(os.path.join(raiz, "repo_errado"), email="lucas@empresa.example.com")
+    esperar("email local errado", shell('git commit -m "x"', env, errado), "deny")
+    esperar("cd + email errado", shell(f'cd {errado} && git commit -m "x"', env, ok), "deny")
+    nome = repo_git(os.path.join(raiz, "repo_nome"), nome="Claude")
+    esperar("nome errado", shell('git commit -m "x"', env, nome), "deny")
+
+
+@caso("email_telefone_cpf_no_repo_nega")
+def _(env, raiz):
+    def w(caminho, texto):
+        ev = {"tool_name": "Write", "tool_input": {"file_path": caminho, "content": texto}}
+        return decisao(rodar("guard.py", "escrita", ev, env))
+    arq = os.path.join(raiz, "docs", "x.md")
+    arroba = "@"
+    esperar("email", w(arq, "fale com lucas" + arroba + "gmail.com"), "deny")
+    esperar("email relativo", w("docs/y.md", "contato" + arroba + "pipopop.com.br"), "deny")
+    esperar("telefone", w(arq, "zap (14) 9" + "9123-4567"), "deny")
+    esperar("telefone +55", w(arq, "+55 14 9" + "91234567"), "deny")
+    esperar("cpf", w(arq, "cpf 123.456" + ".789-09"), "deny")
+    esperar("noreply github", w(arq, "Lucas1234487" + arroba + "users.noreply.github.com"), "allow")
+    esperar("example", w(arq, "fulano" + arroba + "example.com"), "allow")
+    esperar("git remote", w(arq, "git" + arroba + "github.com:Lucas1234487/pipo-canal.git"), "allow")
+    esperar("número comum", w(arq, "sha 2026121912 e 3655 linhas, 20261219, @PipoPop, R$ 5.000,00"), "allow")
+    esperar("fora do repo", w("/tmp/notas.md", "lucas" + arroba + "gmail.com"), "allow")
+    ev = {"tool_name": "Edit", "tool_input": {"file_path": arq, "old_string": "a", "new_string": "ligue 14 9" + "9123-4567"}}
+    esperar("edit telefone", decisao(rodar("guard.py", "escrita", ev, env)), "deny")
+
+
+@caso("metricool_agendar_pergunta")
+def _(env, raiz):
+    for t in ("mcp__Metricool_Social_Media_Management__createScheduledPost", "mcp__Metricool_Social_Media_Management__updateScheduledPost"):
+        r = rodar("guard.py", "metricool", {"tool_name": t, "tool_input": {}}, env)
+        esperar(t, decisao(r), "ask")
+        assert "guardrails.py" in json.dumps(r, ensure_ascii=False), "a mensagem cita o guardrails.py"
+    hooks = json.load(open(os.path.join(HOOKS, "hooks.json"), encoding="utf-8"))
+    import re as _re
+    pats = [h["matcher"] for h in hooks["hooks"]["PreToolUse"] if "metricool" in json.dumps(h)]
+    assert pats and _re.fullmatch(pats[0], "mcp__Metricool_Social_Media_Management__createScheduledPost"), pats
+    assert not _re.fullmatch(pats[0], "mcp__Metricool_Social_Media_Management__getScheduledPosts")
 
 
 @caso("modelos_e_teto_de_agentes")
