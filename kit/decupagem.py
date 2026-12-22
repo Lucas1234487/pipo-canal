@@ -705,15 +705,14 @@ def eh_corte_jogo(c):
 
 def _cortes(ci, ordem, novo=False):
     """cortes_candidatos (item 20, docs/sistema/longos/cortes.md). ordem = {id do trecho: (índice global, inicio, fim)}.
-    novo = longo da grade de 19/12 (pasta _LD/_LA/_L3/_LF): 22/12 exige 6 candidatos (FALHA) e avisa sem quiz/detetive (R86)."""
+    novo = longo da grade de 19/12 (pasta _LD/_LA/_L3/_LF): 22/12 exige 6 candidatos (FALHA); quiz/detetive é opcional (R86)."""
     F, A = [], []
     cs = ci.get("cortes_candidatos")
     if novo:
         n = len(cs) if isinstance(cs, list) else 0
         if n < CORTES_MIN_NOVO:
             F.append(f"cortes_candidatos: {n} marcado(s); o longo novo marca {CORTES_MIN_NOVO} (5 publicados + 1 reserva)")
-        if not (isinstance(cs, list) and any(eh_corte_jogo(c) for c in cs)):
-            A.append('nenhum corte candidato de quiz ou detetive (R86): marque um com "tipo": "quiz" ou "detetive"')
+        # quiz/detetive (R86) é opcional desde 22/12 11:02 ("só quando e se fizer sentido"): sem aviso de falta
     if cs in (None, []):
         return F, A
     if not isinstance(cs, list):

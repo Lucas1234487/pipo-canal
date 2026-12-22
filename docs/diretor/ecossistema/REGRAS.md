@@ -31,14 +31,14 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 1. 4 longos por semana às 11:00, 8 a 10,5 min (480 a 630 s): quarta dark (`_LD`), sexta animação séria (`_LA`), sábado 3D simples e bonito (`_L3`), domingo curta cinematográfico (`_LF`). [T LONGOS, LIMITES_LONGO] Dentro da faixa a duração é livre (P9).
 2. Shorts todo dia, sem exceção, no mínimo 2 por dia; meta 20 por semana. Acabaram os 3 shorts por dia gerados do nada. [T checa_grade, a ligar no portão]
 3. Todo longo marca 6 cortes e publica 5. Cada corte é trecho real do longo. Rotatividade alta: 2 no dia e o resto até +3; normal: 1 no dia e o resto até +6, 1 por dia. O 1º corte só depois do longo público. [T cortes.py]
-4. Segunda, terça e quinta: 1 short extra próprio, em loop, sem cena final. Pelo menos 1 por semana em formato quiz ou detetive (22/12). [T contrato_roteiro]
+4. Segunda, terça e quinta: 1 short extra próprio, em loop, sem cena final. Quiz ABC ou detetive só quando o tema pedir, sem cota (Lucas, 22/12 11:02: "sem ênfase desnecessária nisso, apenas uma ideia, que só deve ser usada quando e se fizer sentido"). [D]
 5. Transição: até a base de cortes cobrir o piso, completa-se com short extra em loop. Sábado sem pipeline 3D pronta = 2D sério, até a data que o Diretor marcar no ESTADO. [D]
 
 ## 4. Longo
 1. O longo é a peça principal; tudo deriva do documento-mãe `mae.md` (pauta, fatos, capítulos, cortes, arte, chamada, legenda). [D]
 2. Gancho nos primeiros segundos e pago até o fim; título e miniatura nascem com o roteiro. [T gancho.py]
 3. Cenas grandiosas, efeito no nível mais alto que der de graça: pelo menos 1 no começo e 1 no meio (`meta.cenas_grandiosas_s`). [T AVISO]
-4. Pelo menos 1 momento-quiz ABC entre os 6 cortes; detetive quando houver pista visual. Pista nunca é a aparência de uma pessoa; o narrador não induz ("você vai achar que é tal", 12/12). [T a criar]
+4. Quando fizer sentido no tema (conceito que dá pergunta boa, ou pista visual), o longo pode ter uma rodada de quiz ABC ou de detetive que depois vira corte; é ideia, não cota, e não ganha ênfase (Lucas, 22/12 11:02). No detetive, a pista nunca é a aparência de uma pessoa e o narrador não induz ("você vai achar que é tal", 12/12). [D]
 5. Dark: imagem e vídeo real de licença livre a maior parte do tempo (bancos liberados com URL, data e licença). [T licencas.py]
 6. Fontes: 3 por ponto na pesquisa de pauta; 2 por fato central no `fatos.md` (P10). [T guardrails.py]
 

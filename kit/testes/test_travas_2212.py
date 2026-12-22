@@ -183,20 +183,20 @@ def test_mensagens_sem_prazo_e_duracao_antigos():
     assert "+6" in _itens(R, "rotatividade")[0][1]
 
 
-# ---------------------------------------------------------------- 12. longo novo: 6 cortes candidatos e 1 quiz/detetive
+# ---------------------------------------------------------------- 12. longo novo: 6 cortes candidatos; quiz/detetive opcional (22/12 11:02)
 def _cand(i, **kw):
     c = {"id": f"k{i}", "de": "C1T1", "ate": "C1T2", "revisor": "longo" if i % 2 else "short", "por_que": "x"}
     c.update(kw)
     return c
 
 
-def test_longo_novo_exige_6_cortes_e_avisa_sem_quiz():
+def test_longo_novo_exige_6_cortes_e_quiz_opcional():
     F, A = DC._cortes({"cortes_candidatos": []}, {}, novo=True)
-    assert any("cortes_candidatos: 0" in x for x in F) and any("quiz" in x for x in A)
+    assert any("cortes_candidatos: 0" in x for x in F) and not any("quiz" in x for x in A)
     F, A = DC._cortes({"cortes_candidatos": [_cand(i) for i in range(5)]}, {}, novo=True)
     assert any("cortes_candidatos: 5" in x for x in F)
     F, A = DC._cortes({"cortes_candidatos": [_cand(i) for i in range(6)]}, {}, novo=True)
-    assert not any("cortes_candidatos:" in x for x in F) and any("quiz" in x for x in A)
+    assert not any("cortes_candidatos:" in x for x in F) and not any("quiz" in x for x in A)
     for marca in ({"tipo": "quiz"}, {"tipo": "detetive"}, {"quiz": {"pergunta": "qual?", "resposta": "x"}}):
         F, A = DC._cortes({"cortes_candidatos": [_cand(i) for i in range(5)] + [_cand(5, **marca)]}, {}, novo=True)
         assert not any("quiz" in x for x in A), marca
