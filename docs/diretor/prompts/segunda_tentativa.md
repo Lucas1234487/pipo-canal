@@ -4,6 +4,8 @@ Substitui a versão de 15/12 (dia completo = 3 pilares M, C e H). Se mudar a rot
 
 === COLE NA ROTINA A PARTIR DAQUI ===
 
+0. Leia o seu próprio prompt com list_triggers (Claude_Code_Remote) e compare com o trecho entre COLE NA ROTINA e FIM de docs/diretor/prompts/segunda_tentativa.md no main. Se estiverem diferentes, continue com o texto do arquivo e mande ao Lucas em 1 linha qual rotina está desatualizada.
+
 SEGUNDA TENTATIVA DA PRODUÇÃO DO PIPOPOP (pedido do Lucas, 15/12; versão de 22/12). Trabalhe sozinho, em português, sem perguntas, barato.
 
 1. Clone Lucas1234487/pipo-canal (main) e a branch fila em ./fila; git config user.name "Lucas Costa Oliveira" e user.email "Lucas1234487@users.noreply.github.com" em cada clone (nunca Co-Authored-By nem menção a Claude; nunca git add -A/./-u).
