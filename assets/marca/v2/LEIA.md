@@ -2,6 +2,17 @@
 
 No repo ficam o código, os PNG e os WebM; os .mov (ProRes) e as prévias ficam só na pasta do projeto (pipopop/marca). O código usa a biblioteca das estampas: defina PIPO_LIB_ESTAMPAS se ela estiver em outro lugar.
 
+## Rodada 3 (22/12, fim da tarde): o que vale agora
+- Pedidos do Lucas (13:11): texto "PIPO POP"; no eco, a Pipo antes de estourar é uma espiguinha de milho reconhecível, não o grão; o estouro sincronizado com o FIM do som; iterar com inspiração e revisão.
+- Som: `assets/som/pipo_tum_pim.wav` termina em 990 ms (tum em 0, pim em 480 ms, gota invertida até 985 ms). Estouro no quadro 30 (1,000 s a 30 fps). No short, o tum-pim já toca no 0 s (R80), então a marca começa no 0 s.
+- Espiguinha desenhada por código (`codigo/espiguinha.py`): grãos em fresta, palha, fios e o laço vermelho da Pipo.
+- Animação (`codigo/eco3.py`): um eco da espiguinha sobe de baixo a cada batida (tum, pim, gota) e encaixa nela; no fim do som ela incha, treme e estoura em anéis de pontos; a pipoca entra a 110% e vai a 125% antes de assentar; a marca some de 1,85 s a 2,2 s. Arquivos: `marca_dagua/marca_animada_eco.webm` e `.mov`, prévia `previa_animada_eco.mp4`.
+- Estática do Studio: `marca_dagua/marca_dagua_eco_studio_600.png` (espiguinha atrás, Pipo pipoca preta com contorno branco na frente; testada a 70 px).
+- Capas e perfis: `kit_v3/` (fundo amarelo-manteiga #F6DE86, Pipo branca à esquerda e preta à direita com sombra chapada, PIPO POP com repetição em contorno, citação em grotesca itálica e tarja mono). YouTube também em amarelo forte. Perfis: ESTOURO (mesma composição da estática) e PIPO POP. Prévia: `previa_kit_v3_perfil_capa.jpg`.
+- Duas revisões de design separadas (notas da 2ª: capas 7,5, perfis Estouro e PIPO POP 7,5, estática 7,5, animada 6, depois corrigida).
+- Reprovados: `kit/` (capas pretas), `kit_v2/` (POP sem PIPO), `previa_animada_B_eco.mp4` (grão em vez de espiguinha).
+- Referências: [ManyPixels, logos de streetwear](https://www.manypixels.co/blog/brand-design/streetwear-logos) (grotesca pesada, preto/branco/vermelho, mascote cartum, marca simples que funciona em tudo) e [Plaid, estudo de animação de logo](https://medium.com/plaid-design/breathing-life-into-threads-a-plaid-logo-animation-case-study-b4710158301d) (revelação em batidas claras, elasticidade sutil, sem exagero de mola).
+
 ## Rodada 2 (22/12, tarde): o que vale agora
 - Marca d'água escolhida: B Eco, refeita (`codigo/eco_animada.py`). Atrás, a sombra é a Pipo antes de estourar (a espiga, recortada de `assets/marca/avatar_pipo.png` por `codigo/espiga_recorte.py`). No "tum" os ecos da espiga sobem de baixo, da camada de trás para a da frente; no "pim" (480 ms) ela estoura no meio e a Pipo pipoca entra na frente; aos 2 s a marca some (fim em 2,4 s). Arquivos: `marca_dagua/marca_animada_B_eco.webm` e `.mov` (com alfa), `marca_dagua/marca_dagua_B_eco_v2_600.png` (estática para o Studio, 88 KB), prévia `previa_animada_B_eco.mp4` (short de 20/12, que já traz o tum-pim no 0 s).
 - Capas e perfis novos em `kit_v2/` (`codigo/kit2.py`): fundo amarelo, Pipo toda branca à esquerda, toda preta à direita, POP no meio com repetição em contorno. YouTube também na versão creme. 3 perfis: DUO, POP (Pipo no lugar do O) e ECO, em 5 tamanhos cada. Prévia: `previa_kit_v2_perfil_capa.jpg`. As capas pretas de `kit/` foram reprovadas.
