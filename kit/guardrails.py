@@ -496,6 +496,18 @@ def checa_som_pipo(R, pasta):
         R.aviso("som_pipo", "sem o tum, pim da Pipo no 1º segundo: renderize com kit/compose.py (sem 'sem_som_pipo')")
 
 
+def checa_marca_eco(R, pasta):
+    """REGRAS §6.6 (22/12): marca d'água animada Eco no começo de todo short, aplicada por kit/marca_eco.py (grava marca_eco.json)."""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})_([A-Z0-9]+)", os.path.basename(os.path.normpath(pasta)))
+    if not m or m.group(1) < "2026-12-24" or m.group(2).startswith("L"):
+        return
+    f = os.path.join(pasta, "marca_eco.json")
+    if os.path.exists(f):
+        R.ok("marca_eco", "marca d'água Eco no começo do vídeo")
+    else:
+        R.aviso("marca_eco", "sem a marca d'água Eco: rode python3 kit/marca_eco.py <pasta> depois da cena final")
+
+
 def checa_idioma_pt(R, pasta, meta):
     """19/12: desde idioma.VOLTA_PT o vídeo nasce em português em todas as redes; inglês só como faixa de áudio (longo e shorts)."""
     m = re.match(r"(\d{4}-\d{2}-\d{2})_", os.path.basename(os.path.normpath(pasta)))
@@ -996,6 +1008,7 @@ def checa(pasta, pilar=None):
     checa_corte_apos_longo(R, pasta, meta)
     checa_grade_dia(R, pasta, meta)     # 22/12: piso de 2 shorts por dia (AVISO)
     checa_som_pipo(R, pasta)            # R80: tum, pim no 1º segundo de todo short
+    checa_marca_eco(R, pasta)           # REGRAS §6.6: marca d'água Eco no começo de todo short
     texto = " ".join([tit, desc, com]).lower()
     for g in GENERICOS:
         if g in texto:

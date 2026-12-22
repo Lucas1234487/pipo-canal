@@ -56,6 +56,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 3. Histórias paralelas dela costuram os vídeos da semana (arco_pipo.md). No dark e no curta, só abertura e fecho. [D]
 4. Assinatura sonora "tum, pim" (Q110_inv100_x1.5) no 1º segundo de todo short e quando ela aparece no fundo; no longo é opcional. [T compose.py, checa_som_pipo] O estouro do fim (pula + pisca + som "estouro") continua junto (P1). [T decupagem.py]
 5. A Pipo "charmosa" de 12/12 foi aposentada (P11), mas a charmosa da CENA FINAL v2 (piscadinha, cílios, sorriso de canto, coraçãozinho, nada sensual) foi aprovada em 22/12 e é o padrão do fecho dos cortes (§11). [T cena_final_v2.py]
+6. Marca d'água animada Eco (aprovada em 22/12) em todo short, corte e extra: só no comecinho, começando junto com o tum-pim; a espiguinha estoura no fim do som, a Pipo pipoca entra e a marca some em 2,3 s. Canto superior direito. Passo `python3 kit/marca_eco.py <pasta>`, depois da cena final e antes do guardrails. [T marca_eco.py, checa_marca_eco]
 
 ## 7. Pauta
 1. O Diretor pesquisa e propõe; o Lucas só entra em dúvida séria de tema ou roteiro (R67, R73).
