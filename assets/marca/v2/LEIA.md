@@ -1,0 +1,44 @@
+# Marca PipoPop · marca d'água, perfil e capa (22/12/2026)
+
+No repo ficam o código, os PNG e os WebM; o .mov (ProRes, ~20 MB) e as prévias ficam só na pasta do projeto (pipopop/marca). O código usa a biblioteca das estampas: defina PIPO_LIB_ESTAMPAS se ela estiver em outro lugar.
+
+Pedido do Lucas (22/12, 12:24): marca d'água "mini cinematográfica" no estilo das estampas, com a logo da Pipo toda preta ou toda branca das camisetas; a mesma logo e o mesmo estilo jovem urbano nas fotos de perfil e capa de todas as contas. Nada foi subido em nenhuma rede ou loja: espera o ok dele.
+
+Abra primeiro: `previa_marca_dagua_no_video.jpg`, `previa_animada_C_visor.mp4` e `previa_kit_perfil_capa.jpg`.
+
+## Linguagem (a mesma das coleções AURA e THEIA)
+- Logo: a Pipo (pipoca) em silhueta de uma cor só, branca no preto ou preta no creme, com borda da cor do fundo.
+- Cores: preto #111112, creme #F2EFE8, 1 destaque vermelho #D7262B (o "REC").
+- Luz de cinema em retícula de pontos reais; grotesca larga pesada (Archivo Expanded Black) com repetição em contorno; citação em gótica (UnifrakturCook); rodapé em mono (IBM Plex Mono). Fontes OFL, em `../loja/estampas_aura_v2/fontes`.
+
+## Marca d'água (`marca_dagua/`)
+YouTube Studio > Personalização > Branding > Marca d'água do vídeo: quadrada, mínimo 150x150, menos de 1 MB (central de ajuda do YouTube, conferido em 22/12). Os PNG têm 600x600, fundo transparente, 130 a 180 KB.
+- `A_holofote`: disco preto com luz em retícula, Pipo branca, aro fino e ponto vermelho. A que mais se lê pequena.
+- `B_eco`: só a Pipo branca com a silhueta repetida em contorno atrás (a última em vermelho), sem fundo. A mais "estampa", mas some em fundo claro.
+- `C_visor`: quadro de câmera com REC, mira vermelha, luz em retícula, Pipo e PIPOPOP. A mais cinematográfica. Recomendada.
+- Animada (para queimar no canto dos vídeos, se ele quiser): `marca_animada_<opção>.webm` (VP9 com alfa, leve) e `.mov` (ProRes 4444 com alfa, para editor). 4 s: a luz acende, a mira fecha, a Pipo entra com um pulinho e o REC fica piscando. A marca d'água do YouTube em si é estática: o Studio não aceita animação.
+
+## Kit de perfil e capa (`kit/`)
+| Arquivo | Onde | Medida usada |
+|---|---|---|
+| youtube_perfil_800.png | YouTube | quadrada; aparece com 98 px |
+| instagram_perfil_1080.png | Instagram | quadrada, círculo |
+| facebook_perfil_720.png | Facebook | mínimo 360x360, círculo |
+| lojas_perfil_1000.png | Uma Penca, Colab55, YouDraw, Redbubble, TeePublic | quadrada (TeePublic pede > 324 px) |
+| threadless_logo_500.png | Threadless (logo) | 500x500 |
+| perfil_versao_branca_1080.png | alternativa creme com Pipo preta | |
+| youtube_capa_2560x1440.jpg | YouTube | 2560x1440, área segura 1546x423 no centro, < 6 MB |
+| facebook_capa_1640x624.jpg | Facebook | 2,63:1; no celular corta os lados (centro ~1100 px) |
+| redbubble_capa_2400x600.jpg | Redbubble | 2400x600 (4:1) |
+| teepublic_capa_2000x600.jpg | TeePublic | maior que 1000x300 |
+| threadless_capa_2000x400.jpg | Threadless (cabeçalho) | 2000x400 |
+| threadless_social_1200x603.jpg | Threadless (imagem social) | 1200x603 |
+| colab55_capa_2560x640.jpg | Colab55 | 2560x640, como a capa já usada lá |
+| umapenca_youdraw_capa_2560x640.jpg | Uma Penca e YouDraw | não achei medida oficial: 4:1 genérico, conferir o corte na tela de envio |
+
+Instagram não tem capa.
+
+Fontes das medidas: [YouTube, branding do canal](https://support.google.com/youtube/answer/10456525?hl=en), [Metricool, tamanhos do Facebook](https://metricool.com/facebook-image-sizes/), [Threadless Artist Shops](https://artistshopshelp.threadless.com/article/20-how-do-i-customize-my-artist-shop-s-design), [TeePublic](https://api.teepublic.com/blog/6-ways-to-make-your-store-great), [Icons8 sobre Redbubble](https://icons8.com/blog/articles/redbubble-image-size/).
+
+## Código (`codigo/`)
+`base.py` (usa `../loja/estampas_aura_v2/codigo/lib_v2.py`), `marca_dagua.py`, `animada.py [C_visor A_holofote]`, `kit.py [nomes]`, `previa_wm.py`, `folha_kit.py`. Frase das capas: "o mundo é mais estranho do que te contaram." Rodapé: "CIÊNCIA · MITO · HISTÓRIA · VÍDEO NOVO TODO DIA" (trocar em `kit.py`).
