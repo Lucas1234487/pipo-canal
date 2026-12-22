@@ -28,3 +28,5 @@ AUTORIA DOS COMMITS (regra dura): git config user.name "Lucas Costa Oliveira" e 
 11. SendUserMessage ao Lucas (até 8 linhas): inscritos da semana e se está crescendo (sim ou não, com número), o que os dados mostraram por tipo de peça, produtos (aprovados, vendas, comentários do Direct), as 3 notas mais baixas do boletim, as mudanças aplicadas, os 4 longos propostos para a semana com o viral de cada um e as decisões que esperam ele. Se não estiver dando certo, diga com sinceridade: "Lucas, não está dando certo" e o que vai mudar.
 
 === FIM DO TEXTO DA ROTINA ===
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

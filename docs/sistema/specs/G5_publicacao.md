@@ -68,3 +68,5 @@ Só pelo Chrome pessoal do Lucas, depois que o vídeo existe no Studio (pode ser
 2. Adicionar idioma > English. Na linha English: Título e descrição > Adicionar (titulo_en e descricao_en do meta.json) e Áudio > Adicionar > enviar WORK/faixa_en.mp3 > Publicar.
 3. O file_upload do Chrome só aceita arquivo compartilhado com a sessão: copie faixa_en.mp3 para a pasta de saídas compartilhada antes.
 4. Grave em agendado.json: "faixa_en": {"publicada": true, "em": ISO}. Vídeo sem faixa_en.mp3 fica com "faixa_en": {"publicada": false, "motivo": "..."} e a próxima sessão com rede tenta de novo.
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

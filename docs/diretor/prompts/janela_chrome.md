@@ -30,3 +30,5 @@ Chrome ou da API local, nesta ordem, e para 55 minutos depois de COMEÇAR (se a 
 
 Nunca: publicar o que tem `segurar.json`, digitar senha, aceitar termos, clicar em "excluir". Chrome fechado ou sem a
 extensão: registre "janela perdida" no handover e saia sem tentar outro caminho.
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

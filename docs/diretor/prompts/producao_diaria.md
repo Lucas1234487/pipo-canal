@@ -49,3 +49,5 @@ ECONOMIA: você roda no Sonnet e orquestra; roteiro em Opus curto; produção e 
 8. SendUserMessage ao Lucas (até 6 linhas): o que saiu para amanhã (longo ou extra, cortes), tema, horários, vereditos, o que ficou sem agendar e o que ele precisa fazer, custo, "se quiser segurar algum, é só falar".
 
 === FIM DO TEXTO DA ROTINA ===
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

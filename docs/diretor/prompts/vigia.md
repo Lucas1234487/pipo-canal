@@ -23,3 +23,5 @@ AUTORIA DOS COMMITS (regra dura): logo depois de clonar, git config user.name "L
 7. Commit e push (fila e main), 1 linha no handover do dia com o custo e quantas faixas EN subiram. SendUserMessage SEMPRE que algo ficou sem publicar (L013), faixa EN ficou sem subir ou um vídeo estourou (até 3 linhas).
 
 === FIM DO TEXTO DA ROTINA ===
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

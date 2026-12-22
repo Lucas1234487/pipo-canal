@@ -65,3 +65,5 @@ Nos reels com `"funil": {"tipo": "mimo"}`, o comentarista, além de responder, m
 - G6 passa a ler as 3 redes (Metricool getAnalyticsDataByMetrics). O placar compara o mesmo vídeo entre YouTube, Instagram e Facebook.
 - Regras de decisão: rede onde um tipo de vídeo vai melhor ganha mais daquele tipo nos stories e posts; horário do Instagram e do Facebook pode se separar do YouTube depois de 14 dias de dados (getBestTimeToPostByNetwork).
 - Cada mudança vira linha em docs/diretor/EXPERIMENTOS.md.
+
+ABAS (22/12, regra do Lucas): no Chrome do Lucas, use no máximo 1 ou 2 abas e feche cada aba na hora em que parar de usar (tabs_close_mcp), sem deixar nenhuma aberta ao terminar. Aba que não fecha: avise o Lucas na mesma mensagem. Muita aba aberta trava o Chrome dele.

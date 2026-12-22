@@ -19,6 +19,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 6. Senha, chave, e-mail, telefone ou documento no repo, no painel ou em mensagem. [T guard.py, a ampliar]
 7. Commit, PR ou comentário com autoria que não seja "Lucas Costa Oliveira" + noreply do GitHub, ou com Co-Authored-By, "Claude" ou "Generated with Claude Code". [T gancho de commit, a criar]
 8. Chrome do PC da EMS, ou digitar senha em site.
+9. Deixar aba aberta no Chrome do Lucas depois de usar: no máximo 1 ou 2 abas e cada uma fechada na hora em que parar de usar (22/12). [D]
 
 ## 2. O que o canal é
 1. Canal PipoPop, em português nas 3 redes; o YouTube leva faixa de áudio EN em todo vídeo, longo e short (09:46, 12:57). [T checa_idioma_pt, faixa EN = FALHA]
