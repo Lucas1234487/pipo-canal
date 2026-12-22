@@ -8,9 +8,9 @@ L=[
 (0,"Quando acordam, é sexta-feira. Quinze de outubro.",1.4,"When they wake up, it's Friday. The fifteenth of October.",("15 de outubro de 1582","sexta-feira")),
 (0,"Ninguém dormiu demais. Dez dias foram apagados do calendário, por ordem do papa.",.7,"Nobody overslept. Ten days were erased from the calendar, by order of the pope.",None),
 (0,"Nesses lugares, ninguém nasceu no dia sete. Ninguém morreu no dia dez. Esses dias não existiram.",.9,"In those places, no one was born on the seventh. No one died on the tenth. Those days never existed.",None),
-(0,"Numa cidade pequena da Espanha, uma freira morreu justamente naquela noite. Santa Teresa de Ávila. A noite de quatro para quinze de outubro.",1.2,"In a small Spanish town, a nun died on that very night. Saint Teresa of Ávila. The night of the fourth to the fifteenth of October.",("Teresa de Ávila","1515 – 1582")),
+(0,"Numa cidade pequena da Espanha, uma freira morreu justamente naquela noite. Santa Teresa de Ávila. A noite de quatro para quinze de outubro.",1.2,"In a small Spanish town, a nun died on that very night. Saint Teresa of Ávila. The night of the fourth to the fifteenth of October.",("Teresa de Ávila","1515 a 1582")),
 (0,"Todo fim de ano, o mundo inteiro espera uma meia-noite. E alguém sempre promete: esse vai ser o meu ano.",.7,"Every December, the whole world waits for one midnight. And someone always promises: this will be my year.",None),
-(0,"Só que essa meia-noite também foi escolhida por alguém. Quem decidiu que o ano acaba no dia trinta e um de dezembro?",1.2,"But somebody chose that midnight too. Who decided that the year ends on December thirty-first?",None),
+(0,"Só que essa meia-noite também foi escolhida por alguém. Quem decidiu que o ano acaba no dia trinta e um de dezembro?",5.8,"But somebody chose that midnight too. Who decided that the year ends on December thirty-first?",None),
 
 (1,"Comece pelos nomes. Setembro vem de sete. Outubro, de oito. Novembro, de nove. Dezembro, de dez.",.6,"Start with the names. September comes from seven. October, from eight. November, from nine. December, from ten.",("VII · VIII · IX · X","septem, octo, novem, decem")),
 (1,"Agora conte nos dedos. Dezembro é o mês doze.",.8,"Now count on your fingers. December is month twelve.",None),
@@ -19,7 +19,7 @@ L=[
 (1,"A tradição conta que esse primeiro calendário tinha só dez meses. Trezentos e quatro dias.",.6,"Tradition says that first calendar had only ten months. Three hundred and four days.",("304 dias",None)),
 (1,"E o resto? O resto era inverno. Um pedaço do ano sem nome de mês, esperando a terra descongelar.",1.3,"And the rest? The rest was winter. A piece of the year with no month's name, waiting for the ground to thaw.",None),
 (1,"Depois vieram janeiro e fevereiro, pra tapar o buraco. A lenda dá o crédito a um rei, Numa Pompílio.",.5,"Then came January and February, to fill the gap. Legend gives the credit to a king, Numa Pompilius.",None),
-(1,"Janeiro ganhou o nome de Jano, o deus das portas. Um rosto olha pra trás. O outro olha pra frente.",.8,"January was named after Janus, the god of doorways. One face looks back. The other looks ahead.",("Jano","deus das portas e dos começos")),
+(1,"Janeiro ganhou o nome de Jano, o deus das portas. Um rosto olha pra trás. O outro olha pra frente.",.8,"January was named after Janus, the god of doorways. One face looks back. The other looks ahead.",("Jano","deus dos começos")),
 (1,"É um bom nome pra um começo. Só que os homens que governavam Roma tomavam posse em março. Faltava um empurrão.",.5,"A good name for a beginning. But the men who ruled Rome took office in March. It needed a push.",None),
 (1,"Ele veio de uma briga por causa de um muro.",1.2,"The push came from a fight over a wall.",None),
 

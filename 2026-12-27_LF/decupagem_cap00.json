@@ -1,0 +1,735 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 0,
+ "titulo": "A noite de quatro de outubro",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 7.83,
+   "fala": "Quatro de outubro de mil quinhentos e oitenta",
+   "fala_idx": 0,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v192011",
+     "tipo": "midia",
+     "arquivo": "midia/v192011.mp4",
+     "licenca_id": "v192011",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 0.0,
+     "sai_em": 7.83,
+     "estado": "vídeo real: candle, red candle, flame, fire",
+     "movimento": {
+      "de": {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.9,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.78
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a vela",
+     "acao": "aparece pequena ao lado da vela e some"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: candle, red candle, flame, fire",
+   "shots": [
+    "vídeo real: candle, red candle, flame, fire"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "4 de outubro de 1582"
+     },
+     "em": 2.15,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto",
+    "reacao": "aparece pequena ao lado da vela e some",
+    "arco": "abre"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 7.83,
+   "fim": 14.27,
+   "fala": "Em Roma, em Madri, em Lisboa, as pessoas",
+   "fala_idx": 1,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v134252",
+     "tipo": "midia",
+     "arquivo": "midia/v134252.mp4",
+     "licenca_id": "v134252",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 7.83,
+     "sai_em": 10.4,
+     "estado": "vídeo real: star, starry-sky, Polaris, night-sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v175213",
+     "tipo": "midia",
+     "arquivo": "midia/v175213.mp4",
+     "licenca_id": "v175213",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 10.4,
+     "sai_em": 14.27,
+     "estado": "vídeo real: candle, flame, lit-candle, wick",
+     "movimento": {
+      "de": {
+       "zoom": 1.5,
+       "x": 0.5,
+       "y": 0.55
+      },
+      "para": {
+       "zoom": 1.7,
+       "x": 0.5,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: star, starry-sky, Polaris, night-sky",
+   "shots": [
+    "vídeo real: star, starry-sky, Polaris, night-sky",
+    "vídeo real: candle, flame, lit-candle, wick"
+   ]
+  },
+  {
+   "id": "C0T3",
+   "inicio": 14.27,
+   "fim": 19.71,
+   "fala": "Quando acordam, é sexta-feira. Quinze de outubro.",
+   "fala_idx": 2,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v30850",
+     "tipo": "midia",
+     "arquivo": "midia/v30850.mp4",
+     "licenca_id": "v30850",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 14.27,
+     "sai_em": 19.7,
+     "estado": "vídeo real: sunrise, fog, landscape, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunrise, fog, landscape, nature",
+   "shots": [
+    "vídeo real: sunrise, fog, landscape, nature"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "15 de outubro de 1582"
+     },
+     "em": 14.74,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C0T4",
+   "inicio": 19.71,
+   "fim": 26.4,
+   "fala": "Ninguém dormiu demais. Dez dias foram apagados do",
+   "fala_idx": 3,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v143753",
+     "tipo": "midia",
+     "arquivo": "midia/v143753.mp4",
+     "licenca_id": "v143753",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 19.7,
+     "sai_em": 22.73,
+     "estado": "vídeo real: fog, sunrise, landscape, dawn",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 22.73,
+     "sai_em": 26.4,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fog, sunrise, landscape, dawn",
+   "shots": [
+    "vídeo real: fog, sunrise, landscape, dawn",
+    "vídeo real: writing, quill, parchment, candle"
+   ]
+  },
+  {
+   "id": "C0T5",
+   "inicio": 26.4,
+   "fim": 35.27,
+   "fala": "Nesses lugares, ninguém nasceu no dia sete. Ninguém",
+   "fala_idx": 4,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c169752",
+     "tipo": "midia",
+     "arquivo": "midia/c169752.jpg",
+     "licenca_id": "c169752",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 26.4,
+     "sai_em": 30.83,
+     "estado": "Leaf from a Book of Hours: Calendar Page for June (verso) (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.18
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v164360",
+     "tipo": "midia",
+     "arquivo": "midia/v164360.mp4",
+     "licenca_id": "v164360",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 30.83,
+     "sai_em": 35.27,
+     "estado": "vídeo real: fog, landscape, forest, meadow",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Leaf from a Book of Hours: Calendar Page for June (verso) (anônimo)",
+   "shots": [
+    "Leaf from a Book of Hours: Calendar Page for June (verso) (anônimo)",
+    "vídeo real: fog, landscape, forest, meadow"
+   ]
+  },
+  {
+   "id": "C0T6",
+   "inicio": 35.27,
+   "fim": 46.25,
+   "fala": "Numa cidade pequena da Espanha, uma freira morreu",
+   "fala_idx": 5,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v270784",
+     "tipo": "midia",
+     "arquivo": "midia/v270784.mp4",
+     "licenca_id": "v270784",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 35.27,
+     "sai_em": 38.57,
+     "estado": "vídeo real: abbey, bell tower, church, monastery",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200117621",
+     "tipo": "midia",
+     "arquivo": "midia/r200117621.jpg",
+     "licenca_id": "r200117621",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 38.57,
+     "sai_em": 43.4,
+     "estado": "Portret van Teresa van Avila (draftsman (artist): Pieter de Jode (I))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "para": {
+       "zoom": 1.9,
+       "x": 0.45,
+       "y": 0.36
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v7215",
+     "tipo": "midia",
+     "arquivo": "midia/v7215.mp4",
+     "licenca_id": "v7215",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 43.4,
+     "sai_em": 46.27,
+     "estado": "vídeo real: moon, night, darkness, night sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: abbey, bell tower, church, monastery",
+   "shots": [
+    "vídeo real: abbey, bell tower, church, monastery",
+    "Portret van Teresa van Avila (draftsman (artist): Pieter de Jode (I))",
+    "vídeo real: moon, night, darkness, night sky"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Teresa de Ávila"
+     },
+     "em": 39.59,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C0T7",
+   "inicio": 46.25,
+   "fim": 53.69,
+   "fala": "Todo fim de ano, o mundo inteiro espera",
+   "fala_idx": 6,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v3945",
+     "tipo": "midia",
+     "arquivo": "midia/v3945.mp4",
+     "licenca_id": "v3945",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 46.27,
+     "sai_em": 49.97,
+     "estado": "vídeo real: firework, Barcelona, Catalonia, Spain",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v49792",
+     "tipo": "midia",
+     "arquivo": "midia/v49792.mp4",
+     "licenca_id": "v49792",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 49.97,
+     "sai_em": 53.7,
+     "estado": "vídeo real: firework, firework-fountain, pyrotechnics, celebration",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: firework, Barcelona, Catalonia, Spain",
+   "shots": [
+    "vídeo real: firework, Barcelona, Catalonia, Spain",
+    "vídeo real: firework, firework-fountain, pyrotechnics, celebration"
+   ]
+  },
+  {
+   "id": "C0T8",
+   "inicio": 53.69,
+   "fim": 66.39,
+   "fala": "Só que essa meia-noite também foi escolhida por",
+   "fala_idx": 7,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v217516",
+     "tipo": "midia",
+     "arquivo": "midia/v217516.mp4",
+     "licenca_id": "v217516",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 53.7,
+     "sai_em": 57.1,
+     "estado": "vídeo real: moon, half-moon, night-sky, cloud",
+     "movimento": {
+      "de": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v137232",
+     "tipo": "midia",
+     "arquivo": "midia/v137232.mp4",
+     "licenca_id": "v137232",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 57.1,
+     "sai_em": 66.4,
+     "estado": "vídeo real: star, star trail, night sky, astronomy",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: moon, half-moon, night-sky, cloud",
+   "shots": [
+    "vídeo real: moon, half-moon, night-sky, cloud",
+    "vídeo real: star, star trail, night sky, astronomy"
+   ],
+   "cena_grandiosa": true
+  }
+ ]
+}

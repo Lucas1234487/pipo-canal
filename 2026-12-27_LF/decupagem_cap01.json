@@ -1,0 +1,798 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 1,
+ "titulo": "O ano que começava em março",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 66.39,
+   "fim": 81.27,
+   "fala": "Comece pelos nomes. Setembro vem de sete. Outubro,",
+   "fala_idx": 8,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c129536",
+     "tipo": "midia",
+     "arquivo": "midia/c129536.jpg",
+     "licenca_id": "c129536",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 70.0,
+     "sai_em": 75.63,
+     "estado": "Book of Hours (Use of Rouen): fol. 12r, Calendar Page for December (Master of the Geneva Latini (French, active Rouen, 1460–80))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.45,
+       "y": 0.17
+      },
+      "para": {
+       "zoom": 1.15,
+       "x": 0.45,
+       "y": 0.36
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c167489",
+     "tipo": "midia",
+     "arquivo": "midia/c167489.jpg",
+     "licenca_id": "c167489",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 75.63,
+     "sai_em": 81.27,
+     "estado": "Printed Book of Hours (Use of Rome): fol. 13v, December calendar page\r\n (Guillaume Le Rouge (French, Paris, active 1493–1517))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.12
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.33
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Book of Hours (Use of Rouen): fol. 12r, Calendar Page for December (Master of the Geneva Latini (French, active Rouen, 1460–80))",
+   "shots": [
+    "Book of Hours (Use of Rouen): fol. 12r, Calendar Page for December (Master of the Geneva Latini (French, active Rouen, 1460–80))",
+    "Printed Book of Hours (Use of Rome): fol. 13v, December calendar page\r\n (Guillaume Le Rouge (French, Paris, active 1493–1517))"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VII · VIII · IX · X"
+     },
+     "em": 72.05,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T2",
+   "inicio": 81.27,
+   "fim": 86.12,
+   "fala": "Agora conte nos dedos. Dezembro é o mês",
+   "fala_idx": 9,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v144362",
+     "tipo": "midia",
+     "arquivo": "midia/v144362.mp4",
+     "licenca_id": "v144362",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 81.27,
+     "sai_em": 86.13,
+     "estado": "vídeo real: clock, watch, clockwork, mechanism",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: clock, watch, clockwork, mechanism",
+   "shots": [
+    "vídeo real: clock, watch, clockwork, mechanism"
+   ]
+  },
+  {
+   "id": "C1T3",
+   "inicio": 86.12,
+   "fim": 92.81,
+   "fala": "A conta não fecha porque o começo mudou",
+   "fala_idx": 10,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v56459",
+     "tipo": "midia",
+     "arquivo": "midia/v56459.mp4",
+     "licenca_id": "v56459",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 86.13,
+     "sai_em": 92.8,
+     "estado": "vídeo real: Rome, Italy, Roman Forum, Ancient ruin",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Rome, Italy, Roman Forum, Ancient ruin",
+   "shots": [
+    "vídeo real: Rome, Italy, Roman Forum, Ancient ruin"
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 92.81,
+   "fim": 105.73,
+   "fala": "Fazia sentido. Em março, o frio vai embora",
+   "fala_idx": 11,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v16453",
+     "tipo": "midia",
+     "arquivo": "midia/v16453.mp4",
+     "licenca_id": "v16453",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 92.8,
+     "sai_em": 97.47,
+     "estado": "vídeo real: poppy, field, flower, red",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v149700",
+     "tipo": "midia",
+     "arquivo": "midia/v149700.mp4",
+     "licenca_id": "v149700",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 97.47,
+     "sai_em": 101.33,
+     "estado": "vídeo real: aqueduct, Roman, ancient, architecture",
+     "movimento": {
+      "de": {
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.18,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a149778",
+     "tipo": "midia",
+     "arquivo": "midia/a149778.jpg",
+     "licenca_id": "a149778",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 101.33,
+     "sai_em": 105.73,
+     "estado": "Allegory of Peace and War (Pompeo Girolamo Batoni (Italian, 1708–1787))",
+     "movimento": {
+      "de": {
+       "zoom": 1.3,
+       "x": 0.38,
+       "y": 0.22
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.45,
+       "y": 0.25
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: poppy, field, flower, red",
+   "shots": [
+    "vídeo real: poppy, field, flower, red",
+    "vídeo real: aqueduct, Roman, ancient, architecture",
+    "Allegory of Peace and War (Pompeo Girolamo Batoni (Italian, 1708–1787))"
+   ]
+  },
+  {
+   "id": "C1T5",
+   "inicio": 105.73,
+   "fim": 112.5,
+   "fala": "A tradição conta que esse primeiro calendário tinha",
+   "fala_idx": 12,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c143302",
+     "tipo": "midia",
+     "arquivo": "midia/c143302.jpg",
+     "licenca_id": "c143302",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 105.73,
+     "sai_em": 112.5,
+     "estado": "Views of Rome:  Forum of Nerva (Giovanni Battista Piranesi (Italian, 1720–1778))",
+     "movimento": {
+      "de": {
+       "zoom": 1.35,
+       "x": 0.3,
+       "y": 0.35
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Views of Rome:  Forum of Nerva (Giovanni Battista Piranesi (Italian, 1720–1778))",
+   "shots": [
+    "Views of Rome:  Forum of Nerva (Giovanni Battista Piranesi (Italian, 1720–1778))"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "304 dias"
+     },
+     "em": 109.4,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T6",
+   "inicio": 112.5,
+   "fim": 121.56,
+   "fala": "E o resto? O resto era inverno. Um",
+   "fala_idx": 13,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v63281",
+     "tipo": "midia",
+     "arquivo": "midia/v63281.mp4",
+     "licenca_id": "v63281",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 112.5,
+     "sai_em": 116.57,
+     "estado": "vídeo real: blizzard, snowstorm, wind, blowing snow",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v345020",
+     "tipo": "midia",
+     "arquivo": "midia/v345020.mp4",
+     "licenca_id": "v345020",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 116.57,
+     "sai_em": 121.57,
+     "estado": "vídeo real: winter, snow, nature, ice",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: blizzard, snowstorm, wind, blowing snow",
+   "shots": [
+    "vídeo real: blizzard, snowstorm, wind, blowing snow",
+    "vídeo real: winter, snow, nature, ice"
+   ]
+  },
+  {
+   "id": "C1T7",
+   "inicio": 121.56,
+   "fim": 128.76,
+   "fala": "Depois vieram janeiro e fevereiro, pra tapar o",
+   "fala_idx": 14,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v7102",
+     "tipo": "midia",
+     "arquivo": "midia/v7102.mp4",
+     "licenca_id": "v7102",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 121.57,
+     "sai_em": 125.0,
+     "estado": "vídeo real: mist, fog, landscape, hills",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v22761",
+     "tipo": "midia",
+     "arquivo": "midia/v22761.mp4",
+     "licenca_id": "v22761",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 125.0,
+     "sai_em": 128.77,
+     "estado": "vídeo real: bud, leaf, sprouting, blossoming",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: mist, fog, landscape, hills",
+   "shots": [
+    "vídeo real: mist, fog, landscape, hills",
+    "vídeo real: bud, leaf, sprouting, blossoming"
+   ]
+  },
+  {
+   "id": "C1T8",
+   "inicio": 128.76,
+   "fim": 137.45,
+   "fala": "Janeiro ganhou o nome de Jano, o deus",
+   "fala_idx": 15,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a6785",
+     "tipo": "midia",
+     "arquivo": "midia/a6785.jpg",
+     "licenca_id": "a6785",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 128.77,
+     "sai_em": 137.43,
+     "estado": "Didrachm (Coin) Depicting the God Janus (Roman)",
+     "movimento": {
+      "de": {
+       "zoom": 1.9,
+       "x": 0.25,
+       "y": 0.46
+      },
+      "para": {
+       "zoom": 2.55,
+       "x": 0.255,
+       "y": 0.44
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Didrachm (Coin) Depicting the God Janus (Roman)",
+   "shots": [
+    "Didrachm (Coin) Depicting the God Janus (Roman)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Jano"
+     },
+     "em": 130.03,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T9",
+   "inicio": 137.45,
+   "fim": 146.12,
+   "fala": "É um bom nome pra um começo. Só",
+   "fala_idx": 16,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v172469",
+     "tipo": "midia",
+     "arquivo": "midia/v172469.mp4",
+     "licenca_id": "v172469",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 137.43,
+     "sai_em": 141.77,
+     "estado": "vídeo real: ancient, Roman, ruin, column",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v172472",
+     "tipo": "midia",
+     "arquivo": "midia/v172472.mp4",
+     "licenca_id": "v172472",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 141.77,
+     "sai_em": 146.13,
+     "estado": "vídeo real: ancient-ruin, marble-column, stone, archaeology",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: ancient, Roman, ruin, column",
+   "shots": [
+    "vídeo real: ancient, Roman, ruin, column",
+    "vídeo real: ancient-ruin, marble-column, stone, archaeology"
+   ]
+  },
+  {
+   "id": "C1T10",
+   "inicio": 146.12,
+   "fim": 149.72,
+   "fala": "Ele veio de uma briga por causa de",
+   "fala_idx": 17,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v32248",
+     "tipo": "midia",
+     "arquivo": "midia/v32248.mp4",
+     "licenca_id": "v32248",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 146.13,
+     "sai_em": 149.73,
+     "estado": "vídeo real: ruins, old, roman, europe",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: ruins, old, roman, europe",
+   "shots": [
+    "vídeo real: ruins, old, roman, europe"
+   ]
+  }
+ ]
+}

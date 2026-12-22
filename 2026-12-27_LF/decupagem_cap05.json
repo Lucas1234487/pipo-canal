@@ -1,0 +1,869 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 5,
+ "titulo": "Devolvam os nossos dias",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 421.24,
+   "fim": 434.08,
+   "fala": "Por mais de cem anos, cruzar uma fronteira",
+   "fala_idx": 52,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v130979",
+     "tipo": "midia",
+     "arquivo": "midia/v130979.mp4",
+     "licenca_id": "v130979",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 424.83,
+     "sai_em": 430.4,
+     "estado": "vídeo real: sunrise, early, morning, man",
+     "movimento": {
+      "de": {
+       "zoom": 1.1,
+       "x": 0.42,
+       "y": 0.75
+      },
+      "para": {
+       "zoom": 1.25,
+       "x": 0.42,
+       "y": 0.75
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v7096",
+     "tipo": "midia",
+     "arquivo": "midia/v7096.mp4",
+     "licenca_id": "v7096",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 430.4,
+     "sai_em": 434.07,
+     "estado": "vídeo real: fog, mist, fog-bank, fog-flow",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunrise, early, morning, man",
+   "shots": [
+    "vídeo real: sunrise, early, morning, man",
+    "vídeo real: fog, mist, fog-bank, fog-flow"
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 434.08,
+   "fim": 442.86,
+   "fala": "A Suécia quis mudar aos poucos e se",
+   "fala_idx": 53,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v100185",
+     "tipo": "midia",
+     "arquivo": "midia/v100185.mp4",
+     "licenca_id": "v100185",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 434.07,
+     "sai_em": 438.47,
+     "estado": "vídeo real: Stockholm, Sweden, aerial, drone",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v111367",
+     "tipo": "midia",
+     "arquivo": "midia/v111367.mp4",
+     "licenca_id": "v111367",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 438.47,
+     "sai_em": 442.87,
+     "estado": "vídeo real: winter, forest, snow, spruce",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Stockholm, Sweden, aerial, drone",
+   "shots": [
+    "vídeo real: Stockholm, Sweden, aerial, drone",
+    "vídeo real: winter, forest, snow, spruce"
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 442.86,
+   "fim": 447.08,
+   "fala": "Trinta de fevereiro de mil setecentos e doze.",
+   "fala_idx": 54,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v90453",
+     "tipo": "midia",
+     "arquivo": "midia/v90453.mp4",
+     "licenca_id": "v90453",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 442.87,
+     "sai_em": 447.07,
+     "estado": "vídeo real: snowfall, lamp, snow, winter",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: snowfall, lamp, snow, winter",
+   "shots": [
+    "vídeo real: snowfall, lamp, snow, winter"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "30 de fevereiro de 1712"
+     },
+     "em": 443.33,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 447.08,
+   "fim": 455.03,
+   "fala": "A Inglaterra resistiu até mil setecentos e cinquenta",
+   "fala_idx": 55,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v361729",
+     "tipo": "midia",
+     "arquivo": "midia/v361729.mp4",
+     "licenca_id": "v361729",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 447.07,
+     "sai_em": 452.0,
+     "estado": "vídeo real: cliffs, nature, sea, ocean",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v189813",
+     "tipo": "midia",
+     "arquivo": "midia/v189813.mp4",
+     "licenca_id": "v189813",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 452.0,
+     "sai_em": 455.03,
+     "estado": "vídeo real: forest, trees, sunrise, rays",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: cliffs, nature, sea, ocean",
+   "shots": [
+    "vídeo real: cliffs, nature, sea, ocean",
+    "vídeo real: forest, trees, sunrise, rays"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2 → 14 de setembro"
+     },
+     "em": 447.55,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 455.03,
+   "fim": 464.65,
+   "fala": "E daqui sai a cena mais famosa dessa",
+   "fala_idx": 56,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a184616",
+     "tipo": "midia",
+     "arquivo": "midia/a184616.jpg",
+     "licenca_id": "a184616",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 455.03,
+     "sai_em": 464.67,
+     "estado": "Burning the Rumps at Temple Bar, plate eleven from Hudibras (William Hogarth)",
+     "movimento": {
+      "de": {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.75,
+       "x": 0.42,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Burning the Rumps at Temple Bar, plate eleven from Hudibras (William Hogarth)",
+   "shots": [
+    "Burning the Rumps at Temple Bar, plate eleven from Hudibras (William Hogarth)"
+   ]
+  },
+  {
+   "id": "C5T6",
+   "inicio": 464.65,
+   "fim": 470.49,
+   "fala": "Está em muito livro. E quase com certeza",
+   "fala_idx": 57,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v111280",
+     "tipo": "midia",
+     "arquivo": "midia/v111280.mp4",
+     "licenca_id": "v111280",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 464.67,
+     "sai_em": 470.5,
+     "estado": "vídeo real: antique book, book opening, page turning, book",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: antique book, book opening, page turning, book",
+   "shots": [
+    "vídeo real: antique book, book opening, page turning, book"
+   ]
+  },
+  {
+   "id": "C5T7",
+   "inicio": 470.49,
+   "fim": 479.45,
+   "fala": "A prova famosa é esta cena de William",
+   "fala_idx": 58,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a80830",
+     "tipo": "midia",
+     "arquivo": "midia/a80830.jpg",
+     "licenca_id": "a80830",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 470.5,
+     "sai_em": 473.7,
+     "estado": "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+     "movimento": {
+      "de": {
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "para": {
+       "zoom": 1.22,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a80830",
+     "tipo": "midia",
+     "arquivo": "midia/a80830.jpg",
+     "licenca_id": "a80830",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 473.7,
+     "sai_em": 479.43,
+     "estado": "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+     "movimento": {
+      "de": {
+       "zoom": 1.25,
+       "x": 0.55,
+       "y": 0.6
+      },
+      "para": {
+       "zoom": 4.6,
+       "x": 0.703,
+       "y": 0.843
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+   "shots": [
+    "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+    "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "William Hogarth"
+     },
+     "em": 470.96,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T8",
+   "inicio": 479.45,
+   "fim": 491.74,
+   "fala": "Era uma sátira de campanha eleitoral. A piada",
+   "fala_idx": 59,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a80830",
+     "tipo": "midia",
+     "arquivo": "midia/a80830.jpg",
+     "licenca_id": "a80830",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 479.43,
+     "sai_em": 483.63,
+     "estado": "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+     "movimento": {
+      "de": {
+       "zoom": 2.4,
+       "x": 0.3,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 2.1,
+       "x": 0.42,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a190874",
+     "tipo": "midia",
+     "arquivo": "midia/a190874.jpg",
+     "licenca_id": "a190874",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 483.63,
+     "sai_em": 487.7,
+     "estado": "A Midnight Modern Conversation (William Hogarth)",
+     "movimento": {
+      "de": {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "para": {
+       "zoom": 1.4,
+       "x": 0.55,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v115930",
+     "tipo": "midia",
+     "arquivo": "midia/v115930.mp4",
+     "licenca_id": "v115930",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 487.7,
+     "sai_em": 491.73,
+     "estado": "vídeo real: open book, antique book, candle, tealight",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+   "shots": [
+    "An Election Entertainment, plate one from Four Prints of an Election (William Hogarth)",
+    "A Midnight Modern Conversation (William Hogarth)",
+    "vídeo real: open book, antique book, candle, tealight"
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 491.74,
+   "fim": 499.51,
+   "fala": "A Rússia só trocou em mil novecentos e",
+   "fala_idx": 60,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "r20029056",
+     "tipo": "midia",
+     "arquivo": "midia/r20029056.jpg",
+     "licenca_id": "r20029056",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 491.73,
+     "sai_em": 499.5,
+     "estado": "De Neva bij Sint Petersburg (Leningrad) in de winter (painter: Theodor Hildebrandt)",
+     "movimento": {
+      "de": {
+       "zoom": 1.6,
+       "x": 0.55,
+       "y": 0.68
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "De Neva bij Sint Petersburg (Leningrad) in de winter (painter: Theodor Hildebrandt)",
+   "shots": [
+    "De Neva bij Sint Petersburg (Leningrad) in de winter (painter: Theodor Hildebrandt)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Rússia, 1918"
+     },
+     "em": 492.21,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 499.51,
+   "fim": 506.73,
+   "fala": "O calendário que hoje parece tão natural quanto",
+   "fala_idx": 61,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v11722",
+     "tipo": "midia",
+     "arquivo": "midia/v11722.mp4",
+     "licenca_id": "v11722",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 499.5,
+     "sai_em": 506.73,
+     "estado": "vídeo real: rain, window, drops, dripping",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: rain, window, drops, dripping",
+   "shots": [
+    "vídeo real: rain, window, drops, dripping"
+   ]
+  },
+  {
+   "id": "C5T11",
+   "inicio": 506.73,
+   "fim": 516.0,
+   "fala": "E ele ainda erra. Um dia a cada",
+   "fala_idx": 62,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v384849",
+     "tipo": "midia",
+     "arquivo": "midia/v384849.mp4",
+     "licenca_id": "v384849",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 506.73,
+     "sai_em": 516.0,
+     "estado": "vídeo real: sunset, sun, sunspots, astronomy",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunset, sun, sunspots, astronomy",
+   "shots": [
+    "vídeo real: sunset, sun, sunspots, astronomy"
+   ]
+  }
+ ]
+}

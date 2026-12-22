@@ -1,0 +1,759 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 2,
+ "titulo": "Um muro na Hispânia",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 149.72,
+   "fim": 161.95,
+   "fala": "Ano cento e cinquenta e quatro antes de",
+   "fala_idx": 18,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v248632",
+     "tipo": "midia",
+     "arquivo": "midia/v248632.mp4",
+     "licenca_id": "v248632",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 153.33,
+     "sai_em": 157.2,
+     "estado": "vídeo real: desert, barren, landscape, mountain",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v128424",
+     "tipo": "midia",
+     "arquivo": "midia/v128424.mp4",
+     "licenca_id": "v128424",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 157.2,
+     "sai_em": 161.97,
+     "estado": "vídeo real: Arad, Israel, Negev, desert",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: desert, barren, landscape, mountain",
+   "shots": [
+    "vídeo real: desert, barren, landscape, mountain",
+    "vídeo real: Arad, Israel, Negev, desert"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "154 a.C."
+     },
+     "em": 153.79,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 161.95,
+   "fim": 168.84,
+   "fala": "Roma manda parar. Segeda responde que o acordo",
+   "fala_idx": 19,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v33240",
+     "tipo": "midia",
+     "arquivo": "midia/v33240.mp4",
+     "licenca_id": "v33240",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 161.97,
+     "sai_em": 165.73,
+     "estado": "vídeo real: roman, ruins, rome, colosseum",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v215347",
+     "tipo": "midia",
+     "arquivo": "midia/v215347.mp4",
+     "licenca_id": "v215347",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 165.73,
+     "sai_em": 168.83,
+     "estado": "vídeo real: storm cloud, dark cloud, sky, storm",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: roman, ruins, rome, colosseum",
+   "shots": [
+    "vídeo real: roman, ruins, rome, colosseum",
+    "vídeo real: storm cloud, dark cloud, sky, storm"
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 168.84,
+   "fim": 173.63,
+   "fala": "Roma escolhe a guerra. E esbarra num problema",
+   "fala_idx": 20,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a9054",
+     "tipo": "midia",
+     "arquivo": "midia/a9054.jpg",
+     "licenca_id": "a9054",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 168.83,
+     "sai_em": 173.63,
+     "estado": "The Roman Army, from Revue Fantaisiste (Rodolphe Bresdin)",
+     "movimento": {
+      "de": {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "para": {
+       "zoom": 1.35,
+       "x": 0.62,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "The Roman Army, from Revue Fantaisiste (Rodolphe Bresdin)",
+   "shots": [
+    "The Roman Army, from Revue Fantaisiste (Rodolphe Bresdin)"
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 173.63,
+   "fim": 180.32,
+   "fala": "O homem que ia comandar o exército era",
+   "fala_idx": 21,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c110239",
+     "tipo": "midia",
+     "arquivo": "midia/c110239.jpg",
+     "licenca_id": "c110239",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 173.63,
+     "sai_em": 180.3,
+     "estado": "Portrait Bust of a Man (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.25,
+       "x": 0.49,
+       "y": 0.33
+      },
+      "para": {
+       "zoom": 1.02,
+       "x": 0.49,
+       "y": 0.37
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Portrait Bust of a Man (anônimo)",
+   "shots": [
+    "Portrait Bust of a Man (anônimo)"
+   ]
+  },
+  {
+   "id": "C2T5",
+   "inicio": 180.32,
+   "fim": 185.55,
+   "fala": "Até juntar a tropa e chegar à Hispânia,",
+   "fala_idx": 22,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v79087",
+     "tipo": "midia",
+     "arquivo": "midia/v79087.mp4",
+     "licenca_id": "v79087",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 180.3,
+     "sai_em": 185.53,
+     "estado": "vídeo real: horses, galloping, countryside, animal",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: horses, galloping, countryside, animal",
+   "shots": [
+    "vídeo real: horses, galloping, countryside, animal"
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 185.55,
+   "fim": 191.97,
+   "fala": "O Senado fez o que governos costumam fazer",
+   "fala_idx": 23,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a82223",
+     "tipo": "midia",
+     "arquivo": "midia/a82223.jpg",
+     "licenca_id": "a82223",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 185.53,
+     "sai_em": 191.97,
+     "estado": "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.42
+      },
+      "para": {
+       "zoom": 1.28,
+       "x": 0.45,
+       "y": 0.47
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))",
+   "shots": [
+    "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))"
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 191.97,
+   "fim": 198.42,
+   "fala": "A partir de cento e cinquenta e três",
+   "fala_idx": 24,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v191424",
+     "tipo": "midia",
+     "arquivo": "midia/v191424.mp4",
+     "licenca_id": "v191424",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 191.97,
+     "sai_em": 198.43,
+     "estado": "vídeo real: sky, cloud, mountain, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sky, cloud, mountain, nature",
+   "shots": [
+    "vídeo real: sky, cloud, mountain, nature"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1º de janeiro"
+     },
+     "em": 195.84,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T8",
+   "inicio": 198.42,
+   "fim": 207.36,
+   "fala": "O Sol não teve nada com isso. Nem",
+   "fala_idx": 25,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v186588",
+     "tipo": "midia",
+     "arquivo": "midia/v186588.mp4",
+     "licenca_id": "v186588",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 198.43,
+     "sai_em": 202.9,
+     "estado": "vídeo real: sky, cloud, storm, sun",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107336",
+     "tipo": "midia",
+     "arquivo": "midia/v107336.mp4",
+     "licenca_id": "v107336",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 202.9,
+     "sai_em": 207.37,
+     "estado": "vídeo real: storm cloud, dark cloud, sky, weather",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sky, cloud, storm, sun",
+   "shots": [
+    "vídeo real: sky, cloud, storm, sun",
+    "vídeo real: storm cloud, dark cloud, sky, weather"
+   ]
+  },
+  {
+   "id": "C2T9",
+   "inicio": 207.36,
+   "fim": 217.28,
+   "fala": "E o cônsul apressado? Perdeu feio. A derrota",
+   "fala_idx": 26,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "r200126761",
+     "tipo": "midia",
+     "arquivo": "midia/r200126761.jpg",
+     "licenca_id": "r200126761",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 207.37,
+     "sai_em": 212.33,
+     "estado": "Gevecht tussen vijf romeinse soldaten (prentmaker: Allaert Claesz. (mogelijk))",
+     "movimento": {
+      "de": {
+       "zoom": 1.05,
+       "x": 0.4,
+       "y": 0.26
+      },
+      "para": {
+       "zoom": 1.35,
+       "x": 0.28,
+       "y": 0.27
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v236711",
+     "tipo": "midia",
+     "arquivo": "midia/v236711.mp4",
+     "licenca_id": "v236711",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 212.33,
+     "sai_em": 217.27,
+     "estado": "vídeo real: campfire, fire, flame, smoke",
+     "movimento": {
+      "de": {
+       "zoom": 1.15,
+       "x": 0.45,
+       "y": 0.7
+      },
+      "para": {
+       "zoom": 1.3,
+       "x": 0.45,
+       "y": 0.7
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Gevecht tussen vijf romeinse soldaten (prentmaker: Allaert Claesz. (mogelijk))",
+   "shots": [
+    "Gevecht tussen vijf romeinse soldaten (prentmaker: Allaert Claesz. (mogelijk))",
+    "vídeo real: campfire, fire, flame, smoke"
+   ]
+  },
+  {
+   "id": "C2T10",
+   "inicio": 217.28,
+   "fim": 225.6,
+   "fala": "Janeiro ficou. Mas o calendário de Roma tinha",
+   "fala_idx": 27,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v331030",
+     "tipo": "midia",
+     "arquivo": "midia/v331030.mp4",
+     "licenca_id": "v331030",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 217.27,
+     "sai_em": 221.43,
+     "estado": "vídeo real: landscape, clouds, sea of fog, sunlight",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c141657",
+     "tipo": "midia",
+     "arquivo": "midia/c141657.jpg",
+     "licenca_id": "c141657",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 221.43,
+     "sai_em": 225.6,
+     "estado": "Portrait Bust of an Aristocratic Man (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.225
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.235
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: landscape, clouds, sea of fog, sunlight",
+   "shots": [
+    "vídeo real: landscape, clouds, sea of fog, sunlight",
+    "Portrait Bust of an Aristocratic Man (anônimo)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "tipo": "curta",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "uma quinta-feira, 4 de outubro de 1582, seguida da sexta-feira 15",
+ "loop_grande": "Quem decidiu que o ano acaba no dia 31 de dezembro?",
+ "short_origem": null,
+ "duracao_estimada_s": 587.87,
+ "duracao_s": 587.87,
+ "tempos": "reais (timing.json)",
+ "cenas_grandiosas_s": [
+  0.0,
+  14.27,
+  38.57,
+  57.1,
+  153.33,
+  279.83,
+  293.13,
+  364.43,
+  383.0,
+  411.43,
+  447.07,
+  519.6,
+  558.67,
+  573.57
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "A noite de quatro de outubro",
+   "inicio": 0.0,
+   "fim": 66.39,
+   "pergunta": "O que aconteceu na noite de 4 de outubro de 1582?",
+   "re_gancho": "Quem escolheu essa meia-noite?",
+   "arquivo": "decupagem_cap00.json",
+   "recompensa": "Dez dias foram apagados por ordem do papa."
+  },
+  {
+   "n": 1,
+   "titulo": "O ano que começava em março",
+   "inicio": 66.39,
+   "fim": 149.72,
+   "pergunta": "Por que dezembro, que quer dizer dez, é o mês doze?",
+   "re_gancho": "Faltava um empurrão, e ele veio de um muro.",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "O ano romano abria em março."
+  },
+  {
+   "n": 2,
+   "titulo": "Um muro na Hispânia",
+   "inicio": 149.72,
+   "fim": 225.6,
+   "pergunta": "O que uma guerra tem a ver com o Ano-Novo?",
+   "re_gancho": "O calendário tinha um defeito pior, e gente poderosa gostava dele.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "A posse dos cônsules foi para 1º de janeiro por causa da guerra na Hispânia."
+  },
+  {
+   "n": 3,
+   "titulo": "O ano da confusão",
+   "inicio": 225.6,
+   "fim": 311.21,
+   "pergunta": "Como um ano teve 445 dias?",
+   "re_gancho": "Sobrou um erro de onze minutos.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "César pagou a dívida num ano de 445 dias."
+  },
+  {
+   "n": 4,
+   "titulo": "Onze minutos",
+   "inicio": 311.21,
+   "fim": 421.24,
+   "pergunta": "Como onze minutos viram dez dias?",
+   "re_gancho": "O papa não mandava em todo mundo.",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "O calendário juliano errava 11 minutos por ano; em 1582 cortaram dez dias."
+  },
+  {
+   "n": 5,
+   "titulo": "Devolvam os nossos dias",
+   "inicio": 421.24,
+   "fim": 516.0,
+   "pergunta": "O povo saiu mesmo na rua pedindo os dias de volta?",
+   "re_gancho": "Então, quem decidiu?",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Os motins dos onze dias quase com certeza são mito."
+  },
+  {
+   "n": 6,
+   "titulo": "Meia-noite",
+   "inicio": 516.0,
+   "fim": 587.87,
+   "pergunta": "Quem decidiu que o ano acaba em 31 de dezembro?",
+   "re_gancho": "E a semana, por que tem sete dias?",
+   "arquivo": "decupagem_cap06.json",
+   "recompensa": "Uma soma de decisões políticas; no céu, é uma noite qualquer.",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C0T1",
+   "ate": "C0T5",
+   "revisor": "short",
+   "por_que": "a noite que pulou de quinta, 4, para sexta, 15: gancho e virada em 35 s",
+   "abertura": "Quinta-feira, 4 de outubro de 1582. No dia seguinte, era dia 15.",
+   "fecho": "Esses dias não existiram.",
+   "duracao_estimada_s": 34.5
+  },
+  {
+   "id": "k2",
+   "de": "C1T1",
+   "ate": "C1T6",
+   "revisor": "longo",
+   "por_que": "dezembro quer dizer dez e é o mês doze: todo mundo conhece os nomes e ninguém fez a conta",
+   "abertura": "Dezembro quer dizer dez. Então por que é o mês doze?",
+   "fecho": "Um pedaço do ano sem nome de mês.",
+   "duracao_estimada_s": 50.4
+  },
+  {
+   "id": "k3",
+   "de": "C2T1",
+   "ate": "C2T8",
+   "revisor": "longo",
+   "por_que": "o Ano-Novo em 1º de janeiro nasceu de uma briga por um muro",
+   "abertura": "O ano começa em 1º de janeiro por causa de um muro.",
+   "fecho": "O começo do ano andou por causa da pressa de uma guerra.",
+   "duracao_estimada_s": 52.6
+  },
+  {
+   "id": "k4",
+   "de": "C3T5",
+   "ate": "C3T9",
+   "revisor": "short",
+   "por_que": "o ano de 445 dias",
+   "abertura": "Já existiu um ano com 445 dias.",
+   "fecho": "Imagine esperar o ano novo, e o ano não acabar.",
+   "duracao_estimada_s": 33.7
+  },
+  {
+   "id": "k5",
+   "de": "C4T9",
+   "ate": "C4T12",
+   "revisor": "short",
+   "por_que": "como apagaram dez dias, e a conta com vencimento que ganhou prazo",
+   "abertura": "Um médico descobriu como consertar o tempo. Faltava apagar dez dias.",
+   "fecho": "A semana nem percebeu.",
+   "duracao_estimada_s": 32.3
+  },
+  {
+   "id": "k6",
+   "de": "C5T4",
+   "ate": "C5T8",
+   "revisor": "longo",
+   "por_que": "o motim mais famoso do calendário quase com certeza é mito; o cartaz de Hogarth é a prova na tela",
+   "abertura": "A multidão pedia onze dias de volta. Quase com certeza, isso nunca aconteceu.",
+   "fecho": "Os historiadores procuraram os motins e não acharam.",
+   "duracao_estimada_s": 43.8
+  }
+ ]
+}

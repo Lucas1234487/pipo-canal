@@ -1,0 +1,803 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 3,
+ "titulo": "O ano da confusão",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 225.6,
+   "fim": 235.89,
+   "fala": "O ano romano tinha trezentos e cinquenta e",
+   "fala_idx": 28,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v199856",
+     "tipo": "midia",
+     "arquivo": "midia/v199856.mp4",
+     "licenca_id": "v199856",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 229.2,
+     "sai_em": 235.9,
+     "estado": "vídeo real: storm cloud, cloud, sky, weather",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: storm cloud, cloud, sky, weather",
+   "shots": [
+    "vídeo real: storm cloud, cloud, sky, weather"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "355 dias"
+     },
+     "em": 229.67,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T2",
+   "inicio": 235.89,
+   "fim": 243.26,
+   "fala": "Pra compensar, de tempos em tempos entrava um",
+   "fala_idx": 29,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c143301",
+     "tipo": "midia",
+     "arquivo": "midia/c143301.jpg",
+     "licenca_id": "c143301",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 235.9,
+     "sai_em": 243.27,
+     "estado": "Views of Rome:  Temple of the Sibyl at Tivoli (Giovanni Battista Piranesi (Italian, 1720–1778))",
+     "movimento": {
+      "de": {
+       "zoom": 1.3,
+       "x": 0.45,
+       "y": 0.4
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.48
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Views of Rome:  Temple of the Sibyl at Tivoli (Giovanni Battista Piranesi (Italian, 1720–1778))",
+   "shots": [
+    "Views of Rome:  Temple of the Sibyl at Tivoli (Giovanni Battista Piranesi (Italian, 1720–1778))"
+   ]
+  },
+  {
+   "id": "C3T3",
+   "inicio": 243.26,
+   "fim": 249.63,
+   "fala": "E sacerdote, em Roma, era político. Um mês",
+   "fala_idx": 30,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a84247",
+     "tipo": "midia",
+     "arquivo": "midia/a84247.jpg",
+     "licenca_id": "a84247",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 243.27,
+     "sai_em": 249.63,
+     "estado": "Julius Caesar Addressing Senators (Workshop of Taddeo Zuccaro)",
+     "movimento": {
+      "de": {
+       "zoom": 1.3,
+       "x": 0.52,
+       "y": 0.2
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.38
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Julius Caesar Addressing Senators (Workshop of Taddeo Zuccaro)",
+   "shots": [
+    "Julius Caesar Addressing Senators (Workshop of Taddeo Zuccaro)"
+   ]
+  },
+  {
+   "id": "C3T4",
+   "inicio": 249.63,
+   "fim": 257.75,
+   "fala": "Autores antigos contam que o mês extra virou",
+   "fala_idx": 31,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c141652",
+     "tipo": "midia",
+     "arquivo": "midia/c141652.jpg",
+     "licenca_id": "c141652",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 249.63,
+     "sai_em": 253.7,
+     "estado": "Portrait Bust of an Aristocratic Man (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.23
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.23
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c112112",
+     "tipo": "midia",
+     "arquivo": "midia/c112112.jpg",
+     "licenca_id": "c112112",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 253.7,
+     "sai_em": 257.73,
+     "estado": "The Triumph of Julius Caesar: Colossal Statues and Siege Equipment (Andrea Andreani (Italian, about 1558–1610))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.35
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.45,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Portrait Bust of an Aristocratic Man (anônimo)",
+   "shots": [
+    "Portrait Bust of an Aristocratic Man (anônimo)",
+    "The Triumph of Julius Caesar: Colossal Statues and Siege Equipment (Andrea Andreani (Italian, about 1558–1610))"
+   ]
+  },
+  {
+   "id": "C3T5",
+   "inicio": 257.75,
+   "fim": 264.83,
+   "fala": "Quando Júlio César chegou ao topo, o calendário",
+   "fala_idx": 32,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c167459",
+     "tipo": "midia",
+     "arquivo": "midia/c167459.jpg",
+     "licenca_id": "c167459",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 257.73,
+     "sai_em": 261.63,
+     "estado": "Julius Caesar (Mino da Fiesole (Italian, c. 1430–1484))",
+     "movimento": {
+      "de": {
+       "zoom": 1.25,
+       "x": 0.48,
+       "y": 0.47
+      },
+      "para": {
+       "zoom": 1.65,
+       "x": 0.47,
+       "y": 0.46
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v34331",
+     "tipo": "midia",
+     "arquivo": "midia/v34331.mp4",
+     "licenca_id": "v34331",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 261.63,
+     "sai_em": 264.83,
+     "estado": "vídeo real: snowfall, snow, winter, city",
+     "movimento": {
+      "de": {
+       "zoom": 1.5,
+       "x": 0.72,
+       "y": 0.85
+      },
+      "para": {
+       "zoom": 1.6,
+       "x": 0.72,
+       "y": 0.85
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Julius Caesar (Mino da Fiesole (Italian, c. 1430–1484))",
+   "shots": [
+    "Julius Caesar (Mino da Fiesole (Italian, c. 1430–1484))",
+    "vídeo real: snowfall, snow, winter, city"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Júlio César"
+     },
+     "em": 258.22,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T6",
+   "inicio": 264.83,
+   "fim": 274.02,
+   "fala": "César conhecia o Egito, onde o ano seguia",
+   "fala_idx": 33,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v128945",
+     "tipo": "midia",
+     "arquivo": "midia/v128945.mp4",
+     "licenca_id": "v128945",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 264.83,
+     "sai_em": 268.97,
+     "estado": "vídeo real: sunset, sun, river, reflection",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a15190",
+     "tipo": "midia",
+     "arquivo": "midia/a15190.jpg",
+     "licenca_id": "a15190",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 268.97,
+     "sai_em": 274.03,
+     "estado": "The Astronomers (Follower of Donato Creti)",
+     "movimento": {
+      "de": {
+       "zoom": 1.35,
+       "x": 0.45,
+       "y": 0.25
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.4
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunset, sun, river, reflection",
+   "shots": [
+    "vídeo real: sunset, sun, river, reflection",
+    "The Astronomers (Follower of Donato Creti)"
+   ]
+  },
+  {
+   "id": "C3T7",
+   "inicio": 274.02,
+   "fim": 279.82,
+   "fala": "Só que, pra começar certo, era preciso pagar",
+   "fala_idx": 34,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v26452",
+     "tipo": "midia",
+     "arquivo": "midia/v26452.mp4",
+     "licenca_id": "v26452",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 274.03,
+     "sai_em": 279.83,
+     "estado": "vídeo real: hourglass, sand, time, glass",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: hourglass, sand, time, glass",
+   "shots": [
+    "vídeo real: hourglass, sand, time, glass"
+   ]
+  },
+  {
+   "id": "C3T8",
+   "inicio": 279.82,
+   "fim": 285.03,
+   "fala": "O ano quarenta e seis antes de Cristo",
+   "fala_idx": 35,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v232408",
+     "tipo": "midia",
+     "arquivo": "midia/v232408.mp4",
+     "licenca_id": "v232408",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 279.83,
+     "sai_em": 285.03,
+     "estado": "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky",
+   "shots": [
+    "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "445 dias"
+     },
+     "em": 280.29,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T9",
+   "inicio": 285.03,
+   "fim": 293.12,
+   "fala": "Ficou conhecido como o ano da confusão. Imagine",
+   "fala_idx": 36,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v49443",
+     "tipo": "midia",
+     "arquivo": "midia/v49443.mp4",
+     "licenca_id": "v49443",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 285.03,
+     "sai_em": 293.13,
+     "estado": "vídeo real: snow, snowfall, snowstorm, winter",
+     "movimento": {
+      "de": {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.25,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: snow, snowfall, snowstorm, winter",
+   "shots": [
+    "vídeo real: snow, snowfall, snowstorm, winter"
+   ]
+  },
+  {
+   "id": "C3T10",
+   "inicio": 293.12,
+   "fim": 303.8,
+   "fala": "Até que, em primeiro de janeiro de quarenta",
+   "fala_idx": 37,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v260397",
+     "tipo": "midia",
+     "arquivo": "midia/v260397.mp4",
+     "licenca_id": "v260397",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 293.13,
+     "sai_em": 299.0,
+     "estado": "vídeo real: fog, sun, sunlight, mist",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v17285",
+     "tipo": "midia",
+     "arquivo": "midia/v17285.mp4",
+     "licenca_id": "v17285",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 299.0,
+     "sai_em": 303.8,
+     "estado": "vídeo real: wheat, wheat field, nature, agriculture",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fog, sun, sunlight, mist",
+   "shots": [
+    "vídeo real: fog, sun, sunlight, mist",
+    "vídeo real: wheat, wheat field, nature, agriculture"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T11",
+   "inicio": 303.8,
+   "fim": 311.21,
+   "fala": "É quase o que está na sua parede.",
+   "fala_idx": 38,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "c169751",
+     "tipo": "midia",
+     "arquivo": "midia/c169751.jpg",
+     "licenca_id": "c169751",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 303.8,
+     "sai_em": 311.2,
+     "estado": "Leaf from a Book of Hours: Calendar Page for May (recto) (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.42
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.6
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Leaf from a Book of Hours: Calendar Page for May (recto) (anônimo)",
+   "shots": [
+    "Leaf from a Book of Hours: Calendar Page for May (recto) (anônimo)"
+   ]
+  }
+ ]
+}

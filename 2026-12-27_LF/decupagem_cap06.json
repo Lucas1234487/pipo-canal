@@ -1,0 +1,639 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 6,
+ "titulo": "Meia-noite",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 516.0,
+   "fim": 524.18,
+   "fala": "Então, quem decidiu que o ano acaba em",
+   "fala_idx": 63,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v326677",
+     "tipo": "midia",
+     "arquivo": "midia/v326677.mp4",
+     "licenca_id": "v326677",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 519.6,
+     "sai_em": 524.2,
+     "estado": "vídeo real: fireworks, celebration, party, new year",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fireworks, celebration, party, new year",
+   "shots": [
+    "vídeo real: fireworks, celebration, party, new year"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T2",
+   "inicio": 524.18,
+   "fim": 540.11,
+   "fala": "Um Senado com pressa de guerrear. Um general",
+   "fala_idx": 64,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "a82223",
+     "tipo": "midia",
+     "arquivo": "midia/a82223.jpg",
+     "licenca_id": "a82223",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 524.2,
+     "sai_em": 527.2,
+     "estado": "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))",
+     "movimento": {
+      "de": {
+       "zoom": 1.35,
+       "x": 0.45,
+       "y": 0.46
+      },
+      "para": {
+       "zoom": 1.45,
+       "x": 0.45,
+       "y": 0.46
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c167459",
+     "tipo": "midia",
+     "arquivo": "midia/c167459.jpg",
+     "licenca_id": "c167459",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 527.2,
+     "sai_em": 530.4,
+     "estado": "Julius Caesar (Mino da Fiesole (Italian, c. 1430–1484))",
+     "movimento": {
+      "de": {
+       "zoom": 1.8,
+       "x": 0.47,
+       "y": 0.44
+      },
+      "para": {
+       "zoom": 1.6,
+       "x": 0.47,
+       "y": 0.44
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200207723",
+     "tipo": "midia",
+     "arquivo": "midia/r200207723.jpg",
+     "licenca_id": "r200207723",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 530.4,
+     "sai_em": 533.1,
+     "estado": "Portret van koning Karel IX van Frankrijk (prentmaker: Frans Huys (vermeld op object), Antwerpen (stad))",
+     "movimento": {
+      "de": {
+       "zoom": 1.7,
+       "x": 0.47,
+       "y": 0.21
+      },
+      "para": {
+       "zoom": 1.85,
+       "x": 0.47,
+       "y": 0.21
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200419748",
+     "tipo": "midia",
+     "arquivo": "midia/r200419748.jpg",
+     "licenca_id": "r200419748",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 4,
+     "entra_em": 533.1,
+     "sai_em": 536.3,
+     "estado": "Portret van paus Gregorius XIII (prentmaker: Anton Eisenhoit (vermeld op object))",
+     "movimento": {
+      "de": {
+       "zoom": 1.6,
+       "x": 0.55,
+       "y": 0.31
+      },
+      "para": {
+       "zoom": 1.75,
+       "x": 0.55,
+       "y": 0.31
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 5,
+     "entra_em": 536.3,
+     "sai_em": 540.1,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))",
+   "shots": [
+    "Roman Senators and Soldiers (Andrea Mantegna (Italian, 1431-1506))",
+    "Julius Caesar (Mino da Fiesole (Italian, c. 1430–1484))",
+    "Portret van koning Karel IX van Frankrijk (prentmaker: Frans Huys (vermeld op object), Antwerpen (stad))",
+    "Portret van paus Gregorius XIII (prentmaker: Anton Eisenhoit (vermeld op object))",
+    "vídeo real: writing, quill, parchment, candle"
+   ]
+  },
+  {
+   "id": "C6T3",
+   "inicio": 540.11,
+   "fim": 550.02,
+   "fala": "Nessa noite, nenhuma estação começa. Não é a",
+   "fala_idx": 65,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v22555",
+     "tipo": "midia",
+     "arquivo": "midia/v22555.mp4",
+     "licenca_id": "v22555",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 540.1,
+     "sai_em": 545.07,
+     "estado": "vídeo real: nightfall, twilight, timelapse, mountain",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v375594",
+     "tipo": "midia",
+     "arquivo": "midia/v375594.mp4",
+     "licenca_id": "v375594",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 545.07,
+     "sai_em": 550.0,
+     "estado": "vídeo real: milky-way, stars, night, lake",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: nightfall, twilight, timelapse, mountain",
+   "shots": [
+    "vídeo real: nightfall, twilight, timelapse, mountain",
+    "vídeo real: milky-way, stars, night, lake"
+   ]
+  },
+  {
+   "id": "C6T4",
+   "inicio": 550.02,
+   "fim": 558.67,
+   "fala": "A linha, fomos nós que riscamos. Tem povo",
+   "fala_idx": 66,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v227185",
+     "tipo": "midia",
+     "arquivo": "midia/v227185.mp4",
+     "licenca_id": "v227185",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 550.0,
+     "sai_em": 554.77,
+     "estado": "vídeo real: crescent moon, moon, night sky, cloud",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v15872",
+     "tipo": "midia",
+     "arquivo": "midia/v15872.mp4",
+     "licenca_id": "v15872",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 554.77,
+     "sai_em": 558.67,
+     "estado": "vídeo real: white blossom, flower bud, flowering branch, shrub",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: crescent moon, moon, night sky, cloud",
+   "shots": [
+    "vídeo real: crescent moon, moon, night sky, cloud",
+    "vídeo real: white blossom, flower bud, flowering branch, shrub"
+   ]
+  },
+  {
+   "id": "C6T5",
+   "inicio": 558.67,
+   "fim": 566.82,
+   "fala": "Mas, nessa meia-noite, quase todo mundo combinou de",
+   "fala_idx": 67,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v134017",
+     "tipo": "midia",
+     "arquivo": "midia/v134017.mp4",
+     "licenca_id": "v134017",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 558.67,
+     "sai_em": 562.73,
+     "estado": "vídeo real: firework, pyrotechnics, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v145506",
+     "tipo": "midia",
+     "arquivo": "midia/v145506.mp4",
+     "licenca_id": "v145506",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 562.73,
+     "sai_em": 566.83,
+     "estado": "vídeo real: firework, burst, spark, night sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: firework, pyrotechnics, celebration, night",
+   "shots": [
+    "vídeo real: firework, pyrotechnics, celebration, night",
+    "vídeo real: firework, burst, spark, night sky"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T6",
+   "inicio": 566.82,
+   "fim": 573.57,
+   "fala": "Em mil quinhentos e oitenta e dois, dez",
+   "fala_idx": 68,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v12659",
+     "tipo": "midia",
+     "arquivo": "midia/v12659.mp4",
+     "licenca_id": "v12659",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 566.83,
+     "sai_em": 573.57,
+     "estado": "vídeo real: candle, flame, extinguish, smoke",
+     "movimento": {
+      "de": {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.8
+      },
+      "para": {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: candle, flame, extinguish, smoke",
+   "shots": [
+    "vídeo real: candle, flame, extinguish, smoke"
+   ]
+  },
+  {
+   "id": "C6T7",
+   "inicio": 573.57,
+   "fim": 587.87,
+   "fala": "Este ano ainda tem alguns. Esses existem.",
+   "fala_idx": 69,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "vnasa",
+     "tipo": "midia",
+     "arquivo": "midia/vnasa.mp4",
+     "licenca_id": "vnasa",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 573.57,
+     "sai_em": 587.87,
+     "estado": "a Terra vista da Estação Espacial",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.78
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "o próximo vídeo",
+     "acao": "balança de leve, virada para o espaço do próximo vídeo"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "a Terra vista da Estação Espacial",
+   "shots": [
+    "a Terra vista da Estação Espacial"
+   ],
+   "cena_grandiosa": true,
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto",
+    "reacao": "balança de leve, virada para o espaço do próximo vídeo",
+    "arco": "fecha",
+    "gesto_final": "balança de leve, virada para o espaço do próximo vídeo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1093 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 4,
+ "titulo": "Onze minutos",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha na faixa preta de baixo; nunca sobre a imagem"
+ },
+ "estilo": "curta: mídia real em tela cheia, 2.39:1, um movimento lento por plano",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "espiga amarela de sempre",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 311.21,
+   "fim": 322.18,
+   "fala": "O ano de César era onze minutos mais",
+   "fala_idx": 39,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v3595",
+     "tipo": "midia",
+     "arquivo": "midia/v3595.mp4",
+     "licenca_id": "v3595",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 314.8,
+     "sai_em": 322.17,
+     "estado": "vídeo real: cup, coffee, steam, beverage",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: cup, coffee, steam, beverage",
+   "shots": [
+    "vídeo real: cup, coffee, steam, beverage"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "11 minutos por ano"
+     },
+     "em": 315.28,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T2",
+   "inicio": 322.18,
+   "fim": 332.42,
+   "fala": "Mas o café de todo ano vira um",
+   "fala_idx": 40,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v108222",
+     "tipo": "midia",
+     "arquivo": "midia/v108222.mp4",
+     "licenca_id": "v108222",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 322.17,
+     "sai_em": 325.47,
+     "estado": "vídeo real: sunset, timelapse, sun, mountain",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v33239",
+     "tipo": "midia",
+     "arquivo": "midia/v33239.mp4",
+     "licenca_id": "v33239",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 325.47,
+     "sai_em": 328.93,
+     "estado": "vídeo real: roman, ruins, archaeology, architecture",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v71122",
+     "tipo": "midia",
+     "arquivo": "midia/v71122.mp4",
+     "licenca_id": "v71122",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 328.93,
+     "sai_em": 332.43,
+     "estado": "vídeo real: waves, ocean, water, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunset, timelapse, sun, mountain",
+   "shots": [
+    "vídeo real: sunset, timelapse, sun, mountain",
+    "vídeo real: roman, ruins, archaeology, architecture",
+    "vídeo real: waves, ocean, water, nature"
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 332.42,
+   "fim": 340.09,
+   "fala": "Nesse caminho, até o primeiro de janeiro se",
+   "fala_idx": 41,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v31556",
+     "tipo": "midia",
+     "arquivo": "midia/v31556.mp4",
+     "licenca_id": "v31556",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 332.43,
+     "sai_em": 340.1,
+     "estado": "vídeo real: Upper Palatinate, Bavaria, landscape, castle",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Upper Palatinate, Bavaria, landscape, castle",
+   "shots": [
+    "vídeo real: Upper Palatinate, Bavaria, landscape, castle"
+   ]
+  },
+  {
+   "id": "C4T4",
+   "inicio": 340.09,
+   "fim": 348.68,
+   "fala": "Uns, no Natal. Outros, em vinte e cinco",
+   "fala_idx": 42,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v36992",
+     "tipo": "midia",
+     "arquivo": "midia/v36992.mp4",
+     "licenca_id": "v36992",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 340.1,
+     "sai_em": 343.97,
+     "estado": "vídeo real: church, stained-glass, window, cathedral",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v57647",
+     "tipo": "midia",
+     "arquivo": "midia/v57647.mp4",
+     "licenca_id": "v57647",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 343.97,
+     "sai_em": 348.67,
+     "estado": "vídeo real: sheep, morning, sunray, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: church, stained-glass, window, cathedral",
+   "shots": [
+    "vídeo real: church, stained-glass, window, cathedral",
+    "vídeo real: sheep, morning, sunray, nature"
+   ]
+  },
+  {
+   "id": "C4T5",
+   "inicio": 348.68,
+   "fim": 353.18,
+   "fala": "Dava pra viajar de uma cidade a outra",
+   "fala_idx": 43,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v134908",
+     "tipo": "midia",
+     "arquivo": "midia/v134908.mp4",
+     "licenca_id": "v134908",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 348.67,
+     "sai_em": 353.17,
+     "estado": "vídeo real: sunrise, road, path, fog",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunrise, road, path, fog",
+   "shots": [
+    "vídeo real: sunrise, road, path, fog"
+   ]
+  },
+  {
+   "id": "C4T6",
+   "inicio": 353.18,
+   "fim": 364.44,
+   "fala": "Na França, quem acabou com isso foi um",
+   "fala_idx": 44,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "r200155680",
+     "tipo": "midia",
+     "arquivo": "midia/r200155680.jpg",
+     "licenca_id": "r200155680",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 353.17,
+     "sai_em": 357.47,
+     "estado": "Karel IX (prentmaker: Stefano della Bella)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.17
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.5,
+       "y": 0.19
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200207723",
+     "tipo": "midia",
+     "arquivo": "midia/r200207723.jpg",
+     "licenca_id": "r200207723",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 357.47,
+     "sai_em": 364.43,
+     "estado": "Portret van koning Karel IX van Frankrijk (prentmaker: Frans Huys (vermeld op object), Antwerpen (stad))",
+     "movimento": {
+      "de": {
+       "zoom": 1.75,
+       "x": 0.47,
+       "y": 0.62
+      },
+      "para": {
+       "zoom": 1.35,
+       "x": 0.48,
+       "y": 0.22
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Karel IX (prentmaker: Stefano della Bella)",
+   "shots": [
+    "Karel IX (prentmaker: Stefano della Bella)",
+    "Portret van koning Karel IX van Frankrijk (prentmaker: Frans Huys (vermeld op object), Antwerpen (stad))"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Carlos IX"
+     },
+     "em": 358.25,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T7",
+   "inicio": 364.44,
+   "fim": 378.49,
+   "fala": "A Igreja tinha outra preocupação: a Páscoa. A",
+   "fala_idx": 45,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v248727",
+     "tipo": "midia",
+     "arquivo": "midia/v248727.mp4",
+     "licenca_id": "v248727",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 364.43,
+     "sai_em": 369.77,
+     "estado": "vídeo real: cathedral, Notre-Dame de Paris, Paris, France",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v74037",
+     "tipo": "midia",
+     "arquivo": "midia/v74037.mp4",
+     "licenca_id": "v74037",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 369.77,
+     "sai_em": 373.7,
+     "estado": "vídeo real: apple blossom, apple tree, blossom, flower bud",
+     "movimento": {
+      "de": {
+       "zoom": 1.15,
+       "x": 0.4,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.25,
+       "x": 0.4,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v132834",
+     "tipo": "midia",
+     "arquivo": "midia/v132834.mp4",
+     "licenca_id": "v132834",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 373.7,
+     "sai_em": 378.5,
+     "estado": "vídeo real: cloud, cumulus, sky, sun",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: cathedral, Notre-Dame de Paris, Paris, France",
+   "shots": [
+    "vídeo real: cathedral, Notre-Dame de Paris, Paris, France",
+    "vídeo real: apple blossom, apple tree, blossom, flower bud",
+    "vídeo real: cloud, cumulus, sky, sun"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C4T8",
+   "inicio": 378.49,
+   "fim": 383.0,
+   "fala": "Dez dias de diferença entre o papel e",
+   "fala_idx": 46,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v49827",
+     "tipo": "midia",
+     "arquivo": "midia/v49827.mp4",
+     "licenca_id": "v49827",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 378.5,
+     "sai_em": 383.0,
+     "estado": "vídeo real: stars, milky way, sky, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: stars, milky way, sky, nature",
+   "shots": [
+    "vídeo real: stars, milky way, sky, nature"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "10 dias"
+     },
+     "em": 378.61,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 383.0,
+   "fim": 390.32,
+   "fala": "A solução saiu da cabeça de um médico",
+   "fala_idx": 47,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v107240",
+     "tipo": "midia",
+     "arquivo": "midia/v107240.mp4",
+     "licenca_id": "v107240",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 383.0,
+     "sai_em": 387.03,
+     "estado": "vídeo real: writing, vintage, ink, pen",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a90589",
+     "tipo": "midia",
+     "arquivo": "midia/a90589.jpg",
+     "licenca_id": "a90589",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 387.03,
+     "sai_em": 390.3,
+     "estado": "Astrolabe (Iran)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.62
+      },
+      "para": {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.58
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: writing, vintage, ink, pen",
+   "shots": [
+    "vídeo real: writing, vintage, ink, pen",
+    "Astrolabe (Iran)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C4T10",
+   "inicio": 390.32,
+   "fim": 399.06,
+   "fala": "Cortar três anos bissextos a cada quatrocentos anos.",
+   "fala_idx": 48,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v99964",
+     "tipo": "midia",
+     "arquivo": "midia/v99964.mp4",
+     "licenca_id": "v99964",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 390.3,
+     "sai_em": 394.7,
+     "estado": "vídeo real: book, antique-book, page-turning, hand",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c169750",
+     "tipo": "midia",
+     "arquivo": "midia/c169750.jpg",
+     "licenca_id": "c169750",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 394.7,
+     "sai_em": 399.07,
+     "estado": "Leaf from a Book of Hours: Calendar Page for May (recto) and Calendar Page for June (verso) (2 of 3 Excised Leaves) (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.35,
+       "y": 0.35
+      },
+      "para": {
+       "zoom": 1.15,
+       "x": 0.65,
+       "y": 0.42
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: book, antique-book, page-turning, hand",
+   "shots": [
+    "vídeo real: book, antique-book, page-turning, hand",
+    "Leaf from a Book of Hours: Calendar Page for May (recto) and Calendar Page for June (verso) (2 of 3 Excised Leaves) (anônimo)"
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 399.06,
+   "fim": 408.49,
+   "fala": "O papa Gregório Treze assinou. E a ordem",
+   "fala_idx": 49,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "r200419748",
+     "tipo": "midia",
+     "arquivo": "midia/r200419748.jpg",
+     "licenca_id": "r200419748",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 399.07,
+     "sai_em": 403.97,
+     "estado": "Portret van paus Gregorius XIII (prentmaker: Anton Eisenhoit (vermeld op object))",
+     "movimento": {
+      "de": {
+       "zoom": 1.55,
+       "x": 0.58,
+       "y": 0.3
+      },
+      "para": {
+       "zoom": 1.25,
+       "x": 0.53,
+       "y": 0.33
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a8435",
+     "tipo": "midia",
+     "arquivo": "midia/a8435.jpg",
+     "licenca_id": "a8435",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 403.97,
+     "sai_em": 408.5,
+     "estado": "Gregory XIII (Gian Federigo Bonzagna (Italian, 1508–after 1586))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.47,
+       "y": 0.42
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.45,
+       "y": 0.38
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Portret van paus Gregorius XIII (prentmaker: Anton Eisenhoit (vermeld op object))",
+   "shots": [
+    "Portret van paus Gregorius XIII (prentmaker: Anton Eisenhoit (vermeld op object))",
+    "Gregory XIII (Gian Federigo Bonzagna (Italian, 1508–after 1586))"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Inter gravissimas"
+     },
+     "em": 399.53,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, serifada, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T12",
+   "inicio": 408.49,
+   "fim": 415.86,
+   "fala": "Foi assim que a quinta-feira, quatro, virou sexta-feira,",
+   "fala_idx": 50,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v12659",
+     "tipo": "midia",
+     "arquivo": "midia/v12659.mp4",
+     "licenca_id": "v12659",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 408.5,
+     "sai_em": 411.43,
+     "estado": "vídeo real: candle, flame, extinguish, smoke",
+     "movimento": {
+      "de": {
+       "zoom": 1.15,
+       "x": 0.5,
+       "y": 0.8
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.8
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v202813",
+     "tipo": "midia",
+     "arquivo": "midia/v202813.mp4",
+     "licenca_id": "v202813",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 411.43,
+     "sai_em": 415.87,
+     "estado": "vídeo real: church, bell tower, architecture, religion",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: candle, flame, extinguish, smoke",
+   "shots": [
+    "vídeo real: candle, flame, extinguish, smoke",
+    "vídeo real: church, bell tower, architecture, religion"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C4T13",
+   "inicio": 415.86,
+   "fim": 421.24,
+   "fala": "Só tinha um detalhe. O papa não mandava",
+   "fala_idx": 51,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, pintura, gravura ou escultura em tela cheia",
+   "luz": "tratamento único: sombra fria, luz âmbar, grão leve",
+   "elementos": [
+    {
+     "id": "v110717",
+     "tipo": "midia",
+     "arquivo": "midia/v110717.mp4",
+     "licenca_id": "v110717",
+     "recorte": "2.39:1 dentro do quadro 16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 415.87,
+     "sai_em": 421.23,
+     "estado": "vídeo real: basilica, St Peter's Basilica, Vatican City, Rome",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: basilica, St Peter's Basilica, Vatican City, Rome",
+   "shots": [
+    "vídeo real: basilica, St Peter's Basilica, Vatican City, Rome"
+   ]
+  }
+ ]
+}

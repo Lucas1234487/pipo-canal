@@ -12,7 +12,7 @@ for t,(c,pt,p,en,tela) in zip(tr,L):
 for i in range(len(lines)-1):
     if lines[i+1]['cap']!=lines[i]['cap']: lines[i]['pause']=round(lines[i]['pause']+3.6,2)
 r=dict(lang='pt',formato='16:9',tipo_longo='curta',formato_longo='L-ENSAIO',voz='pt-BR-AntonioNeural',rate='-6%',pitch='-3Hz',
- voz_motivo='narrador fixo do canal; ritmo mais calmo por ser curta cinematográfico',lead=2.6,trim=True,
+ voz_motivo='narrador fixo do canal; ritmo mais calmo por ser curta cinematográfico',lead=1.8,trim=True,
  tema='O calendário: quem decidiu que o ano acaba em 31 de dezembro',titulo='Os 10 dias que nunca existiram',
  hashtags=['#PipoPop','#História','#Calendário','#AnoNovo','#Curiosidades'],estilo='curta_midia_real',
  estilo_motivo='grade de 19/12, domingo curta: mídia real em tela cheia com tratamento de cinema',
