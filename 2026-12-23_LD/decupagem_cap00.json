@@ -1,0 +1,492 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 0,
+ "titulo": "Hoje à noite",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 5.91,
+   "fala": "Hoje, às dez e vinte e oito da",
+   "fala_idx": 0,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_predio_no",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_predio_no.mp4",
+     "licenca_id": "m_lua_predio_no",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 0.0,
+     "sai_em": 5.9,
+     "estado": "nasa m_lua_predio_no"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a Lua",
+     "acao": "aparece pequena no canto, de costas, olhando a Lua; não reage ao resto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "abre o longo",
+   "foco_espectador": "Lua cheia enorme nascendo no horizonte do mar, luz refletida na água",
+   "shots": [
+    "Lua cheia enorme nascendo no horizonte do mar, luz refletida na água"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "22h28"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "23 de dezembro, horário de Brasília"
+     }
+    }
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto e acima da legenda; só no 1º segundo e meio",
+    "reacao": "aparece pequena no canto, de costas, olhando a Lua; não reage ao resto",
+    "arco": "olha a Lua"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 5.91,
+   "fim": 9.83,
+   "fala": "Vão dizer pra você olhar pra cima. E",
+   "fala_idx": 1,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_supermoon_capitolio",
+     "tipo": "midia",
+     "arquivo": "midia/m_supermoon_capitolio.jpg",
+     "licenca_id": "m_supermoon_capitolio",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 5.9,
+     "sai_em": 9.83,
+     "estado": "superlua de 2017 subindo atrás de um prédio, teleobjetiva",
+     "busca": "Supermoon 2017",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "superlua de 2017 subindo atrás de um prédio, teleobjetiva",
+   "shots": [
+    "superlua de 2017 subindo atrás de um prédio, teleobjetiva"
+   ]
+  },
+  {
+   "id": "C0T3",
+   "inicio": 9.83,
+   "fim": 13.39,
+   "fala": "Só que quase ninguém conta o que você",
+   "fala_idx": 2,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_pessoas_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_pessoas_lua.mp4",
+     "licenca_id": "m_pessoas_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 9.83,
+     "sai_em": 13.4,
+     "estado": "silhueta de pessoa olhando a Lua cheia",
+     "busca": "silhouette person full moon",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "silhueta de pessoa olhando a Lua cheia",
+   "shots": [
+    "silhueta de pessoa olhando a Lua cheia"
+   ]
+  },
+  {
+   "id": "C0T4",
+   "inicio": 13.39,
+   "fim": 18.26,
+   "fala": "Esse disco branco puxa o mar. E foge",
+   "fala_idx": 3,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_disco",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_disco.jpg",
+     "licenca_id": "m_lua_disco",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 13.4,
+     "sai_em": 15.83,
+     "estado": "disco inteiro da Lua cheia, nítido, fundo preto",
+     "busca": "full moon close up",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_mar_aberto",
+     "tipo": "midia",
+     "arquivo": "midia/m_mar_aberto.mp4",
+     "licenca_id": "m_mar_aberto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 15.83,
+     "sai_em": 18.27,
+     "estado": "pixabay m_mar_aberto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "disco inteiro da Lua cheia, nítido, fundo preto",
+   "shots": [
+    "disco inteiro da Lua cheia, nítido, fundo preto",
+    "ondas quebrando à noite com luz da Lua"
+   ]
+  },
+  {
+   "id": "C0T5",
+   "inicio": 18.26,
+   "fim": 23.17,
+   "fala": "Até onde a ciência sabe, ele nasceu de",
+   "fala_idx": 4,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_colisao_teaser",
+     "tipo": "midia",
+     "arquivo": "midia/m_colisao_teaser.jpg",
+     "licenca_id": "m_colisao_teaser",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 18.27,
+     "sai_em": 23.17,
+     "estado": "concepção artística de dois mundos prestes a bater",
+     "busca": "Before the Smashup",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "concepção artística de dois mundos prestes a bater",
+   "shots": [
+    "concepção artística de dois mundos prestes a bater"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T6",
+   "inicio": 23.17,
+   "fim": 27.95,
+   "fala": "E tem um detalhe estranho: quem chegou bem",
+   "fala_idx": 5,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_janela_orion",
+     "tipo": "midia",
+     "arquivo": "midia/m_janela_orion.jpg",
+     "licenca_id": "m_janela_orion",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 23.17,
+     "sai_em": 25.57,
+     "estado": "astronauta da Artemis II em silhueta na janela com a Terra lá fora",
+     "busca": "Artemis II window Earth",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_earthset2",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthset2.jpg",
+     "licenca_id": "m_earthset2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 25.57,
+     "sai_em": 27.93,
+     "estado": "nasa m_earthset2"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "astronauta da Artemis II em silhueta na janela com a Terra lá fora",
+   "shots": [
+    "astronauta da Artemis II em silhueta na janela com a Terra lá fora",
+    "Terra acima do horizonte da Lua, foto da sonda LRO"
+   ]
+  },
+  {
+   "id": "C0T7",
+   "inicio": 27.95,
+   "fim": 35.01,
+   "fala": "Que coisa era essa? Vamos por partes: o",
+   "fala_idx": 6,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_terra_janela",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_terra_janela.jpg",
+     "licenca_id": "m_art2_terra_janela",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 27.93,
+     "sai_em": 31.47,
+     "estado": "nasa m_art2_terra_janela"
+    },
+    {
+     "id": "m_lua_nuvens",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_nuvens.mp4",
+     "licenca_id": "m_lua_nuvens",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 31.47,
+     "sai_em": 35.0,
+     "estado": "Lua cheia com nuvens passando na frente",
+     "busca": "full moon clouds",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Terra acima do horizonte da Lua, foto da sonda LRO",
+   "shots": [
+    "Terra acima do horizonte da Lua, foto da sonda LRO",
+    "Lua cheia com nuvens passando na frente"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TAMANHO · FORÇA · NASCIMENTO · VIAGENS"
+     },
+     "em": 28.25,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

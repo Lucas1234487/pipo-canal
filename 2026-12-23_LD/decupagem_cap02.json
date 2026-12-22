@@ -1,0 +1,1213 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 2,
+ "titulo": "O fio invisível",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 139.09,
+   "fim": 146.23,
+   "fala": "Duas vezes por dia, na maior parte do",
+   "fala_idx": 25,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_mare_timelapse",
+     "tipo": "midia",
+     "arquivo": "midia/m_mare_timelapse.mp4",
+     "licenca_id": "m_mare_timelapse",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 139.1,
+     "sai_em": 142.67,
+     "estado": "estuário com barco e a maré mudando",
+     "busca": "estuary tide boat",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_mare_baixa",
+     "tipo": "midia",
+     "arquivo": "midia/m_mare_baixa.mp4",
+     "licenca_id": "m_mare_baixa",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 142.67,
+     "sai_em": 146.23,
+     "estado": "praia com a maré baixa, pedras à mostra",
+     "busca": "low tide beach rocks",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "estuário com barco e a maré mudando",
+   "shots": [
+    "estuário com barco e a maré mudando",
+    "praia com a maré baixa, pedras à mostra"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2 VEZES POR DIA"
+     },
+     "em": 139.39,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 146.23,
+   "fim": 150.89,
+   "fala": "A gravidade dela puxa o oceano inteiro, lá",
+   "fala_idx": 26,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_mar_aberto",
+     "tipo": "midia",
+     "arquivo": "midia/m_mar_aberto.mp4",
+     "licenca_id": "m_mar_aberto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 146.23,
+     "sai_em": 148.57,
+     "estado": "mar aberto visto de cima, ondulação forte",
+     "busca": "open ocean aerial waves",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_oceano_iss",
+     "tipo": "midia",
+     "arquivo": "midia/m_oceano_iss.jpg",
+     "licenca_id": "m_oceano_iss",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 148.57,
+     "sai_em": 150.9,
+     "estado": "oceano visto da Estação Espacial com o reflexo do Sol",
+     "busca": "ocean sunglint space station",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mar aberto visto de cima, ondulação forte",
+   "shots": [
+    "mar aberto visto de cima, ondulação forte",
+    "oceano visto da Estação Espacial com o reflexo do Sol"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C2T3",
+   "inicio": 150.89,
+   "fim": 155.69,
+   "fala": "Na Lua cheia, Sol, Terra e Lua ficam",
+   "fala_idx": 27,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_terra_lua_galileo",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_lua_galileo.jpg",
+     "licenca_id": "m_terra_lua_galileo",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 150.9,
+     "sai_em": 155.7,
+     "estado": "nasa m_terra_lua_galileo"
+    },
+    {
+     "id": "info_C2T3",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "infográfico limpo e realista, traço branco fino por cima da imagem real: linha fina ligando três pontos: Sol, Terra e Lua"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Sol encostando no mar no fim da tarde",
+   "shots": [
+    "Sol encostando no mar no fim da tarde"
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 155.69,
+   "fim": 159.6,
+   "fala": "Com ela mais perto, como hoje, a maré",
+   "fala_idx": 28,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_praia_brasil",
+     "tipo": "midia",
+     "arquivo": "midia/m_praia_brasil.mp4",
+     "licenca_id": "m_praia_brasil",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 155.7,
+     "sai_em": 159.6,
+     "estado": "praia brasileira vista de drone",
+     "busca": "praia brasil drone",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "praia brasileira vista de drone",
+   "shots": [
+    "praia brasileira vista de drone"
+   ]
+  },
+  {
+   "id": "C2T5",
+   "inicio": 159.6,
+   "fim": 163.38,
+   "fala": "Em alguns lugares, a diferença passa de trinta",
+   "fala_idx": 29,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_onda_costao",
+     "tipo": "midia",
+     "arquivo": "midia/m_onda_costao.mp4",
+     "licenca_id": "m_onda_costao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 159.6,
+     "sai_em": 163.37,
+     "estado": "onda batendo forte em costão de pedra",
+     "busca": "waves hitting rocks",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "onda batendo forte em costão de pedra",
+   "shots": [
+    "onda batendo forte em costão de pedra"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+30 CM"
+     },
+     "em": 159.9,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "em alguns lugares"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 163.38,
+   "fim": 166.57,
+   "fala": "Só que essa conversa entre a Lua e",
+   "fala_idx": 30,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_mar_aberto",
+     "tipo": "midia",
+     "arquivo": "midia/m_mar_aberto.mp4",
+     "licenca_id": "m_mar_aberto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 163.37,
+     "sai_em": 166.57,
+     "estado": "pixabay m_mar_aberto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "trilha de luz da Lua na água",
+   "shots": [
+    "trilha de luz da Lua na água"
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 166.57,
+   "fim": 172.7,
+   "fala": "A Terra gira bem mais rápido do que",
+   "fala_idx": 31,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_mare_timelapse",
+     "tipo": "midia",
+     "arquivo": "midia/m_mare_timelapse.mp4",
+     "licenca_id": "m_mare_timelapse",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 166.57,
+     "sai_em": 169.63,
+     "estado": "pixabay m_mare_timelapse"
+    },
+    {
+     "id": "m_mare_satelite",
+     "tipo": "midia",
+     "arquivo": "midia/m_mare_satelite.jpg",
+     "licenca_id": "m_mare_satelite",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 169.63,
+     "sai_em": 172.7,
+     "estado": "delta de rio e canais de maré vistos do espaço",
+     "busca": "Zambezi River Delta",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "visualização da NASA das marés no globo",
+   "shots": [
+    "visualização da NASA das marés no globo",
+    "delta de rio e canais de maré vistos do espaço"
+   ]
+  },
+  {
+   "id": "C2T8",
+   "inicio": 172.7,
+   "fim": 176.19,
+   "fala": "E a água adiantada dá um puxãozinho na",
+   "fala_idx": 32,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_agua_corrente",
+     "tipo": "midia",
+     "arquivo": "midia/m_agua_corrente.mp4",
+     "licenca_id": "m_agua_corrente",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 172.7,
+     "sai_em": 176.2,
+     "estado": "corrente de água girando, close",
+     "busca": "water current whirl",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "corrente de água girando, close",
+   "shots": [
+    "corrente de água girando, close"
+   ]
+  },
+  {
+   "id": "C2T9",
+   "inicio": 176.19,
+   "fim": 178.89,
+   "fala": "Resultado: a Lua está indo embora.",
+   "fala_idx": 33,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_afasta",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_afasta.jpg",
+     "licenca_id": "m_lua_afasta",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 176.2,
+     "sai_em": 178.9,
+     "estado": "Lua crescente ficando longe da nave, Artemis II",
+     "busca": "Crescent Moon Ahead of Flyby",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua crescente ficando longe da nave, Artemis II",
+   "shots": [
+    "Lua crescente ficando longe da nave, Artemis II"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ELA ESTÁ INDO EMBORA"
+     },
+     "em": 176.49,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T10",
+   "inicio": 178.89,
+   "fim": 184.84,
+   "fala": "São três vírgula oito centímetros por ano. Mais",
+   "fala_idx": 34,
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_unha",
+     "tipo": "midia",
+     "arquivo": "midia/m_unha.mp4",
+     "licenca_id": "m_unha",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 178.9,
+     "sai_em": 181.87,
+     "estado": "mão e unhas em close",
+     "busca": "fingernails hand close up",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_unha",
+     "tipo": "midia",
+     "arquivo": "midia/m_unha.mp4",
+     "licenca_id": "m_unha",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 181.87,
+     "sai_em": 184.83,
+     "estado": "pixabay m_unha"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mão e unhas em close",
+   "shots": [
+    "mão e unhas em close",
+    "unha em close, foto"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "3,8 CM POR ANO"
+     },
+     "em": 179.19,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T11",
+   "inicio": 184.84,
+   "fim": 187.91,
+   "fala": "E a gente sabe disso porque deixou uns",
+   "fala_idx": 35,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_aldrin_carrega",
+     "tipo": "midia",
+     "arquivo": "midia/m_aldrin_carrega.jpg",
+     "licenca_id": "m_aldrin_carrega",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 184.83,
+     "sai_em": 187.9,
+     "estado": "Aldrin levando os instrumentos no solo lunar, Apollo 11",
+     "busca": "Aldrin EASEP",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Aldrin levando os instrumentos no solo lunar, Apollo 11",
+   "shots": [
+    "Aldrin levando os instrumentos no solo lunar, Apollo 11"
+   ]
+  },
+  {
+   "id": "C2T12",
+   "inicio": 187.91,
+   "fim": 193.33,
+   "fala": "Os astronautas das missões Apollo 11, 14 e",
+   "fala_idx": 36,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_aldrin_easep",
+     "tipo": "midia",
+     "arquivo": "midia/m_aldrin_easep.jpg",
+     "licenca_id": "m_aldrin_easep",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 187.9,
+     "sai_em": 190.63,
+     "estado": "Aldrin ao lado do experimento montado, refletor à vista",
+     "busca": "Aldrin deployment EASEP",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_refletor_14",
+     "tipo": "midia",
+     "arquivo": "midia/m_refletor_14.jpg",
+     "licenca_id": "m_refletor_14",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 190.63,
+     "sai_em": 193.33,
+     "estado": "refletor de laser da Apollo 14 no chão da Lua, close",
+     "busca": "Laser Ranging Retro Reflector Apollo 14",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Aldrin ao lado do experimento montado, refletor à vista",
+   "shots": [
+    "Aldrin ao lado do experimento montado, refletor à vista",
+    "refletor de laser da Apollo 14 no chão da Lua, close"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "APOLLO 11 · 14 · 15"
+     },
+     "em": 188.21,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T13",
+   "inicio": 193.33,
+   "fim": 199.79,
+   "fala": "Daqui, um telescópio dispara um laser. A luz",
+   "fala_idx": 37,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_observatorio",
+     "tipo": "midia",
+     "arquivo": "midia/m_observatorio.jpg",
+     "licenca_id": "m_observatorio",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 193.33,
+     "sai_em": 196.57,
+     "estado": "pixabay m_observatorio"
+    },
+    {
+     "id": "m_observatorio",
+     "tipo": "midia",
+     "arquivo": "midia/m_observatorio.jpg",
+     "licenca_id": "m_observatorio",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 196.57,
+     "sai_em": 199.8,
+     "estado": "cúpula de observatório à noite",
+     "busca": "observatory dome night",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "observatório disparando laser verde para a Lua, ou feixe de laser verde",
+   "shots": [
+    "observatório disparando laser verde para a Lua, ou feixe de laser verde",
+    "cúpula de observatório à noite"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2,5 SEGUNDOS"
+     },
+     "em": 193.63,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "ida e volta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T14",
+   "inicio": 199.79,
+   "fim": 204.26,
+   "fala": "Pelo tempo dessa viagem, dá pra medir a",
+   "fala_idx": 38,
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_refletor_14",
+     "tipo": "midia",
+     "arquivo": "midia/m_refletor_14.jpg",
+     "licenca_id": "m_refletor_14",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 199.8,
+     "sai_em": 204.27,
+     "estado": "nasa m_refletor_14"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "refletor da Apollo 15 visto de cima pela sonda LRO",
+   "shots": [
+    "refletor da Apollo 15 visto de cima pela sonda LRO"
+   ]
+  },
+  {
+   "id": "C2T15",
+   "inicio": 204.26,
+   "fim": 210.78,
+   "fala": "Desde que Neil Armstrong pisou lá, em 1969,",
+   "fala_idx": 39,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap11_solo",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap11_solo.jpg",
+     "licenca_id": "m_ap11_solo",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 204.27,
+     "sai_em": 207.53,
+     "estado": "módulo lunar da Apollo 11 pousado",
+     "busca": "Apollo 11 Lunar Module surface",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_aldrin_easep",
+     "tipo": "midia",
+     "arquivo": "midia/m_aldrin_easep.jpg",
+     "licenca_id": "m_aldrin_easep",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 207.53,
+     "sai_em": 210.77,
+     "estado": "nasa m_aldrin_easep"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "módulo lunar da Apollo 11 pousado",
+   "shots": [
+    "módulo lunar da Apollo 11 pousado"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+2 METROS"
+     },
+     "em": 204.56,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "desde 1969"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T16",
+   "inicio": 210.78,
+   "fim": 217.4,
+   "fala": "E, enquanto ela vai, a Terra gira mais",
+   "fala_idx": 40,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_cidade_dia_noite",
+     "tipo": "midia",
+     "arquivo": "midia/m_cidade_dia_noite.mp4",
+     "licenca_id": "m_cidade_dia_noite",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 210.77,
+     "sai_em": 214.1,
+     "estado": "pixabay m_cidade_dia_noite"
+    },
+    {
+     "id": "m_estrelas_rotacao",
+     "tipo": "midia",
+     "arquivo": "midia/m_estrelas_rotacao.mp4",
+     "licenca_id": "m_estrelas_rotacao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 214.1,
+     "sai_em": 217.4,
+     "estado": "pixabay m_estrelas_rotacao"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Terra girando com o lado noturno",
+   "shots": [
+    "Terra girando com o lado noturno"
+   ]
+  },
+  {
+   "id": "C2T17",
+   "inicio": 217.4,
+   "fim": 221.78,
+   "fala": "Então guarda isso: ela puxa o mar, e",
+   "fala_idx": 41,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_onda_costao",
+     "tipo": "midia",
+     "arquivo": "midia/m_onda_costao.mp4",
+     "licenca_id": "m_onda_costao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 217.4,
+     "sai_em": 221.77,
+     "estado": "pixabay m_onda_costao"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia sobre o mar com ondas",
+   "shots": [
+    "Lua cheia sobre o mar com ondas"
+   ]
+  },
+  {
+   "id": "C2T18",
+   "inicio": 221.78,
+   "fim": 226.69,
+   "fala": "Agora roda esse filme ao contrário. Ela já",
+   "fala_idx": 42,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap10_mar",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap10_mar.jpg",
+     "licenca_id": "m_ap10_mar",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 221.77,
+     "sai_em": 226.7,
+     "estado": "superfície da Lua vista de perto, em ângulo",
+     "busca": "Apollo 10 oblique Sea of Tranquility",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "superfície da Lua vista de perto, em ângulo",
+   "shots": [
+    "superfície da Lua vista de perto, em ângulo",
+    "Lua ocupando quase todo o quadro, borda iluminada"
+   ]
+  },
+  {
+   "id": "C2T19",
+   "inicio": 226.69,
+   "fim": 230.62,
+   "fala": "E, lá no começo de tudo, a gente",
+   "fala_idx": 43,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_cometa_terra",
+     "tipo": "midia",
+     "arquivo": "midia/m_cometa_terra.mp4",
+     "licenca_id": "m_cometa_terra",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 226.7,
+     "sai_em": 230.63,
+     "estado": "corpo espacial vindo na direção da Terra",
+     "busca": "planet collision space",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "corpo espacial vindo na direção da Terra",
+   "shots": [
+    "corpo espacial vindo na direção da Terra"
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

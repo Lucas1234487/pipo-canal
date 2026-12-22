@@ -1,0 +1,1006 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 3,
+ "titulo": "O dia em que ela nasceu",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 230.62,
+   "fim": 236.11,
+   "fala": "Quatro bilhões e meio de anos atrás. O",
+   "fala_idx": 44,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_disco_poeira",
+     "tipo": "midia",
+     "arquivo": "midia/m_disco_poeira.jpg",
+     "licenca_id": "m_disco_poeira",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 230.63,
+     "sai_em": 233.37,
+     "estado": "concepção artística de sistema planetário jovem, poeira e rocha",
+     "busca": "Rocky World of Young Planetary Systems",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_asteroides",
+     "tipo": "midia",
+     "arquivo": "midia/m_asteroides.mp4",
+     "licenca_id": "m_asteroides",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 233.37,
+     "sai_em": 236.1,
+     "estado": "campo de asteroides em movimento",
+     "busca": "asteroid field space",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "concepção artística de sistema planetário jovem, poeira e rocha",
+   "shots": [
+    "concepção artística de sistema planetário jovem, poeira e rocha",
+    "campo de asteroides em movimento"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "4,5 BILHÕES DE ANOS ATRÁS"
+     },
+     "em": 230.92,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T2",
+   "inicio": 236.11,
+   "fim": 240.18,
+   "fala": "A Terra é jovem, quente, e divide o",
+   "fala_idx": 45,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lava_rio",
+     "tipo": "midia",
+     "arquivo": "midia/m_lava_rio.mp4",
+     "licenca_id": "m_lava_rio",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 236.1,
+     "sai_em": 240.17,
+     "estado": "lava viva escorrendo, close",
+     "busca": "lava volcano molten",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "lava viva escorrendo, close",
+   "shots": [
+    "lava viva escorrendo, close",
+    "planeta quente com asteroide se aproximando"
+   ]
+  },
+  {
+   "id": "C3T3",
+   "inicio": 240.18,
+   "fim": 245.16,
+   "fala": "Um deles tem mais ou menos o tamanho",
+   "fala_idx": 46,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_smashup",
+     "tipo": "midia",
+     "arquivo": "midia/m_smashup.jpg",
+     "licenca_id": "m_smashup",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 240.17,
+     "sai_em": 245.17,
+     "estado": "nasa m_smashup"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "planeta quente com asteroide se aproximando",
+   "shots": [
+    "planeta quente com asteroide se aproximando"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "THEIA"
+     },
+     "em": 240.48,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "mais ou menos do tamanho de Marte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C3T4",
+   "inicio": 245.16,
+   "fim": 247.66,
+   "fala": "E Theia está na nossa rota.",
+   "fala_idx": 47,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_smashup",
+     "tipo": "midia",
+     "arquivo": "midia/m_smashup.jpg",
+     "licenca_id": "m_smashup",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 245.17,
+     "sai_em": 247.67,
+     "estado": "dois mundos em rota de colisão, concepção artística da NASA",
+     "busca": "Before the Smashup Artist Concept",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "dois mundos em rota de colisão, concepção artística da NASA",
+   "shots": [
+    "dois mundos em rota de colisão, concepção artística da NASA"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T5",
+   "inicio": 247.66,
+   "fim": 252.23,
+   "fala": "A batida joga rocha derretida pro espaço, pedaço",
+   "fala_idx": 48,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_impacto",
+     "tipo": "midia",
+     "arquivo": "midia/m_impacto.mp4",
+     "licenca_id": "m_impacto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 247.67,
+     "sai_em": 252.23,
+     "estado": "colisão de dois planetas, animação realista",
+     "busca": "planet collision explosion",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colisão de dois planetas, animação realista",
+   "shots": [
+    "colisão de dois planetas, animação realista"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T6",
+   "inicio": 252.23,
+   "fim": 257.11,
+   "fala": "Parte do material cai de volta. O resto",
+   "fala_idx": 49,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_detritos",
+     "tipo": "midia",
+     "arquivo": "midia/m_detritos.jpg",
+     "licenca_id": "m_detritos",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 252.23,
+     "sai_em": 254.67,
+     "estado": "anel de detritos depois de uma colisão, concepção artística",
+     "busca": "Double the Rubble",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_anel_cinzas",
+     "tipo": "midia",
+     "arquivo": "midia/m_anel_cinzas.jpg",
+     "licenca_id": "m_anel_cinzas",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 254.67,
+     "sai_em": 257.1,
+     "estado": "círculo de destroços em volta de um planeta, concepção artística",
+     "busca": "Circle of Planetary Ashes",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "anel de detritos depois de uma colisão, concepção artística",
+   "shots": [
+    "anel de detritos depois de uma colisão, concepção artística",
+    "círculo de destroços em volta de um planeta, concepção artística"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T7",
+   "inicio": 257.11,
+   "fim": 262.42,
+   "fala": "E vai se juntando, se juntando, até virar",
+   "fala_idx": 50,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_simulacao_nasa",
+     "tipo": "midia",
+     "arquivo": "midia/m_simulacao_nasa.mp4",
+     "licenca_id": "m_simulacao_nasa",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 257.1,
+     "sai_em": 259.77,
+     "estado": "simulação em supercomputador da formação da Lua, NASA Ames",
+     "busca": "New Supercomputer Simulation Sheds Light on Moon's Origin",
+     "fonte_sugerida": "NASA images-api"
+    },
+    {
+     "id": "m_lua_giro",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_giro.mp4",
+     "licenca_id": "m_lua_giro",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 259.77,
+     "sai_em": 262.43,
+     "estado": "superfície da Lua girando devagar",
+     "busca": "moon surface rotation",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "simulação em supercomputador da formação da Lua, NASA Ames",
+   "shots": [
+    "simulação em supercomputador da formação da Lua, NASA Ames",
+    "superfície da Lua girando devagar"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T8",
+   "inicio": 262.42,
+   "fim": 268.62,
+   "fala": "Quanto tempo levou? Numa simulação da NASA com",
+   "fala_idx": 51,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_simulacao_nasa",
+     "tipo": "midia",
+     "arquivo": "midia/m_simulacao_nasa.mp4",
+     "licenca_id": "m_simulacao_nasa",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 262.43,
+     "sai_em": 265.53,
+     "estado": "simulação em supercomputador da formação da Lua, NASA Ames",
+     "busca": "New Supercomputer Simulation Sheds Light on Moon's Origin",
+     "fonte_sugerida": "NASA images-api"
+    },
+    {
+     "id": "m_supercomputador",
+     "tipo": "midia",
+     "arquivo": "midia/m_supercomputador.mp4",
+     "licenca_id": "m_supercomputador",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 265.53,
+     "sai_em": 268.63,
+     "estado": "corredor de supercomputador",
+     "busca": "data center servers",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "simulação em supercomputador da formação da Lua, NASA Ames",
+   "shots": [
+    "simulação em supercomputador da formação da Lua, NASA Ames",
+    "corredor de supercomputador"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "EM HORAS?"
+     },
+     "em": 262.72,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "simulação de 2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C3T9",
+   "inicio": 268.62,
+   "fim": 273.52,
+   "fala": "É a hipótese mais aceita, não uma certeza.",
+   "fala_idx": 52,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_face_visivel",
+     "tipo": "midia",
+     "arquivo": "midia/m_face_visivel.jpg",
+     "licenca_id": "m_face_visivel",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 268.63,
+     "sai_em": 273.53,
+     "estado": "nasa m_face_visivel"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "disco inteiro da Lua cheia, nítido, fundo preto",
+   "shots": [
+    "disco inteiro da Lua cheia, nítido, fundo preto"
+   ]
+  },
+  {
+   "id": "C3T10",
+   "inicio": 273.52,
+   "fim": 278.79,
+   "fala": "Mas tem pista. As pedras que as missões",
+   "fala_idx": 53,
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_scott_genesis",
+     "tipo": "midia",
+     "arquivo": "midia/m_scott_genesis.jpg",
+     "licenca_id": "m_scott_genesis",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 273.53,
+     "sai_em": 276.17,
+     "estado": "David Scott examinando a pedra Gênesis no laboratório, 1971",
+     "busca": "Genesis Rock Scott",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_pedra_genesis",
+     "tipo": "midia",
+     "arquivo": "midia/m_pedra_genesis.jpg",
+     "licenca_id": "m_pedra_genesis",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 276.17,
+     "sai_em": 278.8,
+     "estado": "pedra Gênesis, amostra 15415, em close",
+     "busca": "Genesis Rock 15415",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "David Scott examinando a pedra Gênesis no laboratório, 1971",
+   "shots": [
+    "David Scott examinando a pedra Gênesis no laboratório, 1971",
+    "pedra Gênesis, amostra 15415, em close",
+    "amostra lunar da Apollo 16 com escala"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "PEDRAS DA LUA"
+     },
+     "em": 273.82,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T11",
+   "inicio": 278.79,
+   "fim": 284.21,
+   "fala": "Elas indicam que a Lua recém-nascida era coberta",
+   "fala_idx": 54,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_magma",
+     "tipo": "midia",
+     "arquivo": "midia/m_magma.mp4",
+     "licenca_id": "m_magma",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 278.8,
+     "sai_em": 281.5,
+     "estado": "magma borbulhando, close escuro",
+     "busca": "lava boiling crater",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_vulcao_noite",
+     "tipo": "midia",
+     "arquivo": "midia/m_vulcao_noite.mp4",
+     "licenca_id": "m_vulcao_noite",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 281.5,
+     "sai_em": 284.2,
+     "estado": "erupção de noite",
+     "busca": "volcano eruption night",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "magma borbulhando, close escuro",
+   "shots": [
+    "magma borbulhando, close escuro",
+    "erupção de noite"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "OCEANO DE MAGMA"
+     },
+     "em": 279.09,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T12",
+   "inicio": 284.21,
+   "fim": 290.5,
+   "fala": "E o céu daquela Terra era outro. A",
+   "fala_idx": 55,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap17_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap17_lua.jpg",
+     "licenca_id": "m_ap17_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 284.2,
+     "sai_em": 290.5,
+     "estado": "nasa m_ap17_lua"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua ocupando quase todo o quadro, borda iluminada",
+   "shots": [
+    "Lua ocupando quase todo o quadro, borda iluminada"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T13",
+   "inicio": 290.5,
+   "fim": 293.55,
+   "fala": "O dia inteiro durava só quatro ou cinco",
+   "fala_idx": 56,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_nascer_sol_orbita",
+     "tipo": "midia",
+     "arquivo": "midia/m_nascer_sol_orbita.mp4",
+     "licenca_id": "m_nascer_sol_orbita",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 290.5,
+     "sai_em": 293.57,
+     "estado": "nascer do Sol visto da órbita",
+     "busca": "sunrise from space earth",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "nascer do Sol visto da órbita",
+   "shots": [
+    "nascer do Sol visto da órbita",
+    "Terra girando com o lado noturno"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "DIA DE 4 A 5 HORAS"
+     },
+     "em": 290.8,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T14",
+   "inicio": 293.55,
+   "fim": 299.16,
+   "fala": "Foi a Lua, freando a Terra por bilhões",
+   "fala_idx": 57,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_cidade_dia_noite",
+     "tipo": "midia",
+     "arquivo": "midia/m_cidade_dia_noite.mp4",
+     "licenca_id": "m_cidade_dia_noite",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 293.57,
+     "sai_em": 296.37,
+     "estado": "cidade passando do dia pra noite em timelapse",
+     "busca": "city day to night timelapse",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_terra_blue",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_blue.jpg",
+     "licenca_id": "m_terra_blue",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 296.37,
+     "sai_em": 299.17,
+     "estado": "nasa m_terra_blue"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cidade passando do dia pra noite em timelapse",
+   "shots": [
+    "cidade passando do dia pra noite em timelapse"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "24 HORAS"
+     },
+     "em": 293.85,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T15",
+   "inicio": 299.16,
+   "fim": 304.91,
+   "fala": "Por bilhões de anos, ninguém chegou perto dela.",
+   "fala_idx": 58,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_montanha_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_montanha_lua.mp4",
+     "licenca_id": "m_montanha_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 299.17,
+     "sai_em": 302.03,
+     "estado": "pixabay m_montanha_lua"
+    },
+    {
+     "id": "m_ap8_saturn_pad",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_saturn_pad.jpg",
+     "licenca_id": "m_ap8_saturn_pad",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 302.03,
+     "sai_em": 304.9,
+     "estado": "nasa m_ap8_saturn_pad"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "pessoa ou família de costas olhando o céu à noite",
+   "shots": [
+    "pessoa ou família de costas olhando o céu à noite",
+    "foguete Saturno V iluminado na plataforma à noite, 1968"
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

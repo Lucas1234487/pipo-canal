@@ -1,0 +1,1204 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 4,
+ "titulo": "Natal de 1968",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 304.91,
+   "fim": 312.22,
+   "fala": "Dezembro de 1968. Num ano de guerra e",
+   "fala_idx": 59,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_lancamento",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_lancamento.jpg",
+     "licenca_id": "m_ap8_lancamento",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 304.9,
+     "sai_em": 308.57,
+     "estado": "nasa m_ap8_lancamento"
+    },
+    {
+     "id": "m_ap8_lancamento",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_lancamento.jpg",
+     "licenca_id": "m_ap8_lancamento",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 308.57,
+     "sai_em": 312.23,
+     "estado": "nasa m_ap8_lancamento"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "lançamento da Apollo 8, 21/12/1968",
+   "shots": [
+    "lançamento da Apollo 8, 21/12/1968",
+    "filme de arquivo do lançamento de um Saturno V"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "21 DE DEZEMBRO DE 1968"
+     },
+     "em": 305.21,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T2",
+   "inicio": 312.22,
+   "fim": 318.88,
+   "fala": "Frank Borman, Jim Lovell e Bill Anders. A",
+   "fala_idx": 60,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_tripulacao",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_tripulacao.jpg",
+     "licenca_id": "m_ap8_tripulacao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 312.23,
+     "sai_em": 315.57,
+     "estado": "retrato da tripulação da Apollo 8",
+     "busca": "Apollo 8 crew portrait",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "r_cabine",
+     "tipo": "midia",
+     "arquivo": "midia/r_cabine.mp4",
+     "licenca_id": "r_cabine",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 315.57,
+     "sai_em": 318.9,
+     "estado": "nasa r_cabine"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "retrato da tripulação da Apollo 8",
+   "shots": [
+    "retrato da tripulação da Apollo 8",
+    "Terra pequena vista da Apollo 8 a caminho da Lua"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "APOLLO 8"
+     },
+     "em": 312.52,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "Borman · Lovell · Anders"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 318.88,
+   "fim": 323.66,
+   "fala": "O plano era chegar na Lua, dar dez",
+   "fala_idx": 61,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_arte",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_arte.jpg",
+     "licenca_id": "m_ap8_arte",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 318.9,
+     "sai_em": 323.67,
+     "estado": "concepção da NASA de 1968: a nave em volta da Lua",
+     "busca": "Art Concepts Apollo VIII",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "concepção da NASA de 1968: a nave em volta da Lua",
+   "shots": [
+    "concepção da NASA de 1968: a nave em volta da Lua"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "10 VOLTAS"
+     },
+     "em": 319.18,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T4",
+   "inicio": 323.66,
+   "fim": 329.25,
+   "fala": "No dia vinte e quatro, a nave passa",
+   "fala_idx": 62,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_controle",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_controle.jpg",
+     "licenca_id": "m_ap8_controle",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 323.67,
+     "sai_em": 326.47,
+     "estado": "sala de controle durante a Apollo 8",
+     "busca": "Mission Control Center Apollo 8",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_ap8_console",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_console.jpg",
+     "licenca_id": "m_ap8_console",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 326.47,
+     "sai_em": 329.27,
+     "estado": "controlador no console, dezembro de 1968",
+     "busca": "Charlesworth console Apollo 8",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "sala de controle durante a Apollo 8",
+   "shots": [
+    "sala de controle durante a Apollo 8",
+    "controlador no console, dezembro de 1968"
+   ]
+  },
+  {
+   "id": "C4T5",
+   "inicio": 329.25,
+   "fim": 334.85,
+   "fala": "Do lado de lá, os três viram o",
+   "fala_idx": 63,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "r_lua",
+     "tipo": "midia",
+     "arquivo": "midia/r_lua.mp4",
+     "licenca_id": "r_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 329.27,
+     "sai_em": 332.07,
+     "estado": "nasa r_lua"
+    },
+    {
+     "id": "m_ap8_face2",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_face2.jpg",
+     "licenca_id": "m_ap8_face2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 332.07,
+     "sai_em": 334.87,
+     "estado": "crateras em ângulo, Apollo 8",
+     "busca": "Apollo 8 high altitude oblique",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "face oculta fotografada pela Apollo 8",
+   "shots": [
+    "face oculta fotografada pela Apollo 8",
+    "crateras em ângulo, Apollo 8"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A FACE OCULTA"
+     },
+     "em": 329.55,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T6",
+   "inicio": 334.85,
+   "fim": 340.56,
+   "fala": "Nas três primeiras voltas, eles só olharam pra",
+   "fala_idx": 64,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_face3",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_face3.jpg",
+     "licenca_id": "m_ap8_face3",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 334.87,
+     "sai_em": 337.7,
+     "estado": "crateras vistas de cima, Apollo 8",
+     "busca": "Apollo 8 view of lunar surface",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "r_lua",
+     "tipo": "midia",
+     "arquivo": "midia/r_lua.mp4",
+     "licenca_id": "r_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 337.7,
+     "sai_em": 340.57,
+     "estado": "nasa r_lua"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "crateras vistas de cima, Apollo 8",
+   "shots": [
+    "crateras vistas de cima, Apollo 8"
+   ]
+  },
+  {
+   "id": "C4T7",
+   "inicio": 340.56,
+   "fim": 346.19,
+   "fala": "Na quarta, a nave estava girando. E uma",
+   "fala_idx": 65,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "r_cabine",
+     "tipo": "midia",
+     "arquivo": "midia/r_cabine.mp4",
+     "licenca_id": "r_cabine",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 340.57,
+     "sai_em": 343.37,
+     "estado": "nasa r_cabine"
+    },
+    {
+     "id": "m_ap8_face1",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_face1.jpg",
+     "licenca_id": "m_ap8_face1",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 343.37,
+     "sai_em": 346.2,
+     "estado": "nasa m_ap8_face1"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "crateras em ângulo, Apollo 8",
+   "shots": [
+    "crateras em ângulo, Apollo 8",
+    "a Terra no horizonte, foto em preto e branco da Apollo 8"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "4ª VOLTA"
+     },
+     "em": 340.86,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T8",
+   "inicio": 346.19,
+   "fim": 352.53,
+   "fala": "Ele pede filme colorido, rápido. O Lovell sai",
+   "fala_idx": 66,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise_nasa",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise_nasa.jpg",
+     "licenca_id": "m_earthrise_nasa",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 346.2,
+     "sai_em": 349.37,
+     "estado": "nasa m_earthrise_nasa"
+    },
+    {
+     "id": "m_earthrise_pb",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise_pb.jpg",
+     "licenca_id": "m_earthrise_pb",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 349.37,
+     "sai_em": 352.53,
+     "estado": "nasa m_earthrise_pb"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "a Terra no horizonte, foto em preto e branco da Apollo 8",
+   "shots": [
+    "a Terra no horizonte, foto em preto e branco da Apollo 8",
+    "visualização da NASA de como a foto foi feita"
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 352.53,
+   "fim": 356.23,
+   "fala": "E aí sai esta foto.",
+   "fala_idx": 67,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise.jpg",
+     "licenca_id": "m_earthrise",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 352.53,
+     "sai_em": 356.23,
+     "estado": "EARTHRISE, a foto colorida original",
+     "busca": "as08-14-2383",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHRISE, a foto colorida original",
+   "shots": [
+    "EARTHRISE, a foto colorida original"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C4T10",
+   "inicio": 356.23,
+   "fim": 361.94,
+   "fala": "Ninguém tinha planejado. E ela virou uma das",
+   "fala_idx": 68,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise.jpg",
+     "licenca_id": "m_earthrise",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 356.23,
+     "sai_em": 361.93,
+     "estado": "EARTHRISE, a foto colorida original",
+     "busca": "as08-14-2383",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHRISE, a foto colorida original",
+   "shots": [
+    "EARTHRISE, a foto colorida original"
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 361.94,
+   "fim": 364.91,
+   "fala": "O nome dela em português seria Nascer da",
+   "fala_idx": 69,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise.jpg",
+     "licenca_id": "m_earthrise",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 361.93,
+     "sai_em": 364.9,
+     "estado": "EARTHRISE, a foto colorida original",
+     "busca": "as08-14-2383",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHRISE, a foto colorida original",
+   "shots": [
+    "EARTHRISE, a foto colorida original"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NASCER DA TERRA"
+     },
+     "em": 362.24,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "Bill Anders, 24/12/1968"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T12",
+   "inicio": 364.91,
+   "fim": 369.77,
+   "fala": "Naquela mesma noite, os três apareceram ao vivo",
+   "fala_idx": 70,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_tv_antiga",
+     "tipo": "midia",
+     "arquivo": "midia/m_tv_antiga.mp4",
+     "licenca_id": "m_tv_antiga",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 364.9,
+     "sai_em": 367.33,
+     "estado": "televisão antiga com chuvisco",
+     "busca": "old tv static",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_ap8_tv",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_tv.jpg",
+     "licenca_id": "m_ap8_tv",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 367.33,
+     "sai_em": 369.77,
+     "estado": "imagem da transmissão de TV da Apollo 8",
+     "busca": "Apollo VIII television transmission",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "televisão antiga com chuvisco",
+   "shots": [
+    "televisão antiga com chuvisco",
+    "imagem da transmissão de TV da Apollo 8"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "AO VIVO DA LUA"
+     },
+     "em": 365.21,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C4T13",
+   "inicio": 369.77,
+   "fim": 375.31,
+   "fala": "Centenas de milhões de pessoas ouviram eles lerem",
+   "fala_idx": 71,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap8_tv2",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_tv2.jpg",
+     "licenca_id": "m_ap8_tv2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 369.77,
+     "sai_em": 372.53,
+     "estado": "tripulante da Apollo 8 na transmissão de TV",
+     "busca": "Inflight Apollo VIII crew activities",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_ap8_chegada",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap8_chegada.jpg",
+     "licenca_id": "m_ap8_chegada",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 372.53,
+     "sai_em": 375.3,
+     "estado": "tripulação no porta-aviões Yorktown depois do pouso no mar",
+     "busca": "Apollo 8 crew Yorktown",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tripulante da Apollo 8 na transmissão de TV",
+   "shots": [
+    "tripulante da Apollo 8 na transmissão de TV",
+    "tripulação no porta-aviões Yorktown depois do pouso no mar"
+   ]
+  },
+  {
+   "id": "C4T14",
+   "inicio": 375.31,
+   "fim": 380.18,
+   "fala": "E tem uma coincidência bonita: a Apollo 8",
+   "fala_idx": 72,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "r_terra",
+     "tipo": "midia",
+     "arquivo": "midia/r_terra.mp4",
+     "licenca_id": "r_terra",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 375.3,
+     "sai_em": 380.17,
+     "estado": "nasa r_terra"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "concepção da NASA de 1968: a nave em volta da Lua",
+   "shots": [
+    "concepção da NASA de 1968: a nave em volta da Lua"
+   ]
+  },
+  {
+   "id": "C4T15",
+   "inicio": 380.18,
+   "fim": 386.42,
+   "fala": "O ponto mais próximo da Lua, agora, também",
+   "fala_idx": 73,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_madrugada",
+     "tipo": "midia",
+     "arquivo": "midia/m_madrugada.mp4",
+     "licenca_id": "m_madrugada",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 380.17,
+     "sai_em": 386.43,
+     "estado": "Lua cheia baixa no céu antes de amanhecer",
+     "busca": "full moon dawn",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia baixa no céu antes de amanhecer",
+   "shots": [
+    "Lua cheia baixa no céu antes de amanhecer"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "24/12 · 5h30"
+     },
+     "em": 380.48,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "ponto mais próximo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T16",
+   "inicio": 386.42,
+   "fim": 393.32,
+   "fala": "É só o calendário brincando. Até aqui: ela",
+   "fala_idx": 74,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "r_recup",
+     "tipo": "midia",
+     "arquivo": "midia/r_recup.mp4",
+     "licenca_id": "r_recup",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 386.43,
+     "sai_em": 389.87,
+     "estado": "nasa r_recup"
+    },
+    {
+     "id": "m_earthset",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthset.jpg",
+     "licenca_id": "m_earthset",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 389.87,
+     "sai_em": 393.33,
+     "estado": "nasa m_earthset"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Terra acima do horizonte da Lua, foto da sonda LRO",
+   "shots": [
+    "Terra acima do horizonte da Lua, foto da sonda LRO"
+   ]
+  },
+  {
+   "id": "C4T17",
+   "inicio": 393.32,
+   "fim": 396.1,
+   "fala": "Mas faltava alguém ir mais longe.",
+   "fala_idx": 75,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_giro",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_giro.mp4",
+     "licenca_id": "m_lua_giro",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 393.33,
+     "sai_em": 396.1,
+     "estado": "superfície da Lua girando devagar",
+     "busca": "moon surface rotation",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "superfície da Lua girando devagar",
+   "shots": [
+    "superfície da Lua girando devagar"
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

@@ -1,0 +1,601 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 6,
+ "titulo": "O que você está vendo",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 465.61,
+   "fim": 472.39,
+   "fala": "Leva essa pergunta com você hoje. Na hora",
+   "fala_idx": 89,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_por_sol_brasil",
+     "tipo": "midia",
+     "arquivo": "midia/m_por_sol_brasil.jpg",
+     "licenca_id": "m_por_sol_brasil",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 465.6,
+     "sai_em": 469.0,
+     "estado": "pôr do sol numa praia ou cidade brasileira",
+     "busca": "por do sol brasil praia",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_lua_timelapse",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_timelapse.mp4",
+     "licenca_id": "m_lua_timelapse",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 469.0,
+     "sai_em": 472.4,
+     "estado": "pixabay m_lua_timelapse"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "pôr do sol numa praia ou cidade brasileira",
+   "shots": [
+    "pôr do sol numa praia ou cidade brasileira"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "LESTE → NORDESTE"
+     },
+     "em": 465.91,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "na hora do pôr do sol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6T2",
+   "inicio": 472.39,
+   "fim": 477.14,
+   "fala": "Ela nasce quase junto com o Sol se",
+   "fala_idx": 90,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_nascer_lua_final",
+     "tipo": "midia",
+     "arquivo": "midia/m_nascer_lua_final.mp4",
+     "licenca_id": "m_nascer_lua_final",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 472.4,
+     "sai_em": 477.13,
+     "estado": "Lua cheia nascendo alaranjada sobre a água",
+     "busca": "moonrise orange reflection",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia nascendo alaranjada sobre a água",
+   "shots": [
+    "Lua cheia nascendo alaranjada sobre a água"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T3",
+   "inicio": 477.14,
+   "fim": 484.69,
+   "fala": "Nublou? Amanhã à noite ela ainda parece cheia.",
+   "fala_idx": 91,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_nuvens",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_nuvens.mp4",
+     "licenca_id": "m_lua_nuvens",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 477.13,
+     "sai_em": 480.93,
+     "estado": "pixabay m_lua_nuvens"
+    },
+    {
+     "id": "m_lua_arvores",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_arvores.mp4",
+     "licenca_id": "m_lua_arvores",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 480.93,
+     "sai_em": 484.7,
+     "estado": "pixabay m_lua_arvores"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "céu nublado de noite com brilho da Lua por trás",
+   "shots": [
+    "céu nublado de noite com brilho da Lua por trás",
+    "Lua cheia lá no alto, nuvem fina"
+   ]
+  },
+  {
+   "id": "C6T4",
+   "inicio": 484.69,
+   "fim": 488.28,
+   "fala": "Aí lembra do Bill Anders, o homem daquela",
+   "fala_idx": 92,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_anders",
+     "tipo": "midia",
+     "arquivo": "midia/m_anders.jpg",
+     "licenca_id": "m_anders",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 484.7,
+     "sai_em": 488.3,
+     "estado": "Bill Anders em 1968",
+     "busca": "William Anders Apollo 8",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Bill Anders em 1968",
+   "shots": [
+    "Bill Anders em 1968"
+   ]
+  },
+  {
+   "id": "C6T5",
+   "inicio": 488.28,
+   "fim": 493.75,
+   "fala": "Ele dizia que foram até lá pra explorar",
+   "fala_idx": 93,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise.jpg",
+     "licenca_id": "m_earthrise",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 488.3,
+     "sai_em": 493.77,
+     "estado": "EARTHRISE, a foto colorida original",
+     "busca": "as08-14-2383",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHRISE, a foto colorida original",
+   "shots": [
+    "EARTHRISE, a foto colorida original"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T6",
+   "inicio": 493.75,
+   "fim": 498.41,
+   "fala": "É isso que está no céu hoje. Uma",
+   "fala_idx": 94,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_full_final",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_full_final.mp4",
+     "licenca_id": "m_lua_full_final",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 493.77,
+     "sai_em": 498.4,
+     "estado": "Lua cheia inteira, movimento lento",
+     "busca": "full moon close",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia inteira, movimento lento",
+   "shots": [
+    "Lua cheia inteira, movimento lento"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T7",
+   "inicio": 498.41,
+   "fim": 502.89,
+   "fala": "Que mexe no mar daqui. E que mostrou",
+   "fala_idx": 95,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_mar_aberto",
+     "tipo": "midia",
+     "arquivo": "midia/m_mar_aberto.mp4",
+     "licenca_id": "m_mar_aberto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 498.4,
+     "sai_em": 500.63,
+     "estado": "pixabay m_mar_aberto"
+    },
+    {
+     "id": "m_terra_blue",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_blue.jpg",
+     "licenca_id": "m_terra_blue",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 500.63,
+     "sai_em": 502.9,
+     "estado": "nasa m_terra_blue"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "trilha de luz da Lua na água",
+   "shots": [
+    "trilha de luz da Lua na água",
+    "Terra acima do horizonte da Lua, foto da sonda LRO"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T8",
+   "inicio": 502.89,
+   "fim": 507.32,
+   "fala": "Ela vai embora devagarinho. Mas hoje passa perto.",
+   "fala_idx": 96,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_supermoon_final",
+     "tipo": "midia",
+     "arquivo": "midia/m_supermoon_final.jpg",
+     "licenca_id": "m_supermoon_final",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 502.9,
+     "sai_em": 507.33,
+     "estado": "superlua subindo no fim de tarde",
+     "busca": "Super Blue Moon Rises Over City of New Orleans",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "superlua subindo no fim de tarde",
+   "shots": [
+    "superlua subindo no fim de tarde"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T9",
+   "inicio": 507.32,
+   "fim": 514.1,
+   "fala": "No próximo: por que a Lua mostra sempre",
+   "fala_idx": 97,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_face_visivel",
+     "tipo": "midia",
+     "arquivo": "midia/m_face_visivel.jpg",
+     "licenca_id": "m_face_visivel",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 507.33,
+     "sai_em": 510.7,
+     "estado": "a mesma face da Lua, foto de alta definição",
+     "busca": "full moon near side",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_lua_giro",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_giro.mp4",
+     "licenca_id": "m_lua_giro",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 510.7,
+     "sai_em": 514.1,
+     "estado": "pixabay m_lua_giro"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.244,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.93,
+      "y": 0.74
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "próximo vídeo",
+     "acao": "vira pro espaço do próximo vídeo e empurra de leve o quadro com as mãos; depois pula, pisca e o som estouro"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/3-pop-sounds/pop2.ogg",
+     "em": 534.88,
+     "nota": "estouro da assinatura"
+    }
+   ],
+   "liga_com": "corte seco",
+   "foco_espectador": "a mesma face da Lua, foto de alta definição",
+   "shots": [
+    "a mesma face da Lua, foto de alta definição"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A SEGUIR: POR QUE SEMPRE A MESMA CARA?"
+     },
+     "em": 507.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena, fora do assunto e acima da legenda",
+    "reacao": "vira pro espaço do próximo vídeo e empurra de leve o quadro com as mãos; depois pula, pisca e o som estouro",
+    "arco": "fecha: aponta o próximo",
+    "gesto_final": "empurra de leve o quadro do próximo vídeo; depois a assinatura: pula + pisca com o som estouro"
+   }
+  }
+ ],
+ "duracao_s": 536.08
+}

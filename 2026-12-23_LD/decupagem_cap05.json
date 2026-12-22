@@ -1,0 +1,976 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 5,
+ "titulo": "Mais longe que todo mundo",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 396.1,
+   "fim": 402.66,
+   "fala": "Depois de 1972, ninguém mais foi até a",
+   "fala_idx": 76,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap17_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap17_lua.jpg",
+     "licenca_id": "m_ap17_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 396.1,
+     "sai_em": 399.37,
+     "estado": "Lua inteira fotografada na volta da Apollo 17, 1972",
+     "busca": "Apollo 17 full disc of moon",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_ap13",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap13.jpg",
+     "licenca_id": "m_ap13",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 399.37,
+     "sai_em": 402.67,
+     "estado": "nasa m_ap13"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "Lua inteira fotografada na volta da Apollo 17, 1972",
+   "shots": [
+    "Lua inteira fotografada na volta da Apollo 17, 1972"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1972"
+     },
+     "em": 396.4,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 402.66,
+   "fim": 409.82,
+   "fala": "Até abril deste ano. Quatro pessoas: Reid Wiseman,",
+   "fala_idx": 77,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_lanc2",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_lanc2.jpg",
+     "licenca_id": "m_art2_lanc2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 402.67,
+     "sai_em": 405.03,
+     "estado": "nasa m_art2_lanc2"
+    },
+    {
+     "id": "m_art2_lanc",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_lanc.mp4",
+     "licenca_id": "m_art2_lanc",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 405.03,
+     "sai_em": 407.43,
+     "estado": "nasa m_art2_lanc"
+    },
+    {
+     "id": "m_art2_eclipse_oculos",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_eclipse_oculos.jpg",
+     "licenca_id": "m_art2_eclipse_oculos",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 407.43,
+     "sai_em": 409.83,
+     "estado": "nasa m_art2_eclipse_oculos"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "lançamento da Artemis II em câmera lenta",
+   "shots": [
+    "lançamento da Artemis II em câmera lenta",
+    "lançamento da Artemis II, 1/4/2026",
+    "tripulação da Artemis II dentro da Orion"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ARTEMIS II"
+     },
+     "em": 402.96,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "abril de 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 409.82,
+   "fim": 414.25,
+   "fala": "A Artemis 2 não pousou. Passou por trás",
+   "fala_idx": 78,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_viz",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_viz.mp4",
+     "licenca_id": "m_art2_viz",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 409.83,
+     "sai_em": 414.27,
+     "estado": "visualização do sobrevoo lunar da Artemis II",
+     "busca": "Artemis II Lunar Flyby Visualization",
+     "fonte_sugerida": "NASA images-api"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "visualização do sobrevoo lunar da Artemis II",
+   "shots": [
+    "visualização do sobrevoo lunar da Artemis II"
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 414.25,
+   "fim": 420.3,
+   "fala": "No dia seis de abril, eles chegaram a",
+   "fala_idx": 79,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_terra_janela",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_terra_janela.jpg",
+     "licenca_id": "m_art2_terra_janela",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 414.27,
+     "sai_em": 417.27,
+     "estado": "Terra pequena pela janela da Orion",
+     "busca": "Home, Seen from Orion",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_art2_viz",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_viz.mp4",
+     "licenca_id": "m_art2_viz",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 417.27,
+     "sai_em": 420.3,
+     "estado": "nasa m_art2_viz"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Terra pequena pela janela da Orion",
+   "shots": [
+    "Terra pequena pela janela da Orion"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "406.771 KM"
+     },
+     "em": 414.55,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "6 de abril de 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 420.3,
+   "fim": 426.35,
+   "fala": "Ninguém tinha ido tão longe. O recorde era",
+   "fala_idx": 80,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_ap13_crew",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap13_crew.jpg",
+     "licenca_id": "m_ap13_crew",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 420.3,
+     "sai_em": 423.33,
+     "estado": "nasa m_ap13_crew"
+    },
+    {
+     "id": "m_ap13",
+     "tipo": "midia",
+     "arquivo": "midia/m_ap13.jpg",
+     "licenca_id": "m_ap13",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 423.33,
+     "sai_em": 426.37,
+     "estado": "nasa m_ap13"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua fotografada pela Apollo 13 na volta, 1970",
+   "shots": [
+    "Lua fotografada pela Apollo 13 na volta, 1970",
+    "resgate da tripulação da Apollo 13"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "RECORDE"
+     },
+     "em": 420.6,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T6",
+   "inicio": 426.35,
+   "fim": 430.41,
+   "fala": "Pra comparar: uns cinquenta mil quilômetros a mais",
+   "fala_idx": 81,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_lua_chega",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_lua_chega.jpg",
+     "licenca_id": "m_art2_lua_chega",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 426.37,
+     "sai_em": 430.4,
+     "estado": "a Lua crescendo diante da nave",
+     "busca": "Artemis II Approaches the Moon",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "a Lua crescendo diante da nave",
+   "shots": [
+    "a Lua crescendo diante da nave"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+50 MIL KM"
+     },
+     "em": 426.65,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T7",
+   "inicio": 430.41,
+   "fim": 434.35,
+   "fala": "Lá de trás, eles viram o Sol sumir",
+   "fala_idx": 82,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_eclipse",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_eclipse.jpg",
+     "licenca_id": "m_art2_eclipse",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 430.4,
+     "sai_em": 434.33,
+     "estado": "o Sol escondido atrás da Lua, eclipse visto da Orion",
+     "busca": "Solar Eclipse During Artemis II",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "o Sol escondido atrás da Lua, eclipse visto da Orion",
+   "shots": [
+    "o Sol escondido atrás da Lua, eclipse visto da Orion"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C5T8",
+   "inicio": 434.35,
+   "fim": 440.94,
+   "fala": "Um eclipse total de quase cinquenta e quatro",
+   "fala_idx": 83,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_eclipse_v",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_eclipse_v.mp4",
+     "licenca_id": "m_art2_eclipse_v",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 434.33,
+     "sai_em": 437.63,
+     "estado": "filmagem do eclipse, 54 minutos de totalidade",
+     "busca": "Artemis II Solar Eclipse: 54 Minutes of Totality",
+     "fonte_sugerida": "NASA images-api"
+    },
+    {
+     "id": "m_eclipse_terra",
+     "tipo": "midia",
+     "arquivo": "midia/m_eclipse_terra.mp4",
+     "licenca_id": "m_eclipse_terra",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 437.63,
+     "sai_em": 440.93,
+     "estado": "eclipse total visto da Terra, coroa solar",
+     "busca": "total solar eclipse corona",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "filmagem do eclipse, 54 minutos de totalidade",
+   "shots": [
+    "filmagem do eclipse, 54 minutos de totalidade",
+    "eclipse total visto da Terra, coroa solar"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "54 MINUTOS"
+     },
+     "em": 434.65,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "na Terra: até 7 e meio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 440.94,
+   "fim": 443.44,
+   "fala": "Só que a imagem que ficou foi outra.",
+   "fala_idx": 84,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_crateras",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_crateras.jpg",
+     "licenca_id": "m_art2_crateras",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 440.93,
+     "sai_em": 443.43,
+     "estado": "crateras da face oculta, Artemis II",
+     "busca": "Poynting and Keeler Craters",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "crateras da face oculta, Artemis II",
+   "shots": [
+    "crateras da face oculta, Artemis II"
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 443.44,
+   "fim": 449.5,
+   "fala": "A Terra, fininha, sumindo atrás do chão da",
+   "fala_idx": 85,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthset",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthset.jpg",
+     "licenca_id": "m_earthset",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 443.43,
+     "sai_em": 449.5,
+     "estado": "EARTHSET: a Terra crescente sumindo atrás da Lua",
+     "busca": "A Breathtaking Earthset from Orion",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHSET: a Terra crescente sumindo atrás da Lua",
+   "shots": [
+    "EARTHSET: a Terra crescente sumindo atrás da Lua"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O PÔR DA TERRA"
+     },
+     "em": 443.74,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T11",
+   "inicio": 449.5,
+   "fim": 455.97,
+   "fala": "Em 1968, ela nasceu na janela. Em 2026,",
+   "fala_idx": 86,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthrise",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthrise.jpg",
+     "licenca_id": "m_earthrise",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 449.5,
+     "sai_em": 452.73,
+     "estado": "EARTHRISE, a foto colorida original",
+     "busca": "as08-14-2383",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_earthset",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthset.jpg",
+     "licenca_id": "m_earthset",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 452.73,
+     "sai_em": 455.97,
+     "estado": "nasa m_earthset"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "EARTHRISE, a foto colorida original",
+   "shots": [
+    "EARTHRISE, a foto colorida original",
+    "a Terra no limbo da Lua, outro quadro"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1968 · 2026"
+     },
+     "em": 449.8,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T12",
+   "inicio": 455.97,
+   "fim": 462.06,
+   "fala": "A NASA já publicou mais de doze mil",
+   "fala_idx": 87,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_art2_foto",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_foto.jpg",
+     "licenca_id": "m_art2_foto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 455.97,
+     "sai_em": 459.03,
+     "estado": "tripulante fotografando a Lua pela janela",
+     "busca": "Capturing the Lunar Flyby from Orion",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_art2_koch",
+     "tipo": "midia",
+     "arquivo": "midia/m_art2_koch.jpg",
+     "licenca_id": "m_art2_koch",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 459.03,
+     "sai_em": 462.07,
+     "estado": "Christina Koch observando pela janela no sobrevoo",
+     "busca": "Lunar Flyby Observations Christina Koch",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tripulante fotografando a Lua pela janela",
+   "shots": [
+    "tripulante fotografando a Lua pela janela",
+    "Christina Koch observando pela janela no sobrevoo",
+    "tripulantes com óculos de eclipse"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "12 MIL FOTOS"
+     },
+     "em": 456.27,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C5T13",
+   "inicio": 462.06,
+   "fim": 465.61,
+   "fala": "Por que todo mundo que vai até lá",
+   "fala_idx": 88,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_earthset2",
+     "tipo": "midia",
+     "arquivo": "midia/m_earthset2.jpg",
+     "licenca_id": "m_earthset2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 462.07,
+     "sai_em": 465.6,
+     "estado": "nasa m_earthset2"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Terra pequena pela janela da Orion",
+   "shots": [
+    "Terra pequena pela janela da Orion"
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

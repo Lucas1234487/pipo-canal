@@ -1,0 +1,1297 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 1,
+ "titulo": "A verdade sobre o tamanho",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.93
+  ],
+  "regra": "uma linha centralizada; nada importante atrás dela"
+ },
+ "legenda_cores": {
+  "ativa": "#FFD23F",
+  "base": "#FFFFFF",
+  "contorno": "#101018"
+ },
+ "estilo": "dark: imagem e vídeo real em tela cheia, sem cenário desenhado; texto só pra nome, data e número",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.244,
+   "roupa": "espiga amarela de sempre, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 35.01,
+   "fim": 43.47,
+   "fala": "Começando pelo nome. Superlua é apelido, não termo",
+   "fala_idx": 7,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_supermoon_2014",
+     "tipo": "midia",
+     "arquivo": "midia/m_supermoon_2014.jpg",
+     "licenca_id": "m_supermoon_2014",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 35.0,
+     "sai_em": 39.23,
+     "estado": "superlua nascendo atrás de monumento, 2014",
+     "busca": "Supermoon 2014",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_lua_cidade",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_cidade.mp4",
+     "licenca_id": "m_lua_cidade",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 39.23,
+     "sai_em": 43.47,
+     "estado": "pixabay m_lua_cidade"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "escurece por 0,4 s: troca de capítulo",
+   "foco_espectador": "superlua nascendo atrás de monumento, 2014",
+   "shots": [
+    "superlua nascendo atrás de monumento, 2014",
+    "Lua do perigeu de 2011 subindo atrás do Memorial Lincoln"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SUPERLUA"
+     },
+     "em": 35.31,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "apelido, não termo oficial"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T2",
+   "inicio": 43.47,
+   "fim": 49.17,
+   "fala": "Isso existe porque o caminho dela em volta",
+   "fala_idx": 8,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_terra_lua_galileo",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_lua_galileo.jpg",
+     "licenca_id": "m_terra_lua_galileo",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 43.47,
+     "sai_em": 46.33,
+     "estado": "a Terra e a Lua juntas no mesmo quadro, sonda Galileo",
+     "busca": "Earth & Moon Galileo",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_lua_timelapse",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_timelapse.mp4",
+     "licenca_id": "m_lua_timelapse",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 46.33,
+     "sai_em": 49.17,
+     "estado": "Lua cruzando o céu em timelapse",
+     "busca": "moon timelapse",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "info_C1T2",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "infográfico limpo e realista, traço branco fino por cima da imagem real: linha fina de uma órbita levemente oval desenhada por cima da foto, com a Terra fora do centro"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "a Terra e a Lua juntas no mesmo quadro, sonda Galileo",
+   "shots": [
+    "a Terra e a Lua juntas no mesmo quadro, sonda Galileo",
+    "Lua cruzando o céu em timelapse"
+   ]
+  },
+  {
+   "id": "C1T3",
+   "inicio": 49.17,
+   "fim": 55.95,
+   "fala": "Entre o ponto perto e o ponto longe,",
+   "fala_idx": 9,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_estrelas_rotacao",
+     "tipo": "midia",
+     "arquivo": "midia/m_estrelas_rotacao.mp4",
+     "licenca_id": "m_estrelas_rotacao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 49.17,
+     "sai_em": 52.57,
+     "estado": "céu estrelado girando em timelapse",
+     "busca": "stars timelapse",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_terra_gira",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_gira.mp4",
+     "licenca_id": "m_terra_gira",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 52.57,
+     "sai_em": 55.97,
+     "estado": "globo da Terra girando no espaço",
+     "busca": "earth rotation space",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "céu estrelado girando em timelapse",
+   "shots": [
+    "céu estrelado girando em timelapse",
+    "globo da Terra girando no espaço"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "42 MIL KM"
+     },
+     "em": 49.47,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "de diferença, em média"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 55.95,
+   "fim": 62.24,
+   "fala": "Hoje, na hora da Lua cheia, ela vai",
+   "fala_idx": 10,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_iss",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_iss.jpg",
+     "licenca_id": "m_lua_iss",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 55.97,
+     "sai_em": 59.1,
+     "estado": "Lua cheia sobre a curva da Terra vista da Estação Espacial",
+     "busca": "full moon space station",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_lua_full_final",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_full_final.mp4",
+     "licenca_id": "m_lua_full_final",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 59.1,
+     "sai_em": 62.23,
+     "estado": "pixabay m_lua_full_final"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia sobre a curva da Terra vista da Estação Espacial",
+   "shots": [
+    "Lua cheia sobre a curva da Terra vista da Estação Espacial"
+   ],
+   "cena_grandiosa": true,
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "356.740 KM"
+     },
+     "em": 56.25,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "de centro a centro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T5",
+   "inicio": 62.24,
+   "fim": 67.26,
+   "fala": "Parece perto? Nesse espaço cabem umas vinte e",
+   "fala_idx": 11,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_terra_blue",
+     "tipo": "midia",
+     "arquivo": "midia/m_terra_blue.jpg",
+     "licenca_id": "m_terra_blue",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 62.23,
+     "sai_em": 67.27,
+     "estado": "disco inteiro da Terra, Blue Marble",
+     "busca": "Blue Marble 2012",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "info_C1T5",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "infográfico limpo e realista, traço branco fino por cima da imagem real: 28 discos pequenos da Terra em fila, surgindo um a um da esquerda pra direita, até encostar numa Lua"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "disco inteiro da Terra, Blue Marble",
+   "shots": [
+    "disco inteiro da Terra, Blue Marble"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "28 TERRAS"
+     },
+     "em": 62.54,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T6",
+   "inicio": 67.26,
+   "fim": 75.07,
+   "fala": "A última vez que uma Lua cheia passou",
+   "fala_idx": 12,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_galileo_dist",
+     "tipo": "midia",
+     "arquivo": "midia/m_galileo_dist.jpg",
+     "licenca_id": "m_galileo_dist",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 67.27,
+     "sai_em": 71.17,
+     "estado": "Lua orbitando a Terra, vista de longe",
+     "busca": "Galileo view of Moon orbiting the Earth",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_supermoon_2020",
+     "tipo": "midia",
+     "arquivo": "midia/m_supermoon_2020.jpg",
+     "licenca_id": "m_supermoon_2020",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 71.17,
+     "sai_em": 75.07,
+     "estado": "superlua de 2020 sobre a cidade",
+     "busca": "Supermoon 2020",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua orbitando a Terra, vista de longe",
+   "shots": [
+    "Lua orbitando a Terra, vista de longe",
+    "superlua de 2020 sobre a cidade"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2018 · 2028"
+     },
+     "em": 67.56,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T7",
+   "inicio": 75.07,
+   "fim": 80.93,
+   "fala": "Aí vem o número que você já deve",
+   "fala_idx": 13,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_cidade",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_cidade.mp4",
+     "licenca_id": "m_lua_cidade",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 75.07,
+     "sai_em": 80.93,
+     "estado": "Lua cheia nascendo entre prédios",
+     "busca": "full moon skyscraper moonrise",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia nascendo entre prédios",
+   "shots": [
+    "Lua cheia nascendo entre prédios"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "14% MAIOR?"
+     },
+     "em": 75.37,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T8",
+   "inicio": 80.93,
+   "fim": 86.86,
+   "fala": "É verdade. Só que a conta é contra",
+   "fala_idx": 14,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_supermoon_2013",
+     "tipo": "midia",
+     "arquivo": "midia/m_supermoon_2013.jpg",
+     "licenca_id": "m_supermoon_2013",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 80.93,
+     "sai_em": 83.9,
+     "estado": "superlua de 2013 ao lado de monumento",
+     "busca": "2013 Supermoon",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.08,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.08,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "m_lua_pequena",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_pequena.mp4",
+     "licenca_id": "m_lua_pequena",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 83.9,
+     "sai_em": 86.87,
+     "estado": "Lua cheia pequena num céu grande e vazio",
+     "busca": "full moon small night sky",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "superlua de 2013 ao lado de monumento",
+   "shots": [
+    "superlua de 2013 ao lado de monumento",
+    "Lua cheia pequena num céu grande e vazio"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "CONTRA A MENOR DE TODAS"
+     },
+     "em": 81.23,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T9",
+   "inicio": 86.86,
+   "fim": 90.78,
+   "fala": "Contra uma Lua cheia comum, ela fica só",
+   "fala_idx": 15,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_disco",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_disco.jpg",
+     "licenca_id": "m_lua_disco",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 86.87,
+     "sai_em": 90.77,
+     "estado": "disco inteiro da Lua cheia, nítido, fundo preto",
+     "busca": "full moon close up",
+     "fonte_sugerida": "NASA images-api",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.53,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "disco inteiro da Lua cheia, nítido, fundo preto",
+   "shots": [
+    "disco inteiro da Lua cheia, nítido, fundo preto"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "8%"
+     },
+     "em": 87.16,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha",
+     "sub": {
+      "pt": "contra uma Lua cheia média"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T10",
+   "inicio": 90.78,
+   "fim": 96.6,
+   "fala": "Pega uma moeda de um real e uma",
+   "fala_idx": 16,
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_moedas_real",
+     "tipo": "midia",
+     "arquivo": "midia/m_moedas_real.jpg",
+     "licenca_id": "m_moedas_real",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 90.77,
+     "sai_em": 96.6,
+     "estado": "moedas de real, close; as de 1 real e 25 centavos",
+     "busca": "moeda real brasil",
+     "fonte_sugerida": "Pixabay",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.1,
+       "x": 0.47,
+       "y": 0.49
+      },
+      "velocidade": "lenta",
+      "easing": "linear"
+     }
+    },
+    {
+     "id": "info_C1T10",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.46
+     },
+     "estado": "infográfico limpo e realista, traço branco fino por cima da imagem real: contorno fino dos dois diâmetros, um dentro do outro"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "moedas de real, close; as de 1 real e 25 centavos",
+   "shots": [
+    "moedas de real, close; as de 1 real e 25 centavos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "27 mm × 25 mm"
+     },
+     "em": 91.08,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T11",
+   "inicio": 96.6,
+   "fim": 102.25,
+   "fala": "Agora põe as duas no céu, em noites",
+   "fala_idx": 17,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_full_final",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_full_final.mp4",
+     "licenca_id": "m_lua_full_final",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 96.6,
+     "sai_em": 102.27,
+     "estado": "pixabay m_lua_full_final"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "céu noturno aberto com a Lua alta e nada em volta",
+   "shots": [
+    "céu noturno aberto com a Lua alta e nada em volta"
+   ]
+  },
+  {
+   "id": "C1T12",
+   "inicio": 102.25,
+   "fim": 106.12,
+   "fala": "Então por que tanta gente vai jurar que",
+   "fala_idx": 18,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_multidao_foto",
+     "tipo": "midia",
+     "arquivo": "midia/m_multidao_foto.jpg",
+     "licenca_id": "m_multidao_foto",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 102.27,
+     "sai_em": 104.2,
+     "estado": "gente fotografando o pôr do sol com o celular",
+     "busca": "people taking photo sunset phone",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_multidao2",
+     "tipo": "midia",
+     "arquivo": "midia/m_multidao2.jpg",
+     "licenca_id": "m_multidao2",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 104.2,
+     "sai_em": 106.13,
+     "estado": "pixabay m_multidao2"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "gente fotografando o pôr do sol com o celular",
+   "shots": [
+    "gente fotografando o pôr do sol com o celular"
+   ]
+  },
+  {
+   "id": "C1T13",
+   "inicio": 106.12,
+   "fim": 111.14,
+   "fala": "Porque logo que ela nasce, perto dos prédios",
+   "fala_idx": 19,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_predio_no",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_predio_no.mp4",
+     "licenca_id": "m_lua_predio_no",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 106.13,
+     "sai_em": 108.63,
+     "estado": "Lua cheia nascendo sobre a cidade de Nova Orleans, filmagem da NASA",
+     "busca": "August Full Moon Rises Over City of New Orleans",
+     "fonte_sugerida": "NASA images-api"
+    },
+    {
+     "id": "m_lua_arvores",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_arvores.mp4",
+     "licenca_id": "m_lua_arvores",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 108.63,
+     "sai_em": 111.13,
+     "estado": "Lua cheia enorme atrás de árvores",
+     "busca": "full moon trees forest",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia nascendo sobre a cidade de Nova Orleans, filmagem da NASA",
+   "shots": [
+    "Lua cheia nascendo sobre a cidade de Nova Orleans, filmagem da NASA",
+    "Lua cheia enorme atrás de árvores"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C1T14",
+   "inicio": 111.14,
+   "fim": 117.87,
+   "fala": "E isso acontece em qualquer Lua cheia. É",
+   "fala_idx": 20,
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_olho_macro",
+     "tipo": "midia",
+     "arquivo": "midia/m_olho_macro.mp4",
+     "licenca_id": "m_olho_macro",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 111.13,
+     "sai_em": 117.87,
+     "estado": "close de um olho olhando pra cima",
+     "busca": "eye macro close up",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "close de um olho olhando pra cima",
+   "shots": [
+    "close de um olho olhando pra cima"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ILUSÃO"
+     },
+     "em": 111.44,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T15",
+   "inicio": 117.87,
+   "fim": 123.24,
+   "fala": "Dá pra testar. Quando ela nascer, estica o",
+   "fala_idx": 21,
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_dedo_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_dedo_lua.mp4",
+     "licenca_id": "m_dedo_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 117.87,
+     "sai_em": 123.23,
+     "estado": "mão esticada contra o céu com a Lua, dedo perto dela",
+     "busca": "hand reaching moon",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mão esticada contra o céu com a Lua, dedo perto dela",
+   "shots": [
+    "mão esticada contra o céu com a Lua, dedo perto dela"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TESTE 1: NO HORIZONTE"
+     },
+     "em": 118.17,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T16",
+   "inicio": 123.24,
+   "fim": 128.41,
+   "fala": "Horas depois, com ela no alto, faz de",
+   "fala_idx": 22,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_lua_alta",
+     "tipo": "midia",
+     "arquivo": "midia/m_lua_alta.mp4",
+     "licenca_id": "m_lua_alta",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 123.23,
+     "sai_em": 128.4,
+     "estado": "Lua cheia lá no alto, nuvem fina",
+     "busca": "moon high night sky",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia lá no alto, nuvem fina",
+   "shots": [
+    "Lua cheia lá no alto, nuvem fina"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "TESTE 2: NO ALTO"
+     },
+     "em": 123.54,
+     "posicao": {
+      "x": "centro",
+      "y": 0.16
+     },
+     "tamanho": "médio, fonte limpa, branco com sombra, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T17",
+   "inicio": 128.41,
+   "fim": 132.78,
+   "fala": "E o mais curioso: a ciência ainda não",
+   "fala_idx": 23,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_montanha_lua",
+     "tipo": "midia",
+     "arquivo": "midia/m_montanha_lua.mp4",
+     "licenca_id": "m_montanha_lua",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 128.4,
+     "sai_em": 132.77,
+     "estado": "Lua cheia encostada numa montanha",
+     "busca": "moonrise mountain",
+     "fonte_sugerida": "Pixabay"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "Lua cheia encostada numa montanha",
+   "shots": [
+    "Lua cheia encostada numa montanha"
+   ]
+  },
+  {
+   "id": "C1T18",
+   "inicio": 132.78,
+   "fim": 139.09,
+   "fala": "O tamanho engana. A força dela, não. E",
+   "fala_idx": 24,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.54,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: imagem ou vídeo real em tela cheia",
+   "luz": "a da própria imagem; correção leve pra escuro e contraste, igual no vídeo todo",
+   "elementos": [
+    {
+     "id": "m_praia_ondas",
+     "tipo": "midia",
+     "arquivo": "midia/m_praia_ondas.mp4",
+     "licenca_id": "m_praia_ondas",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 132.77,
+     "sai_em": 135.93,
+     "estado": "onda avançando sobre a areia, vista de cima",
+     "busca": "beach waves aerial",
+     "fonte_sugerida": "Pixabay"
+    },
+    {
+     "id": "m_onda_costao",
+     "tipo": "midia",
+     "arquivo": "midia/m_onda_costao.mp4",
+     "licenca_id": "m_onda_costao",
+     "recorte": "tela cheia 16:9, corte centrado no assunto",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 135.93,
+     "sai_em": 139.1,
+     "estado": "pixabay m_onda_costao"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "onda avançando sobre a areia, vista de cima",
+   "shots": [
+    "onda avançando sobre a areia, vista de cima"
+   ]
+  }
+ ],
+ "duracao_s": 536.08
+}

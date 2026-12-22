@@ -1,0 +1,201 @@
+{
+ "tipo": "dark",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "hoje, às 22h28, acontece a Lua cheia mais próxima da Terra em quase nove anos",
+ "loop_grande": "Por que quem chegou bem perto da Lua voltou falando de outra coisa?",
+ "short_origem": null,
+ "duracao_estimada_s": 514.1,
+ "cenas_grandiosas_s": [
+  0.0,
+  18.26,
+  55.95,
+  106.12,
+  146.23,
+  176.19,
+  230.62,
+  245.16,
+  247.66,
+  252.23,
+  257.11,
+  278.79,
+  284.21,
+  352.53,
+  402.66,
+  430.41,
+  434.35,
+  443.44,
+  449.5,
+  472.39,
+  488.28,
+  493.75,
+  498.41,
+  502.89
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "Hoje à noite",
+   "inicio": 0.0,
+   "fim": 35.01,
+   "pergunta": "O que você está olhando de verdade quando olha pra Lua?",
+   "re_gancho": "Por que quem chegou perto dela voltou falando de outra coisa?",
+   "arquivo": "decupagem_cap00.json"
+  },
+  {
+   "n": 1,
+   "titulo": "A verdade sobre o tamanho",
+   "inicio": 35.01,
+   "fim": 139.09,
+   "pergunta": "Ela vai estar maior mesmo?",
+   "re_gancho": "O tamanho engana. A força dela, não.",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "A Lua fica uns 8% maior que uma cheia comum; o gigante do horizonte é ilusão."
+  },
+  {
+   "n": 2,
+   "titulo": "O fio invisível",
+   "inicio": 139.09,
+   "fim": 230.62,
+   "pergunta": "Se ela puxa o mar, o que o mar faz com ela?",
+   "re_gancho": "Se ela se afasta todo ano, já esteve muito mais perto.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "A Lua vai embora 3,8 cm por ano, e a culpa é das marés."
+  },
+  {
+   "n": 3,
+   "titulo": "O dia em que ela nasceu",
+   "inicio": 230.62,
+   "fim": 304.91,
+   "pergunta": "De onde veio a Lua?",
+   "re_gancho": "Por bilhões de anos, ninguém chegou perto dela.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "A hipótese mais aceita: um mundo do tamanho de Marte bateu na Terra e os restos viraram a Lua."
+  },
+  {
+   "n": 4,
+   "titulo": "Natal de 1968",
+   "inicio": 304.91,
+   "fim": 396.1,
+   "pergunta": "O que os primeiros a chegar lá viram?",
+   "re_gancho": "Faltava alguém ir mais longe.",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "A foto mais famosa da viagem à Lua é da Terra, e não estava no plano."
+  },
+  {
+   "n": 5,
+   "titulo": "Mais longe que todo mundo",
+   "inicio": 396.1,
+   "fim": 465.61,
+   "pergunta": "O que tem depois da Lua?",
+   "re_gancho": "Por que todo mundo que vai até lá acaba olhando pra trás?",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Em 2026, quatro pessoas foram a 406.771 km da Terra e viram a Terra se pôr."
+  },
+  {
+   "n": 6,
+   "titulo": "O que você está vendo",
+   "inicio": 465.61,
+   "fim": 514.1,
+   "pergunta": "Como ver a Lua de hoje, e o que ela é de verdade?",
+   "re_gancho": "Por que a Lua mostra sempre a mesma cara pra gente?",
+   "arquivo": "decupagem_cap06.json",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C1T7",
+   "ate": "C1T11",
+   "revisor": "longo",
+   "por_que": "número que está em toda matéria do dia (14%), desmontado com duas moedas brasileiras; começa e termina sozinho",
+   "abertura": "Esse número da superlua está em todo lugar. E ele engana.",
+   "fecho": "O olho quase não percebe.",
+   "duracao_estimada_s": 27.2
+  },
+  {
+   "id": "k4",
+   "de": "C3T1",
+   "ate": "C3T7",
+   "revisor": "longo",
+   "por_que": "sequência grandiosa completa: dois mundos, a batida, os destroços e a Lua pronta; história com começo, meio e fim",
+   "abertura": "A hipótese mais aceita pra origem da Lua é uma batida entre dois mundos.",
+   "fecho": "Até virar uma bola só. A Lua.",
+   "duracao_estimada_s": 31.8
+  },
+  {
+   "id": "k6",
+   "de": "C5T4",
+   "ate": "C5T8",
+   "revisor": "longo",
+   "por_que": "recorde humano deste ano, com a comparação com a Lua de hoje e o eclipse de 54 minutos",
+   "abertura": "Quatro pessoas foram mais longe da Terra do que qualquer outra na história.",
+   "fecho": "Cinquenta e quatro minutos de eclipse. Aqui, o máximo é uns sete e meio.",
+   "duracao_estimada_s": 26.7
+  },
+  {
+   "id": "s1",
+   "de": "C1T7",
+   "ate": "C1T11",
+   "revisor": "short",
+   "por_que": "mito do 14% com a prova das duas moedas; vira e fecha sozinho com abertura própria",
+   "abertura": "Catorze por cento maior? Olha a conta que ninguém te mostrou.",
+   "fecho": "O olho quase não percebe.",
+   "duracao_estimada_s": 27.2
+  },
+  {
+   "id": "s2",
+   "de": "C1T12",
+   "ate": "C1T16",
+   "revisor": "short",
+   "por_que": "Lua gigante no horizonte é algo que a pessoa repete, com teste na mão; para no \"mesmo tamanho\", antes do C1T17 que murcha o fim",
+   "abertura": "Você jura que a Lua nasceu gigante? Faz este teste.",
+   "fecho": "O tamanho é o mesmo.",
+   "duracao_estimada_s": 26.2
+  },
+  {
+   "id": "s3",
+   "de": "C2T9",
+   "ate": "C2T15",
+   "revisor": "short",
+   "por_que": "abre na frase mais forte, unha e laser provam, fecha no número de dois metros; corrigir antes a legenda do C2T15",
+   "abertura": "A Lua está indo embora, e dá pra medir.",
+   "fecho": "Mais de dois metros desde 1969.",
+   "duracao_estimada_s": 34.6
+  },
+  {
+   "id": "s4",
+   "de": "C3T1",
+   "ate": "C3T7",
+   "revisor": "short",
+   "por_que": "história completa da batida à Lua pronta; a abertura precisa prometer a origem da Lua, que o trecho não nomeia no começo",
+   "abertura": "A sua Lua pode ser um pedaço da Terra.",
+   "fecho": "Até virar uma bola só. A Lua.",
+   "duracao_estimada_s": 31.8
+  },
+  {
+   "id": "s5",
+   "de": "C4T6",
+   "ate": "C4T11",
+   "revisor": "short",
+   "por_que": "corrida pelo filme com a foto famosa no fim; só se sustenta se a abertura disser que é a Apollo 8 em volta da Lua e quem é Anders",
+   "abertura": "A foto mais famosa da Terra quase não existiu: três homens, em volta da Lua, 1968.",
+   "fecho": "Nascer da Terra.",
+   "duracao_estimada_s": 30.1
+  },
+  {
+   "id": "s6",
+   "de": "C5T4",
+   "ate": "C5T8",
+   "revisor": "short",
+   "por_que": "recorde humano deste ano com eclipse de 54 minutos; \"eles\" pede abertura que apresente a Artemis II",
+   "abertura": "Este ano, quatro pessoas foram mais longe da Terra do que qualquer outra.",
+   "fecho": "Na Terra, o máximo é uns sete e meio.",
+   "duracao_estimada_s": 26.7
+  }
+ ],
+ "duracao_s": 514.1,
+ "tempos": "reais (timing.json)"
+}
