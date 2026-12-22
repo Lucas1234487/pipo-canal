@@ -24,7 +24,15 @@
   "facebook_via": "chrome (Business Suite), música adicionada",
   "audio_fb": "Funk Natalino 2K23 (Beat do Natal) - Gravezaum Stronda",
   "audio_fb_avaliacao": "sem nota",
-  "instagram_via": "api_meta, sem música (Business Suite não aplica música no IG)"
+  "instagram_via": "api_meta, sem música (Business Suite não aplica música no IG)",
+  "facebook_republicado": {
+   "id": "29931709186478904",
+   "antigo": "1033733882557232",
+   "em": "2026-12-22T13:14:10-03:00",
+   "video": "upload_pt.mp4",
+   "comentario": "29931709186478904_1671869501089914",
+   "obs": "reel antigo com 0 a 3 plays continua no ar (não excluído)"
+  }
  },
  "yt_idioma": "pt",
  "stories": "nao agendado (economia)",
@@ -32,7 +40,11 @@
   {
    "rede": "facebook",
    "erro": "reel com 0 a 3 plays (publicacao quebrada, passo 4c); nao republicado: Meta Business Suite deslogado no Chrome",
-   "em": "2026-12-19"
+   "em": "2026-12-19",
+   "publicado": true,
+   "via_final": "chrome (Business Suite), sem música em alta",
+   "confirmado_em": "2026-12-22",
+   "novo_id": "29931709186478904"
   }
  ],
  "youtube_buffer_antigo": {
@@ -50,6 +62,7 @@
   "faixa": "faixa_en.mp3 (áudio do upload.mp4 EN, mesma duração)"
  },
  "janela": {
-  "3": "2026-12-20"
+  "3": "2026-12-20",
+  "4c": "2026-12-22"
  }
 }

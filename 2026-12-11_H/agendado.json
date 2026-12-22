@@ -15,7 +15,15 @@
    "facebook": "6b1bb9a7fed779e34346d49a"
   },
   "horario": "2026-12-11T20:43:00-03:00",
-  "video": "upload_pt.mp4"
+  "video": "upload_pt.mp4",
+  "facebook_republicado": {
+   "id": "2200467423906523",
+   "antigo": "41007484362198221",
+   "em": "2026-12-22T13:10:37-03:00",
+   "video": "upload_pt.mp4",
+   "comentario": "2200467423906523_1174407588399576",
+   "obs": "reel antigo com 0 a 3 plays continua no ar (não excluído)"
+  }
  },
  "faixa_pt": {
   "publicada": true,
@@ -37,7 +45,11 @@
   {
    "rede": "facebook",
    "erro": "reel com 0 a 3 plays (publicacao quebrada, passo 4c); nao republicado: Meta Business Suite deslogado no Chrome",
-   "em": "2026-12-19"
+   "em": "2026-12-19",
+   "publicado": true,
+   "via_final": "chrome (Business Suite), sem música em alta",
+   "confirmado_em": "2026-12-22",
+   "novo_id": "2200467423906523"
   }
  ],
  "youtube_buffer_antigo": {
@@ -48,6 +60,7 @@
   "obs": "subir upload.mp4 pelo Studio (Chrome) com titulo/descricao EN do meta.json, depois faixa_pt e comentario fixado"
  },
  "janela": {
-  "3": "2026-12-19"
+  "3": "2026-12-19",
+  "4c": "2026-12-22"
  }
 }
