@@ -4,7 +4,7 @@ O Gemini é a mão de obra barata do canal. O Claude decide, confere e programa;
 
 ## 1. Acesso
 - Pela API, com a chave do Google AI Studio da conta pessoal do Lucas. O shell desta nuvem alcança generativelanguage.googleapis.com.
-- A chave NUNCA entra no git. Ela fica num arquivo privado do Google Drive ("PipoPop - segredos", id 1pqOHU0Y6oYstuWkL6OOiplCc2VV3er37, pasta "Pipo - Canal"; dono lucas.c.oliveira@unesp.br, conta do conector do Drive; visibilidade privada). No começo de cada sessão: ler o arquivo pelo conector do Drive e gravar em ~/.pipo/gemini_key (chmod 600). kit/gemini.py lê de GEMINI_API_KEY ou desse arquivo.
+- A chave NUNCA entra no git. Ela fica num arquivo privado do Google Drive ("PipoPop - segredos", id 1pqOHU0Y6oYstuWkL6OOiplCc2VV3er37, pasta "Pipo - Canal"; dono: a conta do Lucas no conector do Drive; visibilidade privada). No começo de cada sessão: ler o arquivo pelo conector do Drive e gravar em ~/.pipo/gemini_key (chmod 600). kit/gemini.py lê de GEMINI_API_KEY ou desse arquivo.
 - Sem chave ou com erro de cota: seguir sem o Gemini e registrar no handover. Não substituir por mais agentes Claude.
 
 ## 2. Ferramenta: kit/gemini.py
