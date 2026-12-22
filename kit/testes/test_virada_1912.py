@@ -112,12 +112,20 @@ def test_cena_final_fora_de_corte_falha():
 def test_cena_final_dura_3s_e_uma_chamada():
     r = _corte(cena_final=dict(CF, dur_s=5))
     assert any("3 s" in x for x in cr.checa(r, None, "K")[0])
-    r = _corte(cena_final=dict(CF, fala="Siga a Pipo e visite a loja."))
+    r = _corte(cena_final=dict(CF, fala="Siga a Pipo e curta o vídeo."))
     assert any("chamada" in x for x in cr.checa(r, None, "K")[0])
     r = _corte(cena_final=dict(CF, chamada="guia", fala="Comenta RAIO que eu te mando o guia.", tela="GUIA GRÁTIS"))
     assert cr.checa(r, None, "K")[0] == []                               # comentar é o meio de receber o guia: 1 chamada
     r = _corte(cena_final=dict(CF, chamada="pular"))
     assert any("chamada" in x for x in cr.checa(r, None, "K")[0])
+
+
+def test_cena_final_seguir_mais_produto():
+    """Lucas 22/12 (P4): seguir e o produto do momento juntos; curtir continua fora."""
+    cf = dict(CF, chamada="siga", fala="Siga a Pipo e visite a loja.", tela="")
+    assert cr.cena_final_falhas(cf) == []
+    assert cr.cena_final_falhas(dict(cf, chamada="guia", fala="Siga e comenta AURA pelo guia.")) == []
+    assert cr.cena_final_falhas(dict(cf, fala="Siga, curta e visite a loja."))
 
 
 def test_cena_final_no_facebook_sem_curte_falado():

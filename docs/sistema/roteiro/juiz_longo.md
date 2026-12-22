@@ -30,7 +30,7 @@ Mesma máquina do `juiz.md` (contexto separado, sem as skills de geração, rote
 **Política e segurança**
 17. A estrutura varia em relação aos últimos longos do canal (abertura, ordem, tipo de virada) e não repete situação com o mesmo desfecho? (LC7)
 18. Há valor original suficiente para não parecer template? No compilado: abertura, pontes com fato novo e payoff somam pelo menos ~2 min novos, e os shorts entram sem loop e sem pedido final. (LC1, ELK)
-19. Voz limpa e segura: terror desligado nos gêneros de borda, sem tema vetado, sem cara de "made for kids"? (V1-V3, LT2, LT3)
+19. Voz limpa e segura: sem gore nos gêneros de borda, nada do REGRAS §1, sem cara de "made for kids"? (V1-V3, LT2, LT3)
 20. Nenhum veto do cartão foi violado e o bloco `contrato_longo` bate com o roteiro (gênero, tipo, ligados, loop grande, próximo longo)?
 
 ## Revisão

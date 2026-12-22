@@ -34,7 +34,7 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 - Pauta (12:48): o foco é o viral recente (fofoca, meme, acontecimento) como gancho, com conhecimento por trás; não fica só em mitologia e astronomia (R68).
 
 ## 22/12/2026: revisão das regras (texto literal em `docs/diretor/pedidos_lucas/2026-12-22_revisao_regras.md`)
-- Vale acima de tudo `docs/diretor/ecossistema/REGRAS.md`, versão única; `regras.md` (R01 a R87) e `docs/sistema/02_GUARDRAILS.md` viram histórico.
+- Vale acima de tudo `docs/diretor/ecossistema/REGRAS.md`, versão única; `regras_historico_1912.md` (R01 a R87) e `docs/sistema/02_GUARDRAILS.md` viram histórico.
 - Terror liberado. Pauta neutra; tema político que viralizar entra com o ponto de vista da direita.
 - Foto de notícia com crédito pode; mostrar rosto ou vídeo da pessoa, quando der, é melhor.
 - Cena final do corte: narrador fala, Pipo gesticula; chamadas: seguir e o produto do momento, sempre que houver produto ou amostra grátis.

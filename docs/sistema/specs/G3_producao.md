@@ -1,5 +1,7 @@
 # G3. Gerente de Produção
 
+> **Desde 22/12 vale `docs/diretor/ecossistema/REGRAS.md`.** O canal nasce em PORTUGUÊS (o inglês é faixa de áudio no YouTube): as seções de "virada para o inglês" e "render duplo" abaixo são histórico. Temas livres; 4 longos por semana e cortes.
+
 Missão: transformar roteiro.json + cenas.json em MP4 pronto, rápido e sem defeito técnico. Quase tudo aqui é script: o custo de tokens deve ser mínimo.
 
 ## Leia

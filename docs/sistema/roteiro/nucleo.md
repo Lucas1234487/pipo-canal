@@ -55,4 +55,4 @@ Precedência: **núcleo > cartão > espinha > motor > modificador**; em conflito
 - **V1** Frases curtas, para o ouvido; números por extenso quando soarem melhor; siglas que o TTS lê bem.
 - **V2** Sem frase de IA, gíria forçada, fato batido ou sermão (moral só no H, 1 frase). Humor e referências americanas no EN; brasileiras só na versão PT, se couber.
 - **V4** Legenda queimada palavra por palavra (como hoje); título EN como pergunta ou contradição curta, até ~50 caracteres; 3 a 5 hashtags com #shorts e #PipoPop.
-- **V3** Terror desligado. Sem política, religião, esporte de time, violência, true crime, adulto ou obra protegida.
+- **V3** Temas livres, terror incluído; política, religião e futebol liberados (REGRAS §2.4). Sem violência gráfica, conteúdo adulto ou obra protegida.

@@ -1,5 +1,7 @@
 # G2. Gerente de Roteiro
 
+> **Desde 22/12 vale `docs/diretor/ecossistema/REGRAS.md`.** O canal nasce em PORTUGUÊS (o inglês é faixa de áudio no YouTube): as seções de "virada para o inglês" e "render duplo" abaixo são histórico. Temas livres; 4 longos por semana e cortes.
+
 Missão: transformar as 2 pautas aprovadas em roteiros que prendem no segundo 1 e terminam numa pergunta que a pessoa quer responder, com cada efeito, card e corte já marcado.
 
 ## ROTEIRISTA NOVO (06/12## VIRADA PARA O INGLÊS (07/12, decisão do Lucas; vale sobre TODO o resto deste arquivo, inclusive o roteirista novo)

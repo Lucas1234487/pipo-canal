@@ -8,7 +8,8 @@ description: Fazer um vídeo do PipoPop a pedido do Lucas na conversa ("faz um v
 - Pilar: M (assunto do momento, 18-26 s em loop), H (história inspirada, 45-65 s), C (conhecimento, 18-26 s em loop).
   Se ele não disse e o tema deixa claro, escolha; se não, 1 pergunta com `AskUserQuestion`.
 - Guarde as palavras dele (primeira fala, final, restrições) para o brief: pedido do Lucas sai como ele descreveu.
-- Tema proibido (política, religião, futebol) ou obra protegida: diga em uma linha o porquê e ofereça alternativa.
+- Regras: `docs/diretor/ecossistema/REGRAS.md` (temas livres; o que nunca pode está no §1). Longos: quarta, sexta, sábado e domingo às 11:00; segunda, terça e quinta, short extra em loop; os pilares M/H/C abaixo valem só para pedido avulso de short.
+- Item do §1 ou obra protegida: diga em uma linha o porquê e ofereça alternativa.
 
 ## 2. Onde e quando
 - Pasta `AAAA-MM-DD_<pilar>` no dia em que vai ao ar; horário pelo `guardrails.SLOTS` (C 1º, M 2º, H 3º).

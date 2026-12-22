@@ -68,7 +68,7 @@ Série com parte 2 (E6 do ciclo 07, "O mundo dos 5 segundos", a partir de 12/12)
 - PODE citar pelo nome, na fala, no título e no texto da tela: marcas, apps, filmes, livros, personagens, conceitos e pessoas conhecidas do público ("Spotify", "Jurassic Park", "Slender Man", "Feitiço do Tempo").
 - NÃO PODE: copiar texto da obra, usar trecho de vídeo, música ou áudio, logo, ou desenhar o personagem igual ao original (traço, roupa, cores marcantes); nem recontar uma obra protegida cena por cena. Releitura = premissa e virada próprias.
 - Domínio público (Poe, Wilde, Stevenson, Irving, Jacobs, Collodi, mitos, lendas) pode ser recontado à vontade, com palavras nossas.
-- Nunca política, religião, futebol. Mitologia como história antiga (sem culto, oração, nem "isso é verdade"); fora: religiões vivas (orixás, deuses hindus, santos). Nada de "o universo foi ajustado por alguém" no C-ESE: fica na física.
+- (22/12) Política, religião e futebol liberados (REGRAS §2.4); a linha abaixo sobre mitologia segue como cuidado. Mitologia como história antiga (sem culto, oração, nem "isso é verdade"); fora: religiões vivas (orixás, deuses hindus, santos). Nada de "o universo foi ajustado por alguém" no C-ESE: fica na física.
 - Terror leve: arrepio e virada, sem sangue, corpo, gore, suicídio ou criança em perigo realista. Lenda contada como lenda ("dizem que"); mistério real com 2 fontes em fatos.md; "e se" marca o que é cálculo e o que é chute.
 
 ## 6. Reabastecer (G1)

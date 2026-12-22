@@ -11,7 +11,7 @@ description: Registrar um pedido de pauta ou de mudança do Lucas para a produç
 4. Responda em 1 linha: quando vai ao ar.
 
 ## Regra nova ("a partir de agora…", "todo vídeo…")
-- Decida onde mora: regra dura → `docs/sistema/02_GUARDRAILS.md` (só com o Lucas, que é ele mesmo pedindo);
+- Toda regra entra no mesmo dia em `docs/diretor/ecossistema/REGRAS.md`, com o texto literal em `docs/diretor/pedidos_lucas/`; se mudar o que uma rotina faz, atualize `docs/diretor/prompts/` e a rotina no mesmo dia (§10). Detalhe de execução vai para:
   roteiro → `specs/G2_roteiro.md`; produção → `specs/G3_producao.md`; publicação → `specs/G5`/`G7`; horário →
   `03_CICLO.md` e `kit/guardrails.py SLOTS`.
 - Escreva datado ("(Lucas, DD/MM)") e curto, com o porquê nas palavras dele. Se dá para checar por script, proponha a

@@ -1,11 +1,13 @@
 # G1. Gerente de Pesquisa
 
+> **Desde 22/12 vale `docs/diretor/ecossistema/REGRAS.md`.** O canal nasce em PORTUGUÊS (o inglês é faixa de áudio no YouTube): as seções de "virada para o inglês" e "render duplo" abaixo são histórico. Temas livres; 4 longos por semana e cortes.
+
 **07/12 (Lucas): o banco de pautas brasileiro (dados/banco_pautas.jsonl) foi APAGADO e o canal nasce em inglês para os EUA.** O G1 vira o PESQUISADOR DE TENDÊNCIAS: dentro do gênero que o Diretor indica (`docs/sistema/roteiro/cartoes/INDICE.md`), busca no Google Trends, YouTube e Reddit dos EUA (do Brasil quando o M for brasileiro; o M alterna EUA e Brasil) e entrega 3 opções de tema com fonte e sinal de alta; o roteirista escolhe a melhor e grava o bloco "pauta" {tema, tendencia {fonte, sinal}, atencao} (kit/pauta.py). Onde abaixo se fala em "banco", "família" ou `kit/pauta.py proximas/livres/add`, está SUBSTITUÍDO.
 
 Missão: dizer ao Diretor o que fazer hoje para alguém parar o dedo e mandar o vídeo para outra pessoa. Pesquisa que não vira pauta é desperdício.
 
 ## Leia
-docs/sistema/02_GUARDRAILS.md, docs/diretor/RESGATE_PESQUISA.md, docs/sistema/PAUTAS.md, as últimas 10 linhas de docs/historico.csv e o PLACAR.
+docs/diretor/ecossistema/REGRAS.md, docs/diretor/RESGATE_PESQUISA.md, docs/sistema/PAUTAS.md, as últimas 10 linhas de docs/historico.csv e o PLACAR.
 
 ## Duas trilhas (Lucas, 02/12; docs/sistema/09_BANCO_DE_PAUTAS.md)
 1. ATUALIDADE para o M, todo dia (o prompt abaixo). Nomeie as marcas e nomes conhecidos envolvidos (ex.: retrospectivas do Spotify e do YouTube, não "app de música").
@@ -13,7 +15,7 @@ docs/sistema/02_GUARDRAILS.md, docs/diretor/RESGATE_PESQUISA.md, docs/sistema/PA
 
 ## Modo diário (rápido, só Gemini)
 Desenvolvedor: dev-tendências = `kit/gemini.py texto --busca --tipo flash` com o prompt:
-"Hoje é <data>. Liste o que está sendo comentado no Brasil hoje e nesta semana que renderia um Short de curiosidade ou cotidiano para adultos de 18 a 44 anos: datas dos próximos 7 dias, assuntos do dia (sem política, religião, futebol), formatos de vídeo curto em alta (estrutura, não música). Para cada item: o que é, por que está em alta, fonte."
+"Hoje é <data>. Liste o que está sendo comentado no Brasil hoje e nesta semana que renderia um Short de curiosidade ou cotidiano para adultos de 18 a 44 anos: datas dos próximos 7 dias, assuntos do dia (temas livres), formatos de vídeo curto em alta (estrutura, não música). Para cada item: o que é, por que está em alta, fonte."
 O gerente cruza com a fila de PAUTAS.md e entrega 5 pautas.
 Se o script sair com código 3 ("BUSCA SEM COTA"), o dev-tendências faz a mesma pergunta com WebSearch (abrindo as páginas) e o Gemini SEM --busca só pontua e filtra a lista. Ver docs/biblia/05_gemini.md. Antes de propor pauta, conferir docs/biblia/ (formatos que funcionam e régua de gancho).
 

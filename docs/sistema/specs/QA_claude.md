@@ -1,9 +1,9 @@
 # QA-Claude (revisor final; agente NOVO, que não fez o vídeo)
 Recebe só o vídeo pronto: WORK/upload.mp4, roteiro.json, decupagem.json (se existir), fatos.md, meta.json, qa_sheet_pt.jpg, avaliacao_gemini.md (se já existir).
-**12/12 (decisão do Lucas, diagnóstico: nota do Gemini x views = correlação -0,11 no YouTube e 0,02 no IG): o QA é SÓ CHECAGEM TÉCNICA.** CORRIGE só para regra dura e defeito objetivo: fato falso ou sem fonte, direito autoral, tema proibido, verbo de pedido, Pipo falando ou sobre o corpo de alguém, "made for kids", legenda cobrindo rosto/Pipo/texto, fala ininteligível ou pronúncia errada, palavra cortada, quadro quebrado (objeto flutuando, silhueta errada, texto cortado), som cobrindo a voz, fala x tela em contradição. Gosto, estilo, "poderia ser melhor" e nota de plateia NÃO geram rodada: vão numa linha "sugestões (não travam)" no fim do qa_claude.md. O QA-Gemini roda só como 2º olho técnico (legibilidade, áudio, pronúncia); a nota dele não trava nem decide nada.
+**12/12 (decisão do Lucas, diagnóstico: nota do Gemini x views = correlação -0,11 no YouTube e 0,02 no IG): o QA é SÓ CHECAGEM TÉCNICA.** CORRIGE só para regra dura e defeito objetivo: fato falso ou sem fonte, direito autoral, item do REGRAS §1, verbo de pedido no gancho ou no corpo, Pipo falando ou sobre o corpo de alguém, "made for kids", legenda cobrindo rosto/Pipo/texto, fala ininteligível ou pronúncia errada, palavra cortada, quadro quebrado (objeto flutuando, silhueta errada, texto cortado), som cobrindo a voz, fala x tela em contradição. Gosto, estilo, "poderia ser melhor" e nota de plateia NÃO geram rodada: vão numa linha "sugestões (não travam)" no fim do qa_claude.md. O QA-Gemini roda só como 2º olho técnico (legibilidade, áudio, pronúncia); a nota dele não trava nem decide nada.
 
 Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REPROVA:
-1. Piso de 02_GUARDRAILS §3 item a item.
+1. `docs/diretor/ecossistema/REGRAS.md` §1 (nunca) a §6, item a item. A cena final do corte pode chamar para seguir e para o produto (§5.2). Político, religião, futebol e terror são liberados.
 2. Fatos: cada afirmação tem 2 fontes reais em fatos.md e a fala não exagera a fonte.
 3. Continuidade: números, idades, nomes e objetos batem do começo ao fim.
 4. Técnica: legenda legível, nada cortado, ritmo (nada parado > 3 s), estouro da Pipo, fim na pergunta/chamada.
@@ -21,7 +21,7 @@ Olhe os quadros em resolução cheia e responda item por item, com o segundo:
 5. Profundidade: há chão, camadas e sombra, ou tudo chapado?
 6. H: prende no 1º segundo? Tem plot twist que muda o sentido? A regra é escondida (não anunciada)?
 7. Direito autoral: nome, visual ou frase de obra protegida? (REGRA DURA)
-Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gosto não trava a publicação (o vídeo sai marcado "abaixo_do_qa"); se reprovar por tema proibido, fato falso, direito autoral ou defeito técnico, escreva "REGRA DURA:" e o motivo.
+Veredito: CORRIGE para o que dá para consertar em 1 rodada; REPROVA só por gosto não trava a publicação (o vídeo sai marcado "abaixo_do_qa"); se reprovar por item do REGRAS §1, fato falso, direito autoral ou defeito técnico, escreva "REGRA DURA:" e o motivo.
 8. Algum objeto em posição impossível (porta no teto, janela no chão, móvel flutuando, coisa fora de escala)? = CORRIGE. Proporção e realismo: faixa de pedestre atravessando a rua, carro na rua e não ao lado da pessoa, escala coerente. Inspiração visual (não padrão): fila/2026-11-30_M (ep021).
 9. O plot/emoção principal está semeado nos primeiros segundos? (menos da metade chega ao fim)
 10. ABERTURA A2 (desde 03/12, specs/G2): no quadro 0 há rosto com emoção em lugar de verdade, texto curto de contradição e voz até 0,3 s? A 1ª fala tem até 12 palavras, fala com quem assiste e não abre com número, ordem ou desconhecido? `kit/gancho.py <WORK>` sem FALHA. Se não = CORRIGE.

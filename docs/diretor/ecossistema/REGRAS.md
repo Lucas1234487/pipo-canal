@@ -1,6 +1,6 @@
 # Regras do PipoPop (versão única, 22/12/2026)
 
-Aprovada pelo Lucas em 22/12 (respostas 0 a 13 da revisão, `revisao_2212/relatorio.md` §3). Substitui: `regras.md` (R01 a R87), `docs/sistema/02_GUARDRAILS.md`, os "Pedidos do Lucas" de `PAUTAS.md` e as regras soltas em nucleo, juiz, specs e skills. O texto literal e o histórico ficam em `pedidos_lucas/` e no `regras.md` antigo, que vira arquivo.
+Aprovada pelo Lucas em 22/12 (respostas 0 a 13 da revisão, `revisao_2212/relatorio.md` §3). Substitui: `regras_historico_1912.md` (R01 a R87), `docs/sistema/02_GUARDRAILS.md`, os "Pedidos do Lucas" de `PAUTAS.md` e as regras soltas em nucleo, juiz, specs e skills. O texto literal e o histórico ficam em `pedidos_lucas/` e no `regras_historico_1912.md`, que vira arquivo.
 
 Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Diretor confere. (Pn) = resposta do Lucas à pergunta n da revisão de 22/12. Horas das falas em UTC, como no texto literal.
 

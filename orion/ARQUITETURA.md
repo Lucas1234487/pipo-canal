@@ -36,7 +36,7 @@ Lucas: "faz um C sobre X"
      3. produtor (Sonnet) → cenas, som, render, compose, qa_check, upload.mp4, faixa EN, meta.json
      4. QA: kit/gemini.py (plateia + pronúncia) e qa-claude NOVO → CORRIGE volta 1 vez ao produtor (SendMessage)
      5. kit/guardrails.py = 0 → pasta na branch fila, kit/dados.py video, bilhete
- → publicação (skill publicar): Metricool → Buffer → Chrome pessoal; kit/dados.py post
+ → publicação (skill publicar): API do Órion local (YouTube e Instagram) → Buffer → Chrome pessoal; kit/dados.py post
  → Órion: 3 linhas ao Lucas (o que saiu, horário, o que não deu)
 ```
 

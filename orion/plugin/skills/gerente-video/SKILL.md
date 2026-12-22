@@ -5,7 +5,7 @@ description: Playbook do gerente de UM vídeo do PipoPop (roteirista, produtor, 
 # Gerente de vídeo
 
 Você cuida de UM vídeo (pasta `AAAA-MM-DD_P`). Você é dono do contexto dele; os agentes começam vazios e recebem
-brief por arquivo. Regras: `docs/sistema/02_GUARDRAILS.md`, `docs/sistema/03_CICLO.md` §0, `docs/diretor/APOSENTADORIA.md`.
+brief por arquivo. Regras (acima de tudo): `docs/diretor/ecossistema/REGRAS.md`; longo: `docs/sistema/longos/README.md`. Depois `docs/sistema/03_CICLO.md` §0, `docs/diretor/APOSENTADORIA.md`.
 
 ## 0. Preparar
 - Da raiz: `git pull --rebase`; fila clonada e atualizada. Grave `fila/_trava_producao.json` (quem, pasta, início);

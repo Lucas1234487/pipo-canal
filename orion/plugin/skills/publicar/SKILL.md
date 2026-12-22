@@ -1,6 +1,6 @@
 ---
 name: publicar
-description: Publicar ou agendar a fila do PipoPop ("publica a fila", "agenda os de amanhã", "sobe no Instagram", "a rede X falhou"). Dispara o agente publicador com guardrails antes, pela cadeia Metricool, Buffer e Chrome pessoal.
+description: Publicar ou agendar a fila do PipoPop ("publica a fila", "agenda os de amanhã", "sobe no Instagram", "a rede X falhou"). Dispara o agente publicador com guardrails antes, pela cadeia de REGRAS §9.1 (API do Órion local, Buffer de reserva, Chrome por último).
 ---
 # Publicar
 

@@ -14,10 +14,11 @@ gênero de docs/sistema/roteiro/cartoes_longo/INDICE.md (coluna "tipo" diz oC/oH
 narrador da lista de kit/idioma.py (nunca a voz infantil), SEM loop (LF3) e sem verbo de pedido em NENHUMA fala (F4 inteiro).
 Roteiro sem "contrato_longo" segue a regra dos shorts, sem mudança.
 
-CENA FINAL DOS CORTES (19/12, Lucas; R31 e R32 de docs/diretor/ecossistema/regras.md): a regra de 06/12 (nenhum verbo de pedido
+CENA FINAL DOS CORTES (19/12, Lucas; R31 e R32 de docs/diretor/ecossistema/regras_historico_1912.md): a regra de 06/12 (nenhum verbo de pedido
 no vídeo) cai SÓ para a "cena_final" de 3 s no fim de cada corte de longo (roteiro com "corte_de"):
   "cena_final": {"dur_s": 3, "chamada": "siga"|"curtir"|"comentar"|"guia"|"loja", "fala": "...", "tela": "...", "fala_fb": "..."}
-Uma chamada por corte (comentar é aceito junto de guia ou loja, porque é o jeito de receber). O gancho e o corpo do corte
+Seguir pode vir junto do produto do momento, guia ou loja (Lucas 22/12, P4); comentar é aceito junto de guia ou loja,
+porque é o jeito de receber. O gancho e o corpo do corte
 continuam sem verbo de pedido. A versão do Facebook não fala "curte/curtir/like" (a Meta rebaixa isca de engajamento,
 inclusive no áudio): use "fala_fb". Corte não precisa de loop (R30). Short extra em loop e longo não têm cena final.
 """
@@ -185,13 +186,21 @@ def cena_final_falhas(cf, rede=None):
         F.append(f"cena_final com {d} s: tem que ter 3 s (Lucas 19/12)")
     ch = str(cf.get("chamada") or "").strip().lower()
     if ch not in CHAMADAS:
-        F.append(f"cena_final.chamada '{ch}' fora de {list(CHAMADAS)}: uma chamada por corte")
+        F.append(f"cena_final.chamada '{ch}' fora de {list(CHAMADAS)}: chamada desconhecida")
     else:
         txt = " ".join(str(cf.get(k) or "") for k in ("fala", "tela"))
         achadas = {k for k, rx in CHAMADAS.items() if rx.search(txt)}
-        extra = achadas - {ch} - ({"comentar"} if ch in ("guia", "loja") else set())
+        ok = {ch}
+        if ch in ("guia", "loja"):
+            ok |= {"comentar", "siga"}
+        elif ch == "siga":                       # seguir + UM produto (P4, 22/12)
+            for produto in ("loja", "guia"):
+                if produto in achadas:
+                    ok |= {produto, "comentar"}
+                    break
+        extra = achadas - ok
         if extra:
-            F.append(f"cena_final com mais de uma chamada ({ch} + {', '.join(sorted(extra))}): uma chamada por corte")
+            F.append(f"cena_final com mais de uma chamada ({ch} + {', '.join(sorted(extra))}): só seguir + o produto do momento")
     if rede == "facebook":
         fb = str(cf.get("fala_fb") or cf.get("fala") or "")
         m = CURTIR_FALADO.search(fb)
