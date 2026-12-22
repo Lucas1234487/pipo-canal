@@ -33,6 +33,7 @@ Texto literal: `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md`. Regras: `
 - O 1º corte só sai depois do longo público (`checa_corte_apos_longo`).
 - **Cena final de 3 s** só no corte (roteiro com `"corte_de"` e `"cena_final": {"dur_s": 3, "chamada", "fala", "tela", "fala_fb"}`): UMA chamada (siga, curtir, comentar, guia ou loja; comentar vale junto de guia ou loja). No Facebook sem "curte/curtir" falado (`fala_fb`). Gancho e corpo do corte sem verbo de pedido. Corte não precisa de loop.
 - Dias sem longo (segunda, terça, quinta): 1 short extra em loop, sem cena final.
+- **Visual da cena final (Lucas, 22/12: "articulada, se aproximando da câmera, rosto curvado, fim de desenho animado, sem ser infantil, bonito e nostálgico, fundo e acessórios modulares pelo tema"):** `python3 kit2d/cena_final.py <pasta do corte> [--tema ceu|historia|natureza|ciencia|natal|generico] --troca`. A Pipo anda até a câmera (braços e pés articulados), se inclina com o corpo curvado e lente no rosto, olha para a lente, acena e fecha em iris-out; acabamento de película (matiz quente, grão, vinheta). Fundo e acessórios (cabeça e mão) vêm de `TEMAS`; sem `--tema`, adivinha por título e hashtags e grava `meta.cena_final.tema`. Novo tema = nova entrada em `TEMAS`. A Pipo continua sem fala e sem bordão (R81). `--troca` substitui os últimos 3 s do upload.mp4 (áudio intacto, até 3,8 MB); troca de upload depois de agendado exige apagar e reagendar as redes.
 
 O texto abaixo é histórico (grades de 07/12 e 12/12). Onde contradisser esta seção, vale esta seção.
 

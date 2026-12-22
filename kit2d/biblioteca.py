@@ -409,6 +409,18 @@ def _m_bracos(c, st, cor, ombro, mao_r, dy=0.0):
     """Braços em tubo com luva (espiga e pipoca). Mesmas chaves de _bracos: segura celular, aponta_para, pose apontando."""
     ox, oy = ombro
     segura = st.get("segura")
+    if st.get("_arts"):   # 22/12: braços articulados em dois segmentos (cena final, kit2d/cena_final.py)
+        st["_maos"] = {}
+        for nome, sx in (("l", -1), ("r", 1)):
+            ang, dob = st["_arts"].get(nome, (8, 6))
+            a1, a2 = math.radians(ang), math.radians(ang + dob)
+            sh = (sx * ox, oy)
+            el = (sh[0] + sx * (math.sin(a1) * 66 + 24), sh[1] + math.cos(a1) * 66)
+            wr = (el[0] + sx * math.sin(a2) * 62, el[1] + math.cos(a2) * 62)
+            _m_tubo(c, [sh, el, wr], 28, cor)
+            _m_luva(c, wr[0], wr[1], mao_r, sx * (math.pi + a2 * 0.4) if False else -sx * a2 * 0.5)
+            st["_maos"][nome] = (wr[0], wr[1], a2)
+        return
     if st.get("maos"):   # mãos em pontos locais segurando objeto desenhado (natal_m: maos, vai_maos, na_mao)
         import natal_m
         natal_m.pipo_segura(c, st, cor, ombro, mao_r, dy, _m_tubo, _m_luva)
@@ -499,8 +511,10 @@ def _m_pipo_espiga(ctx, st, t, seed):
     look = LOOK.get(st.get("olhar", "camera"), (0, 0)); look = (look[0] * 0.6, look[1] * 0.6)
     lid = max(piscada(t, seed, st.get("palpebra", 0.0)), st.get("_pisca", 0))
     c.save(); c.translate(0, M_BASE); c.scale(M_ESC, M_ESC)
-    for sx in (-1, 1):   # pezinhos
-        _m_shp(c, lambda c, sx=sx: _m_ell(c, sx * 36, -8, 32, 15), M_PE, M_PE_D, (-8, -5), lw=4.5 / M_ESC)
+    for sx in (-1, 1):   # pezinhos (st["_pes"] = (dy_esq, dy_dir, dx_esq, dx_dir): passo da cena final)
+        pe = st.get("_pes") or (0, 0, 0, 0)
+        k = 0 if sx < 0 else 1
+        _m_shp(c, lambda c, sx=sx, k=k, pe=pe: _m_ell(c, sx * 36 + pe[2 + k], -8 - pe[k], 32, 15), M_PE, M_PE_D, (-8, -5), lw=4.5 / M_ESC)
     for i, a in enumerate((-1.0, -0.5, 0.0, 0.5, 1.0)):   # seda do milho
         sw = math.sin(t * 2.2 + i + seed) * 6
         p0, p1, p2 = (a * 20, -340), (a * 60 + sw, -392 - (i % 2) * 14), (a * 95 + sw, -392 - (i % 3) * 8)
