@@ -25,3 +25,6 @@ Archivo Expanded (grotesca larga), Space Grotesk, IBM Plex Mono, Playfair Displa
 
 ## Primeira coleção
 `/mnt/project-files/pipopop/loja/estampas_aura_v2/` (pasta do projeto): AURA, HALO, HÉLIO (bootleg) e LUZ PRÓPRIA (serifada). O Lucas aprovou as 4 em 19/12 (13:02).
+
+## Segunda coleção
+`/mnt/project-files/pipopop/loja/estampas_superlua/` (pasta do projeto): THEIA, da cena da batida que formou a Lua no longo de 23/12 (NASA PIA13347, domínio público). Com o ok do Lucas (22/12, 11:02: "pode agendar e subir tudo que sugeriu"), cadastrada na Uma Penca em 22/12 como camiseta (#509749, R$ 89,70), blusa de moletom (#509750, R$ 185,70) e caneca (#509751, R$ 60,70), as três com R$ 10 de lucro e esperando a aprovação da Uma Penca. A arte da caneca é própria (faixa de 2421x1122, `codigo/theia_caneca.py`).
