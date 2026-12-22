@@ -1,19 +1,27 @@
 {
  "youtube": {
-  "via": "pendente_api",
-  "horario": "2026-12-21T07:33:00-03:00",
-  "video": "upload.mp4"
+  "via": "studio_web_chrome",
+  "id": "s3P4SmTdDFU",
+  "horario": "2026-12-22T15:05:00-03:00",
+  "status": "agendado (YouTube Studio)",
+  "publicado": false
  },
  "ig_fb": {
+  "instagram": "buffer_web",
+  "facebook": "buffer_web",
+  "tipo": "reel",
+  "horario": "2026-12-22T15:05:00-03:00",
   "publicado": false,
-  "motivo": "api: instagram e facebook pelo Órion local (sem chave do Buffer)",
-  "horario": "2026-12-21T07:33:00-03:00",
-  "video": "upload.mp4"
+  "status": "agendado pelo Buffer web"
  },
  "faixa_adicional_youtube": {
   "publicada": false,
   "motivo": "janela do Chrome",
   "faixa": "faixa_en.mp3"
  },
- "upload_sha256": "6b46777ee66d6fb076f9b507da74009a030238724e931862f4aab0c30bbe9bdc"
+ "upload_sha256": "6b46777ee66d6fb076f9b507da74009a030238724e931862f4aab0c30bbe9bdc",
+ "reagendado": {
+  "motivo": "perdeu o horário em 21/12 (sem chave do Buffer e sem Chrome)",
+  "pedido": "Lucas, 21/12 21h22"
+ }
 }
