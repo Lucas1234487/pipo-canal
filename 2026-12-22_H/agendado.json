@@ -3,16 +3,28 @@
   "via": "studio_web_chrome",
   "id": "hzUbVxdTiy0",
   "horario": "2026-12-22T12:07:00-03:00",
-  "status": "agendado (YouTube Studio)",
-  "publicado": false
+  "status": "publico (conferido pela API na janela 22/12)",
+  "publicado": true,
+  "fixado": {
+   "feito": false,
+   "comment_id": "UgysPpz2_CQFpM7gK2h4AaABAg",
+   "via": "api",
+   "data": "2026-12-22",
+   "convite_inscricao": true,
+   "obs": "comentário no ar; falta fixar"
+  }
  },
  "ig_fb": {
-  "instagram": "buffer_web",
-  "facebook": "buffer_web",
+  "instagram": "18187425697443746",
+  "facebook": "1840032937301982",
   "tipo": "reel",
   "horario": "2026-12-22T12:07:00-03:00",
-  "publicado": false,
-  "status": "agendado pelo Buffer web"
+  "publicado": true,
+  "status": "público (conferido pela API na janela 22/12)",
+  "instagram_via": "buffer",
+  "facebook_via": "buffer",
+  "comentario_instagram": "18137217433687824",
+  "comentario_facebook": "1840032937301982_1503143478644711"
  },
  "faixa_adicional_youtube": {
   "publicada": true,
@@ -23,5 +35,9 @@
  "faixa_en": {
   "publicada": true,
   "em": "2026-12-22T09:44:05-03:00"
+ },
+ "janela": {
+  "1": "2026-12-22",
+  "3b": "2026-12-22"
  }
 }

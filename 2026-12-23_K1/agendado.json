@@ -1,19 +1,23 @@
 {
  "youtube": {
-  "via": "chrome_studio",
-  "id": "XRUwIfxwmY8",
-  "status": "agendado",
+  "via": "api_direta",
+  "id": "9iTZJu0xHrI",
+  "status": "agendado (API, privado com publishAt)",
   "horario": "2026-12-23T12:07:00-03:00",
   "video": "upload.mp4",
-  "conferido": "lista de Shorts do Studio, 22/12 08:13",
-  "ATENCAO": "vídeo subido no Studio (commit 5b7aa36) tem a cena final ANTIGA; trocar o arquivo pelo upload.mp4 novo (Chrome)"
+  "conferido": "API na janela 22/12",
+  "nota": "trocado em 22/12 pelo upload.mp4 com a cena final nova",
+  "antigo": {
+   "id": "XRUwIfxwmY8",
+   "status": "privado, SEM agendamento (cena final antiga); pode ser excluído pelo Lucas"
+  }
  },
  "faixa_adicional_youtube": {
-  "publicada": true,
-  "em": "2026-12-22T09:44:05-03:00",
+  "publicada": false,
+  "motivo": "vídeo trocado em 22/12: subir de novo no Studio",
   "faixa": "faixa_en.mp3"
  },
- "upload_sha256": "efd5c25af15ceb9639b2cb29350259a8ea1bcfa0b728f818957f8e45a30dae2f",
+ "upload_sha256": "97d96fbd9c5b29bf2d73c0e2dd85a777171517897de79d9f8618fedb8e6ee2ef",
  "instagram": {
   "via": "buffer",
   "id": "6b2a5a51c25139f5a6eade6b",
@@ -31,7 +35,11 @@
   "nota": "reagendado 22/12 com a cena final nova"
  },
  "faixa_en": {
-  "publicada": true,
-  "em": "2026-12-22T09:44:05-03:00"
+  "publicada": false,
+  "motivo": "vídeo trocado em 22/12: subir de novo no Studio",
+  "faixa": "faixa_en.mp3"
+ },
+ "janela": {
+  "1": "2026-12-22"
  }
 }
