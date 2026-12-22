@@ -1,6 +1,10 @@
 # Marca PipoPop · marca d'água, perfil e capa (22/12/2026)
 
-No repo ficam o código, os PNG e os WebM; o .mov (ProRes, ~20 MB) e as prévias ficam só na pasta do projeto (pipopop/marca). O código usa a biblioteca das estampas: defina PIPO_LIB_ESTAMPAS se ela estiver em outro lugar.
+No repo ficam o código, os PNG e os WebM; os .mov (ProRes) e as prévias ficam só na pasta do projeto (pipopop/marca). O código usa a biblioteca das estampas: defina PIPO_LIB_ESTAMPAS se ela estiver em outro lugar.
+
+## Rodada 2 (22/12, tarde): o que vale agora
+- Marca d'água escolhida: B Eco, refeita (`codigo/eco_animada.py`). Atrás, a sombra é a Pipo antes de estourar (a espiga, recortada de `assets/marca/avatar_pipo.png` por `codigo/espiga_recorte.py`). No "tum" os ecos da espiga sobem de baixo, da camada de trás para a da frente; no "pim" (480 ms) ela estoura no meio e a Pipo pipoca entra na frente; aos 2 s a marca some (fim em 2,4 s). Arquivos: `marca_dagua/marca_animada_B_eco.webm` e `.mov` (com alfa), `marca_dagua/marca_dagua_B_eco_v2_600.png` (estática para o Studio, 88 KB), prévia `previa_animada_B_eco.mp4` (short de 20/12, que já traz o tum-pim no 0 s).
+- Capas e perfis novos em `kit_v2/` (`codigo/kit2.py`): fundo amarelo, Pipo toda branca à esquerda, toda preta à direita, POP no meio com repetição em contorno. YouTube também na versão creme. 3 perfis: DUO, POP (Pipo no lugar do O) e ECO, em 5 tamanhos cada. Prévia: `previa_kit_v2_perfil_capa.jpg`. As capas pretas de `kit/` foram reprovadas.
 
 Pedido do Lucas (22/12, 12:24): marca d'água "mini cinematográfica" no estilo das estampas, com a logo da Pipo toda preta ou toda branca das camisetas; a mesma logo e o mesmo estilo jovem urbano nas fotos de perfil e capa de todas as contas. Nada foi subido em nenhuma rede ou loja: espera o ok dele.
 
