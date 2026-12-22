@@ -47,13 +47,14 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 2. Na cena final o narrador fala e a Pipo gesticula (P3); chamadas: seguir e o produto do momento (P4). No Facebook nunca "curte/curtir" falado. Gancho e corpo sem verbo de pedido. [T fala_fb]
 3. Cita o produto sempre que houver produto ou amostra grátis ativa (P5). Sem produto, fica o seguir. [D]
 4. Todo corte aponta para o longo (vídeo relacionado no YouTube; fixado nas outras redes). [T a criar, AVISO]
+5. Cena final = `kit2d/cena_final_v2.py --estilo charmosa --troca` (22/12, aprovada): a Pipo chega andando, vira a cabeça suave, acena, estoura em pipoca e fecha em iris-out; o título da tela é do próprio vídeo (`cena_final.tela`), a legenda é a fala gravada e o cartão mostra o produto mais recente ligado ao tema. [T]
 
 ## 6. Pipo
 1. Mascote, sempre; nunca narradora; mantém o desenho (04:10). Sem bordão nem frase pronta. [T contrato_roteiro]
 2. Pequena, em segundo plano, como o Stan Lee: liga as peças, nunca protagonista. Pode ganhar a variação do estilo do tema. [D]
 3. Histórias paralelas dela costuram os vídeos da semana (arco_pipo.md). No dark e no curta, só abertura e fecho. [D]
 4. Assinatura sonora "tum, pim" (Q110_inv100_x1.5) no 1º segundo de todo short e quando ela aparece no fundo; no longo é opcional. [T compose.py, checa_som_pipo] O estouro do fim (pula + pisca + som "estouro") continua junto (P1). [T decupagem.py]
-5. A Pipo "charmosa" de 12/12 foi aposentada (P11).
+5. A Pipo "charmosa" de 12/12 foi aposentada (P11), mas a charmosa da CENA FINAL v2 (piscadinha, cílios, sorriso de canto, coraçãozinho, nada sensual) foi aprovada em 22/12 e é o padrão do fecho dos cortes (§11). [T cena_final_v2.py]
 
 ## 7. Pauta
 1. O Diretor pesquisa e propõe; o Lucas só entra em dúvida séria de tema ou roteiro (R67, R73).
@@ -78,3 +79,10 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 3. Exemplos do Lucas são piso, não pauta.
 4. Toda semana pelo menos 1 mudança registrada e o `guardrail.py` semanal diz se o canal melhorou.
 5. Rotinas: o texto de toda rotina é cópia de `docs/diretor/prompts/` e cita este arquivo como fonte. Mudou a regra, muda a rotina no mesmo dia.
+
+## 11. Animação e camadas (22/12)
+1. A animação da cena final v2 é o PADRÃO de animação dos vídeos ("muito fluida, muito bonita"). A receita está em `docs/sistema/animacao_receita.md`; todo motor novo e toda cena nova seguem ela. [D]
+2. Física: o desenho respeita o mundo real. Tudo apoiado (chão ou sombra de contato), tamanhos pela régua, nada atravessando nada. Sobreposição natural pode (mesa na frente das pernas, personagem na frente da casa); o que reprova é a feia: objetos um dentro do outro e camada trocada. Exemplos reprovados pelo Lucas: a pilha de frutinhas doces (uma fruta dentro da outra) e o cachecol com neve (neve e cachecol se atravessando). No isométrico, quem está mais perto da câmera fica na frente. [T kit/camadas.py]
+3. Camada = ordem de desenho, número inteiro, MAIOR fica na frente; o mesmo sentido na decupagem, no produtor e no QA. "X na frente de Y" = onde os dois se cruzam, aparece X. [T]
+4. O produtor grava `WORK/camadas_produtor.json` (ordem de desenho e apoio de cada trecho). O QA, sem abrir esse arquivo, grava `WORK/qa_camadas.json` com o que viu em 1 quadro de cada trecho. `python3 kit/camadas.py WORK` compara: divergência é REPROVA, mesmo que o QA ache que o vídeo pode estar certo. O QA não deixa passar leve. [T kit/camadas.py]
+

@@ -46,6 +46,22 @@ def piscadinha(c, x, y, rx, ry, cor_lid):
         c.set_line_width(5); c.stroke()
 
 
+def cilios_longos(c, x, y, rx, ry, lado):
+    """Três cílios longos e curvos no canto de fora do olho aberto (charmosa)."""
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgb(*CF.INK)
+    for i, (fy, comp) in enumerate(((-.55, 1.0), (-.2, 1.15), (.15, .9))):
+        x0, y0 = x + lado * rx * .92, y + ry * fy
+        c.new_path(); c.move_to(x0, y0)
+        c.curve_to(x0 + lado * 18 * comp, y0 - 6, x0 + lado * 30 * comp, y0 - 16 * comp, x0 + lado * 34 * comp, y0 - 30 * comp)
+        c.set_line_width(6); c.stroke()
+
+
+def coracao(c, x, y, r, cor="#FF72A6"):
+    c.save(); c.translate(x, y); c.scale(r / 20, r / 20)
+    c.new_path(); c.move_to(0, 14); c.curve_to(-26, -4, -14, -26, 0, -12); c.curve_to(14, -26, 26, -4, 0, 14); c.close_path()
+    c.set_source_rgb(*hexc(cor)); c.fill_preserve(); c.set_line_width(3); c.set_source_rgb(*CF.INK); c.stroke(); c.restore()
+
+
 def brilho(c, x, y, r, t):
     k = .75 + .25 * math.sin(t * 18)
     CF.estrela(c, x, y, r * k, "#FFF4C2", giro=t * 2)
@@ -75,6 +91,8 @@ def sprite_pipo2(tema, p):
             c.translate(math.sin(p["t"] * 95) * 8 * a, 0); c.scale(1 + .13 * a, 1 - .07 * a)
         B.desenha_pipo_espiga(c, st, p["t"], 7)
         d["cabeca"](c, p["t"])
+        if charm:
+            cilios_longos(c, 54, -128, 50, 62, 1)
         if p["wink"] > 0:
             piscadinha(c, -54, -128, 50, 62, B.M_YEL)
         mo = st.get("_maos", {}).get("l")
@@ -86,10 +104,15 @@ def sprite_pipo2(tema, p):
         c.save(); c.translate(0, DY_PIPOCA); c.scale(max(.05, k), max(.05, k))
         B._m_pipoca(c, st, p["t"], 7)
         c.save(); c.translate(0, 18); d["cabeca"](c, p["t"]); c.restore()
+        if charm:
+            cilios_longos(c, 46, -112, 42, 52, 1)
         if p["wink"] > 0:
             piscadinha(c, -46, -112, 42, 52, B.M_PIPOCA)
         if charm and dt > .3:
             brilho(c, -150, -190, 30, p["t"])
+        if charm and p["wink"] > 0:   # coraçãozinho sobe do lado da piscadinha
+            kh = clamp((p["t"] - 2.42) / .3)
+            coracao(c, -150 - 20 * kh, -60 - 90 * kh, 14 + 12 * ease_out_back(kh, 2))
         mo = st.get("_maos", {}).get("l")
         if mo:
             d["mao"](c, mo[0], mo[1], mo[2], p["t"])
@@ -121,7 +144,7 @@ def estado2(t, dur, estilo):
     bob = -abs(math.sin(ph)) * 18 * s * andando
     rot = math.sin(ph) * .03 * andando - .03 * kt2
     if charm:   # balancinho do quadril depois do estouro
-        rot += math.sin((t - T_POP) * 7) * .035 * clamp((t - T_POP) / .3)
+        rot += math.sin((t - T_POP) * 7) * .055 * clamp((t - T_POP) / .3)
     lean = -36 * kt2 + math.sin(ph) * 7 * andando
     bulge = .1 * kt * (1 - clamp((t - T_POP) / .2))
     if charm:
@@ -188,6 +211,8 @@ def grupos_frase(fala, maximo=3):
     while len(partes) > maximo:
         i = min(range(len(partes) - 1), key=lambda j: len(partes[j]) + len(partes[j + 1]))
         partes[i:i + 2] = [partes[i] + partes[i + 1]]
+    if len(partes) == 1 and len(partes[0]) > 4:
+        return CF.legenda_grupos(fala)
     return partes or [fala.split()]
 
 
@@ -259,6 +284,7 @@ def main():
     ap.add_argument("--tela"); ap.add_argument("--fala"); ap.add_argument("--tema")
     ap.add_argument("--nome", default="cena_final_v2")
     ap.add_argument("--dur", type=float, default=3.0)
+    ap.add_argument("--troca", action="store_true", help="grava cena_final.mp4 na PASTA e troca os últimos 3 s do upload.mp4")
     a = ap.parse_args()
     cfg = CF.config_da_pasta(a.pasta, a.tema)
     cfg.update({"estilo": a.estilo, "produto": a.produto})
@@ -270,6 +296,11 @@ def main():
     CF.grava(fr, mp4)
     CF.folha(fr, os.path.join(a.saida, a.nome + "_prev.jpg"), idx=[0, 30, 50, 62, 66, 70, 76, 84], cols=4)
     print(mp4)
+    if a.troca:
+        alvo = os.path.join(a.pasta, "cena_final.mp4")
+        if os.path.abspath(alvo) != os.path.abspath(mp4):
+            import shutil; shutil.copy(mp4, alvo)
+        print("upload.mp4:", CF.troca_no_upload(a.pasta, alvo, a.dur), "bytes")
 
 
 if __name__ == "__main__":
