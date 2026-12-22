@@ -1,0 +1,986 @@
+{
+ "pilar": "C",
+ "duracao_s": 28.67,
+ "estilo": "pipopop",
+ "legenda_cores": {
+  "ativa": "#FFD65A",
+  "base": "#FFFFFF",
+  "contorno": "#070B1C"
+ },
+ "nota": "cenas pintadas por código (cine.py e render.py desta pasta); tempos reais do timing.json",
+ "cast": [
+  {
+   "id": "moradora",
+   "nome": "Moradora (figura genérica, de costas)",
+   "especie": "humano",
+   "idade": "adulto",
+   "escala_base": 1.05,
+   "roupa": "casaco vinho, saia azul, coque",
+   "folha_poses": "kit2d/poses.py"
+  },
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, aro de luz",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "cenas_grandiosas_s": [
+  0.0,
+  12.59
+ ],
+ "trechos": [
+  {
+   "id": "T1",
+   "inicio": 0,
+   "fim": 3.12,
+   "fala": "Lua com anel no seu céu: amanhã chove?",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.52
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "noite de Lua cheia, luz fria de cima, cidade quente ao fundo",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "céu em camadas, noite"
+    },
+    {
+     "id": "predios",
+     "tipo": "objeto",
+     "escala": 2.2,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "prédios ao longe"
+    },
+    {
+     "id": "mureta",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.99
+     },
+     "estado": "mureta de blocos com tampo claro"
+    },
+    {
+     "id": "caixa_dagua",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.74
+     },
+     "estado": "caixa de água azul sobre a base"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.787
+     },
+     "pose": "sentada na mureta, aro de luz sobre a cabeça",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera"
+    },
+    {
+     "id": "moradora",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.985
+     },
+     "pose": "de costas; ergue o braço e aponta o anel",
+     "expressao": "de costas, curiosa",
+     "olhar": "lua"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "anel de 22 graus aceso em volta da Lua"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "LUA COM ANEL",
+      "en": "RING AROUND THE MOON"
+     },
+     "em": 0,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.078
+     }
+    },
+    {
+     "texto": {
+      "pt": "= CHUVA AMANHÃ?",
+      "en": "= RAIN TOMORROW?"
+     },
+     "em": 0,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 0.3
+    }
+   ],
+   "liga_com": "a pergunta do ditado, com o anel já no céu no quadro 0",
+   "foco_espectador": "o anel em volta da Lua",
+   "pipo": {
+    "onde": "sentada na mureta, à direita",
+    "reacao": "já está com um aro de luz igual ao da Lua"
+   },
+   "legenda": {
+    "y": 0.56,
+    "motivo": "espaço vazio entre o anel e a cabeça da moradora"
+   }
+  },
+  {
+   "id": "T2",
+   "inicio": 3.12,
+   "fim": 11.59,
+   "fala": "Antes: o anel é feito de quê?",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.12,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "noite, só a luz da Lua",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "céu com véu de nuvem"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.38
+     },
+     "estado": "anel vira relógio: a borda amarela gasta em 1 s"
+    },
+    {
+     "id": "opcao_a",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.57
+     },
+     "estado": "cartão A poeira"
+    },
+    {
+     "id": "opcao_b",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.64
+     },
+     "estado": "cartão B gelo"
+    },
+    {
+     "id": "opcao_c",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.71
+     },
+     "estado": "cartão C reflexo do mar"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O ANEL É FEITO DE QUÊ?",
+      "en": "WHAT IS THE RING MADE OF?"
+     },
+     "em": 3.22,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.078
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 5.52
+    },
+    {
+     "som": "pop",
+     "em": 7.23
+    },
+    {
+     "som": "pop",
+     "em": 9.07
+    }
+   ],
+   "liga_com": "3 opções entram na palavra; o anel conta o tempo",
+   "foco_espectador": "as opções",
+   "pipo": {
+    "onde": "fora de quadro",
+    "reacao": "não aparece"
+   },
+   "legenda": {
+    "y": 0.765
+   }
+  },
+  {
+   "id": "T3",
+   "inicio": 11.59,
+   "fim": 15.84,
+   "fala": "É gelo: cristais de seis lados",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "parada",
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "Lua no alto à direita, acima das nuvens",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "noite acima das nuvens"
+    },
+    {
+     "id": "mar_de_nuvens",
+     "tipo": "cenario",
+     "escala": 1.4,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "topo das nuvens baixas"
+    },
+    {
+     "id": "cristais_fundo",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "cristais desfocados"
+    },
+    {
+     "id": "cristais",
+     "tipo": "objeto",
+     "escala": 0.35,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.12,
+      "y": 0.7
+     },
+     "estado": "cristais hexagonais caindo e girando"
+    },
+    {
+     "id": "cristal_principal",
+     "tipo": "objeto",
+     "escala": 0.75,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "prisma hexagonal girando"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "É GELO",
+      "en": "ICE"
+     },
+     "em": 11.64,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.086
+     }
+    },
+    {
+     "texto": {
+      "pt": "+ de 5 km de altura",
+      "en": "over 3 miles up"
+     },
+     "em": 13.88,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.63
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "plim",
+     "em": 11.59
+    }
+   ],
+   "liga_com": "gelo = cristal de seis lados, altura contada na palavra",
+   "foco_espectador": "o cristal grande",
+   "pipo": {
+    "onde": "fora de quadro",
+    "reacao": "não aparece"
+   },
+   "legenda": {
+    "y": 0.76
+   }
+  },
+  {
+   "id": "T4",
+   "inicio": 15.84,
+   "fim": 19.19,
+   "fala": "Cada um desvia a luz uns",
+   "enquadramento": "close",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.03,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "escuro, só o raio aceso",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "noite"
+    },
+    {
+     "id": "prisma",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.46,
+      "y": 0.52
+     },
+     "estado": "cristal em corte, parado, com espessura"
+    },
+    {
+     "id": "raio",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "raio entra do alto, atravessa e sai desviado, vermelho por dentro"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "o anel nasce da soma dos cristais"
+    },
+    {
+     "id": "arte_halo",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "quadro da estampa HALO: o anel do desenho casa com o anel do céu"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "22°",
+      "en": "22°"
+     },
+     "em": 16.74,
+     "posicao": {
+      "x": 0.81,
+      "y": 0.63
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "brilho",
+     "em": 18.241000000000003
+    }
+   ],
+   "liga_com": "desvio de 22 graus desenhado com a conta real (n = 1,31)",
+   "foco_espectador": "o ângulo amarelo",
+   "pipo": {
+    "onde": "fora de quadro",
+    "reacao": "não aparece"
+   },
+   "legenda": {
+    "y": 0.72
+   }
+  },
+  {
+   "id": "T5",
+   "inicio": 19.19,
+   "fim": 22.68,
+   "fala": "E essa nuvem de gelo costuma",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "pan",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "noite, relâmpago dentro da nuvem",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "noite"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.3
+     },
+     "estado": "anel pequeno"
+    },
+    {
+     "id": "veu_de_gelo",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.27
+     },
+     "estado": "nuvem alta e fina avançando"
+    },
+    {
+     "id": "chuva",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "meio",
+     "camada": 4,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.82
+     },
+     "estado": "chuva sob a frente"
+    },
+    {
+     "id": "frente_fria",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "meio",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "nuvem de tempestade entrando pela direita"
+    },
+    {
+     "id": "morros",
+     "tipo": "cenario",
+     "escala": 0.8,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.99
+     },
+     "estado": "morros e casa com janela acesa"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NUVEM DE GELO",
+      "en": "ICE CLOUD"
+     },
+     "em": 19.69,
+     "posicao": {
+      "x": 0.28,
+      "y": 0.112
+     }
+    },
+    {
+     "texto": {
+      "pt": "FRENTE FRIA",
+      "en": "COLD FRONT"
+     },
+     "em": 21.61,
+     "posicao": {
+      "x": 0.73,
+      "y": 0.172
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "trovao",
+     "em": 21.240000000000002
+    }
+   ],
+   "liga_com": "a nuvem fina chega primeiro, a tempestade vem atrás",
+   "foco_espectador": "a ordem das nuvens",
+   "pipo": {
+    "onde": "fora de quadro",
+    "reacao": "não aparece"
+   },
+   "legenda": {
+    "y": 0.68
+   }
+  },
+  {
+   "id": "T6",
+   "inicio": 22.68,
+   "fim": 25.62,
+   "fala": "Costuma: às vezes não cai uma",
+   "enquadramento": "medio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.1,
+     "x": 0.43,
+     "y": 0.74
+    },
+    "para": {
+     "zoom": 1.17,
+     "x": 0.43,
+     "y": 0.74
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "manhã seca, Sol baixo",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "céu em camadas, manhã"
+    },
+    {
+     "id": "predios",
+     "tipo": "objeto",
+     "escala": 2.2,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "prédios ao longe"
+    },
+    {
+     "id": "mureta",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.99
+     },
+     "estado": "mureta de blocos com tampo claro"
+    },
+    {
+     "id": "caixa_dagua",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.74
+     },
+     "estado": "caixa de água azul sobre a base"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.787
+     },
+     "pose": "sentada na mureta, sem o aro",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera"
+    },
+    {
+     "id": "moradora",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.985
+     },
+     "pose": "guarda-chuva aberto, mão estendida esperando a gota",
+     "expressao": "de costas, curiosa",
+     "olhar": "lua"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NO DIA SEGUINTE",
+      "en": "THE NEXT DAY"
+     },
+     "em": 22.73,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.083
+     }
+    },
+    {
+     "texto": {
+      "pt": "nem uma gota",
+      "en": "not a drop"
+     },
+     "em": 24.58,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.128
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "pop",
+     "em": 22.68
+    }
+   ],
+   "liga_com": "o contraexemplo: dia seguinte seco",
+   "foco_espectador": "a mão vazia",
+   "pipo": {
+    "onde": "sentada na mureta",
+    "reacao": "olha para a câmera, desconfiada"
+   },
+   "legenda": {
+    "y": 0.52,
+    "motivo": "céu vazio acima do guarda-chuva"
+   }
+  },
+  {
+   "id": "T7",
+   "inicio": 25.62,
+   "fim": 28.67,
+   "fala": "É pista, não promessa. Então:",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.22,
+     "x": 0.5,
+     "y": 0.52
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.52
+    }
+   },
+   "lugar": "laje_noite",
+   "lugar_novo_motivo": "o halo pede céu aberto visto de casa; a biblioteca não tem laje com céu em tela cheia",
+   "luz": "a mesma noite do T1",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 3.4,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "céu em camadas, noite"
+    },
+    {
+     "id": "predios",
+     "tipo": "objeto",
+     "escala": 2.2,
+     "plano": "fundo",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "prédios ao longe"
+    },
+    {
+     "id": "mureta",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.99
+     },
+     "estado": "mureta de blocos com tampo claro"
+    },
+    {
+     "id": "caixa_dagua",
+     "tipo": "objeto",
+     "escala": 0.55,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.92,
+      "y": 0.74
+     },
+     "estado": "caixa de água azul sobre a base"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.7,
+      "y": 0.787
+     },
+     "pose": "sentada na mureta, aro de volta; pula e pisca",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera"
+    },
+    {
+     "id": "moradora",
+     "tipo": "personagem",
+     "escala": 1.05,
+     "plano": "frente",
+     "camada": 7,
+     "posicao": {
+      "x": 0.32,
+      "y": 0.985
+     },
+     "pose": "de costas, olhando o anel",
+     "expressao": "de costas, curiosa",
+     "olhar": "lua"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.42
+     },
+     "estado": "anel aceso"
+    }
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "PISTA",
+      "en": "A CLUE"
+     },
+     "em": 25.77,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.078
+     }
+    },
+    {
+     "texto": {
+      "pt": "LUA COM ANEL",
+      "en": "RING AROUND THE MOON"
+     },
+     "em": 27.91,
+     "posicao": {
+      "x": 0.38,
+      "y": 0.078
+     }
+    },
+    {
+     "texto": {
+      "pt": "= CHUVA AMANHÃ?",
+      "en": "= RAIN TOMORROW?"
+     },
+     "em": 27.91,
+     "posicao": {
+      "x": 0.34,
+      "y": 0.12
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "som": "estouro",
+     "em": 27.91
+    }
+   ],
+   "liga_com": "fecha a resposta e emenda na pergunta do começo",
+   "foco_espectador": "PISTA, depois a pergunta",
+   "pipo": {
+    "onde": "sentada na mureta, à direita",
+    "reacao": "orgulhosa do aro",
+    "gesto_final": "o aro da Lua reaparece na cabeça dela; `pula` + `pisca` para a câmera"
+   },
+   "legenda": {
+    "y": 0.56,
+    "motivo": "espaço vazio entre o anel e a cabeça da moradora"
+   },
+   "loop": {
+    "volta_para": "T1",
+    "como": "mesma laje, mesma câmera (1,10) e mesmo céu do quadro 0; Então: emenda em Lua com anel no seu céu"
+   }
+  }
+ ]
+}

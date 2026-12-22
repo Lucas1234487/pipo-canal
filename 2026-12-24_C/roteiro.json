@@ -1,0 +1,105 @@
+{
+ "lang": "pt",
+ "pilar": "C",
+ "abertura": "A2",
+ "formato": "quiz_abc",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "voz_motivo": "narrador fixo do canal, tom calmo de noite",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "estilo": "pipopop",
+ "estilo_motivo": "céu pintado por código com luz, grão e profundidade; a Pipo mantém o desenho dela",
+ "acessorio_pipo": "nenhum",
+ "lugar": "laje de casa à noite, com o céu aberto",
+ "titulo": "Lua com anel: chove amanhã?",
+ "titulo_en": "Ring around the Moon: rain tomorrow?",
+ "template_titulo": "nenhum",
+ "tema": "'Lua com anel, chuva vem aí': mito ou verdade? O halo de 22 graus, feito por cristais de gelo de nuvem alta. Quiz ABC em loop.",
+ "angulo": "o ditado tem um pedaço de verdade; a surpresa é que o anel é gelo, e que ele é pista, não previsão",
+ "motor_gancho": "pergunta sobre o ditado que a família repete; o quiz segura; a resposta sobre a chuva só sai no fim",
+ "hashtags": [
+  "#shorts",
+  "#PipoPop",
+  "#Lua",
+  "#Ciência",
+  "#Curiosidades"
+ ],
+ "pauta": {
+  "tema": "halo lunar e o ditado da chuva (aval 2026-12-24, EXTRA)",
+  "genero": "myth-busting",
+  "tendencia": {
+   "fonte": "aval 2026-12-24; semana da maior superlua em quase 9 anos (longo de 23/12)",
+   "sinal": "o canal e a imprensa mandam todo mundo olhar para a Lua nesta semana; pesquisado em 22/12/2026"
+  },
+  "prova_crenca": {
+   "tipo": "ditado popular em português",
+   "fonte": "ParemioRom (Universidade de Barcelona): 'Circo à volta da lua é sinal certo de chuva'",
+   "link": "https://stel2.ub.edu/paremio-rom/en/proverbs/circo-%C3%A0-volta-da-lua-%C3%A9-sinal-certo-de-chuva"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": null,
+  "pra_quem": "quem ouviu da avó que Lua com anel traz chuva",
+  "pra_quem_manda": "a mãe ou o tio que olha o céu e avisa que vai chover",
+  "pedido_pipo": "na mureta, a Pipo olha o anel da Lua, percebe um aro de luz em cima da própria cabeça e olha para a câmera, orgulhosa; tela: 'CHOVE AMANHÃ?'",
+  "detalhe_rever": "no 1º quadro a Pipo já está com um aro de luz pequeno em cima da cabeça, igual ao da Lua"
+ },
+ "story_loop": [
+  {
+   "em_jogo": "acreditar ou não no ditado de casa",
+   "grande_pergunta": "Lua com anel quer dizer chuva amanhã?",
+   "finta": "o anel é gelo e chega antes da frente fria: parece que o ditado acertou",
+   "novo_gancho": "só que às vezes não cai uma gota: é pista, não promessa"
+  }
+ ],
+ "loop": [
+  "Então:",
+  "Lua com anel no seu céu: amanhã chove?"
+ ],
+ "tela_final": "CHOVE AMANHÃ?",
+ "lines": [
+  {
+   "text": "Lua com anel no seu céu: amanhã chove?",
+   "pause": 0.45
+  },
+  {
+   "text": "Antes: o anel é feito de quê?",
+   "pause": 0.25
+  },
+  {
+   "text": "A, poeira. B, gelo. C, reflexo do mar.",
+   "pause": 1.15
+  },
+  {
+   "text": "É gelo: cristais de seis lados, a mais de cinco quilômetros do chão.",
+   "pause": 0.3
+  },
+  {
+   "text": "Cada um desvia a luz uns vinte e dois graus.",
+   "pause": 1.0
+  },
+  {
+   "text": "E essa nuvem de gelo costuma chegar antes da frente fria.",
+   "pause": 0.35
+  },
+  {
+   "text": "Costuma: às vezes não cai uma gota.",
+   "pause": 0.4
+  },
+  {
+   "text": "É pista, não promessa. Então:",
+   "pause": 0.12
+  }
+ ]
+}
