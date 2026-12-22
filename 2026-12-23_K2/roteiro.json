@@ -1,0 +1,73 @@
+{
+ "lang": "pt",
+ "formato": "9:16",
+ "corte_de": "2026-12-23_LD",
+ "corte_id": "K2",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "lead": 0.15,
+ "titulo": "Lua gigante no horizonte? Teste da unha",
+ "tema": "A Lua parece enorme ao nascer, em qualquer Lua cheia: é ilusão (o cérebro); o teste do dedo/unha na hora que nasce e horas depois, no alto, mostra o mesmo tamanho.",
+ "hashtags": [
+  "#PipoPop",
+  "#Superlua",
+  "#Lua",
+  "#Astronomia",
+  "#Espaço"
+ ],
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": "nenhum",
+  "pra_quem_manda": "quem jura que a Lua nasce gigante",
+  "pedido_pipo": "a Pipo aparece pequena no fim e aponta pro céu, sem pedir nada (a chamada é do narrador)",
+  "detalhe_rever": "a Lua no horizonte e depois lá no alto: mesmo tamanho (TESTE 1 e TESTE 2)"
+ },
+ "lines": [
+  {
+   "text": "A Lua não cresce quando nasce.",
+   "fala": "abertura própria"
+  },
+  {
+   "text": "Então por que tanta gente vai jurar que hoje a Lua nasceu gigante?",
+   "trecho_longo": "C1T12"
+  },
+  {
+   "text": "Porque logo que ela nasce, perto dos prédios e das árvores, ela parece enorme mesmo.",
+   "trecho_longo": "C1T13"
+  },
+  {
+   "text": "E isso acontece em qualquer Lua cheia. É uma ilusão. Quem aumenta a Lua é o seu cérebro.",
+   "trecho_longo": "C1T14",
+   "tela": {
+    "pt": "ILUSÃO"
+   }
+  },
+  {
+   "text": "Dá pra testar. Quando ela nascer, estica o braço e compara a Lua com a unha do dedo.",
+   "trecho_longo": "C1T15",
+   "tela": {
+    "pt": "TESTE 1: NO HORIZONTE"
+   }
+  },
+  {
+   "text": "Horas depois, com ela no alto, faz de novo. O tamanho é o mesmo.",
+   "trecho_longo": "C1T16",
+   "tela": {
+    "pt": "TESTE 2: NO ALTO"
+   }
+  }
+ ],
+ "cena_final": {
+  "dur_s": 3,
+  "chamada": "siga",
+  "fala": "Siga o PipoPop pra olhar pro céu com outros olhos.",
+  "tela": "Siga o PipoPop",
+  "fala_fb": "Siga o PipoPop pra olhar pro céu com outros olhos."
+ },
+ "fonte_trecho": {
+  "longo": "2026-12-23_LD",
+  "de": "C1T12",
+  "ate": "C1T16"
+ }
+}
