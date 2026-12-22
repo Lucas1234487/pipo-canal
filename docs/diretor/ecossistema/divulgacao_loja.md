@@ -13,14 +13,16 @@ Pedido do Lucas (22/12, 11:52): "monta o calendário, posts de merchan mesmo, le
 ## Semana de 21 a 27/12
 | Dia | Hora | Rede | Peça | Estado |
 |---|---|---|---|---|
-| qui 24/12 | 19h30 | IG + FB story | story_02_enquete ("qual é a sua aura?", com adesivo de enquete AURA/HALO/HÉLIO/LUZ) | pronto, espera ok |
+| qui 24/12 | 19h30 | IG + FB story | story_02_enquete ("qual é a sua aura?", com adesivo de enquete AURA/HALO/HÉLIO/LUZ) | agendado no Buffer em 22/12 (IG e FB); adesivo pelo app |
 | sex 25/12 | 11h00 | YouTube + IG + FB | longo "Aura: de Hélio ao meme" (as 4 estampas aparecem como cena) | produção |
-| sex 25/12 | 19h30 | IG + FB feed | carrossel DROP 001: post_01 a post_06 | pronto, espera ok |
-| sex 25/12 | 19h35 | IG + FB story | story_01_no_ar e story_03_link_na_bio (adesivo de link para a loja) | pronto, espera ok |
+| sex 25/12 | 19h30 | IG + FB feed | carrossel DROP 001: post_01 a post_06 | agendado no Buffer em 22/12 (IG e FB), legenda abaixo |
+| sex 25/12 | 19h30 | IG + FB story | story_01_no_ar e story_03_link_na_bio (adesivo de link para a loja) | agendado no Buffer em 22/12: no IG um story de 2 telas; no FB dois stories (o FB aceita 1 imagem por story) |
 | dom 27/12 | 19h30 | IG + FB story | repost do carrossel + caixinha "qual você usaria?" | a fazer |
 
+Atenção: no plano grátis do Buffer cada rede aceita até 10 agendados. Em 22/12 o FB ficou com 10, o IG com 9 e o YouTube com 7.
+
 ## Próximos drops
-- DROP 002 · COLEÇÃO SUPERLUA (THEIA em camiseta, moletom e caneca): no dia seguinte à aprovação da Uma Penca, carrossel de 4 (capa, camiseta, moletom, caneca) e 2 stories. Artes geradas pelo mesmo código depois da aprovação.
+- DROP 002 · COLEÇÃO SUPERLUA (THEIA em camiseta, moletom e caneca, ativas na Uma Penca desde 22/12): artes a fazer, data a propor ao Lucas fora da semana do DROP 001 (máximo 2 posts de loja por semana); carrossel de 4 (capa, camiseta, moletom, caneca) e 2 stories. Artes geradas pelo mesmo código depois da aprovação.
 - E-BOOK "Aura +1000": post de capa + story quando a Amazon puser à venda.
 - A partir daí, 1 drop por longo com estampa, no dia do longo ou no seguinte.
 
