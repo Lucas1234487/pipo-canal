@@ -1,0 +1,41 @@
+# Os 10 dias que nunca existiram
+
+**Curta cinematográfico, domingo 27/12, 11:00.** O papa apagou dez dias do calendário em 1582, e quase ninguém percebeu que isso já tinha acontecido antes, de outros jeitos.
+Do Senado romano à meia-noite do Ano-Novo: quem decidiu que o ano acaba no dia 31 de dezembro?
+
+## 0. A noite de quatro de outubro
+*Na tela: Uma vela no escuro. Ela apaga e a tela fica preta. Amanhece sobre os telhados. Retrato de Teresa de Ávila. Estrelas girando, fogos ao longe.*
+
+Quatro de outubro de mil quinhentos e oitenta e dois. Uma quinta-feira comum. Em Roma, em Madri, em Lisboa, as pessoas apagam a vela e vão dormir. Quando acordam, é sexta-feira. Quinze de outubro. Ninguém dormiu demais. Dez dias foram apagados do calendário, por ordem do papa. Nesses lugares, ninguém nasceu no dia sete. Ninguém morreu no dia dez. Esses dias não existiram. Numa cidade pequena da Espanha, uma freira morreu justamente naquela noite. Santa Teresa de Ávila. A noite de quatro para quinze de outubro. Todo fim de ano, o mundo inteiro espera uma meia-noite. E alguém sempre promete: esse vai ser o meu ano. Só que essa meia-noite também foi escolhida por alguém. Quem decidiu que o ano acaba no dia trinta e um de dezembro?
+
+## 1. O ano que começava em março
+*Na tela: Ruínas romanas ao sol baixo, campo florindo, neve e névoa no inverno sem nome. O rosto duplo de Jano.*
+
+Comece pelos nomes. Setembro vem de sete. Outubro, de oito. Novembro, de nove. Dezembro, de dez. Agora conte nos dedos. Dezembro é o mês doze. A conta não fecha porque o começo mudou de lugar. O ano romano mais antigo abria em março. Fazia sentido. Em março, o frio vai embora da Itália. Os campos acordam. Os exércitos também. O mês leva o nome de Marte, o deus da guerra. A tradição conta que esse primeiro calendário tinha só dez meses. Trezentos e quatro dias. E o resto? O resto era inverno. Um pedaço do ano sem nome de mês, esperando a terra descongelar. Depois vieram janeiro e fevereiro, pra tapar o buraco. A lenda dá o crédito a um rei, Numa Pompílio. Janeiro ganhou o nome de Jano, o deus das portas. Um rosto olha pra trás. O outro olha pra frente. É um bom nome pra um começo. Só que os homens que governavam Roma tomavam posse em março. Faltava um empurrão. Ele veio de uma briga por causa de um muro.
+
+## 2. Um muro na Hispânia
+*Na tela: Planalto da Espanha, pedra sobre pedra, legiões em gravura, nuvens de tempestade correndo.*
+
+Ano cento e cinquenta e quatro antes de Cristo. No interior da atual Espanha, uma cidade chamada Segeda resolve erguer uma muralha. Roma manda parar. Segeda responde que o acordo proibia cidade nova, e não muro novo. Roma escolhe a guerra. E esbarra num problema de agenda. O homem que ia comandar o exército era o novo cônsul. E cônsul só assumia em quinze de março. Até juntar a tropa e chegar à Hispânia, boa parte do ano já teria ido embora. O Senado fez o que governos costumam fazer quando a regra atrapalha. Mudou a regra. A partir de cento e cinquenta e três antes de Cristo, os cônsules passaram a assumir em primeiro de janeiro. O Sol não teve nada com isso. Nem a Lua. O começo do ano andou por causa da pressa de uma guerra. E o cônsul apressado? Perdeu feio. A derrota caiu no dia da festa de Vulcano, e os romanos passaram a evitar batalha naquela data. Janeiro ficou. Mas o calendário de Roma tinha um defeito pior. E gente poderosa gostava dele.
+
+## 3. O ano da confusão
+*Na tela: Mármore de sacerdotes e de Júlio César, o Nilo ao entardecer, um inverno que não acaba.*
+
+O ano romano tinha trezentos e cinquenta e cinco dias. Faltavam dez pra acompanhar o Sol. Pra compensar, de tempos em tempos entrava um mês extra. Quem decidia quando eram os sacerdotes. E sacerdote, em Roma, era político. Um mês a mais era um mês a mais no poder. Autores antigos contam que o mês extra virou favor. Esticava o mandato dos amigos e encurtava o dos inimigos. Quando Júlio César chegou ao topo, o calendário dizia uma estação. A janela mostrava outra. César conhecia o Egito, onde o ano seguia o Sol. Consultou um astrônomo chamado Sosígenes e mandou consertar tudo de uma vez. Só que, pra começar certo, era preciso pagar a dívida inteira num ano só. O ano quarenta e seis antes de Cristo teve quatrocentos e quarenta e cinco dias. Ficou conhecido como o ano da confusão. Imagine esperar o ano novo, e o ano não acabar. Até que, em primeiro de janeiro de quarenta e cinco antes de Cristo, nasceu um calendário novo. Trezentos e sessenta e cinco dias, e um dia a mais a cada quatro anos. É quase o que está na sua parede. Quase. Sobrou um erro de onze minutos.
+
+## 4. Onze minutos
+*Na tela: Café soltando fumaça, engrenagens, igrejas com raios de luz, manuscritos, a assinatura da bula.*
+
+O ano de César era onze minutos mais longo que o ano do Sol. Onze minutos é o tempo de um café. Mas o café de todo ano vira um dia inteiro a cada cento e vinte e oito anos. O império caiu, os reinos trocaram de dono, e o erro continuou andando. Nesse caminho, até o primeiro de janeiro se perdeu. Na Europa medieval, cada lugar abria o ano quando queria. Uns, no Natal. Outros, em vinte e cinco de março. Outros, na Páscoa, que nem tem dia fixo. Dava pra viajar de uma cidade a outra e trocar de ano no caminho. Na França, quem acabou com isso foi um rei de catorze anos. Em mil quinhentos e sessenta e quatro, Carlos Nono mandou o ano começar em primeiro de janeiro no reino inteiro. A Igreja tinha outra preocupação: a Páscoa. A data depende do começo da primavera europeia. No papel, ela chegava em vinte e um de março. No céu, já chegava no dia onze. Dez dias de diferença entre o papel e o céu. A solução saiu da cabeça de um médico da Calábria, Luigi Lilio. Ele morreu antes de ver o resultado. Cortar três anos bissextos a cada quatrocentos anos. E, pra acertar o passado, apagar dez dias de uma vez. O papa Gregório Treze assinou. E a ordem lembrou até de quem devia. Conta com data marcada ganhava dez dias a mais. Foi assim que a quinta-feira, quatro, virou sexta-feira, quinze. A semana nem percebeu. Só tinha um detalhe. O papa não mandava em todo mundo.
+
+## 5. Devolvam os nossos dias
+*Na tela: Neve na Suécia, névoa inglesa, a cena de Hogarth com a câmera descendo até o cartaz no chão, São Petersburgo.*
+
+Por mais de cem anos, cruzar uma fronteira na Europa podia ser uma viagem no tempo. Você saía no dia primeiro e chegava no dia onze. A Suécia quis mudar aos poucos e se perdeu no meio de uma guerra. Pra voltar atrás, precisou de um dia que quase ninguém mais teve. Trinta de fevereiro de mil setecentos e doze. A Inglaterra resistiu até mil setecentos e cinquenta e dois. Lá, depois do dois de setembro veio o catorze. E daqui sai a cena mais famosa dessa história. A multidão na rua, furiosa, gritando: devolvam os nossos onze dias. Está em muito livro. E quase com certeza nunca aconteceu. A prova famosa é esta cena de William Hogarth. Repare no cartaz, no chão. Ele pede os onze dias de volta. Era uma sátira de campanha eleitoral. A piada virou notícia. A notícia virou história. Os historiadores procuraram os motins nos registros da época e não acharam. A Rússia só trocou em mil novecentos e dezoito. Por isso a Revolução de Outubro faz aniversário em novembro. O calendário que hoje parece tão natural quanto a chuva levou séculos pra ser aceito. País por país. E ele ainda erra. Um dia a cada três mil anos, mais ou menos. Esse, a gente deixa pra depois.
+
+## 6. Meia-noite
+*Na tela: Noite, multidão, fogos. Silêncio. A Terra vista do espaço com o Sol nascendo na borda.*
+
+Então, quem decidiu que o ano acaba em trinta e um de dezembro? Um Senado com pressa de guerrear. Um general que acertou as contas com o Sol. Um rei de catorze anos. Um papa preocupado com a Páscoa. E dezenas de governos que assinaram embaixo, cada um no seu tempo. Nessa noite, nenhuma estação começa. Não é a noite mais longa, nem a mais curta. Lá em cima, é uma noite qualquer. A linha, fomos nós que riscamos. Tem povo que vira o ano na lua nova. Tem povo que vira na primavera. Mas, nessa meia-noite, quase todo mundo combinou de recomeçar na mesma hora. Em mil quinhentos e oitenta e dois, dez dias sumiram, e ninguém pôde fazer nada com eles. Este ano ainda tem alguns. Esses existem.
+
+*Tela final, sem fala: E a semana, por que tem sete dias?*
