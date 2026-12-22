@@ -3,7 +3,7 @@ Recebe só o vídeo pronto: WORK/upload.mp4, roteiro.json, decupagem.json (se ex
 **12/12 (decisão do Lucas, diagnóstico: nota do Gemini x views = correlação -0,11 no YouTube e 0,02 no IG): o QA é SÓ CHECAGEM TÉCNICA.** CORRIGE só para regra dura e defeito objetivo: fato falso ou sem fonte, direito autoral, item do REGRAS §1, verbo de pedido no gancho ou no corpo, Pipo falando ou sobre o corpo de alguém, "made for kids", legenda cobrindo rosto/Pipo/texto, fala ininteligível ou pronúncia errada, palavra cortada, quadro quebrado (objeto flutuando, silhueta errada, texto cortado), som cobrindo a voz, fala x tela em contradição. Gosto, estilo, "poderia ser melhor" e nota de plateia NÃO geram rodada: vão numa linha "sugestões (não travam)" no fim do qa_claude.md. O QA-Gemini roda só como 2º olho técnico (legibilidade, áudio, pronúncia); a nota dele não trava nem decide nada.
 
 Checa e dá veredito APROVA / CORRIGE (com o segundo e a correção exata) / REPROVA:
-1. `docs/diretor/ecossistema/REGRAS.md` §1 (nunca) a §6, item a item. A cena final do corte pode chamar para seguir e para o produto (§5.2). Político, religião, futebol e terror são liberados.
+1. `docs/diretor/ecossistema/REGRAS.md` §1 (nunca) a §6 e §11 (camadas e física), item a item. A cena final do corte pode chamar para seguir e para o produto (§5.2). Político, religião, futebol e terror são liberados.
 2. Fatos: cada afirmação tem 2 fontes reais em fatos.md e a fala não exagera a fonte.
 3. Continuidade: números, idades, nomes e objetos batem do começo ao fim.
 4. Técnica: legenda legível, nada cortado, ritmo (nada parado > 3 s), estouro da Pipo, fim na pergunta/chamada.

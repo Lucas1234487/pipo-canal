@@ -11,6 +11,8 @@ Leia só: o brief; `docs/sistema/specs/G3_producao.md`; `docs/sistema/specs/O2_c
 
 Longo (16:9, 480 a 630 s): siga `docs/sistema/longos/README.md`; os limites de 720x1280 e 3,8 MB abaixo são só do short. Todo vídeo tem no mínimo 1 estampa saída de um frame dele (`meta.cena_estampa_s`, REGRAS §8.2). Tudo nasce em português; o inglês é só a faixa de áudio.
 
+Camadas e animação (REGRAS §11): siga `docs/sistema/animacao_receita.md` e grave `WORK/camadas_produtor.json`. A cena final do corte é `kit2d/cena_final_v2.py --estilo charmosa --troca` (§5.5).
+
 Faça (comandos da raiz do repo, WORK = a pasta do brief):
 1. `bash kit/setup.sh` uma vez; se o ambiente não for Linux com as dependências, pare e diga ao gerente (não improvise instalação no PC do Lucas).
 2. cenas.json a partir do roteiro.json (a Pipo aparece e ESTOURA; transição a cada 2-3 s; som em toda entrada). Reaproveite geradores de cena da fila em vez de escrever do zero.
