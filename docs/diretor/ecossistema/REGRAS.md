@@ -49,6 +49,8 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 11. O encerramento do longo (2 últimas falas) pode pedir curtir, seguir e comentar (22 e 23/12). A cena é a mesma peça adaptada ao tom de cada vídeo, com animação caprichada. No Facebook, sem "curte". [T contrato_roteiro FECHO_LONGO] Cena padrão aprovada em 23/12: "O balão vazio" (Pipo muda, coração, letras que seguem, balão com 3 milhos), modular por tema: `cinema` no cinematográfico, `serio` em história e mito, `papel` nos mais simples, `3d` nos 3D.
 12. Capa: a estética é uma só (impacto, cor viva, textura, recorte, contraste, marca pequena), a composição muda com o vídeo. "Uma palavra + rosto com X" foi a do 27/12 e não é padrão (23/12). [D]
 13. Antes de renderizar um longo novo, o Lucas vê um piloto com trechos de partes diferentes, não só o começo (23/12). [D]
+14. Todo longo, mesmo o de imagem real, tem animação nossa no INÍCIO e na parte MAIS IMPACTANTE, que são os trechos que viram short (23/12, 19h17: "não ela inteiro, mas o início e a parte mais impactando pra pipo estourar"). O resto pode seguir em outra técnica. Cada uma dessas cenas é renderizada também em 9:16. [D]
+15. Render pesado vai no GitHub Actions (repo público, sem custo): 1 job por plano ou fatia, branch de render próprio, sem segredo no workflow. Modelo: branch render-l3. [D]
 
 ## 5. Corte (short que sai do longo)
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
