@@ -1,5 +1,5 @@
 """Capítulos 0 a 3."""
-from base import *
+from base import *; from base import _png
 def linha(c, pts, w, col): c.move_to(*pts[0]); [c.line_to(*p) for p in pts[1:]]; c.set_line_width(w); c.set_source_rgba(*col); c.stroke()
 # ================= heroi: busto coroado em 3D
 def heroi(t, u, luz=1., z=1.12, x=1010, y=640, rk=.55, fr=None, quente=1.):
@@ -156,8 +156,19 @@ def palco(t, cx=960, k=.30, col=OURO):
 def placar1(t, d):
     f = palco(t, 960); x = mix(620, 960, eob(t / 2.4, 0) if t < 2.4 else 1); an = t < 2.2; p = passo(t * 5.0, .34) if an else dict(bE=(-.16, .1), bD=(.16, -.1)); q = eio((t - 1.9) / 1.); f += raios(t, 960, 420, OURO, .55 * q, 130, 700, 9)
     a, _ = silhueta(lambda c: pessoa(c, x, 868, 560, casaco=.5 + .5 * math.sin(t * 3.2), cab=.0, **p), (.02, .022, .03), (-.5, 1), OURO, 1.); over(f, a); mil(f, "+1000", 1370, 420, 150, t - 2.2); return poeira(f, t, .6)
+def tapete(c, x=1000, y0=858, y1=930, w0=300, w1=372):
+    """Tapete azul-petróleo em perspectiva, com listras claras, barra e franja nas pontas."""
+    P = lambda u, v: (x + u * mix(w0, w1, v), mix(y0, y1, v))
+    def faixa(u0, u1, v0, v1, col): c.move_to(*P(u0, v0)); c.line_to(*P(u1, v0)); c.line_to(*P(u1, v1)); c.line_to(*P(u0, v1)); c.close_path(); c.set_source_rgb(*col); c.fill()
+    c.set_line_width(3); c.set_source_rgb(.86, .82, .70)
+    for s in (-1, 1):
+        for k in range(15): v = (k + .5) / 15; c.move_to(*P(s, v)); c.line_to(P(s, v)[0] + s * (20 + 7 * v), P(s, v)[1] + 3 * math.sin(k * 2.1)); c.stroke()
+    faixa(-1, 1, 0, 1, (.04, .36, .40))
+    for u in (-.90, -.74, -.40, .40, .74, .90): faixa(u - .028, u + .028, 0, 1, (.88, .84, .72))
+    for u in (-.57, .57, 0): faixa(u - .055, u + .055, 0, 1, (.10, .55, .58))
+    faixa(-1, 1, 0, .07, (.88, .84, .72)); faixa(-1, 1, .92, 1, (.88, .84, .72))
 def placar2(t, d):
-    f = palco(t, 960, .26, (.85, .75, .7)); l = Layer(W, H); c = l.c; path(c, [(860, 872), (1130, 866), (1190, 884), (1130, 902), (870, 902), (820, 888)]); c.set_source_rgb(.30, .07, .07); c.fill(); over(f, l.arr())
+    f = palco(t, 960, .26, (.85, .75, .7)); l = Layer(W, H); c = l.c; tapete(c); over(f, l.arr())
     if t < 1.5: x, inc, p, y, rot = mix(500, 850, t / 1.5), -.05, passo(t * 5.4, .36), 868, 0
     else: q = cl((t - 1.5) / .75); g = q * q * (3 - 2 * q); x, inc, y = mix(850, 960, g), 0, 868; rot = 1.42 * g; p = dict(pE=(-.5 * math.sin(math.pi * q) - .1, .5 * math.sin(math.pi * q)), pD=(.35 * (1 - g), .3), bE=(-1.9 * math.sin(math.pi * min(1, q * .8)) - .5 * q, .3), bD=(1.9 * math.sin(math.pi * min(1, q * .8)) - .3 * q, -.3))
     def fn(c): c.save(); c.translate(x, y); c.rotate(rot); c.translate(-x, -y); pessoa(c, x, y + 6 - 26 * (rot / 1.42), 540, inc=inc, casaco=.4, **p); c.restore()
@@ -212,7 +223,7 @@ def vaso2(t, d):
     a = foto(MU + "lek2.jpg"); u = eio(t / d); f = tela(a, mix(1470, 1395, u), mix(1950, 1880, u), mix(1.25, 1.9, u)); sx, sy = W / 2 + (1475 - mix(1470, 1395, u)) * mix(1.25, 1.9, u), H / 2 + (1880 - mix(1950, 1880, u)) * mix(1.25, 1.9, u)
     D = np.sqrt((qx - sx)**2 + (qy - sy)**2); f *= up(.42 + .75 * np.exp(-(D / 520)**2))[..., None]; e = eio((t - 1.4) / 1.6); f += raios(t, sx, sy, OURO, .62 * e, 95, 560, 13); brilho(f, sx, sy, 330, OURO, .45 * e); return poeira(f, t, .35)
 def carro(t, d):
-    sx = 960; f = ceu(t * 2.2, [(0, "#23324f"), (.4, "#8a5f55"), (.75, "#f0a860"), (1, "#ffd9a0")], (sx, 520), (1, .8, .45), .8, .42, (1, .85, .65), 40, 640); cv2.circle(f, (sx, 520), 270, (1.05, .93, .66), -1, cv2.LINE_AA); f += raios(t, sx, 520, OURO, .5, 270, 1100, 12); u = t / d; x = mix(1500, 1010, u); C = [(-430, 40, .95), (-300, -10, 1.0), (-170, 30, 1.06), (-40, -14, 1.1)]
+    sx = 960; f = ceu(t * 2.2, [(0, "#23324f"), (.4, "#8a5f55"), (.75, "#f0a860"), (1, "#ffd9a0")], (sx, 520), (1, .72, .36), .34, .30, (1, .80, .58), 40, 560) * .80; cv2.circle(f, (sx, 520), 270, (1.0, .80, .42), -1, cv2.LINE_AA); f += raios(t, sx, 520, OURO, .26, 270, 1100, 12); u = t / d; x = mix(1500, 1010, u); C = [(-85, -34, .92), (-395, -34, .92), (0, 36, 1.06), (-300, 36, 1.06)]      # par de trás primeiro, par da frente por cima
     for k, (dx, dy, s) in enumerate(C):
         q = (t * 13 + k * 5.3) % 24; a = _png(f"cavalo/{int(q):02d}_key").copy(); b = _png(f"cavalo/{int(q):02d}_rim"); o = np.concatenate([np.clip(a[..., :3] * .55 + b[..., :3] * 1.5, 0, 3)**(1 / 2.2), a[..., 3:4]], 2); m = vss(np.arange(o.shape[0], dtype=np.float32), o.shape[0] * .80, o.shape[0] * .70)[:, None, None]; poe(f, o * m, x + dx, 560 + dy + 14 * math.sin(t * 6 + k * 1.3), s * .86)
     def cr(c):
@@ -220,8 +231,8 @@ def carro(t, d):
         for k in range(8): a = t * -5 + k * math.pi / 4; c.move_to(20, 62); c.line_to(20 + 70 * math.cos(a), 62 + 70 * math.sin(a)); c.set_line_width(6); c.stroke()
         for k in range(4): c.move_to(-60, -30); c.curve_to(-180, -90, -240 - 100 * k, -110, -300 - 115 * k, -92); c.set_line_width(3.5); c.stroke()
         r = pessoa(c, 30, 26, 330, inc=-.10, bE=(-1.35, .25), bD=(-1.15, .2), capa=1. + .4 * math.sin(t * 7), pE=(-.2, .2), pD=(.12, .1)); c.restore(); return X + r[0], yy + r[1]
-    a, p = silhueta(cr, (.16, .09, .05), (-1, .4), (1, .85, .5), 1.); f += raios(t * 2, p[0], p[1], (1, .92, .66), .9, 44, 300, 10); over(f, a)
-    s = np.clip(smoke(t * 6, 60, 1.2, SM, 2) * 1.7 - .35, 0, 1) * vss(qy, 660, 900); a = up(s)[..., None]; f *= 1 - a * .92; f += a * .92 * np.array([1, .86, .66], np.float32); return poeira(f, t, .8, vy=-20)
+    a, p = silhueta(cr, (.16, .09, .05), (-1, .4), (1, .85, .5), 1.); f += raios(t * 2, p[0], p[1], (1, .88, .58), .55, 44, 300, 10); over(f, a)
+    s = np.clip(smoke(t * 6, 60, 1.2, SM, 2) * 1.7 - .35, 0, 1) * vss(qy, 660, 900); a = up(s)[..., None]; f *= 1 - a * .92; f += a * .92 * np.array([.90, .66, .44], np.float32); return poeira(f, t, .8, vy=-20)
 MANHA = [(0, "#2a4a6d"), (.4, "#7f98a8"), (.62, "#e9c597"), (1, "#f4d3a0")]
 def navio(c, x, y, e, t, vela=True):
     b = 3 * e * math.sin(t * 1.6 + x); c.save(); c.translate(x, y + b); c.scale(e, e); c.move_to(-70, -8); c.curve_to(-60, 16, 50, 16, 66, -10); c.line_to(84, -30); c.line_to(60, -12); c.line_to(-62, -12); c.line_to(-84, -28); c.close_path(); c.fill(); c.rectangle(-2, -90, 4, 82); c.fill()

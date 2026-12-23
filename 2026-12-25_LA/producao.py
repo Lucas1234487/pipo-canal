@@ -51,7 +51,7 @@ def els(s):
     celular=lambda:[fu("estúdio azul"),e("celular","objeto",2,1.2,.63,.98,"feed rolando com moeda, mosaico e artes"),e("pontos","objeto",3,.2,.85,.5,"+100 saltando")],
     farmar=lambda:[fu("estúdio com piso"),e("pilha","objeto",2,.7,.61,.74,"bolas douradas empilhadas, cada uma apoiada nas de baixo"),PIPO("pula e junta uma bola por pulo",.29,.74)],
     presenca=lambda:[fu("sala escura"),e("porta","objeto",2,1.,.5,.8,"porta aberta com luz"),pes("figura atravessa a porta depois da luz")],
-    placar1=lambda:[fu("palco com piso"),pes("anda, para e a luz abre")], placar2=lambda:[fu("palco com piso"),e("tapete","objeto",2,.1,.52,.83,"tapete vermelho"),pes("tropeça e cai")],
+    placar1=lambda:[fu("palco com piso"),pes("anda, para e a luz abre")], placar2=lambda:[fu("palco com piso"),e("tapete","objeto",2,.1,.52,.83,"tapete azul-petróleo com listras claras e franja"),pes("tropeça e cai")],
     praca1=lambda:[ceu("noite de praça com varal de luzes"),e("igreja","objeto",2,1.6,.5,.77,"prédios e igreja","fundo"),e("palco","objeto",3,.3,.5,.77,"palco","meio"),pes("pose no palco",.5,4),e("plateia","objeto",5,.9,.5,.98,"plateia de costas")],
     praca2=lambda:[ceu("a praça desfocada"),pes("três jurados erguem as notas",.5,2),e("mesa","objeto",3,.5,.5,.98,"mesa na frente dos jurados"),e("placas","objeto",4,.4,.5,.4,"notas 9, 10 e 8")],
     vaso1=lambda:[fu(),e("pedestal","objeto",2,.3,.65,.98,"pedestal"),e("vaso","objeto",3,1.4,.65,.91,"lécito do Met, c. 500 a.C., apoiado no pedestal")], vaso2=lambda:[e("vaso","objeto",1,3.,.5,.98,"detalhe do disco com raios")],
