@@ -133,7 +133,7 @@ def s13():
     camera(S,(0,.4,.9),10.6,(1920,1080),elev=30,az=35)
     def pose(t):
         b.location.x=-3.6+.28*t
-        for i,e in enumerate(G): p=t*1.6+i*.4; e.location=(-3.6+i*1.5+.36*t,-1.72-.0,.3+.05*abs(math.sin(math.pi*p))); e.rotation_euler=(0,.04*math.sin(math.pi*p),math.pi/2)
+        for i,e in enumerate(G): p=t*1.6+i*.4; e.location=(-3.6+i*1.5+.36*t,-2.65,.3+.05*abs(math.sin(math.pi*p))); e.rotation_euler=(0,.04*math.sin(math.pi*p),math.pi/2)
     return S,pose,reg(S,cubo((-4.3,-2.0),(2.6,.1),0,1.1)),6.0
 # ---------- s14: o jantar; velas, papeis, dois homens de peruca
 def peruca(e,n,h=1.0):

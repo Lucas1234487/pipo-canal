@@ -2,7 +2,7 @@
 import sys,os,json,asyncio,hashlib,subprocess,time
 import numpy as np, wave
 sys.path.insert(0,'/home/claude/pipo-canal/kit'); import tts,pronuncia
-B='/tmp/l3'; R=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/roteiro.json')); C=B+'/cache_voz'; os.makedirs(C,exist_ok=True); A=B+'/work/aud'; os.makedirs(A,exist_ok=True)
+B='/tmp/l3'; R=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/roteiro.json')); C=B+'/cache_voz2'; os.makedirs(C,exist_ok=True); A=B+'/work/aud'; os.makedirs(A,exist_ok=True)
 rate=tts.acelera(R['rate']); SR=48000; MAXV=.52   # respiro maximo entre frases da mesma fala
 GUARDA={}
 async def um(txt,vz,rt,pt,vo):
@@ -10,20 +10,20 @@ async def um(txt,vz,rt,pt,vo):
     if os.path.exists('/root/.ccr/ca-bundle.crt'): certifi.where=lambda:'/root/.ccr/ca-bundle.crt'
     import edge_tts
     ws=[]
-    with open(C+'/ltmp.mp3','wb') as f:
+    with open(C+'/ltmp%d.mp3'%os.getpid()+'','wb') as f:
         async for c in edge_tts.Communicate(txt,vz,rate=rt,pitch=pt,volume=vo,boundary='WordBoundary',proxy=os.environ.get('HTTPS_PROXY') or None).stream():
             if c['type']=='audio': f.write(c['data'])
             elif c['type']=='WordBoundary': ws.append([c['text'],c['offset']/1e7,c['duration']/1e7])
     return ws
 def edge(t,l=None,voz=None):
-    rt,pt,vo=(l['rate'],l['pitch'],l['volume']) if l else (rate,R['pitch'],'+0%'); vz=voz or R['voz']; k=C+'/'+hashlib.md5((t+rt+pt+vo+vz).encode()).hexdigest()
+    rt,pt,vo=rate,R['pitch'],'+0%'; vz=voz or R['voz']; k=C+'/'+hashlib.md5((t+rt+pt+vo+vz).encode()).hexdigest()
     if not os.path.exists(k+'.json'):
         for n in range(9):
             try:
                 ws=asyncio.run(um(pronuncia.falada(t,'pt'),vz,rt,pt,vo)); break
             except Exception as e: print('espera',type(e).__name__,flush=True); time.sleep(5*(n+1))
         else: raise SystemExit('TTS falhou')
-        os.replace(C+'/ltmp.mp3',k+'.mp3'); json.dump(pronuncia.volta_palavras(ws,t),open(k+'.json','w'))
+        os.replace(C+'/ltmp%d.mp3'%os.getpid()+'',k+'.mp3'); json.dump(pronuncia.volta_palavras(ws,t),open(k+'.json','w'))
     return k,json.load(open(k+'.json'))
 def fala(t,maxv,l=None,voz=None):
     k,ws=edge(t,l,voz); x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',k+'.mp3','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True).stdout,np.float32).astype(float)
