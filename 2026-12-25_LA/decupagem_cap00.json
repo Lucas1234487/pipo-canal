@@ -1,0 +1,499 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 0,
+ "titulo": "Antes da gíria",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 3.267,
+   "fala": "Antes de ser gíria, aura era isto.",
+   "fala_idx": 0,
+   "cena": "hero1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "busto de mármore em 3D com coroa de raios, a luz acende"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 0.38
+    }
+   ],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "busto de mármore em 3D com coroa de raios, a luz acende",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "busto de mármore em 3D com coroa de raios, a luz acende"
+   ]
+  },
+  {
+   "id": "C0T2",
+   "inicio": 3.267,
+   "fim": 6.333,
+   "fala": "Uma coroa de luz em volta da cabeça",
+   "fala_idx": 1,
+   "cena": "hero2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "a câmera gira em volta do busto"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 3.55
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "a câmera gira em volta do busto",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "a câmera gira em volta do busto"
+   ]
+  },
+  {
+   "id": "C0T3",
+   "inicio": 6.333,
+   "fim": 10.1,
+   "fala": "Dois mil e quinhentos anos depois, ela virou",
+   "fala_idx": 2,
+   "cena": "arte_aura",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "busto frio como placar de jogo, pontos saltando"
+    },
+    {
+     "id": "arte_aura",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "estampa AURA em corte seco, 1,15 s, legível para quem pausar"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 6.81
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 7.24
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 7.66
+    },
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 8.09
+    },
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 9.01
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "estampa AURA em corte seco, 1,15 s, legível para quem pausar",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "busto frio como placar de jogo, pontos saltando",
+    "estampa AURA em corte seco, 1,15 s, legível para quem pausar"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+1000"
+     },
+     "em": 6.68,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "de aura"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C0T4",
+   "inicio": 10.1,
+   "fim": 15.867,
+   "fala": "No meio do caminho, essa luz passou por",
+   "fala_idx": 3,
+   "cena": "relampago",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "moeda",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "estado": "moeda de Ptolomeu, busto em luz de fogo e parede de pastilhas de ouro, 2 s cada"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 10.1
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 11.91
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 13.81
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "moeda de Ptolomeu, busto em luz de fogo e parede de pastilhas de ouro, 2 s cada",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "moeda de Ptolomeu, busto em luz de fogo e parede de pastilhas de ouro, 2 s cada"
+   ]
+  },
+  {
+   "id": "C0T5",
+   "inicio": 15.867,
+   "fim": 20.033,
+   "fala": "E tem uma parte dela que ninguém desenhou.",
+   "fala_idx": 4,
+   "cena": "ceu_teaser",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu com véu de nuvem"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "anel em volta do Sol"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "uma pessoa parada"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 16.15
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "uma pessoa parada",
+   "shots": [
+    "céu com véu de nuvem",
+    "anel em volta do Sol",
+    "morro ou chão",
+    "uma pessoa parada"
+   ]
+  },
+  {
+   "id": "C0T6",
+   "inicio": 20.033,
+   "fim": 28.1,
+   "fala": "No fim, tem uma que aparece em volta",
+   "fala_idx": 5,
+   "cena": "grama_teaser",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "sombra comprida de uma pessoa"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 20.79
+    },
+    {
+     "som": "assets/som/pipo_tum_pim.wav",
+     "em": 26.0
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "sombra comprida de uma pessoa",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  }
+ ]
+}

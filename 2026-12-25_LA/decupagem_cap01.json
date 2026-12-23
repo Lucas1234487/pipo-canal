@@ -1,0 +1,1169 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 1,
+ "titulo": "O placar",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 28.1,
+   "fim": 31.567,
+   "fala": "Vamos começar pelo meme, que é por onde",
+   "fala_idx": 6,
+   "cena": "celular",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio azul"
+    },
+    {
+     "id": "celular",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.63,
+      "y": 0.98
+     },
+     "estado": "feed rolando com moeda, mosaico e artes"
+    },
+    {
+     "id": "pontos",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.85,
+      "y": 0.5
+     },
+     "estado": "+100 saltando"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 28.77
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 29.57
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 30.38
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 31.19
+    }
+   ],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "+100 saltando",
+   "shots": [
+    "estúdio azul",
+    "feed rolando com moeda, mosaico e artes",
+    "+100 saltando"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O PLACAR"
+     },
+     "em": 28.45,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T2",
+   "inicio": 31.567,
+   "fim": 36.233,
+   "fala": "Em dois mil e vinte e cinco, um",
+   "fala_idx": 7,
+   "cena": "barco1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "amanhecer no rio"
+    },
+    {
+     "id": "mata",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "mata na outra margem"
+    },
+    {
+     "id": "rio",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água com reflexo"
+    },
+    {
+     "id": "barco",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "estado": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/agua_escorrendo.wav",
+     "em": 31.57
+    },
+    {
+     "som": "assets/sfx/earshot/agua_escorrendo.wav",
+     "em": 36.23
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa",
+   "shots": [
+    "amanhecer no rio",
+    "mata na outra margem",
+    "água com reflexo",
+    "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2025"
+     },
+     "em": 31.92,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Pacu Jalur, Indonésia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T3",
+   "inicio": 36.233,
+   "fim": 40.4,
+   "fala": "Todo de preto, calmo, enquanto a equipe remava",
+   "fala_idx": 8,
+   "cena": "barco2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "amanhecer no rio"
+    },
+    {
+     "id": "mata",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "mata na outra margem"
+    },
+    {
+     "id": "rio",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água com reflexo"
+    },
+    {
+     "id": "barco",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "estado": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa",
+   "shots": [
+    "amanhecer no rio",
+    "mata na outra margem",
+    "água com reflexo",
+    "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 40.4,
+   "fim": 44.4,
+   "fala": "A internet olhou aquilo e deu o veredito:",
+   "fala_idx": 9,
+   "cena": "barco3",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "amanhecer no rio"
+    },
+    {
+     "id": "mata",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.52
+     },
+     "estado": "mata na outra margem"
+    },
+    {
+     "id": "rio",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água com reflexo"
+    },
+    {
+     "id": "barco",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.78
+     },
+     "estado": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 41.26
+    },
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 42.3
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa",
+   "shots": [
+    "amanhecer no rio",
+    "mata na outra margem",
+    "água com reflexo",
+    "canoa comprida, remadores em sincronia, figura em silhueta genérica na proa"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FARMANDO AURA"
+     },
+     "em": 40.75,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T5",
+   "inicio": 44.4,
+   "fim": 49.133,
+   "fala": "Farmar é palavra de jogo. É repetir a",
+   "fala_idx": 10,
+   "cena": "farmar",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio com piso"
+    },
+    {
+     "id": "pilha",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.61,
+      "y": 0.74
+     },
+     "estado": "bolas douradas empilhadas, cada uma apoiada nas de baixo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.29,
+      "y": 0.74
+     },
+     "pose": "de pé",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera",
+     "acao": "pula e junta uma bola por pulo"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 45.05
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 45.41
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 45.77
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 46.13
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 46.49
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 46.85
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 47.21
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 47.57
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 47.93
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 48.3
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 48.66
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "pula e junta uma bola por pulo",
+   "shots": [
+    "estúdio com piso",
+    "bolas douradas empilhadas, cada uma apoiada nas de baixo",
+    "pula e junta uma bola por pulo"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FARMAR"
+     },
+     "em": 44.75,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "repetir até juntar"
+     }
+    }
+   ],
+   "pipo": {
+    "onde": "pequena, no chão da cena, fora do assunto",
+    "reacao": "pula e junta uma bola por pulo",
+    "arco": "começa: junta pontos pulando no mesmo lugar"
+   }
+  },
+  {
+   "id": "C1T6",
+   "inicio": 49.133,
+   "fim": 53.8,
+   "fala": "E aura é a presença da pessoa. Aquilo",
+   "fala_idx": 11,
+   "cena": "presenca",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "sala escura"
+    },
+    {
+     "id": "porta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.8
+     },
+     "estado": "porta aberta com luz"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "figura atravessa a porta depois da luz"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 49.51
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "figura atravessa a porta depois da luz",
+   "shots": [
+    "sala escura",
+    "porta aberta com luz",
+    "figura atravessa a porta depois da luz"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "AURA"
+     },
+     "em": 49.48,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "a presença"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T7",
+   "inicio": 53.8,
+   "fim": 58.4,
+   "fala": "Fez uma coisa marcante sem parecer que estava",
+   "fala_idx": 12,
+   "cena": "placar1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "palco com piso"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "anda, para e a luz abre"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 55.89
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "anda, para e a luz abre",
+   "shots": [
+    "palco com piso",
+    "anda, para e a luz abre"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+1000"
+     },
+     "em": 54.15,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T8",
+   "inicio": 58.4,
+   "fim": 62.6,
+   "fala": "Tentou parecer legal e tropeçou no tapete? Perdeu",
+   "fala_idx": 13,
+   "cena": "placar2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "palco com piso"
+    },
+    {
+     "id": "tapete",
+     "tipo": "objeto",
+     "escala": 0.1,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.83
+     },
+     "estado": "tapete vermelho"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "tropeça e cai"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 59.83
+    },
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 60.44
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "tropeça e cai",
+   "shots": [
+    "palco com piso",
+    "tapete vermelho",
+    "tropeça e cai"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "-1000"
+     },
+     "em": 58.75,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T9",
+   "inicio": 62.6,
+   "fim": 68.133,
+   "fala": "Em junho de dois mil e vinte e",
+   "fala_idx": 14,
+   "cena": "praca1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "noite de praça com varal de luzes"
+    },
+    {
+     "id": "igreja",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.77
+     },
+     "estado": "prédios e igreja"
+    },
+    {
+     "id": "palco",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.77
+     },
+     "estado": "palco"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "pose no palco"
+    },
+    {
+     "id": "plateia",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "plateia de costas"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 63.55
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "plateia de costas",
+   "shots": [
+    "noite de praça com varal de luzes",
+    "prédios e igreja",
+    "palco",
+    "pose no palco",
+    "plateia de costas"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "JUNHO DE 2026"
+     },
+     "em": 62.95,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Juazeiro do Norte, Ceará"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T10",
+   "inicio": 68.133,
+   "fim": 73.2,
+   "fala": "Os jurados davam nota de zero a dez.",
+   "fala_idx": 15,
+   "cena": "praca2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "a praça desfocada"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "três jurados erguem as notas"
+    },
+    {
+     "id": "mesa",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "mesa na frente dos jurados"
+    },
+    {
+     "id": "placas",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.4
+     },
+     "estado": "notas 9, 10 e 8"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 69.08
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 69.51
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 70.19
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "notas 9, 10 e 8",
+   "shots": [
+    "a praça desfocada",
+    "três jurados erguem as notas",
+    "mesa na frente dos jurados",
+    "notas 9, 10 e 8"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "NOTA: AURA"
+     },
+     "em": 68.48,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1T11",
+   "inicio": 73.2,
+   "fim": 77.767,
+   "fala": "Parece bobagem nova. Só que a ideia por",
+   "fala_idx": 16,
+   "cena": "ponte1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "busto surge do escuro"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "busto surge do escuro",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "busto surge do escuro"
+   ]
+  },
+  {
+   "id": "C1T12",
+   "inicio": 77.767,
+   "fim": 85.433,
+   "fala": "É a ideia de que gente importante solta",
+   "fala_idx": 17,
+   "cena": "ponte2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "a coroa de raios nasce"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 79.86
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 85.43
+    },
+    {
+     "som": "assets/som/pipo_tum_pim.wav",
+     "em": 83.33
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "a coroa de raios nasce",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "a coroa de raios nasce"
+   ]
+  }
+ ]
+}

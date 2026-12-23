@@ -1,0 +1,1093 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 5,
+ "titulo": "O céu faz sozinho",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 336.367,
+   "fim": 339.2,
+   "fala": "De vez em quando, o Sol ganha um",
+   "fala_idx": 62,
+   "cena": "halo1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "anel de 22 graus"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 336.94
+    }
+   ],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "anel de 22 graus",
+   "shots": [
+    "céu de dia",
+    "anel de 22 graus"
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 339.2,
+   "fim": 345.9,
+   "fala": "É um círculo enorme, com o Sol bem",
+   "fala_idx": 63,
+   "cena": "halo2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu com véu de nuvem"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "anel em volta do Sol"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "gente de cabeça baixa e uma pessoa que olha para cima"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "gente de cabeça baixa e uma pessoa que olha para cima",
+   "shots": [
+    "céu com véu de nuvem",
+    "anel em volta do Sol",
+    "morro ou chão",
+    "gente de cabeça baixa e uma pessoa que olha para cima"
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 345.9,
+   "fim": 354.567,
+   "fala": "Tenta adivinhar do que ele é feito. A,",
+   "fala_idx": 64,
+   "cena": "quiz1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "o anel conta o tempo"
+    },
+    {
+     "id": "opcoes",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.72
+     },
+     "estado": "A gelo, B poeira, C gota de chuva"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 348.31
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 349.97
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 351.69
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "A gelo, B poeira, C gota de chuva",
+   "shots": [
+    "céu de dia",
+    "o anel conta o tempo",
+    "A gelo, B poeira, C gota de chuva"
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 354.567,
+   "fim": 358.033,
+   "fala": "Gelo. Mesmo num dia de calor aqui embaixo.",
+   "fala_idx": 65,
+   "cena": "quiz2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "acima das nuvens"
+    },
+    {
+     "id": "nuvens",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "topo das nuvens"
+    },
+    {
+     "id": "cristais",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "estado": "cristais caindo em vagas próprias"
+    },
+    {
+     "id": "cristal_principal",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "prisma hexagonal girando"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 354.57
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "prisma hexagonal girando",
+   "shots": [
+    "acima das nuvens",
+    "topo das nuvens",
+    "cristais caindo em vagas próprias",
+    "prisma hexagonal girando"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "A: GELO"
+     },
+     "em": 354.92,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 358.033,
+   "fim": 363.7,
+   "fala": "Lá no alto, a mais de cinco quilômetros",
+   "fala_idx": 66,
+   "cena": "cristal1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "acima das nuvens"
+    },
+    {
+     "id": "nuvens",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "topo das nuvens"
+    },
+    {
+     "id": "cristais",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.7
+     },
+     "estado": "cristais caindo em vagas próprias"
+    },
+    {
+     "id": "cristal_principal",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.66
+     },
+     "estado": "prisma hexagonal girando"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "prisma hexagonal girando",
+   "shots": [
+    "acima das nuvens",
+    "topo das nuvens",
+    "cristais caindo em vagas próprias",
+    "prisma hexagonal girando"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "+ de 5 km"
+     },
+     "em": 358.38,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T6",
+   "inicio": 363.7,
+   "fim": 368.3,
+   "fala": "A luz entra por um lado do cristal,",
+   "fala_idx": 67,
+   "cena": "desvio",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "azul escuro"
+    },
+    {
+     "id": "prisma",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.47,
+      "y": 0.78
+     },
+     "estado": "cristal em corte"
+    },
+    {
+     "id": "raio",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "raio desviado 22 graus, conta com n = 1,31"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 364.65
+    },
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 366.46
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "raio desviado 22 graus, conta com n = 1,31",
+   "shots": [
+    "azul escuro",
+    "cristal em corte",
+    "raio desviado 22 graus, conta com n = 1,31"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "22°"
+     },
+     "em": 364.05,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T7",
+   "inicio": 368.3,
+   "fim": 374.6,
+   "fala": "Um cristal sozinho é só uma faísca. Milhões",
+   "fala_idx": 68,
+   "cena": "cristal2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "faíscas que fecham o círculo"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 369.82
+    },
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 372.48
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "faíscas que fecham o círculo",
+   "shots": [
+    "céu de dia",
+    "faíscas que fecham o círculo"
+   ]
+  },
+  {
+   "id": "C5T8",
+   "inicio": 374.6,
+   "fim": 379.8,
+   "fala": "E a cor tem ordem. O vermelho desvia",
+   "fala_idx": 69,
+   "cena": "halo3",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "aproxima da borda: vermelho dentro, azul fora"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "aproxima da borda: vermelho dentro, azul fora",
+   "shots": [
+    "céu de dia",
+    "aproxima da borda: vermelho dentro, azul fora"
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 379.8,
+   "fim": 385.433,
+   "fala": "Em abril de mil quinhentos e trinta e",
+   "fala_idx": 70,
+   "cena": "estoc1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de 1535"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "dois anéis e quatro sóis falsos"
+    },
+    {
+     "id": "cidade",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.84
+     },
+     "estado": "telhados e torres"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 380.37
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "telhados e torres",
+   "shots": [
+    "céu de 1535",
+    "dois anéis e quatro sóis falsos",
+    "telhados e torres"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1535"
+     },
+     "em": 380.15,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Estocolmo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 385.433,
+   "fim": 390.667,
+   "fala": "Teve discussão sobre o que Deus queria dizer",
+   "fala_idx": 71,
+   "cena": "estoc2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "sala"
+    },
+    {
+     "id": "quadro",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.78
+     },
+     "estado": "a cena vira pintura emoldurada"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "quatro pessoas olhando"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 386.76
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "quatro pessoas olhando",
+   "shots": [
+    "sala",
+    "a cena vira pintura emoldurada",
+    "quatro pessoas olhando"
+   ]
+  },
+  {
+   "id": "C5T11",
+   "inicio": 390.667,
+   "fim": 395.967,
+   "fala": "Era o céu fazendo o que sempre fez.",
+   "fala_idx": 72,
+   "cena": "arte_halo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu sem ninguém"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "anel de 22 graus"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "arte_halo",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "estampa HALO em corte seco, 1,05 s, no meio da fala"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 393.09
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "estampa HALO em corte seco, 1,05 s, no meio da fala",
+   "shots": [
+    "céu sem ninguém",
+    "anel de 22 graus",
+    "morro ou chão",
+    "estampa HALO em corte seco, 1,05 s, no meio da fala"
+   ]
+  },
+  {
+   "id": "C5T12",
+   "inicio": 395.967,
+   "fim": 401.667,
+   "fala": "E tem um detalhe que pouca gente conhece.",
+   "fala_idx": 73,
+   "cena": "dois",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "dois anéis levemente separados"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "duas pessoas de costas"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "duas pessoas de costas",
+   "shots": [
+    "céu de dia",
+    "dois anéis levemente separados",
+    "morro ou chão",
+    "duas pessoas de costas"
+   ]
+  },
+  {
+   "id": "C5T13",
+   "inicio": 401.667,
+   "fim": 408.8,
+   "fala": "A luz que chega no seu olho vem",
+   "fala_idx": 74,
+   "cena": "dois2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "céu de dia"
+    },
+    {
+     "id": "halo",
+     "tipo": "objeto",
+     "escala": 1.1,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.75
+     },
+     "estado": "dois anéis; linhas ligam cada pessoa aos seus cristais"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "duas pessoas de costas"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/som/pipo_tum_pim.wav",
+     "em": 406.7
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "duas pessoas de costas",
+   "shots": [
+    "céu de dia",
+    "dois anéis; linhas ligam cada pessoa aos seus cristais",
+    "morro ou chão",
+    "duas pessoas de costas"
+   ]
+  }
+ ]
+}

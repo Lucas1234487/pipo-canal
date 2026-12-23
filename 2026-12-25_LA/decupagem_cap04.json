@@ -1,0 +1,1253 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 4,
+ "titulo": "O disco de ouro",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 238.8,
+   "fim": 244.467,
+   "fala": "Nas primeiras pinturas cristãs, feitas debaixo da terra,",
+   "fala_idx": 46,
+   "cena": "catac1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "parede",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "reboco com rachaduras"
+    },
+    {
+     "id": "afresco",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "figura de túnica sem halo"
+    },
+    {
+     "id": "lampiao",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.8
+     },
+     "estado": "lâmpada de óleo com chama"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/fire-crackling/fire-1.wav",
+     "em": 238.8
+    }
+   ],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "lâmpada de óleo com chama",
+   "shots": [
+    "reboco com rachaduras",
+    "figura de túnica sem halo",
+    "lâmpada de óleo com chama"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ANTES DO SÉCULO 4"
+     },
+     "em": 239.15,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T2",
+   "inicio": 244.467,
+   "fim": 250.8,
+   "fala": "No século quatro isso muda. Atrás da cabeça",
+   "fala_idx": 47,
+   "cena": "catac2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "parede",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "reboco com rachaduras"
+    },
+    {
+     "id": "afresco",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "figura de túnica com nimbo surgindo"
+    },
+    {
+     "id": "lampiao",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.35,
+      "y": 0.8
+     },
+     "estado": "lâmpada de óleo com chama"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/fire-crackling/fire-1.wav",
+     "em": 244.47
+    },
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 246.56
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "lâmpada de óleo com chama",
+   "shots": [
+    "reboco com rachaduras",
+    "figura de túnica com nimbo surgindo",
+    "lâmpada de óleo com chama"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SÉCULO 4"
+     },
+     "em": 244.82,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "o nimbo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 250.8,
+   "fim": 256.633,
+   "fala": "Ninguém inventou o disco ali. A arte grega",
+   "fala_idx": 48,
+   "cena": "nimbo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "peca",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.98
+     },
+     "estado": "bronze de divindade solar (Met) com disco desenhado atrás"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 252.32
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "bronze de divindade solar (Met) com disco desenhado atrás",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "bronze de divindade solar (Met) com disco desenhado atrás"
+   ]
+  },
+  {
+   "id": "C4T4",
+   "inicio": 256.633,
+   "fim": 264.2,
+   "fala": "E não foi só na Europa. Este Buda",
+   "fala_idx": 49,
+   "cena": "buda",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "peca",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.98
+     },
+     "estado": "Buda de Gandhara com halo de raios (Met)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "Buda de Gandhara com halo de raios (Met)",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "Buda de Gandhara com halo de raios (Met)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SÉCULO 6"
+     },
+     "em": 256.98,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Gandhara"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T5",
+   "inicio": 264.2,
+   "fim": 267.967,
+   "fala": "Este disco é de mais ou menos mil",
+   "fala_idx": 50,
+   "cena": "medalha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "peca",
+     "tipo": "objeto",
+     "escala": 1.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.64,
+      "y": 0.98
+     },
+     "estado": "medalhão com Cristo (Met)"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 264.49
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "medalhão com Cristo (Met)",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "medalhão com Cristo (Met)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "c. 1100"
+     },
+     "em": 264.55,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T6",
+   "inicio": 267.967,
+   "fim": 273.967,
+   "fala": "E não era só santo que usava. Este",
+   "fala_idx": 51,
+   "cena": "justin",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "mosaico",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "Justiniano e a corte, cópia do Met; a câmera sobe até o halo"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "Justiniano e a corte, cópia do Met; a câmera sobe até o halo",
+   "shots": [
+    "Justiniano e a corte, cópia do Met; a câmera sobe até o halo"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "JUSTINIANO"
+     },
+     "em": 268.32,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "cópia de um mosaico do século 6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T7",
+   "inicio": 273.967,
+   "fim": 279.633,
+   "fala": "Agora, a melhor regra dessa história. Quem ainda",
+   "fala_idx": 52,
+   "cena": "quadrado1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "mosaico",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "duas figuras em pastilha: halo redondo e halo quadrado"
+    },
+    {
+     "id": "etiquetas",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "título"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 275.68
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "título",
+   "shots": [
+    "duas figuras em pastilha: halo redondo e halo quadrado",
+    "título"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O HALO QUADRADO"
+     },
+     "em": 274.32,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T8",
+   "inicio": 279.633,
+   "fim": 285.0,
+   "fala": "Redondo para santo, quadrado para gente viva. Era",
+   "fala_idx": 53,
+   "cena": "quadrado2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "mosaico",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "duas figuras em pastilha: halo redondo e halo quadrado"
+    },
+    {
+     "id": "etiquetas",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "SANTO e GENTE VIVA"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 280.01
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 281.34
+    },
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 283.05
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "SANTO e GENTE VIVA",
+   "shots": [
+    "duas figuras em pastilha: halo redondo e halo quadrado",
+    "SANTO e GENTE VIVA"
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 285.0,
+   "fim": 291.967,
+   "fala": "E o ouro tinha função. Imagina uma igreja",
+   "fala_idx": 54,
+   "cena": "vela",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "escuro"
+    },
+    {
+     "id": "painel",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "São Pedro, painel dourado (Met)"
+    },
+    {
+     "id": "vela",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.98
+     },
+     "estado": "vela que anda; o ouro acende"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/fire-crackling/fire-1.wav",
+     "em": 285.66
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "vela que anda; o ouro acende",
+   "shots": [
+    "escuro",
+    "São Pedro, painel dourado (Met)",
+    "vela que anda; o ouro acende"
+   ]
+  },
+  {
+   "id": "C4T10",
+   "inicio": 291.967,
+   "fim": 298.433,
+   "fala": "Lá pelo século quinze, os pintores quiseram santo",
+   "fala_idx": 55,
+   "cena": "santo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "disco dourado atrás da cabeça afina e some"
+    },
+    {
+     "id": "disco",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "nimbo dourado"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 294.53
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "nimbo dourado",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "disco dourado atrás da cabeça afina e some",
+    "nimbo dourado"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SÉCULO 15"
+     },
+     "em": 292.32,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 298.433,
+   "fim": 305.633,
+   "fala": "A coroa de raios voltou em mil oitocentos",
+   "fala_idx": 56,
+   "cena": "liberdade",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "desenho",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "desenho de Bartholdi (Met) com os raios acesos"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 299.76
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "desenho de Bartholdi (Met) com os raios acesos",
+   "shots": [
+    "desenho de Bartholdi (Met) com os raios acesos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1886"
+     },
+     "em": 298.78,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "desenho de Bartholdi, 1875"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T12",
+   "inicio": 305.633,
+   "fim": 311.167,
+   "fala": "E a palavra aura? Em grego antigo, ela",
+   "fala_idx": 57,
+   "cena": "brisa",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "azul"
+    },
+    {
+     "id": "palavra",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "AURA feita de poeira que o vento traz e leva"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 305.92
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 309.62
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "AURA feita de poeira que o vento traz e leva",
+   "shots": [
+    "azul",
+    "AURA feita de poeira que o vento traz e leva"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "AURA"
+     },
+     "em": 305.98,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "brisa, sopro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T13",
+   "inicio": 311.167,
+   "fim": 315.4,
+   "fala": "Foi só no fim do século dezenove que",
+   "fala_idx": 58,
+   "cena": "cores",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "cores",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "estado": "camadas de luz colorida"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "figura de pé"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 311.45
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "figura de pé",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "camadas de luz colorida",
+    "figura de pé"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "FIM DO SÉCULO 19"
+     },
+     "em": 311.52,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T14",
+   "inicio": 315.4,
+   "fim": 322.667,
+   "fala": "Em mil novecentos e trinta e nove, um",
+   "fala_idx": 59,
+   "cena": "kirlian",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "folha",
+     "tipo": "objeto",
+     "escala": 1.3,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.62,
+      "y": 0.95
+     },
+     "estado": "folha com descargas elétricas na borda"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/pavio_chiado.wav",
+     "em": 316.35
+    },
+    {
+     "som": "assets/sfx/earshot/pavio_chiado.wav",
+     "em": 318.82
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "folha com descargas elétricas na borda",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "folha com descargas elétricas na borda"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1939"
+     },
+     "em": 315.75,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "foto Kirlian"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T15",
+   "inicio": 322.667,
+   "fim": 328.367,
+   "fala": "E quando botaram gente que dizia ver aura",
+   "fala_idx": 60,
+   "cena": "teste",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "sala"
+    },
+    {
+     "id": "biombos",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.79
+     },
+     "estado": "quatro biombos"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.85
+     },
+     "estado": "pessoa aponta e erra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 327.13
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "pessoa aponta e erra",
+   "shots": [
+    "sala",
+    "quatro biombos",
+    "pessoa aponta e erra"
+   ]
+  },
+  {
+   "id": "C4T16",
+   "inicio": 328.367,
+   "fim": 336.367,
+   "fala": "Então aura de verdade não existe? Existe. Só",
+   "fala_idx": 61,
+   "cena": "vira",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "cores",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.95
+     },
+     "estado": "as cores se apagam e a câmera sobe até o céu"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "figura de pé"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 331.88
+    },
+    {
+     "som": "assets/som/pipo_tum_pim.wav",
+     "em": 334.27
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "figura de pé",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "as cores se apagam e a câmera sobe até o céu",
+    "figura de pé"
+   ]
+  }
+ ]
+}

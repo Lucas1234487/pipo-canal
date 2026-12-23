@@ -1,0 +1,1158 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 6,
+ "titulo": "A sua",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 408.8,
+   "fim": 416.367,
+   "fala": "Falta a última. Século dezesseis. Um escultor italiano,",
+   "fala_idx": 75,
+   "cena": "cell1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "nascer do Sol"
+    },
+    {
+     "id": "morros",
+     "tipo": "cenario",
+     "escala": 0.4,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "morros e grama"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.85
+     },
+     "estado": "Cellini de chapéu e capa, andando"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "Cellini de chapéu e capa, andando",
+   "shots": [
+    "nascer do Sol",
+    "morros e grama",
+    "Cellini de chapéu e capa, andando"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SÉCULO 16"
+     },
+     "em": 409.15,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Benvenuto Cellini"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6T2",
+   "inicio": 416.367,
+   "fim": 421.6,
+   "fala": "A grama está molhada de orvalho. E em",
+   "fala_idx": 76,
+   "cena": "cell2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "sombra de chapéu e capa"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 418.46
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "sombra de chapéu e capa",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  },
+  {
+   "id": "C6T3",
+   "inicio": 421.6,
+   "fim": 427.967,
+   "fala": "Cellini nunca foi um homem modesto. Ele escreveu",
+   "fala_idx": 77,
+   "cena": "cell3",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "a sombra abre os braços"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "a sombra abre os braços",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  },
+  {
+   "id": "C6T4",
+   "inicio": 427.967,
+   "fim": 432.2,
+   "fala": "A luz existia mesmo. O engano dele foi",
+   "fala_idx": 78,
+   "cena": "cell4",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "quatro sombras, uma acende de cada vez"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 429.3
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "quatro sombras, uma acende de cada vez",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  },
+  {
+   "id": "C6T5",
+   "inicio": 432.2,
+   "fim": 439.167,
+   "fala": "Cada gota de orvalho funciona como uma lente.",
+   "fala_idx": 79,
+   "cena": "gota",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "verde desfocado"
+    },
+    {
+     "id": "folha",
+     "tipo": "cenario",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "folha"
+    },
+    {
+     "id": "gota",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.75
+     },
+     "estado": "gota apoiada na folha, com a imagem invertida dentro"
+    },
+    {
+     "id": "raios",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.7
+     },
+     "estado": "luz entra, foca na folha e volta"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/plim.wav",
+     "em": 434.67
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz entra, foca na folha e volta",
+   "shots": [
+    "verde desfocado",
+    "folha",
+    "gota apoiada na folha, com a imagem invertida dentro",
+    "luz entra, foca na folha e volta"
+   ]
+  },
+  {
+   "id": "C6T6",
+   "inicio": 439.167,
+   "fim": 445.333,
+   "fala": "E quem está bem no caminho dessa volta",
+   "fala_idx": 80,
+   "cena": "sombra1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Sol baixo"
+    },
+    {
+     "id": "chao",
+     "tipo": "cenario",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "grama em corte"
+    },
+    {
+     "id": "raios",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.6
+     },
+     "estado": "luz vai ao orvalho e volta ao olho"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.57,
+      "y": 0.85
+     },
+     "estado": "pessoa de lado; a sombra vai para a esquerda"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 441.92
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "pessoa de lado; a sombra vai para a esquerda",
+   "shots": [
+    "Sol baixo",
+    "grama em corte",
+    "luz vai ao orvalho e volta ao olho",
+    "pessoa de lado; a sombra vai para a esquerda"
+   ]
+  },
+  {
+   "id": "C6T7",
+   "inicio": 445.333,
+   "fim": 451.567,
+   "fala": "Se tiver um amigo do lado, ele vai",
+   "fala_idx": 81,
+   "cena": "sombra2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "duas sombras; a luz troca de cabeça"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 447.8
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "duas sombras; a luz troca de cabeça",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  },
+  {
+   "id": "C6T8",
+   "inicio": 451.567,
+   "fim": 456.4,
+   "fala": "Em alemão isso tem nome: Heiligenschein. Quer dizer",
+   "fala_idx": 82,
+   "cena": "nome",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "uma sombra à direita"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "uma sombra à direita",
+    "luz nas gotas em volta da cabeça da sombra"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "HEILIGENSCHEIN"
+     },
+     "em": 451.92,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "luz de santo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6T9",
+   "inicio": 456.4,
+   "fim": 461.733,
+   "fala": "Dá para testar. Sol baixo, grama molhada, e",
+   "fala_idx": 83,
+   "cena": "teste2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "manhã"
+    },
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.8
+     },
+     "estado": "sombra da Pipo com brilho"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.59,
+      "y": 0.64
+     },
+     "pose": "de pé",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera",
+     "acao": "vê o brilho em volta da própria sombra e pula"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 458.11
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 459.96
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "vê o brilho em volta da própria sombra e pula",
+   "shots": [
+    "manhã",
+    "gramado com orvalho",
+    "sombra da Pipo com brilho",
+    "vê o brilho em volta da própria sombra e pula"
+   ],
+   "pipo": {
+    "onde": "pequena, no chão da cena, fora do assunto",
+    "reacao": "vê o brilho em volta da própria sombra e pula",
+    "arco": "descobre que tem um brilho só dela"
+   }
+  },
+  {
+   "id": "C6T10",
+   "inicio": 461.733,
+   "fim": 466.6,
+   "fala": "A gente passou dois mil e quinhentos anos",
+   "fala_idx": 84,
+   "cena": "final1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "trio",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "busto coroado, moeda e medalhão, um por vez"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 461.83
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 462.68
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh_1passada.ogg",
+     "em": 463.54
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "busto coroado, moeda e medalhão, um por vez",
+   "shots": [
+    "busto coroado, moeda e medalhão, um por vez"
+   ]
+  },
+  {
+   "id": "C6T11",
+   "inicio": 466.6,
+   "fim": 471.367,
+   "fala": "E tinha uma na cabeça de todo mundo,",
+   "fala_idx": 85,
+   "cena": "final2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "grama",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "gramado com orvalho"
+    },
+    {
+     "id": "sombra",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "seis sombras, todas acesas"
+    },
+    {
+     "id": "brilho",
+     "tipo": "objeto",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.45
+     },
+     "estado": "luz nas gotas em volta da cabeça da sombra"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 467.08
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "luz nas gotas em volta da cabeça da sombra",
+   "shots": [
+    "gramado com orvalho",
+    "seis sombras, todas acesas",
+    "luz nas gotas em volta da cabeça da sombra"
+   ]
+  },
+  {
+   "id": "C6T12",
+   "inicio": 471.367,
+   "fim": 474.667,
+   "fala": "Quem tem luz própria não precisa pedir atenção.",
+   "fala_idx": 86,
+   "cena": "arte_luz",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "arte_luz",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "estampa LUZ PRÓPRIA em corte seco depois da grama escura, a fala inteira"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 471.37
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "estampa LUZ PRÓPRIA em corte seco depois da grama escura, a fala inteira",
+   "shots": [
+    "estampa LUZ PRÓPRIA em corte seco depois da grama escura, a fala inteira"
+   ]
+  },
+  {
+   "id": "C6T13",
+   "inicio": 474.667,
+   "fim": 479.667,
+   "fala": "E o que mais aparece no céu sem",
+   "fala_idx": 87,
+   "cena": "proximo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "noite estrelada com Lua e anel"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.61,
+      "y": 0.85
+     },
+     "estado": "pessoa olhando para cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.78,
+      "y": 0.78
+     },
+     "pose": "de pé",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera",
+     "acao": "se inclina e olha o céu"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "se inclina e olha o céu",
+   "shots": [
+    "noite estrelada com Lua e anel",
+    "morro ou chão",
+    "pessoa olhando para cima",
+    "se inclina e olha o céu"
+   ],
+   "pipo": {
+    "onde": "pequena, no chão da cena, fora do assunto",
+    "reacao": "se inclina e olha o céu",
+    "arco": "olha o céu"
+   }
+  },
+  {
+   "id": "C6T14",
+   "inicio": 479.667,
+   "fim": 488.433,
+   "fala": "Se você gostou, curte e segue o PipoPop.",
+   "fala_idx": 88,
+   "cena": "fecho",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "noite com Lua e anel"
+    },
+    {
+     "id": "morro",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "morro ou chão"
+    },
+    {
+     "id": "icones",
+     "tipo": "objeto",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 5,
+     "posicao": {
+      "x": 0.15,
+      "y": 0.6
+     },
+     "estado": "curte, segue e comenta saltam na palavra"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 6,
+     "posicao": {
+      "x": 0.74,
+      "y": 0.79
+     },
+     "pose": "de pé",
+     "expressao": "sobrancelha erguida",
+     "olhar": "câmera",
+     "acao": "de perto: pulinho a cada pedido, depois pula e pisca"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 480.83
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 481.26
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop4.ogg",
+     "em": 482.92
+    },
+    {
+     "som": "assets/sfx/pop-sounds/pop7.ogg",
+     "em": 487.41
+    },
+    {
+     "som": "estouro",
+     "em": 487.41
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "de perto: pulinho a cada pedido, depois pula e pisca",
+   "shots": [
+    "noite com Lua e anel",
+    "morro ou chão",
+    "curte, segue e comenta saltam na palavra",
+    "de perto: pulinho a cada pedido, depois pula e pisca"
+   ],
+   "pipo": {
+    "onde": "pequena, no chão da cena, fora do assunto",
+    "reacao": "de perto: pulinho a cada pedido, depois pula e pisca",
+    "arco": "fecha: chama para curtir, seguir e sugerir tema",
+    "gesto_final": "pulinho a cada pedido do narrador; depois a assinatura: `pula` + `pisca` com o estouro"
+   }
+  }
+ ]
+}

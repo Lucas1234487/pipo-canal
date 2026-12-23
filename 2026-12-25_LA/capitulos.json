@@ -1,0 +1,156 @@
+{
+ "tipo": "animacao",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "antes de ser gíria, aura era uma coroa de luz na cabeça de um deus",
+ "loop_grande": "Que aura é essa que aparece de verdade em volta da sua cabeça, e só você vê?",
+ "short_origem": null,
+ "duracao_estimada_s": 488.433,
+ "duracao_s": 488.433,
+ "cenas_grandiosas_s": [
+  0.0,
+  15.87,
+  119.63,
+  197.4,
+  246.47,
+  332.87,
+  336.37,
+  368.3,
+  428.97
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "Antes da gíria",
+   "inicio": 0.0,
+   "fim": 28.1,
+   "pergunta": "O que era a aura antes de virar gíria?",
+   "re_gancho": "Só você consegue ver.",
+   "arquivo": "decupagem_cap00.json"
+  },
+  {
+   "n": 1,
+   "titulo": "O placar",
+   "inicio": 28.1,
+   "fim": 85.433,
+   "pergunta": "Por que todo mundo fala em farmar aura?",
+   "re_gancho": "E ela começou com alguém que soltava mesmo.",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "É a ideia de que gente importante solta luz."
+  },
+  {
+   "n": 2,
+   "titulo": "O dono da luz",
+   "inicio": 85.433,
+   "fim": 160.667,
+   "pergunta": "Quem foi o primeiro a usar essa luz?",
+   "re_gancho": "Agora imagina um rei olhando para isso.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "A coroa do Colosso dizia: este não é gente comum."
+  },
+  {
+   "n": 3,
+   "titulo": "O rei que pegou a coroa",
+   "inicio": 160.667,
+   "fim": 238.8,
+   "pergunta": "O que acontece quando um rei quer a coroa do Sol?",
+   "re_gancho": "E os cristãos iam precisar de uma luz só deles.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "Primeiro os reis usaram os raios; depois bastou andar ao lado do Sol."
+  },
+  {
+   "n": 4,
+   "titulo": "O disco de ouro",
+   "inicio": 238.8,
+   "fim": 336.367,
+   "pergunta": "Como a luz foi parar na cabeça dos santos?",
+   "re_gancho": "Aura de verdade existe. Só que não sai de gente.",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "Quem estava vivo podia ganhar um halo quadrado."
+  },
+  {
+   "n": 5,
+   "titulo": "O céu faz sozinho",
+   "inicio": 336.367,
+   "fim": 408.8,
+   "pergunta": "O que é o anel que aparece em volta do Sol?",
+   "re_gancho": "O seu anel é só seu.",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "O anel é gelo, e cada pessoa vê o seu."
+  },
+  {
+   "n": 6,
+   "titulo": "A sua",
+   "inicio": 408.8,
+   "fim": 488.433,
+   "pergunta": "Que luz é essa em volta da sua cabeça?",
+   "re_gancho": "O que mais aparece no céu sem ninguém pedir?",
+   "arquivo": "decupagem_cap06.json",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C2T8",
+   "ate": "C2T12",
+   "revisor": "longo",
+   "por_que": "história fechada: venda das máquinas, estátua de 33 m e a queda",
+   "abertura": "Uma cidade vendeu armas para fazer um deus de bronze.",
+   "fecho": "Quebrou nos joelhos.",
+   "duracao_estimada_s": 26.8
+  },
+  {
+   "id": "k2",
+   "de": "C3T1",
+   "ate": "C3T5",
+   "revisor": "longo",
+   "por_que": "a moeda real do rei morto com três deuses no retrato",
+   "abertura": "Este rei ganhou a coroa do Sol depois de morto.",
+   "fecho": "Hoje alguém ia dizer: forçou.",
+   "duracao_estimada_s": 26.8
+  },
+  {
+   "id": "k3",
+   "de": "C4T7",
+   "ate": "C4T9",
+   "revisor": "short",
+   "por_que": "o halo quadrado é o fato que ninguém conhece, com o selo de verificado",
+   "abertura": "Existia um halo só para quem estava vivo.",
+   "fecho": "A chama anda, e o halo acende.",
+   "duracao_estimada_s": 18.4
+  },
+  {
+   "id": "k4",
+   "de": "C5T3",
+   "ate": "C5T8",
+   "revisor": "short",
+   "por_que": "quiz ABC com resposta e a conta dos 22 graus",
+   "abertura": "Às vezes o Sol ganha um anel. De que ele é feito?",
+   "fecho": "O vermelho fica na borda de dentro.",
+   "duracao_estimada_s": 34.2
+  },
+  {
+   "id": "k5",
+   "de": "C1T2",
+   "ate": "C1T8",
+   "revisor": "short",
+   "por_que": "o meme explicado em cenas rápidas",
+   "abertura": "De onde saiu esse negócio de farmar aura?",
+   "fecho": "Tropeçou no tapete? Perdeu tudo.",
+   "duracao_estimada_s": 31.3
+  },
+  {
+   "id": "k6",
+   "de": "C3T7",
+   "ate": "C3T13",
+   "revisor": "longo",
+   "por_que": "Nero não quis esperar e Constantino foi mais esperto",
+   "abertura": "Dois imperadores quiseram a coroa do Sol. Um foi mais esperto.",
+   "fecho": "Bastava andar com ele.",
+   "duracao_estimada_s": 36.5
+  }
+ ],
+ "tempos": "reais (timing.json)"
+}

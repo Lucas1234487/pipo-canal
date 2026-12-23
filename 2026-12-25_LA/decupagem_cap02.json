@@ -1,0 +1,1243 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 2,
+ "titulo": "O dono da luz",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.88,
+   0.97
+  ],
+  "regra": "uma linha centralizada"
+ },
+ "legenda_cores": {
+  "ativa": "#FFCC66",
+  "base": "#F8F2E6",
+  "contorno": "#0A0A0E"
+ },
+ "estilo": "animação séria: luz dramática, busto e bronze em 3D, peças de museu CC0, céu por código",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 85.433,
+   "fim": 89.533,
+   "fala": "O dono original dessa luz tem nome: Hélio,",
+   "fala_idx": 18,
+   "cena": "arte_helio",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "raios amarelos"
+    },
+    {
+     "id": "arte_helio",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.97
+     },
+     "estado": "carta HÉLIO entra girando em 3D, com reflexo"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 85.86
+    }
+   ],
+   "liga_com": "transição de 2,1 s: marca Eco da Pipo na cor do capítulo novo",
+   "foco_espectador": "carta HÉLIO entra girando em 3D, com reflexo",
+   "shots": [
+    "raios amarelos",
+    "carta HÉLIO entra girando em 3D, com reflexo"
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 89.533,
+   "fim": 93.367,
+   "fala": "Este vaso foi pintado por volta do ano",
+   "fala_idx": 19,
+   "cena": "vaso1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "pedestal",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.98
+     },
+     "estado": "pedestal"
+    },
+    {
+     "id": "vaso",
+     "tipo": "objeto",
+     "escala": 1.4,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.65,
+      "y": 0.91
+     },
+     "estado": "lécito do Met, c. 500 a.C., apoiado no pedestal"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "lécito do Met, c. 500 a.C., apoiado no pedestal",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "pedestal",
+    "lécito do Met, c. 500 a.C., apoiado no pedestal"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "c. 500 a.C."
+     },
+     "em": 89.88,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "Metropolitan Museum, Nova York"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 93.367,
+   "fim": 98.967,
+   "fala": "Olha o disco escuro na cabeça dele, com",
+   "fala_idx": 20,
+   "cena": "vaso2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "vaso",
+     "tipo": "objeto",
+     "escala": 3.0,
+     "plano": "frente",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "detalhe do disco com raios"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 94.7
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "detalhe do disco com raios",
+   "shots": [
+    "detalhe do disco com raios"
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 98.967,
+   "fim": 103.8,
+   "fala": "Os gregos contavam que ele atravessava o céu",
+   "fala_idx": 21,
+   "cena": "carro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Sol enorme"
+    },
+    {
+     "id": "cavalos",
+     "tipo": "objeto",
+     "escala": 0.7,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.45,
+      "y": 0.7
+     },
+     "estado": "quatro cavalos em 3D"
+    },
+    {
+     "id": "carro",
+     "tipo": "objeto",
+     "escala": 0.8,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.68,
+      "y": 0.7
+     },
+     "estado": "carro com condutor"
+    },
+    {
+     "id": "nuvens",
+     "tipo": "cenario",
+     "escala": 0.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "nuvens na frente das patas"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 99.16
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "nuvens na frente das patas",
+   "shots": [
+    "Sol enorme",
+    "quatro cavalos em 3D",
+    "carro com condutor",
+    "nuvens na frente das patas"
+   ]
+  },
+  {
+   "id": "C2T5",
+   "inicio": 103.8,
+   "fim": 109.733,
+   "fala": "E teve um povo que levou esse deus",
+   "fala_idx": 22,
+   "cena": "rodes1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "manhã no Egeu"
+    },
+    {
+     "id": "ilha",
+     "tipo": "objeto",
+     "escala": 0.4,
+     "plano": "fundo",
+     "camada": 2,
+     "posicao": {
+      "x": 0.4,
+      "y": 0.56
+     },
+     "estado": "ilha com casario"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água"
+    },
+    {
+     "id": "navios",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.72
+     },
+     "estado": "três navios a vela e remo"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/fire-crackling/fire-1.wav",
+     "em": 109.73
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "três navios a vela e remo",
+   "shots": [
+    "manhã no Egeu",
+    "ilha com casario",
+    "água",
+    "três navios a vela e remo"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "RODES"
+     },
+     "em": 104.15,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     },
+     "sub": {
+      "pt": "mar Egeu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 109.733,
+   "fim": 114.833,
+   "fala": "No ano trezentos e cinco antes de Cristo,",
+   "fala_idx": 23,
+   "cena": "cerco1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "noite de fogo"
+    },
+    {
+     "id": "muralha",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "muralha de Rodes"
+    },
+    {
+     "id": "torres",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.78
+     },
+     "estado": "torres de cerco"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "soldados"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 111.63
+    },
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 113.34
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "soldados",
+   "shots": [
+    "noite de fogo",
+    "muralha de Rodes",
+    "torres de cerco",
+    "soldados"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "305 a.C."
+     },
+     "em": 110.08,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 114.833,
+   "fim": 119.633,
+   "fala": "A cidade aguentou um ano. O general desistiu",
+   "fala_idx": 24,
+   "cena": "cerco2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "manhã seguinte"
+    },
+    {
+     "id": "muralha",
+     "tipo": "objeto",
+     "escala": 0.9,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.8
+     },
+     "estado": "muralha de Rodes"
+    },
+    {
+     "id": "torres",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 3,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.78
+     },
+     "estado": "torres de cerco"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.85
+     },
+     "estado": "soldados"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "soldados",
+   "shots": [
+    "manhã seguinte",
+    "muralha de Rodes",
+    "torres de cerco",
+    "soldados"
+   ]
+  },
+  {
+   "id": "C2T8",
+   "inicio": 119.633,
+   "fim": 125.7,
+   "fala": "Rodes vendeu as máquinas. E com o dinheiro",
+   "fala_idx": 25,
+   "cena": "colosso1",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Sol nascendo atrás"
+    },
+    {
+     "id": "colosso",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Colosso em bronze 3D, visto de baixo"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "mar e neblina cobrindo a base"
+    },
+    {
+     "id": "navios",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "estado": "navios minúsculos"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 120.58
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "navios minúsculos",
+   "shots": [
+    "Sol nascendo atrás",
+    "Colosso em bronze 3D, visto de baixo",
+    "mar e neblina cobrindo a base",
+    "navios minúsculos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "33 METROS"
+     },
+     "em": 119.98,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T9",
+   "inicio": 125.7,
+   "fim": 128.933,
+   "fala": "Era o Colosso, uma das sete maravilhas do",
+   "fala_idx": 26,
+   "cena": "colosso2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Sol nascendo atrás"
+    },
+    {
+     "id": "colosso",
+     "tipo": "objeto",
+     "escala": 2.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "Colosso em bronze 3D, visto de baixo"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 0.5,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "mar e neblina cobrindo a base"
+    },
+    {
+     "id": "navios",
+     "tipo": "objeto",
+     "escala": 0.2,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.86
+     },
+     "estado": "navios minúsculos"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "navios minúsculos",
+   "shots": [
+    "Sol nascendo atrás",
+    "Colosso em bronze 3D, visto de baixo",
+    "mar e neblina cobrindo a base",
+    "navios minúsculos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O COLOSSO DE RODES"
+     },
+     "em": 126.05,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T10",
+   "inicio": 128.933,
+   "fim": 135.167,
+   "fala": "Esquece aquela imagem dele com um pé em",
+   "fala_idx": 27,
+   "cena": "porto",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "porto"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água"
+    },
+    {
+     "id": "cais",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "estado": "dois cais que se afastam"
+    },
+    {
+     "id": "estatua",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.77
+     },
+     "estado": "hipótese das pernas abertas, transparente e riscada"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 131.21
+    },
+    {
+     "som": "assets/sfx/air-whoosh/whoosh2_0.wav",
+     "em": 131.59
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "hipótese das pernas abertas, transparente e riscada",
+   "shots": [
+    "porto",
+    "água",
+    "dois cais que se afastam",
+    "hipótese das pernas abertas, transparente e riscada"
+   ]
+  },
+  {
+   "id": "C2T11",
+   "inicio": 135.167,
+   "fim": 140.367,
+   "fala": "O mais provável é um homem de pé,",
+   "fala_idx": 28,
+   "cena": "colosso3",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "porto"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água"
+    },
+    {
+     "id": "cais",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "estado": "cais e pedestal"
+    },
+    {
+     "id": "estatua",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.77
+     },
+     "estado": "bronze de divindade solar (Met) como dublê do Colosso, de pé no pedestal"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/earshot/brilho_cintila.wav",
+     "em": 138.59
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "bronze de divindade solar (Met) como dublê do Colosso, de pé no pedestal",
+   "shots": [
+    "porto",
+    "água",
+    "cais e pedestal",
+    "bronze de divindade solar (Met) como dublê do Colosso, de pé no pedestal"
+   ]
+  },
+  {
+   "id": "C2T12",
+   "inicio": 140.367,
+   "fim": 146.1,
+   "fala": "Ficou de pé pouco mais de cinquenta anos.",
+   "fala_idx": 29,
+   "cena": "tremor",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "porto"
+    },
+    {
+     "id": "mar",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "água"
+    },
+    {
+     "id": "cais",
+     "tipo": "objeto",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.6,
+      "y": 0.86
+     },
+     "estado": "cais e pedestal"
+    },
+    {
+     "id": "estatua",
+     "tipo": "objeto",
+     "escala": 1.6,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.55,
+      "y": 0.77
+     },
+     "estado": "bronze de divindade solar (Met) como dublê do Colosso; quebra nos joelhos e cai no cais"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/sfx/rain-long-thunder/rain-thunder.ogg",
+     "em": 142.65
+    },
+    {
+     "som": "assets/sfx/earshot/carimbo_thump.wav",
+     "em": 144.59
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "bronze de divindade solar (Met) como dublê do Colosso; quebra nos joelhos e cai no cais",
+   "shots": [
+    "porto",
+    "água",
+    "cais e pedestal",
+    "bronze de divindade solar (Met) como dublê do Colosso; quebra nos joelhos e cai no cais"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "c. 226 a.C."
+     },
+     "em": 140.72,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T13",
+   "inicio": 146.1,
+   "fim": 152.467,
+   "fala": "Mesmo caído, dava medo. Um escritor romano contou",
+   "fala_idx": 30,
+   "cena": "caido",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "ceu",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "fim de tarde"
+    },
+    {
+     "id": "bronze",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.57,
+      "y": 0.86
+     },
+     "estado": "cabeça de bronze caída, meio enterrada"
+    },
+    {
+     "id": "areia",
+     "tipo": "cenario",
+     "escala": 0.3,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.98
+     },
+     "estado": "areia na frente da base"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.3,
+      "y": 0.85
+     },
+     "estado": "três pessoas pequenas"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "três pessoas pequenas",
+   "shots": [
+    "fim de tarde",
+    "cabeça de bronze caída, meio enterrada",
+    "areia na frente da base",
+    "três pessoas pequenas"
+   ]
+  },
+  {
+   "id": "C2T14",
+   "inicio": 152.467,
+   "fim": 160.667,
+   "fala": "Guarda o recado daquela coroa: este aqui não",
+   "fala_idx": 31,
+   "cena": "recado",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: estúdio de luz, céu ou peça de museu em tela cheia",
+   "luz": "uma fonte forte por cena, fundo escuro ou contraluz, película com grão leve",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "estúdio escuro com fumaça e feixes de luz"
+    },
+    {
+     "id": "busto",
+     "tipo": "objeto",
+     "escala": 1.2,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.52,
+      "y": 0.95
+     },
+     "estado": "busto coroado à direita"
+    },
+    {
+     "id": "silhueta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 4,
+     "posicao": {
+      "x": 0.25,
+      "y": 0.85
+     },
+     "estado": "rei de capa, de costas, olhando a coroa"
+    }
+   ],
+   "sfx": [
+    {
+     "som": "assets/som/pipo_tum_pim.wav",
+     "em": 158.57
+    }
+   ],
+   "liga_com": "fusão curta ou corte seco",
+   "foco_espectador": "rei de capa, de costas, olhando a coroa",
+   "shots": [
+    "estúdio escuro com fumaça e feixes de luz",
+    "busto coroado à direita",
+    "rei de capa, de costas, olhando a coroa"
+   ]
+  }
+ ]
+}

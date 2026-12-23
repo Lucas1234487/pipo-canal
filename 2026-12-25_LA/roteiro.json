@@ -1,0 +1,829 @@
+{
+ "lang": "pt",
+ "formato": "16:9",
+ "tipo_longo": "animacao",
+ "formato_longo": "L-ENSAIO",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+9%",
+ "pitch": "-2Hz",
+ "voz_motivo": "narrador fixo do canal (LN1)",
+ "lead": 0.8,
+ "trim": true,
+ "tema": "Aura: da coroa de raios de Hélio ao meme de farmar aura, passando por moeda, halo de santo, halo de 22 graus e Heiligenschein",
+ "titulo": "Aura: de Hélio ao meme",
+ "titulo_motivo": "a palavra do meme na frente; a miniatura mostra a coroa de raios",
+ "hashtags": [
+  "#PipoPop",
+  "#Aura",
+  "#História",
+  "#Ciência",
+  "#Mitologia"
+ ],
+ "estilo": "animacao_seria",
+ "estilo_motivo": "luz dramática sobre fundo escuro, busto em 3D, peças de museu CC0 recortadas e céu pintado por código; nada de cara de desenho infantil",
+ "cuidados": "não dizer que Ptolomeu III foi o primeiro (só 1 fonte); não mostrar nem nomear o menino do barco (menor de idade): silhueta genérica; Justiniano é cópia; aparência do Colosso é suposição; busto 3D é genérico, não é retrato",
+ "pauta": {
+  "tema": "Aura: de Hélio ao meme (aval 2026-12-25)",
+  "genero": "everyday-things-history",
+  "tendencia": {
+   "fonte": "Band 21/04/2026 (recorde de buscas por farmar aura); Diário do Nordeste (campeonato de 12/06/2026)",
+   "sinal": "gíria do ano no Brasil; pesquisado em 22/12/2026"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato_longo": {
+  "genero": "everyday-things-history",
+  "tipo": "animacao",
+  "capitulos_ligados": true,
+  "short_origem": null,
+  "promessa_0_10": "antes de ser gíria, aura era uma coroa de luz na cabeça de um deus",
+  "loop_grande": "Que aura é essa que aparece de verdade em volta da sua cabeça, e só você vê?",
+  "pipo_trama": "no meme ela junta pontos e perde tudo; no fim, vê o brilho em volta da própria sombra na grama; sem fala, sempre pequena",
+  "narrador": "pt-BR-AntonioNeural",
+  "proximo_longo": "O que mais o céu faz sozinho?"
+ },
+ "pra_quem_manda": "o amigo que fala de aura o dia inteiro",
+ "tela_final": {
+  "pt": "QUE TEMA VOCÊ QUER VER?"
+ },
+ "fecho_pedido": "pedido do Lucas em 22/12: narrador pede curtir, seguir, comentar e sugerir tema no fim (vence F4 e LF2)",
+ "comentario_fixado": "Qual desses halos você já viu ao vivo: o do céu ou o da grama?",
+ "palavras_pt": 1441,
+ "lines": [
+  {
+   "text": "Antes de ser gíria, aura era isto.",
+   "pause": 0.4,
+   "cap": 0,
+   "trecho": "C0T1",
+   "cena": "hero1"
+  },
+  {
+   "text": "Uma coroa de luz em volta da cabeça de um deus.",
+   "pause": 0.36,
+   "cap": 0,
+   "trecho": "C0T2",
+   "cena": "hero2"
+  },
+  {
+   "text": "Dois mil e quinhentos anos depois, ela virou ponto de internet.",
+   "pause": 0.36,
+   "cap": 0,
+   "trecho": "C0T3",
+   "cena": "arte_aura",
+   "tela": {
+    "pt": "+1000",
+    "sub": "de aura"
+   }
+  },
+  {
+   "text": "No meio do caminho, essa luz passou por um rei morto, por um imperador que não quis esperar e por uma parede de ouro.",
+   "pause": 0.32,
+   "cap": 0,
+   "trecho": "C0T4",
+   "cena": "relampago"
+  },
+  {
+   "text": "E tem uma parte dela que ninguém desenhou. O céu faz sozinho.",
+   "pause": 0.32,
+   "cap": 0,
+   "trecho": "C0T5",
+   "cena": "ceu_teaser"
+  },
+  {
+   "text": "No fim, tem uma que aparece em volta da sua cabeça, de verdade. E só você consegue ver.",
+   "pause": 2.55,
+   "cap": 0,
+   "trecho": "C0T6",
+   "cena": "grama_teaser"
+  },
+  {
+   "text": "Vamos começar pelo meme, que é por onde todo mundo entrou.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T1",
+   "cena": "celular",
+   "tela": {
+    "pt": "O PLACAR"
+   }
+  },
+  {
+   "text": "Em dois mil e vinte e cinco, um menino dançou na ponta de um barco de corrida, na Indonésia.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T2",
+   "cena": "barco1",
+   "tela": {
+    "pt": "2025",
+    "sub": "Pacu Jalur, Indonésia"
+   }
+  },
+  {
+   "text": "Todo de preto, calmo, enquanto a equipe remava com força atrás dele.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T3",
+   "cena": "barco2"
+  },
+  {
+   "text": "A internet olhou aquilo e deu o veredito: esse aí está farmando aura.",
+   "pause": 0.36,
+   "cap": 1,
+   "trecho": "C1T4",
+   "cena": "barco3",
+   "tela": {
+    "pt": "FARMANDO AURA"
+   }
+  },
+  {
+   "text": "Farmar é palavra de jogo. É repetir a mesma ação até juntar recurso.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T5",
+   "cena": "farmar",
+   "tela": {
+    "pt": "FARMAR",
+    "sub": "repetir até juntar"
+   }
+  },
+  {
+   "text": "E aura é a presença da pessoa. Aquilo que entra na sala antes dela.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T6",
+   "cena": "presenca",
+   "tela": {
+    "pt": "AURA",
+    "sub": "a presença"
+   }
+  },
+  {
+   "text": "Fez uma coisa marcante sem parecer que estava tentando? Mil pontos.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T7",
+   "cena": "placar1",
+   "tela": {
+    "pt": "+1000"
+   }
+  },
+  {
+   "text": "Tentou parecer legal e tropeçou no tapete? Perdeu tudo.",
+   "pause": 0.32,
+   "cap": 1,
+   "trecho": "C1T8",
+   "cena": "placar2",
+   "tela": {
+    "pt": "-1000"
+   }
+  },
+  {
+   "text": "Em junho de dois mil e vinte e seis, teve até campeonato, numa praça de Juazeiro do Norte, no Ceará.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T9",
+   "cena": "praca1",
+   "tela": {
+    "pt": "JUNHO DE 2026",
+    "sub": "Juazeiro do Norte, Ceará"
+   }
+  },
+  {
+   "text": "Os jurados davam nota de zero a dez. E uma das notas era só para a aura.",
+   "pause": 0.32,
+   "cap": 1,
+   "trecho": "C1T10",
+   "cena": "praca2",
+   "tela": {
+    "pt": "NOTA: AURA"
+   }
+  },
+  {
+   "text": "Parece bobagem nova. Só que a ideia por trás disso é muito velha.",
+   "pause": 0.28,
+   "cap": 1,
+   "trecho": "C1T11",
+   "cena": "ponte1"
+  },
+  {
+   "text": "É a ideia de que gente importante solta luz. E ela começou com alguém que soltava mesmo.",
+   "pause": 2.55,
+   "cap": 1,
+   "trecho": "C1T12",
+   "cena": "ponte2"
+  },
+  {
+   "text": "O dono original dessa luz tem nome: Hélio, o Sol dos gregos.",
+   "pause": 0.36,
+   "cap": 2,
+   "trecho": "C2T1",
+   "cena": "arte_helio"
+  },
+  {
+   "text": "Este vaso foi pintado por volta do ano quinhentos antes de Cristo.",
+   "pause": 0.28,
+   "cap": 2,
+   "trecho": "C2T2",
+   "cena": "vaso1",
+   "tela": {
+    "pt": "c. 500 a.C.",
+    "sub": "Metropolitan Museum, Nova York"
+   }
+  },
+  {
+   "text": "Olha o disco escuro na cabeça dele, com os risquinhos de luz em volta. É o Sol nascendo.",
+   "pause": 0.32,
+   "cap": 2,
+   "trecho": "C2T3",
+   "cena": "vaso2"
+  },
+  {
+   "text": "Os gregos contavam que ele atravessava o céu todo dia, num carro puxado por cavalos.",
+   "pause": 0.28,
+   "cap": 2,
+   "trecho": "C2T4",
+   "cena": "carro"
+  },
+  {
+   "text": "E teve um povo que levou esse deus mais a sério do que todos os outros. O povo da ilha de Rodes.",
+   "pause": 0.32,
+   "cap": 2,
+   "trecho": "C2T5",
+   "cena": "rodes1",
+   "tela": {
+    "pt": "RODES",
+    "sub": "mar Egeu"
+   }
+  },
+  {
+   "text": "No ano trezentos e cinco antes de Cristo, Rodes foi cercada por um general com máquinas enormes.",
+   "pause": 0.28,
+   "cap": 2,
+   "trecho": "C2T6",
+   "cena": "cerco1",
+   "tela": {
+    "pt": "305 a.C."
+   }
+  },
+  {
+   "text": "A cidade aguentou um ano. O general desistiu e largou tudo para trás.",
+   "pause": 0.28,
+   "cap": 2,
+   "trecho": "C2T7",
+   "cena": "cerco2"
+  },
+  {
+   "text": "Rodes vendeu as máquinas. E com o dinheiro fez uma estátua de Hélio com uns trinta e três metros de altura.",
+   "pause": 0.4,
+   "cap": 2,
+   "trecho": "C2T8",
+   "cena": "colosso1",
+   "tela": {
+    "pt": "33 METROS"
+   }
+  },
+  {
+   "text": "Era o Colosso, uma das sete maravilhas do mundo antigo.",
+   "pause": 0.32,
+   "cap": 2,
+   "trecho": "C2T9",
+   "cena": "colosso2",
+   "tela": {
+    "pt": "O COLOSSO DE RODES"
+   }
+  },
+  {
+   "text": "Esquece aquela imagem dele com um pé em cada lado do porto. A distância era grande demais para qualquer perna.",
+   "pause": 0.28,
+   "cap": 2,
+   "trecho": "C2T10",
+   "cena": "porto"
+  },
+  {
+   "text": "O mais provável é um homem de pé, de pernas juntas, com raios de Sol em volta da cabeça.",
+   "pause": 0.32,
+   "cap": 2,
+   "trecho": "C2T11",
+   "cena": "colosso3"
+  },
+  {
+   "text": "Ficou de pé pouco mais de cinquenta anos. Veio um terremoto, e ele quebrou nos joelhos.",
+   "pause": 0.36,
+   "cap": 2,
+   "trecho": "C2T12",
+   "cena": "tremor",
+   "tela": {
+    "pt": "c. 226 a.C."
+   }
+  },
+  {
+   "text": "Mesmo caído, dava medo. Um escritor romano contou que pouca gente conseguia abraçar o polegar dele.",
+   "pause": 0.32,
+   "cap": 2,
+   "trecho": "C2T13",
+   "cena": "caido"
+  },
+  {
+   "text": "Guarda o recado daquela coroa: este aqui não é gente comum. Agora imagina um rei olhando para isso.",
+   "pause": 2.55,
+   "cap": 2,
+   "trecho": "C2T14",
+   "cena": "recado"
+  },
+  {
+   "text": "Esta moeda é de ouro e tem uns dois mil e duzentos anos. Veio do Egito.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T1",
+   "cena": "moeda1",
+   "tela": {
+    "pt": "c. 221 a 205 a.C.",
+    "sub": "Art Institute of Chicago"
+   }
+  },
+  {
+   "text": "O homem é o rei Ptolomeu Terceiro. Os raios na cabeça dele são a coroa de Hélio.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T2",
+   "cena": "moeda2",
+   "tela": {
+    "pt": "PTOLOMEU III"
+   }
+  },
+  {
+   "text": "Só tem um detalhe. Quando a moeda saiu, ele já estava morto. Quem mandou fazer foi o filho.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T3",
+   "cena": "moeda3"
+  },
+  {
+   "text": "E o filho caprichou. Junto da coroa do Sol vêm a couraça de Zeus e o tridente de Poseidon.",
+   "pause": 0.28,
+   "cap": 3,
+   "trecho": "C3T4",
+   "cena": "moeda4",
+   "fala": "E o filho caprichou. Junto da coroa do Sol vêm a couraça de Zêus e o tridente de Posseidon."
+  },
+  {
+   "text": "Três deuses num retrato só. Hoje alguém ia dizer: forçou.",
+   "pause": 0.36,
+   "cap": 3,
+   "trecho": "C3T5",
+   "cena": "moeda5"
+  },
+  {
+   "text": "Em Roma, a coroa de raios também chegou primeiro para os mortos. Augusto aparece com ela depois de virar deus.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T6",
+   "cena": "roma1",
+   "tela": {
+    "pt": "ROMA"
+   }
+  },
+  {
+   "text": "Aí veio Nero. E Nero não quis esperar.",
+   "pause": 0.4,
+   "cap": 3,
+   "trecho": "C3T7",
+   "cena": "nero1",
+   "tela": {
+    "pt": "NERO"
+   }
+  },
+  {
+   "text": "Por volta do ano sessenta e quatro, ele já aparecia nas moedas com os raios na cabeça. Vivo, e mandando.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T8",
+   "cena": "nero2",
+   "tela": {
+    "pt": "c. 64 d.C."
+   }
+  },
+  {
+   "text": "Depois dele a coisa desandou. No século três, a coroa de raios estava em moeda por todo lado.",
+   "pause": 0.28,
+   "cap": 3,
+   "trecho": "C3T9",
+   "cena": "desfile",
+   "tela": {
+    "pt": "SÉCULO 3"
+   }
+  },
+  {
+   "text": "É o que acontece com todo símbolo de poder: quando todo mundo usa, ele para de impressionar.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T10",
+   "cena": "desfile2"
+  },
+  {
+   "text": "Por volta do ano trezentos e dez, o imperador Constantino fez uma jogada mais esperta.",
+   "pause": 0.28,
+   "cap": 3,
+   "trecho": "C3T11",
+   "cena": "const1",
+   "tela": {
+    "pt": "c. 310 d.C.",
+    "sub": "Constantino"
+   }
+  },
+  {
+   "text": "Nas moedas dele, quem usa os raios é o próprio Sol. E o texto diz que o Sol é companheiro do imperador.",
+   "pause": 0.32,
+   "cap": 3,
+   "trecho": "C3T12",
+   "cena": "const2",
+   "tela": {
+    "pt": "SOLI INVICTO COMITI",
+    "sub": "ao Sol invicto, companheiro"
+   }
+  },
+  {
+   "text": "Ele não precisava ser o Sol. Bastava andar com ele.",
+   "pause": 0.36,
+   "cap": 3,
+   "trecho": "C3T13",
+   "cena": "const3"
+  },
+  {
+   "text": "Só que Constantino também foi o primeiro imperador cristão. E os cristãos iam precisar de uma luz só deles.",
+   "pause": 2.55,
+   "cap": 3,
+   "trecho": "C3T14",
+   "cena": "const4"
+  },
+  {
+   "text": "Nas primeiras pinturas cristãs, feitas debaixo da terra, Cristo aparece sem nada em volta da cabeça.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T1",
+   "cena": "catac1",
+   "tela": {
+    "pt": "ANTES DO SÉCULO 4"
+   }
+  },
+  {
+   "text": "No século quatro isso muda. Atrás da cabeça surge um disco de luz. O nome é nimbo.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T2",
+   "cena": "catac2",
+   "tela": {
+    "pt": "SÉCULO 4",
+    "sub": "o nimbo"
+   }
+  },
+  {
+   "text": "Ninguém inventou o disco ali. A arte grega e a romana já usavam em deuses e em imperadores.",
+   "pause": 0.28,
+   "cap": 4,
+   "trecho": "C4T3",
+   "cena": "nimbo"
+  },
+  {
+   "text": "E não foi só na Europa. Este Buda é do século seis, do norte do Paquistão. O halo dele também tem raios.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T4",
+   "cena": "buda",
+   "tela": {
+    "pt": "SÉCULO 6",
+    "sub": "Gandhara"
+   }
+  },
+  {
+   "text": "Este disco é de mais ou menos mil e cem, feito de ouro e esmalte.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T5",
+   "cena": "medalha",
+   "tela": {
+    "pt": "c. 1100"
+   }
+  },
+  {
+   "text": "E não era só santo que usava. Este é Justiniano, imperador, com o mesmo disco na cabeça.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T6",
+   "cena": "justin",
+   "tela": {
+    "pt": "JUSTINIANO",
+    "sub": "cópia de um mosaico do século 6"
+   }
+  },
+  {
+   "text": "Agora, a melhor regra dessa história. Quem ainda estava vivo podia ganhar um halo quadrado.",
+   "pause": 0.4,
+   "cap": 4,
+   "trecho": "C4T7",
+   "cena": "quadrado1",
+   "tela": {
+    "pt": "O HALO QUADRADO"
+   }
+  },
+  {
+   "text": "Redondo para santo, quadrado para gente viva. Era quase um selo de verificado.",
+   "pause": 0.36,
+   "cap": 4,
+   "trecho": "C4T8",
+   "cena": "quadrado2"
+  },
+  {
+   "text": "E o ouro tinha função. Imagina uma igreja escura, com uma vela acesa: a chama anda, e o halo acende.",
+   "pause": 0.36,
+   "cap": 4,
+   "trecho": "C4T9",
+   "cena": "vela"
+  },
+  {
+   "text": "Lá pelo século quinze, os pintores quiseram santo com cara de gente. E o disco foi sumindo dos quadros.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T10",
+   "cena": "santo",
+   "tela": {
+    "pt": "SÉCULO 15"
+   }
+  },
+  {
+   "text": "A coroa de raios voltou em mil oitocentos e oitenta e seis, na cabeça da Estátua da Liberdade. De novo, num porto.",
+   "pause": 0.36,
+   "cap": 4,
+   "trecho": "C4T11",
+   "cena": "liberdade",
+   "tela": {
+    "pt": "1886",
+    "sub": "desenho de Bartholdi, 1875"
+   }
+  },
+  {
+   "text": "E a palavra aura? Em grego antigo, ela queria dizer brisa. Um sopro.",
+   "pause": 0.32,
+   "cap": 4,
+   "trecho": "C4T12",
+   "cena": "brisa",
+   "tela": {
+    "pt": "AURA",
+    "sub": "brisa, sopro"
+   }
+  },
+  {
+   "text": "Foi só no fim do século dezenove que ela virou uma luz colorida em volta do corpo.",
+   "pause": 0.28,
+   "cap": 4,
+   "trecho": "C4T13",
+   "cena": "cores",
+   "tela": {
+    "pt": "FIM DO SÉCULO 19"
+   }
+  },
+  {
+   "text": "Em mil novecentos e trinta e nove, um eletricista soviético até achou que tinha fotografado uma. Era alta tensão e umidade.",
+   "pause": 0.28,
+   "cap": 4,
+   "trecho": "C4T14",
+   "cena": "kirlian",
+   "tela": {
+    "pt": "1939",
+    "sub": "foto Kirlian"
+   }
+  },
+  {
+   "text": "E quando botaram gente que dizia ver aura para adivinhar quem estava atrás de um biombo, o resultado foi puro chute.",
+   "pause": 0.36,
+   "cap": 4,
+   "trecho": "C4T15",
+   "cena": "teste"
+  },
+  {
+   "text": "Então aura de verdade não existe? Existe. Só que ela não sai de gente.",
+   "pause": 2.55,
+   "cap": 4,
+   "trecho": "C4T16",
+   "cena": "vira"
+  },
+  {
+   "text": "De vez em quando, o Sol ganha um anel.",
+   "pause": 0.56,
+   "cap": 5,
+   "trecho": "C5T1",
+   "cena": "halo1"
+  },
+  {
+   "text": "É um círculo enorme, com o Sol bem no meio. Se você nunca viu, é porque quase ninguém olha para cima.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T2",
+   "cena": "halo2"
+  },
+  {
+   "text": "Tenta adivinhar do que ele é feito. A, gelo. B, poeira. C, gota de chuva.",
+   "pause": 1.5,
+   "cap": 5,
+   "trecho": "C5T3",
+   "cena": "quiz1"
+  },
+  {
+   "text": "Gelo. Mesmo num dia de calor aqui embaixo.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T4",
+   "cena": "quiz2",
+   "tela": {
+    "pt": "A: GELO"
+   }
+  },
+  {
+   "text": "Lá no alto, a mais de cinco quilômetros do chão, tem uma nuvem fina cheia de cristais de seis lados.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T5",
+   "cena": "cristal1",
+   "tela": {
+    "pt": "+ de 5 km"
+   }
+  },
+  {
+   "text": "A luz entra por um lado do cristal, sai por outro e muda de rumo uns vinte e dois graus.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T6",
+   "cena": "desvio",
+   "tela": {
+    "pt": "22°"
+   }
+  },
+  {
+   "text": "Um cristal sozinho é só uma faísca. Milhões deles, espalhados pelo céu, fecham o círculo.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T7",
+   "cena": "cristal2"
+  },
+  {
+   "text": "E a cor tem ordem. O vermelho desvia menos, então ele fica na borda de dentro.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T8",
+   "cena": "halo3"
+  },
+  {
+   "text": "Em abril de mil quinhentos e trinta e cinco, o céu de Estocolmo amanheceu com anéis e com vários sóis falsos.",
+   "pause": 0.28,
+   "cap": 5,
+   "trecho": "C5T9",
+   "cena": "estoc1",
+   "tela": {
+    "pt": "1535",
+    "sub": "Estocolmo"
+   }
+  },
+  {
+   "text": "Teve discussão sobre o que Deus queria dizer com aquilo. E alguém mandou pintar um quadro.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T10",
+   "cena": "estoc2"
+  },
+  {
+   "text": "Era o céu fazendo o que sempre fez. Sem esforço nenhum, e sem plateia.",
+   "pause": 0.36,
+   "cap": 5,
+   "trecho": "C5T11",
+   "cena": "arte_halo"
+  },
+  {
+   "text": "E tem um detalhe que pouca gente conhece. Duas pessoas lado a lado não veem o mesmo anel.",
+   "pause": 0.32,
+   "cap": 5,
+   "trecho": "C5T12",
+   "cena": "dois"
+  },
+  {
+   "text": "A luz que chega no seu olho vem de outros cristais. O seu anel é só seu.",
+   "pause": 2.55,
+   "cap": 5,
+   "trecho": "C5T13",
+   "cena": "dois2"
+  },
+  {
+   "text": "Falta a última. Século dezesseis. Um escultor italiano, Benvenuto Cellini, sai para andar de manhã cedo.",
+   "pause": 0.32,
+   "cap": 6,
+   "trecho": "C6T1",
+   "cena": "cell1",
+   "fala": "Falta a última. Século dezesseis. Um escultor italiano, Benvenuto Tchelíni, sai para andar de manhã cedo.",
+   "tela": {
+    "pt": "SÉCULO 16",
+    "sub": "Benvenuto Cellini"
+   }
+  },
+  {
+   "text": "A grama está molhada de orvalho. E em volta da sombra da cabeça dele tem uma luz.",
+   "pause": 0.4,
+   "cap": 6,
+   "trecho": "C6T2",
+   "cena": "cell2"
+  },
+  {
+   "text": "Cellini nunca foi um homem modesto. Ele escreveu que aquilo era uma glória, um favor de Deus só para ele.",
+   "pause": 0.36,
+   "cap": 6,
+   "trecho": "C6T3",
+   "cena": "cell3",
+   "fala": "Tchelíni nunca foi um homem modesto. Ele escreveu que aquilo era uma glória, um favor de Deus só para ele."
+  },
+  {
+   "text": "A luz existia mesmo. O engano dele foi achar que era o único.",
+   "pause": 0.4,
+   "cap": 6,
+   "trecho": "C6T4",
+   "cena": "cell4"
+  },
+  {
+   "text": "Cada gota de orvalho funciona como uma lente. Ela junta a luz do Sol na folha e manda uma parte de volta por onde veio.",
+   "pause": 0.32,
+   "cap": 6,
+   "trecho": "C6T5",
+   "cena": "gota"
+  },
+  {
+   "text": "E quem está bem no caminho dessa volta é o seu olho. Por isso o brilho fica em volta da sombra da sua cabeça.",
+   "pause": 0.32,
+   "cap": 6,
+   "trecho": "C6T6",
+   "cena": "sombra1"
+  },
+  {
+   "text": "Se tiver um amigo do lado, ele vai jurar que a luz está na cabeça dele. E ele também vai estar certo.",
+   "pause": 0.36,
+   "cap": 6,
+   "trecho": "C6T7",
+   "cena": "sombra2"
+  },
+  {
+   "text": "Em alemão isso tem nome: Heiligenschein. Quer dizer luz de santo.",
+   "pause": 0.36,
+   "cap": 6,
+   "trecho": "C6T8",
+   "cena": "nome",
+   "fala": "Em alemão isso tem nome: ráiliguen-xáin. Quer dizer luz de santo.",
+   "tela": {
+    "pt": "HEILIGENSCHEIN",
+    "sub": "luz de santo"
+   }
+  },
+  {
+   "text": "Dá para testar. Sol baixo, grama molhada, e você olhando para a própria sombra.",
+   "pause": 0.36,
+   "cap": 6,
+   "trecho": "C6T9",
+   "cena": "teste2"
+  },
+  {
+   "text": "A gente passou dois mil e quinhentos anos pintando luz na cabeça de deus, de rei e de santo.",
+   "pause": 0.32,
+   "cap": 6,
+   "trecho": "C6T10",
+   "cena": "final1"
+  },
+  {
+   "text": "E tinha uma na cabeça de todo mundo, esperando alguém acordar cedo e olhar para o chão.",
+   "pause": 0.56,
+   "cap": 6,
+   "trecho": "C6T11",
+   "cena": "final2"
+  },
+  {
+   "text": "Quem tem luz própria não precisa pedir atenção.",
+   "pause": 0.8,
+   "cap": 6,
+   "trecho": "C6T12",
+   "cena": "arte_luz"
+  },
+  {
+   "text": "E o que mais aparece no céu sem ninguém pedir? Isso fica para um próximo vídeo.",
+   "pause": 0.28,
+   "cap": 6,
+   "trecho": "C6T13",
+   "cena": "proximo"
+  },
+  {
+   "text": "Se você gostou, curte e segue o PipoPop. E comenta aqui embaixo: que tema você quer ver por aqui?",
+   "pause": 2.4,
+   "cap": 6,
+   "trecho": "C6T14",
+   "cena": "fecho"
+  }
+ ]
+}
