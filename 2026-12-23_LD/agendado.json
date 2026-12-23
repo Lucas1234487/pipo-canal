@@ -3,36 +3,33 @@
  "youtube": {
   "via": "buffer",
   "id": "6b29bef7b3fbd43a639c7dbc",
-  "status": "agendado",
+  "status": "publicado",
   "horario": "2026-12-23T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "video_id": "pzO8sreNzlc"
  },
  "facebook": {
   "via": "buffer",
   "id": "6b29befe57f52dcb11e4faa2",
-  "status": "agendado",
+  "status": "publicado",
   "horario": "2026-12-23T11:00:00-03:00",
   "video": "upload.mp4"
  },
  "instagram": {
   "via": "buffer",
   "id": "6b29bf05b3fbd43a639c8b1b",
-  "status": "agendado",
+  "status": "publicado",
   "horario": "2026-12-23T11:00:00-03:00",
-  "video": "upload.mp4"
- },
- "faixa_adicional_youtube": {
-  "publicada": false,
-  "motivo": "vídeo ainda não está no YouTube (o Buffer envia em 23/12 às 11h)",
-  "faixa": "faixa_en.mp3"
+  "video": "upload.mp4",
+  "reel": "DhSzQR6TZVB"
  },
  "miniatura_youtube": {
-  "publicada": false,
-  "motivo": "Buffer não envia miniatura: Studio/Chrome",
+  "publicada": true,
   "arquivo": "miniatura_a.jpg"
  },
  "faixa_en": {
-  "publicada": false,
-  "motivo": "vídeo ainda não está no YouTube (o Buffer envia em 23/12 às 11h)"
- }
+  "publicada": true,
+  "arquivo": "faixa_en.mp3"
+ },
+ "comentario_fixado": true
 }
