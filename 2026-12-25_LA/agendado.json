@@ -1,14 +1,18 @@
 {
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-25T11:00:00-03:00",
   "video": "upload.mp4",
-  "miniatura": "miniatura_a.jpg"
+  "miniatura": "miniatura_a.jpg",
+  "id": "vuPoJdg4WRw",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-23T20:57-03:00"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2026-12-25T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "obs": "publica às 11h pela tarefa do Windows 'PipoPop - Instagram 2026-12-25_LA'"
  },
  "facebook": {
   "via": "pendente",
@@ -17,8 +21,7 @@
   "obs": "sem música em alta; Buffer ou Business Suite"
  },
  "miniatura_youtube": {
-  "publicada": false,
-  "motivo": "enviada junto do agendamento; conferir no ar",
+  "publicada": true,
   "arquivo": "miniatura_a.jpg"
  },
  "faixa_en": {
@@ -36,6 +39,6 @@
  "ig_fb": {
   "publicado": false,
   "horario": "2026-12-25T11:00:00-03:00",
-  "motivo": "Metricool sem cota; Órion local"
+  "motivo": "Instagram: tarefa do Windows às 11h (API não agenda)"
  }
 }
