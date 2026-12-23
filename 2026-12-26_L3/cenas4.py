@@ -86,7 +86,7 @@ def peritos():
     return S,pose,TUDO,5.0
 def barras(a='nossa espécie: 300 mil anos',b='a sua vez: 960 mil anos',va=3.0,vb=9.6,ca='laranja',cb='papel',ta=.2,tb=1.4,mes=(.12,.18,.24)):
     S=nova(); luz(S,**TARDE); mesa(cor=mes); k=9.2/max(va,vb); B=[]
-    for i,(v,c,y,t0,tx) in enumerate(((va,ca,1.75,ta,a),(vb,cb,-.65,tb,b))): o=caixa(f'ba{i}',v*k,.8,.55,mat(c,folhas=0),(0,y,0)); rotulo(tx,3.6,.42,(-2.8,y-.85,0)); B.append((o,v*k,t0))
+    for i,(v,c,y,t0,tx) in enumerate(((va,ca,1.75,ta,a),(vb,cb,-.65,tb,b))): o=caixa(f'ba{i}',v*k,.8,.55,mat(c,folhas=0),(0,y,0)); rotulo(tx,max(3.6,.135*len(tx)),.42,(-4.6+max(3.6,.135*len(tx))/2,y-.85,0)); B.append((o,v*k,t0))
     camera(S,(0,-.1,.2),10.9,(1920,1080),elev=40,az=16)
     def pose(t):
         for o,l,t0 in B: u=U(t,t0,1.3); o.hide_render=u<=.001; o.scale.x=max(.001,u); o.location.x=-4.6+l*u/2
