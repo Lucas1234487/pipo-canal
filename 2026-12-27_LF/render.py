@@ -1,6 +1,7 @@
 # Montador do curta: python3 render.py stills [n...] | video. Midia em /tmp/lf/src, tempos em /tmp/lf/work/timing.json
 import json,os,sys,subprocess,math
 import numpy as np, cv2
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import marca_capitulo as MC, capitulos_marca as KM
 from PIL import ImageDraw as _ID
 _t=_ID.ImageDraw.text
 def _tx(self,*a,**k): k.setdefault('features',['lnum']); return _t(self,*a,**k)   # algarismos alinhados
@@ -12,22 +13,29 @@ WD=os.path.dirname(os.path.abspath(__file__)); B='/tmp/lf'; S=B+'/src'; SEG=B+'/
 W,H,FPS=1920,804,30; BAR=138; XF=12
 ns={}; exec(open(WD+'/edl.py').read(),ns); EDL=ns['EDL']
 T=json.load(open(B+'/work/timing.json')); R=json.load(open(WD+'/roteiro.json')); L=T['lines']; RL=R['lines']; N=len(L)
+if os.environ.get('FB'): RL[-1]=dict(RL[-1],text=R['fala_fb']); L[-1]=dict(T['fb'],start=L[-1]['start'],i=N_ if (N_:=N-1) else 0)
 CAPS=["A noite de quatro de outubro","O ano que começava em março","Um muro na Hispânia","O ano da confusão","Onze minutos","Devolvam os nossos dias","Meia-noite"]
 ROM=['','I','II','III','IV','V','VI']
-CARD=3.6; TAIL=10.6
-FIM=L[-1]['start']+L[-1]['dur']; TOTAL=round((FIM+TAIL)*FPS)/FPS
+CARD=3.6; TAIL=5.6; FB=bool(os.environ.get('FB')); EST=1.8
+FIM=T['lines_fim']; TOTAL=round((FIM+TAIL)*FPS)/FPS
 bounds=[0.0]+[L[i]['start']-.12 for i in range(1,N)]+[TOTAL]
 SHOTS=[]; CARDS=[]   # (f0,f1,chave,op,fala)
 for i in range(N):
     a,b=bounds[i],bounds[i+1]; card=i+1<N and RL[i+1]['cap']!=RL[i]['cap']
     if card: CARDS.append((b-CARD,b,RL[i+1]['cap'])); e=b-CARD
     else: e=b
+    if i==50:   # estampa surpresa em corte seco: entra em "virou" e fica EST segundos
+        v=next(q for w,q,d in L[i]['words'] if w.lower().startswith('virou')); c0,c1=EDL[i]
+        for (x,y,k,o) in ((a,v,c0[0],c0[2]),(v,v+EST,'ESTAMPA',dict(fi=0)),(v+EST,e,c1[0],dict(c1[2],seco=1))): SHOTS.append((round(x*FPS),round(y*FPS),k,dict(o),i))
+        continue
     ws=[x[1] for x in EDL[i]]; tot=sum(ws); t=a
     for j,(k,w,o) in enumerate(EDL[i]):
         o=dict(o); t2=t+(e-a)*w/tot
         if card and j==len(ws)-1: o['fo']=.7
         if i>0 and RL[i-1]['cap']!=RL[i]['cap'] and j==0: o['fi']=.9
         if i==0: o['fi']=.5
+        if k=='FIM': o['fi']=0
+        if i==N-2: o['fo']=.7
         SHOTS.append((round(t*FPS),round(t2*FPS),k,o,i)); t=t2
     if card: SHOTS.append((round(e*FPS),round(b*FPS),'CARD',dict(cap=RL[i+1]['cap']),i))
 def path(k):
@@ -117,7 +125,7 @@ for i,l in enumerate(RL):
     t=l['tela']; a=L[i]['start']+.35; b=min(a+5.0,bounds[i+1]-.25)
     if t['pt']=='10 dias': a=L[i]['start']; 
     if t['pt'] in ('William Hogarth',): b=a+3.0
-    if t['pt']=='Teresa de Ávila': a=L[i]['start']+4.2; b=a+4.4
+    if t['pt']=='Teresa de Ávila': b=next(q[1] for q in SHOTS if q[2]=='r200117621')/FPS-.05; a=min(b-2.4,next(q for w,q,d in L[i]['words'] if w.startswith('Santa')))   # so sobre o retrato
     if t['pt']=='Jano': a+=.8
     if t['pt'] in('304 dias',): a+=3.2; b=bounds[i+1]-.2
     if t['pt']=='VII · VIII · IX · X': a+=1.6; b=bounds[i+1]-1.2
@@ -180,7 +188,7 @@ def leg_im(t):
     f=LATO(38)
     while f.getlength(t)>W*.9: f=LATO(f.size-1)
     im=Image.new('RGBA',(W,BAR),(0,0,0,0)); ImageDraw.Draw(im).text((W/2,62),t,font=f,fill=(226,220,206,255),anchor='mm'); return im
-FECHO=(FIM+3.4,TOTAL)
+FECHO=(L[70]['start']-.1,bounds[71])
 def fecho_im():
     return camada(lambda d:d.text((W/2,H/2+20),R['tela_final']['pt'],font=corm(80,500),fill=COR+(255,),anchor='ms'),sombra=.7)
 def pipo_im(h):
@@ -201,14 +209,12 @@ def textos(f,t):
             r=rampa(t,a,b)
             if x in GRANDE: cv2.convertScaleAbs(f,dst=f,alpha=1-.5*r)
             cola(f,mem('t'+x,lambda:tela_im(x,s)),r)
-    for a,b,c in CARDS:
-        if a<=t<b: cola(f,mem('c%d'%c,lambda:cartao(c)),rampa(t,a+.35,b-.15,.7,.6))
     if TIT[0]<=t<TIT[1]: cola(f,mem('tit',titulo),rampa(t,*TIT,1.0,.7))
     def pipo(al):
         p=mem('pipo',lambda:pipo_im(118)); q=Image.new('RGBA',(p.width+60,p.height+30),(0,0,0,0)); q.paste(p,(30,30))
         q=q.rotate(3.2*math.sin(t*2.6),Image.BICUBIC,center=(q.width/2,q.height)); im=Image.new('RGBA',(W,H),(0,0,0,0)); im.paste(q,(W-q.width-90,H-q.height-46)); cola(f,im,al)
     if t<2.4: pipo(rampa(t,-1,2.4,.1,.6)*.95)
-    if t>FECHO[0]: cola(f,mem('fe',fecho_im),rampa(t,FECHO[0],TOTAL-.1,1.0,.9)); pipo(rampa(t,FECHO[0]+.6,TOTAL-.1,.8,.9))
+    if t>FECHO[0]: cola(f,mem('fe',fecho_im),rampa(t,FECHO[0],FECHO[1]-.1,.6,.6))
 def quadro(f,t):
     o=np.zeros((1080,W,3),np.uint8); o[BAR:BAR+H]=f
     for a,b,x in LEG:
@@ -216,8 +222,15 @@ def quadro(f,t):
     return o
 def gera(k):
     f0,f1,key,o,i=SHOTS[k]; n=f1-f0
-    if key=='CARD':
-        for _ in range(n): yield np.zeros((H,W,3),np.uint8)+np.uint8([7,8,11])
+    if key in('CARD','FIM'):
+        c=MC.Cartao(KM.FIM if key=='FIM' else dict(KM.CFG[o['cap']],titulo=CAPS[o['cap']]),W,H,corm,250 if key=='FIM' else 230)
+        P=None
+        if key=='FIM': g=lambda w:next(q for x,q,d in L[-1]['words'] if x.lower().startswith(w))-f0/FPS; P=([] if FB else [(g('curta'),'Curta')])+[(g('siga'),'Siga'),(g('conte'),'Sugira um tema')]
+        for j in range(n): yield c.quadro(j/FPS,n/FPS,P)
+        return
+    if key=='ESTAMPA':
+        q=cv2.cvtColor(cv2.imread(WD+'/estampa_cena_1920x1080.png'),cv2.COLOR_BGR2RGB)
+        for j in range(n): z=1+.03*max(0,1-j/4); yield cv2.warpAffine(q,np.float32([[z,0,960*(1-z)],[0,z,540*(1-z)]]),(1920,1080))
         return
     p=path(key); art=p.endswith('.jpg'); lt=lut(o.get('g',1.0)*(1.13 if art else 1.03)); m=mascara(o); sat=o.get('sat',.80)
     for j,f in enumerate((foto if art else video)(p,o,n)):
@@ -227,15 +240,17 @@ def gera(k):
         if 'fo' in o: al=min(al,(n-j)/(o['fo']*FPS))
         if i==N-1: al=min(al,(n-j)/45)
         yield cv2.convertScaleAbs(f,alpha=al) if al<1 else f
+key_=lambda k:SHOTS[k][2]
 def parte(a):
-    pi,k0,k1=a; out=f'{SEG}/p{pi:02d}.mkv'
+    pi,k0,k1=a; out=f'{SEG}/p{pi:02d}{"_fb" if FB else ""}.mkv'
     enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x1080','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','13','-pix_fmt','yuv420p','-threads','1',out],stdin=subprocess.PIPE)
     prev=None
     for k in range(k0,k1):
-        f0,f1,key,o,i=SHOTS[k]; ult=None; seco=key=='CARD' or 'fi' in o
+        f0,f1,key,o,i=SHOTS[k]; ult=None; seco=key=='CARD' or 'fi' in o or 'seco' in o
         for j,f in enumerate(gera(k)):
             ult=f
             if prev is not None and j<XF and not seco: f=cv2.addWeighted(f,(j+1)/(XF+1),prev,1-(j+1)/(XF+1),0)
+            if key=='ESTAMPA': enc.stdin.write(f.tobytes()); continue
             f=grao(f,f0+j); t=(f0+j)/FPS; textos(f,t); enc.stdin.write(quadro(f,t).tobytes())
         prev=ult; print('plano',k,key,flush=True); [ _c.pop(x) for x in list(_c) if x[0]=='l' and len(_c)>30 ]
     enc.stdin.close(); enc.wait(); return out
@@ -246,12 +261,14 @@ if __name__=='__main__':
             f0,f1=SHOTS[k][:2]; alvo={int((f1-f0)*.22):'a',int((f1-f0)*.8):'b'}; g=gera(k)
             for j,f in enumerate(g):
                 if j in alvo:
-                    f=grao(f,f0+j); textos(f,(f0+j)/FPS); cv2.imwrite(f'{B}/still/{k:03d}{alvo[j]}.jpg',cv2.resize(quadro(f,(f0+j)/FPS),(480,270),interpolation=cv2.INTER_AREA)[:,:,::-1],[1,88])
+                    f=f if key_(k)=='ESTAMPA' else (textos(g_:=grao(f,f0+j),(f0+j)/FPS),quadro(g_,(f0+j)/FPS))[1]; cv2.imwrite(f'{B}/still/{k:03d}{alvo[j]}.jpg',cv2.resize(f,(480,270),interpolation=cv2.INTER_AREA)[:,:,::-1],[1,88])
         [um(k) for k in ks]
         print(len(SHOTS),TOTAL)
     else:
         # cortes de parte so em cartao ou fade, para nao perder fusao
-        ini=[0]+[k+1 for k,s in enumerate(SHOTS) if s[2]=='CARD']+[len(SHOTS)]
+        ini=[0]+[k+1 for k,s in enumerate(SHOTS) if s[2]=='CARD']+[len(SHOTS)-1,len(SHOTS)]
         P=[(i,a,b) for i,(a,b) in enumerate(zip(ini,ini[1:]))]
+        if len(sys.argv)>2: print(parte(P[int(sys.argv[2])]),'OK'); sys.exit()   # refaz um segmento
+        if FB: print(parte(P[-1]),'OK'); sys.exit()
         with Pool(2) as p: outs=p.map(parte,sorted(P,key=lambda x:x[1]-x[2]),chunksize=1)
         open(SEG+'/lista.txt','w').write(''.join(f"file '{o}'\n" for o in sorted(outs))); print('OK',TOTAL)

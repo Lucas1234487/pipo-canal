@@ -4,10 +4,10 @@
  "tipo_longo": "curta",
  "formato_longo": "L-ENSAIO",
  "voz": "pt-BR-AntonioNeural",
- "rate": "-6%",
+ "rate": "+4%",
  "pitch": "-3Hz",
- "voz_motivo": "narrador fixo do canal; ritmo mais calmo por ser curta cinematográfico",
- "lead": 1.8,
+ "voz_motivo": "narrador fixo do canal; v2 (Lucas, 22/12): um pouco mais rápido e fluido",
+ "lead": 1.2,
  "trim": true,
  "tema": "O calendário: quem decidiu que o ano acaba em 31 de dezembro",
  "titulo": "Os 10 dias que nunca existiram",
@@ -43,7 +43,7 @@
   "short_origem": null,
   "promessa_0_10": "uma quinta-feira, 4 de outubro de 1582, seguida da sexta-feira 15",
   "loop_grande": "Quem decidiu que o ano acaba no dia 31 de dezembro?",
-  "pipo_trama": "assinatura discreta: no começo olha a vela, no fim olha o céu e aponta o próximo vídeo; sem fala e sem aparecer no meio",
+  "pipo_trama": "assinatura discreta: no começo olha a vela, no fim olha a Terra e estoura em pipoca dentro da marca; sem fala; no meio, só a marca nos cartões de capítulo",
   "narrador": "pt-BR-AntonioNeural",
   "proximo_longo": "E a semana, por que tem sete dias?"
  },
@@ -52,11 +52,12 @@
   "pt": "E a semana, por que tem sete dias?"
  },
  "comentario_fixado": "Se você pudesse apagar dez dias do calendário deste ano, quais seriam?",
- "palavras_pt": 1284,
+ "palavras_pt": 1312,
+ "fala_fb": "Se você gostou, siga o PipoPop. E conte nos comentários: que história você quer ver aqui?",
  "lines": [
   {
    "text": "Quatro de outubro de mil quinhentos e oitenta e dois. Uma quinta-feira comum.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 0,
    "trecho": "C0T1",
    "tela": {
@@ -66,13 +67,13 @@
   },
   {
    "text": "Em Roma, em Madri, em Lisboa, as pessoas apagam a vela e vão dormir.",
-   "pause": 1.8,
+   "pause": 1.35,
    "cap": 0,
    "trecho": "C0T2"
   },
   {
    "text": "Quando acordam, é sexta-feira. Quinze de outubro.",
-   "pause": 1.4,
+   "pause": 1.0,
    "cap": 0,
    "trecho": "C0T3",
    "tela": {
@@ -82,19 +83,19 @@
   },
   {
    "text": "Ninguém dormiu demais. Dez dias foram apagados do calendário, por ordem do papa.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 0,
    "trecho": "C0T4"
   },
   {
    "text": "Nesses lugares, ninguém nasceu no dia sete. Ninguém morreu no dia dez. Esses dias não existiram.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 0,
    "trecho": "C0T5"
   },
   {
    "text": "Numa cidade pequena da Espanha, uma freira morreu justamente naquela noite. Santa Teresa de Ávila. A noite de quatro para quinze de outubro.",
-   "pause": 1.2,
+   "pause": 0.82,
    "cap": 0,
    "trecho": "C0T6",
    "tela": {
@@ -104,19 +105,19 @@
   },
   {
    "text": "Todo fim de ano, o mundo inteiro espera uma meia-noite. E alguém sempre promete: esse vai ser o meu ano.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 0,
    "trecho": "C0T7"
   },
   {
    "text": "Só que essa meia-noite também foi escolhida por alguém. Quem decidiu que o ano acaba no dia trinta e um de dezembro?",
-   "pause": 9.4,
+   "pause": 8.6,
    "cap": 0,
    "trecho": "C0T8"
   },
   {
    "text": "Comece pelos nomes. Setembro vem de sete. Outubro, de oito. Novembro, de nove. Dezembro, de dez.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 1,
    "trecho": "C1T1",
    "tela": {
@@ -126,25 +127,25 @@
   },
   {
    "text": "Agora conte nos dedos. Dezembro é o mês doze.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 1,
    "trecho": "C1T2"
   },
   {
    "text": "A conta não fecha porque o começo mudou de lugar. O ano romano mais antigo abria em março.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 1,
    "trecho": "C1T3"
   },
   {
    "text": "Fazia sentido. Em março, o frio vai embora da Itália. Os campos acordam. Os exércitos também. O mês leva o nome de Marte, o deus da guerra.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 1,
    "trecho": "C1T4"
   },
   {
    "text": "A tradição conta que esse primeiro calendário tinha só dez meses. Trezentos e quatro dias.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 1,
    "trecho": "C1T5",
    "tela": {
@@ -153,19 +154,19 @@
   },
   {
    "text": "E o resto? O resto era inverno. Um pedaço do ano sem nome de mês, esperando a terra descongelar.",
-   "pause": 1.3,
+   "pause": 0.82,
    "cap": 1,
    "trecho": "C1T6"
   },
   {
    "text": "Depois vieram janeiro e fevereiro, pra tapar o buraco. A lenda dá o crédito a um rei, Numa Pompílio.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 1,
    "trecho": "C1T7"
   },
   {
    "text": "Janeiro ganhou o nome de Jano, o deus das portas. Um rosto olha pra trás. O outro olha pra frente.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 1,
    "trecho": "C1T8",
    "tela": {
@@ -175,19 +176,19 @@
   },
   {
    "text": "É um bom nome pra um começo. Só que os homens que governavam Roma tomavam posse em março. Faltava um empurrão.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 1,
    "trecho": "C1T9"
   },
   {
    "text": "Ele veio de uma briga por causa de um muro.",
-   "pause": 4.8,
+   "pause": 4.42,
    "cap": 1,
    "trecho": "C1T10"
   },
   {
    "text": "Ano cento e cinquenta e quatro antes de Cristo. No interior da atual Espanha, uma cidade chamada Segeda resolve erguer uma muralha.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 2,
    "trecho": "C2T1",
    "tela": {
@@ -197,37 +198,37 @@
   },
   {
    "text": "Roma manda parar. Segeda responde que o acordo proibia cidade nova, e não muro novo.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 2,
    "trecho": "C2T2"
   },
   {
    "text": "Roma escolhe a guerra. E esbarra num problema de agenda.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 2,
    "trecho": "C2T3"
   },
   {
    "text": "O homem que ia comandar o exército era o novo cônsul. E cônsul só assumia em quinze de março.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 2,
    "trecho": "C2T4"
   },
   {
    "text": "Até juntar a tropa e chegar à Hispânia, boa parte do ano já teria ido embora.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 2,
    "trecho": "C2T5"
   },
   {
    "text": "O Senado fez o que governos costumam fazer quando a regra atrapalha. Mudou a regra.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 2,
    "trecho": "C2T6"
   },
   {
    "text": "A partir de cento e cinquenta e três antes de Cristo, os cônsules passaram a assumir em primeiro de janeiro.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 2,
    "trecho": "C2T7",
    "tela": {
@@ -237,25 +238,25 @@
   },
   {
    "text": "O Sol não teve nada com isso. Nem a Lua. O começo do ano andou por causa da pressa de uma guerra.",
-   "pause": 1.6,
+   "pause": 1.0,
    "cap": 2,
    "trecho": "C2T8"
   },
   {
    "text": "E o cônsul apressado? Perdeu feio. A derrota caiu no dia da festa de Vulcano, e os romanos passaram a evitar batalha naquela data.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 2,
    "trecho": "C2T9"
   },
   {
    "text": "Janeiro ficou. Mas o calendário de Roma tinha um defeito pior. E gente poderosa gostava dele.",
-   "pause": 4.8,
+   "pause": 4.42,
    "cap": 2,
    "trecho": "C2T10"
   },
   {
    "text": "O ano romano tinha trezentos e cinquenta e cinco dias. Faltavam dez pra acompanhar o Sol.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 3,
    "trecho": "C3T1",
    "tela": {
@@ -264,25 +265,25 @@
   },
   {
    "text": "Pra compensar, de tempos em tempos entrava um mês extra. Quem decidia quando eram os sacerdotes.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 3,
    "trecho": "C3T2"
   },
   {
    "text": "E sacerdote, em Roma, era político. Um mês a mais era um mês a mais no poder.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 3,
    "trecho": "C3T3"
   },
   {
    "text": "Autores antigos contam que o mês extra virou favor. Esticava o mandato dos amigos e encurtava o dos inimigos.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 3,
    "trecho": "C3T4"
   },
   {
    "text": "Quando Júlio César chegou ao topo, o calendário dizia uma estação. A janela mostrava outra.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 3,
    "trecho": "C3T5",
    "tela": {
@@ -292,19 +293,19 @@
   },
   {
    "text": "César conhecia o Egito, onde o ano seguia o Sol. Consultou um astrônomo chamado Sosígenes e mandou consertar tudo de uma vez.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 3,
    "trecho": "C3T6"
   },
   {
    "text": "Só que, pra começar certo, era preciso pagar a dívida inteira num ano só.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 3,
    "trecho": "C3T7"
   },
   {
    "text": "O ano quarenta e seis antes de Cristo teve quatrocentos e quarenta e cinco dias.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 3,
    "trecho": "C3T8",
    "tela": {
@@ -314,25 +315,25 @@
   },
   {
    "text": "Ficou conhecido como o ano da confusão. Imagine esperar o ano novo, e o ano não acabar.",
-   "pause": 1.8,
+   "pause": 1.5,
    "cap": 3,
    "trecho": "C3T9"
   },
   {
    "text": "Até que, em primeiro de janeiro de quarenta e cinco antes de Cristo, nasceu um calendário novo. Trezentos e sessenta e cinco dias, e um dia a mais a cada quatro anos.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 3,
    "trecho": "C3T10"
   },
   {
    "text": "É quase o que está na sua parede. Quase. Sobrou um erro de onze minutos.",
-   "pause": 4.9,
+   "pause": 4.42,
    "cap": 3,
    "trecho": "C3T11"
   },
   {
    "text": "O ano de César era onze minutos mais longo que o ano do Sol. Onze minutos é o tempo de um café.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 4,
    "trecho": "C4T1",
    "tela": {
@@ -341,31 +342,31 @@
   },
   {
    "text": "Mas o café de todo ano vira um dia inteiro a cada cento e vinte e oito anos. O império caiu, os reinos trocaram de dono, e o erro continuou andando.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 4,
    "trecho": "C4T2"
   },
   {
    "text": "Nesse caminho, até o primeiro de janeiro se perdeu. Na Europa medieval, cada lugar abria o ano quando queria.",
-   "pause": 0.4,
+   "pause": 0.44,
    "cap": 4,
    "trecho": "C4T3"
   },
   {
    "text": "Uns, no Natal. Outros, em vinte e cinco de março. Outros, na Páscoa, que nem tem dia fixo.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 4,
    "trecho": "C4T4"
   },
   {
    "text": "Dava pra viajar de uma cidade a outra e trocar de ano no caminho.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 4,
    "trecho": "C4T5"
   },
   {
    "text": "Na França, quem acabou com isso foi um rei de catorze anos. Em mil quinhentos e sessenta e quatro, Carlos Nono mandou o ano começar em primeiro de janeiro no reino inteiro.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 4,
    "trecho": "C4T6",
    "tela": {
@@ -375,13 +376,13 @@
   },
   {
    "text": "A Igreja tinha outra preocupação: a Páscoa. A data depende do começo da primavera europeia. No papel, ela chegava em vinte e um de março. No céu, já chegava no dia onze.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 4,
    "trecho": "C4T7"
   },
   {
    "text": "Dez dias de diferença entre o papel e o céu.",
-   "pause": 1.6,
+   "pause": 1.35,
    "cap": 4,
    "trecho": "C4T8",
    "tela": {
@@ -390,19 +391,19 @@
   },
   {
    "text": "A solução saiu da cabeça de um médico da Calábria, Luigi Lilio. Ele morreu antes de ver o resultado.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 4,
    "trecho": "C4T9"
   },
   {
    "text": "Cortar três anos bissextos a cada quatrocentos anos. E, pra acertar o passado, apagar dez dias de uma vez.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 4,
    "trecho": "C4T10"
   },
   {
    "text": "O papa Gregório Treze assinou. E a ordem lembrou até de quem devia. Conta com data marcada ganhava dez dias a mais.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 4,
    "trecho": "C4T11",
    "tela": {
@@ -412,31 +413,31 @@
   },
   {
    "text": "Foi assim que a quinta-feira, quatro, virou sexta-feira, quinze. A semana nem percebeu.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 4,
    "trecho": "C4T12"
   },
   {
    "text": "Só tinha um detalhe. O papa não mandava em todo mundo.",
-   "pause": 4.9,
+   "pause": 4.42,
    "cap": 4,
    "trecho": "C4T13"
   },
   {
    "text": "Por mais de cem anos, cruzar uma fronteira na Europa podia ser uma viagem no tempo. Você saía no dia primeiro e chegava no dia onze.",
-   "pause": 0.7,
+   "pause": 0.57,
    "cap": 5,
    "trecho": "C5T1"
   },
   {
    "text": "A Suécia quis mudar aos poucos e se perdeu no meio de uma guerra. Pra voltar atrás, precisou de um dia que quase ninguém mais teve.",
-   "pause": 0.5,
+   "pause": 0.47,
    "cap": 5,
    "trecho": "C5T2"
   },
   {
    "text": "Trinta de fevereiro de mil setecentos e doze.",
-   "pause": 1.5,
+   "pause": 1.3,
    "cap": 5,
    "trecho": "C5T3",
    "tela": {
@@ -446,7 +447,7 @@
   },
   {
    "text": "A Inglaterra resistiu até mil setecentos e cinquenta e dois. Lá, depois do dois de setembro veio o catorze.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 5,
    "trecho": "C5T4",
    "tela": {
@@ -456,19 +457,19 @@
   },
   {
    "text": "E daqui sai a cena mais famosa dessa história. A multidão na rua, furiosa, gritando: devolvam os nossos onze dias.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 5,
    "trecho": "C5T5"
   },
   {
    "text": "Está em muito livro. E quase com certeza nunca aconteceu.",
-   "pause": 1.3,
+   "pause": 1.0,
    "cap": 5,
    "trecho": "C5T6"
   },
   {
    "text": "A prova famosa é esta cena de William Hogarth. Repare no cartaz, no chão. Ele pede os onze dias de volta.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 5,
    "trecho": "C5T7",
    "tela": {
@@ -478,13 +479,13 @@
   },
   {
    "text": "Era uma sátira de campanha eleitoral. A piada virou notícia. A notícia virou história. Os historiadores procuraram os motins nos registros da época e não acharam.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 5,
    "trecho": "C5T8"
   },
   {
    "text": "A Rússia só trocou em mil novecentos e dezoito. Por isso a Revolução de Outubro faz aniversário em novembro.",
-   "pause": 0.9,
+   "pause": 0.67,
    "cap": 5,
    "trecho": "C5T9",
    "tela": {
@@ -493,57 +494,69 @@
   },
   {
    "text": "O calendário que hoje parece tão natural quanto a chuva levou séculos pra ser aceito. País por país.",
-   "pause": 0.6,
+   "pause": 0.52,
    "cap": 5,
    "trecho": "C5T10"
   },
   {
    "text": "E ele ainda erra. Um dia a cada três mil anos, mais ou menos. Esse, a gente deixa pra depois.",
-   "pause": 5.1,
+   "pause": 4.42,
    "cap": 5,
    "trecho": "C5T11"
   },
   {
    "text": "Então, quem decidiu que o ano acaba em trinta e um de dezembro?",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 6,
    "trecho": "C6T1"
   },
   {
    "text": "Um Senado com pressa de guerrear. Um general que acertou as contas com o Sol. Um rei de catorze anos. Um papa preocupado com a Páscoa. E dezenas de governos que assinaram embaixo, cada um no seu tempo.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 6,
    "trecho": "C6T2"
   },
   {
    "text": "Nessa noite, nenhuma estação começa. Não é a noite mais longa, nem a mais curta. Lá em cima, é uma noite qualquer.",
-   "pause": 1.0,
+   "pause": 0.72,
    "cap": 6,
    "trecho": "C6T3"
   },
   {
    "text": "A linha, fomos nós que riscamos. Tem povo que vira o ano na lua nova. Tem povo que vira na primavera.",
-   "pause": 0.8,
+   "pause": 0.62,
    "cap": 6,
    "trecho": "C6T4"
   },
   {
    "text": "Mas, nessa meia-noite, quase todo mundo combinou de recomeçar na mesma hora.",
-   "pause": 3.2,
+   "pause": 2.8,
    "cap": 6,
    "trecho": "C6T5"
   },
   {
    "text": "Em mil quinhentos e oitenta e dois, dez dias sumiram, e ninguém pôde fazer nada com eles.",
-   "pause": 1.3,
+   "pause": 1.15,
    "cap": 6,
    "trecho": "C6T6"
   },
   {
    "text": "Este ano ainda tem alguns. Esses existem.",
-   "pause": 0.4,
+   "pause": 3.6,
    "cap": 6,
    "trecho": "C6T7"
+  },
+  {
+   "text": "E a semana, por que tem sete dias?",
+   "pause": 1.5,
+   "cap": 6,
+   "trecho": "C6T8"
+  },
+  {
+   "text": "Se você gostou, curta o vídeo e siga o PipoPop. E conte nos comentários: que história você quer ver aqui?",
+   "pause": 0.4,
+   "cap": 6,
+   "trecho": "C6T9"
   }
  ]
 }

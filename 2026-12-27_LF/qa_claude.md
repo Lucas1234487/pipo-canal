@@ -1,17 +1,11 @@
-# QA 2026-12-27_LF (curta, 9:48, PT), 22/12/2026. Feito pelo próprio produtor: falta um revisor independente
-VEREDITO: APROVA para revisão do Lucas (não agendado).
-- Técnica: 1920x1080, 30 fps, 587,9 s, 92,0 MB, h264 + aac. -13,7 LUFS, pico -1,1 dBFS.
-- Imagem: 2 quadros de cada um dos 121 planos antes de codificar e 59 quadros do arquivo final (5 s, 15 s, ... 585 s), todos olhados.
-- Voz: início das 70 falas medido no arquivo final por correlação; desvio máximo de 4 ms. A legenda usa o texto do roteiro, 1 linha, na faixa preta.
-- Silêncios medidos: vela (-46 dB), 10 dias (-46 dB), depois da meia-noite (-54 dB), antes de "Este ano" (-60 dB).
-- Licenças: 107 itens com URL; Art Institute (domínio público na API do item), Cleveland (CC0 no item), Rijksmuseum (domínio público no registro do item), Pixabay e NASA. Sem pessoa viva em destaque; multidões só em silhueta.
-- Fatos: 25 itens com 2 links ou mais em fatos.md.
-## Corrigido durante a produção
-Frontão com a palavra LIBERTY no lugar do Senado romano (trocado por desenho de senadores); números sobre imagem clara; bustos cortados; algarismos antigos em que "10" parecia "IO"; legenda com palavra órfã.
+# QA 2026-12-27_LF versão 2 (8:25, PT), 23/12/2026. Feito pelo próprio produtor: sem revisor independente
+VEREDITO: pronto para o Lucas rever. Não agendado.
+- Pedidos: narração cerca de 18% mais rápida (159 -> 188 palavras/min) com pausas menores; marca Eco nos 6 capítulos e no fecho, com cor, fundo e aro de cada tema; estampa de outubro de 1582 em corte seco (345,97 a 347,77 s); pergunta da semana falada; fecho com curtir, seguir, comentar e sugerir tema; legenda do mesmo tamanho (Lato 38).
+- Arquivos: upload.mp4 e upload_fb.mp4, 1920x1080, 30 fps, 505,4 s, 15.163 quadros, menos de 95 MB; -13,8 LUFS, pico -1,2 dBFS.
+- Imagem: 63 quadros, um a cada 8 s, mais estampa e cartões, todos olhados.
+- Voz: início das 72 falas PT e das 72 EN medido nos arquivos, desvio máximo de 4 ms. Nenhuma fala EN passa da janela.
+- Corrigido: letreiro "Teresa de Ávila" caía sobre a Lua; agora fica só sobre o retrato.
 ## Limites
-- Ninguém ouviu o arquivo: a trilha foi conferida só por medida. O Lucas precisa ouvir.
-- Cenas ilustrativas: a planície de "Segeda" e o rio do "Egito" não são os lugares reais; a descrição avisa.
-- O cartaz de Hogarth fica um pouco mole no zoom (imagem de 1686 px), mas dá para ler.
-- O painel pequeno de Carlos IX mostra um homem adulto com barba; o retrato grande é uma gravura datada de 1569, cinco anos depois do édito.
-- Sem avaliação do Gemini.
-- Faixa EN: 70 falas nos mesmos instantes da PT, nenhuma passa da janela; mesma trilha.
+- Ninguém ouviu: pronúncia, ritmo e trilha só foram medidos.
+- O guardrails.py bloqueia por causa de "curta o vídeo" na fala final. É ordem do Lucas (22/12) e vence a regra; falta atualizar kit/contrato_roteiro.py.
+- Sem Gemini. Paisagens de Segeda e do Egito são ilustrativas (a descrição avisa). O desenho pequeno de Carlos IX mostra um adulto de barba.

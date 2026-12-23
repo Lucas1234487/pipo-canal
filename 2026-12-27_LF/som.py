@@ -1,7 +1,8 @@
 # Trilha original por codigo (sem terceiros) + ambientes procedurais e do kit CC0. python3 som.py [en]
 import json,os,sys,subprocess,wave
 import numpy as np
-from scipy.signal import fftconvolve,butter,sosfilt
+from scipy.signal import oaconvolve,butter,sosfilt
+from scipy.ndimage import uniform_filter1d as media   # memória baixa: float32 e convolução em blocos
 SR=48000; WD=os.path.dirname(os.path.abspath(__file__)); B='/tmp/lf'; REPO=os.path.dirname(os.path.dirname(WD))
 sys.argv,EN=[sys.argv[0],'x'],'en' in sys.argv; sys.path.insert(0,WD)
 import render as V
@@ -43,7 +44,7 @@ def ruido(d,lo,hi,mov=.2):
     k=.55+.3*np.sin(2*np.pi*mov*t+rng.random()*6)+.15*np.sin(2*np.pi*mov*2.7*t); x=x/(np.std(x)+1e-9)*k[:,None]; return x*env(N,min(1.2,d/3),min(1.4,d/3))[:,None]
 def sino(m,d=6):
     t=np.arange(int(d*SR))/SR; f=nota(m); x=sum(a*np.sin(2*np.pi*f*r*t)*np.exp(-t*k) for r,a,k in((.5,.6,.5),(1,1,.7),(1.19,.6,.9),(1.5,.35,1.2),(2,.5,1.3),(2.74,.25,2),(3.76,.12,3)))*np.minimum(1,t/.004); return np.dstack([x,x])[0]*.09
-MUS=np.zeros((n,2)); FX=np.zeros((n,2))
+MUS=np.zeros((n,2),np.float32); FX=np.zeros((n,2),np.float32)
 cap0=[0]+[b for a,b,c in V.CARDS]+[V.TOTAL]; ini=[0]+[a for a,b,c in V.CARDS]
 # acordes (midi) por capitulo; ~7,5 s cada
 PR=[[[38,57,62,65],[34,58,62,65],[31,58,62,67],[33,57,61,64]],
@@ -66,11 +67,19 @@ for c in range(7):
         if c==2 and 1<=j<k-1:
             for h in range(int(q/.36)): soma(MUS,pizz(ch[0]+12+(0,7,12,7)[h%4],.5+.3*(h%4==0)),a+j*q+h*q/int(q/.36))
     if c: soma(FX,tambor(.8),a+.35)
+tp=carrega(REPO+'/assets/som/pipo_tum_pim.wav'); tp=filt(tp/np.abs(tp).max(),5200)
+for a in [a for a,b,c in V.CARDS]+[V.SHOTS[-1][0]/30]: soma(FX,tp,a+.18,.13)   # "tum, pim" da marca, baixo, junto com o eco
+EA=next(s for s in V.SHOTS if s[2]=='ESTAMPA'); ea,eb=EA[0]/30,EA[1]/30   # estampa: a trilha some, um clique seco entra e outro sai
+for a,q in((ea,1.),(eb,.6)):
+    tt=np.arange(int(.12*SR))/SR; x=(filt(rng.normal(0,1,len(tt)),1500,'high')*np.exp(-tt*70)+np.sin(2*np.pi*140*tt)*np.exp(-tt*40))*.34*q; soma(FX,np.dstack([x,x])[0],a)
 soma(FX,tambor(.9),V.TIT[0]+.1); soma(FX,tambor(.55),L[20]['start']-.1); soma(FX,tambor(.8),L[35]['start']+.3); soma(FX,tambor(.7),L[46]['start'])
 soma(MUS,cordas([26,38,50,57,62,66,69],9.5,1.1),V.TOTAL-10,1.0)
 # reverberacao
 t=np.arange(int(3.6*SR))/SR; ir=filt(rng.normal(0,1,(len(t),2)),3200)*np.exp(-t*1.9)[:,None]; ir/=np.sqrt((ir**2).sum(0))
-def rev(x,w): return x+w*np.dstack([fftconvolve(x[:,k],ir[:,k])[:len(x)] for k in(0,1)])[0]
+ir=ir.astype(np.float32)
+def rev(x,w):
+    for k in(0,1): x[:,k]+=w*oaconvolve(x[:,k],ir[:,k])[:len(x)]
+    return x
 MUS=rev(MUS,.55); 
 # ambientes ligados ao plano
 KIT=REPO+'/assets/sfx/'; fogo=carrega(KIT+'fire-crackling/fire-1.wav'); chuva=carrega(KIT+'rain-long-thunder/rain-thunder.ogg')
@@ -96,24 +105,20 @@ for f0,f1,key,o,i in V.SHOTS:
 sp=[s for s in V.SHOTS if s[2]=='v175213'][0]; soma(FX,ruido(.9,300,1800,.9),sp[0]/30+1.5,.05)
 FX=rev(FX,.25)
 # silencios de proposito: a vela, 445 dias, os 10 dias, depois da meia-noite, ultima frase
-g=np.ones(n); tt=np.arange(n)/SR
+g=np.ones(n,np.float32); TT=(np.arange(n)/SR).astype(np.float32)
 def cala(a,b,alvo=.0,r=.9):
-    global g; k=np.clip((tt-a)/r,0,1)*np.clip((b-tt)/(r*1.3),0,1); g=np.minimum(g,1-(1-alvo)*k)
+    global g; k=np.clip((TT-a)/r,0,1)*np.clip((b-TT)/(r*1.3),0,1); g=np.minimum(g,1-(1-alvo)*k)
 cala(ult(1)-.6,L[2]['start']+.1,.0,.7); cala(ult(35)-.5,L[36]['start']+2.5,.05); cala(ult(36)-.2,L[37]['start']+.2,.08); cala(ult(45)-.2,L[47]['start'],.0,.8)
 cala(ult(53)-.1,L[54]['start']+2.6,.12); cala(ult(56)-.1,L[57]['start']+3,.1); cala(ult(67)+.8,L[69]['start']+2.0,.0,1.3)
-MUS*=g[:,None]; gf=np.ones(n); a,b=ult(67)+1.4,L[68]['start']+6; gf[int(a*SR):int(b*SR)]=.12; gf=np.convolve(gf,np.ones(SR//2)/(SR//2),'same'); FX*=gf[:,None]
+g[int(ea*SR):int(eb*SR)]=0; g=media(g,480); MUS*=g[:,None]; gf=np.ones(n,np.float32); a,b=ult(67)+1.4,L[68]['start']+6; gf[int(a*SR):int(b*SR)]=.12; gf=media(gf,SR//2); FX*=gf[:,None]
 # voz
-VOZ=np.zeros(n); AD=B+('/en/aud_en' if EN else '/work/aud')
+VOZ=np.zeros(n,np.float32); AD=B+('/en/aud_en' if EN else '/work/aud')
 for i,l in enumerate(L):
     x=carrega(f'{AD}/l{i}.wav').mean(1); x=filt(x,75,'high'); x=x/(np.sqrt((x[np.abs(x)>.01]**2).mean())+1e-9)*.11; x=np.tanh(x*1.5)/1.5; s=int(l['start']*SR); e=min(n,s+len(x)); VOZ[s:e]+=x[:e-s]
-VZ=np.dstack([VOZ,VOZ])[0]; VZ=VZ+.045*np.dstack([fftconvolve(VOZ,ir[:,k])[:n] for k in(0,1)])[0]
 # ducking
-e=np.convolve(np.abs(VOZ),np.ones(SR//5)/(SR//5),'same'); act=np.clip(e/.02,0,1); act=np.convolve(act,np.hanning(int(.7*SR))/np.hanning(int(.7*SR)).sum(),'same'); duck=1-.56*act
-mr=np.sqrt((MUS[np.abs(MUS).max(1)>.001]**2).mean()); MUS*=.062/mr
-F=(MUS+FX)*duck[:,None]; fim=np.clip((V.TOTAL-tt)/1.6,0,1)[:,None]
-def grava(x,p):
-    x=np.clip(x,-1,1); w=wave.open(p,'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32767).astype(np.int16).tobytes()); w.close()
-rms=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9)
-print('voz',rms(VZ),'musica',rms(MUS*duck[:,None]),'fx',rms(FX*duck[:,None]),'pico',np.abs(F+VZ).max())
-nome='en' if EN else 'pt'; grava((F+VZ)*fim*.8,f'{B}/mix_{nome}.wav')
-if not EN: grava(F*fim*.8,f'{B}/fundo.wav')
+e=media(np.abs(VOZ),SR//5); act=np.clip(e/.02,0,1); act=media(media(act,int(.35*SR)),int(.35*SR)); duck=1-.56*act
+q=np.abs(MUS).max(1)>.001; mr=float(np.sqrt((MUS[q].astype(float)**2).mean())); MUS*=.062/mr
+MUS+=FX; MUS*=(duck*np.clip((V.TOTAL-TT)/1.6,0,1)*.8)[:,None]
+w=wave.open(B+'/fundo.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+for i in range(0,n,SR*30): w.writeframes((np.clip(MUS[i:i+SR*30],-1,1)*32767).astype(np.int16).tobytes())
+w.close(); print('OK',float(np.abs(MUS).max()))
