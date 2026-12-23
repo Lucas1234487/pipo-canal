@@ -1,0 +1,76 @@
+{
+ "pilar": "K1",
+ "formato": "corte",
+ "origem": "corte",
+ "lang_audio": "pt",
+ "formato_tela": "9:16",
+ "estilo": "pipopop",
+ "voz": "pt-BR-AntonioNeural",
+ "titulo": "A Lua está indo embora, e dá pra medir",
+ "descricao": "A Lua está se afastando da Terra 3,8 cm por ano, mais ou menos o ritmo da sua unha crescendo. E dá pra medir: os astronautas das missões Apollo 11, 14 e 15 deixaram refletores no chão da Lua. Um telescópio aqui na Terra dispara um laser, a luz bate no refletor e volta em cerca de 2,5 segundos. Pelo tempo da viagem, dá pra medir a distância com precisão de milímetros. Desde 1969, a Lua já se afastou mais de 2 metros.\n\nVídeo completo no canal: A maior Lua cheia em quase 9 anos é hoje.\n\nFontes: Live Science (o ritmo de 3,8 cm por ano); NASA (LRO, medição por laser); JPL (refletores das Apollo); NIST (ida e volta do laser).\nImagens e vídeos: NASA (domínio público) e Pixabay (jaumeps99, zhangliams). A NASA não patrocina nem endossa este vídeo. Narração com voz de IA.\n\n#PipoPop #Superlua #Lua #Astronomia #Espaço",
+ "comentario_fixado": "Você sabia que dá pra medir a distância da Lua com laser?",
+ "hashtags": [
+  "#PipoPop",
+  "#Superlua",
+  "#Lua",
+  "#Astronomia",
+  "#Espaço"
+ ],
+ "horario": "2026-12-24T12:07:00-03:00",
+ "horario_yt": "2026-12-24T12:07:00-03:00",
+ "horario_ig_fb": "2026-12-24T12:07:00-03:00",
+ "rotatividade": "alta",
+ "longo_pai": "2026-12-23_LD",
+ "corte_de": "2026-12-23_LD",
+ "trechos": [
+  "C2T9",
+  "C2T10",
+  "C2T11",
+  "C2T12",
+  "C2T13",
+  "C2T14",
+  "C2T15"
+ ],
+ "related_video": null,
+ "related_video_nota": "preencher com o id do YouTube do longo 2026-12-23_LD depois que ele publicar (quarta 11:00); o corte só sai depois (guardrail corte_apos_longo)",
+ "acessorio_pipo": null,
+ "duracao_s": 39.9,
+ "plano_producao": "B: recorte vertical do upload.mp4 do longo (painel 840x640 do quadro 16:9 sem legenda nem telas, fundo desfocado do mesmo recorte), legenda e telas refeitas no 9:16; plano A não feito: pixabay_key agora existe e a API responde, mas a renderização do longo (/tmp/ld: EDL, fontes e render.py) não está mais disponível e a mídia vem de ~35 fontes (NASA e Pixabay), refazer tudo para 1 corte não compensa",
+ "cena_final": {
+  "dur_s": 3,
+  "chamada": "siga",
+  "fala": "Siga o PipoPop pra olhar pro céu com outros olhos.",
+  "tela": "Siga o PipoPop",
+  "fala_fb": "Siga o PipoPop pra olhar pro céu com outros olhos.",
+  "tema": "ceu",
+  "visual": "kit2d/cena_final_v2.py --estilo charmosa --troca: Pipo chega andando, acena, estoura em pipoca, iris-out; fundo e acessórios do tema ceu (REGRAS §5.5)"
+ },
+ "abertura": {
+  "pt": "A Lua está indo embora, e dá pra medir.",
+  "en": "The Moon is drifting away, and we can measure it.",
+  "dur_s": 2.47
+ },
+ "creditos_midia": "NASA (domínio público) e Pixabay (jaumeps99, zhangliams)",
+ "melhoria_aplicada": "Legenda do corte refeita a partir do text da fala (corrige o defeito do C2T15 do longo, 'Níl Ármistrong'), números idênticos à fala, legenda queimada do 16:9 fora do quadro (sem duplicar) e telas refeitas no vertical; marca d'água Eco e cena final v2 charmosa (§5.5, §6.6).",
+ "faixa_en": "faixa_en.mp3 (abertura e cena final em EN por tts edge en-US-AndrewMultilingualNeural; trecho recortado da faixa_en.mp3 do longo, mesma janela 176,2 a 210,6 s)",
+ "tela_c2t9_omitida": "a tela 'ELA ESTÁ INDO EMBORA' do C2T9 foi omitida porque repetiria a tela da abertura",
+ "youtube": {
+  "titulo": "A Lua está indo embora, e dá pra medir",
+  "descricao": "A Lua está se afastando da Terra 3,8 cm por ano, mais ou menos o ritmo da sua unha crescendo. E dá pra medir: os astronautas das missões Apollo 11, 14 e 15 deixaram refletores no chão da Lua. Um telescópio aqui na Terra dispara um laser, a luz bate no refletor e volta em cerca de 2,5 segundos. Pelo tempo da viagem, dá pra medir a distância com precisão de milímetros. Desde 1969, a Lua já se afastou mais de 2 metros.\n\nVídeo completo no canal: A maior Lua cheia em quase 9 anos é hoje.\n\nFontes: Live Science (o ritmo de 3,8 cm por ano); NASA (LRO, medição por laser); JPL (refletores das Apollo); NIST (ida e volta do laser).\nImagens e vídeos: NASA (domínio público) e Pixabay (jaumeps99, zhangliams). A NASA não patrocina nem endossa este vídeo. Narração com voz de IA.\n\n#PipoPop #Superlua #Lua #Astronomia #Espaço\nSe inscreve pra não perder o próximo céu do PipoPop.",
+  "comentario_fixado": "Você sabia que dá pra medir a distância da Lua com laser? Se inscreve pra não perder o próximo céu do PipoPop."
+ },
+ "instagram": {
+  "legenda": "A Lua está indo embora, 3,8 cm por ano, e dá pra medir com laser. Você sabia que dá pra medir a distância da Lua com laser?\n\nVídeo completo no canal.\n\n#PipoPop #Superlua #Lua #Astronomia #Espaço",
+  "comentario_fixado": "Você sabia que dá pra medir a distância da Lua com laser?"
+ },
+ "facebook": {
+  "legenda": "A Lua se afasta da Terra 3,8 cm por ano, e a gente sabe porque deixou refletores lá: um laser vai e volta em cerca de 2,5 segundos. Mais de 2 metros desde 1969. Vídeo completo no canal.\n\n#PipoPop #Superlua #Lua #Astronomia #Espaço",
+  "comentario_fixado": "Você sabia que dá pra medir a distância da Lua com laser?",
+  "cena_final_fala": "Siga o PipoPop pra olhar pro céu com outros olhos."
+ },
+ "e_musica": {
+  "yt": "trilha do longo (recorte) e narração",
+  "ig": "nenhum"
+ },
+ "template_titulo": "nenhum"
+}

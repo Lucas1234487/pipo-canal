@@ -1,0 +1,38 @@
+{
+ "lang": "pt",
+ "formato": "9:16",
+ "corte_de": "2026-12-23_LD",
+ "corte_id": "K1",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "lead": 0.15,
+ "titulo": "A Lua está indo embora, e dá pra medir",
+ "tema": "A Lua se afasta 3,8 cm por ano; os refletores deixados pelas Apollo 11, 14 e 15 refletem o laser de um telescópio (ida e volta em cerca de 2,5 s) e provam que ela já se afastou mais de 2 m desde 1969.",
+ "hashtags": ["#PipoPop", "#Superlua", "#Lua", "#Astronomia", "#Espaço"],
+ "contrato": {
+  "genero": "myth-busting",
+  "modificador": "nenhum",
+  "pra_quem_manda": "quem vai olhar a superlua e nunca ouviu que a Lua se afasta",
+  "pedido_pipo": "a Pipo aparece pequena no fim, sem pedir nada (a chamada é do narrador)",
+  "detalhe_rever": "o refletor no chão da Lua e o laser verde"
+ },
+ "lines": [
+  {"text": "A Lua está indo embora, e dá pra medir.", "fala": "abertura própria"},
+  {"text": "Resultado: a Lua está indo embora.", "trecho_longo": "C2T9"},
+  {"text": "São três vírgula oito centímetros por ano. Mais ou menos o ritmo da sua unha crescendo.", "trecho_longo": "C2T10", "tela": {"pt": "3,8 CM POR ANO"}},
+  {"text": "E a gente sabe disso porque deixou uns espelhos lá.", "trecho_longo": "C2T11"},
+  {"text": "Os astronautas das missões Apollo 11, 14 e 15 montaram refletores no chão da Lua.", "trecho_longo": "C2T12", "tela": {"pt": "APOLLO 11 · 14 · 15"}},
+  {"text": "Daqui, um telescópio dispara um laser. A luz bate no refletor e volta em uns dois segundos e meio.", "trecho_longo": "C2T13", "tela": {"pt": "2,5 SEGUNDOS", "sub": "ida e volta"}},
+  {"text": "Pelo tempo dessa viagem, dá pra medir a distância com precisão de milímetros.", "trecho_longo": "C2T14"},
+  {"text": "Desde que Neil Armstrong pisou lá, em 1969, a Lua já se afastou mais de dois metros.", "trecho_longo": "C2T15", "tela": {"pt": "+2 METROS", "sub": "desde 1969"}}
+ ],
+ "cena_final": {
+  "dur_s": 3,
+  "chamada": "siga",
+  "fala": "Siga o PipoPop pra olhar pro céu com outros olhos.",
+  "tela": "Siga o PipoPop",
+  "fala_fb": "Siga o PipoPop pra olhar pro céu com outros olhos."
+ },
+ "fonte_trecho": {"longo": "2026-12-23_LD", "de": "C2T9", "ate": "C2T15"}
+}
