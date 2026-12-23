@@ -14,4 +14,8 @@ fatos.md, com o que falta conferir marcado.
 1 A pilha | 2 Primeiro plano: escolher bem | 3 Segundo plano: o número da sorte | 4 Terceiro plano: esperar a vez | 5 Último plano: ler a regra | 6 Uma folha de papel. Cortes em capitulos.json.
 
 ## arte
-Papercraft isométrico, tudo feito por script. Bilhete laranja = o seu. Mapa cena por fala em cenas2.py (V e REUSO).
+Papercraft isométrico com luz de cinema, tudo feito por script (papel.py, cenas*.py). Bilhete laranja = o seu. Decupagem em filme.py. Trilha e efeitos por código (trilha.py, trilha_filme.py). Pipo só na cena final (Lucas, 23/12).
+Nenhuma mídia de terceiros, por isso licencas.json está vazio. Fonte da tela: Poppins, Indian Type Foundry, SIL Open Font License 1.1 (https://fonts.google.com/specimen/Poppins).
+
+## chamada
+Cena final do canal, tema 3d ("O balão vazio"). Facebook: versão sem o pedido de curtir.

@@ -3,7 +3,7 @@ import json,os,numpy as np
 D=os.path.dirname(os.path.abspath(__file__)); TJ=json.load(open(D+'/timing.json')); T=TJ['lines']; CAP=[l['cap'] for l in json.load(open(D+'/roteiro.json'))['lines']]
 s=lambda i:T[i]['start']; f=lambda i:T[i]['start']+T[i]['dur']; A=lambda i:s(i)-.12
 def w(i,p,n=0): return [x[1] for x in T[i]['words'] if x[0].lower().strip('.,?!')==p][n]
-FIM=TJ['total']; DS=dict(sol=.55,amb=.20,cor=(.55,.70,1),fundo=(.30,.42,.62))
+FIM=TJ.get('fim_corpo',TJ['total']); DS=dict(sol=.55,amb=.20,cor=(.55,.70,1),fundo=(.30,.42,.62))
 inicio=[i for i in range(len(T)) if i==0 or CAP[i]!=CAP[i-1]]; CARTAO=[(f(i-1)+.30,A(i)) for i in inicio[1:]]   # cartao de capitulo ocupa a pausa
 B=lambda n:CARTAO[n-1][1]   # inicio do capitulo n
 NUM=[w(46,'quatro'),w(46,'quinze'),w(46,'vinte'),w(46,'vinte',1),w(46,'trinta'),w(46,'quarenta')]
@@ -13,7 +13,7 @@ PLANOS={'mar':('mar',{}),'torre':('torre',{}),'folha':('folha',{}),'fila':('fila
  'quartinho':('quartinho',{}),'escada':('escada',{}),'tipos':('tipos',{}),'painel':('painel',{}),'painel7':('painel',dict(sobe=(8,17,24,36,41,49,55))),'cad1':('caderno',dict(novo=0,tr=w(23,'riscado')-c1)),'ilhas':('ilhas',{}),
  'globo':('globo',{}),'bolas':('bolas',dict(tempos=tuple(s(26+k)-s(26)+.55 for k in range(6)))),'tabuada':('tabuada',{}),'sozinho':('sozinho',{}),'multidao':('multidao',{}),'fileira':('fileira',{}),'divide':('divide',{}),
  'painel31':('painel',dict(sobe=tuple(range(1,32)))),'cad2':('caderno',dict(riscados=1,novo=1,tr=w(43,'riscado')-c2)),'espera':('espera',{}),'bandejaB':('bandeja',dict(l=DS,n=49,sorteio=(4,15,23,24,35,42))),'painelB':('painel',dict(n=49,sobe=(4,15,23,24,35,42),col=7)),
- 'peritos':('peritos',{}),'esteira':('esteira',{}),'festa':('festa',{}),'barras':('barras',dict(ta=2.0,tb=.2)),'cad3':('caderno',dict(riscados=2,novo=2,tr=w(62,'riscado')-c3)),'livro':('livro',{}),
+ 'peritos':('peritos',{}),'esteira':('esteira',{}),'festa':('festa',{}),'barras':('barras',dict(ta=2.0,tb=.2,a='fósseis mais antigos: 300 mil anos',b='a sua vez: 960 mil anos',mes=(.05,.21,.24))),'cad3':('caderno',dict(riscados=2,novo=2,tr=w(62,'riscado')-c3)),'livro':('livro',{}),
  'paris':('paris',{}),'titulos':('titulos',{}),'segredo':('segredo',{}),'montanha':('montanha_de_bilhetes',{}),'tribunal':('tribunal',{}),'escrita':('escrita',{}),'mercado':('mercado',{}),'impressora':('impressora',{}),'falta':('falta',{}),'vinte':('vinte',{}),
  'ouro':('barras',dict(a='cada aposta em 2025: R$ 182 mi',b='comprar todas: R$ 300 mi',va=182,vb=300,ca='amarelo',cb='laranja',mes=(.09,.20,.17))),'cem':('cem',{}),'cad4':('caderno',dict(riscados=3,novo=3,quarto='4.  Ler a regra',tr=.55)),
  'crepusculo':('crepusculo',{}),'familia':('familia',{}),'final':('bilhete_final',{})}
@@ -71,7 +71,7 @@ P=[('mar',0,r(0,.45),(864,470,1728),(850,455,1230),(.5,.36),0),
  ('bandejaB',A(53),par(4.0),(760,700,1250),(700,740,1000),(.5,.30),0),('esteira',w(53,'só')-.1,[(w(53,'só')-.1,0),(A(54),3.2)],(960,540,1900),(960,560,1650),(.5,.40),0),
  ('festa',A(54),FT0,(960,540,1900),(960,520,1640),(.5,.36),0),('festa',A(55),FT0,(960,500,1150),(960,480,960),(.5,.34),0),('festa',s(56)-.04,FT0,(1180,470,1420),(1180,470,1380),(.48,.36),0),('festa',A(57),FT0,(960,560,1500),(960,540,1910),(.52,.40),0),('festa',A(58),FT0,(1180,480,1300),(1190,480,1180),(.48,.32),0),
  ('esteira',A(59),[(A(59),0),(w(59,'o'),3.2)],(700,500,1200),(960,560,1800),(.5,.38),0),('esteira',A(60),par(3.2),(1430,640,1150),(1420,660,820),(.5,.32),0),
- ('barras',A(61),[(w(61,'novecentos')-.2,.15),(w(61,'novecentos')+1.4,1.6),(w(61,'trezentos')-.4,1.95),(w(61,'trezentos')+.9,3.3)],(960,540,1900),(950,520,1650),(.5,.40),0),
+ ('barras',A(61),[(A(61)+.1,.22),(w(61,'novecentos')+1.4,1.6),(w(61,'trezentos')-.4,1.95),(w(61,'trezentos')+.9,3.3)],(960,540,1900),(950,520,1650),(.5,.40),0),
  ('cad3',A(62),r(c3),(930,600,1500),(920,580,1200),(.45,.36),0),
  ('cad3',A(63),par(3),(960,540,1900),(960,540,1700),(.5,.40),0),('bandejaB',w(63,'parar')-.1,par(0),(900,380,1050),(960,420,1700),(.45,.34),0),
  ('livro',s(64)-.08,r(s(64)-.08),(960,540,1900),(1150,470,1300),(.5,.36),0),

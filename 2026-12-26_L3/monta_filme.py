@@ -45,7 +45,7 @@ def le(p,c=1): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p
 def lufs(x):
     import re; r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','ebur128=peak=true','-f','null','-'],input=x.astype(np.float32).tobytes(),capture_output=True).stderr.decode()[-900:]; return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1]),float(re.findall(r'Peak:\s+(-?[\d.]+)',r)[-1])
 def voz_en():
-    import hashlib; sys.path.insert(0,'/home/claude/pipo-canal/kit'); import asyncio,voz as VZ,time; J=json.load(open(D+'/roteiro_en.json')); C='/tmp/l3/en'; os.makedirs(C,exist_ok=True); out=[]; ap=[]; T=F.T
+    import hashlib; sys.path.insert(0,'/home/claude/pipo-canal/kit'); import asyncio,time,importlib.util as IU; sp_=IU.spec_from_file_location('voz_l3',D+'/voz.py'); VZ=IU.module_from_spec(sp_); sp_.loader.exec_module(VZ); J=json.load(open(D+'/roteiro_en.json')); C='/tmp/l3/en'; os.makedirs(C,exist_ok=True); out=[]; ap=[]; T=F.T
     FINAL=["If you liked it, hit like.","Follow PipoPop.","And comment:","What should we cover next?"]
     for i,t in enumerate(J['lines']+FINAL):
         k=f'{C}/{hashlib.md5((t+J["rate"]).encode()).hexdigest()}.mp3'
@@ -77,7 +77,7 @@ def audio():
         subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={g},alimiter=limit=0.70:attack=2:release=90:level=0','-c:a','pcm_s16le',f'/tmp/l3/corpo_{lg}.wav'],input=X.tobytes(),check=True); C=le(f'/tmp/l3/corpo_{lg}.wav',2)
         for vs in((lg,'fb') if lg=='pt' else (lg,)):
             if vs not in fin: continue
-            Y=np.concatenate([C[:n],np.pad(le(fin[vs],2)[:11*SR],((0,0),(0,0)))]); Y=np.pad(Y,((0,max(0,n+11*SR-len(Y))),(0,0))); subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','alimiter=limit=0.76:attack=2:release=60:level=0','-c:a','pcm_s16le',f'/tmp/l3/mix_{vs}.wav'],input=Y.astype(np.float32).tobytes(),check=True); print(vs,'LUFS e pico',lufs(le(f'/tmp/l3/mix_{vs}.wav',2)),len(Y)/SR,flush=True)
+            Y=np.concatenate([C[:n],np.pad(le(fin[vs],2)[:11*SR],((0,0),(0,0)))]); Y=np.pad(Y,((0,max(0,n+11*SR-len(Y))),(0,0))); subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','aresample=192000,alimiter=limit=0.74:attack=1.5:release=60:level=0,aresample=48000','-ar',str(SR),'-c:a','pcm_s16le',f'/tmp/l3/mix_{vs}.wav'],input=Y.astype(np.float32).tobytes(),check=True); print(vs,'LUFS e pico',lufs(le(f'/tmp/l3/mix_{vs}.wav',2)),len(Y)/SR,flush=True)
     subprocess.run(FF+['-i','/tmp/l3/mix_en.wav','-b:a','160k',D+'/faixa_en.mp3'],check=True)
 def final():
     fal=[i for i in range(len(F.SH)) if not os.path.exists(f'{SG}/s{i:03d}.mp4')]; assert not fal,fal

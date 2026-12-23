@@ -1,0 +1,720 @@
+{
+ "formato": "16:9",
+ "pilar": "L3",
+ "capitulo": 5,
+ "titulo": "Uma folha de papel",
+ "estilo": "papercraft isométrico com luz de cinema",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.94
+  ],
+  "regra": "etiqueta de papel embaixo à esquerda, uma por vez"
+ },
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 457.109,
+   "fim": 466.15,
+   "fala": "Dá pra repetir a conta da Virgínia. Comprar todos os jogos d",
+   "fala_idx": 86,
+   "cena": "livro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "livro",
+   "shots": [
+    "livro",
+    "mar"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "R$ 300 milhões"
+     },
+     "em": 457.409,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 466.15,
+   "fim": 474.571,
+   "fala": "Na última Virada, seis apostas dividiram o prêmio. Cada uma ",
+   "fala_idx": 87,
+   "cena": "ouro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "ouro",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "ouro",
+   "shots": [
+    "ouro"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "R$ 182 milhões"
+     },
+     "em": 466.45,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 474.571,
+   "fim": 490.783,
+   "fala": "E nem precisa de sorte pra ver quem fica na frente. De cada ",
+   "fala_idx": 88,
+   "cena": "cem",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "cem",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cem",
+   "shots": [
+    "cem",
+    "cem",
+    "cem"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "R$ 43,79 de cada R$ 100"
+     },
+     "em": 474.871,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 490.783,
+   "fim": 493.729,
+   "fala": "Então, dá pra ganhar da loteria?",
+   "fala_idx": 89,
+   "cena": "fila",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "fila",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "fila",
+   "shots": [
+    "fila"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Dá pra ganhar da loteria?"
+     },
+     "em": 491.083,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 493.729,
+   "fim": 496.423,
+   "fala": "Com essa regra, não.",
+   "fala_idx": 90,
+   "cena": "cad4",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "cad4",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cad4",
+   "shots": [
+    "cad4"
+   ]
+  },
+  {
+   "id": "C5T6",
+   "inicio": 496.423,
+   "fim": 499.933,
+   "fala": "Volte pra pilha. Cinco quilômetros de papel.",
+   "fala_idx": 91,
+   "cena": "crepusculo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "crepusculo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "crepusculo",
+   "shots": [
+    "crepusculo"
+   ]
+  },
+  {
+   "id": "C5T7",
+   "inicio": 499.933,
+   "fim": 505.187,
+   "fala": "No dia primeiro de janeiro, às onze da manhã, alguém puxa um",
+   "fala_idx": 92,
+   "cena": "crepusculo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "crepusculo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "crepusculo",
+   "shots": [
+    "crepusculo",
+    "folha"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1º de janeiro, 11h"
+     },
+     "em": 500.233,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T8",
+   "inicio": 505.187,
+   "fim": 508.451,
+   "fala": "Quase com certeza, não é a sua.",
+   "fala_idx": 93,
+   "cena": "folha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "folha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folha",
+   "shots": [
+    "folha",
+    "familia"
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 508.451,
+   "fim": 513.851,
+   "fala": "E mesmo assim, hoje, numa mesa qualquer, tem gente responden",
+   "fala_idx": 94,
+   "cena": "familia",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "familia",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "familia",
+   "shots": [
+    "familia",
+    "final"
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 513.851,
+   "fim": 518.167,
+   "fala": "O que você faria, se fosse?",
+   "fala_idx": 95,
+   "cena": "final",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "final",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "final",
+   "shots": [
+    "final"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O que você faria, se fosse?"
+     },
+     "em": 514.151,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5T11",
+   "inicio": 518.167,
+   "fim": 529.167,
+   "fala": "cena final do canal: O balão vazio",
+   "cena": "final_3d",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "parada"
+   },
+   "lugar": "sem cenário fixo: mundo de papel da cena final",
+   "luz": "sol de papel",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "montes de papel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.22,
+     "plano": "frente",
+     "camada": 3,
+     "posicao": {
+      "x": 0.8,
+      "y": 0.95
+     },
+     "orientacao": "frente",
+     "olhar": "para a câmera",
+     "pose": "em pé",
+     "acao": "aponta o balão",
+     "expressao": "esperta"
+    }
+   ],
+   "pipo": {
+    "onde": "direita, no chão",
+    "reacao": "aponta o balão vazio",
+    "arco": "só aparece aqui",
+    "gesto_final": "aponta o balão, lugar do próximo vídeo"
+   },
+   "sfx": [],
+   "liga_com": "corte seco do bilhete para o mundo de papel",
+   "foco_espectador": "balão",
+   "shots": [
+    "final_3d"
+   ]
+  }
+ ]
+}

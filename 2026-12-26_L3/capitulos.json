@@ -1,45 +1,83 @@
 {
  "tipo": "3d",
+ "genero": "money-business-secrets",
  "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "uma pilha de 50 milhões de bilhetes mais alta que o Pico da Neblina",
  "loop_grande": "Dá pra ganhar da loteria?",
- "duracao_s": 519.49,
- "tempos": "reais (timing.json), sem a cena final",
+ "short_origem": null,
+ "duracao_estimada_s": 529.167,
+ "duracao_s": 529.167,
+ "tempos": "reais (timing.json)",
+ "cenas_grandiosas_s": [
+  0.0,
+  3.9,
+  165.896,
+  288.526,
+  371.744,
+  427.341,
+  500.053
+ ],
  "capitulos": [
   {
-   "n": 1,
+   "n": 0,
    "titulo": "A pilha",
    "inicio": 0,
-   "fim": 51.7
+   "fim": 48.358,
+   "pergunta": "Dá pra ganhar da loteria?",
+   "re_gancho": "Quase todo mundo começa escolhendo.",
+   "arquivo": "decupagem_cap00.json"
+  },
+  {
+   "n": 1,
+   "titulo": "Escolher bem",
+   "inicio": 48.358,
+   "fim": 136.971,
+   "pergunta": "Por que um, dois, três, quatro, cinco, seis parece tão errado?",
+   "re_gancho": "Teve uma noite em que o número fez diferença, pro lado errado.",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "A chance é a mesma; só existem 55 escadinhas."
   },
   {
    "n": 2,
-   "titulo": "Primeiro plano: escolher bem",
-   "inicio": 51.7,
-   "fim": 143.79
+   "titulo": "O número da sorte",
+   "inicio": 136.971,
+   "fim": 224.8,
+   "pergunta": "O que o número da sorte faz de verdade?",
+   "re_gancho": "Sobra o plano dos pacientes.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "O número da sorte traz companhia: 433 ganhadores."
   },
   {
    "n": 3,
-   "titulo": "Segundo plano: o número da sorte",
-   "inicio": 143.79,
-   "fim": 235.19
+   "titulo": "Esperar a vez",
+   "inicio": 224.8,
+   "fim": 335.251,
+   "pergunta": "Existe número atrasado?",
+   "re_gancho": "Quando os planos acabam, sobra ler o regulamento.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "A bolinha não lembra da semana passada."
   },
   {
    "n": 4,
-   "titulo": "Terceiro plano: esperar a vez",
-   "inicio": 235.19,
-   "fim": 348.95
+   "titulo": "Ler a regra",
+   "inicio": 335.251,
+   "fim": 457.109,
+   "pergunta": "Quem achou o furo da loteria?",
+   "re_gancho": "E a regra de hoje, tem furo?",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "O furo estava na regra, em Paris e na Virgínia."
   },
   {
    "n": 5,
-   "titulo": "Último plano: ler a regra",
-   "inicio": 348.95,
-   "fim": 460.33
-  },
-  {
-   "n": 6,
    "titulo": "Uma folha de papel",
-   "inicio": 460.33,
-   "fim": 519.49
+   "inicio": 457.109,
+   "fim": 529.167,
+   "pergunta": "A regra de hoje tem furo?",
+   "re_gancho": "O que você faria, se fosse a sua?",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Com a regra de hoje, não.",
+   "final": true
   }
  ],
  "cortes_candidatos": [
@@ -47,49 +85,67 @@
    "id": "k1",
    "de": "C0T1",
    "ate": "C0T9",
-   "por_que": "a pilha e a pergunta",
+   "revisor": "longo",
+   "por_que": "a pilha de 5 km e a pergunta",
+   "abertura": "50 milhões de bilhetes, empilhados.",
+   "fecho": " vezes, pelo menos, alguém conseguiu. Um deles era filósofo.",
    "inicio": 0.25,
-   "duracao_estimada_s": 42.4
+   "duracao_estimada_s": 41.5
   },
   {
    "id": "k2",
    "de": "C1T3",
    "ate": "C1T10",
+   "revisor": "short",
    "por_que": "1 2 3 4 5 6 tem a mesma chance",
-   "inicio": 63.66,
-   "duracao_estimada_s": 43.5
+   "abertura": "Um, dois, três, quatro, cinco, seis. Você riu?",
+   "fecho": "gunça que você marcou é uma só. Tão rara quanto a escadinha.",
+   "inicio": 62.446,
+   "duracao_estimada_s": 41.7
   },
   {
    "id": "k3",
    "de": "C2T1",
-   "ate": "C2T16",
-   "por_que": "433 ganhadores",
-   "inicio": 143.79,
-   "duracao_estimada_s": 63.4
+   "ate": "C2T12",
+   "revisor": "longo",
+   "por_que": "433 ganhadores no mesmo sorteio",
+   "abertura": "A noite em que a tabuada do nove saiu.",
+   "fecho": "quatrocentos e trinta e três.",
+   "inicio": 139.471,
+   "duracao_estimada_s": 28.0
   },
   {
    "id": "k4",
    "de": "C3T10",
-   "ate": "C3T15",
-   "por_que": "23 pessoas e a repetição da Bulgária",
-   "inicio": 287.47,
-   "duracao_estimada_s": 29.1
+   "ate": "C3T14",
+   "revisor": "short",
+   "por_que": "23 pessoas e o mesmo aniversário",
+   "abertura": "Uma festa com 23 pessoas.",
+   "fecho": "E basta um.",
+   "inicio": 278.714,
+   "duracao_estimada_s": 17.3
   },
   {
    "id": "k5",
-   "de": "C4T1",
+   "de": "C4T2",
    "ate": "C4T12",
-   "por_que": "o furo de Voltaire",
-   "inicio": 348.95,
-   "duracao_estimada_s": 58.6
+   "revisor": "longo",
+   "por_que": "Voltaire achou o furo na regra",
+   "abertura": "Um filósofo ganhou da loteria.",
+   "fecho": "E perdeu. Eles só tinham lido a regra.",
+   "inicio": 343.443,
+   "duracao_estimada_s": 51.8
   },
   {
    "id": "k6",
    "de": "C4T14",
-   "ate": "C4T18",
-   "por_que": "comprar tudo",
-   "inicio": 418.61,
-   "duracao_estimada_s": 30.7
+   "ate": "C4T19",
+   "revisor": "short",
+   "por_que": "compraram 5,5 milhões de bilhetes e faltou mais de 1 milhão",
+   "abertura": "E se você comprasse todos os bilhetes?",
+   "fecho": "inte anos. Deu uns quatrocentos dólares por ano pra cada um.",
+   "inicio": 405.982,
+   "duracao_estimada_s": 43.0
   }
  ]
 }

@@ -1,0 +1,1341 @@
+{
+ "formato": "16:9",
+ "pilar": "L3",
+ "capitulo": 4,
+ "titulo": "Ler a regra",
+ "estilo": "papercraft isométrico com luz de cinema",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.94
+  ],
+  "regra": "etiqueta de papel embaixo à esquerda, uma por vez"
+ },
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 335.251,
+   "fim": 343.323,
+   "fala": "Paris, quase trezentos anos atrás. O governo está sem dinhei",
+   "fala_idx": 65,
+   "cena": "livro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "livro",
+   "shots": [
+    "livro",
+    "paris"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Paris"
+     },
+     "em": 335.551,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T2",
+   "inicio": 343.323,
+   "fim": 350.685,
+   "fala": "Só entra quem tem um título da dívida, um papel que diz que ",
+   "fala_idx": 66,
+   "cena": "titulos",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "titulos",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "titulos",
+   "shots": [
+    "titulos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1/1000"
+     },
+     "em": 343.623,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 350.685,
+   "fim": 359.593,
+   "fala": "Papel caro, bilhete caro. Papel barato, bilhete barato. E o ",
+   "fala_idx": 67,
+   "cena": "titulos",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "titulos",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "titulos",
+   "shots": [
+    "titulos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "500.000 libras"
+     },
+     "em": 350.985,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T4",
+   "inicio": 359.593,
+   "fim": 361.842,
+   "fala": "Percebeu o furo?",
+   "fala_idx": 68,
+   "cena": "titulos",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "titulos",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "titulos",
+   "shots": [
+    "titulos"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Percebeu o furo?"
+     },
+     "em": 359.893,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T5",
+   "inicio": 361.842,
+   "fim": 365.068,
+   "fala": "Um matemático percebeu. La Condamine.",
+   "fala_idx": 69,
+   "cena": "jantar",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "jantar",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "jantar",
+   "shots": [
+    "jantar"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "La Condamine"
+     },
+     "em": 362.142,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T6",
+   "inicio": 365.068,
+   "fim": 370.125,
+   "fala": "E, num jantar, contou a ideia pro homem errado. Ou pro homem",
+   "fala_idx": 70,
+   "cena": "segredo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "segredo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "segredo",
+   "shots": [
+    "segredo"
+   ]
+  },
+  {
+   "id": "C4T7",
+   "inicio": 370.125,
+   "fim": 371.624,
+   "fala": "Voltaire.",
+   "fala_idx": 71,
+   "cena": "segredo",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "segredo",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "segredo",
+   "shots": [
+    "segredo",
+    "segredo"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Voltaire"
+     },
+     "em": 370.425,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T8",
+   "inicio": 371.624,
+   "fim": 381.463,
+   "fala": "Era simples. Picar a dívida em pedacinhos. Comprar um bilhet",
+   "fala_idx": 72,
+   "cena": "montanha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "montanha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "montanha",
+   "shots": [
+    "montanha"
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 381.463,
+   "fim": 384.973,
+   "fala": "Eles juntaram um grupo, jogaram mês após mês e ganharam.",
+   "fala_idx": 73,
+   "cena": "montanha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "montanha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "montanha",
+   "shots": [
+    "montanha"
+   ]
+  },
+  {
+   "id": "C4T10",
+   "inicio": 384.973,
+   "fim": 387.104,
+   "fala": "E ganharam de novo.",
+   "fala_idx": 74,
+   "cena": "montanha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "montanha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "montanha",
+   "shots": [
+    "montanha",
+    "montanha"
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 387.104,
+   "fim": 392.393,
+   "fala": "O governo estranhou os nomes, sempre parecidos, e levou o gr",
+   "fala_idx": 75,
+   "cena": "tribunal",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "tribunal",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tribunal",
+   "shots": [
+    "tribunal",
+    "tribunal"
+   ]
+  },
+  {
+   "id": "C4T12",
+   "inicio": 392.393,
+   "fim": 395.673,
+   "fala": "E perdeu. Eles só tinham lido a regra.",
+   "fala_idx": 76,
+   "cena": "tribunal",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "tribunal",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tribunal",
+   "shots": [
+    "tribunal"
+   ]
+  },
+  {
+   "id": "C4T13",
+   "inicio": 395.673,
+   "fim": 405.862,
+   "fala": "Voltaire saiu com cerca de meio milhão, e pôde escrever o qu",
+   "fala_idx": 77,
+   "cena": "escrita",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "escrita",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "escrita",
+   "shots": [
+    "escrita",
+    "paris"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "cerca de 500 mil libras"
+     },
+     "em": 395.973,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T14",
+   "inicio": 405.862,
+   "fim": 415.703,
+   "fala": "Virgínia, Estados Unidos, mil novecentos e noventa e dois. S",
+   "fala_idx": 78,
+   "cena": "mercado",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "mercado",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mercado",
+   "shots": [
+    "mercado"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Virgínia, 1992"
+     },
+     "em": 406.162,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T15",
+   "inicio": 415.703,
+   "fim": 417.339,
+   "fala": "Faça a conta.",
+   "fala_idx": 79,
+   "cena": "impressora",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "impressora",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "impressora",
+   "shots": [
+    "impressora"
+   ]
+  },
+  {
+   "id": "C4T16",
+   "inicio": 417.339,
+   "fim": 427.221,
+   "fala": "Um grupo de investidores da Austrália fez. Imprimiram bilhet",
+   "fala_idx": 80,
+   "cena": "impressora",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "impressora",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "impressora",
+   "shots": [
+    "impressora",
+    "mercado"
+   ]
+  },
+  {
+   "id": "C4T17",
+   "inicio": 427.221,
+   "fim": 436.802,
+   "fala": "Não deu tempo. Compraram uns cinco milhões e meio. Ficou fal",
+   "fala_idx": 81,
+   "cena": "falta",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "falta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "falta",
+   "shots": [
+    "falta"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "5,5 de 7,1 milhões"
+     },
+     "em": 427.521,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T18",
+   "inicio": 436.802,
+   "fim": 440.732,
+   "fala": "Não caiu. Um dos bilhetes deles era o premiado.",
+   "fala_idx": 82,
+   "cena": "falta",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "falta",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "falta",
+   "shots": [
+    "falta"
+   ]
+  },
+  {
+   "id": "C4T19",
+   "inicio": 440.732,
+   "fim": 449.436,
+   "fala": "Aí veio a divisão. Eram dois mil e quinhentos sócios, e o pr",
+   "fala_idx": 83,
+   "cena": "vinte",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "vinte",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "vinte",
+   "shots": [
+    "vinte"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "400 dólares por ano"
+     },
+     "em": 441.032,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4T20",
+   "inicio": 449.436,
+   "fim": 454.542,
+   "fala": "Duas histórias, e ninguém adivinhou número nenhum. O furo es",
+   "fala_idx": 84,
+   "cena": "livro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "livro",
+   "shots": [
+    "livro"
+   ]
+  },
+  {
+   "id": "C4T21",
+   "inicio": 454.542,
+   "fim": 457.109,
+   "fala": "E a regra de hoje? Tem furo?",
+   "fala_idx": 85,
+   "cena": "livro",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "livro",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "livro",
+   "shots": [
+    "livro"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "E a regra de hoje?"
+     },
+     "em": 454.842,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  }
+ ]
+}

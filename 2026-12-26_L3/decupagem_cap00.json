@@ -1,0 +1,636 @@
+{
+ "formato": "16:9",
+ "pilar": "L3",
+ "capitulo": 0,
+ "titulo": "A pilha",
+ "estilo": "papercraft isométrico com luz de cinema",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.94
+  ],
+  "regra": "etiqueta de papel embaixo à esquerda, uma por vez"
+ },
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0,
+   "fim": 3.809,
+   "fala": "Cinquenta milhões de bilhetes. Só um deles ganha.",
+   "fala_idx": 0,
+   "cena": "mar",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "mar",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mar",
+   "shots": [
+    "mar"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "50.063.860"
+     },
+     "em": 0.3,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C0T2",
+   "inicio": 3.809,
+   "fim": 12.63,
+   "fala": "Empilhe todos, um em cima do outro, em papel comum. A pilha ",
+   "fala_idx": 1,
+   "cena": "torre",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "torre",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "torre",
+   "shots": [
+    "torre"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Pico da Neblina"
+     },
+     "em": 4.109,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C0T3",
+   "inicio": 12.63,
+   "fim": 14.664,
+   "fala": "Cinco quilômetros de papel.",
+   "fala_idx": 2,
+   "cena": "folha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "folha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folha",
+   "shots": [
+    "folha"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "5 km"
+     },
+     "em": 12.93,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C0T4",
+   "inicio": 14.664,
+   "fim": 17.581,
+   "fala": "O seu bilhete é uma folha no meio disso.",
+   "fala_idx": 3,
+   "cena": "folha",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "folha",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folha",
+   "shots": [
+    "folha"
+   ]
+  },
+  {
+   "id": "C0T5",
+   "inicio": 17.581,
+   "fim": 23.611,
+   "fala": "Todo fim de ano, uma fila inteira aposta contra essa pilha. ",
+   "fala_idx": 4,
+   "cena": "fila",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "fila",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "fila",
+   "shots": [
+    "fila"
+   ]
+  },
+  {
+   "id": "C0T6",
+   "inicio": 23.611,
+   "fim": 28.876,
+   "fala": "O número da sorte. O número atrasado. A data de nascimento d",
+   "fala_idx": 5,
+   "cena": "cad0",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "cad0",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cad0",
+   "shots": [
+    "cad0"
+   ]
+  },
+  {
+   "id": "C0T7",
+   "inicio": 28.876,
+   "fim": 34.707,
+   "fala": "Hoje a gente vai testar esses planos, um por um. Porque a pe",
+   "fala_idx": 6,
+   "cena": "cad0",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "cad0",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cad0",
+   "shots": [
+    "cad0",
+    "mar"
+   ]
+  },
+  {
+   "id": "C0T8",
+   "inicio": 34.707,
+   "fim": 37.089,
+   "fala": "É se dá pra ganhar dela.",
+   "fala_idx": 7,
+   "cena": "mar",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "mar",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "mar",
+   "shots": [
+    "mar"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Dá pra ganhar da loteria?"
+     },
+     "em": 35.007,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C0T9",
+   "inicio": 37.089,
+   "fim": 42.081,
+   "fala": "Duas vezes, pelo menos, alguém conseguiu. Um deles era filós",
+   "fala_idx": 8,
+   "cena": "jantar",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "jantar",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "jantar",
+   "shots": [
+    "jantar"
+   ]
+  },
+  {
+   "id": "C0T10",
+   "inicio": 42.081,
+   "fim": 48.358,
+   "fala": "E nenhuma das duas histórias começa com alguém escolhendo be",
+   "fala_idx": 9,
+   "cena": "bandeja",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bandeja",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bandeja",
+   "shots": [
+    "bandeja"
+   ]
+  }
+ ]
+}

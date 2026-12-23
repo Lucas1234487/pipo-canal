@@ -37,7 +37,7 @@ L=[
 (2,"E cinquenta e quatro.",1.1,None),
 (2,"Olhe de novo.",.7,None),
 (2,"É a tabuada do nove.",.8,("9 18 27 36 45 54",None)),
-(2,"A chance de alguém acertar aquilo era de uma em quase vinte e nove milhões. Um ganhador já seria notícia.",.45,("1 em 28.989.675","por aposta")),
+(2,"A chance de uma aposta acertar aquilo era de uma em quase vinte e nove milhões. Um ganhador já seria notícia.",.45,("1 em 28.989.675","por aposta")),
 (2,"Naquela noite, foram",1.5,None),
 (2,"quatrocentos e trinta e três.",1.6,("433","ganhadores no mesmo sorteio")),
 (2,"O país achou estranho. Teve político pedindo investigação. E a explicação era quase boba.",.5,None),

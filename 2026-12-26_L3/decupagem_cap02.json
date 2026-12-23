@@ -1,0 +1,1236 @@
+{
+ "formato": "16:9",
+ "pilar": "L3",
+ "capitulo": 2,
+ "titulo": "O número da sorte",
+ "estilo": "papercraft isométrico com luz de cinema",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.8,
+   0.94
+  ],
+  "regra": "etiqueta de papel embaixo à esquerda, uma por vez"
+ },
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.22,
+   "roupa": "pipoca de laços rosa, sem acessório",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 136.971,
+   "fim": 144.955,
+   "fala": "Filipinas. Primeiro de outubro de dois mil e vinte e dois. N",
+   "fala_idx": 25,
+   "cena": "ilhas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "ilhas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "ilhas",
+   "shots": [
+    "ilhas",
+    "ilhas",
+    "globo",
+    "bolas"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Filipinas"
+     },
+     "em": 137.271,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 144.955,
+   "fim": 146.065,
+   "fala": "Nove.",
+   "fala_idx": 26,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 146.065,
+   "fim": 147.462,
+   "fala": "Quarenta e cinco.",
+   "fala_idx": 27,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 147.462,
+   "fim": 148.737,
+   "fala": "Trinta e seis.",
+   "fala_idx": 28,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T5",
+   "inicio": 148.737,
+   "fim": 150.038,
+   "fala": "Vinte e sete.",
+   "fala_idx": 29,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 150.038,
+   "fim": 151.205,
+   "fala": "Dezoito.",
+   "fala_idx": 30,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 151.205,
+   "fim": 153.424,
+   "fala": "E cinquenta e quatro.",
+   "fala_idx": 31,
+   "cena": "bolas",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "bolas",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "bolas",
+   "shots": [
+    "bolas"
+   ]
+  },
+  {
+   "id": "C2T8",
+   "inicio": 153.424,
+   "fim": 154.952,
+   "fala": "Olhe de novo.",
+   "fala_idx": 32,
+   "cena": "tabuada",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "tabuada",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tabuada",
+   "shots": [
+    "tabuada"
+   ]
+  },
+  {
+   "id": "C2T9",
+   "inicio": 154.952,
+   "fim": 157.033,
+   "fala": "É a tabuada do nove.",
+   "fala_idx": 33,
+   "cena": "tabuada",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "tabuada",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tabuada",
+   "shots": [
+    "tabuada"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "9 18 27 36 45 54"
+     },
+     "em": 155.252,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T10",
+   "inicio": 157.033,
+   "fim": 162.935,
+   "fala": "A chance de alguém acertar aquilo era de uma em quase vinte ",
+   "fala_idx": 34,
+   "cena": "sozinho",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "sozinho",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "sozinho",
+   "shots": [
+    "sozinho"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1 em 28.989.675"
+     },
+     "em": 157.333,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T11",
+   "inicio": 162.935,
+   "fim": 165.776,
+   "fala": "Naquela noite, foram",
+   "fala_idx": 35,
+   "cena": "sozinho",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "sozinho",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "sozinho",
+   "shots": [
+    "sozinho"
+   ]
+  },
+  {
+   "id": "C2T12",
+   "inicio": 165.776,
+   "fim": 168.992,
+   "fala": "quatrocentos e trinta e três.",
+   "fala_idx": 36,
+   "cena": "sozinho",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "sozinho",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "sozinho",
+   "shots": [
+    "sozinho",
+    "multidao"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "433"
+     },
+     "em": 166.076,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T13",
+   "inicio": 168.992,
+   "fim": 175.247,
+   "fala": "O país achou estranho. Teve político pedindo investigação. E",
+   "fala_idx": 37,
+   "cena": "divide",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "divide",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "divide",
+   "shots": [
+    "divide"
+   ]
+  },
+  {
+   "id": "C2T14",
+   "inicio": 175.247,
+   "fim": 187.919,
+   "fala": "Nove é visto como número de sorte. Muita gente jogava aquela",
+   "fala_idx": 38,
+   "cena": "tabuada",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "tabuada",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "tabuada",
+   "shots": [
+    "tabuada",
+    "fileira"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "264 apostas"
+     },
+     "em": 175.547,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T15",
+   "inicio": 187.919,
+   "fim": 194.979,
+   "fala": "Naquela noite, a fileira saiu. Duzentos e trinta e seis milh",
+   "fala_idx": 39,
+   "cena": "divide",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "divide",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "divide",
+   "shots": [
+    "divide"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "236 milhões ÷ 433"
+     },
+     "em": 188.219,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T16",
+   "inicio": 194.979,
+   "fim": 201.039,
+   "fala": "Ninguém ali teve menos sorte que um ganhador sozinho. Só acr",
+   "fala_idx": 40,
+   "cena": "divide",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "divide",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "divide",
+   "shots": [
+    "divide"
+   ]
+  },
+  {
+   "id": "C2T17",
+   "inicio": 201.039,
+   "fim": 208.471,
+   "fala": "Com aniversário acontece parecido. Quem joga só datas nunca ",
+   "fala_idx": 41,
+   "cena": "painel31",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "painel31",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "painel31",
+   "shots": [
+    "painel31"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1 a 31"
+     },
+     "em": 201.339,
+     "posicao": {
+      "x": 0.2,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2T18",
+   "inicio": 208.471,
+   "fim": 214.099,
+   "fala": "Isso não é dica de jogo. A chance continua uma em milhões, s",
+   "fala_idx": 42,
+   "cena": "fila",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "fila",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "fila",
+   "shots": [
+    "fila"
+   ]
+  },
+  {
+   "id": "C2T19",
+   "inicio": 214.099,
+   "fim": 220.165,
+   "fala": "Segundo plano, riscado. Número da sorte não traz sorte. Traz",
+   "fala_idx": 43,
+   "cena": "cad2",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "cad2",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cad2",
+   "shots": [
+    "cad2"
+   ]
+  },
+  {
+   "id": "C2T20",
+   "inicio": 220.165,
+   "fim": 224.8,
+   "fala": "Sobra o plano dos pacientes. Os que não escolhem. Esperam.",
+   "fala_idx": 44,
+   "cena": "espera",
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário fixo: maquete de papel isométrica",
+   "luz": "uma luz forte por cena, papel com fibra, desfoque de miniatura",
+   "elementos": [
+    {
+     "id": "fundo",
+     "tipo": "cenario",
+     "escala": 2.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.9
+     },
+     "estado": "mundo de papel"
+    },
+    {
+     "id": "espera",
+     "tipo": "objeto",
+     "escala": 1.0,
+     "plano": "frente",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.6
+     },
+     "estado": "cenário 3D de papel, feito por script (cenas*.py)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "espera",
+   "shots": [
+    "espera"
+   ]
+  }
+ ]
+}
