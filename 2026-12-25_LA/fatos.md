@@ -8,7 +8,7 @@ Pesquisa refeita na web em 22/12/2026 (o e-book e as notas.md citados no aval n�
 ## Capítulo 1
 1. Farmar aura: gíria de jogo + presença; bombou em 2025 e teve recorde de buscas em abril de 2026. https://www.band.com.br/entretenimento/o-que-e-farmar-aura ; https://diariodonordeste.verdesmares.com.br/entretenimento/zoeira/o-que-e-farmar-aura-entenda-a-giria-que-virou-campeonato-no-ce-e-viralizou-nas-redes-1.3771426
 2. O menino do barco, Pacu Jalur, Indonésia, todo de preto. https://amp.knowyourmeme.com/memes/indonesian-boat-racing-kid ; Band (acima). Ele é menor de idade: o vídeo não diz o nome e mostra silhueta genérica.
-3. Campeonato em Juazeiro do Norte, 12/06/2026, notas de 0 a 10 em aura, ego e criatividade. Diário do Nordeste (acima); só esta fonte com os detalhes. As notas 9, 10 e 8 da tela são ilustração.
+3. Campeonato em Juazeiro do Norte, 12/06/2026, notas de 0 a 10 em aura, ego e criatividade. https://diariodonordeste.verdesmares.com.br/entretenimento/zoeira/o-que-e-farmar-aura-entenda-a-giria-que-virou-campeonato-no-ce-e-viralizou-nas-redes-1.3771426 ; https://www.opovo.com.br/noticias/cariri/2026/06/10/juazeiro-do-norte-recebe-campeonato-inedito-de-farmar-aura-nesta-sexta-feira.html (segunda fonte lida no resultado da busca, 23/12). As notas 9, 10 e 8 da tela são ilustração.
 
 ## Capítulo 2
 4. Hélio, o Sol, com auréola, no carro de cavalos: Met 254196 e Theoi T17.1 (acima).
@@ -24,7 +24,7 @@ Pesquisa refeita na web em 22/12/2026 (o e-book e as notas.md citados no aval n�
 9. Sem nimbo nas catacumbas mais antigas; nimbo de Cristo no século 4; herança grega e romana; halo quadrado para vivos: https://www.newadvent.org/cathen/11080b.htm ; https://www.newworldencyclopedia.org/entry/Halo
 10. Buda de Gandhara, século 6, halo com raios: https://www.metmuseum.org/art/collection/search/39164 ; halos na arte budista: New World Encyclopedia (acima).
 11. Medalhão, c. 1100: https://www.metmuseum.org/art/collection/search/464551 . Justiniano, cópia de mosaico do século 6: https://www.metmuseum.org/art/collection/search/466586
-12. Halo some da pintura a partir do século 15: New World Encyclopedia (acima); uma fonte só.
+12. Halo some da pintura a partir do século 15, com o realismo do Renascimento: https://www.newworldencyclopedia.org/entry/Halo ; https://albertis-window.com/?p=2130 ; https://eclecticlight.co/2024/06/18/reading-visual-art-138-halo/ (as duas últimas lidas no resultado da busca, 23/12).
 13. Estátua da Liberdade, 1886, coroa de sete raios lida como halo: https://www.ellisisland.org/?p=29798 ; Radiate crown (acima). Desenho de Bartholdi, 1875: https://www.metmuseum.org/art/collection/search/654264
 14. Aura = brisa, sopro; luz em volta do corpo só no fim do século 19: https://thereader.mitpress.mit.edu/the-long-history-of-the-human-aura ; https://en.wikipedia.org/wiki/Aura_(paranormal)
 15. Kirlian, 1939, descarga elétrica e umidade: https://en.wikipedia.org/wiki/Kirlian_photography ; https://www.iflscience.com/no-theres-no-evidence-auras-exist-or-that-they-say-anything-about-you-69567
@@ -33,7 +33,7 @@ Pesquisa refeita na web em 22/12/2026 (o e-book e as notas.md citados no aval n�
 ## Capítulo 5
 17. Halo de 22 graus, cristais hexagonais, vermelho por dentro: https://hyperphysics.gsu.edu/hbase/atmos/halo22.html ; https://earthsky.org/space/what-makes-a-halo-around-the-moon/
 18. Mais de 5 km de altura: EarthSky (6 km ou mais) e https://www.acessa.com/noticias/2026/08/amp/337957-beleza-nos-ceus-halo-solar-nao-e-sinal-de-chuva-diz-especialista.html (5 a 10 km).
-19. Cada pessoa vê o seu halo: EarthSky (acima); uma fonte só, e é consequência da geometria do fato 17.
+19. Cada pessoa vê o seu halo: https://earthsky.org/space/what-makes-a-halo-around-the-moon/ ; https://atoptics.co.uk/halo/circ2.htm (lida no resultado da busca, 23/12). Também é consequência da geometria do fato 17.
 20. Estocolmo, 20 de abril de 1535, sóis falsos, discussão religiosa e quadro encomendado: https://old.atoptics.co.uk/fz346.htm ; https://physicstoday.aip.org/news/sun-dogs-over-stockholm-painted-by-urban . A cidade da tela é inventada, não é cópia do quadro.
 
 ## Capítulo 6
