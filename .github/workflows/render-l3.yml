@@ -1,0 +1,60 @@
+name: render-l3
+on:
+  push:
+    branches: [render-l3]
+permissions:
+  contents: read
+concurrency:
+  group: render-l3
+  cancel-in-progress: true
+jobs:
+  matriz:
+    runs-on: ubuntu-latest
+    outputs:
+      lista: ${{ steps.m.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 2026-12-26_L3
+          persist-credentials: false
+      - id: m
+        run: echo "lista=$(python3 -c 'import json;print(json.dumps(json.load(open("2026-12-26_L3/matriz.json"))))')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: matriz
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.matriz.outputs.lista) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 2026-12-26_L3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgomp1
+      - run: pip install -q bpy==5.3.1 pillow
+      - name: render
+        env:
+          PLANO: ${{ matrix.item.plano }}
+          FATIA: ${{ matrix.item.fatia }}
+          SAIDA: ${{ github.workspace }}/saida
+          NUCLEOS: "4"
+        working-directory: 2026-12-26_L3
+        run: python3 render_plano.py "$PLANO" "$FATIA"
+      - id: nome
+        if: always()
+        env:
+          PLANO: ${{ matrix.item.plano }}
+          FATIA: ${{ matrix.item.fatia }}
+        run: echo "n=${PLANO}-${FATIA/\//de}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ steps.nome.outputs.n }}
+          path: saida/*/*
+          retention-days: 5
+          compression-level: 0
