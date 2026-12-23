@@ -46,7 +46,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 8. Trilha e narração próprias em cada longo, no tom do tema (23/12). Proibido usar a mesma cama de música e a mesma leitura em todos: tema sério não leva música leve de fundo. A trilha tem viradas e silêncio; a narração varia ritmo, pausa e tom. [D]
 9. A marca e a estampa no meio do longo só como corte surpresa, que destoe do que está em volta, 1 ou 2 vezes. Em vídeo que já troca de cena o tempo todo, repetir a marca vira mais um quadro e não desperta interesse (23/12). [D]
 10. As imagens e cenas formam um conjunto que faz sentido com o tom, não uma coletânea solta (23/12). [D]
-11. O encerramento do longo (2 últimas falas) pode pedir curtir, seguir e comentar (22 e 23/12). A cena é a mesma peça adaptada ao tom de cada vídeo, com animação caprichada. No Facebook, sem "curte". [T contrato_roteiro FECHO_LONGO]
+11. O encerramento do longo (2 últimas falas) pode pedir curtir, seguir e comentar (22 e 23/12). A cena é a mesma peça adaptada ao tom de cada vídeo, com animação caprichada. No Facebook, sem "curte". [T contrato_roteiro FECHO_LONGO] Cena padrão aprovada em 23/12: "O balão vazio" (Pipo muda, coração, letras que seguem, balão com 3 milhos), modular por tema: `cinema` no cinematográfico, `serio` em história e mito, `papel` nos mais simples, `3d` nos 3D.
 12. Capa: a estética é uma só (impacto, cor viva, textura, recorte, contraste, marca pequena), a composição muda com o vídeo. "Uma palavra + rosto com X" foi a do 27/12 e não é padrão (23/12). [D]
 13. Antes de renderizar um longo novo, o Lucas vê um piloto com trechos de partes diferentes, não só o começo (23/12). [D]
 
