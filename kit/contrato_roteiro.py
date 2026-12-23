@@ -126,6 +126,8 @@ _IMPERATIVO_EN = (r"(?:comment|share|save|vote|subscribe|repost|stitch|duet)\b(?
 _EMOJI = r"\b(?:emoji|emoticon)s?\b"
 PROIBIDO = re.compile("|".join(_SEMPRE + [_INICIO + _IMPERATIVO] + _SEMPRE_EN + [_INICIO_EN + "(?:" + _IMPERATIVO_EN + ")", _EMOJI]), re.I)
 PIPO = re.compile(r"\bpipo\b", re.I)
+FECHO_LONGO = 2     # falas do encerramento do longo que podem pedir engajamento
+MANDA_DESCRITIVO = re.compile(r"\be manda (?=(?:uma? |a |o )?(?:parte|pedaço|luz|resto|de volta)\b)", re.I)   # "a gota junta a luz e manda parte de volta" não é pedido
 
 
 def verbo_proibido(texto):
@@ -250,8 +252,10 @@ def checa_longo(r, cenas=None, lang=None):
             falhas.append(f"contrato_longo.{k} com verbo de pedido proibido ('{v}') (F4)")
     if _pipo_fala(r):
         falhas.append("fala da Pipo no longo: a Pipo NÃO fala (gesto e sons; LP2, P0)")
-    for f in _falas(r):     # F4 vale inteiro no longo: nenhuma fala pede engajamento (a tela final aponta o próximo vídeo)
-        v = verbo_proibido(f)
+    # F4 no longo (Lucas, 22 e 23/12): só o encerramento, as FECHO_LONGO últimas falas, pode pedir curtir, seguir e comentar
+    falas = _falas(r)
+    for f in falas[:-FECHO_LONGO]:
+        v = verbo_proibido(MANDA_DESCRITIVO.sub(" ", f))
         if v:
             falhas.append(f"fala com verbo de pedido proibido ('{v}' em '{f[:60]}') (F4, LF2)")
             break

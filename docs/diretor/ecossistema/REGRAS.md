@@ -42,6 +42,13 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 4. Quando o tema de um longo pedir naturalmente, ele pode ter um momento de quiz ABC ou de detetive que depois vire short ou reels. Só usar quando e se fizer sentido; nunca forçar, nunca cobrar. No detetive, a pista nunca é a aparência de uma pessoa e o narrador não induz ("você vai achar que é tal", 12/12). [D]
 5. Dark: imagem e vídeo real de licença livre a maior parte do tempo (bancos liberados com URL, data e licença). [T licencas.py]
 6. Fontes: 3 por ponto na pesquisa de pauta; 2 por fato central no `fatos.md` (P10). [T guardrails.py]
+7. Referência de qualidade: o cinematográfico "Os 10 dias que nunca existiram" (23/12: "a progressão da história foi muito encantadora, foi a que mais me pegou"). O que se copia dele é a progressão (cada parte puxa a próxima e o fim responde o começo) e a imersão, não a aparência. [D]
+8. Trilha e narração próprias em cada longo, no tom do tema (23/12). Proibido usar a mesma cama de música e a mesma leitura em todos: tema sério não leva música leve de fundo. A trilha tem viradas e silêncio; a narração varia ritmo, pausa e tom. [D]
+9. A marca e a estampa no meio do longo só como corte surpresa, que destoe do que está em volta, 1 ou 2 vezes. Em vídeo que já troca de cena o tempo todo, repetir a marca vira mais um quadro e não desperta interesse (23/12). [D]
+10. As imagens e cenas formam um conjunto que faz sentido com o tom, não uma coletânea solta (23/12). [D]
+11. O encerramento do longo (2 últimas falas) pode pedir curtir, seguir e comentar (22 e 23/12). A cena é a mesma peça adaptada ao tom de cada vídeo, com animação caprichada. No Facebook, sem "curte". [T contrato_roteiro FECHO_LONGO]
+12. Capa: a estética é uma só (impacto, cor viva, textura, recorte, contraste, marca pequena), a composição muda com o vídeo. "Uma palavra + rosto com X" foi a do 27/12 e não é padrão (23/12). [D]
+13. Antes de renderizar um longo novo, o Lucas vê um piloto com trechos de partes diferentes, não só o começo (23/12). [D]
 
 ## 5. Corte (short que sai do longo)
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]

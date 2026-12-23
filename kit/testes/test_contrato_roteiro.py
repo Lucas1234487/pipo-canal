@@ -153,3 +153,14 @@ def test_spot_the_clue_pista_uma_vez():
     assert any("aparece 2 vezes" in x for x in _stc(linhas=["Flour on the apron.", "More flour on the floor."], pista="flour"))
     assert any("pista_decisiva vazia" in x for x in _stc(pista=""))
     assert _stc(linhas=["Flour on one apron.", "Who is lying?"], pista="flour") == []
+
+
+def test_fecho_do_longo_pode_pedir_mas_o_corpo_nao():
+    import contrato_roteiro as k
+    pede = "Se você gostou, curta o vídeo e siga o PipoPop."
+    corpo = [{"text": "Era uma quinta-feira."}] * 3
+    f = lambda linhas: [x for x in k.checa_longo({"lines": linhas, "contrato_longo": {"tipo": "curta"}})[0] if x.startswith("fala com verbo")]
+    assert f(corpo + [{"text": pede}]) == []
+    assert f([{"text": pede}] + corpo) != []
+    assert f([{"text": "Ela junta a luz do Sol na folha e manda uma parte de volta por onde veio."}] + corpo) == []
+    assert f([{"text": "Gostou? Manda pra alguém e manda uma mensagem."}] + corpo) != []
