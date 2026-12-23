@@ -1,35 +1,38 @@
 {
  "upload_sha256": "ae9f6a5145252150f210dc367604848015083b8b14ccf4a1e5967a873ef3684e",
  "youtube": {
-  "via": "metricool",
-  "metricool_id": 481330369,
-  "id": "481330369",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8272438&openWithPostUuid=-6573133158858798866",
+  "via": "chrome_studio",
+  "id": "vo2IeyfTXdw",
   "status": "agendado",
   "horario": "2026-12-24T07:33:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "obs": "id lido na tela; conferir no Studio"
  },
  "instagram": {
-  "via": "metricool",
-  "metricool_id": 481330392,
-  "id": "481330392",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8272438&openWithPostUuid=-1968946564417764643",
+  "via": "chrome_instagram",
+  "id": "programado no Instagram web",
   "status": "agendado",
   "horario": "2026-12-24T07:33:00-03:00",
   "video": "upload.mp4"
  },
  "facebook": {
-  "via": "metricool",
-  "metricool_id": 481330392,
-  "id": "481330392",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8272438&openWithPostUuid=-1968946564417764643",
+  "via": "chrome_business_suite",
+  "id": "programado no Business Suite",
   "status": "agendado",
   "horario": "2026-12-24T07:33:00-03:00",
   "video": "upload.mp4"
  },
  "faixa_en": {
   "publicada": false,
-  "motivo": "vídeo ainda não está no YouTube (o Metricool publica em 24/12 às 7h33)"
+  "motivo": "subir no Studio depois de publicar"
  },
- "obs": "aprovado pelo Lucas em 22/12; legenda IG/FB sem a chamada AURA (automação do Direct não conferida)"
+ "obs": "aprovado pelo Lucas em 22/12; legenda IG/FB sem a chamada AURA (automação do Direct não conferida)",
+ "ig_fb": {
+  "publicado": false,
+  "horario": "2026-12-24T07:33:00-03:00",
+  "instagram": "programado no Instagram web",
+  "instagram_via": "chrome",
+  "facebook": "programado no Business Suite"
+ },
+ "metricool_recusou": "limite de 20 posts do mês atingido; ids antigos viraram rascunho"
 }

@@ -2,94 +2,94 @@
  "tipo": "3d",
  "formato": "16:9",
  "loop_grande": "Dá pra ganhar da loteria?",
- "duracao_s": 491.49,
- "tempos": "reais (timing.json)",
+ "duracao_s": 519.49,
+ "tempos": "reais (timing.json), sem a cena final",
  "capitulos": [
   {
    "n": 1,
    "titulo": "A pilha",
    "inicio": 0,
-   "fim": 51.28
+   "fim": 51.7
   },
   {
    "n": 2,
-   "titulo": "Um, dois, três",
-   "inicio": 51.28,
-   "fim": 150.57
+   "titulo": "Primeiro plano: escolher bem",
+   "inicio": 51.7,
+   "fim": 143.79
   },
   {
    "n": 3,
-   "titulo": "Quatrocentos e trinta e três",
-   "inicio": 150.57,
-   "fim": 240.99
+   "titulo": "Segundo plano: o número da sorte",
+   "inicio": 143.79,
+   "fim": 235.19
   },
   {
    "n": 4,
-   "titulo": "As mesmas seis bolinhas",
-   "inicio": 240.99,
-   "fim": 336.05
+   "titulo": "Terceiro plano: esperar a vez",
+   "inicio": 235.19,
+   "fim": 348.95
   },
   {
    "n": 5,
-   "titulo": "Quem achou o furo",
-   "inicio": 336.05,
-   "fim": 428.21
+   "titulo": "Último plano: ler a regra",
+   "inicio": 348.95,
+   "fim": 460.33
   },
   {
    "n": 6,
    "titulo": "Uma folha de papel",
-   "inicio": 428.21,
-   "fim": 491.49
+   "inicio": 460.33,
+   "fim": 519.49
   }
  ],
  "cortes_candidatos": [
   {
    "id": "k1",
    "de": "C0T1",
-   "ate": "C0T3",
-   "por_que": "a pilha de 5 km de papel; curto, pode ir até C0T5",
+   "ate": "C0T9",
+   "por_que": "a pilha e a pergunta",
    "inicio": 0.25,
-   "duracao_estimada_s": 16.6
+   "duracao_estimada_s": 42.4
   },
   {
    "id": "k2",
    "de": "C1T3",
    "ate": "C1T10",
    "por_que": "1 2 3 4 5 6 tem a mesma chance",
-   "inicio": 65.33,
-   "duracao_estimada_s": 42.9
+   "inicio": 63.66,
+   "duracao_estimada_s": 43.5
   },
   {
    "id": "k3",
-   "de": "C2T2",
-   "ate": "C2T9",
-   "por_que": "433 ganhadores no mesmo sorteio",
-   "inicio": 159.23,
-   "duracao_estimada_s": 50.0
+   "de": "C2T1",
+   "ate": "C2T16",
+   "por_que": "433 ganhadores",
+   "inicio": 143.79,
+   "duracao_estimada_s": 63.4
   },
   {
    "id": "k4",
-   "de": "C3T3",
-   "ate": "C3T12",
-   "por_que": "os mesmos seis números duas vezes",
-   "inicio": 252.05,
-   "duracao_estimada_s": 61.0
+   "de": "C3T10",
+   "ate": "C3T15",
+   "por_que": "23 pessoas e a repetição da Bulgária",
+   "inicio": 287.47,
+   "duracao_estimada_s": 29.1
   },
   {
    "id": "k5",
-   "de": "C4T2",
-   "ate": "C4T9",
-   "por_que": "o furo que Voltaire usou",
-   "inicio": 341.41,
-   "duracao_estimada_s": 50.0
+   "de": "C4T1",
+   "ate": "C4T12",
+   "por_que": "o furo de Voltaire",
+   "inicio": 348.95,
+   "duracao_estimada_s": 58.6
   },
   {
    "id": "k6",
-   "de": "C4T10",
-   "ate": "C4T15",
-   "por_que": "compraram bilhetes aos milhões",
-   "inicio": 392.12,
-   "duracao_estimada_s": 33.3
+   "de": "C4T14",
+   "ate": "C4T18",
+   "por_que": "comprar tudo",
+   "inicio": 418.61,
+   "duracao_estimada_s": 30.7
   }
  ]
 }

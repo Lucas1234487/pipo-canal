@@ -1,24 +1,20 @@
 {
  "youtube": {
-  "via": "metricool",
-  "id": 482640857,
-  "status": "agendado",
+  "via": "pendente_api",
   "horario": "2026-12-27T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "miniatura": "miniatura_a.jpg"
  },
  "instagram": {
-  "via": "metricool",
-  "id": 482640646,
-  "status": "agendado",
+  "via": "pendente_api",
   "horario": "2026-12-27T11:00:00-03:00",
   "video": "upload.mp4"
  },
  "facebook": {
-  "via": "metricool",
-  "id": 482640788,
-  "status": "agendado",
+  "via": "pendente",
   "horario": "2026-12-27T11:00:00-03:00",
-  "video": "upload_fb.mp4"
+  "video": "upload_fb.mp4",
+  "obs": "sem música em alta; Buffer ou Business Suite"
  },
  "miniatura_youtube": {
   "publicada": false,
@@ -28,5 +24,18 @@
  "faixa_en": {
   "publicada": false,
   "motivo": "subir no Studio depois de publicar"
+ },
+ "metricool_vai_recusar": {
+  "motivo": "limite de 20 posts do mês atingido em 23/12 (erro da conta)",
+  "ids": {
+   "youtube": 482640857,
+   "instagram": 482640646,
+   "facebook": 482640788
+  }
+ },
+ "ig_fb": {
+  "publicado": false,
+  "horario": "2026-12-27T11:00:00-03:00",
+  "motivo": "Metricool sem cota; Órion local"
  }
 }

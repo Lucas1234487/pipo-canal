@@ -25,4 +25,10 @@ Marcas: **[aberta]** = página lida pela ferramenta de leitura (resumo do texto 
 20. **43,79% em prêmio bruto; 17,32% seguridade; 6,80% segurança pública; 8,61% lotéricos.** [aberta] https://bnldata.com.br/governo-caixa-lotericos-e-beneficiarios-legais-ficam-com-mais-de-r-1-8-bilhao-da-mega-da-virada/ ; [aberta] https://portaln10.com.br/loterias/mega-sena/de-cada-r-100-apostados-na-mega-sena-r-4379-formam-os-premios-veja-para-onde-vai-o-restante-353175/
 21. **R$ 300 milhões para fechar tudo.** [conta] 50.063.860 × R$ 6 = R$ 300.383.160.
 
-Opinião ou leitura do narrador, não fato: "entra em toda conversa", "o país inteiro achou estranho", "duas vezes, pelo menos".
+22. **253 pares entre 23 pessoas.** [conta] 23 × 22 ÷ 2.
+23. **Cada uma das seis apostas de 2025 levou cerca de R$ 182 milhões (R$ 181,89 mi).** [aberta] Band e O Tempo (itens 1 e 2).
+24. **O governo francês estranhou nomes parecidos nos bilhetes; grupo ganhou na justiça.** Nomes e processo: [aberta] só Damn Interesting, FALTA 2ª fonte. 263 anos entre as duas histórias: [conta].
+
+Ordem das bolinhas: a das Filipinas é a da notícia; a do 2º sorteio búlgaro é ilustrativa.
+
+Opinião ou leitura do narrador, não fato: "o país inteiro achou estranho", "duas vezes, pelo menos".
