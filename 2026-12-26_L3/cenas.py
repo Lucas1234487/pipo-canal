@@ -2,7 +2,7 @@
 import sys,os,math,random,json
 from papel import *
 from PIL import Image,ImageDraw,ImageFont
-O='/tmp/l3/r'; os.makedirs(O,exist_ok=True); FT='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
+O=os.environ.get('SAIDA','/tmp/l3/r'); os.makedirs(O,exist_ok=True); FT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'fontes','Poppins-Bold.ttf')
 def bilhete(cor,arq,fundo,tinta,nums):   # desenho proprio, sem logo nem volante oficial
     p=f'{O}/{arq}.png'
     if os.path.exists(p): return p

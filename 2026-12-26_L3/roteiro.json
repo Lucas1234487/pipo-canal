@@ -6,7 +6,7 @@
  "voz": "pt-BR-AntonioNeural",
  "rate": "+4%",
  "pitch": "-3Hz",
- "voz_motivo": "Antonio com interpretação por frase (rate, pitch, volume); comparação em vozes.mp3",
+ "voz_motivo": "escolha do Lucas em 23/12: a primeira de vozes.mp3, Antonio com ritmo, tom e volume iguais em todas as falas",
  "lead": 0.25,
  "trim": true,
  "tema": "A matemática da loteria: 1 em 50 milhões, e as duas vezes em que alguém achou o furo",
@@ -23,33 +23,31 @@
  "cuidados": "sem marca da Caixa nem desenho do volante oficial; sem incentivo a apostar; sorteio é 1º/1/2027 às 11h; pilha de 5 km é conta nossa com folha de 0,1 mm; o líder do grupo de 1992 não é nomeado",
  "pauta": {
   "tema": "Mega da Virada e probabilidade",
-  "genero": "everyday-things-math",
+  "genero": "money-business-secrets",
   "tendencia": {
    "fonte": "Mega da Virada 2026, prêmio estimado em mais de R$ 1 bilhão (O Tempo 01/12/2026; Folha de Pernambuco 03/12/2026)",
    "sinal": "assunto da semana de 26/12; apostas até 31/12 às 22h"
   }
  },
  "contrato_longo": {
-  "genero": "everyday-things-math",
+  "genero": "money-business-secrets",
   "tipo": "3d",
   "capitulos_ligados": true,
   "short_origem": null,
   "promessa_0_10": "uma pilha de 50 milhões de bilhetes mais alta que o Pico da Neblina",
   "loop_grande": "Dá pra ganhar da loteria?",
-  "pipo_trama": "surpresa: um corte seco de menos de 1 s, em desenho chapado, depois de \"E ganharam de novo\"; em nenhum outro lugar além da cena final",
+  "proximo_longo": "O que mais a gente chama de sorte e é só conta?",
+  "pipo_trama": "só na cena final do canal; nenhuma aparição nem som antes dela",
   "narrador": "pt-BR-AntonioNeural"
  },
  "pra_quem_manda": "quem está organizando o bolão da firma",
  "comentario_fixado": "O que você faria se a sua folha fosse a premiada?",
- "palavras_pt": 1257,
+ "palavras_pt": 1285,
  "fala_fb": null,
  "lines": [
   {
    "text": "Cinquenta milhões de bilhetes. Só um deles ganha.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T1",
    "tela": {
@@ -60,9 +58,6 @@
   {
    "text": "Empilhe todos, um em cima do outro, em papel comum. A pilha passa do Pico da Neblina, o ponto mais alto do Brasil. E continua subindo.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T2",
    "tela": {
@@ -73,9 +68,6 @@
   {
    "text": "Cinco quilômetros de papel.",
    "pause": 0.5,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T3",
    "tela": {
@@ -86,45 +78,30 @@
   {
    "text": "O seu bilhete é uma folha no meio disso.",
    "pause": 0.9,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 0,
    "trecho": "C0T4"
   },
   {
    "text": "Todo fim de ano, uma fila inteira aposta contra essa pilha. E quase todo mundo na fila tem um plano.",
    "pause": 0.35,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T5"
   },
   {
    "text": "O número da sorte. O número atrasado. A data de nascimento dos filhos.",
    "pause": 0.5,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 0,
    "trecho": "C0T6"
   },
   {
    "text": "Hoje a gente vai testar esses planos, um por um. Porque a pergunta aqui não é se dá pra ganhar na loteria.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T7"
   },
   {
    "text": "É se dá pra ganhar dela.",
    "pause": 1.0,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T8",
    "tela": {
@@ -134,27 +111,18 @@
   {
    "text": "Duas vezes, pelo menos, alguém conseguiu. Um deles era filósofo.",
    "pause": 0.5,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T9"
   },
   {
    "text": "E nenhuma das duas histórias começa com alguém escolhendo bem um número. Mas é por aí que todo mundo começa.",
    "pause": 2.7,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 0,
    "trecho": "C0T10"
   },
   {
    "text": "São sessenta bolinhas. Saem seis. Parece pouco.",
    "pause": 0.4,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T1",
    "tela": {
@@ -165,9 +133,6 @@
   {
    "text": "Então preencha uma combinação por minuto. Sem dormir. Sem comer. Você termina em noventa e cinco anos.",
    "pause": 0.55,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T2",
    "tela": {
@@ -178,9 +143,6 @@
   {
    "text": "Melhor escolher uma só, e escolher direito. Que tal um, dois, três, quatro, cinco, seis?",
    "pause": 0.7,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T3",
    "tela": {
@@ -190,18 +152,12 @@
   {
    "text": "Deu vontade de rir.",
    "pause": 0.5,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 1,
    "trecho": "C1T4"
   },
   {
    "text": "Só que a chance dela é igualzinha à do jogo que você levaria a sério. Uma em cinquenta milhões.",
    "pause": 0.5,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T5",
    "tela": {
@@ -212,18 +168,12 @@
   {
    "text": "A bolinha não sabe que tem número pintado. Pra ela, o um e o dois não são vizinhos. São duas bolinhas.",
    "pause": 0.5,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T6"
   },
   {
    "text": "Então por que parece tão errado?",
    "pause": 0.8,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T7",
    "tela": {
@@ -233,18 +183,12 @@
   {
    "text": "Porque a gente não compara um jogo com outro jogo. Compara um tipo com outro tipo.",
    "pause": 0.4,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T8"
   },
   {
    "text": "Escadinhas de seis números existem só cinquenta e cinco. Jogos com cara de bagunça, aos milhões. Por isso sempre sai um bagunçado.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T9",
    "tela": {
@@ -255,18 +199,12 @@
   {
    "text": "Mas a bagunça que você marcou é uma só. Tão rara quanto a escadinha.",
    "pause": 0.6,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T10"
   },
   {
    "text": "E o acaso nem é tão espalhado quanto a gente imagina. Em quatro de cada dez sorteios, saem dois números vizinhos.",
    "pause": 0.4,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T11",
    "tela": {
@@ -277,9 +215,6 @@
   {
    "text": "Na última Virada, foram o trinta e dois e o trinta e três. Lado a lado.",
    "pause": 0.55,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T12",
    "tela": {
@@ -290,9 +225,6 @@
   {
    "text": "E marcar mais números? Sete, em vez de seis, são sete jogos de uma vez. Sete vezes a chance, sete vezes o preço. Não tem desconto.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T13",
    "tela": {
@@ -303,27 +235,18 @@
   {
    "text": "Primeiro plano, riscado. Escolher bem não existe.",
    "pause": 0.7,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 1,
    "trecho": "C1T14"
   },
   {
    "text": "Só que teve uma noite, do outro lado do mundo, em que o número escolhido fez muita diferença. Pro lado errado.",
    "pause": 2.8,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 1,
    "trecho": "C1T15"
   },
   {
    "text": "Filipinas. Primeiro de outubro de dois mil e vinte e dois. Noite de sorteio.",
    "pause": 0.8,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T1",
    "tela": {
@@ -334,72 +257,48 @@
   {
    "text": "Nove.",
    "pause": 0.55,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T2"
   },
   {
    "text": "Quarenta e cinco.",
    "pause": 0.45,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T3"
   },
   {
    "text": "Trinta e seis.",
    "pause": 0.4,
-   "rate": "+0%",
-   "pitch": "-6Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T4"
   },
   {
    "text": "Vinte e sete.",
    "pause": 0.35,
-   "rate": "+4%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T5"
   },
   {
    "text": "Dezoito.",
    "pause": 0.45,
-   "rate": "+4%",
-   "pitch": "-1Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T6"
   },
   {
    "text": "E cinquenta e quatro.",
    "pause": 1.1,
-   "rate": "-4%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T7"
   },
   {
    "text": "Olhe de novo.",
    "pause": 0.7,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 2,
    "trecho": "C2T8"
   },
   {
    "text": "É a tabuada do nove.",
    "pause": 0.8,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T9",
    "tela": {
@@ -409,9 +308,6 @@
   {
    "text": "A chance de alguém acertar aquilo era de uma em quase vinte e nove milhões. Um ganhador já seria notícia.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T10",
    "tela": {
@@ -422,18 +318,12 @@
   {
    "text": "Naquela noite, foram",
    "pause": 1.5,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 2,
    "trecho": "C2T11"
   },
   {
    "text": "quatrocentos e trinta e três.",
    "pause": 1.6,
-   "rate": "-12%",
-   "pitch": "-10Hz",
-   "volume": "+6%",
    "cap": 2,
    "trecho": "C2T12",
    "tela": {
@@ -444,18 +334,12 @@
   {
    "text": "O país achou estranho. Teve político pedindo investigação. E a explicação era quase boba.",
    "pause": 0.5,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 2,
    "trecho": "C2T13"
   },
   {
    "text": "Nove é visto como número de sorte. Muita gente jogava aquela mesma fileira, sorteio após sorteio. Dias antes, duzentas e sessenta e quatro apostas já tinham marcado os mesmos seis números. E perderam.",
    "pause": 0.55,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T14",
    "tela": {
@@ -466,9 +350,6 @@
   {
    "text": "Naquela noite, a fileira saiu. Duzentos e trinta e seis milhões de pesos viraram quatrocentos e trinta e três pedaços.",
    "pause": 0.5,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T15",
    "tela": {
@@ -479,18 +360,12 @@
   {
    "text": "Ninguém ali teve menos sorte que um ganhador sozinho. Só acreditou na mesma coisa que todo mundo.",
    "pause": 0.7,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 2,
    "trecho": "C2T16"
   },
   {
    "text": "Com aniversário acontece parecido. Quem joga só datas nunca passa do trinta e um. Metade da cartela fica vazia.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T17",
    "tela": {
@@ -501,45 +376,30 @@
   {
    "text": "Isso não é dica de jogo. A chance continua uma em milhões, sozinho ou acompanhado.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T18"
   },
   {
    "text": "Segundo plano, riscado. Número da sorte não traz sorte. Traz companhia.",
    "pause": 0.8,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 2,
    "trecho": "C2T19"
   },
   {
    "text": "Sobra o plano dos pacientes. Os que não escolhem. Esperam.",
    "pause": 2.8,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 2,
    "trecho": "C2T20"
   },
   {
    "text": "Você já ouviu essa. Aquele número está atrasado. Aquele outro acabou de sair, não volta tão cedo.",
    "pause": 0.6,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T1"
   },
   {
    "text": "Bulgária, seis de setembro de dois mil e nove. Saem quatro, quinze, vinte e três, vinte e quatro, trinta e cinco, quarenta e dois.",
    "pause": 0.5,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T2",
    "tela": {
@@ -550,27 +410,18 @@
   {
    "text": "Quatro dias depois, sorteio novo. Se existem números que não voltam tão cedo, são esses seis.",
    "pause": 0.5,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T3"
   },
   {
    "text": "As bolinhas giram.",
    "pause": 1.6,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 3,
    "trecho": "C3T4"
   },
   {
    "text": "Voltaram. Os seis.",
    "pause": 1.1,
-   "rate": "-12%",
-   "pitch": "-10Hz",
-   "volume": "+6%",
    "cap": 3,
    "trecho": "C3T5",
    "tela": {
@@ -581,9 +432,6 @@
   {
    "text": "Em outra ordem, mas os mesmos. No primeiro sorteio, ninguém tinha acertado. No segundo, dezoito pessoas acertaram.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T6",
    "tela": {
@@ -594,18 +442,12 @@
   {
    "text": "O governo mandou investigar. Não acharam nada de errado.",
    "pause": 0.5,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 3,
    "trecho": "C3T7"
   },
   {
    "text": "Como pode?",
    "pause": 0.8,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T8",
    "tela": {
@@ -615,9 +457,6 @@
   {
    "text": "A chance de um jogo marcado sair ali é de uma em quase catorze milhões. Só que ninguém tinha marcado nada. O mundo só esperou alguma repetição, em qualquer data.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T9",
    "tela": {
@@ -628,9 +467,6 @@
   {
    "text": "Pense numa festa. Um bolo, vinte e três pessoas.",
    "pause": 0.5,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T10",
    "tela": {
@@ -640,18 +476,12 @@
   {
    "text": "Qual é a chance de duas fazerem anos no mesmo dia?",
    "pause": 1.3,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T11"
   },
   {
    "text": "Mais da metade.",
    "pause": 0.9,
-   "rate": "-12%",
-   "pitch": "-10Hz",
-   "volume": "+6%",
    "cap": 3,
    "trecho": "C3T12",
    "tela": {
@@ -661,9 +491,6 @@
   {
    "text": "Parece errado, porque você pensa no seu aniversário. Mas naquela sala cabem duzentos e cinquenta e três pares.",
    "pause": 0.4,
-   "rate": "+14%",
-   "pitch": "-2Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T13",
    "tela": {
@@ -674,18 +501,12 @@
   {
    "text": "E basta um.",
    "pause": 0.9,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T14"
   },
   {
    "text": "Com sorteio é igual. Depois de uns quatro mil e quatrocentos, o mais provável é já ter havido uma repetição. A loteria búlgara tinha cinquenta e dois anos. Estava na hora.",
    "pause": 0.5,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T15",
    "tela": {
@@ -696,18 +517,12 @@
   {
    "text": "Na hora de repetir qualquer um. Nunca na hora do seu.",
    "pause": 0.6,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T16"
   },
   {
    "text": "Com uma aposta por semana, a sua vez chega, em média, a cada novecentos e sessenta mil anos. Os fósseis mais antigos da nossa espécie têm uns trezentos mil.",
    "pause": 0.7,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T17",
    "tela": {
@@ -718,49 +533,34 @@
   {
    "text": "Terceiro plano, riscado. A bolinha não lembra da semana passada.",
    "pause": 0.7,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T18"
   },
   {
    "text": "Escolher não adianta. Esperar não adianta. Quando os planos acabam, sobra uma coisa. Parar de olhar pras bolinhas",
    "pause": 0.5,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 3,
    "trecho": "C3T19"
   },
   {
    "text": "e ler o regulamento.",
    "pause": 2.9,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 3,
    "trecho": "C3T20"
   },
   {
-   "text": "Paris, mil setecentos e vinte e nove. O governo está sem dinheiro e inventa um sorteio.",
+   "text": "Paris, quase trezentos anos atrás. O governo está sem dinheiro e inventa um sorteio.",
    "pause": 0.45,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T1",
    "tela": {
     "pt": "Paris",
-    "sub": "1729"
+    "sub": "século 18"
    }
   },
   {
    "text": "Só entra quem tem um título da dívida, um papel que diz que o governo te deve. O bilhete custa um milésimo do valor do papel.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T2",
    "tela": {
@@ -771,9 +571,6 @@
   {
    "text": "Papel caro, bilhete caro. Papel barato, bilhete barato. E o prêmio grande, meio milhão de libras francesas, é o mesmo pros dois.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T3",
    "tela": {
@@ -784,9 +581,6 @@
   {
    "text": "Percebeu o furo?",
    "pause": 1.2,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T4",
    "tela": {
@@ -796,9 +590,6 @@
   {
    "text": "Um matemático percebeu. La Condamine.",
    "pause": 0.5,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T5",
    "tela": {
@@ -809,18 +600,12 @@
   {
    "text": "E, num jantar, contou a ideia pro homem errado. Ou pro homem certo.",
    "pause": 0.6,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 4,
    "trecho": "C4T6"
   },
   {
    "text": "Voltaire.",
    "pause": 0.9,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T7",
    "tela": {
@@ -831,54 +616,36 @@
   {
    "text": "Era simples. Picar a dívida em pedacinhos. Comprar um bilhete quase de graça pra cada pedacinho. E repetir. E repetir. E repetir.",
    "pause": 0.5,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 4,
    "trecho": "C4T8"
   },
   {
    "text": "Eles juntaram um grupo, jogaram mês após mês e ganharam.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T9"
   },
   {
    "text": "E ganharam de novo.",
    "pause": 1.0,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T10"
   },
   {
    "text": "O governo estranhou os nomes, sempre parecidos, e levou o grupo pra justiça.",
    "pause": 0.9,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T11"
   },
   {
    "text": "E perdeu. Eles só tinham lido a regra.",
    "pause": 0.6,
-   "rate": "-6%",
-   "pitch": "-9Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T12"
   },
   {
-   "text": "Voltaire saiu com cerca de meio milhão, e pôde escrever o que quisesse. O sorteio foi fechado. A próxima história acontece duzentos e sessenta e três anos depois.",
+   "text": "Voltaire saiu com cerca de meio milhão, e pôde escrever o que quisesse. O sorteio foi fechado. A próxima história acontece mais de duzentos e sessenta anos depois.",
    "pause": 0.8,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T13",
    "tela": {
@@ -889,9 +656,6 @@
   {
    "text": "Virgínia, Estados Unidos, mil novecentos e noventa e dois. Sete milhões de combinações, a um dólar cada. E o prêmio acumulou em vinte e sete milhões.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 4,
    "trecho": "C4T14",
    "tela": {
@@ -902,38 +666,36 @@
   {
    "text": "Faça a conta.",
    "pause": 0.8,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 4,
    "trecho": "C4T15"
   },
   {
    "text": "Um grupo de investidores da Austrália fez. Imprimiram bilhete por mais de um mês. E saíram comprando em supermercado, em loja de conveniência, aos milhões.",
    "pause": 0.5,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 4,
    "trecho": "C4T16"
   },
   {
-   "text": "Um deles era o premiado.",
-   "pause": 1.0,
-   "rate": "-12%",
-   "pitch": "-10Hz",
-   "volume": "+6%",
+   "text": "Não deu tempo. Compraram uns cinco milhões e meio. Ficou faltando mais de um milhão de combinações. E o sorteio podia cair bem ali.",
+   "pause": 1.2,
    "cap": 4,
-   "trecho": "C4T17"
+   "trecho": "C4T17",
+   "tela": {
+    "pt": "5,5 de 7,1 milhões",
+    "sub": "combinações compradas a tempo"
+   }
   },
   {
-   "text": "Só que eram dois mil e quinhentos sócios, e o prêmio saía em vinte anos. Deu uns quatrocentos dólares por ano pra cada um.",
-   "pause": 0.6,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
+   "text": "Não caiu. Um dos bilhetes deles era o premiado.",
+   "pause": 0.9,
    "cap": 4,
-   "trecho": "C4T18",
+   "trecho": "C4T18"
+  },
+  {
+   "text": "Aí veio a divisão. Eram dois mil e quinhentos sócios, e o prêmio saía em vinte anos. Deu uns quatrocentos dólares por ano pra cada um.",
+   "pause": 0.6,
+   "cap": 4,
+   "trecho": "C4T19",
    "tela": {
     "pt": "400 dólares por ano",
     "sub": "para cada um dos 2.500 sócios"
@@ -942,20 +704,14 @@
   {
    "text": "Duas histórias, e ninguém adivinhou número nenhum. O furo estava na regra.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 4,
-   "trecho": "C4T19"
+   "trecho": "C4T20"
   },
   {
    "text": "E a regra de hoje? Tem furo?",
    "pause": 3.0,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 4,
-   "trecho": "C4T20",
+   "trecho": "C4T21",
    "tela": {
     "pt": "E a regra de hoje?"
    }
@@ -963,9 +719,6 @@
   {
    "text": "Dá pra repetir a conta da Virgínia. Comprar todos os jogos da Mega custaria trezentos milhões de reais.",
    "pause": 0.45,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T1",
    "tela": {
@@ -974,11 +727,8 @@
    }
   },
   {
-   "text": "No ano passado, seis apostas dividiram o prêmio. Cada uma levou uns cento e oitenta e dois milhões. Menos do que custaria comprar tudo.",
+   "text": "Na última Virada, seis apostas dividiram o prêmio. Cada uma levou uns cento e oitenta e dois milhões. Menos do que custaria comprar tudo.",
    "pause": 0.6,
-   "rate": "+12%",
-   "pitch": "-3Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T2",
    "tela": {
@@ -989,9 +739,6 @@
   {
    "text": "E nem precisa de sorte pra ver quem fica na frente. De cada cem reais apostados, uns quarenta e quatro viram prêmio. Dezessete vão pra seguridade social. Quase sete, pra segurança pública. O resto se divide entre lotérica, custo, cultura, esporte.",
    "pause": 0.6,
-   "rate": "+20%",
-   "pitch": "+0Hz",
-   "volume": "+4%",
    "cap": 5,
    "trecho": "C5T3",
    "tela": {
@@ -1002,9 +749,6 @@
   {
    "text": "Então, dá pra ganhar da loteria?",
    "pause": 0.9,
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T4",
    "tela": {
@@ -1014,27 +758,18 @@
   {
    "text": "Com essa regra, não.",
    "pause": 1.3,
-   "rate": "-12%",
-   "pitch": "-10Hz",
-   "volume": "+6%",
    "cap": 5,
    "trecho": "C5T5"
   },
   {
    "text": "Volte pra pilha. Cinco quilômetros de papel.",
    "pause": 0.6,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T6"
   },
   {
    "text": "No dia primeiro de janeiro, às onze da manhã, alguém puxa uma folha lá de dentro.",
    "pause": 1.0,
-   "rate": "+4%",
-   "pitch": "-5Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T7",
    "tela": {
@@ -1045,27 +780,18 @@
   {
    "text": "Quase com certeza, não é a sua.",
    "pause": 1.1,
-   "rate": "+0%",
-   "pitch": "-8Hz",
-   "volume": "-12%",
    "cap": 5,
    "trecho": "C5T8"
   },
   {
    "text": "E mesmo assim, hoje, numa mesa qualquer, tem gente respondendo a mesma pergunta.",
    "pause": 0.8,
-   "rate": "+6%",
-   "pitch": "-4Hz",
-   "volume": "+0%",
    "cap": 5,
    "trecho": "C5T9"
   },
   {
    "text": "O que você faria, se fosse?",
    "pause": 2.4,
-   "rate": "-6%",
-   "pitch": "-5Hz",
-   "volume": "-6%",
    "cap": 5,
    "trecho": "C5T10",
    "tela": {
