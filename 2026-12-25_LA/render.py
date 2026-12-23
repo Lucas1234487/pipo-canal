@@ -66,6 +66,7 @@ if __name__ == "__main__":
             n, *q = s.split(":"); k = NOME.index(n)
             for u in (q[0].split(",") if q else (".45", ".9")): i = min(N - 1, int((B[k] + float(u) * (FIM[k] - B[k]) if float(u) <= 1 else FIM[k] + (float(u) - 1) * TR) * FPS) if 1 else 0) if float(u) <= 1 else int((FIM[k] + (float(u) - 1) * TR) * FPS); im = cv2.resize(quadro(i), (640, 360), interpolation=cv2.INTER_AREA); cv2.putText(im, f"{n} {u}", (6, 14), 0, .42, (255, 255, 0), 1); ims.append(im)
         ims += [ims[0] * 0] * (-len(ims) % 4); cv2.imwrite("/tmp/la/st.jpg", np.vstack([np.hstack(ims[k:k + 4]) for k in range(0, len(ims), 4)])[..., ::-1], [1, 86])
+    elif sys.argv[1] == "seg": parte(PARTES[int(sys.argv[2])])
     elif sys.argv[1] == "full":
         from multiprocessing import Pool; os.makedirs("/tmp/la/seg", exist_ok=True)
         with Pool(2, maxtasksperchild=6) as p: p.map(parte, PARTES, chunksize=1)
