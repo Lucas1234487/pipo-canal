@@ -1,0 +1,95 @@
+{
+ "tipo": "3d",
+ "formato": "16:9",
+ "loop_grande": "Dá pra ganhar da loteria?",
+ "duracao_s": 491.49,
+ "tempos": "reais (timing.json)",
+ "capitulos": [
+  {
+   "n": 1,
+   "titulo": "A pilha",
+   "inicio": 0,
+   "fim": 51.28
+  },
+  {
+   "n": 2,
+   "titulo": "Um, dois, três",
+   "inicio": 51.28,
+   "fim": 150.57
+  },
+  {
+   "n": 3,
+   "titulo": "Quatrocentos e trinta e três",
+   "inicio": 150.57,
+   "fim": 240.99
+  },
+  {
+   "n": 4,
+   "titulo": "As mesmas seis bolinhas",
+   "inicio": 240.99,
+   "fim": 336.05
+  },
+  {
+   "n": 5,
+   "titulo": "Quem achou o furo",
+   "inicio": 336.05,
+   "fim": 428.21
+  },
+  {
+   "n": 6,
+   "titulo": "Uma folha de papel",
+   "inicio": 428.21,
+   "fim": 491.49
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C0T1",
+   "ate": "C0T3",
+   "por_que": "a pilha de 5 km de papel; curto, pode ir até C0T5",
+   "inicio": 0.25,
+   "duracao_estimada_s": 16.6
+  },
+  {
+   "id": "k2",
+   "de": "C1T3",
+   "ate": "C1T10",
+   "por_que": "1 2 3 4 5 6 tem a mesma chance",
+   "inicio": 65.33,
+   "duracao_estimada_s": 42.9
+  },
+  {
+   "id": "k3",
+   "de": "C2T2",
+   "ate": "C2T9",
+   "por_que": "433 ganhadores no mesmo sorteio",
+   "inicio": 159.23,
+   "duracao_estimada_s": 50.0
+  },
+  {
+   "id": "k4",
+   "de": "C3T3",
+   "ate": "C3T12",
+   "por_que": "os mesmos seis números duas vezes",
+   "inicio": 252.05,
+   "duracao_estimada_s": 61.0
+  },
+  {
+   "id": "k5",
+   "de": "C4T2",
+   "ate": "C4T9",
+   "por_que": "o furo que Voltaire usou",
+   "inicio": 341.41,
+   "duracao_estimada_s": 50.0
+  },
+  {
+   "id": "k6",
+   "de": "C4T10",
+   "ate": "C4T15",
+   "por_que": "compraram bilhetes aos milhões",
+   "inicio": 392.12,
+   "duracao_estimada_s": 33.3
+  }
+ ]
+}
