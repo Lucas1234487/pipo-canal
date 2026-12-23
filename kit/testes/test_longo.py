@@ -236,7 +236,7 @@ def test_contrato_longo_narrador():
 
 def test_contrato_longo_sem_loop_e_sem_pedido():
     assert any("LF3" in x for x in cr.checa(_r(loop=["a", "b"]))[0])
-    r = _r(); r["lines"].insert(1, {"text": "Subscribe for part two."})
+    r = _r(); r["lines"].insert(0, {"text": "Subscribe for part two."}); r["lines"] += [{"text": "Fim."}, {"text": "Mesmo."}]
     assert any("verbo de pedido" in x for x in cr.checa(r)[0])
     r = _r(); r["lines"][0]["quem"] = "pipo"
     assert any("Pipo NÃO fala" in x for x in cr.checa(r)[0])
