@@ -52,7 +52,7 @@ def video():
     def etiqueta(k):
         ft=B.F('Medium',30); x=SEG[k][1]; tx=f'trecho {ORDEM.index(k)+1} de 4   ·   entra aos {int(x//60)}:{int(x%60):02d}'; w=int(ImageDraw.Draw(Image.new('L',(1,1))).textlength(tx,ft))+44; im=Image.new('RGBA',(w,56),(12,16,22,170)); ImageDraw.Draw(im).text((22,6),tx,font=ft,fill=(247,239,221)); return np.array(im)
     ET=[etiqueta(k) for k in range(4)]; yy,xx=np.mgrid[0:H,0:W]; vin=np.clip(255*(1-.34*(((xx/W-.5)*1.45)**2+((yy/H-.5)*1.5)**2)),0,255).astype(np.uint8); vin=np.dstack([vin]*3); fx={}
-    pp=np.array(Image.open('/home/claude/pipo-canal/assets/marca/avatar_pipo_pipoca.png').convert('RGB')); fundo=tuple(int(v) for v in pp[3,3]); bo=np.clip(np.minimum(np.arange(1080),np.arange(1080)[::-1])/300,0,1); bo=(bo*bo*(3-2*bo))[None,:,None]; lu=np.abs(pp.astype(int)-pp[540,20].astype(int)).sum(2); pp=(pp*bo+np.array(fundo)*(1-bo)).astype(np.uint8)
+    pp=np.array(Image.open('/home/claude/pipo-canal/assets/marca/avatar_pipo_pipoca.png').convert('RGB')); fundo=tuple(int(v) for v in pp[3,3]); bo=np.clip(np.minimum(np.arange(1080),np.arange(1080)[::-1])/150,0,1); bo=(bo*bo*(3-2*bo))[None,:,None]; lu=np.abs(pp.astype(int)-pp[540,20].astype(int)).sum(2); pp=(pp*bo+np.array(fundo)*(1-bo)).astype(np.uint8)
     ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','/tmp/l3/trechos.wav','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-preset','medium','-crf','20','-maxrate','4M','-bufsize','8M','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart',D+'/trechos.mp4'],stdin=subprocess.PIPE)
     at=None; uf=None; uf2=None; preto=np.zeros((H,W,3),np.uint8); rg=np.random.default_rng(4); vela=1.
     for n in range(int(TOTAL*FPS)):
@@ -64,7 +64,7 @@ def video():
         if nm!=at: inf,bs=B.base(nm); at=nm; uf=uf2=None
         j=inf['mapa'][min(len(inf['mapa'])-1,max(0,int((g-z0)*inf['fps']+1e-6)))]
         if j!=uf: r=inf['regiao']; q_=cv2.imread(f'{B.O}/{nm}/f{j:03d}.png')[...,::-1]; bs[r[1]:r[1]+q_.shape[0],r[0]:r[0]+q_.shape[1]]=q_; uf=j
-        if vl==1 and j!=uf2: f_=bs.astype(np.int16); q2=(f_[...,0]>225)&(f_[...,1]>205)&(f_[...,2]<190)&(f_[...,0]-f_[...,2]>70); bs[...,1][q2]=(f_[...,1][q2]*.74).astype(np.uint8); bs[...,2][q2]=(f_[...,2][q2]*.5).astype(np.uint8); uf2=j   # chama mais laranja
+        if vl==1 and j!=uf2: f_=bs.astype(np.int16); q2=(f_[...,0]>250)&(f_[...,1]>200)&(f_[...,2]<135); bs[...,1][q2]=(f_[...,1][q2]*.74).astype(np.uint8); bs[...,2][q2]=(f_[...,2][q2]*.5).astype(np.uint8); uf2=j   # chama mais laranja
         u=(g-a)/(b-a); u=B.ease(u) if nm not in('sozinho','final','multidao') else 1-(1-u)**2.2 if nm=='multidao' else u; cx,cy,w=[m+(o-m)*u for m,o in zip(c0,c1)]; IW,IH=inf['res']; w=min(w,IW); h=w*9/16; cx=min(max(cx,w/2),IW-w/2); cy=min(max(cy,h/2),IH-h/2); z=W/w
         im=cv2.warpAffine(bs,np.float32([[z,0,-(cx-w/2)*z],[0,z,-(cy-h/2)*z]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
         if fo not in fx: d_=np.clip((np.abs(np.linspace(0,1,H)-fo[0])-fo[1])/.22,0,1); fx[fo]=(255*d_).astype(np.uint8)   # miniatura: so a faixa do meio em foco
