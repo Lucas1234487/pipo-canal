@@ -94,7 +94,7 @@ def grade_verts(fundo,cx,t):
             x=-9+18*i/(NG-1); y=-7+18*j/(NG-1); d=math.hypot(x-cx,y)
             v.append((x,y,-2.7-fundo*math.exp(-d*d/7)+.12*math.sin(d*2.4-t*7)))
     return v
-gme=bpy.data.meshes.new('g'); gme.from_pydata(grade_verts(0,0,0),[(j*NG+i,j*NG+i+1,(j+1)*NG+i+1) for j in range(NG-1) for i in range(NG-1)]+[(j*NG+i,(j+1)*NG+i+1,(j+1)*NG+i) for j in range(NG-1) for i in range(NG-1)],[])
+gme=bpy.data.meshes.new('g'); gme.from_pydata(grade_verts(0,0,0),[],[(j*NG+i,j*NG+i+1,(j+1)*NG+i+1) for j in range(NG-1) for i in range(NG-1)]+[(j*NG+i,(j+1)*NG+i+1,(j+1)*NG+i) for j in range(NG-1) for i in range(NG-1)])
 grade=novo('grade',gme,chapado('linha','ffb000'),b=0); wf=grade.modifiers.new('w','WIREFRAME'); wf.thickness=.035
 rnd=random.Random(7)
 for _ in range(160): bola(creme,None,(rnd.uniform(-22,22),rnd.uniform(14,24),rnd.uniform(-8,20)),(.035,)*3,0,1)
