@@ -58,6 +58,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 3. Cita o produto sempre que houver produto ou amostra grátis ativa (P5). Sem produto, fica o seguir. [D]
 4. Todo corte aponta para o longo (vídeo relacionado no YouTube; fixado nas outras redes). [T a criar, AVISO]
 5. Cena final = `kit2d/cena_final_v2.py --estilo charmosa --troca` (22/12, aprovada): a Pipo chega andando, vira a cabeça suave, acena, estoura em pipoca e fecha em iris-out; o título da tela é do próprio vídeo (`cena_final.tela`), a legenda é a fala gravada e o cartão mostra o produto mais recente ligado ao tema. [T]
+6. TODO short, corte ou extra, termina pedindo curtir e seguir (24/12: "uma coisa que faltou nos vídeos curtos de ontem foi a finalização"). Loop deixou de ser exigido. No Facebook segue sem "curte". Vale já. [D]
 
 ## 6. Pipo
 1. Mascote, sempre; nunca narradora; mantém o desenho (04:10). Sem bordão nem frase pronta. [T contrato_roteiro]
