@@ -6,14 +6,23 @@ import bpy, numpy as np
 from figuras import *
 from cena3d import abre, area, esfera, P_
 from quadros_sol import pega, rq
-CACHE = os.environ.get("PANO", "/tmp/sol/pano.npz"); RS = .75; S = 1.5
+CACHE = os.environ.get("PANO", "/tmp/sol/pano.npz"); RS = .93; S = 1.5; RM = .60   # RM: raio (no corpo) em que as mãos fecham; menor que o Sol, para os dedos afundarem
 CAM = dict(pos=V(.35, -4.6, 6.4), alvo=V(0, 1.45, 0), vert=82.)
 def camera(s):
     c = bpy.data.cameras.new("c"); o = bpy.data.objects.new("c", c); s.collection.objects.link(o); s.camera = o; o.location = P_(CAM["pos"]); o.rotation_euler = (P_(CAM["alvo"]) - o.location).to_track_quat("-Z", "Y").to_euler(); c.sensor_fit = "VERTICAL"; c.angle_y = math.radians(CAM["vert"])
-def corpo():
-    c = Corpo(GRAV); c.R0 = rq(20, 0, 0); c.tronco(34, 0, 0); c.poe("spine01", V(0, 2.75, -2.3)); c.cabeca(V(.05, -.62, .78), V(-.06, 1, .4))
-    for l, x in (("R", -1), ("L", 1)): c.braco(**pega(c, l, RS / S, (x * .86, .40, .05), (-x * .22, -.30, 1), (x, -.75, -.2), (.30, .36, .34, .36, .42), .06, 1.5))
+def segura(b, l, Rs, c, dedos, polo, curva, folga, recuo, inc=0., **k):
+    """palma encostada no ponto c da esfera; inc inclina a mão para a superfície"""
+    c, dedos = un(V(*c)), V(*dedos); f = un(dedos - c * (dedos @ c)); inc = MAO[7]; return dict(l=l, alvo=c * (Rs + folga + .20) - f * recuo * .55 + c * inc * recuo * .5, polo=V(*polo), dedos=un(f - c * inc), palma=un(-c - f * inc), curva=curva, **k)
+def dedo(c, l, i, k=.75): n = f"finger{i}-3.{l}"; return c.ps(n) + c.gl(n) @ (c.t[n] - c.h[n]) * k
+def corpo(raio=None, folga=0.):
+    """mãos fechadas em torno do Sol: cada dedo dobra até a ponta afundar um pouco na superfície. raio = raio do Sol no mundo; folga afasta as mãos"""
+    raio = (RS if raio is None else raio) / S; c = Corpo(GRAV); c.R0 = rq(20, 0, 0); c.tronco(34, 0, 0); c.poe("spine01", V(0, 2.75, -2.3)); c.cabeca(V(.05, -.62, .78), V(-.06, 1, .4))
+    for l, x in (("R", -1), ("L", 1)):
+        k = lambda cv: segura(c, l, raio, (x * MAO[0], MAO[1], MAO[2]), (-x * MAO[3], MAO[4], 1), (x, -.75, -.2), cv, MAO[5] + folga, MAO[6], abre=.55); vs = np.linspace(0, 1.15, 24); D = []
+        for v in vs: c.braco(**k((v,) * 5)); D.append([np.linalg.norm(dedo(c, l, i)) for i in range(1, 6)])
+        D = np.array(D); alvo = raio * .97 + folga; cv = tuple(float(vs[np.argmin(np.where(np.arange(24) <= np.argmax(D[:, i] < alvo) if (D[:, i] < alvo).any() else True, abs(D[:, i] - alvo), 9))]) for i in range(5)); c.braco(**k(cv)); c.curva = getattr(c, "curva", []) + [(cv, [round(float(np.linalg.norm(dedo(c, l, i)) / raio), 2) for i in range(1, 6)], [round(float(un(dedo(c, l, i)) @ un(CAM["pos"])), 2) for i in range(1, 6)])]
     return c
+MAO = (0.95, 0.0, -0.5, 0.1, -0.3, 0.05, 1.3, 0.3)
 def pano():
     """solta um lençol pesado sobre a cabeça, os ombros e os braços"""
     s = abre(); c = corpo(); u, f = compacta(c.f["body"]); v = c.pele()[u]; b = malha("corpo", v, f, m_luz("x", (1, 1, 1), 1.)); q = b.modifiers.new("c", "COLLISION"); b.collision.thickness_outer = .05; b.collision.cloth_friction = 12
@@ -34,8 +43,16 @@ def suga(v, c, r0=.74, alc=2.0, fundo=3.2):
     pr = np.sin(17 * th + 2.2 * np.sin(2 * th + 1) + .8 * r) * .55 + np.sin(31 * th + 3 * np.sin(3 * th)) * .25; giro = .55 * np.exp(-r / 1.1) * fr; rn = r * (1 - .10 * np.exp(-(r / 1.5) ** 2) * fr); hn = h * (1 - k) + k * (.25 - fundo * np.exp(-(r / .72) ** 2)) + pr * k * .15 * np.clip(r / .5, 0, 1); th = th + giro
     q = C + np.outer(rn * np.cos(th), e1) + np.outer(rn * np.sin(th) / .86 * .95, e2) + np.outer(hn, n); return q * fr[:, None] + v * (1 - fr[:, None]), 1 - np.exp(-(r / r0) ** 7) * (h > -2.4)
 def luz_rosto(s): C, n = rosto(corpo()); C = C * S; area(s, C + n * 5.5 + V(-1.2, -2.6, 0), C, 900, (1., .74, .42), .8); area(s, C + n * 1.0 + V(-3.4, 2.2, .5), C + n * .3, 500, (.85, .92, 1.), .5)
+def barra(v, f, n=160):
+    """a borda cortada em degraus vira curva: alisa ao longo dela e acomoda a vizinhança"""
+    e = np.sort(np.concatenate([f[:, [i, (i + 1) % 4]] for i in range(4)]), 1); u, k = np.unique(e, axis=0, return_counts=True); b = u[k == 1]; m = len(v); L = lambda q: (lambda A: diags(1 / np.maximum(np.asarray(A.sum(1)).ravel(), 1)) @ A)(coo_matrix((np.ones(len(q) * 2), (np.r_[q[:, 0], q[:, 1]], np.r_[q[:, 1], q[:, 0]])), (m, m)).tocsr()); B, A = L(b), L(u); ib = np.unique(b); perto = np.zeros(m); perto[ib] = 1
+    for _ in range(n): w = B @ v; v = v.copy(); v[ib] = .5 * v[ib] + .5 * w[ib]
+    for _ in range(6): perto = np.maximum(perto, .85 * (A @ perto) * 1.6).clip(0, 1)
+    g = perto.copy(); g[ib] = 0
+    for _ in range(14): v = v + g[:, None] * .7 * (A @ v - v)
+    return v
 def cena_veu():
-    c = corpo(); d = np.load(CACHE); v, viv = suga(d["v"].astype(float), c); m = m_marmore(); C_, n_ = rosto(c); mao_ = np.concatenate([c.pele()[[i for i in range(len(c.v)) if c.M[i, [j for j, b in enumerate(c.ordem) if b.startswith(("finger", "metacarpal", "wrist"))]].sum() > .6]]]); dm = cKDTree(mao_).query(v)[0]; fora = (dm < .42 + .10 * nz3(v, 1.2, 4)) | ((np.linalg.norm(v, axis=1) < 1.75 + .15 * nz3(v, .8, 5)) & (v[:, 2] > -.35)); d = dict(f=d["f"][~fora[d["f"]].any(1)]); usa = np.unique(d["f"]); mp = np.zeros(len(v), int); mp[usa] = np.arange(len(usa)); v = v[usa]; viv = viv[usa]; d["f"] = mp[d["f"]]; v = v * S; o = malha("veu", v, d["f"], m, {"rep": v, "vivo": viv}); q = o.modifiers.new("a", "SMOOTH"); q.factor = .5; q.iterations = 5; q = o.modifiers.new("s", "SUBSURF"); q.levels = q.render_levels = 1; q = o.modifiers.new("t", "SOLIDIFY"); q.thickness = .05
+    c = corpo(); d = np.load(CACHE); v, viv = suga(d["v"].astype(float), c); m = m_marmore(); C_, n_ = rosto(c); mao_ = np.concatenate([c.pele()[[i for i in range(len(c.v)) if c.M[i, [j for j, b in enumerate(c.ordem) if b.startswith(("finger", "metacarpal", "wrist"))]].sum() > .6]]]); dm = cKDTree(mao_).query(v)[0]; fora = (dm < .40) | ((np.linalg.norm(v, axis=1) < 1.75) & (v[:, 2] > -.35)); d = dict(f=d["f"][~fora[d["f"]].any(1)]); usa = np.unique(d["f"]); mp = np.zeros(len(v), int); mp[usa] = np.arange(len(usa)); v = v[usa]; viv = viv[usa]; d["f"] = mp[d["f"]]; v = barra(v, d["f"]) * S; o = malha("veu", v, d["f"], m, {"rep": v, "vivo": viv}); q = o.modifiers.new("a", "SMOOTH"); q.factor = .5; q.iterations = 5; q = o.modifiers.new("s", "SUBSURF"); q.levels = q.render_levels = 1; q = o.modifiers.new("t", "SOLIDIFY"); q.thickness = .05
     u, f = compacta(c.f["body"]); w = c.M[u][:, [i for i, b in enumerate(c.ordem) if b.startswith(("lowerarm", "wrist", "finger", "metacarpal", "upperarm"))]].sum(1); f = [g for g in f if min(w[i] for i in g) > .5]; p = c.pele()[u] * S; o = malha("maos", p, f, m, {"rep": p, "vivo": np.ones(len(p))}); q = o.modifiers.new("s", "SUBSURF"); q.levels = q.render_levels = 2; return c
 def ha_(N, u): return N("MapRange", Value=mt(N, "ABSOLUTE", u), From__Min=0., From__Max=.07, To__Min=1., To__Max=0.).outputs[0]
 def m_pena(f):
