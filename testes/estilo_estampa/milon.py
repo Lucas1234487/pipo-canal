@@ -12,6 +12,7 @@ PE = [330, 490, 262, 280]   # da barriga ao casco, na obra
 FORCA = [0., .38, .72, 1.12]; ESC = [.66, .73, .80, .87]
 
 class Milon(Estampa2):
+    D = 0.   # atraso da história quando há abertura antes dela (MilonV2)
     def __init__(s, cfg):
         super().__init__(cfg); s.h, s.cab = Bicho("beham", 26), Bicho("beham_cabeca", 6); s.b = [Bicho(c[0], 24) for c in CARGA]
 
@@ -106,47 +107,55 @@ class Milon(Estampa2):
     def quadro(s, i):
         t = i / s.c["fps"]; a = s.at; S, X, A, V = a["silencio"], a["explode"], a["escada"], a["volta"]; F0, F1 = a["puxa"], a["pesoII"]; ato = [q for q in s.c["atos"] if q["t"] <= t + 1e-6][-1]; nome = ato["nome"]; pal = s.pal[ato["paleta"]]; dt = t - ato["t"]; breu = nome == "silencio"
         bat = 0. if breu else math.exp(-((t / s.batida) % 1) * 5); g, zz, tr = s.golpe_cam(t); u = t * 13; q = int(u); u -= q; r0, r1 = random.Random(q), random.Random(q + 1); tr = 0. if breu else (1.5 + tr) * min(1., (s.T - t) / .3); dx, dy = [(r0.uniform(-1, 1) * (1 - u) + r1.uniform(-1, 1) * u) * tr for _ in range(2)]
-        st = min(3, sum(t >= x for x in s.c["estagios"]) - 1) if t < V else 0; e = {"ato": ato, "bat": bat, "cam": (1., 505, 640, dx, dy), "pulo": 0. if breu else [.5, .8, 1.1, 1.4][st]}
+        st = min(3, sum(t >= x for x in s.c["estagios"]) - 1) if t < V or s.D else 0; e = {"ato": ato, "bat": bat, "cam": (1., 505, 640, dx, dy), "pulo": 0. if breu else [.5, .8, 1.1, 1.4][st]}
         pw = [.45, 1.1, 1.9, 2.8][st] if not breu else 0.; pw = pw + .9 * sum(math.exp(-(t - x) * 4) for x in s.c["travas"] if t >= x) * (not breu)
         if nome == "explode": pw = 4.2 - 1.2 * sm(0, 1, dt)
         if nome == "regra": pw = 2.6
+        if nome == "abre": pw = 3.2 + 1.4 * math.exp(-dt * 2.5)
+        if nome == "fim": pw = 2.6 + 2. * sm(.6, 1.5, dt)
         if nome == "volta": pw = .45 + .8 * math.exp(-dt * 4)
-        e["pw"] = pw; im = np.zeros((H, W, 3), np.uint8); rot = (int(t * 12) / 12 * 14 / s.T) % 1.; fundo_px(im, s.ang, s.dist, s.dots_f, pal["tecido"], pal["raio"], 22. if nome == "explode" else 14., rot, 0, 330. - 90 * bat, 0. if breu else .2)
+        e["pw"] = pw; im = np.zeros((H, W, 3), np.uint8); rot = (int(t * 12) / 12 * 14 / s.T) % 1.; fundo_px(im, s.ang, s.dist, s.dots_f, pal["tecido"], pal["raio"], 22. if nome in ("explode", "abre", "fim") else 14., rot, 0, 330. - 90 * bat, 0. if breu else .2)
         an = [q for q in s.c["atos"] if q["t"] < ato["t"]]
         if an and dt < .35 and not breu and nome != "explode" and an[-1]["paleta"] != ato["paleta"]:
             p0 = s.pal[an[-1]["paleta"]]; Rr = 1800 * (dt / .35) ** 1.2; o = im.copy(); fundo_px(o, s.ang, s.dist, s.dots_f, p0["tecido"], p0["raio"], 14., rot, 0, 330., .2); d = s.dist + (cv2.resize(s.nz, (W, H)) - .5) * 420; im = np.where((d < Rr)[..., None], im, o); tinge(im, ((d >= Rr) & (d < Rr + 34)).astype(np.uint8) * 255, pal["tinta"])
         w = ato["antes"] if dt < ato.get("antes_ate", 0) else ato["palavra"]; dt2 = dt - ato.get("antes_ate", 0) if dt >= ato.get("antes_ate", 0) else dt; y = ato.get("y", 280) + dy * .4; m = None; resp = 1.05 + .5 * bat
-        if w: m = s.tela_letras(w, t, e, y, dt2 if ato["t"] and nome != "volta" else 9., dt if nome == "explode" else None, .3); s.eco_letras(im, m, pal["eco"], 4, 50 + 50 * bat, y)
+        if w: m = s.tela_letras(w, t, e, y, dt2 if ato["t"] and nome not in ("volta", "fim") else 9., dt if nome == "explode" else None, .3); s.eco_letras(im, m, pal["eco"], 4, 50 + 50 * bat, y)
         if nome == "escada": s.escada(im, t, dt, e, pal, resp, bat)
         else:
-            ca, h, ag, tm, fo = s.lev(min(t, 18.3)); st = ca; es = ESC[ca]; x, yy, inc = 500 + dx, 1500 + dy, 0.
+            ca, h, ag, tm, fo = s.lev(min(t, 18.3 + s.D) if nome != "fim" else t); st = ca; es = ESC[ca]; x, yy, inc = 500 + dx, 1500 + dy, 0.
             if F0 <= t < F1: rep = .5 + .5 * math.cos(2 * math.pi * (t - F0) / (2 * s.batida)); ca, h, ag, tm, fo, es, yy = 0, 1., .30 * (1 - rep), 0., .04 + .28 * sm(2.6, 4.7, t - F0), .84, 1500 + dy
             if nome in ("explode",): es = ESC[3] * (1.16 - .12 * saida(dt / .5)); yy = 1545 + dy; x = 515
             if nome == "regra": ca, st, h, fo, es, yy, x, tm = 3, 3, 1. + .34 * math.exp(-((t / (2 * s.batida)) % 1) * 3.2), 1.15, .90, 1545, 515, 0.; ag = .22 * math.exp(-(((t / (2 * s.batida)) % 1) - .92) ** 2 * 90)
             if nome == "volta": k = 1 - sm(0, .55, dt); ca = st = 0; h, ag, fo, tm = k, 1 - k, 0., 0.; es = ESC[0]; yy = 1500
+            if nome == "abre": es, yy, x = .82 + .05 * math.exp(-dt * 3), 1545 + dy, 490 + dx; zz = 1 + (zz - 1) * .3; g *= .22
+            if nome == "fim": es, yy, x = .87, 1545 + dy, 490 + dx
+            if s.D and nome == "explode": k = curva(dt, [(0, (1.62, 455, 2330)), (.12, (1.55, 455, 2270), "o"), (.45, (1.50, 460, 2230)), (1.05, (.92, 515, 1545), "o")]).tolist(); es, x, yy = k[0], k[1] + dx, k[2] + dy   # sobe de perto, colado nas costas, e só depois abre
             if breu: es, x, yy, inc = 1.72 + .07 * dt, 440, 2330 + 40 * dt, 0.
             L = s.homem(x, yy, es, ca, fo, t, h, ag, tm, inc); sil = s.junta(L); tc = s.tracos(L)
             if breu:
                 for q_, a_ in L: imprime(im, a_, a_[..., 2], s.dots, pal["papel"], pal["tinta"], pal["spot"], 1.1, np.zeros((H, W), np.uint8), CREME)
             else:
                 cx, cy = x, yy - 500 * es
-                if nome in ("explode", "regra"): s.fantasma(im, sil, tc, 1.75 + .06 * bat, cx, cy, 60, 260, (255, 214, 60) if nome == "explode" else pal["raio"], (240, 120, 0) if nome == "explode" else pal["tecido"], pal["tinta"])
+                if nome in ("explode", "regra", "abre", "fim") and es < 1.2: q_ = nome != "regra" and pal["tecido"][0] > 200; s.fantasma(im, sil, tc, 1.75 + .06 * bat, cx, cy, 60, 260, (255, 214, 60) if q_ else pal["raio"], (240, 120, 0) if q_ else pal["tecido"], pal["tinta"])
                 s.aura(im, sil, t, e, pal); n = [1, 2, 3, 3][st] if nome != "volta" else 1; k = .05 + .045 * bat + .012 * pw; cores = [(pal["aura"][1], pal["aura"][0]), (pal["spot"], pal["tinta"]), (pal["tinta"], pal["aura"][1])]
                 for j in range(n, 0, -1): f, tt = cores[j - 1]; s.fantasma(im, sil, tc, 1 + k * j, cx, cy + 300 * es, (j % 2 * 2 - 1) * 60 * k * j, -60 * k * j, f, tt, pal["tinta"])
                 s.aneis(im, sil, t, pal["papel"], 40 + 62 * pw, 42)
                 if m is not None: s.cheia_letras(im, m, pal["palavra"], y, pal)
-                if t > 9 or nome in ("explode", "regra"): s.pedras2(im, t, e, pal, False, S, X)
-                if nome == "explode":
-                    Lr = [np.zeros((H, W), np.uint8) for _ in range(3)]; tk = int(dt * 3); q = random.Random(tk + 3); fa = (1 - .6 * (dt * 3 % 1))
+                tv = X + .10 + t if nome == "abre" else t; pd = nome == "abre" or (t > 9 + s.D and nome != "fim")
+                if pd or nome in ("explode", "regra"): s.pedras2(im, tv, e, pal, False, S, X)
+                if nome == "explode" or (nome == "abre" and dt < 1.5):
+                    Lr = [np.zeros((H, W), np.uint8) for _ in range(3)]; tk = int(dt * 3); q = random.Random(tk + 3); fa = (1 - .6 * (dt * 3 % 1)) * (1 - sm(1., 1.5, dt) * (nome == "abre"))
                     for j in range(9): n_ = (j + q.random() * .7) / 9 * 6.283; s.raios_tinta(*Lr, (cx, cy - 120), (cx + math.cos(n_) * 1500, cy - 120 + math.sin(n_) * 1500), tk * 11 + j, 40 * fa + 4, .13, 2)
                     tinge(im, Lr[0], pal["tinta"]); tinge(im, Lr[1], pal["papel"]); tinge(im, Lr[2], (255, 255, 255))
+                if nome == "abre": s.cheia_letras(im, m, pal["palavra"], y, pal)   # na abertura a palavra fica na frente dos raios, para se ler no quadro 0
                 s.pinta(im, L, sil, pal, resp, pal["aura"][1], 7)
-                if nome == "explode": s.fumaca(im, t, dict(e, cam=(1., 505, 1296 - 560, 0, 0)), pal)
-                zc = .9; ec = dict(e, cam=(zc, 505 + (505 - x) * 0, 1296 - (yy - 960 - 8) / zc - 0, dx, dy)); s.chao(im, t, ec, pal); s.pedras2(im, t, e, pal, True, S, X)
+                if nome in ("explode", "abre") and es < 1.2: s.fumaca(im, X + .16 + t if nome == "abre" else t, dict(e, cam=(1., 505, 1296 - 560, 0, 0)), pal)
+                zc = .9; ec = dict(e, cam=(zc, 505 + (505 - x) * 0, 1296 - (yy - 960 - 8) / zc - 0, dx, dy)); s.chao(im, tv, ec, pal); (pd or not s.D) and s.pedras2(im, tv, e, pal, True, S, X)
                 s.suor(im, x + 60 * es, yy - 800 * es * (1 - .3 * ag), t, tm / 18)
                 if F0 <= t < F1 + .1: s.fibras(im, t, F0, F1, pal, bat)
                 s.estagio(im, t, st, pal, bat) if nome not in ("volta",) else None
         s.pipo_cena(im, t, e, pal); q = i - round(X * s.c["fps"]); im = s.ondas(im, t)
+        if s.D: q = 9   # na v2 não há quadro invertido: o escuro virando cor já é o clarão da virada
         if q in (0, 1): im = s.impacto(im, im[..., 0], q)
         im = s.gira(im, 0. if breu else g, zz if not breu else 1.); return s.fecha(im, t, e, pal, (230, 224, 210) if q in (0, 1) else None)
 
@@ -176,7 +185,8 @@ class Milon(Estampa2):
         """ela treina junto: a pedra dela também cresce, até ganhar dela"""
         a = s.at; S, X, V, F0, F1 = a["silencio"], a["explode"], a["volta"], a["puxa"], a["pesoII"]; es = s.c["estagios"]; st = sum(t >= x for x in es) - 1; esc = .36; x, y = 925., 1500.
         x, y = curva(t, [(0, (925, 1500)), (S - .05, (925, 1500)), (S, (900, 1700)), (X, (900, 1700)), (X + .3, (925, 1530), "o"), (a["escada"], (925, 1530)), (a["escada"] + .25, (150, 1650), "o"), (V - .02, (150, 1650)), (V, (925, 1500)), (s.T, (925, 1500))]).tolist(); ped = [.17, .30, .46, .66][min(3, st)]; f = [.15, .45, .8, 1.1][min(3, st)]; luz = .8 if S <= t < X else 1.; cai = t - X - .12
-        if t >= V: ped, f, cai = .17, .15, -1.
+        if s.D and t >= V: x, y, ped, f, cai = 925., 1500. + 420 * (1 - saida((t - V - .1) / .3)), .66, 1.1, -1.
+        elif t >= V: ped, f, cai = .17, .15, -1.
         elif t >= X and t < V:   # a pedra ganha: amassa, e ela sai por baixo
             k = saida(cai / .18); amassa = k * (1 - sm(1.3, 1.7, cai)); tonta = cai > 1.5; esc2 = esc
             s.pipo2(im, x, y, esc2, t, e, pal, {"boca": "triste" if not tonta else "sorriso_torto", "olhar": "cima" if not tonta else "camera", "_pisca": 1. if amassa > .6 and cai < .5 else 0., "_arts": {"l": (20, 0), "r": (20, 0)}}, 1.9 * amassa, laje=False, luz=luz)
@@ -184,3 +194,14 @@ class Milon(Estampa2):
         b = math.exp(-((t / s.batida) % 1) * 5) if not S <= t < X else 0; tr = 5 * math.sin(t * 60) * f
         s.pipo2(im, x, y, esc, t, e, pal, {"boca": "sorriso" if f < .3 else "reta" if f < .6 else "triste", "palpebra": .1 + .35 * f, "olhar": "camera" if f < .3 else "cima", "_arts": {"l": (155, -50), "r": (155, -50)}}, f * .8, laje=False, luz=luz, aura_=(pal["tinta"], pal["aura"][1]) if f > .4 and not S <= t < X else None)
         s.cola(im, s.ped[2], x + tr, y - 262 * esc / .36 * .86 - 70 * ped - 14 * b, ped * 1.05, 6 * math.sin(t * 3), pal)
+
+
+class MilonV2(Milon):
+    """abre no momento mais forte (o touro já no alto) e só depois volta ao bezerro; o fim deixa o touro no chão e a subida emenda no quadro 0"""
+    D = 2.5
+    def __init__(s, cfg):
+        super().__init__(cfg); s.at["volta"] = cfg["atos"][-1]["t"]; D = s.D; H0 = [(0, (3, 1.30, -.06, 0., 1.35)), (.5, (3, 1.24, 0., 0., 1.3)), (1., (3, 1., .14, 0., 1.2), "i"), (1.35, (3, 1.02, 0., 0., 1.15)), (1.9, (3, 1.10, 0., 0., 1.15)), (2.2, (3, 1., .05, 0., 1.15)), (2.49, (3, 1., .02, 0., 1.15))]
+        F0 = [(24.5, (3, 1., .05, 0., 1.15)), (24.95, (3, .42, .80, 6., 1.1)), (25.7, (3, .36, .90, 24., 1.1)), (26., (3, 1.27, -.04, 0., 1.33), "i")]
+        s.golpes = [[g, .35 if abs(g - s.at["explode"] - 1) < .01 else min(f, .9) if g == s.at["explode"] else f] for g, f in s.golpes]   # só a imagem; o som usa o config
+        L = cfg.get("legendas"); L and L[0].update(a=0.)   # a legenda já está no quadro 0
+        s.LEV = H0 + [(k[0] + D, *k[1:]) for k in Milon.LEV] + F0

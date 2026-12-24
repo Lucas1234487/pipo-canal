@@ -1,0 +1,849 @@
+{
+ "cena": "MilonV2",
+ "figura": "figuras/hercules.json",
+ "dur": 26.0,
+ "fps": 30,
+ "bpm": 120,
+ "semente": 33,
+ "estouro": 19.5,
+ "n_pedras": 70,
+ "pedras": [
+  11.5,
+  18.1
+ ],
+ "estagios": [
+  2.5,
+  10.9,
+  14.1,
+  16.7
+ ],
+ "golpes": [
+  [
+   0.0,
+   1.2
+  ],
+  [
+   1.0,
+   0.8
+  ],
+  [
+   4.0,
+   0.5
+  ],
+  [
+   5.5,
+   0.4
+  ],
+  [
+   10.9,
+   0.4
+  ],
+  [
+   13.0,
+   0.8
+  ],
+  [
+   16.0,
+   1.0
+  ],
+  [
+   19.5,
+   1.3
+  ],
+  [
+   20.5,
+   1.1
+  ],
+  [
+   21.0,
+   0.3
+  ],
+  [
+   23.0,
+   0.4
+  ]
+ ],
+ "atos": [
+  {
+   "nome": "abre",
+   "t": 0.0,
+   "palavra": "TOURO",
+   "paleta": "clarao",
+   "alt": 340,
+   "y": 232
+  },
+  {
+   "nome": "dia",
+   "t": 2.5,
+   "palavra": "TODO DIA",
+   "paleta": "terra",
+   "alt": 300,
+   "y": 270
+  },
+  {
+   "nome": "puxa",
+   "t": 5.5,
+   "palavra": "PUXA",
+   "paleta": "barro",
+   "alt": 330,
+   "y": 240
+  },
+  {
+   "nome": "engrossa",
+   "t": 7.7,
+   "palavra": "ENGROSSA",
+   "paleta": "barro",
+   "alt": 300,
+   "y": 240
+  },
+  {
+   "nome": "pesoII",
+   "t": 10.9,
+   "palavra": "MAIS PESO",
+   "paleta": "mar",
+   "alt": 300,
+   "y": 250
+  },
+  {
+   "nome": "pesoIII",
+   "t": 14.1,
+   "palavra": "MAIS FORTE",
+   "paleta": "barro",
+   "alt": 290,
+   "y": 250
+  },
+  {
+   "nome": "pesa",
+   "t": 16.7,
+   "palavra": "TOURO",
+   "paleta": "brasa",
+   "alt": 380,
+   "y": 250
+  },
+  {
+   "nome": "silencio",
+   "t": 18.5,
+   "palavra": "",
+   "paleta": "breu",
+   "alt": 300,
+   "y": 250
+  },
+  {
+   "nome": "explode",
+   "t": 19.5,
+   "palavra": "SUBIU!",
+   "paleta": "virada",
+   "alt": 360,
+   "y": 250
+  },
+  {
+   "nome": "escada",
+   "t": 21.0,
+   "palavra": "AOS POUCOS",
+   "paleta": "barro",
+   "alt": 300,
+   "y": 250
+  },
+  {
+   "nome": "regra",
+   "t": 22.9,
+   "palavra": "É REAL",
+   "paleta": "mar",
+   "alt": 340,
+   "y": 235
+  },
+  {
+   "nome": "fim",
+   "t": 24.5,
+   "palavra": "TOURO",
+   "paleta": "clarao",
+   "alt": 340,
+   "y": 232
+  }
+ ],
+ "paletas": {
+  "terra": {
+   "tecido": [
+    238,
+    226,
+    198
+   ],
+   "raio": [
+    224,
+    208,
+    172
+   ],
+   "palavra": [
+    214,
+    60,
+    24
+   ],
+   "eco": [
+    196,
+    120,
+    60
+   ],
+   "aura": [
+    [
+     196,
+     120,
+     60
+    ],
+    [
+     238,
+     164,
+     40
+    ],
+    [
+     250,
+     240,
+     214
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    24,
+    16,
+    14
+   ],
+   "spot": [
+    214,
+    60,
+    24
+   ],
+   "spot_b": [
+    238,
+    164,
+    40
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  },
+  "barro": {
+   "tecido": [
+    255,
+    184,
+    0
+   ],
+   "raio": [
+    246,
+    150,
+    0
+   ],
+   "palavra": [
+    252,
+    246,
+    228
+   ],
+   "eco": [
+    24,
+    16,
+    14
+   ],
+   "aura": [
+    [
+     24,
+     16,
+     14
+    ],
+    [
+     214,
+     50,
+     20
+    ],
+    [
+     252,
+     246,
+     228
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    24,
+    16,
+    14
+   ],
+   "spot": [
+    214,
+    50,
+    20
+   ],
+   "spot_b": [
+    0,
+    140,
+    140
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  },
+  "mar": {
+   "tecido": [
+    0,
+    126,
+    130
+   ],
+   "raio": [
+    0,
+    98,
+    106
+   ],
+   "palavra": [
+    255,
+    196,
+    0
+   ],
+   "eco": [
+    24,
+    16,
+    14
+   ],
+   "aura": [
+    [
+     24,
+     16,
+     14
+    ],
+    [
+     255,
+     196,
+     0
+    ],
+    [
+     252,
+     246,
+     228
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    24,
+    16,
+    14
+   ],
+   "spot": [
+    226,
+    70,
+    24
+   ],
+   "spot_b": [
+    0,
+    150,
+    150
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  },
+  "brasa": {
+   "tecido": [
+    210,
+    36,
+    18
+   ],
+   "raio": [
+    168,
+    18,
+    14
+   ],
+   "palavra": [
+    255,
+    200,
+    0
+   ],
+   "eco": [
+    24,
+    12,
+    12
+   ],
+   "aura": [
+    [
+     24,
+     12,
+     12
+    ],
+    [
+     255,
+     200,
+     0
+    ],
+    [
+     252,
+     246,
+     228
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    24,
+    12,
+    12
+   ],
+   "spot": [
+    255,
+    150,
+    0
+   ],
+   "spot_b": [
+    210,
+    36,
+    18
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  },
+  "breu": {
+   "tecido": [
+    12,
+    8,
+    8
+   ],
+   "raio": [
+    12,
+    8,
+    8
+   ],
+   "palavra": [
+    40,
+    30,
+    30
+   ],
+   "eco": [
+    40,
+    30,
+    30
+   ],
+   "aura": [
+    [
+     12,
+     8,
+     8
+    ],
+    [
+     12,
+     8,
+     8
+    ],
+    [
+     12,
+     8,
+     8
+    ]
+   ],
+   "papel": [
+    92,
+    62,
+    50
+   ],
+   "tinta": [
+    10,
+    7,
+    8
+   ],
+   "spot": [
+    46,
+    28,
+    24
+   ],
+   "spot_b": [
+    46,
+    28,
+    24
+   ],
+   "pedra": [
+    92,
+    62,
+    50
+   ]
+  },
+  "clarao": {
+   "tecido": [
+    255,
+    200,
+    0
+   ],
+   "raio": [
+    255,
+    146,
+    0
+   ],
+   "palavra": [
+    252,
+    246,
+    228
+   ],
+   "eco": [
+    24,
+    12,
+    12
+   ],
+   "aura": [
+    [
+     24,
+     12,
+     12
+    ],
+    [
+     222,
+     40,
+     18
+    ],
+    [
+     255,
+     214,
+     60
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    24,
+    12,
+    12
+   ],
+   "spot": [
+    222,
+    40,
+    18
+   ],
+   "spot_b": [
+    222,
+    40,
+    18
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  },
+  "virada": {
+   "tecido": [
+    20,
+    60,
+    214
+   ],
+   "raio": [
+    12,
+    38,
+    160
+   ],
+   "palavra": [
+    255,
+    208,
+    0
+   ],
+   "eco": [
+    250,
+    240,
+    214
+   ],
+   "aura": [
+    [
+     14,
+     10,
+     40
+    ],
+    [
+     255,
+     208,
+     0
+    ],
+    [
+     252,
+     246,
+     228
+    ]
+   ],
+   "papel": [
+    252,
+    246,
+    228
+   ],
+   "tinta": [
+    20,
+    12,
+    24
+   ],
+   "spot": [
+    226,
+    50,
+    24
+   ],
+   "spot_b": [
+    20,
+    60,
+    214
+   ],
+   "pedra": [
+    252,
+    246,
+    228
+   ]
+  }
+ },
+ "voz": {
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+4%",
+  "pitch": "-4Hz",
+  "falas": [
+   {
+    "t": 0.0,
+    "text": "Diz a lenda que ele levantou um touro."
+   },
+   {
+    "t": 2.2,
+    "text": "Mílon, de Crotona, começou com um bezerro."
+   },
+   {
+    "t": 5.1,
+    "text": "Todo dia, o peso puxava cada fibra do músculo."
+   },
+   {
+    "t": 7.95,
+    "text": "Ela reage: fabrica proteína e engrossa."
+   },
+   {
+    "t": 10.9,
+    "text": "Fibra grossa levanta mais. E o bezerro crescia."
+   },
+   {
+    "t": 14.6,
+    "text": "Peso maior, reação maior."
+   },
+   {
+    "t": 16.8,
+    "text": "Até virar um touro."
+   },
+   {
+    "t": 20.9,
+    "text": "Isso é sobrecarga progressiva."
+   },
+   {
+    "t": 23.0,
+    "text": "O mecanismo é real."
+   },
+   {
+    "t": 25.0,
+    "text": "Já o touro,"
+   }
+  ]
+ },
+ "destaques": [
+  "lenda",
+  "mílon",
+  "bezerro",
+  "peso",
+  "fibra",
+  "proteína",
+  "engrossa",
+  "touro",
+  "sobrecarga",
+  "progressiva",
+  "real"
+ ],
+ "assinatura": "PIPOPOP  /  LENDA GREGA  /  MÍLON DE CROTONA",
+ "som": {
+  "raiz": 41.2,
+  "graus": [
+   0,
+   0,
+   -4,
+   -2
+  ],
+  "riff": [
+   [
+    0,
+    0
+   ],
+   [
+    0.75,
+    7
+   ],
+   [
+    1.5,
+    5
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    3.5,
+    10
+   ]
+  ],
+  "secoes": [
+   [
+    0,
+    3
+   ],
+   [
+    2.5,
+    1
+   ],
+   [
+    4.0,
+    2
+   ],
+   [
+    5.5,
+    1
+   ],
+   [
+    7.5,
+    2
+   ],
+   [
+    10.9,
+    2
+   ],
+   [
+    13.0,
+    3
+   ],
+   [
+    16.0,
+    3
+   ],
+   [
+    19.5,
+    3
+   ],
+   [
+    21.0,
+    2
+   ],
+   [
+    24.5,
+    3
+   ]
+  ],
+  "silencios": [
+   [
+    12.8,
+    13.0
+   ],
+   [
+    15.75,
+    16.0
+   ],
+   [
+    18.5,
+    19.5
+   ],
+   [
+    25.7,
+    26.0
+   ]
+  ],
+  "picotes": [
+   [
+    10.0,
+    10.9
+   ],
+   [
+    17.5,
+    18.5
+   ],
+   [
+    25.0,
+    25.7
+   ]
+  ]
+ },
+ "efeitos": [
+  [
+   0.0,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_breaking_01.ogg",
+   0.5,
+   0
+  ],
+  [
+   1.0,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_breaking_02.ogg",
+   0.45,
+   0
+  ],
+  [
+   2.35,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.4,
+   0
+  ],
+  [
+   4.0,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_hit_05.ogg",
+   0.4,
+   0
+  ],
+  [
+   13.0,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_hit_01.ogg",
+   0.5,
+   0
+  ],
+  [
+   16.0,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_breaking_01.ogg",
+   0.5,
+   0.1
+  ],
+  [
+   17.1,
+   "100-cc0-sfx-2/sfx100v2_stones_02.ogg",
+   0.35,
+   0
+  ],
+  [
+   20.5,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_breaking_02.ogg",
+   0.6,
+   0
+  ],
+  [
+   19.65,
+   "75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_01.ogg",
+   0.4,
+   0.5
+  ]
+ ],
+ "travas": [
+  4.0,
+  13.0,
+  16.0
+ ]
+}
