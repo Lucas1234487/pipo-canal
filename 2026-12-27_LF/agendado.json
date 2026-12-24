@@ -15,10 +15,12 @@
   "obs": "publica às 11h pela tarefa do Windows 'PipoPop - Instagram 2026-12-27_LF'"
  },
  "facebook": {
-  "via": "pendente",
+  "via": "api_meta",
   "horario": "2026-12-27T11:00:00-03:00",
   "video": "upload_fb.mp4",
-  "obs": "sem música em alta; Buffer ou Business Suite"
+  "id": "2309562492946746",
+  "status": "agendado",
+  "subido_em": "2026-12-23T21:03-03:00"
  },
  "miniatura_youtube": {
   "publicada": true,
@@ -39,6 +41,8 @@
  "ig_fb": {
   "publicado": false,
   "horario": "2026-12-27T11:00:00-03:00",
-  "motivo": "Instagram: tarefa do Windows às 11h (API não agenda)"
+  "motivo": "Instagram: tarefa do Windows às 11h (API não agenda)",
+  "facebook": "2309562492946746",
+  "facebook_via": "api_meta agendado"
  }
 }
