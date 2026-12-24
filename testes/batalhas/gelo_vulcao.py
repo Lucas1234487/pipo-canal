@@ -14,6 +14,7 @@ MAO0 = (215, 905)      # onde a palma do Gelo junta a água
 class GeloVulcao(Batalha):
     def __init__(s, cfg):
         super().__init__(cfg); r = random.Random(4)
+        s._letras("GELO", 170, 400); s._letras("VULCÃO", 190, 520); s.letras["GELO "] = s.letras["GELO"]; s.letras["VULCÃO "] = s.letras["VULCÃO"]; s._letras("OU", 130, 210)
         # socos: (tempo, mão, x do alvo, força). Os ímpares da rajada são da outra mão
         s.socos = [(-.5, 1, 640, .3), (.5, 1, 640, .5), (1., -1, 380, .4), (1.5, 1, 600, .5), (2., -1, 330, .4), (2.5, 1, 520, .7)] + [(3 + k * .25, 1 if k % 2 else -1, r.uniform(300, 480) if k % 2 == 0 else r.uniform(540, 760), .5 if k % 4 else .8) for k in range(12)]
         s.socos += [(6., 1, 640, 1.)] + [(9 + k * .25, 1 if k % 2 else -1, r.uniform(290, 480) if k % 2 == 0 else r.uniform(540, 780), .7 if k % 4 else 1.) for k in range(13)]
@@ -88,7 +89,7 @@ class GeloVulcao(Batalha):
         L = []; o = hq.p(0, 138, 0); u = hq.u; vz = -s.dir * 260
         for p in s.pl:
             f = (p["f"] + p["v"] * t / s.T * 2) % 1; d = f * .62; x = o[0] + (p["vx"] + u[0] * p["vy"] + vz * f) * d * forca; y = o[1] + u[1] * p["vy"] * d * forca + 950 * d * d * forca; r = p["r"] * (1 - .75 * f) * (.6 + .5 * forca); vy = u[1] * p["vy"] + 1900 * d; L.append((*s.pt(x, y, cam), r * cam[0], (p["vx"] + vz * 2 * f) * .07 * cam[0], vy * .07 * cam[0]))
-        s.bolas(im, L, (TINTA, (240, 84, 0), (255, 226, 96)))
+        s.bolas(im, L, (TINTA, (232, 84, 4), (250, 140, 20)) if 3 <= t < 6 or 9 <= t < 12.2 else (TINTA, (240, 84, 0), (255, 226, 96)))
 
     # ---------- Gelo
     def gelo(s, t):
@@ -171,6 +172,11 @@ class GeloVulcao(Batalha):
             c0, c1 = ((74, 72, 84), (34, 32, 42)) if not frente else ((104, 102, 114), (52, 50, 62)); s.gomos(im, L, c0, c1, (10, 9, 16))
             if frente and t > 17.25: s.cara_po(im, t, cam)
 
+    def contorno(s, im, x, y, r, seed):
+        """impacto da rajada: estrela só de contorno, para não piscar"""
+        q = random.Random(seed); a0 = q.uniform(0, 6); p = [(x + math.cos(a0 + i * math.pi / 8) * r * (q.uniform(.85, 1.3) if i % 2 == 0 else .5), y + math.sin(a0 + i * math.pi / 8) * r * (q.uniform(.85, 1.3) if i % 2 == 0 else .5)) for i in range(16)]
+        for cor, l in ((TINTA, 17), ((255, 208, 0), 7)): cv2.polylines(im, [np.int32(p)], True, cor, l, cv2.LINE_AA)
+
     def cara_po(s, im, t, cam):
         """o que sobrou do Vulcão: a cara tonta dele no meio da cinza"""
         z = cam[0] * 1.5 * mola(t - 17.25, 14, 6); x0, y0 = 520 + 10 * math.sin(t * 3), 1190 + 8 * math.sin(t * 2.3)
@@ -197,24 +203,27 @@ class GeloVulcao(Batalha):
 
     # ---------- câmera
     #  início, fim, (zoom, x, y) de entrada, (zoom, x, y) de saída, contra-plongée, palavra na frente
-    PLANOS = [(0, 1.5, (1., 540, 900), (1.04, 540, 925), 0, 0), (1.5, 2.5, (1.22, 520, 1190), (1.36, 520, 1200), .42, 1), (2.5, 3., (2.1, 520, 1075), (2.35, 520, 1065), 0, 1), (3., 4., (1.18, 520, 1170), (1.34, 530, 1175), .45, 1), (4., 5., (1.95, 440, 1050), (2.15, 600, 1035), 0, 1), (5., 6., (1., 540, 890), (1.06, 540, 890), .12, 0),
+    PLANOS = [(0, 1.5, (1., 540, 900), (1.04, 540, 925), 0, 0), (1.5, 2.5, (1.22, 520, 1190), (1.36, 520, 1200), .42, 1), (2.5, 3., (2.1, 520, 1075), (2.35, 520, 1065), 0, 1), (3., 4., (1.18, 520, 1170), (1.34, 530, 1175), .45, 1), (4., 5., (1.9, 490, 1050), (2.0, 550, 1040), 0, 1), (5., 6., (1., 540, 890), (1.06, 540, 890), .12, 0),
         (6., 7., (1.50, 600, 800), (1.38, 590, 792), 0, 0), (7., 7.75, (1.9, 650, 985), (2.2, 655, 985), 0, 1), (7.75, 9., (1.32, 590, 1170), (1.5, 620, 1190), .2, 1), (9., 10., (1.12, 520, 1160), (1.30, 520, 1165), .45, 1), (10., 11., (1.75, 285, 900), (2.0, 265, 880), 0, 1), (11., 11.5, (1.22, 575, 745), (1.28, 575, 740), .5, 0), (11.5, 12.25, (1., 540, 890), (1.08, 540, 885), .1, 0),
         (12.25, 12.66, (2.3, 570, 600), (2.5, 566, 610), 0, 0), (12.66, 12.88, (1.9, 340, 910), (2.05, 370, 930), 0, 0), (12.88, 13., (1.2, 500, 960), (1.2, 500, 960), .2, 0), (13., 13.9, (.92, 540, 890), (1., 540, 890), 0, 1), (13.9, 14.75, (1.5, 500, 1130), (1.62, 520, 1140), 0, 1), (14.75, 16., (1.12, 520, 1170), (1.28, 520, 1180), .4, 1), (16., 17., (1.25, 520, 1230), (1.6, 520, 1250), .15, 1), (17., 18.2, (.86, 540, 880), (.96, 540, 890), 0, 0), (18.2, 19.5, (1.42, 600, 812), (1.32, 595, 806), .3, 0), (19.5, 23., (1., 540, 890), (1.06, 540, 890), 0, 0), (23., 24.01, (1., 540, 900), (1., 540, 900), 0, 0)]
 
     def extras(s, q, t):
         """a rajada: seis braços a mais, cada um no seu tempo"""
-        n = 6; P0, q.P = q.P, []; hits = []
+        n = 5 if 4 <= t < 5 else 6; P0, q.P = q.P, []; hits = []
         for j in range(n):
-            u = t * 3.4 + j / n; c = math.floor(u); f = u - c; r = random.Random(int(c) * 31 + j); l = -1 if j % 2 else 1; hx = 520 + l * r.uniform(30, 300); al = V3(hx, s.teto(hx, t) - 16, 10); ar = q.p(l * 210, -60 + 40 * (j % 3), -60); k = (f / .42) ** 2 if f < .42 else 1 - sm(.55, 1, f); m = ar * (1 - k) + al * k; braco(q, l, m, (l, .5 - .3 * (j % 3), -.3), 1., 1., 1.0, grosso=.86)
+            u = t * (2.4 if 4 <= t < 5 else 3.4) + j / n; c = math.floor(u); f = u - c; r = random.Random(int(c) * 31 + j); l = -1 if j % 2 else 1; hx = 520 + l * r.uniform(30, 300); al = V3(hx, s.teto(hx, t) - 16, 10); ar = q.p(l * 210, -60 + 40 * (j % 3), -60); k = (f / .42) ** 2 if f < .42 else 1 - sm(.55, 1, f); m = ar * (1 - k) + al * k; braco(q, l, m, (l, .5 - .3 * (j % 3), -.3), 1., 1., 1.0, grosso=.86)
             if .40 < f < .62: hits.append((hx, al[1], j))
         E, q.P = q.P, P0; return E, hits
 
     def quadro(s, i):
-        t = i / s.c["fps"]; ato = [q for q in s.c["atos"] if q["t"] <= t + 1e-6][-1]; nome = ato["nome"]; dt = t - ato["t"]; pal = s.pal[ato["paleta"]]; breu = nome == "silencio"; tc = t if t < 23 else t - s.T; pos = 13. <= t < 23.
-        bat = 0. if breu else math.exp(-((t / s.batida) % 1) * 5); g, zz, tr = s.golpe_cam(t); jx, jy = s.treme(t, 0. if breu else (2 + tr) * min(1., (s.T - t) / .3)); cam = (*s.camera(t), jx, jy); e = {"ato": ato, "bat": bat, "cam": (cam[0], 505, 640, jx, jy), "pulo": 0. if breu else 1.1}
+        s.tg = i / s.c["fps"]; t = s.cena_em(s.tg)
+        if t < 0: return s.escolha(s.tg)
+        ato = [q for q in s.c["atos"] if q["t"] <= t + 1e-6][-1]; nome = ato["nome"]; dt = t - ato["t"]; pal = s.pal[ato["paleta"]]; breu = nome == "silencio"; tc = t if t < 23 else t - s.T; pos = 13. <= t < 23.
+        bat = 0. if breu else math.exp(-((t / s.batida) % 1) * 5); g, zz, tr = s.golpe_cam(t); jx, jy = s.treme(t, 0. if breu else (2 + tr) * min(1., (s.T - t) / .3)); cam = (*s.camera(t), jx, jy); e = {"ato": ato, "bat": bat, "cam": (cam[0], 505, 640, jx, jy), "pulo": 0. if breu else .4 if 3 <= t < 6 else 1.1}
+        if s.tg < 3: dt = 9.
         s.dir = (s.vulcao(tc)[0].C[0] - s.vulcao(tc, .08)[0].C[0]) / 60.; im = np.zeros((H, W, 3), np.uint8); s.fundo(im, pal, t, bat, 22. if nome == "explode" else 14., breu)
         w, y = ato["palavra"], ato.get("y", 260) + jy * .4; m = None
-        if w: m = s.tela_letras(w, t, e, y, dt if ato["t"] and nome != "volta" else 9., dt if nome in ("explode", "cinza") else None, .3); s.eco_letras(im, m, pal["eco"], 4, 46 + 50 * bat, y)
+        if w: m = s.tela_letras(w, t, e, y, dt if ato["t"] and nome != "volta" else 9., dt if nome in ("explode", "cinza") and s.tg >= 3 else None, .3); s.eco_letras(im, m, pal["eco"], 4, 46 + 50 * bat, y)
         # ---- Gelo atrás, Vulcão na caverna
         gq, gh, mao = s.gelo(tc); rg = s.raster(gq.P, cam); corg = SUJO if 17.6 <= t < 23.4 else GELO
         if breu:
@@ -226,10 +235,10 @@ class GeloVulcao(Batalha):
         if 17 <= t < 23: s.nuvens(im, t, cam, False)
         if m is not None and not fr: s.cheia_letras(im, m, pal["palavra"], y, pal)
         cav = [s.pt(x, y_, cam) for x, y_ in ((60, 985), (980, 985), (980, 1900), (60, 1900))]; s.poli(im, cav, (44, 10, 18) if not pos else (30, 16, 30)); mk = np.zeros((H, W), np.uint8); cv2.fillPoly(mk, [np.int32(cav)], 255); cx, cy = s.pt(520, 1450, cam)
-        if t < 13 or t >= 23: d = np.clip(230 - (np.hypot(*np.meshgrid(np.arange(W) - cx, np.arange(H) - cy)) - 200) * .42 / cam[0] + 40 * bat, 0, 255); tinge(im, np.where((s.dots_f < d), mk, 0).astype(np.uint8), (196, 30, 10))
+        if t < 13 or t >= 23: d = np.clip(230 - (np.hypot(*np.meshgrid(np.arange(W) - cx, np.arange(H) - cy)) - 200) * .42 / cam[0] + (0 if 3 <= t < 6 or 9 <= t < 12.2 else 40 * bat), 0, 255); tinge(im, np.where((s.dots_f < d), mk, 0).astype(np.uint8), (196, 30, 10))
         vis = not (17. <= t < 23.)
         if vis:
-            vq, vh, maos = s.vulcao(tc); rv = s.raster(vq.P, cam); pw = 1.5 if t < 3 or t >= 23 else 2.4 if t < 6 else 1.1 if t < 8.5 else 2.8 if t < 13 else .9 + 1.6 * sm(16.4, 17, t); o = im.copy(); s.aura(o, rv[2], t, dict(e, pw=pw), dict(pal, aura=[(150, 16, 8), (255, 110, 0), (255, 226, 96)])); im = np.where((mk > 0)[..., None], o, im)
+            vq, vh, maos = s.vulcao(tc); rv = s.raster(vq.P, cam); pw = 1.5 if t < 3 or t >= 23 else 2.4 if t < 6 else 1.1 if t < 8.5 else 2.8 if t < 13 else .9 + 1.6 * sm(16.4, 17, t); raj = 3 <= t < 6 or 9 <= t < 12.1; o = im.copy(); s.aura(o, rv[2], t, dict(e, pw=pw), dict(pal, aura=[(190, 38, 8), (208, 54, 8), (224, 74, 8)] if raj else [(150, 16, 8), (255, 110, 0), (255, 226, 96)])); im = np.where((mk > 0)[..., None], o, im)
         if 13 <= t < 17: o = im.copy(); s.aura(o, rg[2], t, dict(e, pw=2.6 * math.exp(-(t - 13) * .4)), dict(pal, aura=FRIO)); s.aneis(o, rg[2], t, CREME, 150, 44); im = np.where((mk == 0)[..., None], o, im)
         s.pessoa(im, rg, corg, 6, TINTA)
         s.cara_g(im, gh, tc, cam)
@@ -237,23 +246,25 @@ class GeloVulcao(Batalha):
         if t < 13:
             for h, _, hx, f in s.socos:
                 d = t - h
-                if h > 0 and 0 <= d < .5: x_, y_ = s.pt(hx, s.teto(hx, t) - 4, cam); mm = np.zeros((H, W), np.uint8); cv2.ellipse(mm, (int(x_), int(y_)), (int(130 * f * cam[0]), int(70 * f * cam[0])), 0, 0, 360, 255, -1); mm = cv2.min(mm, rg[2]); tinge(im, np.where(s.dots < 250 * (1 - d / .5), mm, 0).astype(np.uint8), (255, 120, 0))
+                if h > 0 and 0 <= d < .5: x_, y_ = s.pt(hx, s.teto(hx, t) - 4, cam); mm = np.zeros((H, W), np.uint8); cv2.ellipse(mm, (int(x_), int(y_)), (int(130 * f * cam[0]), int(70 * f * cam[0])), 0, 0, 360, 255, -1); mm = cv2.min(mm, rg[2]); tinge(im, np.where(s.dots < 250 * (1 - d / .5), mm, 0).astype(np.uint8), (255, 214, 170) if 3 <= t < 6 or 9 <= t < 12.2 else (255, 120, 0))
         s.lago(im, t, cam, False)
         if vis:
             s.pluma(im, vh, t, cam, pal, 1.25 if t < 13 or t >= 23 else .5 + sm(16.3, 17, t))
             raj = 3 <= t < 6 or 9 <= t < 12.1; hits = []
             if raj:
-                for k in (2, 1):
-                    eq, _, _ = s.vulcao(t, k * .07); re = s.raster(eq.P, cam); f = [(222, 44, 10), (255, 120, 0)][2 - k]; tinge(im, cv2.dilate(re[2], ELIPSE(5)), TINTA); tinge(im, re[2], f); tinge(im, np.where(re[0] > 200, re[2], 0).astype(np.uint8), (90, 10, 8))
-                for a, f in ((.045, (240, 84, 0)), (0., (255, 170, 20))): ex, hits = s.extras(vq, t - a); re = s.raster(np.array(ex), cam); tinge(im, cv2.dilate(re[2], ELIPSE(5)), TINTA); tinge(im, re[2], f); tinge(im, np.where(re[0] > 170, re[2], 0).astype(np.uint8), (120, 16, 6))
-            s.pessoa(im, rv, FOGO, 6, (255, 190, 40)); s.cara_v(im, vh, tc if t < 23 else 0.1, cam)
-        for x_, y_, j in (hits if vis and raj else ()): s.estrela(im, *s.pt(x_, y_, cam), 74 * cam[0] ** .7, j + int(t * 12), (TINTA, (255, 208, 0), (255, 252, 236)), 7)
+                for k in ((2, 1) if not 4 <= t < 5 else (1,)):
+                    eq, _, _ = s.vulcao(t, k * .07); re = s.raster(eq.P, cam); f = [(190, 36, 8), (222, 70, 6)][2 - k]; tinge(im, cv2.dilate(re[2], ELIPSE(5)), TINTA); tinge(im, re[2], f); tinge(im, np.where(re[0] > 200, re[2], 0).astype(np.uint8), (90, 10, 8))
+                for a, f in ((.045, (206, 56, 6)), (0., (240, 98, 6))): ex, hits = s.extras(vq, t - a); re = s.raster(np.array(ex), cam); tinge(im, cv2.dilate(re[2], ELIPSE(5)), TINTA); tinge(im, re[2], f); tinge(im, np.where(re[0] > 170, re[2], 0).astype(np.uint8), (120, 16, 6))
+            s.pessoa(im, rv, dict(FOGO, q1=(250, 152, 26)) if raj else FOGO, 6, (255, 190, 40)); s.cara_v(im, vh, tc if t < 23 else 0.1, cam)
+        for x_, y_, j in (hits if vis and raj else ()): s.contorno(im, *s.pt(x_, y_, cam), 60 * cam[0] ** .6, j)
         s.lago(im, t, cam, True); t < 17 and s.nuvens(im, t, cam, False); s.jato(im, t, cam); s.agua(im, t, mao, cam)
         # impactos dos socos
         for n, (h, l, hx, f) in enumerate(s.socos):
             d = t - h
-            if h >= 0 and 0 <= d < .13: x_, y_ = s.pt(hx, s.teto(hx, h - .001) - 6, cam); s.estrela(im, x_, y_, (92 + 70 * f) * cam[0] * (1 + d * 2), n, (TINTA, (255, 208, 0) if h != 6 else (120, 226, 244), (255, 252, 236)))
-            if h >= 0: s.cacos(im, t, h, hx, s.teto(hx, h) - 20, int(9 + 11 * f), 900 * f + 300, dict(pal, pedra=(214, 240, 246), tinta=(10, 30, 66)), n * 7 + 1, cam, .8, .30 + .2 * f, sobe=-.2)
+            rj = 3 <= h < 6 or 9 <= h < 12.2
+            if rj and 0 <= d < .13: s.contorno(im, *s.pt(hx, s.teto(hx, h - .001) - 6, cam), (64 + 44 * f) * cam[0] ** .6 * (1 + d * 2), n)
+            elif h >= 0 and 0 <= d < .13: x_, y_ = s.pt(hx, s.teto(hx, h - .001) - 6, cam); s.estrela(im, x_, y_, (92 + 70 * f) * cam[0] * (1 + d * 2), n, (TINTA, (255, 208, 0) if h != 6 else (120, 226, 244), (255, 252, 236)))
+            if h >= 0: s.cacos(im, t, h, hx, s.teto(hx, h) - 20, int(9 + 11 * f), 900 * f + 300, dict(pal, pedra=(130, 186, 208), tinta=(26, 66, 116)) if rj else dict(pal, pedra=(214, 240, 246), tinta=(10, 30, 66)), n * 7 + 1, cam, .8, (.30 + .2 * f) * (.74 if rj else 1.), sobe=-.2)
         if 6.3 <= t < 7.7: s.gelada(im, t, cam)
         ESC = dict(pal, pedra=(120, 128, 150), tinta=(16, 16, 26)); s.cacos(im, t, 8.5, 780, 1180, 22, 1000, ESC, 5, cam, .9, .4)
         if 0 <= t - 8.5 < .16: s.estrela(im, *s.pt(790, 1160, cam), 230, 3, (TINTA, (255, 150, 0), (255, 240, 170)))
@@ -262,7 +273,7 @@ class GeloVulcao(Batalha):
             s.cacos(im, t, h, 520 + l * 60, 1130, 26, 1300, CIN, int(h), cam, 1., .42)
             if 0 <= t - h < .16: s.estrela(im, *s.pt(520 + l * 40, 1130, cam), 280 * (1 + (t - h)), int(h), (TINTA, (255, 252, 240), (120, 222, 244)), 11)
         s.cacos(im, t, 13., 520, 900, 34, 1500, dict(pal, pedra=(214, 240, 246), tinta=(10, 30, 66)), 9, cam, 1.3, .55); s.cacos(im, t, 17., 520, 1300, 46, 2100, CIN, 12, cam, 1.4, .55, 1.4)
-        if 0 <= t - 17. < .2: s.estrela(im, *s.pt(520, 1300, cam), 900 * saida((t - 17) / .2) + 200, 77, (TINTA, (255, 150, 0), (255, 244, 200)), 13)
+        if 0 <= t - 17. < .2: s.estrela(im, *s.pt(520, 1300, cam), 680 * saida((t - 17) / .2) + 420, 77, (TINTA, (255, 150, 0), (255, 244, 200)), 13)
         s.nuvens(im, t, cam, True); s.aviao(im, t, cam); s.po(im, t); im = s.ondas(im, t, [(13., 1.2), (17., 1.)])
         q = i - round(13 * s.c["fps"])
         if q in (0, 1): im = s.impacto(im, None, q)
@@ -272,6 +283,19 @@ class GeloVulcao(Batalha):
         # a cinza cobre tudo e abre na cena do começo
         if 22.68 < t < 23.3: k = ((t - 22.68) / .24) ** .7 if t < 22.92 else 1. if t < 23.02 else 1 - sm(23.02, 23.3, t); s.gomos(im, [(540 + g_["x"] * 640, -60 + H * 1.06 * ((j * .618) % 1), 330 * g_["r"] * k) for j, g_ in enumerate(s.go[:46])], (74, 72, 84), (34, 32, 42), (10, 9, 16))
         s.pipo_cena(im, t, e, pal); return s.fecha(im, t, e, pal, (230, 224, 210) if q in (0, 1) else None)
+
+    def escolha(s, tg):
+        """tela dividida: Time Gelo ou Time Vulcão?"""
+        t0 = 3.; d = tg - t0; t = tg - 3.; s.dir = 0.; bat = math.exp(-((t / s.batida) % 1) * 5); a, b = s.pal["noite"], s.pal["brasa"]; jx, jy = s.treme(tg, 2.); e = {"ato": {"palavra": "", "nome": "escolha", "t": t0}, "bat": bat, "cam": (1., 505, 640, jx, jy), "pulo": 1.}; k = 1 - saida(d / .25)
+        im = np.zeros((H, W, 3), np.uint8); o = im.copy(); s.fundo(im, a, t, bat); s.fundo(o, dict(b, tecido=(196, 40, 10), raio=(222, 78, 8)), t, bat); xs = np.linspace(-60, W + 60, 24); r = random.Random(int(t * 8)); ys = [1080 - .16 * x + (30 if j % 2 else -30) + r.uniform(-14, 14) for j, x in enumerate(xs)]; pol = np.int32(np.r_[np.c_[xs, ys], [[W + 60, H + 900], [-60, H + 900]]]); mk = np.zeros((H, W), np.uint8); cv2.fillPoly(mk, [pol], 255, cv2.LINE_AA)
+        c1 = (1.12, 560 + 700 * k, 860, jx, jy); g, gh, _ = s.gelo(0.); R = s.raster(g.P, c1); s.aura(im, R[2], t, dict(e, pw=1.), dict(a, aura=FRIO)); s.pessoa(im, R, GELO, 6, TINTA); s.cara_g(im, gh, 0., c1); im = np.where(mk[..., None] > 127, o, im)
+        ln = np.zeros((H, W), np.uint8); cv2.polylines(ln, [pol[:24]], False, 255, 34, cv2.LINE_AA); tinge(im, ln, TINTA); ln[:] = 0; cv2.polylines(ln, [pol[:24]], False, 255, 14, cv2.LINE_AA); tinge(im, ln, CREME)
+        c2 = (1.12, 450 - 700 * k, 1010, jx, jy); v, vh, _ = s.vulcao(t % 2.4); s.lago(im, t, c2, False); s.pluma(im, vh, t, c2, b, .7); s.pessoa(im, s.raster(v.P, c2), FOGO, 6, (255, 190, 40)); s.cara_v(im, vh, .1, c2); s.lago(im, t, c2, True)
+        for w, x, y, c, t1 in (("GELO ", 250, 905, (120, 226, 244), .15), ("VULCÃO ", 290, 1420, AMA, .85), ("OU", 170, 1130, CREME, .6)):
+            if d > t1: s.cheia_letras(im, s.letras_em(w, tg, e, x, y, d - t1), c, y, a)
+        if not hasattr(s, "_perg"):
+            f = fonte("Archivo.ttf", 72, [900, 100]); q = Image.new("RGB", (880, 120), (16, 14, 20)); D = ImageDraw.Draw(q); D.rectangle((0, 0, 879, 119), outline=CREME, width=5); D.text((440, 60), "DE QUE TIME VOCÊ É?", font=f, fill=AMA, anchor="mm"); s._perg = np.array(q)
+        im[190:310, 100:980] = s._perg; s.pipo2(im, 945, 1010, .34, t, e, a, {"boca": "o", "olhar": "cima" if d < 1.4 else "baixo", "_arts": {"l": (150, -50), "r": (24, 0)} if d < 1.4 else {"l": (24, 0), "r": (150, -50)}}, 0.); return s.fecha(im, t, e, a)
 
     def gelada(s, im, t, cam):
         """o frio desce pelo braço: riscos de geada saindo do ponto em que a mão gruda"""

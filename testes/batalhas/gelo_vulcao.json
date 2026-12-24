@@ -1,33 +1,966 @@
-{"cena":"gelo_vulcao.GeloVulcao","dur":24.0,"fps":30,"bpm":120,"semente":31,"estouro":13.0,"n_pedras":0,
-"golpes":[[0.5, 0.4], [1.5, 0.5], [2.5, 0.7], [3, 0.7], [3.5, 0.45], [4, 0.6], [4.5, 0.5], [4.75, 0.4], [5, 0.6], [5.5, 0.55], [5.75, 0.45], [6, 0.9], [7.75, 0.5], [8.5, 0.8], [9, 0.7], [9.5, 0.45], [10, 0.5], [11, 0.5], [11.5, 0.6], [11.75, 0.5], [12, 0.6], [13, 1.3], [14, 0.8], [15, 0.8], [17, 1.2], [19.5, 0.4]],
-"atos":[
-{"nome":"gancho","t":0.0,"palavra":"GELO×VULCÃO","y":235,"alt":230,"paleta":"noite"},
-{"nome":"sobe","t":3.0,"palavra":"1.000°C","y":235,"alt":270,"paleta":"brasa"},
-{"nome":"casca","t":6.0,"palavra":"CASCA","y":235,"alt":290,"paleta":"frio"},
-{"nome":"degelo","t":9.0,"palavra":"ÁGUA","y":240,"alt":300,"paleta":"agua"},
-{"nome":"silencio","t":12.25,"palavra":"","paleta":"breu"},
-{"nome":"explode","t":13.0,"palavra":"VAPOR","y":240,"alt":310,"paleta":"vapor"},
-{"nome":"cinza","t":16.5,"palavra":"CINZA","y":240,"alt":310,"paleta":"brasa"},
-{"nome":"islandia","t":19.5,"palavra":"2010","y":240,"alt":310,"paleta":"cinza"},
-{"nome":"volta","t":23.0,"palavra":"GELO×VULCÃO","y":235,"alt":230,"paleta":"noite"}],
-"paletas":{
-"noite":{"tecido":[14,30,62],"raio":[22,48,92],"palavra":[250,240,214],"eco":[90,200,230],"aura":[[196,30,14],[255,120,0],[255,220,70]],"papel":[250,240,214],"tinta":[10,12,24],"spot":[90,200,230],"pedra":[214,240,246]},
-"brasa":{"tecido":[222,44,18],"raio":[180,22,14],"palavra":[255,208,0],"eco":[14,12,20],"aura":[[14,12,20],[255,150,0],[255,226,90]],"papel":[250,240,214],"tinta":[14,12,20],"spot":[255,170,0],"pedra":[214,240,246]},
-"frio":{"tecido":[60,176,206],"raio":[36,140,180],"palavra":[250,240,214],"eco":[10,24,50],"aura":[[10,24,50],[232,60,20],[255,190,40]],"papel":[250,240,214],"tinta":[10,14,30],"spot":[40,120,170],"pedra":[226,246,250]},
-"agua":{"tecido":[12,70,150],"raio":[8,50,120],"palavra":[120,226,240],"eco":[250,240,214],"aura":[[150,16,10],[255,110,0],[255,226,90]],"papel":[250,240,214],"tinta":[8,14,34],"spot":[90,200,230],"pedra":[214,240,246]},
-"breu":{"tecido":[6,8,16],"raio":[6,8,16],"palavra":[30,40,60],"eco":[30,40,60],"aura":[[6,8,16],[6,8,16],[6,8,16]],"papel":[34,50,72],"tinta":[4,6,12],"spot":[16,30,48],"pedra":[34,50,72]},
-"vapor":{"tecido":[255,196,0],"raio":[255,140,0],"palavra":[250,240,214],"eco":[14,12,20],"aura":[[14,12,20],[222,44,18],[255,240,180]],"papel":[250,240,214],"tinta":[14,12,20],"spot":[222,44,18],"pedra":[214,240,246]},
-"cinza":{"tecido":[150,150,156],"raio":[122,122,132],"palavra":[255,208,0],"eco":[20,18,26],"aura":[[20,18,26],[80,78,90],[250,240,214]],"papel":[250,240,214],"tinta":[14,12,20],"spot":[90,90,104],"pedra":[90,88,98]}},
-"voz":{"voice":"pt-BR-AntonioNeural","rate":"+4%","pitch":"-4Hz","falas":[
-{"t":0.03,"text":"Tem vulcão que fica mais explosivo por causa do gelo."},
-{"t":3.1,"text":"A lava sobe batendo no gelo, a uns mil graus."},
-{"t":6.02,"text":"O gelo nem liga: esfria a lava, que vira casca."},
-{"t":9.4,"text":"Só que ele derrete, e a água vai se juntando."},
-{"t":13.75,"text":"Água na lava vira vapor num instante."},
-{"t":16.5,"text":"O vapor estoura, e a lava vira pó: cinza."},
-{"t":19.6,"text":"Em 2010, na Islândia, ela parou aviões na Europa."},
-{"t":23.2,"text":"Por quê?"}]},
-"destaques":["vulcão","explosivo","gelo","lava","mil","graus","casca","derrete","água","vapor","estoura","pó","cinza","2010","islândia","aviões"],
-"assinatura":"PIPOPOP  /  BATALHAS  /  GELO × VULCÃO",
-"som":{"raiz":36.7,"graus":[0,0,3,-2],"riff":[[0,0],[0.75,3],[1.5,0],[2.0,5],[2.75,3],[3.5,-2]],"secoes":[[0,2],[3,3],[6,2],[9,3],[13,3],[19.5,2],[23,1]],"silencios":[[12.25,13.0]],"picotes":[[11.25,12.25],[16.5,17.0]]},
-"efeitos":[[5.85,"air-whoosh/whoosh_1passada.ogg",0.5,0.2],[6.05,"100-cc0-sfx-2/sfx100v2_glass_02.ogg",0.35,0.2],[8.5,"100-cc0-sfx-2/sfx100v2_glass_05.ogg",0.4,0.2],[8.5,"100-cc0-sfx-2/sfx100v2_stones_02.ogg",0.35,-0.2],[9.0,"100-cc0-sfx-2/sfx100v2_loop_water_02.ogg",0.16,0,3.2],[13.1,"100-cc0-sfx-2/sfx100v2_loop_water_01.ogg",0.22,0,2.8],[13.7,"100-cc0-sfx-2/sfx100v2_air_02.ogg",0.3,0.3],[14.4,"pop-sounds/pop1.ogg",0.5,0.4],[15.0,"100-cc0-sfx-2/sfx100v2_stones_01.ogg",0.35,0.2],[17.0,"100-cc0-sfx-2/sfx100v2_thunder_01.ogg",0.5,0],[17.1,"100-cc0-sfx-2/sfx100v2_stones_03.ogg",0.4,0],[22.7,"air-whoosh/whoosh_1passada.ogg",0.5,0]]}
+{
+ "cena": "gelo_vulcao.GeloVulcao",
+ "dur": 26.0,
+ "fps": 30,
+ "bpm": 120,
+ "semente": 31,
+ "estouro": 16.0,
+ "n_pedras": 0,
+ "golpes": [
+  [
+   0.0,
+   1.2
+  ],
+  [
+   3.0,
+   0.5
+  ],
+  [
+   3.75,
+   0.4
+  ],
+  [
+   6.0,
+   0.7
+  ],
+  [
+   6.5,
+   0.45
+  ],
+  [
+   7.0,
+   0.6
+  ],
+  [
+   7.5,
+   0.5
+  ],
+  [
+   7.75,
+   0.4
+  ],
+  [
+   8.0,
+   0.6
+  ],
+  [
+   8.5,
+   0.55
+  ],
+  [
+   8.75,
+   0.45
+  ],
+  [
+   9.0,
+   0.9
+  ],
+  [
+   10.75,
+   0.5
+  ],
+  [
+   11.5,
+   0.8
+  ],
+  [
+   12.0,
+   0.7
+  ],
+  [
+   12.5,
+   0.45
+  ],
+  [
+   13.0,
+   0.5
+  ],
+  [
+   14.0,
+   0.5
+  ],
+  [
+   14.5,
+   0.6
+  ],
+  [
+   14.75,
+   0.5
+  ],
+  [
+   15.0,
+   0.6
+  ],
+  [
+   16.0,
+   1.3
+  ],
+  [
+   17.0,
+   0.8
+  ],
+  [
+   18.0,
+   0.8
+  ],
+  [
+   20.0,
+   1.2
+  ],
+  [
+   22.5,
+   0.4
+  ]
+ ],
+ "atos": [
+  {
+   "nome": "gancho",
+   "t": 0.0,
+   "palavra": "GELO×VULCÃO",
+   "y": 235,
+   "alt": 230,
+   "paleta": "noite"
+  },
+  {
+   "nome": "sobe",
+   "t": 3.0,
+   "palavra": "1.000°C",
+   "y": 235,
+   "alt": 270,
+   "paleta": "brasa"
+  },
+  {
+   "nome": "casca",
+   "t": 6.0,
+   "palavra": "CASCA",
+   "y": 235,
+   "alt": 290,
+   "paleta": "frio"
+  },
+  {
+   "nome": "degelo",
+   "t": 9.0,
+   "palavra": "ÁGUA",
+   "y": 240,
+   "alt": 300,
+   "paleta": "agua"
+  },
+  {
+   "nome": "silencio",
+   "t": 12.25,
+   "palavra": "",
+   "paleta": "breu"
+  },
+  {
+   "nome": "explode",
+   "t": 13.0,
+   "palavra": "VAPOR",
+   "y": 240,
+   "alt": 310,
+   "paleta": "vapor"
+  },
+  {
+   "nome": "cinza",
+   "t": 16.5,
+   "palavra": "CINZA",
+   "y": 240,
+   "alt": 310,
+   "paleta": "brasa"
+  },
+  {
+   "nome": "islandia",
+   "t": 19.5,
+   "palavra": "2010",
+   "y": 240,
+   "alt": 310,
+   "paleta": "cinza"
+  },
+  {
+   "nome": "volta",
+   "t": 23.0,
+   "palavra": "GELO×VULCÃO",
+   "y": 235,
+   "alt": 230,
+   "paleta": "noite"
+  }
+ ],
+ "paletas": {
+  "noite": {
+   "tecido": [
+    14,
+    30,
+    62
+   ],
+   "raio": [
+    22,
+    48,
+    92
+   ],
+   "palavra": [
+    250,
+    240,
+    214
+   ],
+   "eco": [
+    90,
+    200,
+    230
+   ],
+   "aura": [
+    [
+     196,
+     30,
+     14
+    ],
+    [
+     255,
+     120,
+     0
+    ],
+    [
+     255,
+     220,
+     70
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    10,
+    12,
+    24
+   ],
+   "spot": [
+    90,
+    200,
+    230
+   ],
+   "pedra": [
+    214,
+    240,
+    246
+   ]
+  },
+  "brasa": {
+   "tecido": [
+    222,
+    44,
+    18
+   ],
+   "raio": [
+    180,
+    22,
+    14
+   ],
+   "palavra": [
+    255,
+    208,
+    0
+   ],
+   "eco": [
+    14,
+    12,
+    20
+   ],
+   "aura": [
+    [
+     14,
+     12,
+     20
+    ],
+    [
+     255,
+     150,
+     0
+    ],
+    [
+     255,
+     226,
+     90
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    12,
+    20
+   ],
+   "spot": [
+    255,
+    170,
+    0
+   ],
+   "pedra": [
+    214,
+    240,
+    246
+   ]
+  },
+  "frio": {
+   "tecido": [
+    60,
+    176,
+    206
+   ],
+   "raio": [
+    36,
+    140,
+    180
+   ],
+   "palavra": [
+    250,
+    240,
+    214
+   ],
+   "eco": [
+    10,
+    24,
+    50
+   ],
+   "aura": [
+    [
+     10,
+     24,
+     50
+    ],
+    [
+     232,
+     60,
+     20
+    ],
+    [
+     255,
+     190,
+     40
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    10,
+    14,
+    30
+   ],
+   "spot": [
+    40,
+    120,
+    170
+   ],
+   "pedra": [
+    226,
+    246,
+    250
+   ]
+  },
+  "agua": {
+   "tecido": [
+    12,
+    70,
+    150
+   ],
+   "raio": [
+    8,
+    50,
+    120
+   ],
+   "palavra": [
+    120,
+    226,
+    240
+   ],
+   "eco": [
+    250,
+    240,
+    214
+   ],
+   "aura": [
+    [
+     150,
+     16,
+     10
+    ],
+    [
+     255,
+     110,
+     0
+    ],
+    [
+     255,
+     226,
+     90
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    8,
+    14,
+    34
+   ],
+   "spot": [
+    90,
+    200,
+    230
+   ],
+   "pedra": [
+    214,
+    240,
+    246
+   ]
+  },
+  "breu": {
+   "tecido": [
+    6,
+    8,
+    16
+   ],
+   "raio": [
+    6,
+    8,
+    16
+   ],
+   "palavra": [
+    30,
+    40,
+    60
+   ],
+   "eco": [
+    30,
+    40,
+    60
+   ],
+   "aura": [
+    [
+     6,
+     8,
+     16
+    ],
+    [
+     6,
+     8,
+     16
+    ],
+    [
+     6,
+     8,
+     16
+    ]
+   ],
+   "papel": [
+    34,
+    50,
+    72
+   ],
+   "tinta": [
+    4,
+    6,
+    12
+   ],
+   "spot": [
+    16,
+    30,
+    48
+   ],
+   "pedra": [
+    34,
+    50,
+    72
+   ]
+  },
+  "vapor": {
+   "tecido": [
+    255,
+    196,
+    0
+   ],
+   "raio": [
+    255,
+    140,
+    0
+   ],
+   "palavra": [
+    250,
+    240,
+    214
+   ],
+   "eco": [
+    14,
+    12,
+    20
+   ],
+   "aura": [
+    [
+     14,
+     12,
+     20
+    ],
+    [
+     222,
+     44,
+     18
+    ],
+    [
+     255,
+     240,
+     180
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    12,
+    20
+   ],
+   "spot": [
+    222,
+    44,
+    18
+   ],
+   "pedra": [
+    214,
+    240,
+    246
+   ]
+  },
+  "cinza": {
+   "tecido": [
+    150,
+    150,
+    156
+   ],
+   "raio": [
+    122,
+    122,
+    132
+   ],
+   "palavra": [
+    255,
+    208,
+    0
+   ],
+   "eco": [
+    20,
+    18,
+    26
+   ],
+   "aura": [
+    [
+     20,
+     18,
+     26
+    ],
+    [
+     80,
+     78,
+     90
+    ],
+    [
+     250,
+     240,
+     214
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    12,
+    20
+   ],
+   "spot": [
+    90,
+    90,
+    104
+   ],
+   "pedra": [
+    90,
+    88,
+    98
+   ]
+  }
+ },
+ "voz": {
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+4%",
+  "pitch": "-4Hz",
+  "falas": [
+   {
+    "t": 0.05,
+    "text": "Este vulcão da Islândia parou aviões na Europa."
+   },
+   {
+    "t": 3.15,
+    "text": "Time Gelo ou Time Vulcão?"
+   },
+   {
+    "t": 6.05,
+    "text": "A lava sobe batendo no gelo, a uns mil graus."
+   },
+   {
+    "t": 9.02,
+    "text": "O gelo nem liga: esfria a lava, que vira casca."
+   },
+   {
+    "t": 12.4,
+    "text": "Só que ele derrete, e a água vai se juntando."
+   },
+   {
+    "t": 16.75,
+    "text": "Água na lava vira vapor num instante."
+   },
+   {
+    "t": 19.4,
+    "text": "O vapor estoura, e a lava vira pó: cinza."
+   },
+   {
+    "t": 22.5,
+    "text": "O gelo deixou a erupção mais explosiva."
+   },
+   {
+    "t": 25.05,
+    "text": "E foi assim que"
+   }
+  ]
+ },
+ "destaques": [
+  "vulcão",
+  "explosivo", "explosiva", "islândia",
+  "gelo",
+  "lava",
+  "mil",
+  "graus",
+  "casca",
+  "derrete",
+  "água",
+  "vapor",
+  "estoura",
+  "pó",
+  "cinza",
+  "2010",
+  "islândia",
+  "aviões",
+  "europa",
+  "time"
+ ],
+ "assinatura": "PIPOPOP  /  BATALHAS #2  /  GELO × VULCÃO",
+ "som": {
+  "raiz": 36.7,
+  "graus": [
+   0,
+   0,
+   3,
+   -2
+  ],
+  "riff": [
+   [
+    0,
+    0
+   ],
+   [
+    0.75,
+    3
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    2.0,
+    5
+   ],
+   [
+    2.75,
+    3
+   ],
+   [
+    3.5,
+    -2
+   ]
+  ],
+  "secoes": [
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    12,
+    3
+   ],
+   [
+    16,
+    3
+   ],
+   [
+    22.5,
+    2
+   ],
+   [
+    25,
+    3
+   ]
+  ],
+  "silencios": [
+   [
+    15.25,
+    16.0
+   ]
+  ],
+  "picotes": [
+   [
+    14.25,
+    15.25
+   ],
+   [
+    19.5,
+    20.0
+   ],
+   [
+    25.5,
+    26.0
+   ]
+  ]
+ },
+ "efeitos": [
+  [
+   0.0,
+   "100-cc0-sfx-2/sfx100v2_thunder_01.ogg",
+   0.5,
+   0
+  ],
+  [
+   0.1,
+   "100-cc0-sfx-2/sfx100v2_stones_03.ogg",
+   0.4,
+   0
+  ],
+  [
+   8.85,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.5,
+   0.2
+  ],
+  [
+   9.05,
+   "100-cc0-sfx-2/sfx100v2_glass_02.ogg",
+   0.35,
+   0.2
+  ],
+  [
+   11.5,
+   "100-cc0-sfx-2/sfx100v2_glass_05.ogg",
+   0.4,
+   0.2
+  ],
+  [
+   11.5,
+   "100-cc0-sfx-2/sfx100v2_stones_02.ogg",
+   0.35,
+   -0.2
+  ],
+  [
+   12.0,
+   "100-cc0-sfx-2/sfx100v2_loop_water_02.ogg",
+   0.16,
+   0,
+   3.2
+  ],
+  [
+   16.1,
+   "100-cc0-sfx-2/sfx100v2_loop_water_01.ogg",
+   0.22,
+   0,
+   2.8
+  ],
+  [
+   16.7,
+   "100-cc0-sfx-2/sfx100v2_air_02.ogg",
+   0.3,
+   0.3
+  ],
+  [
+   17.4,
+   "pop-sounds/pop1.ogg",
+   0.5,
+   0.4
+  ],
+  [
+   18.0,
+   "100-cc0-sfx-2/sfx100v2_stones_01.ogg",
+   0.35,
+   0.2
+  ],
+  [
+   20.0,
+   "100-cc0-sfx-2/sfx100v2_thunder_01.ogg",
+   0.5,
+   0
+  ],
+  [
+   20.1,
+   "100-cc0-sfx-2/sfx100v2_stones_03.ogg",
+   0.4,
+   0
+  ]
+ ],
+ "selo": "BATALHAS #2",
+ "mapa": [
+  [
+   0,
+   17.0
+  ],
+  [
+   1.0,
+   20.5
+  ],
+  [
+   3.0,
+   -1
+  ],
+  [
+   6.0,
+   3.0
+  ],
+  [
+   25.0,
+   16.0
+  ]
+ ],
+ "golpes_cena": [
+  [
+   0.5,
+   0.4
+  ],
+  [
+   1.5,
+   0.5
+  ],
+  [
+   2.5,
+   0.7
+  ],
+  [
+   3,
+   0.7
+  ],
+  [
+   3.5,
+   0.45
+  ],
+  [
+   4,
+   0.6
+  ],
+  [
+   4.5,
+   0.5
+  ],
+  [
+   4.75,
+   0.4
+  ],
+  [
+   5,
+   0.6
+  ],
+  [
+   5.5,
+   0.55
+  ],
+  [
+   5.75,
+   0.45
+  ],
+  [
+   6,
+   0.9
+  ],
+  [
+   7.75,
+   0.5
+  ],
+  [
+   8.5,
+   0.8
+  ],
+  [
+   9,
+   0.7
+  ],
+  [
+   9.5,
+   0.45
+  ],
+  [
+   10,
+   0.5
+  ],
+  [
+   11,
+   0.5
+  ],
+  [
+   11.5,
+   0.6
+  ],
+  [
+   11.75,
+   0.5
+  ],
+  [
+   12,
+   0.6
+  ],
+  [
+   13,
+   1.3
+  ],
+  [
+   14,
+   0.8
+  ],
+  [
+   15,
+   0.8
+  ],
+  [
+   17,
+   1.2
+  ],
+  [
+   19.5,
+   0.4
+  ]
+ ]
+}

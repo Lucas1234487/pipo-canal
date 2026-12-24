@@ -19,7 +19,8 @@ class CorpoVirus(Batalha):
 
     def __init__(s, cfg):
         super().__init__(cfg); r = random.Random(6)
-        for w in ("DIA 2", "DIA 3", "DIA 5", "DIA 7"): s._letras(w, 300)
+        for w in ("DIA 2", "DIA 3", "DIA 5", "DIA 7", "OUTRO?"): s._letras(w, 300)
+        s._letras("ENGOLE", 200, 560); s.engole_p = s.letras["ENGOLE"]; s._letras("ENGOLE", 290); s._letras("TRAVA", 200, 520); s._letras("TIME ", 90, 230); s._letras("OU", 130, 210); s.letras["ENGOLE "] = s.engole_p
         n = 30; s.dirs = [V3(math.cos(i * 2.39996) * math.sqrt(1 - z * z), z, math.sin(i * 2.39996) * math.sqrt(1 - z * z)) for i in range(n) for z in [1 - 2 * (i + .5) / n]]
         s.turma = [dict(x=r.uniform(-30, 30), f=r.random(), s=r.uniform(.40, .54), v=(r.uniform(-700, 700), r.uniform(-2100, -1300)), g=r.uniform(-500, 500)) for _ in range(12)]
         s.go = [(r.uniform(-1, 1), r.random(), r.uniform(.6, 1.3)) for _ in range(46)]
@@ -231,8 +232,12 @@ class CorpoVirus(Batalha):
 
     # ---------- quadro
     def quadro(s, i):
-        t = i / s.c["fps"]; ato = dict([q for q in s.c["atos"] if q["t"] <= t + 1e-6][-1]); nome = ato["nome"]; dt = t - ato["t"]; pal = s.pal[ato["paleta"]]; breu = nome == "silencio"; tc = t if t < 23 else t - s.T
-        if nome == "dias": n = min(4, int(max(0, t - 9.6) / .5)); ato["palavra"] = ("DIA 1", "DIA 2", "DIA 3", "DIA 5", "DIA 7")[n]; dt = t - 9.6 - n * .5 if n else dt
+        s.tg = i / s.c["fps"]; t = s.cena_em(s.tg)
+        if t < 0: return s.escolha(s.tg)
+        ato = dict([q for q in s.c["atos"] if q["t"] <= t + 1e-6][-1]); nome = ato["nome"]; dt = t - ato["t"]; pal = s.pal[ato["paleta"]]; breu = nome == "silencio"; tc = t if t < 23 else t - s.T
+        if nome == "dias": n = min(4, int(max(0, t - 9.6) / .5)); ato["palavra"] = ("DIA 1", "DIA 2", "DIA 3", "DIA 5", "DIA 7")[n]; dt = 9. if n else dt
+        if s.tg < 2: dt = 9.
+        if s.tg >= s.T - .5: ato.update(palavra="OUTRO?", paleta="magenta"); pal = s.pal["magenta"]; dt = s.tg - s.T + .5
         bat = 0. if breu else math.exp(-((t / s.batida) % 1) * 5); g, zz, tr = s.golpe_cam(t); jx, jy = s.treme(t, 0. if breu else (2 + tr) * min(1., (s.T - t) / .3)); cam = (*s.camera(t), jx, jy); e = {"ato": ato, "bat": bat, "cam": (cam[0], 505, 640, jx, jy), "pulo": 0. if breu else 1.1}
         im = np.zeros((H, W, 3), np.uint8); s.fundo(im, pal, t, bat, 22. if nome == "arma" else 14., breu); fr = s.plano(t)[5]
         vis = t < 18.5 or 21.3 < t; v = s.virus(tc) if vis else None; rv = s.raster(v[0].P, cam) if vis else None
@@ -283,10 +288,25 @@ class CorpoVirus(Batalha):
         im = s.ondas(im, t, [(8.5, 1.2), (13., 1.), (17., .8)]); im = s.contra(im, s.plano(t)[4])
         if fr: s.cheia_letras(im, m, pal["palavra"], y, pal)
         q = i - round(13 * s.c["fps"])
-        if q in (0, 1): im = s.impacto(im, None, q)
         im = s.gira(im, g, zz)
         if 22.7 < t < 23.3: k = ((t - 22.7) / .22) ** .7 if t < 22.92 else 1. if t < 23.02 else 1 - sm(23.02, 23.3, t); s.gomos(im, [(540 + a * 640, -60 + H * 1.06 * ((j * .618) % 1), 330 * r * k) for j, (a, _, r) in enumerate(s.go)], (150, 26, 140), (62, 20, 96), (18, 8, 30))
-        s.pipo_cena(im, t, e, pal); return s.fecha(im, t, e, pal, (230, 224, 210) if q in (0, 1) else None)
+        s.pipo_cena(im, t, e, pal); return s.fecha(im, t, e, pal)
+
+    def escolha(s, tg):
+        """tela dividida: de que time você é? Quem engole em cima, quem trava embaixo"""
+        t = tg; t0 = 2.; d = t - t0; bat = math.exp(-((t / s.batida) % 1) * 5); a, b = s.pal["corpo"], s.pal["ouro"]; jx, jy = s.treme(t, 2.); cam = (1., 540, 900, jx, jy); e = {"ato": {"palavra": "", "nome": "escolha", "t": t0}, "bat": bat, "cam": (1., 505, 640, jx, jy), "pulo": 1.}
+        im = np.zeros((H, W, 3), np.uint8); o = im.copy(); s.fundo(im, a, t, bat); s.fundo(o, b, t, bat); k = 1 - saida(d / .25); xs = np.linspace(-60, W + 60, 24); r = random.Random(int(t * 8)); ys = [1010 - .16 * x + (30 if j % 2 else -30) + r.uniform(-14, 14) for j, x in enumerate(xs)]; pol = np.int32(np.r_[np.c_[xs, ys], [[W + 60, H + 900], [-60, H + 900]]]); mk = np.zeros((H, W), np.uint8); cv2.fillPoly(mk, [pol], 255, cv2.LINE_AA); im = np.where(mk[..., None] > 127, o, im)
+        ab = max(sm(h - .3, h - .06, d) * (d < h + .02) for h in (.75, 1.75)); go = max([math.exp(-(d - h) * 5) for h in (.75, 1.75) if d >= h] or [0]); g, m = s.guarda(300 - 700 * k, 690, 1.36, 4 * math.sin(t * 6.28), None, (520 - 700 * k, 560), ab, .14 * go, True); s.aneis(im, (R := s.raster(g.P, cam))[2], t, CREME, 90, 44); im[:] = np.where(mk[..., None] > 127, o, im); s.pessoa(im, R, GUA, 7, TINTA); s.cara_g(im, g, t, cam, ab)
+        for h in (.75, 1.75):
+            u = (d - h + .5) / .5
+            if 0 < u < 1: s.mini(im, 1010 + (300 - 1010) * u ** 1.5, 560 + (645 - 560) * u, 44, t * 5)
+        ln = np.zeros((H, W), np.uint8); cv2.polylines(ln, [pol[:24]], False, 255, 34, cv2.LINE_AA); tinge(im, ln, TINTA); ln[:] = 0; cv2.polylines(ln, [pol[:24]], False, 255, 14, cv2.LINE_AA); tinge(im, ln, CREME)
+        l = .5 - .5 * math.cos(d * 6.283); g, m = s.guarda(770 + 700 * k, 1330, 1.3, -6 * l, (540 + 700 * k, 1230 - 70 * l), None, 0., 0., True); s.pessoa(im, s.raster(g.P, cam), GUA, 7, TINTA); s.cara_g(im, g, t, cam, 0.); Y = []; s.anticorpo(Y, (m[-1][0] - 60, m[-1][1] - 150), (.42, 1), 1.5); s.pessoa(im, s.raster(Y, cam), OURO, 6, TINTA)
+        for w, x, y, c, t1 in (("ENGOLE ", 740, 830, AMA, .1), ("TRAVA", 296, 1400, (190, 30, 60), .85), ("OU", 540, 985, CREME, .6)):
+            if d > t1: q = s.letras_em(w, t, e, x, y, d - t1); s.cheia_letras(im, q, c, y, a)
+        if not hasattr(s, "_perg"):
+            f = fonte("Archivo.ttf", 66, [900, 100]); q = Image.new("RGB", (880, 176), (16, 14, 20)); D = ImageDraw.Draw(q); D.rectangle((0, 0, 879, 175), outline=CREME, width=5); D.text((440, 52), "QUEM É O MAIS", font=f, fill=CREME, anchor="mm"); D.text((440, 122), "FORTE DA DEFESA?", font=f, fill=AMA, anchor="mm"); s._perg = np.array(q)
+        im[196:372, 100:980] = s._perg; s.pipo2(im, 130, 1165, .33, t, e, a, {"boca": "o", "olhar": "cima" if d < 1.2 else "baixo", "_arts": {"l": (150, -50), "r": (24, 0)} if d < 1.2 else {"l": (24, 0), "r": (24, 0)}}, 0.); return s.fecha(im, t, e, a)
 
     def pipo_cena(s, im, t, e, pal):
         """ela entra na briga com um garfo: torce, tenta espetar, oferece o garfo como arma e no fim ganha um anticorpo de verdade"""

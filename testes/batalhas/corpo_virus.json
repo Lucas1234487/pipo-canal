@@ -1,30 +1,864 @@
-{"cena":"corpo_virus.CorpoVirus","dur":24.0,"fps":30,"bpm":120,"semente":52,"estouro":13.0,"n_pedras":0,
-"golpes":[[0.5,0.8],[2.0,0.3],[2.5,0.3],[3.0,0.4],[4.0,0.5],[6.0,0.6],[7.0,0.9],[7.5,0.8],[8.5,1.1],[9.5,0.4],[13.0,1.1],[13.5,0.5],[14.0,0.5],[14.5,0.6],[15.0,0.6],[17.0,1.0],[18.5,1.0],[19.5,0.4],[22.0,0.8]],
-"atos":[
-{"nome":"copia","t":0.0,"palavra":"CÓPIAS","y":250,"alt":290,"paleta":"roxo"},
-{"nome":"engole","t":4.0,"palavra":"ENGOLE","y":240,"alt":290,"paleta":"corpo"},
-{"nome":"passa","t":7.0,"palavra":"PASSOU","y":240,"alt":300,"paleta":"magenta"},
-{"nome":"dias","t":9.5,"palavra":"DIA 1","y":250,"alt":300,"paleta":"roxo"},
-{"nome":"silencio","t":12.25,"palavra":"","paleta":"breu"},
-{"nome":"arma","t":13.0,"palavra":"ANTICORPO","y":240,"alt":270,"paleta":"ouro"},
-{"nome":"trava","t":16.0,"palavra":"TRAVADO","y":240,"alt":280,"paleta":"corpo"},
-{"nome":"memoria","t":19.5,"palavra":"MEMÓRIA","y":245,"alt":290,"paleta":"ouro"},
-{"nome":"volta","t":23.0,"palavra":"CÓPIAS","y":250,"alt":290,"paleta":"roxo"}],
-"paletas":{
-"roxo":{"tecido":[62,20,96],"raio":[84,30,124],"palavra":[190,240,60],"eco":[214,60,170],"aura":[[30,8,50],[214,30,130],[255,170,220]],"papel":[250,240,214],"tinta":[14,8,24],"spot":[214,30,130],"pedra":[250,240,214]},
-"corpo":{"tecido":[0,150,160],"raio":[0,118,134],"palavra":[250,240,214],"eco":[10,20,40],"aura":[[30,8,50],[150,20,130],[240,90,180]],"papel":[250,240,214],"tinta":[10,14,28],"spot":[0,120,140],"pedra":[250,240,214]},
-"magenta":{"tecido":[214,24,110],"raio":[170,12,90],"palavra":[190,240,60],"eco":[20,8,30],"aura":[[24,8,40],[120,20,140],[190,240,60]],"papel":[250,240,214],"tinta":[16,8,24],"spot":[120,20,140],"pedra":[250,240,214]},
-"breu":{"tecido":[8,6,14],"raio":[8,6,14],"palavra":[40,30,50],"eco":[40,30,50],"aura":[[8,6,14],[8,6,14],[8,6,14]],"papel":[50,40,66],"tinta":[6,4,10],"spot":[30,20,40],"pedra":[50,40,66]},
-"ouro":{"tecido":[255,190,0],"raio":[255,142,0],"palavra":[250,240,214],"eco":[16,12,24],"aura":[[30,8,50],[150,20,130],[240,90,180]],"papel":[250,240,214],"tinta":[14,12,22],"spot":[0,140,150],"pedra":[250,240,214]}},
-"voz":{"voice":"pt-BR-AntonioNeural","rate":"+4%","pitch":"-4Hz","falas":[
-{"t":0.03,"text":"Um vírus não luta sozinho: ele faz a célula fabricar cópias dele."},
-{"t":4.1,"text":"A primeira defesa chega logo e engole o que dá."},
-{"t":7.0,"text":"Mas ela não conhece esse vírus, e ele passa."},
-{"t":9.75,"text":"O corpo leva dias para achar a arma certa."},
-{"t":13.6,"text":"O anticorpo encaixa nos espinhos do vírus."},
-{"t":16.1,"text":"Travado, ele não entra mais na célula, e é engolido."},
-{"t":19.6,"text":"E fica uma memória: se ele voltar igual, a defesa chega antes."}]},
-"destaques":["vírus","célula","cópias","defesa","engole","dias","arma","anticorpo","espinhos","travado","engolido","memória","antes"],
-"assinatura":"PIPOPOP  /  BATALHAS  /  CORPO × VÍRUS",
-"som":{"raiz":34.65,"graus":[0,0,1,-2],"riff":[[0,0],[0.5,0],[1.25,6],[2.0,5],[2.5,1],[3.25,0]],"secoes":[[0,2],[4,2],[7,3],[9.5,1],[13,3],[19.5,2]],"silencios":[[12.25,13.0]],"picotes":[[8.0,8.5],[11.75,12.25],[18.0,18.5]]},
-"efeitos":[[0.36,"air-whoosh/whoosh_1passada.ogg",0.5,0.2],[2.0,"pop-sounds/pop1.ogg",0.4,0.3],[2.5,"pop-sounds/pop2.ogg",0.4,0.1],[3.0,"pop-sounds/pop3.ogg",0.4,0.3],[3.5,"pop-sounds/pop1.ogg",0.4,0.1],[4.5,"pop-sounds/pop3.ogg",0.45,0.4],[5.0,"pop-sounds/pop2.ogg",0.45,0.4],[5.5,"pop-sounds/pop1.ogg",0.45,0.4],[6.9,"air-whoosh/whoosh_1passada.ogg",0.5,0.3],[8.5,"100-cc0-sfx-2/sfx100v2_stones_03.ogg",0.35,0],[12.0,"100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",0.4,0],[13.5,"100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",0.4,-0.4],[14.0,"100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",0.4,0.4],[14.5,"100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",0.4,0],[15.0,"100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",0.4,-0.2],[17.0,"100-cc0-sfx-2/sfx100v2_metal_02.ogg",0.45,0.3],[18.5,"pop-sounds/pop3.ogg",0.6,0],[22.0,"100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",0.45,-0.3],[22.7,"air-whoosh/whoosh_1passada.ogg",0.5,0]]}
+{
+ "cena": "corpo_virus.CorpoVirus",
+ "dur": 26.0,
+ "fps": 30,
+ "bpm": 120,
+ "semente": 52,
+ "estouro": 16.0,
+ "n_pedras": 0,
+ "golpes": [
+  [
+   0.0,
+   0.9
+  ],
+  [
+   0.5,
+   0.8
+  ],
+  [
+   1.5,
+   1.1
+  ],
+  [
+   2.0,
+   0.5
+  ],
+  [
+   2.75,
+   0.3
+  ],
+  [
+   3.75,
+   0.3
+  ],
+  [
+   4.5,
+   0.8
+  ],
+  [
+   6.0,
+   0.3
+  ],
+  [
+   6.5,
+   0.3
+  ],
+  [
+   7.0,
+   0.4
+  ],
+  [
+   7.5,
+   0.5
+  ],
+  [
+   9.5,
+   0.6
+  ],
+  [
+   10.5,
+   0.8
+  ],
+  [
+   11.5,
+   1.1
+  ],
+  [
+   12.5,
+   0.4
+  ],
+  [
+   16.0,
+   1.1
+  ],
+  [
+   16.5,
+   0.5
+  ],
+  [
+   17.0,
+   0.5
+  ],
+  [
+   17.5,
+   0.6
+  ],
+  [
+   18.0,
+   0.6
+  ],
+  [
+   20.0,
+   1.0
+  ],
+  [
+   21.5,
+   1.0
+  ],
+  [
+   22.5,
+   0.4
+  ],
+  [
+   25.0,
+   0.8
+  ]
+ ],
+ "atos": [
+  {
+   "nome": "copia",
+   "t": 0.0,
+   "palavra": "CÓPIAS",
+   "y": 250,
+   "alt": 290,
+   "paleta": "roxo"
+  },
+  {
+   "nome": "engole",
+   "t": 4.0,
+   "palavra": "ENGOLE",
+   "y": 240,
+   "alt": 290,
+   "paleta": "corpo"
+  },
+  {
+   "nome": "passa",
+   "t": 7.0,
+   "palavra": "PASSOU",
+   "y": 240,
+   "alt": 300,
+   "paleta": "magenta"
+  },
+  {
+   "nome": "dias",
+   "t": 9.5,
+   "palavra": "DIA 1",
+   "y": 250,
+   "alt": 300,
+   "paleta": "roxo"
+  },
+  {
+   "nome": "silencio",
+   "t": 12.25,
+   "palavra": "",
+   "paleta": "breu"
+  },
+  {
+   "nome": "arma",
+   "t": 13.0,
+   "palavra": "ANTICORPO",
+   "y": 240,
+   "alt": 270,
+   "paleta": "ouro"
+  },
+  {
+   "nome": "trava",
+   "t": 16.0,
+   "palavra": "TRAVADO",
+   "y": 240,
+   "alt": 280,
+   "paleta": "corpo"
+  },
+  {
+   "nome": "memoria",
+   "t": 19.5,
+   "palavra": "MEMÓRIA",
+   "y": 245,
+   "alt": 290,
+   "paleta": "ouro"
+  },
+  {
+   "nome": "volta",
+   "t": 23.0,
+   "palavra": "CÓPIAS",
+   "y": 250,
+   "alt": 290,
+   "paleta": "roxo"
+  }
+ ],
+ "paletas": {
+  "roxo": {
+   "tecido": [
+    62,
+    20,
+    96
+   ],
+   "raio": [
+    84,
+    30,
+    124
+   ],
+   "palavra": [
+    190,
+    240,
+    60
+   ],
+   "eco": [
+    214,
+    60,
+    170
+   ],
+   "aura": [
+    [
+     30,
+     8,
+     50
+    ],
+    [
+     214,
+     30,
+     130
+    ],
+    [
+     255,
+     170,
+     220
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    8,
+    24
+   ],
+   "spot": [
+    214,
+    30,
+    130
+   ],
+   "pedra": [
+    250,
+    240,
+    214
+   ]
+  },
+  "corpo": {
+   "tecido": [
+    0,
+    150,
+    160
+   ],
+   "raio": [
+    0,
+    118,
+    134
+   ],
+   "palavra": [
+    250,
+    240,
+    214
+   ],
+   "eco": [
+    10,
+    20,
+    40
+   ],
+   "aura": [
+    [
+     30,
+     8,
+     50
+    ],
+    [
+     150,
+     20,
+     130
+    ],
+    [
+     240,
+     90,
+     180
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    10,
+    14,
+    28
+   ],
+   "spot": [
+    0,
+    120,
+    140
+   ],
+   "pedra": [
+    250,
+    240,
+    214
+   ]
+  },
+  "magenta": {
+   "tecido": [
+    214,
+    24,
+    110
+   ],
+   "raio": [
+    170,
+    12,
+    90
+   ],
+   "palavra": [
+    190,
+    240,
+    60
+   ],
+   "eco": [
+    20,
+    8,
+    30
+   ],
+   "aura": [
+    [
+     24,
+     8,
+     40
+    ],
+    [
+     120,
+     20,
+     140
+    ],
+    [
+     190,
+     240,
+     60
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    16,
+    8,
+    24
+   ],
+   "spot": [
+    120,
+    20,
+    140
+   ],
+   "pedra": [
+    250,
+    240,
+    214
+   ]
+  },
+  "breu": {
+   "tecido": [
+    8,
+    6,
+    14
+   ],
+   "raio": [
+    8,
+    6,
+    14
+   ],
+   "palavra": [
+    40,
+    30,
+    50
+   ],
+   "eco": [
+    40,
+    30,
+    50
+   ],
+   "aura": [
+    [
+     8,
+     6,
+     14
+    ],
+    [
+     8,
+     6,
+     14
+    ],
+    [
+     8,
+     6,
+     14
+    ]
+   ],
+   "papel": [
+    50,
+    40,
+    66
+   ],
+   "tinta": [
+    6,
+    4,
+    10
+   ],
+   "spot": [
+    30,
+    20,
+    40
+   ],
+   "pedra": [
+    50,
+    40,
+    66
+   ]
+  },
+  "ouro": {
+   "tecido": [
+    255,
+    190,
+    0
+   ],
+   "raio": [
+    255,
+    142,
+    0
+   ],
+   "palavra": [
+    250,
+    240,
+    214
+   ],
+   "eco": [
+    16,
+    12,
+    24
+   ],
+   "aura": [
+    [
+     30,
+     8,
+     50
+    ],
+    [
+     150,
+     20,
+     130
+    ],
+    [
+     240,
+     90,
+     180
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    12,
+    22
+   ],
+   "spot": [
+    0,
+    140,
+    150
+   ],
+   "pedra": [
+    250,
+    240,
+    214
+   ]
+  }
+ },
+ "voz": {
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+4%",
+  "pitch": "-4Hz",
+  "falas": [
+   {
+    "t": 0.05,
+    "text": "Um vírus pode atropelar a sua defesa."
+   },
+   {
+    "t": 2.1,
+    "text": "Quem vira o jogo: quem engole ou quem trava?"
+   },
+   {
+    "t": 4.6,
+    "text": "Começa assim: ele faz a célula fabricar cópias dele."
+   },
+   {
+    "t": 7.6,
+    "text": "A primeira defesa chega logo e engole o que dá."
+   },
+   {
+    "t": 10.5,
+    "text": "Só que ela não conhece esse vírus."
+   },
+   {
+    "t": 12.7,
+    "text": "O corpo leva dias para achar a arma certa."
+   },
+   {
+    "t": 16.6,
+    "text": "O anticorpo encaixa nos espinhos do vírus."
+   },
+   {
+    "t": 19.1,
+    "text": "Travado, ele não entra mais na célula, e é engolido."
+   },
+   {
+    "t": 22.3,
+    "text": "Se ele voltar igual, a memória age antes."
+   },
+   {
+    "t": 25.03,
+    "text": "E se vier outro?"
+   }
+  ]
+ },
+ "destaques": [
+  "vírus",
+  "célula",
+  "cópias",
+  "defesa",
+  "engole",
+  "dias",
+  "arma",
+  "anticorpo",
+  "espinhos",
+  "travado",
+  "engolido",
+  "memória",
+  "antes",
+  "atropelar",
+  "engole",
+  "trava",
+  "jogo",
+  "outro"
+ ],
+ "assinatura": "PIPOPOP  /  BATALHAS #1  /  CORPO × VÍRUS",
+ "som": {
+  "raiz": 34.65,
+  "graus": [
+   0,
+   0,
+   1,
+   -2
+  ],
+  "riff": [
+   [
+    0,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    1.25,
+    6
+   ],
+   [
+    2.0,
+    5
+   ],
+   [
+    2.5,
+    1
+   ],
+   [
+    3.25,
+    0
+   ]
+  ],
+  "secoes": [
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    4.5,
+    2
+   ],
+   [
+    10.5,
+    3
+   ],
+   [
+    12.5,
+    1
+   ],
+   [
+    16,
+    3
+   ],
+   [
+    22.5,
+    2
+   ],
+   [
+    25.5,
+    3
+   ]
+  ],
+  "silencios": [
+   [
+    15.25,
+    16.0
+   ]
+  ],
+  "picotes": [
+   [
+    1.0,
+    1.5
+   ],
+   [
+    14.75,
+    15.25
+   ],
+   [
+    21.0,
+    21.5
+   ]
+  ]
+ },
+ "efeitos": [
+  [
+   1.5,
+   "100-cc0-sfx-2/sfx100v2_stones_03.ogg",
+   0.35,
+   0
+  ],
+  [
+   2.75,
+   "pop-sounds/pop3.ogg",
+   0.45,
+   -0.3
+  ],
+  [
+   3.75,
+   "pop-sounds/pop2.ogg",
+   0.45,
+   -0.3
+  ],
+  [
+   4.36,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.5,
+   0.2
+  ],
+  [
+   6.0,
+   "pop-sounds/pop1.ogg",
+   0.4,
+   0.3
+  ],
+  [
+   6.5,
+   "pop-sounds/pop2.ogg",
+   0.4,
+   0.1
+  ],
+  [
+   7.0,
+   "pop-sounds/pop3.ogg",
+   0.4,
+   0.3
+  ],
+  [
+   8.0,
+   "pop-sounds/pop3.ogg",
+   0.45,
+   0.4
+  ],
+  [
+   8.5,
+   "pop-sounds/pop2.ogg",
+   0.45,
+   0.4
+  ],
+  [
+   9.0,
+   "pop-sounds/pop1.ogg",
+   0.45,
+   0.4
+  ],
+  [
+   11.5,
+   "100-cc0-sfx-2/sfx100v2_stones_03.ogg",
+   0.35,
+   0
+  ],
+  [
+   15.0,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",
+   0.4,
+   0
+  ],
+  [
+   16.5,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",
+   0.4,
+   -0.4
+  ],
+  [
+   17.0,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",
+   0.4,
+   0.4
+  ],
+  [
+   17.5,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",
+   0.4,
+   0
+  ],
+  [
+   18.0,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",
+   0.4,
+   -0.2
+  ],
+  [
+   20.0,
+   "100-cc0-sfx-2/sfx100v2_metal_02.ogg",
+   0.45,
+   0.3
+  ],
+  [
+   21.5,
+   "pop-sounds/pop3.ogg",
+   0.6,
+   0
+  ],
+  [
+   25.0,
+   "100-cc0-sfx-2/sfx100v2_metal_hit_02.ogg",
+   0.45,
+   -0.3
+  ],
+  [
+   25.9,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.5,
+   0.3
+  ]
+ ],
+ "selo": "BATALHAS #1",
+ "mapa": [
+  [
+   0,
+   7.0
+  ],
+  [
+   2.0,
+   -1
+  ],
+  [
+   4.5,
+   0.5
+  ],
+  [
+   7.5,
+   4.0
+  ],
+  [
+   10.5,
+   7.5
+  ],
+  [
+   12.5,
+   9.5
+  ],
+  [
+   25.5,
+   6.5
+  ]
+ ],
+ "golpes_cena": [
+  [
+   0.5,
+   0.8
+  ],
+  [
+   2.0,
+   0.3
+  ],
+  [
+   2.5,
+   0.3
+  ],
+  [
+   3.0,
+   0.4
+  ],
+  [
+   4.0,
+   0.5
+  ],
+  [
+   6.0,
+   0.6
+  ],
+  [
+   7.0,
+   0.9
+  ],
+  [
+   7.5,
+   0.8
+  ],
+  [
+   8.5,
+   1.1
+  ],
+  [
+   9.5,
+   0.4
+  ],
+  [
+   13.0,
+   1.1
+  ],
+  [
+   13.5,
+   0.5
+  ],
+  [
+   14.0,
+   0.5
+  ],
+  [
+   14.5,
+   0.6
+  ],
+  [
+   15.0,
+   0.6
+  ],
+  [
+   17.0,
+   1.0
+  ],
+  [
+   18.5,
+   1.0
+  ],
+  [
+   19.5,
+   0.4
+  ],
+  [
+   22.0,
+   0.8
+  ]
+ ]
+}

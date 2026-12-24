@@ -2,6 +2,7 @@
 import math, os, random, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(AQUI, "..", "estilo_estampa"))
 import cv2, numpy as np
+from PIL import Image, ImageDraw
 from estampa import W, H, TINTA_FPS, cl, sm, sma, saida, mola, curva, tinge, fundo_px, fonte
 from estampa2 import Estampa2, ELIPSE
 import corpo as C
@@ -10,7 +11,7 @@ CREME, TINTA, AMA = (250, 240, 214), (12, 12, 22), (255, 208, 0); LUZ = np.array
 class Batalha(Estampa2):
     LEG_Y = 1600
     def __init__(s, cfg):
-        cfg = dict(cfg, figura="figuras/hercules.json"); super().__init__(cfg)
+        cfg = dict(cfg, figura="figuras/hercules.json"); super().__init__(cfg); s.golpes = cfg.get("golpes_cena", s.golpes); s.tg = 0.
 
     def raster(s, P, cam, f=1.):
         return C.rasteriza(C.camera(P, cam), W, H, s.nz2, LUZ)
@@ -64,7 +65,26 @@ class Batalha(Estampa2):
         if borda: cv2.polylines(im, [p], True, tinta, borda, cv2.LINE_AA, 4)
         cv2.fillPoly(im, [p], cor, cv2.LINE_AA, 4)
 
+    def cena_em(s, t):
+        """tempo do vídeo -> tempo da cena. "mapa" no config: [[início no vídeo, início na cena]]; cena < 0 = tela de escolha"""
+        m = s.c.get("mapa")
+        if not m: return t
+        a, b = [q for q in m if q[0] <= t + 1e-6][-1]; return b if b < 0 else b + t - a
+
+    def selo(s, im):
+        """número do episódio, discreto, no alto à esquerda"""
+        if not s.c.get("selo"): return
+        if not hasattr(s, "_selo"):
+            f = fonte("Archivo.ttf", 34, [900, 105]); w = int(f.getlength(s.c["selo"])) + 36; q = Image.new("RGB", (w, 58), (16, 14, 20)); d = ImageDraw.Draw(q); d.rectangle((0, 0, w - 1, 57), outline=CREME, width=3); d.text((18, 29), s.c["selo"], font=f, fill=AMA, anchor="lm"); s._selo = np.array(q)
+        h, w = s._selo.shape[:2]; im[44:44 + h, 48:48 + w] = s._selo
+
+    def letras_em(s, txt, t, e, x, y, entra):
+        m = s.tela_letras(txt, t, e, y, entra, None, .3); return cv2.warpAffine(m, np.float32([[1, 0, x - 540], [0, 1, 0]]), (W, H))
+
+    def fecha(s, im, t, e, pal, tecido=None): s.selo(im); return super().fecha(im, t, e, pal, tecido)
+
     def legenda(s, im, t, e, pal):
+        t = s.tg
         for g in s.c.get("legendas", []):
             if g["a"] <= t < g["b"]:
                 dt = t - g["a"]; k = 1 + .16 * math.exp(-dt * 14); q = s._leg(g["txt"], pal); h, w = q.shape[:2]; r = math.radians(-2.2); M = np.float32([[k * math.cos(r), k * math.sin(r), 0], [-k * math.sin(r), k * math.cos(r), 0]]); c = M[:, :2] @ [w / 2, h / 2]; Y = s.LEG_Y; M[:, 2] = [540 - c[0], Y - c[1]]
