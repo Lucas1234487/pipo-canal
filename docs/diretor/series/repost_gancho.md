@@ -18,3 +18,4 @@ Pedido do Lucas, 24/12 13:13: depois das festas, "repostar mudando o gancho". In
 | Seis meninos numa ilha, e ninguém virou bicho | 168 | 27,1% | segurou bem e quase não foi entregue |
 | Sua vó não sente o cheiro da própria casa | 133 | 28,1% | segurou bem e quase não foi entregue; ótimo para enviar à avó |
 | A voz da sua filha pedindo Pix pode ser falsa | 1.401 | 26,9% | 9 dos 12 envios do mês; serve de modelo e pede uma parte 2 |
+| Raio: 5 vezes mais quente que o Sol | saiu em 24/12 12h15, medir em 31/12 | medir | pedido do Lucas (24/12 13:19). A explosão só vem perto dos 11 s: a versão nova abre com ela. Sai a partir de 14/01/2027, com o corte dos 9,5 s já trocado (`testes/estilo_estampa/raio_v2.mp4` atual) |
