@@ -1,0 +1,593 @@
+{
+ "cena": "DuasForcas",
+ "figura": "figuras/hercules.json",
+ "dur": 24.0,
+ "fps": 30,
+ "bpm": 120,
+ "semente": 45,
+ "estouro": 17.0,
+ "n_pedras": 0,
+ "pedras": [
+  2.6,
+  8.6
+ ],
+ "golpes": [
+  [
+   3.5,
+   1.0
+  ],
+  [
+   8.5,
+   0.5
+  ],
+  [
+   9.0,
+   0.55
+  ],
+  [
+   9.5,
+   0.7
+  ],
+  [
+   10.5,
+   1.1
+  ],
+  [
+   14.5,
+   1.1
+  ],
+  [
+   17.0,
+   1.3
+  ],
+  [
+   19.0,
+   0.45
+  ],
+  [
+   20.0,
+   0.45
+  ],
+  [
+   21.0,
+   0.3
+  ],
+  [
+   22.0,
+   0.3
+  ]
+ ],
+ "atos": [
+  {
+   "nome": "luta",
+   "t": 0.0,
+   "palavra": "LUTA",
+   "paleta": "base",
+   "alt": 360,
+   "y": 250
+  },
+  {
+   "nome": "esmaga",
+   "t": 2.25,
+   "palavra": "GRAVIDADE",
+   "paleta": "azul",
+   "alt": 320,
+   "y": 240
+  },
+  {
+   "nome": "esquenta",
+   "t": 4.85,
+   "palavra": "15 MILHÕES",
+   "paleta": "fogo",
+   "alt": 300,
+   "y": 240
+  },
+  {
+   "nome": "funde",
+   "t": 7.75,
+   "palavra": "FUSÃO",
+   "paleta": "fogo",
+   "alt": 350,
+   "y": 250
+  },
+  {
+   "nome": "empurra",
+   "t": 10.1,
+   "palavra": "PRESSÃO",
+   "paleta": "fogo",
+   "alt": 340,
+   "y": 250
+  },
+  {
+   "nome": "esfria",
+   "t": 12.0,
+   "palavra": "ESFRIA",
+   "paleta": "azul",
+   "alt": 340,
+   "y": 250
+  },
+  {
+   "nome": "denovo",
+   "t": 13.95,
+   "palavra": "GRAVIDADE",
+   "paleta": "azul",
+   "alt": 320,
+   "y": 240
+  },
+  {
+   "nome": "silencio",
+   "t": 16.0,
+   "palavra": "",
+   "paleta": "breu",
+   "alt": 320,
+   "y": 240
+  },
+  {
+   "nome": "explode",
+   "t": 17.0,
+   "palavra": "EMPATE",
+   "paleta": "base",
+   "alt": 340,
+   "y": 250
+  },
+  {
+   "nome": "volta",
+   "t": 22.6,
+   "palavra": "LUTA",
+   "paleta": "base",
+   "alt": 360,
+   "y": 250
+  }
+ ],
+ "paletas": {
+  "base": {
+   "tecido": [
+    30,
+    50,
+    190
+   ],
+   "raio": [
+    22,
+    34,
+    140
+   ],
+   "palavra": [
+    255,
+    208,
+    0
+   ],
+   "eco": [
+    250,
+    240,
+    214
+   ],
+   "aura": [
+    [
+     14,
+     10,
+     22
+    ],
+    [
+     255,
+     208,
+     0
+    ],
+    [
+     250,
+     240,
+     214
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    10,
+    22
+   ],
+   "spot": [
+    255,
+    120,
+    0
+   ],
+   "pedra": [
+    250,
+    240,
+    214
+   ]
+  },
+  "azul": {
+   "tecido": [
+    32,
+    56,
+    200
+   ],
+   "raio": [
+    22,
+    36,
+    146
+   ],
+   "palavra": [
+    190,
+    226,
+    255
+   ],
+   "eco": [
+    92,
+    190,
+    255
+   ],
+   "aura": [
+    [
+     14,
+     10,
+     40
+    ],
+    [
+     70,
+     150,
+     255
+    ],
+    [
+     190,
+     226,
+     255
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    10,
+    22
+   ],
+   "spot": [
+    52,
+    96,
+    240
+   ],
+   "pedra": [
+    190,
+    226,
+    255
+   ]
+  },
+  "fogo": {
+   "tecido": [
+    236,
+    72,
+    16
+   ],
+   "raio": [
+    196,
+    36,
+    12
+   ],
+   "palavra": [
+    255,
+    226,
+    60
+   ],
+   "eco": [
+    14,
+    10,
+    22
+   ],
+   "aura": [
+    [
+     110,
+     8,
+     12
+    ],
+    [
+     255,
+     150,
+     0
+    ],
+    [
+     255,
+     226,
+     90
+    ]
+   ],
+   "papel": [
+    250,
+    240,
+    214
+   ],
+   "tinta": [
+    14,
+    10,
+    22
+   ],
+   "spot": [
+    240,
+    80,
+    10
+   ],
+   "pedra": [
+    255,
+    226,
+    90
+   ]
+  },
+  "breu": {
+   "tecido": [
+    7,
+    5,
+    12
+   ],
+   "raio": [
+    7,
+    5,
+    12
+   ],
+   "palavra": [
+    40,
+    30,
+    30
+   ],
+   "eco": [
+    40,
+    30,
+    30
+   ],
+   "aura": [
+    [
+     7,
+     5,
+     12
+    ],
+    [
+     7,
+     5,
+     12
+    ],
+    [
+     7,
+     5,
+     12
+    ]
+   ],
+   "papel": [
+    60,
+    50,
+    70
+   ],
+   "tinta": [
+    7,
+    5,
+    12
+   ],
+   "spot": [
+    34,
+    24,
+    30
+   ],
+   "pedra": [
+    60,
+    50,
+    70
+   ]
+  }
+ },
+ "voz": {
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+4%",
+  "pitch": "-4Hz",
+  "falas": [
+   {
+    "t": 0.03,
+    "text": "Tem uma luta dentro do Sol agora."
+   },
+   {
+    "t": 2.35,
+    "text": "A gravidade puxa tudo e esmaga o centro."
+   },
+   {
+    "t": 4.9,
+    "text": "Esmagado, ele esquenta: quinze milhões de graus."
+   },
+   {
+    "t": 7.85,
+    "text": "Núcleos se fundem e soltam energia."
+   },
+   {
+    "t": 10.15,
+    "text": "A pressão empurra de volta!"
+   },
+   {
+    "t": 12.05,
+    "text": "Só que o Sol incha e esfria, e a gravidade aperta de novo."
+   },
+   {
+    "t": 17.8,
+    "text": "Ninguém vence. Esse empate segura o Sol há quatro vírgula seis bilhões de anos."
+   },
+   {
+    "t": 23.0,
+    "text": "E continua:"
+   }
+  ]
+ },
+ "destaques": [
+  "luta",
+  "sol",
+  "gravidade",
+  "esmaga",
+  "esquenta",
+  "milhões",
+  "fundem",
+  "energia",
+  "pressão",
+  "empurra",
+  "esfria",
+  "aperta",
+  "empate",
+  "bilhões"
+ ],
+ "assinatura": "PIPOPOP  /  DUAS FORÇAS  /  DENTRO DO SOL",
+ "som": {
+  "raiz": 36.71,
+  "graus": [
+   0,
+   -4,
+   0,
+   1
+  ],
+  "riff": [
+   [
+    0,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    1.25,
+    3
+   ],
+   [
+    2,
+    -1
+   ],
+   [
+    2.75,
+    0
+   ],
+   [
+    3.25,
+    7
+   ]
+  ],
+  "secoes": [
+   [
+    0,
+    1
+   ],
+   [
+    2.0,
+    2
+   ],
+   [
+    3.5,
+    3
+   ],
+   [
+    5.0,
+    1
+   ],
+   [
+    7.0,
+    2
+   ],
+   [
+    8.5,
+    3
+   ],
+   [
+    12.0,
+    2
+   ],
+   [
+    14.5,
+    3
+   ],
+   [
+    17,
+    3
+   ],
+   [
+    20.0,
+    2
+   ],
+   [
+    22.5,
+    1
+   ]
+  ],
+  "silencios": [
+   [
+    3.3,
+    3.5
+   ],
+   [
+    14.3,
+    14.5
+   ],
+   [
+    16.0,
+    17.0
+   ]
+  ],
+  "picotes": [
+   [
+    7.0,
+    8.0
+   ],
+   [
+    15.0,
+    16.0
+   ]
+  ]
+ },
+ "efeitos": [
+  [
+   3.3,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.5,
+   -0.3
+  ],
+  [
+   8.38,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.3,
+   0.3
+  ],
+  [
+   8.88,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.3,
+   0.3
+  ],
+  [
+   9.38,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.35,
+   0.3
+  ],
+  [
+   10.34,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.55,
+   0.2
+  ],
+  [
+   14.32,
+   "air-whoosh/whoosh_1passada.ogg",
+   0.55,
+   -0.3
+  ],
+  [
+   10.5,
+   "fire-crackling/fire-1.wav",
+   0.35,
+   0.2,
+   1.8
+  ],
+  [
+   5.0,
+   "fire-crackling/fire-1.wav",
+   0.22,
+   0.3,
+   2.8
+  ]
+ ]
+}

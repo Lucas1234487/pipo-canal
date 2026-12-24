@@ -45,3 +45,16 @@ Fatos (lidos na página em 24/12/2026):
 - ninguém nunca viu o encontro: AMNH (mesma página) e https://www.amnh.org/explore/videos/exhibits/the-squid-and-the-whale-evidence-for-an-epic-encounter. As duas são do mesmo museu; uma busca por filmagem de 2025 e 2026 não achou registro.
 - a cena da luta é ilustração.
 Obras: cachalote, Wellcome Collection V0021599, Public Domain Mark (https://wellcomecollection.org/works/butfpab8); lula e bico, pranchas XX e XVIII de A. E. Verrill, 1879, Internet Archive cephalopodsofnor01verr, marcado NOT_IN_COPYRIGHT. Braços da lula, ventosas e marcas na pele são desenho nosso por código.
+
+Aviso (24/12): o Lucas reprovou o confronto cachalote x lula, por falta de conteúdo e de luta. Não usar nem publicar.
+
+## duas_forcas.mp4 (gravidade x pressão dentro do Sol, 24 s)
+`python3 render.py config_duas_forcas.json duas_forcas.mp4 1` (cerca de 15 min com a máquina dividida). `boneco.py` corta a gravura em partes com eixo próprio (clava, braços, cabeça, tronco; ver `figuras/*_partes.json`), e a luta está nas tabelas `BRIGA_G`, `BRIGA_P` e `ATAQUES` de `duas_forcas.py`.
+Cada golpe é um passo do ciclo: a gravidade esmaga (o espaço afunda e puxa tudo) > o centro esquenta > núcleos se fundem (três socos) > a pressão empurra (ondas de calor) > o Sol incha e esfria > a gravidade aperta de novo > pausa escura > empate. Clarões: até 3 por segundo em 25% da tela, no limite.
+Fatos (lidos na página em 24/12/2026):
+- gravidade para dentro, pressão do gás para fora, equilíbrio em cada ponto: OpenStax Astronomy 2e, https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory
+- centro a 15 milhões °C, e a fusão cria a pressão que impede o colapso: NASA, https://science.nasa.gov/sun/facts
+- se incha, esfria e a fusão cai; se contrai, esquenta e a fusão sobe: Ohio State, https://www.astronomy.ohio-state.edu/~pogge/Ast162/Unit2/energy.html
+- cerca de 4,6 bilhões de anos: ESA, https://www.esa.int/Science_Exploration/Space_Science/The_Sun, e Planetary Society, https://www.planetary.org/worlds/the-sun. A NASA arredonda para 4,5.
+- a luta com inchaço grande é ilustração: no Sol real o ajuste é pequeno e contínuo. A malha é imagem da gravidade, não desenho em escala.
+Obras (domínio público na API do Art Institute of Chicago): "Hercules Killing Cacus", Hendrick Goltzius, 1588 (id 6135); "Hercules on the Pyre", Gabriel Salmon, c. 1528 (id 20488). Só o busto foi usado.
