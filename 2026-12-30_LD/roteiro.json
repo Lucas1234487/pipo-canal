@@ -1,0 +1,556 @@
+{
+ "lang": "pt",
+ "formato": "16:9",
+ "tipo_longo": "dark",
+ "formato_longo": "L-ENSAIO",
+ "voz": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "pitch": "-3Hz",
+ "voz_motivo": "narrador fixo do canal; mesma leitura aprovada no longo de 27/12",
+ "lead": 0.12,
+ "trim": true,
+ "tema": "Ano-Novo, calendários e a linha da data",
+ "titulo": "Por que o mundo não faz Ano-Novo no mesmo dia?",
+ "hashtags": [
+  "#PipoPop",
+  "#AnoNovo",
+  "#Curiosidades",
+  "#História",
+  "#Geografia"
+ ],
+ "estilo": "curta_midia_real",
+ "estilo_motivo": "quarta dark (LD): imagem e vídeo reais em tratamento escuro, com 3 lutas nossas em estilo estampa",
+ "cuidados": "2019 é pelo calendário etíope, sem sugerir atraso; três datas contam só lugares habitados; Kiribati cortou o dia só nas ilhas do leste",
+ "pauta": {
+  "tema": "Por que o mundo não faz Ano-Novo no mesmo dia",
+  "genero": "everyday-things-history",
+  "tendencia": {
+   "fonte": "semana da virada; tema e ganchos aprovados pelo Lucas (docs/diretor/aval/semana_2026-12-30.md)",
+   "sinal": "semana da virada do ano"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 1,
+   "nome": 2,
+   "bar": 2,
+   "virada": 2
+  }
+ },
+ "contrato_longo": {
+  "genero": "everyday-things-history",
+  "tipo": "dark",
+  "capitulos_ligados": true,
+  "short_origem": null,
+  "promessa_0_10": "um país que ainda está em 2019",
+  "loop_grande": "Quem decide que dia é hoje?",
+  "pipo_trama": "ao fundo das três lutas, tentando comemorar o Ano-Novo dela na hora certa; sem fala",
+  "narrador": "pt-BR-AntonioNeural",
+  "proximo_longo": "Por que a gente faz promessa no Ano-Novo?"
+ },
+ "pra_quem_manda": "quem acha que o mundo inteiro vira o ano junto",
+ "tela_final": {
+  "pt": "E por que a gente faz promessa justo nessa noite?"
+ },
+ "comentario_fixado": "Que dia você apagaria do calendário?",
+ "palavras_pt": 1322,
+ "fala_fb": "Se você gostou, siga o PipoPop. E conte nos comentários: que dia você apagaria do calendário?",
+ "lines": [
+  {
+   "text": "Existe um país que ainda está em dois mil e dezenove.",
+   "pause": 0.3,
+   "cap": 0,
+   "trecho": "C0T1"
+  },
+  {
+   "text": "É a Etiópia. E ninguém lá está atrasado. O calendário é que é outro.",
+   "pause": 0.3,
+   "cap": 0,
+   "trecho": "C0T2"
+  },
+  {
+   "text": "Os dois contam os anos a partir de Jesus. Mas cada um calculou uma data, e a conta etíope dá sete ou oito anos a menos.",
+   "pause": 0.3,
+   "cap": 0,
+   "trecho": "C0T3"
+  },
+  {
+   "text": "O nosso ataca com doze meses desiguais: trinta e um, vinte e oito, trinta.",
+   "pause": 0.25,
+   "cap": 0,
+   "trecho": "C0T4"
+  },
+  {
+   "text": "O etíope responde com doze meses iguais, de trinta dias. E guarda um golpe.",
+   "pause": 1.05,
+   "cap": 0,
+   "trecho": "C0T5"
+  },
+  {
+   "text": "O mês treze. Ele tem só cinco dias. Às vezes, seis.",
+   "pause": 0.35,
+   "cap": 0,
+   "trecho": "C0T6"
+  },
+  {
+   "text": "Some tudo, e dá empate: trezentos e sessenta e cinco dias pra cada lado.",
+   "pause": 0.35,
+   "cap": 0,
+   "trecho": "C0T7"
+  },
+  {
+   "text": "O mesmo planeta, o mesmo Sol, e dois anos valendo ao mesmo tempo.",
+   "pause": 0.9,
+   "cap": 0,
+   "trecho": "C0T8"
+  },
+  {
+   "text": "Nesta semana, bilhões de pessoas vão contar de dez até zero. Parece que o mundo inteiro vira a página junto.",
+   "pause": 0.5,
+   "cap": 0,
+   "trecho": "C0T9"
+  },
+  {
+   "text": "Não vira. Tem lugar onde o ano é outro. Tem lugar onde o dia é outro. E já teve país em que o dia simplesmente não veio.",
+   "pause": 0.6,
+   "cap": 0,
+   "trecho": "C0T10"
+  },
+  {
+   "text": "Então, quem decide que dia é hoje?",
+   "pause": 4.0,
+   "cap": 0,
+   "trecho": "C0T11"
+  },
+  {
+   "text": "Comece pelo ano. Em onze de setembro de dois mil e vinte e seis, uma sexta-feira, a Etiópia entrou em dois mil e dezenove.",
+   "pause": 0.5,
+   "cap": 1,
+   "trecho": "C1T1",
+   "tela": {
+    "pt": "11 de setembro de 2026",
+    "sub": "1º dia de 2019 na Etiópia"
+   }
+  },
+  {
+   "text": "Naquele mesmo dia, quando o Sol se pôs, começou outro ano-novo. O judaico. Ano cinco mil setecentos e oitenta e sete.",
+   "pause": 0.5,
+   "cap": 1,
+   "trecho": "C1T2",
+   "tela": {
+    "pt": "5787",
+    "sub": "ano-novo judaico, ao pôr do sol"
+   }
+  },
+  {
+   "text": "Dois anos-novos no mesmo dia, com quase quatro mil anos de diferença na conta.",
+   "pause": 0.6,
+   "cap": 1,
+   "trecho": "C1T3"
+  },
+  {
+   "text": "O ano-novo chinês vem em seis de fevereiro. Ele espera a Lua nova, e por isso muda de data todo ano, entre janeiro e fevereiro.",
+   "pause": 0.5,
+   "cap": 1,
+   "trecho": "C1T4",
+   "tela": {
+    "pt": "6 de fevereiro de 2027",
+    "sub": "ano-novo chinês"
+   }
+  },
+  {
+   "text": "E o islâmico segue só a Lua. O ano tem uns trezentos e cinquenta e quatro dias, onze a menos que o nosso.",
+   "pause": 0.45,
+   "cap": 1,
+   "trecho": "C1T5",
+   "tela": {
+    "pt": "354 dias"
+   }
+  },
+  {
+   "text": "Então, a cada ano, ele chega onze dias mais cedo. Uma pessoa que vive bastante vê esse ano-novo passar por todas as estações.",
+   "pause": 0.6,
+   "cap": 1,
+   "trecho": "C1T6"
+  },
+  {
+   "text": "Ninguém errou a conta. Uns olharam pro Sol. Outros, pra Lua. Outros tentaram agradar aos dois.",
+   "pause": 0.5,
+   "cap": 1,
+   "trecho": "C1T7"
+  },
+  {
+   "text": "E o nosso primeiro de janeiro nem no céu está: foi escolha de Roma, como a gente contou no domingo.",
+   "pause": 0.6,
+   "cap": 1,
+   "trecho": "C1T8"
+  },
+  {
+   "text": "Tudo bem. O ano é um combinado. Mas o dia, não. O dia é o Sol que faz. Nasceu, é hoje. Certo?",
+   "pause": 0.6,
+   "cap": 1,
+   "trecho": "C1T9"
+  },
+  {
+   "text": "Em mil quinhentos e vinte e dois, dezoito homens descobriram que não.",
+   "pause": 4.0,
+   "cap": 1,
+   "trecho": "C1T10"
+  },
+  {
+   "text": "Eles eram o que restava da viagem de Fernão de Magalhães. Tinham saído da Espanha uns duzentos e setenta.",
+   "pause": 0.5,
+   "cap": 2,
+   "trecho": "C2T1",
+   "tela": {
+    "pt": "1522",
+    "sub": "a primeira volta ao mundo"
+   }
+  },
+  {
+   "text": "Quase três anos depois, com um navio só, eles param nas ilhas de Cabo Verde pra buscar comida.",
+   "pause": 0.5,
+   "cap": 2,
+   "trecho": "C2T2"
+  },
+  {
+   "text": "A bordo, um homem chamado Antonio Pigafetta tinha anotado cada dia da viagem. Sem pular nenhum. Pelo diário, era quarta-feira.",
+   "pause": 0.5,
+   "cap": 2,
+   "trecho": "C2T3",
+   "tela": {
+    "pt": "Antonio Pigafetta",
+    "sub": "o diário dizia: quarta-feira"
+   }
+  },
+  {
+   "text": "Em terra, responderam: hoje é quinta.",
+   "pause": 1.1,
+   "cap": 2,
+   "trecho": "C2T4"
+  },
+  {
+   "text": "Ninguém tinha esquecido nada. O diário estava certo. E a ilha também.",
+   "pause": 0.6,
+   "cap": 2,
+   "trecho": "C2T5"
+  },
+  {
+   "text": "Eles navegaram sempre pro oeste, fugindo do nascer do Sol. Cada dia a bordo durava alguns minutos a mais.",
+   "pause": 0.5,
+   "cap": 2,
+   "trecho": "C2T6"
+  },
+  {
+   "text": "De minuto em minuto, a volta inteira engoliu um dia. Eles viram o Sol nascer uma vez a menos do que quem ficou em casa.",
+   "pause": 0.7,
+   "cap": 2,
+   "trecho": "C2T7"
+  },
+  {
+   "text": "Isso vale pra qualquer volta ao mundo. Em algum lugar do caminho, é preciso trocar de data. Alguém ia ter que riscar uma linha.",
+   "pause": 0.5,
+   "cap": 2,
+   "trecho": "C2T8"
+  },
+  {
+   "text": "Só que ninguém queria essa linha passando no próprio quintal.",
+   "pause": 4.0,
+   "cap": 2,
+   "trecho": "C2T9"
+  },
+  {
+   "text": "Em mil oitocentos e oitenta e quatro, representantes de vários países se reuniram em Washington pra acertar os mapas e os relógios.",
+   "pause": 0.45,
+   "cap": 3,
+   "trecho": "C3T1",
+   "tela": {
+    "pt": "1884",
+    "sub": "Conferência do Meridiano, Washington"
+   }
+  },
+  {
+   "text": "O marco zero ficou em Greenwich, na Inglaterra. Do outro lado do mundo, sobrou o meio do Pacífico, quase só água.",
+   "pause": 0.45,
+   "cap": 3,
+   "trecho": "C3T2"
+  },
+  {
+   "text": "É por ali que passa a linha da data. De um lado, é hoje. Do outro, ainda é ontem.",
+   "pause": 0.5,
+   "cap": 3,
+   "trecho": "C3T3"
+  },
+  {
+   "text": "E aqui vem a parte estranha. Nenhum tratado diz onde ela fica. Nenhuma lei internacional.",
+   "pause": 0.5,
+   "cap": 3,
+   "trecho": "C3T4",
+   "tela": {
+    "pt": "Nenhum tratado"
+   }
+  },
+  {
+   "text": "Cada país escolhe a data do seu território. A linha do mapa só desenha o resultado. Por isso ela é toda torta.",
+   "pause": 0.6,
+   "cap": 3,
+   "trecho": "C3T5"
+  },
+  {
+   "text": "E tem país que já trocou de lado. As Filipinas contavam os dias junto com a América, por causa do comércio com o México.",
+   "pause": 0.45,
+   "cap": 3,
+   "trecho": "C3T6"
+  },
+  {
+   "text": "Quando os negócios viraram pra Ásia, o governador mandou apagar um dia. Trinta e um de dezembro de mil oitocentos e quarenta e quatro.",
+   "pause": 0.5,
+   "cap": 3,
+   "trecho": "C3T7",
+   "tela": {
+    "pt": "31 de dezembro de 1844",
+    "sub": "não existiu nas Filipinas"
+   }
+  },
+  {
+   "text": "Justo a véspera de Ano-Novo.",
+   "pause": 0.8,
+   "cap": 3,
+   "trecho": "C3T8"
+  },
+  {
+   "text": "Um século e meio depois, foi a vez de Kiribati, um país feito de ilhas espalhadas pelo Pacífico.",
+   "pause": 0.45,
+   "cap": 3,
+   "trecho": "C3T9",
+   "tela": {
+    "pt": "Kiribati",
+    "sub": "1994"
+   }
+  },
+  {
+   "text": "A linha cortava o país em dois. Metade vivia hoje, metade vivia ontem. O governo só conseguia falar com as ilhas do leste quatro dias por semana.",
+   "pause": 0.5,
+   "cap": 3,
+   "trecho": "C3T10"
+  },
+  {
+   "text": "A saída foi a mesma. Nas ilhas do leste, o dia trinta e um de dezembro de mil novecentos e noventa e quatro foi cortado.",
+   "pause": 0.5,
+   "cap": 3,
+   "trecho": "C3T11"
+  },
+  {
+   "text": "E a linha ganhou uma barriga enorme no mapa. Dentro dela está Kiritimati, a primeira ilha habitada a entrar em cada ano novo.",
+   "pause": 0.6,
+   "cap": 3,
+   "trecho": "C3T12"
+  },
+  {
+   "text": "Mas nenhum desses cortes foi tão recente, nem tão bem registrado, quanto o de um país vizinho.",
+   "pause": 4.0,
+   "cap": 3,
+   "trecho": "C3T13"
+  },
+  {
+   "text": "Um país inteiro dormiu na quinta e acordou no sábado.",
+   "pause": 0.3,
+   "cap": 4,
+   "trecho": "C4T1"
+  },
+  {
+   "text": "Foi em Samoa, no Pacífico, no fim de dois mil e onze.",
+   "pause": 0.3,
+   "cap": 4,
+   "trecho": "C4T2"
+  },
+  {
+   "text": "A linha que separa os dias deixava Samoa de um lado e os maiores parceiros dela do outro. Era sexta em Samoa, já era sábado na Nova Zelândia.",
+   "pause": 0.3,
+   "cap": 4,
+   "trecho": "C4T3"
+  },
+  {
+   "text": "O primeiro-ministro fez a conta: dois dias de negócio perdidos, toda semana.",
+   "pause": 0.35,
+   "cap": 4,
+   "trecho": "C4T4"
+  },
+  {
+   "text": "Então Samoa mudou a linha de lugar. E, pra linha passar, um dia tinha que cair.",
+   "pause": 1.05,
+   "cap": 4,
+   "trecho": "C4T5"
+  },
+  {
+   "text": "Meia-noite. A sexta-feira, trinta de dezembro, nunca chegou.",
+   "pause": 0.45,
+   "cap": 4,
+   "trecho": "C4T6"
+  },
+  {
+   "text": "Depois da quinta, veio o sábado. E quem ia trabalhar na sexta? Recebeu o dia mesmo assim.",
+   "pause": 0.9,
+   "cap": 4,
+   "trecho": "C4T7"
+  },
+  {
+   "text": "E não foi a primeira vez. Em mil oitocentos e noventa e dois, comerciantes americanos tinham convencido Samoa a ir pro lado oposto.",
+   "pause": 0.45,
+   "cap": 4,
+   "trecho": "C4T8",
+   "tela": {
+    "pt": "1892",
+    "sub": "a primeira troca"
+   }
+  },
+  {
+   "text": "Daquela vez, sobrou um dia. O país viveu o quatro de julho duas vezes, a festa da independência dos Estados Unidos.",
+   "pause": 0.5,
+   "cap": 4,
+   "trecho": "C4T9",
+   "tela": {
+    "pt": "4 de julho, duas vezes"
+   }
+  },
+  {
+   "text": "A conta levou cento e dezenove anos pra fechar. Um dia a mais em mil oitocentos e noventa e dois. Um dia a menos em dois mil e onze.",
+   "pause": 0.6,
+   "cap": 4,
+   "trecho": "C4T10"
+  },
+  {
+   "text": "Ali do lado, a Samoa Americana não mudou. As ilhas são vizinhas, e uma está sempre um dia atrás da outra.",
+   "pause": 0.5,
+   "cap": 4,
+   "trecho": "C4T11"
+  },
+  {
+   "text": "E é essa vizinhança que cria o momento mais esquisito do planeta. Ele acontece todo dia. Hoje também aconteceu.",
+   "pause": 4.0,
+   "cap": 4,
+   "trecho": "C4T12"
+  },
+  {
+   "text": "Todo dia, a Terra tem três datas ao mesmo tempo.",
+   "pause": 0.3,
+   "cap": 5,
+   "trecho": "C5T1"
+  },
+  {
+   "text": "Contando só onde mora gente, dura uma hora: das sete às oito da manhã, em Brasília.",
+   "pause": 0.3,
+   "cap": 5,
+   "trecho": "C5T2"
+  },
+  {
+   "text": "Numa ponta, o Amanhã já nasceu. Em Kiritimati, no Pacífico, passou da meia-noite.",
+   "pause": 0.3,
+   "cap": 5,
+   "trecho": "C5T3"
+  },
+  {
+   "text": "Na outra ponta, o Ontem se segura. Na Samoa Americana, ainda são onze da noite.",
+   "pause": 0.3,
+   "cap": 5,
+   "trecho": "C5T4"
+  },
+  {
+   "text": "E, no meio, o Hoje aguenta quase o planeta inteiro.",
+   "pause": 1.05,
+   "cap": 5,
+   "trecho": "C5T5"
+  },
+  {
+   "text": "Às oito, o último relógio vira. E o Ontem cai.",
+   "pause": 0.4,
+   "cap": 5,
+   "trecho": "C5T6"
+  },
+  {
+   "text": "Amanhã, às sete, a briga recomeça. Só que o Hoje vai ser o Ontem.",
+   "pause": 0.9,
+   "cap": 5,
+   "trecho": "C5T7"
+  },
+  {
+   "text": "É por isso que o Ano-Novo não é um instante. É uma onda.",
+   "pause": 0.5,
+   "cap": 5,
+   "trecho": "C5T8"
+  },
+  {
+   "text": "No dia trinta e um, ela começa em Kiritimati, quando em Brasília ainda são sete da manhã.",
+   "pause": 0.45,
+   "cap": 5,
+   "trecho": "C5T9",
+   "tela": {
+    "pt": "7h em Brasília",
+    "sub": "meia-noite em Kiritimati"
+   }
+  },
+  {
+   "text": "Passa por Samoa, pela Austrália, pela Ásia, pela África, pela Europa. Atravessa o Atlântico e chega aqui.",
+   "pause": 0.45,
+   "cap": 5,
+   "trecho": "C5T10"
+  },
+  {
+   "text": "E só termina na Samoa Americana, às oito da manhã do dia primeiro, no nosso horário. Uma meia-noite que leva vinte e cinco horas pra dar a volta.",
+   "pause": 4.0,
+   "cap": 5,
+   "trecho": "C5T11",
+   "tela": {
+    "pt": "25 horas",
+    "sub": "a virada em volta do mundo"
+   }
+  },
+  {
+   "text": "Então, quem decide que dia é hoje?",
+   "pause": 0.7,
+   "cap": 6,
+   "trecho": "C6T1"
+  },
+  {
+   "text": "O Sol decide quando clareia. A Lua decide a maré. O nome do dia, não. Esse, fomos nós que demos.",
+   "pause": 0.6,
+   "cap": 6,
+   "trecho": "C6T2"
+  },
+  {
+   "text": "Foi um governador de olho no comércio. Um país cansado de viver partido em dois. Um primeiro-ministro que fez uma conta. E uma igreja que guardou a própria contagem por séculos.",
+   "pause": 0.7,
+   "cap": 6,
+   "trecho": "C6T3"
+  },
+  {
+   "text": "Quando os fogos subirem aqui, na Etiópia vai ser um dia comum. Vinte e três do quarto mês de dois mil e dezenove. Eles já fizeram a festa deles.",
+   "pause": 0.7,
+   "cap": 6,
+   "trecho": "C6T4"
+  },
+  {
+   "text": "E isso não estraga a virada. Talvez até explique por que ela é bonita. O céu não obriga ninguém a recomeçar.",
+   "pause": 0.6,
+   "cap": 6,
+   "trecho": "C6T5"
+  },
+  {
+   "text": "A gente combina uma noite, olha pro mesmo relógio e recomeça porque quer.",
+   "pause": 2.4,
+   "cap": 6,
+   "trecho": "C6T6"
+  },
+  {
+   "text": "E por que a gente faz promessa justo nessa noite? Essa é a história de sexta.",
+   "pause": 1.2,
+   "cap": 6,
+   "trecho": "C6T7"
+  },
+  {
+   "text": "Se você gostou, curta o vídeo e siga o PipoPop. E conte nos comentários: que dia você apagaria do calendário?",
+   "pause": 0.4,
+   "cap": 6,
+   "trecho": "C6T8"
+  }
+ ]
+}
