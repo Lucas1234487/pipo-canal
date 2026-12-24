@@ -23,13 +23,16 @@ def som():
         r=subprocess.run(['ffmpeg','-hide_banner','-i',n+'_cru.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; j=json.loads(r[r.rindex('{'):r.rindex('}')+1]); gan=min(-14-float(j['input_i']),12)
         subprocess.run(['ffmpeg','-v','error','-y','-i',n+'_cru.wav','-af',f'volume={gan}dB,alimiter=limit=.87:level=false','-ar','48000',n+'.wav'],check=True); v.append(gan)
     json.dump(T,open(W+'/tempos.json','w')); print('som',T['abre'],[(w,round(x,2)) for w,x,_ in T['palavras']],v)
+def abre445(A,j,n):   # o 445 ja enorme no quadro 0: plano assentado do corredor (7139 a 7164, ida e volta), aproximado no 2D e recuando
+    k=j%50; f=7139+(k if k<=25 else 50-k); im=A.quadro(f,'v'); u=j/(n-1); z=1.62-.30*(1-(1-u)**2.2)+.10*max(0,1-j/5); M=np.float32([[z,0,540-540*z],[0,z,880-CY*z]]); return A.grao_v(cv2.warpAffine(im,M,(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT),j)
+CY=960
 def video():
     import filme_anim as A; T=json.load(open(W+'/tempos.json')); a,b=C['corpo']; fa,fb_=C['abre'][1]; n=T['abre']
     ent=lambda p:subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','720x1280','-r','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','12','-preset','fast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',p],stdin=subprocess.PIPE)
     if not os.path.exists(W+'/corpo.ok'):
         e=ent(W+'/corpo.mp4'); red=lambda im:cv2.resize(im,(720,1280),interpolation=cv2.INTER_AREA).tobytes(); L0=A.R.LEG[:]
         for j in range(n):   # abertura: trecho mais forte, com legenda propria
-            f=min(fb_-1,fa+j); im=A.grao_v(A.quadro(f,'v'),f+j); A.R.cola(im,A.R.mem('ab',lambda:A.leg_v(C['abre'][0],C.get('y_abre',1450))),min(1,(j+1)/4)); e.stdin.write(red(im))
+            f=min(fb_-1,fa+j); im=A.grao_v(A.quadro(f,'v'),f+j) if Q=='k1' else abre445(A,j,n); A.R.cola(im,A.R.mem('ab',lambda:A.leg_v(C['abre'][0],C.get('y_abre',1450))),1 if Q=='k4' else min(1,(j+1)/4)); e.stdin.write(red(im))
         for f in range(a,b): e.stdin.write(red(A.pronto_v(f)))
         e.stdin.close(); assert e.wait()==0; open(W+'/corpo.ok','w').close()
     sys.path.insert(0,REPO+'/kit2d'); import cena_final_v2 as F

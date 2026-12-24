@@ -17,15 +17,15 @@ def cru(f,fmt):
 def brilho(a):   # halo quente em volta da chama, feito em 1/4
     H,W=a.shape[:2]; q=cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA); q=cv2.subtract(q,(150,150,150,0)); g=cv2.addWeighted(cv2.GaussianBlur(q,(0,0),7),.55,cv2.GaussianBlur(q,(0,0),34),.95,0); g=cv2.multiply(g,(1.0,.72,.42,0),scale=1.15); return cv2.add(a,cv2.resize(g,(W,H),interpolation=cv2.INTER_LINEAR))
 def quadro(f,fmt):
-    a=brilho(cru(f,fmt)); p=de(f); f0=PL[p][0]
-    if p not in SECO and f-f0<R.XF and f0 not in(0,6465): b=brilho(cru(f0-1,fmt)); a=cv2.addWeighted(a,(f-f0+1)/(R.XF+1),b,1-(f-f0+1)/(R.XF+1),0)
+    p=de(f); f0=PL[p][0]; lz=lambda g:cru(g,fmt) if de(g)=='gnomon' else brilho(cru(g,fmt)); a=lz(f)   # sol aberto nao leva halo de vela
+    if p not in SECO and f-f0<R.XF and f0 not in(0,6465): b=lz(f0-1); a=cv2.addWeighted(a,(f-f0+1)/(R.XF+1),b,1-(f-f0+1)/(R.XF+1),0)
     a=R.trata(a,LP.get(p,LT),.92,VH if fmt=='h' else VV); return a
 def grao_v(a,f):
     p,n=R.GR[(f//2)%8]; p=np.vstack([p[:,:1080]]*3)[:1920]; n=np.vstack([n[:,:1080]]*3)[:1920]; return cv2.subtract(cv2.add(a,cv2.merge([p]*3)),cv2.merge([n]*3))
 SUB445=(237.9,238.80)
 def sub_im(W,H,y,s): return R.camada(lambda d:d.text((W/2,y),'o ano mais longo da história',font=R.corm(s,500,True),fill=R.COR+(235,),anchor='ms'),W,H,.8)
-FX=(.68*np.exp(-((np.arange(1920)-1535)/95.)**4)).astype(np.float32)[:,None,None]   # faixa escura suave atras da legenda, so na parede cheia
-YV=dict(vazio=620,parede=1500)   # nas cenas da parede a legenda mora no vazio do meio
+FX=(.68*np.exp(-((np.arange(1920)-1535)/95.)**4)).astype(np.float32)[:,None,None]   # faixa escura suave atras da legenda, forca por plano em FF
+FF=dict(parede=1,gnomon=.8,porta=.75,voo=.75,vela=.7,dia7=.7,dia10=.7,janela=.6); YV=dict(vazio=620,parede=1500,janela=1500)   # nas cenas da parede a legenda mora no vazio do meio
 LV=dict(mesa4=(440,600),mesa15=(440,600))   # centro e largura: a vela fica a direita
 def leg_v(t,y=1450,cx=540,mx=800):
     f=ImageFont.truetype(R.FD+'Lato-Regular.ttf',56); ls=[]; cur=''
@@ -41,7 +41,7 @@ def pronto_v(f):
     t=f/FPS; a=grao_v(quadro(f,'v'),f)
     if 237.6<=t<PL['voo'][1]/30: R.cola(a,R.mem('subv',lambda:sub_im(1080,1920,1290,58)),min(1,(t-237.6)/.4))
     for x,y,s in R.LEG:
-        if x<=t<y and de(f)=='parede': b=FX[1330:1740]; a[1330:1740]=(a[1330:1740]*(1-b*min(1,(t-x)/.2,(y-t)/.2))).astype(np.uint8)
+        if x<=t<y and de(f) in FF: y0=YV.get(de(f),1450)-170; b=FX[1330:1740]*FF[de(f)]; a[y0:y0+410]=(a[y0:y0+410]*(1-b*min(1,(t-x)/.2,(y-t)/.2))).astype(np.uint8)
         if x<=t<y: R.cola(a,R.mem('v'+de(f)+s,lambda:leg_v(s,YV.get(de(f),1450),*LV.get(de(f),(540,800)))),min(1,(t-x)/.12+.2)); break
     return a
 def real(f0,n):   # quadros do filme pronto
