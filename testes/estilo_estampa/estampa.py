@@ -299,7 +299,7 @@ class Estampa:
         pw = e["pw"]
         if pw < .02: return
         q = 4; h, w = H // q, W // q; m = cv2.resize(sil, (w, h), interpolation=cv2.INTER_AREA); m = cv2.copyMakeBorder(m, 60, 60, 60, 60, cv2.BORDER_REPLICATE if e["cam"][0] > 1.5 else cv2.BORDER_CONSTANT)
-        D = cv2.distanceTransform((m < 128).astype(np.uint8), cv2.DIST_L2, 5)[60:-60, 60:-60]; tt = int(t * TINTA_FPS) / TINTA_FPS
+        D = cv2.distanceTransform((m < 128).astype(np.uint8), cv2.DIST_L2, 5)[60:-60, 60:-60]; D = np.minimum(D, 4000); tt = int(t * TINTA_FPS) / TINTA_FPS
         y, x = np.mgrid[0:h, 0:w].astype(np.float32); z = e["cam"][0]
         lado = (x - w / 2) * .10
         n1 = cv2.remap(s.nz, (x * 1.5 / z ** .5) % 512, (y * .8 / z ** .5 + tt * 512 * round(s.T / 2) / s.T) % 512, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)

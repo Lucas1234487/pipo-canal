@@ -1,0 +1,26 @@
+{"cena":"Confronto","figura":"figuras/hercules.json","dur":16.0,"fps":30,"bpm":120,"semente":21,"estouro":11.0,"n_pedras":0,
+"golpes":[[2.0,0.9],[4.0,0.9],[6.0,0.6],[7.0,0.3],[8.5,0.6],[11.0,1.3],[12.0,1.0],[13.0,0.5]],
+"atos":[
+{"nome":"nadar","t":0.0,"palavra":"NINGUÉM","y":300,"alt":300,"paleta":"abismo"},
+{"nome":"cacha","t":2.0,"palavra":"CACHALOTE","y":300,"alt":330,"paleta":"baleia"},
+{"nome":"lula","t":4.0,"palavra":"CACHALOTE","y":235,"alt":230,"palavra2":"LULA","y2":1690,"paleta":"baleia"},
+{"nome":"pele","t":6.0,"palavra":"VENTOSAS","y":290,"alt":300,"paleta":"pele"},
+{"nome":"bico","t":8.5,"palavra":"BICOS","y":320,"alt":380,"paleta":"ouro"},
+{"nome":"silencio","t":10.25,"palavra":"","paleta":"breu1"},
+{"nome":"explode","t":11.0,"palavra":"JANTAR","antes":"CHOQUE","y":300,"alt":380,"paleta":"clarao"},
+{"nome":"volta","t":14.0,"palavra":"NINGUÉM","y":300,"alt":300,"paleta":"abismo"}],
+"paletas":{
+"abismo":{"tecido":[6,24,42],"raio":[10,42,64],"palavra":[250,240,214],"eco":[0,214,190],"aura":[[0,96,120],[0,214,190],[250,240,214]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[0,150,160],"spot_l":[232,58,28],"pedra":[250,240,214]},
+"baleia":{"tecido":[0,150,156],"raio":[0,112,124],"palavra":[255,208,0],"eco":[8,12,22],"aura":[[8,12,22],[255,208,0],[255,230,110]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[0,120,140],"spot_l":[232,58,28],"pedra":[250,240,214]},
+"fogo":{"tecido":[226,50,24],"raio":[184,24,16],"palavra":[250,240,214],"eco":[8,12,22],"aura":[[8,12,22],[255,208,0],[250,240,214]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[232,58,28],"pedra":[250,240,214]},
+"pele":{"tecido":[226,50,24],"raio":[184,24,16],"palavra":[255,208,0],"eco":[8,12,22],"aura":[[8,12,22],[255,208,0],[250,240,214]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[0,140,150],"pedra":[250,240,214]},
+"ouro":{"tecido":[255,196,0],"raio":[255,150,0],"palavra":[250,240,214],"eco":[8,12,22],"aura":[[8,12,22],[0,190,180],[250,240,214]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[0,140,150],"pedra":[250,240,214]},
+"breu1":{"tecido":[5,10,18],"raio":[5,10,18],"palavra":[40,50,60],"eco":[40,50,60],"aura":[[5,10,18],[5,10,18],[5,10,18]],"papel":[34,58,72],"tinta":[5,8,16],"spot":[16,32,44],"pedra":[34,58,72]},
+"breu2":{"tecido":[14,6,10],"raio":[14,6,10],"palavra":[40,50,60],"eco":[40,50,60],"aura":[[5,10,18],[5,10,18],[5,10,18]],"papel":[34,58,72],"tinta":[5,8,16],"spot":[16,32,44],"pedra":[34,58,72]},
+"clarao":{"tecido":[0,186,176],"raio":[0,150,150],"palavra":[250,240,214],"eco":[8,12,22],"aura":[[8,12,22],[255,150,0],[255,214,40]],"papel":[250,240,214],"tinta":[8,12,22],"spot":[0,120,140],"spot_l":[232,58,28],"pedra":[250,240,214]}},
+"voz":{"voice":"pt-BR-AntonioNeural","rate":"+4%","pitch":"-4Hz","falas":[
+{"t":0.03,"text":"Ninguém nunca viu esta luta ao vivo."},{"t":2.25,"text":"De um lado, o cachalote."},{"t":4.2,"text":"Do outro, a lula-gigante."},{"t":6.05,"text":"Na pele dele, cicatrizes redondas de ventosa."},{"t":8.55,"text":"No estômago dele, os bicos da lula."},{"t":11.78,"text":"Ou seja: para ele, isso é jantar."},{"t":14.5,"text":"E a luta em si?"}]},
+"destaques":["ninguém","nunca","cachalote","lula-gigante","cicatrizes","ventosa","bicos","jantar","luta"],
+"assinatura":"PIPOPOP  /  CONFRONTO  /  CACHALOTE + LULA-GIGANTE",
+"som":{"raiz":32.7,"graus":[0,0,1,-2],"riff":[[0,0],[0.5,1],[1.5,0],[2.25,-4],[3,0],[3.5,1]],"secoes":[[0,1],[2,2],[4,3],[6,2],[8.5,3],[11,3],[14,1]],"silencios":[[10.25,11.0]],"picotes":[[9.5,10.25],[13.5,14.0]]},
+"efeitos":[[1.86,"air-whoosh/whoosh_1passada.ogg",0.5,-0.4],[3.86,"air-whoosh/whoosh_1passada.ogg",0.5,0.4],[8.5,"100-cc0-sfx-2/sfx100v2_loop_water_02.ogg",0.12,0,1.6],[11.0,"100-cc0-sfx-2/sfx100v2_loop_water_01.ogg",0.3,0,2.5],[12.0,"pop-sounds/pop3.ogg",0.5,0.2]]}

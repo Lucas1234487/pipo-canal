@@ -36,3 +36,12 @@ Ar em volta do raio perto de 30 mil °C, umas 5 vezes a superfície do Sol; o tr
 
 ## raio_v2.mp4
 `python3 render.py config_raio_v2.json raio_v2.mp4 1`. Mesmo texto, voz, figura, fato e licenças do teste_raio. Clarões: até 2,5 por segundo em 25% da tela.
+
+## confronto.mp4 (cachalote x lula-gigante)
+`python3 render.py config_confronto.json confronto.mp4 1`. Cena em `confronto.py`: a classe `Bicho` deforma qualquer gravura recortada, e a divisa rasgada no meio da tela é desenho nosso. Clarões: até 2 por segundo.
+Fatos (lidos na página em 24/12/2026):
+- cicatrizes redondas das ventosas: Smithsonian Ocean, https://ocean.si.edu/node/108265, e AMNH, https://amnh.org/explore/news-blogs/on-exhibit-posts/giant-squid-and-sperm-whale
+- bicos no estômago do cachalote, principal predador dela: AMNH (mesma página) e Smithsonian Magazine, https://www.smithsonianmag.com/science-nature/the-giant-squid-dragon-of-the-deep-18784038/
+- ninguém nunca viu o encontro: AMNH (mesma página) e https://www.amnh.org/explore/videos/exhibits/the-squid-and-the-whale-evidence-for-an-epic-encounter. As duas são do mesmo museu; uma busca por filmagem de 2025 e 2026 não achou registro.
+- a cena da luta é ilustração.
+Obras: cachalote, Wellcome Collection V0021599, Public Domain Mark (https://wellcomecollection.org/works/butfpab8); lula e bico, pranchas XX e XVIII de A. E. Verrill, 1879, Internet Archive cephalopodsofnor01verr, marcado NOT_IN_COPYRIGHT. Braços da lula, ventosas e marcas na pele são desenho nosso por código.

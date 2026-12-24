@@ -14,6 +14,8 @@ class Estampa2(Estampa):
         super().__init__(cfg); s.golpes = cfg.get("golpes", []); s.letras = {}
         for a in cfg["atos"]:
             if a["palavra"]: s._letras(a["palavra"], a.get("alt", 430 if len(a["palavra"]) < 5 else 390))
+            if a.get("antes"): s._letras(a["antes"], a.get("alt", 380))
+            if a.get("palavra2"): s._letras(a["palavra2"], a.get("alt2", 230), a.get("larg2", 620))
         s._voo2()
 
     # ---------- letras soltas
@@ -55,7 +57,7 @@ class Estampa2(Estampa):
     def aneis(s, im, sil, t, cor, alcance, passo=30, vel=1., gros=.17):
         """linhas de contorno que saem do corpo, como curva de nível"""
         if alcance < 8: return
-        q = 4; m = cv2.resize(sil, (W // q, H // q), interpolation=cv2.INTER_AREA); D = cv2.distanceTransform((m < 128).astype(np.uint8), cv2.DIST_L2, 5) * q; D = cv2.resize(cv2.GaussianBlur(D, (0, 0), 1.5), (W, H))
+        q = 4; m = cv2.resize(sil, (W // q, H // q), interpolation=cv2.INTER_AREA); D = cv2.distanceTransform((m < 128).astype(np.uint8), cv2.DIST_L2, 5); D = np.minimum(D, 1000) * q; D = cv2.resize(cv2.GaussianBlur(np.minimum(D, 4000), (0, 0), 1.5), (W, H))
         v = round(vel * s.T) / s.T; f = (D / passo - v * int(t * TINTA_FPS) / TINTA_FPS) % 1; g = gros * np.clip(1.25 - D / alcance, 0, 1); tinge(im, (np.clip((g - np.abs(f - .5)) * passo * 1.3, 0, 1) * (D > 6) * 255).astype(np.uint8), cor)
 
     # ---------- pedras
@@ -126,7 +128,7 @@ class RaioV2(Estampa2):
         a = s.at; e = super().estado(t); X, S, V, F, A = a["explode"], a["silencio"], a["volta"], a["ferve"], a["aperta"]
         cam = [(0, (.80, 505, 520)), (1.95, (.84, 505, 520)), (2.0, (1.18, 505, 560), "i"), (2.25, (1.02, 505, 560), "o"), (F - .04, (1.06, 505, 560)), (F, (1.95, 505, 380), "i"), (F + .28, (1.52, 505, 362), "o"),
                (5.96, (1.58, 505, 360)), (6.0, (2.1, 505, 370), "i"), (6.25, (1.74, 508, 352), "o"), (A - .02, (1.8, 510, 350)), (A + .3, (1.4, 500, 440), "o"), (8.48, (1.46, 500, 430))]
-        cam += [(8.5, (2.5, 380, 700), "i"), (8.98, (2.65, 385, 705)), (9.0, (2.3, 560, 1150), "i"), (9.48, (2.4, 560, 1150)), (9.5, (2.2, 540, 420), "i"), (S - .1, (2.75, 520, 330)), (S + .1, (3.25, 500, 262), "o"), (X - .01, (3.45, 498, 256)),
+        cam += [(8.5, (2.7, 690, 420), "i"), (8.98, (2.85, 695, 425)), (9.0, (1.9, 540, 1440), "i"), (9.48, (2.0, 540, 1445)), (9.5, (2.2, 540, 420), "i"), (S - .1, (2.75, 520, 330)), (S + .1, (3.25, 500, 262), "o"), (X - .01, (3.45, 498, 256)),
                 (X, (2.3, 480, 420)), (X + .35, (.68, 480, 470), "o"), (11.98, (.72, 480, 480)), (12.05, (.86, 470, 520), "o"), (12.98, (.80, 475, 520)), (13.05, (.92, 470, 560), "o"), (V, (.86, 480, 540)), (V + .5, (.80, 505, 520)), (s.T, (.80, 505, 520))]
         z, fx, fy = curva(t, cam).tolist(); g, zz, tr = s.golpe_cam(t); u = t * 13; q = int(u); u -= q; r0, r1 = random.Random(q), random.Random(q + 1); tr = 0. if S < t < X else (1.5 + tr) * min(1., (s.T - t) / .3)
         e["cam"] = (z, fx, fy, (r0.uniform(-1, 1) * (1 - u) + r1.uniform(-1, 1) * u) * tr, (r0.uniform(-1, 1) * (1 - u) + r1.uniform(-1, 1) * u) * tr); e["giro"] = 0. if S < t < X else g; e["zoom"] = 1. if S < t < X else zz
