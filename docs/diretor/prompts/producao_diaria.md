@@ -1,3 +1,5 @@
+> **PAUSADA em 24/12 às 13h39 (Lucas).** Reescrever com as regras novas antes de religar: shorts primeiro, cenas animadas nossas, agenda intercalada (REGRAS §4.14 a 20 e §5.7).
+
 # Prompt da produção diária (cópia do da rotina "Pipo - produção diária", versão de 22/12)
 
 Usado também pela 2ª tentativa das 19:50. Se mudar a rotina, mude aqui. Versão de 21/12: fluxo do ecossistema (4 longos por semana, cortes, short extra), pedido do Lucas ("Escreve o texto novo").

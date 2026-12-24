@@ -1,3 +1,5 @@
+> **PAUSADA em 24/12 às 13h39 (Lucas).** Reescrever com as regras novas antes de religar: shorts primeiro, cenas animadas nossas, agenda intercalada (REGRAS §4.14 a 20 e §5.7).
+
 # Prompt da rotina "Pipo - produção, 2ª tentativa (19:50)" (versão de 22/12)
 
 Substitui a versão de 15/12 (dia completo = 3 pilares M, C e H). Se mudar a rotina, mude aqui.

@@ -1,3 +1,5 @@
+> **PAUSADA em 24/12 às 13h39 (Lucas).** Reescrever com as regras novas antes de religar: shorts primeiro, cenas animadas nossas, agenda intercalada (REGRAS §4.14 a 20 e §5.7).
+
 # Prompt da rotina "Pipo - pautas do dia (aval do Lucas)", 08:00 (versão de 22/12)
 
 Substitui a versão de 12/12 (pilares M, C e H, gancho EN, "Myth or true", Reel de teste, E-IDIOMA). Se mudar a rotina, mude aqui.
