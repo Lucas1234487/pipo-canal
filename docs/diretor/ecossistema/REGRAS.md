@@ -59,9 +59,22 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
 2. Na cena final o narrador fala e a Pipo gesticula (P3); chamadas: seguir e o produto do momento (P4). No Facebook nunca "curte/curtir" falado. Gancho e corpo sem verbo de pedido. [T fala_fb]
 3. Cita o produto sempre que houver produto ou amostra grátis ativa (P5). Sem produto, fica o seguir. [D]
-4. Todo corte aponta para o longo (vídeo relacionado no YouTube; fixado nas outras redes). [T a criar, AVISO]
+4. Todo corte leva ao longo em 1 toque, e o convite aparece antes do "ver mais" (Lucas, 24/12 07:44). [T a criar, AVISO]
+   - YouTube: campo "Vídeo relacionado" do short apontando para o longo. Link em descrição ou comentário de short não é clicável.
+   - Instagram: "Vincular um reel" apontando para o longo publicado no próprio Instagram. Link em legenda ou comentário não é clicável; a 1ª linha da legenda chama para o botão.
+   - Facebook: link do longo NO FACEBOOK na 1ª linha da legenda e no 1º comentário. Link para fora da Meta pode ter teto de 2 por mês por página, contando comentário; link do próprio Facebook não conta.
 5. Cena final = `kit2d/cena_final_v2.py --estilo charmosa --troca` (22/12, aprovada): a Pipo chega andando, vira a cabeça suave, acena, estoura em pipoca e fecha em iris-out; o título da tela é do próprio vídeo (`cena_final.tela`), a legenda é a fala gravada e o cartão mostra o produto mais recente ligado ao tema. [T]
 6. Short que SAI DE LONGO termina pedindo curtir e seguir (no Facebook, sem "curte"). O short AVULSO, sem longo junto, continua em loop e sem pedido (correção do Lucas, 24/12 07:39). [D]
+7. Agenda dos cortes (Lucas, 24/12 07:44): 3 shorts por dia, nunca 2 cortes do mesmo longo no mesmo dia, e corte só depois do longo dele no ar. Longos A quarta, B sexta, C sábado, D domingo. [T a criar]
+   | dia | cortes | autorais |
+   |---|---|---|
+   | qua | A1, D3 | 1 |
+   | qui | A2 | 2 |
+   | sex | B1, A3 | 1 |
+   | sáb | C1, B2 | 1 |
+   | dom | D1, C2 | 1 |
+   | seg | D2, B3 | 1 |
+   | ter | C3 | 2 |
 
 ## 6. Pipo
 1. Mascote, sempre; nunca narradora; mantém o desenho (04:10). Sem bordão nem frase pronta. [T contrato_roteiro]
