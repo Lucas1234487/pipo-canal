@@ -30,3 +30,9 @@ Ar em volta do raio perto de 30 mil °C, umas 5 vezes a superfície do Sol; o tr
 - Efeitos: CC0 de `assets/sfx` (ver `assets/LICENCAS.md`). Trilha, estouro e estalos: feitos por código em `som.py`. Tum-pim, marca e Pipo: do canal.
 - Letras: Archivo e IBM Plex Mono, as duas OFL.
 - Voz: Antonio (edge), por `kit/tts.py`.
+
+# Versões seguintes (24/12/2026)
+`config_*.json` tem "cena" (a classe em `cenas.py`), "golpes" ([tempo, força]) e "som" (a trilha de `som2.py`). `estampa2.py` traz as peças do exagero: ecos da figura, anéis de contorno, letras que pulam na batida, câmera que gira e Pipo com pose livre. `python3 clarao.py video.mp4` conta os clarões (aproximado, não é laudo). Com 1 processo, cada vídeo leva perto de 6 min.
+
+## raio_v2.mp4
+`python3 render.py config_raio_v2.json raio_v2.mp4 1`. Mesmo texto, voz, figura, fato e licenças do teste_raio. Clarões: até 2,5 por segundo em 25% da tela.

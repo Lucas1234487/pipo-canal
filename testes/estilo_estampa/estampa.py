@@ -196,7 +196,7 @@ class Estampa:
         for i in range(40):
             d = r.choice([.55, .7, .85, 1.25, 1.6]); x = r.uniform(-640, 640)
             if d > 1: x = math.copysign(r.uniform(330, 640), x)
-            s.voo.append(dict(k=r.randrange(9), d=d, x=x, t0=r.uniform(s.at["ferve"] - 2.2, s.at["aperta"] + 1.6), v=r.uniform(170, 340), g=r.uniform(-1.1, 1.1), a0=r.uniform(0, 6), e=r.uniform(.22, .55) * (1.35 if d > 1 else .8)))
+            s.voo.append(dict(k=r.randrange(9), d=d, x=x, t0=r.uniform(s.at.get("ferve", 4.) - 2.2, s.at.get("aperta", 7.) + 1.6), v=r.uniform(170, 340), g=r.uniform(-1.1, 1.1), a0=r.uniform(0, 6), e=r.uniform(.22, .55) * (1.35 if d > 1 else .8)))
 
     def _chao(s, rng):
         """plataforma de rocha em gravura, com fendas que acendem"""
