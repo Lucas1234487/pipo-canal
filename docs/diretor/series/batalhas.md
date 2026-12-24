@@ -31,3 +31,7 @@ Dados do Instagram, 01 a 22/12: o terço de reels com menos pulo nos 3 primeiros
 2. Toda batalha tem dois lados para a pessoa escolher (na tela ou na legenda), para dar motivo de comentar e enviar.
 3. Comparar com os shorts normais: pulo nos 3 s, envios por mil views e views em 7 dias. Não julgar nas primeiras horas.
 4. Gravidade x Pressão no estilo estampa ficou de fora (Lucas, 24/12 13:07: "não combinou muito com a estética"). Refazer no espaço, Sol realista, duas entidades de aura (`testes/batalhas/sol.mp4`).
+
+## Entidades (aprovado 24/12 19:00: "BRUTAL, agora sim")
+Sol: Gravidade é "o Véu", estátua colossal de mármore negro coberta por pano que cai para um vazio no lugar do rosto; Pressão é "o Serafim", seis asas de plasma e rodas cheias de olhos. Código em `testes/sol/`.
+O que funcionou: silhueta simples, quase imóvel, escala absurda com a Pipo minúscula, paleta preta, prata e ouro, raiz em escultura e texto antigos. O que foi recusado antes por ser genérico: corpo de boneco, armadura de lâminas, magma, cabeça em chamas. Nunca aproximar de personagem existente.
