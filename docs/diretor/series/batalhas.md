@@ -24,3 +24,10 @@ Motor e referência: `testes/estilo_estampa/` (`raio_v2.mp4`).
 | Mar x Rocha | Mar: não para nunca, golpe repetido | Rocha: muralha, não recua | resistência | erosão em milhares de anos: caverna, arco e coluna | o arco cai; o tempo é o golpe final |
 | Gravidade x Pressão | Gravidade: esmaga | Pressão: empurra | empate | por que o Sol não desaba | "e se uma ganhar?" |
 | Fungo x Bactéria | Fungo: quieto, espalha território | Bactéria: multidão que dobra | cerco | a descoberta da penicilina | o anel vazio em volta do fungo |
+
+## Alcance (hipóteses de 24/12, medir em 7 dias)
+Dados do Instagram, 01 a 22/12: o terço de reels com menos pulo nos 3 primeiros segundos teve mais alcance que o terço com mais pulo; e quase ninguém envia nossos vídeos a um amigo.
+1. O golpe mais forte aparece no 1º segundo; a explicação vem depois.
+2. Toda batalha tem dois lados para a pessoa escolher (na tela ou na legenda), para dar motivo de comentar e enviar.
+3. Comparar com os shorts normais: pulo nos 3 s, envios por mil views e views em 7 dias. Não julgar nas primeiras horas.
+4. Gravidade x Pressão no estilo estampa ficou de fora (Lucas, 24/12 13:07: "não combinou muito com a estética"). Refazer no espaço, Sol realista, duas entidades de aura (`testes/batalhas/sol.mp4`).
