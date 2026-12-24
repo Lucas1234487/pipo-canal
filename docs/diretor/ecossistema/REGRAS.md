@@ -54,6 +54,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 16. Ordem de criação (24/12): primeiro os 3 shorts do tema, cada um com gancho e história próprios, animados por nós; depois o longo é montado em volta deles e abre com o mais forte. O resto do longo é imagem real ou técnica barata. A narração se entende só ouvindo. [D]
 17. Sábado 3D: os shorts são episódios de uma novelinha com personagens NOVOS (nunca a Pipo como protagonista), que funcionam sozinhos e avançam; entre eles, a parte de estudo com imagem real. [D]
 18. A Pipo participa ao fundo das cenas animadas, com história paralela própria, interagindo com o que está na cena (24/12). Não é corte seco nem interrupção: ela está no mundo da cena. [D]
+19. Estilo ESTAMPA EM MOVIMENTO aprovado (Lucas, 24/12 08:16: "ficou muito legal", "vai virar Reels"). Modelo: `testes/estilo_estampa/`. Pede BEM mais exagero e música marcada. Serve para short autoral em loop e para encaixar nos vídeos: o longo é a cutscene e essa cena é "o jogo". Caminhos: confronto de personagens e progressão do fraco ao forte (jornada do herói). O exagero vem de movimento, escala, eco e explosão, nunca de mais clarões (no máximo 3 por segundo). A Pipo fica visível o tempo todo. [D]
 
 ## 5. Corte (short que sai do longo)
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
