@@ -58,3 +58,18 @@ Fatos (lidos na página em 24/12/2026):
 - cerca de 4,6 bilhões de anos: ESA, https://www.esa.int/Science_Exploration/Space_Science/The_Sun, e Planetary Society, https://www.planetary.org/worlds/the-sun. A NASA arredonda para 4,5.
 - a luta com inchaço grande é ilustração: no Sol real o ajuste é pequeno e contínuo. A malha é imagem da gravidade, não desenho em escala.
 Obras (domínio público na API do Art Institute of Chicago): "Hercules Killing Cacus", Hendrick Goltzius, 1588 (id 6135); "Hercules on the Pyre", Gabriel Salmon, c. 1528 (id 20488). Só o busto foi usado.
+
+## fraco_ao_forte.mp4 (Mílon de Crotona, 24 s)
+`python3 render.py config_fraco_ao_forte.json fraco_ao_forte.mp4 1` (cerca de 8 min). Os levantamentos estão na tabela `LEV` de `milon.py`; a lente das fibras é `fibras`. Clarões: até 2,5 por segundo em 25% da tela.
+Fatos (lidos em 24/12/2026):
+- a lenda: Quintiliano, Institutio Oratoria 1.9.5, https://cts.perseids.org/read/latinLit/phi1002/phi001/perseus-eng2/1.9.5-1.10.3 (carregava o bezerro todo dia e acabou carregando o touro). Também em https://en.wikipedia.org/wiki/Progressive_overload. A fala diz "diz a lenda" e "o touro é lenda".
+- sobrecarga progressiva, aumento gradual da exigência para o corpo seguir se adaptando: NASM, https://www.nasm.org/resource-center/blog/training/progressive-overload-explained-programming-progress-for-every-client, e Cleveland Clinic, https://health.clevelandclinic.org/progressive-overload
+- a carga aciona sinais que aumentam a proteína e engrossam a fibra: revisão https://pmc.ncbi.nlm.nih.gov/articles/PMC5983156; tensão mecânica como motor do crescimento: revisão https://pmc.ncbi.nlm.nih.gov/articles/PMC8769283. Das duas foi lida só a primeira parte (100 mil caracteres).
+- limites: a primeira revisão diz que o caminho exato da carga até o crescimento ainda não está claro. Força também vem de adaptação do sistema nervoso, que ficou de fora. A lente é ilustração. Não é conselho de treino.
+Obras:
+- homem: "Hercules Carrying the Columns of Gades", Hans Sebald Beham, 1545, https://www.artic.edu/artworks/42663; novilho: "Young Bull", Albrecht Dürer, c. 1496, https://www.artic.edu/artworks/23506; touro: "The Bull", Paulus Potter, 1650, https://www.artic.edu/artworks/72. As três constam como domínio público na API do Art Institute of Chicago; a página de cada obra não abriu na conferência.
+- bezerro: litografia de H. Walter, 1822, https://wellcomecollection.org/works/jgfwa4kg; boi: xilogravura a partir de C. Gessner, 1551/1554, https://wellcomecollection.org/works/vaf9jtda. Public Domain Mark, lido na página da Wellcome Collection.
+- nuca e pescoço do homem foram completados por nós (a coluna os cobria na gravura).
+
+## Ajuste no raio_v2.mp4
+O corte de 9 a 9,5 s, que fechava entre as pernas da figura, virou close do rosto.
