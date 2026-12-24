@@ -72,7 +72,7 @@ def audio():
     for lg in('pt','en'):
         V=np.zeros(n)
         for i,l in enumerate(F.T): y=(le(f'/tmp/l3/work/aud/l{i}.wav')[:,0] if lg=='pt' else en[i]).astype(float); y=TR.filt(y,75,'high'); y=y/np.sqrt((y[np.abs(y)>.01]**2).mean())*.115; q=int(l['start']*SR); V[q:q+len(y)]+=y[:n-q]
-        V=np.tanh(V*1.4)/1.4; act=media(np.clip(media(np.abs(V),SR//6)/.015,0,1),int(.22*SR)); M=bg*(1-.46*act)[:,None].astype(np.float32)+ambiente; X=(V[:,None]+M).astype(np.float32); g=10**((-14-lufs(X)[0])/20); fa=act>.7; print(lg,'voz sobre o fundo dB',round(10*np.log10((V[fa]**2).mean()/(M[fa]**2).mean()),1))
+        V=np.tanh(V*1.4)/1.4; act=media(np.clip(media(np.abs(V),SR//6)/.015,0,1),int(.22*SR)); M=.84*bg*(1-.46*act)[:,None].astype(np.float32)+ambiente; X=(V[:,None]+M).astype(np.float32); g=10**((-14-lufs(X)[0])/20); fa=act>.7; print(lg,'voz sobre o fundo dB',round(10*np.log10((V[fa]**2).mean()/(M[fa]**2).mean()),1))
         if lg=='pt': np.save('/tmp/l3/voz_pt.npy',(V*g).astype(np.float32))
         subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={g},alimiter=limit=0.70:attack=2:release=90:level=0','-c:a','pcm_s16le',f'/tmp/l3/corpo_{lg}.wav'],input=X.tobytes(),check=True); C=le(f'/tmp/l3/corpo_{lg}.wav',2)
         for vs in((lg,'fb') if lg=='pt' else (lg,)):
