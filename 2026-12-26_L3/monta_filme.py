@@ -77,7 +77,7 @@ def audio():
         subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={g},alimiter=limit=0.70:attack=2:release=90:level=0','-c:a','pcm_s16le',f'/tmp/l3/corpo_{lg}.wav'],input=X.tobytes(),check=True); C=le(f'/tmp/l3/corpo_{lg}.wav',2)
         for vs in((lg,'fb') if lg=='pt' else (lg,)):
             if vs not in fin: continue
-            Y=np.concatenate([C[:n],np.pad(le(fin[vs],2)[:11*SR],((0,0),(0,0)))]); Y=np.pad(Y,((0,max(0,n+11*SR-len(Y))),(0,0))); subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','aresample=192000,alimiter=limit=0.74:attack=1.5:release=60:level=0,aresample=48000','-ar',str(SR),'-c:a','pcm_s16le',f'/tmp/l3/mix_{vs}.wav'],input=Y.astype(np.float32).tobytes(),check=True); print(vs,'LUFS e pico',lufs(le(f'/tmp/l3/mix_{vs}.wav',2)),len(Y)/SR,flush=True)
+            Y=np.concatenate([C[:n],np.pad(le(fin[vs],2)[:11*SR],((0,0),(0,0)))]); Y=np.pad(Y,((0,max(0,n+11*SR-len(Y))),(0,0))); subprocess.run(FF+['-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','aresample=192000,alimiter=limit=0.66:attack=1.5:release=60:level=0,aresample=48000','-ar',str(SR),'-c:a','pcm_s16le',f'/tmp/l3/mix_{vs}.wav'],input=Y.astype(np.float32).tobytes(),check=True); print(vs,'LUFS e pico',lufs(le(f'/tmp/l3/mix_{vs}.wav',2)),len(Y)/SR,flush=True)
     subprocess.run(FF+['-i','/tmp/l3/mix_en.wav','-b:a','160k',D+'/faixa_en.mp3'],check=True)
 def final():
     fal=[i for i in range(len(F.SH)) if not os.path.exists(f'{SG}/s{i:03d}.mp4')]; assert not fal,fal
@@ -85,6 +85,6 @@ def final():
         if not os.path.exists(fim) or not os.path.exists(f'/tmp/l3/mix_{vs}.wav'): print('sem',vs); continue
         z=f'{SG}/fim_{vs}.mp4'; os.path.exists(z) or subprocess.run(FF+['-i',fim,'-an','-r','30','-frames:v','330','-c:v','libx264','-preset','veryfast','-crf','12','-g','30',*COR,'-video_track_timescale','15360',z],check=True)
         open(f'/tmp/l3/l_{vs}.txt','w').write(''.join(f"file '{SG}/s{i:03d}.mp4'\n" for i in range(len(F.SH)))+f"file '{z}'\n"); dur=FIMV+11; kb=int(91.5e6*8/dur/1000)-116
-        for ps in(1,2): subprocess.run(FF+['-f','concat','-safe','0','-i',f'/tmp/l3/l_{vs}.txt']+(['-i',f'/tmp/l3/mix_{vs}.wav','-map','0:v','-map','1:a','-c:a','aac','-b:a','112k'] if ps==2 else ['-an'])+['-c:v','libx264','-preset','medium','-b:v',f'{kb}k','-maxrate','3200k','-bufsize','6400k','-g','60','-profile:v','high',*COR,'-pass',str(ps),'-passlogfile',f'/tmp/l3/p_{vs}']+(['-movflags','+faststart','-t',f'{dur:.3f}',D+'/'+arq] if ps==2 else ['-f','null','-']),check=True)
+        for ps in(1,2): subprocess.run(FF+['-f','concat','-safe','0','-i',f'/tmp/l3/l_{vs}.txt']+(['-i',f'/tmp/l3/mix_{vs}.wav','-map','0:v','-map','1:a','-c:a','aac','-b:a','128k'] if ps==2 else ['-an'])+['-c:v','libx264','-preset','medium','-b:v',f'{kb}k','-maxrate','3200k','-bufsize','6400k','-g','60','-profile:v','high',*COR,'-pass',str(ps),'-passlogfile',f'/tmp/l3/p_{vs}']+(['-movflags','+faststart','-t',f'{dur:.3f}',D+'/'+arq] if ps==2 else ['-f','null','-']),check=True)
         print(arq,os.path.getsize(D+'/'+arq)/1e6,flush=True)
 if __name__=='__main__': {'segs':segs,'audio':audio,'final':final}[sys.argv[1]](*sys.argv[2:])
