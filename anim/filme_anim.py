@@ -25,12 +25,13 @@ def grao_v(a,f):
 SUB445=(237.9,238.80)
 def sub_im(W,H,y,s): return R.camada(lambda d:d.text((W/2,y),'o ano mais longo da história',font=R.corm(s,500,True),fill=R.COR+(235,),anchor='ms'),W,H,.8)
 YV=dict(vazio=930,parede=930)   # nas cenas da parede a legenda mora no vazio do meio
-def leg_v(t,y=1450):
+LV=dict(mesa4=(440,600),mesa15=(440,600))   # centro e largura: a vela fica a direita
+def leg_v(t,y=1450,cx=540,mx=800):
     f=ImageFont.truetype(R.FD+'Lato-Regular.ttf',56); ls=[]; cur=''
     for w in t.split():
-        if f.getlength((cur+' '+w).strip())>800: ls.append(cur); cur=w
+        if f.getlength((cur+' '+w).strip())>mx: ls.append(cur); cur=w
         else: cur=(cur+' '+w).strip()
-    ls.append(cur); return R.camada(lambda d:[d.text((540,y+k*72),l,font=f,fill=R.COR+(255,),anchor='mm') for k,l in enumerate(ls)],1080,1920,.95)
+    ls.append(cur); return R.camada(lambda d:[d.text((cx,y+k*72),l,font=f,fill=R.COR+(255,),anchor='mm') for k,l in enumerate(ls)],1080,1920,.95)
 def pronto_h(f):
     t=f/FPS; a=R.grao(quadro(f,'h'),f)
     if 237.6<=t<PL['voo'][1]/30: R.cola(a,R.mem('sub',lambda:sub_im(1920,804,748,50)),min(1,(t-237.6)/.4))
@@ -39,16 +40,16 @@ def pronto_v(f):
     t=f/FPS; a=grao_v(quadro(f,'v'),f)
     if 237.6<=t<PL['voo'][1]/30: R.cola(a,R.mem('subv',lambda:sub_im(1080,1920,1290,58)),min(1,(t-237.6)/.4))
     for x,y,s in R.LEG:
-        if x<=t<y: R.cola(a,R.mem('v'+s,lambda:leg_v(s,YV.get(de(f),1450))),min(1,(t-x)/.12+.2)); break
+        if x<=t<y: R.cola(a,R.mem('v'+de(f)+s,lambda:leg_v(s,YV.get(de(f),1450),*LV.get(de(f),(540,800)))),min(1,(t-x)/.12+.2)); break
     return a
 def real(f0,n):   # quadros do filme pronto
     b=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{f0/FPS:.4f}','-i',FIL,'-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)
     for _ in range(n): yield np.frombuffer(b.stdout.read(1920*1080*3),np.uint8).reshape(1080,1920,3)
 def grava(saida,fmt,trechos,crf=18):   # trechos: (f0,f1,'anim'|'real')
     W,H=(1920,1080) if fmt=='h' else (1080,1920); fc=''; k=0; ent=[]
-    for i,(a,b,_) in enumerate(trechos): fc+=f'[1:a]atrim={a/30:.4f}:{b/30:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=.04,afade=t=out:st={(b-a)/30-.06:.3f}:d=.06[a{i}];'
+    for i,(a,b,_) in enumerate(trechos): fc+=f'[1:a]atrim={a/30:.4f}:{b/30:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={(b-a)/30-.06:.3f}:d=0.06[a{i}];'
     fc+=''.join(f'[a{i}]' for i in range(len(trechos)))+f'concat=n={len(trechos)}:v=0:a=1[a]'
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i',VOZ,'-filter_complex',fc,'-map','0:v','-map','[a]','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf',str(crf),'-preset','medium','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-movflags','+faststart',saida],stdin=subprocess.PIPE); ult=None
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i',VOZ,'-filter_complex',fc,'-map','0:v','-map','[a]','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-b:v','7M','-maxrate','12M','-bufsize','14M','-preset','medium','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-movflags','+faststart',saida],stdin=subprocess.PIPE); ult=None
     for a,b,q in trechos:
         if q=='anim':
             for f in range(a,b): im=(pronto_h if fmt=='h' else pronto_v)(f); e.stdin.write(im.tobytes()); ult=im

@@ -18,8 +18,8 @@ def mesa4(S):
     V=Vela(vx,vy,zt,2.55 if v else 2.35,en=560 if v else 470); mundo(FRIO,.02); luz('AREA',(-8,-7,8),900,FRIO,2.5,alvo=(-1,0,3)); cam=camera(50,2.4)
     def pose(t):
         a.arranca(t,min(1,.13+t/1.75*.87)); a.o.hide_render=t>1.8; f.parada(t,1+1.6*math.exp(-((t-1.0)/.45)**2)); V.pose(t,1,.35*math.exp(-((t-.85)/.28)**2)-.18*math.exp(-((t-1.4)/.28)**2)); k=t/6.13; e=.6*k+.4*suave(0,1,k)
-        if v: mira(cam,(.5-.3*e,-15.6+2.3*e,2.2+.1*e),(.16,0,1.95+.25*e),foco=15.4-2.3*e)
-        else: mira(cam,(1.6-.9*e,-13.4+2.6*e,3.0+.1*e),(.95-.25*e,0,3.12+.05*e),foco=13.3-2.6*e)
+        if v: mira(cam,(.5-.3*e,-16.0+1.1*e,2.6+.1*e),(.16,0,2.45+.15*e),foco=15.8-1.1*e)
+        else: mira(cam,(1.6-.9*e,-13.4+2.6*e,3.0+.1*e),(.95-.60*e,0,3.12+.05*e),foco=13.3-2.6*e)
     return pose
 def mesa15(S):
     f,zt,v=_mesa(S,15,'sexta-feira'); V=Vela(1.35 if v else 3.0,-2.3 if v else -1.75,zt,2.0,en=0); mundo((.55,.70,1),.10); cam=camera(50,2.4)
@@ -37,8 +37,8 @@ def mesa15(S):
         for j in J: j.location=(-3.9-.9*(1-e)+.25*k,0,5.0)
         for i,o in enumerate(po): p=P[i]; o.location=(-4+8*((p[0]+.012*t)%1),-1-5*p[1],-1+7*((p[2]+.01*t)%1)+.1*math.sin(t+p[3]*6))
         f.parada(t,1); mundo((.55,.70,1),.05+.16*e)
-        if v: mira(cam,(.2+.12*k,-13.4+.7*k,2.3),(.12,0,2.15),foco=13.1-.7*k)
-        else: mira(cam,(.7-.4*k,-10.9+.7*k,3.1),(.65-.1*k,0,3.15),foco=10.8-.7*k)
+        if v: mira(cam,(.2+.12*k,-15.6+.8*k,3.0),(.12,0,2.9),foco=15.3-.8*k)
+        else: mira(cam,(.4-.3*k,-11.3+.7*k,3.1),(.32-.1*k,0,3.15),foco=11.2-.7*k)
     return pose
 # ---- vela que apaga
 def vela(S):
@@ -49,7 +49,7 @@ def vela(S):
     for q in range(4):
         uvv=[(i/6,j/nh) for j in range(nh+1) for i in range(7)]; fs=[(j*7+i,j*7+i+1,j*7+i+8,j*7+i+7) for j in range(nh) for i in range(6)]; o=malha('fumo',np.zeros((len(uvv),3)),fs,N.m,uv=uvv,liso=True); o.visible_shadow=False; tiras.append(o)
     def pose(t):
-        T=t-9.86; viv=1-suave(0,.20,T); sop=.12*math.sin(t*3)*(T<-.4)+suave(-.28,.05,T)*1.15+.1*math.sin(t*31)*(T>-.3); V.pose(t,viv if T<.20 else 0,sop); V.brasa(60*math.exp(-max(0,T)*1.7) if T>0 else 0)
+        T=t-9.86; viv=1-suave(0,.20,T); sop=.12*math.sin(t*3)*(T<-.4)+suave(-.28,.05,T)*1.15+.1*math.sin(t*31)*(T>-.3); V.pose(t,viv if T<.12 else 0,sop); V.brasa(60*math.exp(-max(0,T)*1.7) if T>0 else 0)
         for q,o in enumerate(tiras):
             o.hide_render=T<.05
             if T<.05: continue

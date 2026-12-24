@@ -6,7 +6,7 @@ permissions:
   contents: read
 concurrency:
   group: render-lf
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   matriz:
     runs-on: ubuntu-latest
