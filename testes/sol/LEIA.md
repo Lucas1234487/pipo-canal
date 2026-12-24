@@ -1,6 +1,9 @@
 # Gravidade x Pressão (o Sol)
 
-Estado em 24/12/2026: portão com 4 quadros-chave (cenas 1, 2, 4 e 7). Falta aprovar para animar. Nada na fila.
+Estado: as duas figuras do 1º portão (lâminas e magma) foram recusadas pelo Lucas, "muito genéricos". Conceito novo: o Véu e o Serafim, em `veu.py` e `veu_comp.py`, uma imagem parada à espera de OK. Nada na fila.
+
+## O Véu e o Serafim
+`python3 veu.py pano` (simula o tecido, uns 3 min), depois `python3 veu.py veu 1 28 r/v_veu.exr` (e `serafim`, `pedras`) e `python3 veu_comp.py r veu.jpg`. Raiz: esculturas veladas do século XVIII; Isaías 6 e Ezequiel 1.
 
 ## Refazer um quadro
 1. Malha: `git clone --depth 1 https://github.com/makehumancommunity/makehuman.git` e `MH=<clone>/makehuman/data`.
