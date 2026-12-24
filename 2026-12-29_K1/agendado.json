@@ -1,23 +1,39 @@
 {
  "aprovado": "Lucas, 24/12 17h14 e 17h30",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-29T12:07:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "id": "Zg9TC3Fokfk",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-24T17:45-03:00",
+  "link": "https://youtu.be/Zg9TC3Fokfk"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2026-12-29T12:07:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-29_K1'"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-29T12:07:00-03:00",
-  "video": "upload_fb.mp4"
+  "video": "upload_fb.mp4",
+  "id": "1179680018284369",
+  "status": "agendado",
+  "subido_em": "2026-12-24T17:45-03:00",
+  "link": "https://www.facebook.com/reel/1179680018284369"
  },
  "obs": "rodar avaliacao_gemini no PC; related_video = id NOVO do longo 2026-12-27_LF; Facebook com o link do longo no Facebook na 1ª linha e no 1º comentário; Instagram: vincular o reel ao longo",
  "faixa_en": {
   "publicada": false,
   "motivo": "subir no Studio depois de publicar"
+ },
+ "ig_fb": {
+  "horario": "2026-12-29T12:07:00-03:00",
+  "instagram": "reservado: tarefa do Windows publica em 29/12 12:07",
+  "instagram_via": "tarefa_windows",
+  "facebook": "1179680018284369",
+  "facebook_via": "api_meta agendado"
  }
 }

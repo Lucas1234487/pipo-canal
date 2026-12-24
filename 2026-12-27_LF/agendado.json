@@ -5,30 +5,36 @@
   "youtube_antigo": "MDdckvgVWjI",
   "facebook_antigo": "2309562492946746",
   "instagram": "a tarefa do Windows deve usar o upload.mp4 novo",
-  "feito": false
+  "feito": true,
+  "em": "2026-12-24T17:45-03:00",
+  "youtube_novo": "YPw2-RX__uk",
+  "facebook_novo": "1544444720861682",
+  "obs": "antigos apagados depois de confirmar o agendamento dos novos"
  },
  "youtube": {
   "via": "api_direta",
   "horario": "2026-12-27T11:00:00-03:00",
   "video": "upload.mp4",
   "miniatura": "miniatura_a.jpg",
-  "id": "MDdckvgVWjI",
+  "id": "YPw2-RX__uk",
   "status": "agendado (privado com publishAt)",
-  "subido_em": "2026-12-23T20:57-03:00"
+  "subido_em": "2026-12-24T17:45-03:00",
+  "link": "https://youtu.be/YPw2-RX__uk"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2026-12-27T11:00:00-03:00",
   "video": "upload.mp4",
-  "obs": "publica às 11h pela tarefa do Windows 'PipoPop - Instagram 2026-12-27_LF'"
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-27_LF'"
  },
  "facebook": {
   "via": "api_meta",
   "horario": "2026-12-27T11:00:00-03:00",
   "video": "upload_fb.mp4",
-  "id": "2309562492946746",
+  "id": "1544444720861682",
   "status": "agendado",
-  "subido_em": "2026-12-23T21:03-03:00"
+  "subido_em": "2026-12-24T17:45-03:00",
+  "link": "https://www.facebook.com/reel/1544444720861682"
  },
  "miniatura_youtube": {
   "publicada": true,
@@ -50,7 +56,9 @@
   "publicado": false,
   "horario": "2026-12-27T11:00:00-03:00",
   "motivo": "Instagram: tarefa do Windows às 11h (API não agenda)",
-  "facebook": "2309562492946746",
-  "facebook_via": "api_meta agendado"
+  "facebook": "1544444720861682",
+  "facebook_via": "api_meta agendado",
+  "instagram": "reservado: tarefa do Windows publica em 27/12 11:00",
+  "instagram_via": "tarefa_windows"
  }
 }
