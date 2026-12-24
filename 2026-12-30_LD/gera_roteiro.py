@@ -6,7 +6,7 @@ for c,pt,p,en,tela in L:
     if tela: d['tela']={'pt':tela[0],**({'sub':tela[1]} if tela[1] else {})}
     lines.append(d)
 for a,b in zip(lines,lines[1:]):   # espaço do cartão de capítulo
-    if b['cap']!=a['cap']: a['pause']=round(a['pause']+(3.2 if a['cap'] else .4),2)
+    if b['cap']!=a['cap']: a['pause']=round(a['pause']+(4.0 if a['cap'] else .4),2)
 r=dict(lang='pt',formato='16:9',tipo_longo='dark',formato_longo='L-ENSAIO',voz='pt-BR-AntonioNeural',rate='+4%',pitch='-3Hz',voz_motivo='narrador fixo do canal; mesma leitura aprovada no longo de 27/12',lead=.12,trim=True,
  tema='Ano-Novo, calendários e a linha da data',titulo='Por que o mundo não faz Ano-Novo no mesmo dia?',hashtags=['#PipoPop','#AnoNovo','#Curiosidades','#História','#Geografia'],estilo='curta_midia_real',
  estilo_motivo='quarta dark (LD): imagem e vídeo reais em tratamento escuro, com 3 lutas nossas em estilo estampa',
