@@ -34,6 +34,6 @@ jobs:
         with: {persist-credentials: false}
       - uses: actions/download-artifact@v4
         with: {pattern: "q*", path: quadros, merge-multiple: true}
-      - run: pip install -q pillow numpy && python3 estampa3d/compoe.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow numpy && python3 estampa3d/compoe.py
       - uses: actions/upload-artifact@v4
         with: {name: video, path: estampa3d.mp4, retention-days: 30}

@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageEnhance
 AQ=os.path.dirname(os.path.abspath(__file__)); FPS=24; DUR=8.0; W,H=720,1280
 def fonte(t,w=900,wd=100):
     f=ImageFont.truetype(f'{AQ}/Archivo.ttf',t)
-    try: f.set_variation_by_axes([wd,w])
+    try: f.set_variation_by_axes([w,wd])
     except Exception: pass
     return f
 def texto(d,txt,y,tam,cor,larg=660):
