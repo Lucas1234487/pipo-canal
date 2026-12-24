@@ -1,9 +1,13 @@
 {
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-26T11:00:00-03:00",
   "video": "upload.mp4",
-  "miniatura": "miniatura_a.jpg"
+  "miniatura": "miniatura_a.jpg",
+  "id": "Go10sAR8swc",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-24T08:39-03:00",
+  "link": "https://youtu.be/Go10sAR8swc"
  },
  "instagram": {
   "via": "pendente_api",
@@ -11,14 +15,15 @@
   "video": "upload.mp4"
  },
  "facebook": {
-  "via": "pendente",
+  "via": "api_meta",
   "horario": "2026-12-26T11:00:00-03:00",
   "video": "upload_fb.mp4",
-  "obs": "agendar pela API da Meta (Órion local), sem curte"
+  "id": "1007079675465088",
+  "status": "agendado",
+  "subido_em": "2026-12-24T08:39-03:00"
  },
  "miniatura_youtube": {
-  "publicada": false,
-  "motivo": "enviada junto do agendamento; conferir no ar",
+  "publicada": true,
   "arquivo": "miniatura_a.jpg"
  },
  "faixa_en": {
@@ -28,9 +33,11 @@
  "ig_fb": {
   "publicado": false,
   "horario": "2026-12-26T11:00:00-03:00",
-  "motivo": "Metricool sem cota; Órion local",
+  "motivo": "Instagram: tarefa do Windows em 26/12 11h",
   "instagram": "reservado: tarefa do Windows publica em 26/12 11:00",
-  "instagram_via": "tarefa_windows"
+  "instagram_via": "tarefa_windows",
+  "facebook": "1007079675465088",
+  "facebook_via": "api_meta agendado"
  },
  "aprovado": "Lucas, 24/12 07:30, com a trilha um pouco mais baixa (feito: -1,5 dB)"
 }
