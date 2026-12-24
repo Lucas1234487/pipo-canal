@@ -1,0 +1,29 @@
+{
+ "figura": "figuras/hercules.json",
+ "dur": 16.0, "fps": 30, "bpm": 120, "semente": 7,
+ "atos": [
+  {"nome": "carrega", "t": 0.0,  "palavra": "RAIO",    "paleta": "noite"},
+  {"nome": "ferve",   "t": 4.0,  "palavra": "30.000°", "y": 305, "paleta": "brasa"},
+  {"nome": "aperta",  "t": 7.25, "palavra": "RAIO",    "paleta": "noite"},
+  {"nome": "silencio","t": 10.25,"palavra": "",        "paleta": "breu"},
+  {"nome": "explode", "t": 11.0, "palavra": "TROVÃO", "y": 345, "paleta": "clarao"},
+  {"nome": "volta",   "t": 14.3, "palavra": "RAIO",    "paleta": "noite"}
+ ],
+ "paletas": {
+  "noite":  {"tecido": [20,18,24],   "raio": [40,34,52],   "palavra": [255,208,0],  "eco": [255,208,0], "aura": [[232,52,20],[255,208,0],[250,240,214]], "papel": [250,240,214], "tinta": [16,14,20], "spot": [232,52,20], "pedra": [250,240,214]},
+  "brasa":  {"tecido": [222,40,18],  "raio": [178,20,14],  "palavra": [250,240,214],"eco": [16,14,20],  "aura": [[16,14,20],[255,208,0],[250,240,214]], "papel": [250,240,214], "tinta": [16,14,20], "spot": [255,170,0], "pedra": [255,208,0]},
+  "breu":   {"tecido": [9,8,12],     "raio": [9,8,12],     "palavra": [40,36,48],   "eco": [40,36,48],  "aura": [[9,8,12],[9,8,12],[9,8,12]], "papel": [58,54,70], "tinta": [9,8,12], "spot": [30,27,38], "pedra": [44,40,54]},
+  "clarao": {"tecido": [255,208,0],  "raio": [255,150,0],  "palavra": [250,240,214],"eco": [16,14,20],  "aura": [[16,14,20],[222,40,18],[250,240,214]], "papel": [250,240,214], "tinta": [16,14,20], "spot": [222,40,18], "pedra": [250,240,214]}
+ },
+ "voz": {"voice": "pt-BR-AntonioNeural", "rate": "+4%", "pitch": "-4Hz",
+  "falas": [
+   {"t": 0.03, "text": "O ar em volta de um raio fica cinco vezes mais quente que a superfície do Sol."},
+   {"t": 4.08, "text": "Cerca de trinta mil graus Celsius, num piscar de olhos."},
+   {"t": 7.32, "text": "Quente assim, o ar só tem uma saída: explodir."},
+   {"t": 11.95, "text": "Trovão é isso: o ar explodindo."},
+   {"t": 14.12, "text": "Sabe por quê?"},
+   {"t": 15.35, "text": "Porque"}
+  ]},
+ "destaques": ["raio", "cinco", "vezes", "quente", "sol", "trinta", "mil", "graus", "celsius", "explodir", "trovão", "explodindo"],
+ "assinatura": "PIPOPOP  /  EDIÇÃO RAIO  /  30.000 °C"
+}
