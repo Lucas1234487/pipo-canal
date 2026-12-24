@@ -78,9 +78,9 @@ def mixa(cfg, W, saida):
     # ---- voz e mistura
     fal, leg = voz(cfg, W)
     for t, x in fal: poe(vz, x, t, 1.)
-    vz = pico(filtro(vz, 85, "high"), .8); env = np.convolve(np.abs(np.r_[vz, vz, vz]), np.ones(4800) / 4800, "same")[N:2 * N]; duck = 1 - .62 * np.clip(env / .07, 0, 1)
+    vz = pico(filtro(vz, 85, "high"), .8); env = np.convolve(np.abs(np.r_[vz, vz, vz]), np.ones(4800) / 4800, "same")[N:2 * N]; duck = 1 - .78 * np.clip(env / .07, 0, 1)
     cala = np.ones(N); i0, i1 = int((S + .02) * SR), int(X * SR); cala[i0:i1] = 0; cala[i0 - 2400:i0] = np.linspace(1, 0, 2400)
-    m = mus * (duck * cala)[:, None] * .62 + fx * (1 - .4 * (1 - duck) / .62)[:, None] * .8; m[i0:i1] = fx[i0:i1] * .5; m += vz[:, None] * 1.05
+    m = mus * (duck * cala)[:, None] * .62 + fx * (1 - .75 * (1 - duck) / .78)[:, None] * .8; m[i0:i1] = fx[i0:i1] * .5; m += vz[:, None] * 1.2
     m = np.vstack([m] * 3); m = np.tanh(m * 1.15) / 1.0
     raw = W + "/mix.f32"; m.astype(np.float32).tofile(raw); E = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", raw]; g = 0.
     def af(g): return f"volume={g:.2f}dB,aresample=192000,alimiter=limit=0.79:level=0:attack=2:release=60,aresample={SR},atrim={T}:{2 * T},asetpts=PTS-STARTPTS"
