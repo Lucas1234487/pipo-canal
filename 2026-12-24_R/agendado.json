@@ -1,0 +1,37 @@
+{
+ "aprovado": "Lucas, 24/12: quero que esse post do raio saia hoje",
+ "youtube": {
+  "via": "api_direta",
+  "horario": "2026-12-24T12:15:41-03:00",
+  "video": "upload.mp4",
+  "id": "5pIt2khtkaY",
+  "link": "https://youtube.com/shorts/5pIt2khtkaY",
+  "status": "publicado"
+ },
+ "instagram": {
+  "via": "api_meta",
+  "horario": "2026-12-24T12:15:41-03:00",
+  "video": "upload.mp4",
+  "id": "18065002598652501",
+  "link": "https://www.instagram.com/reel/DhVgOrxPzEG/",
+  "status": "publicado"
+ },
+ "facebook": {
+  "via": "api_meta",
+  "horario": "2026-12-24T12:15:41-03:00",
+  "video": "upload.mp4",
+  "id": "1521299693268979",
+  "link": "https://www.facebook.com/reel/1521299693268979",
+  "status": "publicado"
+ },
+ "ig_fb": {
+  "horario": "2026-12-24T12:15:41-03:00",
+  "instagram": "18065002598652501",
+  "instagram_via": "api_meta",
+  "publicado": true,
+  "facebook": "1521299693268979",
+  "link": "https://www.instagram.com/reel/DhVgOrxPzEG/",
+  "facebook_via": "api_meta"
+ },
+ "obs": "fora do processo: publicado a pedido do Lucas sem QA-Gemini/QA-Claude e sem faixa EN; guardrails bloqueava por formato de short 720x1280"
+}
