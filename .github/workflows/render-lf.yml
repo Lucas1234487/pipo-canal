@@ -44,6 +44,7 @@ jobs:
           NUCLEOS: "4"
           ESC: "0.75"
           AM: "40"
+          SO: ${{ matrix.item.so }}
         working-directory: anim
         run: python3 render_anim.py "$PLANO" "$FMT" "$FATIA"
       - id: nome

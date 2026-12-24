@@ -8,7 +8,8 @@ AN=os.environ.get('ANIM','/tmp/lf/anim'); FIL=LF+'/upload.mp4'; VOZ='/tmp/lf/fin
 PL=dict(mesa4=(0,184),cidade=(184,279),vela=(279,349),mesa15=(349,477),parede=(477,646),dia7=(646,740),dia10=(740,797),vazio=(797,863),janela=(6465,6644),gnomon=(6644,6882),laje=(6882,7031),voo=(7031,7165),porta=(7165,7368))
 de=lambda f:next(p for p,(a,b) in PL.items() if a<=f<b)
 SECO={'mesa4','vela','mesa15','dia7','dia10','voo','porta'}   # entram em corte seco; as outras em fusao
-LT=R.lut(1.06); HV=1920; yy,xx=np.mgrid[0:1920,0:1080].astype(np.float32); VV=np.dstack([((1-.40*np.clip((xx/1080-.5)**2*1.3+(yy/1920-.5)**2*1.7,0,1))*255).astype(np.uint8)]*3); VH=np.dstack([(R.VIG*255).astype(np.uint8)]*3)
+LT=R.lut(1.06); LP=dict(vazio=R.lut(1.45));   # cena escura ganha luz
+HV=1920; yy,xx=np.mgrid[0:1920,0:1080].astype(np.float32); VV=np.dstack([((1-.40*np.clip((xx/1080-.5)**2*1.3+(yy/1920-.5)**2*1.7,0,1))*255).astype(np.uint8)]*3); VH=np.dstack([(R.VIG*255).astype(np.uint8)]*3)
 def cru(f,fmt):
     p=de(f); a=cv2.imread(f'{AN}/{p}_{fmt}/f{f:05d}.png'); W,H=(1920,804) if fmt=='h' else (1080,1920)
     if a is None: raise SystemExit(f'falta quadro {p} {fmt} {f}')
@@ -18,7 +19,7 @@ def brilho(a):   # halo quente em volta da chama, feito em 1/4
 def quadro(f,fmt):
     a=brilho(cru(f,fmt)); p=de(f); f0=PL[p][0]
     if p not in SECO and f-f0<R.XF and f0 not in(0,6465): b=brilho(cru(f0-1,fmt)); a=cv2.addWeighted(a,(f-f0+1)/(R.XF+1),b,1-(f-f0+1)/(R.XF+1),0)
-    a=R.trata(a,LT,.92,VH if fmt=='h' else VV); return a
+    a=R.trata(a,LP.get(p,LT),.92,VH if fmt=='h' else VV); return a
 def grao_v(a,f):
     p,n=R.GR[(f//2)%8]; p=np.vstack([p[:,:1080]]*3)[:1920]; n=np.vstack([n[:,:1080]]*3)[:1920]; return cv2.subtract(cv2.add(a,cv2.merge([p]*3)),cv2.merge([n]*3))
 SUB445=(237.9,238.80)
