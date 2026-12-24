@@ -17,7 +17,7 @@ def mesa4(S):
     f,zt,v=_mesa(S,4,'quinta-feira'); a=Folha(3,'quarta-feira'); a.o.location=(0,-.10,5.2); vx,vy=(1.85,-2.3) if v else (3.0,-1.75)
     V=Vela(vx,vy,zt,2.55 if v else 2.35,en=560 if v else 470); mundo(FRIO,.02); luz('AREA',(-8,-7,8),900,FRIO,2.5,alvo=(-1,0,3)); cam=camera(50,2.4)
     def pose(t):
-        a.arranca(t,min(1,.16+t/1.05*.84)); a.o.hide_render=t>1.1; f.parada(t,1+1.6*math.exp(-((t-.75)/.35)**2)); V.pose(t,1,.35*math.exp(-((t-.62)/.22)**2)-.18*math.exp(-((t-1.1)/.25)**2)); k=t/6.13; e=.6*k+.4*suave(0,1,k)
+        a.arranca(t,min(1,.13+t/1.75*.87)); a.o.hide_render=t>1.8; f.parada(t,1+1.6*math.exp(-((t-1.0)/.45)**2)); V.pose(t,1,.35*math.exp(-((t-.85)/.28)**2)-.18*math.exp(-((t-1.4)/.28)**2)); k=t/6.13; e=.6*k+.4*suave(0,1,k)
         if v: mira(cam,(.5-.3*e,-15.6+2.3*e,2.2+.1*e),(.16,0,1.95+.25*e),foco=15.4-2.3*e)
         else: mira(cam,(1.6-.9*e,-13.4+2.6*e,3.0+.1*e),(.95-.25*e,0,3.12+.05*e),foco=13.3-2.6*e)
     return pose
