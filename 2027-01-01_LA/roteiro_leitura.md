@@ -48,23 +48,23 @@ Longo de sexta, 01/01/2027, 11h. Um fio só: por que a gente promete justo nessa
 - **[SHORT jano]** C3T6 No dia primeiro, os romanos trocavam doces e só diziam coisa boa. O começo dava o tom do resto.
 - **[SHORT jano]** C3T7 A meia-noite é uma porta. E é bem ali, no meio dela, que a gente promete.
 - **[ACERVO]** C3T8 Em Roma, a promessa era coisa de Estado. Desde cento e cinquenta e três antes de Cristo, os dois cônsules, os chefes do governo, assumiam o cargo em primeiro de janeiro. _(imagem: relevo romano, Fórum em gravura)_
-- **[ACERVO]** C3T9 Eles subiam a colina do Capitólio, sacrificavam touros brancos a Júpiter e pagavam o voto feito um ano antes pelo bem de Roma. _(imagem: relevo de sacrifício romano)_
-- **[ACERVO]** C3T10 E, na mesma hora, faziam outro. Promessa cumprida, promessa nova. Todo primeiro de janeiro. _(imagem: moeda romana, altar)_
-- **[ACERVO]** C3T11 Era um trato, com data marcada e cobrança em público. Se Roma continuava de pé, o deus tinha feito a parte dele. Hora de pagar. _(imagem: ruína romana, moeda na mão)_
+- **[ACERVO]** C3T9 Eles subiam a colina do Capitólio, sacrificavam touros brancos a Júpiter e, ali mesmo, faziam um voto pelo bem de Roma. _(imagem: relevo de sacrifício romano)_
+- **[ACERVO]** C3T10 Uma promessa pública, em voz alta, repetida no começo de cada governo. Todo primeiro de janeiro. _(imagem: moeda romana, altar)_
+- **[ACERVO]** C3T11 E voto, pra um romano, era um trato. Se o deus fizesse a parte dele, quem prometeu tinha que pagar. _(imagem: ruína romana, moeda na mão)_
 - **[ACERVO]** C3T12 Em latim, essa promessa feita a um deus se chamava votum. É a mesma palavra que a gente usa até hoje, quando deseja votos de feliz Ano-Novo. _(imagem: inscrição romana em pedra)_
 - **[ACERVO]** C3T13 Só que era o voto de um governo, em nome de todo mundo. Ninguém ali estava prometendo dormir mais cedo. _(imagem: multidão em gravura romana)_
 
 ## 4. A promessa vira sua
 
 - **[ACERVO]** C4T1 Pra promessa virar sua, ela precisou sair do templo e entrar num caderno. _(imagem: caderno antigo, pena)_
-- **[ACERVO]** C4T2 Dois de janeiro de mil seiscentos e setenta e um. Uma escritora escocesa, Anne Halkett, abre o diário e escreve um título no alto da página: Resoluções. _(imagem: mulher escrevendo, pintura do século 17)_
+- **[ACERVO]** C4T2 Dois de janeiro de mil seiscentos e setenta e um. Uma escritora, Anne Halkett, abre o diário e escreve um título no alto da página: Resoluções. _(imagem: mulher escrevendo, pintura do século 17)_
 - **[ACERVO]** C4T3 Embaixo, uma lista. Muita coisa tirada da Bíblia. O que ela não faria mais. O que ela tentaria fazer. _(imagem: página manuscrita)_
 - **[ACERVO]** C4T4 Não é a primeira promessa da história, e ninguém sabe qual foi. Mas já tem a nossa cara: uma pessoa, sozinha, com uma lista, no comecinho de janeiro. _(imagem: vela, mesa, papel)_
 - **[ACERVO]** C4T5 No século seguinte, em Londres, John Wesley, o fundador do metodismo, juntou umas mil e oitocentas pessoas pra renovar, juntas, a aliança com Deus. _(imagem: gravura de John Wesley pregando)_
 - **[ACERVO]** C4T6 Foi em agosto. Mas o costume logo escorregou pra virada do ano. A data puxa a promessa. _(imagem: igreja à luz de velas)_
 - **[ACERVO]** C4T7 Em muitas igrejas metodistas ele existe até hoje, na noite do dia trinta e um ou no comecinho de janeiro. _(imagem: igreja à noite, velas)_
-- **[ACERVO]** C4T8 E, onde tem promessa, tem promessa quebrada. Em mil oitocentos e dois, uma revista irlandesa já fazia piada com isso. _(imagem: caricatura inglesa de 1800)_
-- **[ACERVO]** C4T9 Os políticos, dizia ela, resolveram pensar só no bem do país. E os médicos, cobrar baratinho. _(imagem: caricatura de médico e político)_
+- **[ACERVO]** C4T8 E, onde tem promessa, tem promessa quebrada. Em mil oitocentos e dois, uma revista irlandesa publicou uma lista de resoluções pra cada profissão. Pelo jeito, era piada. _(imagem: caricatura inglesa de 1800)_
+- **[ACERVO]** C4T9 Os políticos iam pensar só no bem do país. E os médicos, cobrar baratinho. _(imagem: caricatura de médico e político)_
 - **[ACERVO]** C4T10 Onze anos depois, um jornal de Boston reclama de quem peca dezembro inteiro, já contando com a página limpa de janeiro. _(imagem: jornal antigo, prensa)_
 - **[ACERVO]** C4T11 Dois séculos, e a gente não mudou nada. O que será que essa data tem? _(imagem: rua antiga vira rua de hoje)_
 
@@ -97,9 +97,9 @@ Longo de sexta, 01/01/2027, 11h. Um fio só: por que a gente promete justo nessa
 
 - **[ACERVO]** C7T1 Então, por que a gente promete justo nessa noite? _(imagem: fogos se apagando, céu escuro)_
 - **[ACERVO]** C7T2 Porque ela é uma porta. A Babilônia pôs ali um rei tendo que responder. Roma pôs um deus que olha pros dois lados. _(imagem: leão, moeda de Jano)_
-- **[ACERVO]** C7T3 Uma mulher na Escócia pôs um caderno. E você, ontem à noite, pôs a sua frase, provavelmente com uma taça na mão. _(imagem: caderno, taça)_
+- **[ACERVO]** C7T3 Uma mulher, sozinha, pôs um caderno. E você, ontem à noite, pôs a sua frase, provavelmente com uma taça na mão. _(imagem: caderno, taça)_
 - **[ACERVO]** C7T4 Repara no que mudou. Primeiro, a virada era uma prestação de contas. Depois, um trato com os deuses. Depois, uma lista no caderno. O que ficou foi o gesto: parar, olhar pra trás e escolher uma coisa. _(imagem: as 3 épocas lado a lado)_
 - **[ACERVO]** C7T5 A meia-noite não muda ninguém. Ela só deixa a gente parado na porta por um segundo, vendo os dois lados. _(imagem: porta aberta, luz)_
 - **[ACERVO]** C7T6 Passar por ela é com você. E, se a promessa cair em fevereiro, tudo bem. Segunda-feira também é uma porta. _(imagem: sol nascendo na praia, pegadas)_
-- **[ACERVO]** C7T7 Curta e siga o PipoPop. E conta aqui: qual palavra você vai trocar? _(imagem: encerramento padrão (balão, tema papel))_
+- **[ACERVO]** C7T7 Se você gostou, curte. Segue o PipoPop. E comenta: qual palavra você vai trocar? _(imagem: encerramento padrão (balão, tema papel))_
 

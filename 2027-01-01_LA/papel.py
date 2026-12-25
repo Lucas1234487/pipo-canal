@@ -1,8 +1,8 @@
 # Motor de papel (shorts 2 e 3): recortes com altura propria, sombra de sol, paralaxe e luz de janela. Sem 3D pesado.
-import cv2,numpy as np,io,math,subprocess
+import os,cv2,numpy as np,io,math,subprocess
 from numba import njit,prange
 from PIL import Image,ImageDraw,ImageFont
-W,H=1080,1920; S=1.5
+W,H=(1920,1080) if os.environ.get('LONGO16') else (1080,1920); S=1.5
 LIN=((np.arange(256)/255.)**2.2).astype(np.float32); rng=np.random.default_rng(5)
 FRED='/home/claude/pipo-canal/kit/Fredoka-700.ttf'
 def fonte(n,s): return ImageFont.truetype(n if n.startswith('/') else subprocess.run(['fc-match','-f','%{file}',n],capture_output=True,text=True).stdout,int(s))

@@ -1,9 +1,9 @@
 # Motor do estilo muralha: relevo de tijolo esmaltado reiluminado quadro a quadro (altura + cor + brilho), sem 3D pesado.
 # Cada peca (cabeca, coroa, braco, leao) e um mapa de altura que se move por baixo da malha de tijolos fixa.
-import cv2,numpy as np,io,math,subprocess,os
+import os,cv2,numpy as np,io,math,subprocess,os
 from numba import njit,prange
 from PIL import Image,ImageDraw,ImageFont
-W,H=1080,1920; S=2
+W,H=(1920,1080) if os.environ.get('LONGO16') else (1080,1920); S=2
 hx=lambda c:np.array([int(c[i:i+2],16) for i in(1,3,5)],np.float32)
 LIN=((np.arange(256)/255.)**2.2).astype(np.float32)
 _r=np.random.default_rng(3)
