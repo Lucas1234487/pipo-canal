@@ -65,6 +65,6 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
 Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.
 
 ## Próximo
-1. Juntar a leitura do PC (dezenas de milhares de vídeos) e refazer tudo.
-2. Confirmar os 8 itens e as 6 receitas do `PADRAO.md` nos vídeos do PC, que são de outra parte da base.
+1. Feito em 25/12: 1.829 vídeos lidos no PC confirmaram o padrão (ver `PADRAO.md`). Se vierem mais, serve para afinar.
+2. Itens confirmados: som, meme, conflito, para e anda, prestes a acontecer, frase. Receita "Vai dar certo?" não confirmou.
 3. Teste com os vídeos novos e, depois, o fluxo de criação.

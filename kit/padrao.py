@@ -2,9 +2,9 @@
 Uso: python3 kit/padrao.py fila/<pasta> [...]   |   python3 kit/padrao.py --frase "Quando sua vó te pega..."
 Lê "padrao" do meta.json: {"frase": "...", "versao": "A", "itens": [...]}"""
 import json, os, re, sys
-ITENS = {"som": "som forte que depois baixa", "prestes": "algo prestes a acontecer no centro", "para_anda": "movimento que para e anda",
-         "conflito": "dois personagens em conflito", "meme": "frase em cima e cena embaixo", "sem_cenario": "sem cenário vazio",
-         "frase": "frase de 6 palavras ou mais", "mistura": "duas coisas que não andam juntas"}
+ITENS = {"som": "som forte que depois baixa", "meme": "frase em cima e cena embaixo", "conflito": "dois personagens em conflito",
+         "para_anda": "movimento que para e anda", "prestes": "algo prestes a acontecer no centro", "frase": "frase de 6 palavras ou mais"}
+OPCIONAIS = {"sem_cenario", "mistura", "com_voce", "familia"}   # ajudam só de carona nos outros
 
 def frase(t):
     """-> lista de avisos sobre a frase de abertura"""
@@ -25,4 +25,4 @@ def confere(pasta):
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--frase"]: print("\n".join(frase(" ".join(sys.argv[2:]))) or "frase ok"); sys.exit()
     for p in sys.argv[1:]:
-        n, a = confere(p); print(f"{os.path.basename(p.rstrip('/'))}: {'?' if n is None else n}/8" + "".join(f"\n  - {x}" for x in a))
+        n, a = confere(p); print(f"{os.path.basename(p.rstrip('/'))}: {'?' if n is None else n}/{len(ITENS)}" + "".join(f"\n  - {x}" for x in a))
