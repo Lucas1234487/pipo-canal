@@ -62,6 +62,10 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
    b) propor 3 direções visuais realmente diferentes entre si (técnica, paleta, câmera, tipo de personagem ou nenhum), cada uma com a referência de onde vem (escultura, cinema, gravura, cartaz, fotografia, brinquedo) e por que combina;
    c) escolher uma e fazer 1 quadro parado dela, no tamanho do celular. Só anima o que impressiona parado;
    d) mostrar o quadro ao Lucas antes do render. Foi assim que o Véu saiu, e foi sem isso que saíram os 3 shorts de 30/12 a 01/01, que ele não gostou e ficam só como teste.
+   e) três perguntas antes de aprovar o quadro (Lucas, 24/12 22:58):
+      - a ideia faz sentido para o tema? Briga só quando há mesmo duas forças opostas. Calendário etíope não é briga ("não faz nem sentido ser uma briga").
+      - dá para reconhecer o lugar ou o assunto na hora? Tema de país pede bandeira, mapa, paisagem ou objeto real de lá.
+      - quem vê sem som e sem contexto entende o que é aquilo? Linha da data solta no mar não se entende; no globo ou no mapa, sim. Símbolo abstrato (mancha, facho, aura) não substitui a coisa explicada.
    Proibido partir do último motor que funcionou. Reusar código pode; reusar a cara do vídeo anterior precisa de motivo escrito.
 23. MINIATURA também passa pela regra 22 (mesma mensagem: "nada criativa, sempre caindo nesse padrão, já disse que não é o que queria"). A receita da palavra gigante com eco e X nos olhos é UMA opção, não o padrão. Levar 3 capas de conceitos diferentes, no máximo 1 nessa receita. [D]
 
