@@ -15,7 +15,7 @@ class Quadro(Comp):
         pos, z = CAM["pos"], CAM["alvo"] - CAM["pos"]; z = z / np.linalg.norm(z); x = np.cross(z, V3(0, 1, 0)); x /= np.linalg.norm(x); y = np.cross(x, z); f = 960 / math.tan(math.radians(CAM["vert"] / 2)); d = P - pos; c = d @ z; return np.stack([540 + d @ x * f / c, 960 - d @ y * f / c, c], 1)
     def aperta(s, im, sx, sy, R, D, forca):
         """a superfície cede sob os dedos e o plasma espremido clareia entre eles"""
-        n = int(R * 1.7); x0, y0 = int(sx) - n, int(sy) - n; b = im[y0:y0 + 2 * n, x0:x0 + 2 * n].copy(); Y, X = np.mgrid[0:2 * n, 0:2 * n].astype(np.float32); X += x0; Y += y0; dx = dy = h = 0
+        n = int(min(R * 1.7, sx - 1, W - sx - 1, sy - 1, H - sy - 1)); x0, y0 = int(sx) - n, int(sy) - n; b = im[y0:y0 + 2 * n, x0:x0 + 2 * n].copy(); Y, X = np.mgrid[0:2 * n, 0:2 * n].astype(np.float32); X += x0; Y += y0; dx = dy = h = 0
         for a, c in D: u, v = X - a, Y - c; g = np.exp(-(u * u + v * v) / (2 * (R * .13) ** 2)); dx = dx + u * g * .30; dy = dy + v * g * .30; h = h + g
         im[y0:y0 + 2 * n, x0:x0 + 2 * n] = 0; o = leva(b, X - x0 - dx * forca, Y - y0 - dy * forca, cv2.INTER_LINEAR); d = np.hypot(X - sx, Y - sy) / R; an = np.clip(1.05 - d, 0, .12) / .12; h = np.clip(h, 0, 1.2); viz = np.clip(largo(np.float32(h), R * .16) * 2.2 - h * 1.15, 0, 1); return x0, y0, n, o * (1 + (.55 * viz * an)[..., None] * forca - (.62 * h * an)[..., None] * F3([.55, 1., 1.25]) * forca).clip(.05) + (viz * an * forca)[..., None] * F3([1., .60, .34]) * .75
     def faz(s, pasta):

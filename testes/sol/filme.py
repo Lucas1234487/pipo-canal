@@ -32,9 +32,11 @@ class Filme(Quadro):
         C = s.cam_; pos, z = C["pos"], C["alvo"] - C["pos"]; z = z / np.linalg.norm(z); x = np.cross(z, V3(0, 1, 0)); x /= np.linalg.norm(x); y = np.cross(x, z); f = 960 / math.tan(math.radians(C["vert"] / 2)); d = np.asarray(P, float) - pos; c = d @ z; return np.stack([540 + d @ x * f / c, 960 - d @ y * f / c, c], 1)
     def luzes(s, n):
         """EXR com as três luzes separadas; recorte das mãos volta para o lugar"""
-        a = np.nan_to_num(le(f"{s.pasta}/{n}.exr")).clip(0, 40)
-        if a.shape[0] < 1900: q = np.zeros((H, W, 4), np.float32); h, w = a.shape[:2]; y0 = H - round(.62 * H); x0 = round(.2 * W); q[y0:y0 + h, x0:x0 + w] = a[:H - y0]; return q
-        return a
+        f = f"{s.pasta}/{n}.exr"
+        if not os.path.exists(f): import glob; f = min(glob.glob(f"{s.pasta}/{n[:-3]}*.exr"), key=lambda z: abs(int(z[-7:-4]) - int(n[-3:])))   # prévia com poucas camadas: a mais próxima
+        a = np.nan_to_num(le(f)).clip(0, 40)
+        if a.shape[1] / a.shape[0] > .7: q = np.zeros((H, W, 4), np.float32); x0, x1, y0, y1 = round(.2 * W), round(.8 * W), H - round(.62 * H), H - round(.28 * H); q[y0:y1, x0:x1] = cv2.resize(a, (x1 - x0, y1 - y0)); return q
+        return a if a.shape[0] == H else cv2.resize(a, (W, H))
     @functools.lru_cache(4)
     def camada_(s, tipo, cam, i): return s.luzes(f"{tipo}_{cam}_{i:03d}")
     def entre(s, tipo, cam, x, n, volta=False):
@@ -55,7 +57,7 @@ class Filme(Quadro):
         im += (F3(l) / 255 * .55 * prata)[..., None] * F3([.92, .95, 1.]); return im
     def nucleo(s, im, t, sx, sy, R, k):
         """dentro do Sol: núcleos correm, batem e se fundem, cada vez mais rápido enquanto a gravidade aperta"""
-        g = K(t, (6.2, .25), (9.8, 1.)); X, Y = s.XX - sx, s.YY - sy; d = np.hypot(X, Y) / R; jan = sv_(1., .80, d + .06 * (s.nuv[1] - .5)) * k; a = s.ru(2, X * .5 + 300 + 50 * t, Y * .5 + 300 - 40 * t); b = s.ru(3, X * .4 + 160 * a, Y * .4 - 60 * t); fu = (np.exp(-(d / .8) ** 2) * (.05 + .20 * a * b))[..., None] * F3([1., .42, .10]) * (.5 + g) + (np.exp(-(d / (.20 + .12 * g)) ** 2) * (.10 + .55 * g))[..., None] * F3([1., .80, .48]); L = np.zeros_like(im); PV = 26; ff = s.fase_nuc(t)
+        g = K(t, (6.2, .25), (9.8, 1.)); X, Y = s.XX - sx, s.YY - sy; d = np.hypot(X, Y) / R; jan = sv_(1., .80, d + .06 * (s.nuv[1] - .5)) * k; a = s.ru(2, X * .5 + 300 + 50 * t, Y * .5 + 300 - 40 * t); b = s.ru(3, X * .4 + 160 * a, Y * .4 - 60 * t); fu = (np.exp(-(d / .8) ** 2) * (.16 + .75 * a * b))[..., None] * F3([1., .40, .09]) * (.8 + .9 * g) + (np.exp(-(d / (.20 + .12 * g)) ** 2) * (.20 + .75 * g))[..., None] * F3([1., .72, .36]); L = np.zeros_like(im); PV = 26; ff = s.fase_nuc(t)
         for i in range(PV):
             x = ff + i / PV; n = int(x); f = x - n; q = random.Random(i * 13 + n * 7); an, rr = q.uniform(0, 6.28), .66 * math.sqrt(q.random()); cx, cy = sx + math.cos(an) * rr * R, sy + math.sin(an) * rr * R; an2 = q.uniform(0, 6.28); ab = (1 - min(1, f / .5)) ** 1.3 * R * .42; e = R * q.uniform(.028, .044); vis = min(1, f * 7, (1 - f) * 4)
             def bola(px, py, e, c, br):
@@ -73,12 +75,12 @@ class Filme(Quadro):
         X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y) + 1e-3; d = 0; cr = 0
         for t0, f in ONDAS:
             for a in (t - t0, t - t0 - DUR):
-                if 0 <= a < 1.7: r0 = (150 + 1150 * a ** .85) * max(z, .3); q = (r - r0) / (150 * max(z, .3) * (1 + .5 * a)) + .35 * (s.nuv[1] - .5); en = np.exp(-q * q * .8) * f * math.exp(-a * 1.3) * min(1, r0 / 250); d = d + 62 * min(1, z) * np.sin(2.6 * q) * en; cr = cr + np.exp(-((q - .25) / .16) ** 2) * en * .10
+                if 0 <= a < 1.7: r0 = (150 + 1150 * a ** .85) * max(z, .3); q = (r - r0) / (150 * max(z, .3) * (1 + .5 * a)) + .35 * (s.nuv[1] - .5); en = np.exp(-q * q * .8) * f * math.exp(-a * 1.3) * min(1, r0 / 250); d = d + 38 * min(1, z) * np.sin(2.6 * q) * en; cr = cr + np.exp(-((q - .25) / .16) ** 2) * en * .10
         if np.isscalar(d): return im
         im = np.dstack([cv2.remap(im[..., k], np.float32(s.XX + X / r * d * e), np.float32(s.YY + Y / r * d * e), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) for k, e in enumerate((.94, 1., 1.07))]); return im * (1 + 1.6 * cr[..., None]) + cr[..., None] * F3([.30, .32, .36])
     def quadro(s, t):
-        t = t % DUR; e = roteiro(t); cam = e["cam"]; s.cam_ = CAMS[cam]; pr = lambda p: s.prv(np.asarray(p, float)[None])[0]; sx, sy, dz = pr((0, 0, 0)); fo = 960 / math.tan(math.radians(s.cam_["vert"] / 2)); R = e["R"] * fo / math.sqrt(max(1, dz ** 2 - e["R"] ** 2)); X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y); fx, fy, _ = pr(s.vz[0]); a, nev = s.nuv[0], np.clip(s.nuv[1] * 1.5 - .3, 0, 1); br, pt = e["br"], e["prata"]; fp = 2 * math.pi * t / DUR
-        im = s.cen.mean(2, keepdims=True) * .30 * (.25 + .75 * min(1, pt)); g = np.exp(-(((s.XX - fx + 60) / 560) ** 2 + ((s.YY - fy - 120) / 760) ** 2)) * (.45 + .75 * nev); im = im + (g * pt)[..., None] * F3([.30, .325, .36])
+        t = t % DUR; e = roteiro(t); cam = e["cam"]; s.cam_ = CAMS[cam]; pr = lambda p: s.prv(np.asarray(p, float)[None])[0]; sx, sy, dz = pr((0, 0, 0)); fo = 960 / math.tan(math.radians(s.cam_["vert"] / 2)); R = e["R"] * fo / math.sqrt(max(1, dz ** 2 - e["R"] ** 2)); X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y); fx, fy, _ = pr(s.vz[0]); a, nev = s.nuv[0], np.clip(s.nuv[1] * 1.5 - .3, 0, 1); br, pt = e["br"], e["prata"]; nb = 1 - min(1, e["longe"] * 1.7) if t < 24.05 else 1 - min(1, e["longe"] * 1.2); fp = 2 * math.pi * t / DUR
+        im = s.cen.mean(2, keepdims=True) * .30 * (.25 + .75 * min(1, pt)) * nb; g = np.exp(-(((s.XX - fx + 60) / 560) ** 2 + ((s.YY - fy - 120) / 760) ** 2)) * (.45 + .75 * nev); im = im + (g * pt * nb)[..., None] * F3([.30, .325, .36])
         cor = np.float32([[1., .6, .24], [1., .73, .42], [.84, .90, 1.]]) * np.float32([[br * (1 if e["qu"] > -.3 else .8)], [e["ouro"]], [pt]]); pint = lambda v: (v[..., :3] @ cor) * F3([1., .97, .94])
         v = s.entre("pano", cam, t / DUR * 4 * NL, NL, True) if cam == "aberta" else s.entre("pano", cam, (t - 2.6) / DUR * 4 * NL, 56); al = v[..., 3:].clip(0, 1); im = im * (1 - al) + pint(v)
         ih = (e["R"] - RAIOS[0]) / (RAIOS[1] - RAIOS[0]); mv = s.entre("solta", cam, e["solta"], 18) if e["solta"] > .05 else s.entre("mao", cam, ih, 40 if cam == "aberta" else 24)
@@ -88,7 +90,7 @@ class Filme(Quadro):
         if aperto > .02: luz = im - pre; T = s.tips(round(e["R"], 2)); T = T[T @ s.cam_["pos"] > .1 * e["R"] * np.linalg.norm(s.cam_["pos"])]; x0, y0, n, o = s.aperta(luz, sx, sy, R, s.prv(T)[:, :2] if len(T) else [], aperto); luz[y0:y0 + 2 * n, x0:x0 + 2 * n] = o; im = pre * (1 - np.clip((R - r) / 3, 0, 1))[..., None] + np.maximum(luz, 0)
         if e["dentro"] > 0: im = s.nucleo(im, t, sx, sy, R, e["dentro"])
         k = ma * (.72 if e["dentro"] > .5 else 1.); im = im * (1 - k) + (mc + (gl * (.12 + .30 * nev) * br)[..., None] * F3([1., .56, .22]) * .12) * k
-        hz = np.clip((s.YY - 1080) / 700, 0, 1) ** 1.2 * (.25 + .9 * nev); im = im * (1 - .55 * hz[..., None]) + hz[..., None] * F3([.085, .070, .058]) * min(1, pt)
+        hz = np.clip((s.YY - 1080) / 700, 0, 1) ** 1.2 * (.25 + .9 * nev); im = im * (1 - .55 * hz[..., None]) + hz[..., None] * F3([.085, .070, .058]) * min(1, pt) * nb
         SR_ = SER; solz = lambda zb, x, y: (np.hypot(s.xx[y:y + zb.shape[0], x:x + zb.shape[1]] * 2 - sx, s.yy[y:y + zb.shape[0], x:x + zb.shape[1]] * 2 - sy) < R) & (zb > dz - .5)
         w, al = s.ser.asas(s.prv, SR_, fp, e["infla"], e["asa"] * .95, solz=solz); w = bl(w, .7); q = largo(cv2.resize(w, (270, 480), interpolation=cv2.INTER_AREA), 14); im += cv2.resize(q, (W, H), interpolation=cv2.INTER_CUBIC).clip(0) * .55; im = im * (1 - cv2.resize(al, (W, H)))[..., None] + cv2.resize(w, (W, H), interpolation=cv2.INTER_CUBIC).clip(0)
         if cam == "aberta": w, al = s.ser.rodas(s.prv, SR_, fp, .7 * min(1, br), e["olhos"], pos=s.cam_["pos"]); im = im * (1 - al)[..., None] + w
@@ -98,7 +100,7 @@ class Filme(Quadro):
         if cam == "aberta" and e["longe"] <= 0: M = np.float32([[z, 0, sx - z * sx + ox], [0, z, sy - z * sy + oy]]); im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); qx, qy = sx, sy
         elif cam == "perto": M = np.float32([[z, 0, px - z * sx + ox], [0, z, py - z * sy + oy]]) if t >= 5.5 else np.float32([[z, 0, sx - z * sx + ox], [0, z, sy - z * sy + oy]]); im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); qx, qy = M[0, 0] * sx + M[0, 2], M[1, 1] * sy + M[1, 2]
         else:
-            k = min(1, e["longe"]); qx, qy = sx + (540 - sx) * k, sy + (760 - sy) * k; z = e["z"]; M = np.float32([[z, 0, qx - z * sx], [0, z, qy - z * sy]]); some = 1 - sv_(.62, 1., np.hypot((s.XX - 540) / 760, (s.YY - 960) / 1150)); mk = sv_(0, .25, k); peq = cv2.warpAffine(cv2.GaussianBlur(im, (0, 0), .45 / z) if z < .7 else im, M, (W, H), flags=cv2.INTER_LINEAR); ms = cv2.warpAffine(np.float32(some * mk + (1 - mk)), M, (W, H), flags=cv2.INTER_LINEAR); fundo = s.cen * .55 * k; im = fundo * (1 - ms[..., None]) + peq * ms[..., None] * (1 + .6 * k); s.irmas(im, t, k, qx, qy)
+            k = min(1, e["longe"]); qx, qy = sx + (540 - sx) * k, sy + (760 - sy) * k; z = e["z"]; M = np.float32([[z, 0, qx - z * sx], [0, z, qy - z * sy]]); some = 1 - sv_(.42, 1., np.hypot((s.XX - 540) / 600, (s.YY - 1000) / 1050)); mk = sv_(0, .25, k); peq = cv2.warpAffine(cv2.GaussianBlur(im, (0, 0), .45 / z) if z < .7 else im, M, (W, H), flags=cv2.INTER_LINEAR); ms = cv2.warpAffine(np.float32(some * mk + (1 - mk)), M, (W, H), flags=cv2.INTER_LINEAR); fundo = s.cen * .55 * k; im = fundo * (1 - ms[..., None]) + peq * ms[..., None] * (1 + .6 * k); s.irmas(im, t, k, qx, qy)
         im = s.onda(im, t, qx, qy, min(1., z)); s.sol_tela = (qx, qy); s.pipo(im, t, dict(fg=.1, fp=.6, br=min(1.25, .12 + br), vida=min(1, .15 + br), ceu=1.), *e["pipo"]); return s.revela(im, dict(bloom=1.05))
     def irmas(s, im, t, k, sx, sy):
         """a Terra, e a mesma disputa em outras estrelas"""
