@@ -1,0 +1,9 @@
+# varios padroes: grupos de comecos parecidos (K-Means) que seguram acima da media no treino E no teste
+import sys,warnings; warnings.filterwarnings('ignore'); sys.path.insert(0,'/tmp/ml/run'); from conta import *; from sklearn.cluster import KMeans; from sklearn.decomposition import PCA
+def grupos(K=36,semente=0):
+    v,y,s,c,f,w=carrega(); X,n=nomeadas(c,f,w); te=s=='test'; tr=np.where(~te)[0]; g=prep(X,tr); Z=g(X); cm=c.mean(1); pc=PCA(40,random_state=0).fit(cm[tr]); q=pc.transform(cm); q/=q[tr].std(); low=Z[:,[n.index(k) for k in('luz','satur','mov_med','cortes','db_s1','voz','ritmo_fala','detalhe')]]*.12; B=np.hstack([q,low]); km=KMeans(K,n_init=8,random_state=semente).fit(B[tr]); return v,y,te,c,f,w,X,Z,n,g,pc,B,km,km.predict(B)
+if __name__=='__main__':
+    K=int(sys.argv[1]) if len(sys.argv)>1 else 36; v,y,te,c,f,w,X,Z,n,g,pc,B,km,L=grupos(K); tr=~te; b2,b0=(y[tr]==2).mean(),(y[tr]==0).mean(); bt2,bt0=(y[te]==2).mean(),(y[te]==0).mean(); print('base treino: segura',round(b2,2),'solta',round(b0,2),'| teste',round(bt2,2),round(bt0,2)); R=[]
+    for k in range(K):
+        a,b=(L==k)&tr,(L==k)&te; z=Z[a].mean(0); o=np.argsort(-z[:66])[:3]; lo=[j for j in np.argsort(-np.abs(z[66:]))[:4]+66]; R.append(((y[a].mean()-y[tr].mean()),(y[b].mean()-y[te].mean()) if b.sum() else np.nan,a.sum(),b.sum(),(y[a]==2).mean(),(y[a]==0).mean(),k,' + '.join(dict.fromkeys(n[j].split(': ')[1] for j in o)),' '.join(f'{n[j]}{z[j]:+.1f}' for j in lo)))
+    R.sort(key=lambda r:-r[0]); from scipy.stats import spearmanr; q=np.array([[r[0],r[1]] for r in R if r[3]>=8]); print('o que vale no treino se repete no teste? correlacao entre grupos',round(spearmanr(q[:,0],q[:,1])[0],2)); [print(f'{r[6]:2d} treino {r[0]:+.2f} teste {r[1]:+.2f} n {r[2]}/{r[3]} segura {r[4]*100:.0f}% solta {r[5]*100:.0f}% | {r[7]} | {r[8]}') for r in R]

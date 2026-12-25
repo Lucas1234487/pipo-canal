@@ -1,0 +1,59 @@
+# O que faz a pessoa ficar no vídeo (25/12/2026)
+
+**Resumo:** prever views direto quase não funciona. Prever quem fica nos primeiros 5 segundos funciona bem na base pública. Falta provar nos nossos.
+
+## Por que mirar em quem fica
+- YouTube, 62 vídeos nossos: mediana de 53% ficando, nenhum chegou a 70%. Correlação com views: 0,49. As duas são respostas, medidas depois de publicar.
+- Nossas views no YouTube são mais "chapadas" que 99,8% dos trechos de 33 vídeos da YTShorts-92K. A base só tem canais escolhidos, então os pequenos que nunca decolaram quase não aparecem nela.
+- Assunto parecido em OUTRO canal não diz nada sobre o nosso (correlação perto de zero em todas as faixas de semelhança). No MESMO canal diz: perto de um estouro de 10x, os parecidos rendem uns 25% a mais que os diferentes. Isso aparece antes e depois do estouro, então é o assunto certo para aquele canal, não empurrão do algoritmo.
+
+## Base
+SnapUGC (Snapchat, ECCV 2024): milhares de vídeos com três respostas, conforme quem assiste além do começo: segura, neutro, solta. Lemos os 5 primeiros segundos (6 quadros por um modelo de visão pronto, movimento, luz, som, voz e texto na tela). Nenhum vídeo foi guardado.
+- Licença: a página do projeto não informa licença. Uso só para aprender. Nada da base entra em vídeo nem em repo público.
+- As pastas são separadas por resposta. A primeira leitura pegou quase só vídeos que soltam e deu número torto; foi corrigida.
+
+## Disputa (1.986 vídeos de treino, 746 de teste nunca vistos; acerto = separar segura de solta, sorte = 50%)
+| Conta | Acerto | Conta | Acerto |
+|---|---|---|---|
+| Regressão logística | 80,2% | CNN | 80,1% |
+| SVM | 80,1% | MLP ReLU | 79,8% |
+| MLP tanh | 80,2% | LightGBM | 79,3% |
+| Regressão linear | 79,9% | XGBoost e CatBoost | 79,1% |
+| Random Forest | 78,4% | Rede mista (neurônio por característica) | 77,4% |
+| LSTM | 76,1% | KNN | 75,7% |
+| Transformer pequeno | 75,6% | Naive Bayes | 70,7% |
+| MLP gaussiana | 69,7% | Árvore de decisão | 66,8% |
+| MLP senoidal | 52,4% | | |
+
+- O reforço não ajudou aqui (MLP ReLU sem reforço: 80,2%). Na YTShorts-92K tinha ajudado.
+- 255 combinações de características x 3 contas: o que aparece + som já dá 79,0%; a melhor escolhida na validação deu 80,8%.
+- Nos vídeos da base com cara de animação o acerto é o mesmo (80,3%, 169 vídeos).
+
+## A conta simples (1.691 vídeos com o texto da tela lido)
+Um ponto para cada: manchete na metade de cima desde o 1º quadro; som forte desde o 1º instante; personagem em cena, não paisagem nem objeto.
+| Pontos | Segura | Solta | Vídeos | Só no teste |
+|---|---|---|---|---|
+| 3 | 55% | 18% | 193 | 48% / 21% (48) |
+| 2 | 43% | 25% | 536 | 47% / 20% (147) |
+| 1 | 27% | 38% | 652 | 29% / 37% (156) |
+| 0 | 16% | 43% | 310 | 10% / 46% (71) |
+
+## Tipos de manchete
+| Tipo | Segura | Solta | Vídeos | Só no teste |
+|---|---|---|---|---|
+| Situação ("quando...", "POV", "aquele...") | 57% | 7% | 100 | 50% / 3% (30) |
+| Pergunta | 55% | 15% | 88 | 48% / 17% (29) |
+| Fala com você | 54% | 12% | 129 | 46% / 12% (41) |
+| Adivinhe, como, por que | 49% | 16% | 63 | 20% / 20% (20), não confirmou |
+
+O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% solta; teste na mesma direção).
+
+## Nos nossos
+- Nota prevista x resultado: fraco no Instagram (0,15 a 0,29), nada no YouTube. 32% dos nossos são "fora da curva" para a base, contra 5% dela mesma.
+- Os 4 que menos fizeram pular (03/12 H, 10/12 C, 01/12 H, 21/12 H, de 18,7% a 25,5%) têm manchete de situação ou pergunta e personagem reagindo. Mas vários medianos também têm manchete: ajuda, não garante.
+- Os 8 shorts de 27 a 31/12 começam sem manchete de situação: número, palavra solta ou nada. Previsão registrada antes de publicar em `previsao_2026-12-25.json`.
+
+## Próximo
+1. Juntar a leitura do PC (dezenas de milhares de vídeos) e refazer tudo.
+2. Fechar vários padrões, com número de cada um.
+3. Só depois, o fluxo de criação e o teste com vídeos novos.

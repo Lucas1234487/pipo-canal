@@ -1,0 +1,11 @@
+import re,sys,json,warnings; warnings.filterwarnings('ignore'); sys.path.insert(0,'/tmp/ml/run'); from conta import *; from texto_vale import feat,limpa; import pandas as pd; from scipy.stats import mannwhitneyu as MW
+O={json.loads(l)[0]:json.loads(l)[1] for l in open('/tmp/ml/snap/ocr9.jsonl')}; K,cn,fn,wn=nossos(); v,y,s,c,f,w=carrega(); lim=np.percentile(f[:,NOMES.index('db_0.2s')],40)
+o=pd.read_pickle('/tmp/ml/nossos.pkl'); o=o[(o.views>=60)&o.pasta.notna()].drop_duplicates('pasta').set_index('pasta'); u=pd.read_pickle('/tmp/ml/yt_fica2.pkl').dropna(subset=['pasta']); u=u[u.v>300].drop_duplicates('pasta').set_index('pasta').s; po=json.load(open('/tmp/ml/sai2/posicao.json')); R=[]
+for i,k in enumerate(K):
+    if k[1]!='ig' or k[0] not in O or not O[k[0]]: continue
+    a=limpa(O[k[0]][0]); L=sum(len(re.sub(r'\W','',t[0])) for t in a if t[3]<.45); b=limpa(O[k[0]][1]) if len(O[k[0]])>1 else []; T=' '.join(t[0] for t in a if t[3]<.45); T2=' '.join(t[0] for t in b if t[3]<.45); z=lambda q:set(re.sub(r'\W','',q).lower()); fica=len(z(T)&z(T2))>=.7*max(1,len(z(T))) and abs(len(T)-len(T2))<=.35*len(T)+4 if L>=12 else False
+    R.append((k[0],L>=12,fica,fn[i][NOMES.index('db_0.2s')]>lim,o.pulo.get(k[0],np.nan),o.views.get(k[0],np.nan),u.get(k[0],np.nan),po.get(k[0]),T[:70]))
+R=pd.DataFrame(R,columns=['p','manchete','manchete_fica','som','pulo','views','yt','pos','texto']); print(R[['manchete','manchete_fica','som']].mean().round(2).to_dict(),len(R)); q=R.dropna(subset=['pulo'])
+for a in('manchete','manchete_fica'): x,z=q[q[a]],q[~q[a]]; print(f'{a}: sim n {len(x)} pulo {x.pulo.median():.1f} views {x.views.median():.0f} yt {x.yt.median():.0f} | nao n {len(z)} pulo {z.pulo.median():.1f} views {z.views.median():.0f} yt {z.yt.median():.0f} | p pulo {MW(x.pulo,z.pulo)[1]:.2f} views {MW(x.views,z.views)[1]:.2f}')
+print(R[R.p>='2026-12-19'][['p','manchete','manchete_fica','som','pulo','views','pos','texto']].to_string(index=False)); print(q.sort_values('pulo').head(8)[['p','manchete','pulo','views','texto']].to_string(index=False))
+print('\nTODOS com manchete, do que menos pulou ao que mais pulou'); [print(f'{r.pulo:5.1f}% views {r.views:5.0f} {r.p} {r.texto}') for r in q[q.manchete].sort_values('pulo').itertuples()]

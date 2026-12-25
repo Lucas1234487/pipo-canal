@@ -21,4 +21,6 @@ Ideias aprovadas para depois. Nada daqui começa sem o Lucas pedir.
 
 **Feito em 25/12/2026 (ele pediu às 14h04):** resultado em `modelo_receita/LEIA.md`. Modelo genérico quase não ganha em canal novo; com histórico do canal, cerca de +10%. Retomar com 150 a 200 vídeos nossos medidos.
 
+**Segunda rodada, 25/12/2026:** mirar em quem fica nos 5 primeiros segundos, não em views. Ver `modelo_receita/QUEM_FICA.md`. Falta juntar a leitura do PC, fechar os padrões, criar o fluxo e testar.
+
 **Primeiro passo (concluído):** baixar a base, treinar o modelo simples e comparar com o chute pela média em canais nunca vistos. Se não ganhar, parar. Se ganhar, dar nota aos ganchos antes de produzir.

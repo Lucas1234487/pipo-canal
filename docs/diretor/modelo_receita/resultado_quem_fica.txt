@@ -1,0 +1,137 @@
+treino 1986 teste 746 colunas 110
+regressao linear                 validacao 0.474/0.811 | TESTE correlacao 0.452 acerta 0.799 | 0s
+regressao logistica              validacao 0.477/0.811 | TESTE correlacao 0.461 acerta 0.802 | 0s
+logistica com curvas             validacao 0.469/0.805 | TESTE correlacao 0.430 acerta 0.782 | 0s
+arvore de decisao                validacao 0.279/0.687 | TESTE correlacao 0.246 acerta 0.668 | 0s
+Random Forest                    validacao 0.449/0.793 | TESTE correlacao 0.440 acerta 0.784 | 10s
+XGBoost                          validacao 0.476/0.812 | TESTE correlacao 0.445 acerta 0.791 | 3s
+LightGBM                         validacao 0.487/0.818 | TESTE correlacao 0.448 acerta 0.793 | 2s
+CatBoost                         validacao 0.480/0.814 | TESTE correlacao 0.446 acerta 0.791 | 13s
+SVM (nucleo RBF)                 validacao 0.489/0.820 | TESTE correlacao 0.460 acerta 0.801 | 1s
+KNN                              validacao 0.411/0.772 | TESTE correlacao 0.384 acerta 0.757 | 0s
+Naive Bayes                      validacao 0.351/0.731 | TESTE correlacao 0.309 acerta 0.707 | 0s
+MLP relu                         validacao 0.477/0.810 | TESTE correlacao 0.453 acerta 0.798 | 21s
+MLP seno                         validacao -0.004/0.497 | TESTE correlacao 0.035 acerta 0.524 | 19s
+MLP tanh                         validacao 0.467/0.805 | TESTE correlacao 0.456 acerta 0.802 | 19s
+MLP gauss                        validacao 0.276/0.686 | TESTE correlacao 0.284 acerta 0.697 | 19s
+MLP gelu                         validacao 0.481/0.813 | TESTE correlacao 0.446 acerta 0.794 | 19s
+MLP relu sem reforco             validacao 0.486/0.818 | TESTE correlacao 0.460 acerta 0.802 | 9s
+rede mista (cada grupo escolhe)  validacao 0.420/0.774 | TESTE correlacao 0.418 acerta 0.774 | 65s
+CNN                              validacao 0.467/0.806 | TESTE correlacao 0.458 acerta 0.801 | 131s
+LSTM                             validacao 0.440/0.790 | TESTE correlacao 0.400 acerta 0.761 | 64s
+Transformer                      validacao 0.330/0.723 | TESTE correlacao 0.384 acerta 0.756 | 111s
+JUNTO (pesos aprendidos) (0.473, 0.806) {'LightGBM': 0.063, 'MLP relu sem reforco': 0.054, 'CatBoost': 0.05, 'LSTM': 0.048, 'XGBoost': 0.038, 'CNN': 0.031, 'SVM (nucleo RBF)': 0.027, 'Random Forest': 0.024}
+JUNTO (media simples) (0.47, 0.804)
+
+1 3
+2 16
+3 48
+4 92
+5 132
+6 154
+7 161
+8 163
+contas testadas 765
+arvores   valid 0.472 TESTE 0.471 acerta 0.808 | aparece + movimento + composicao + som + voz + duracao
+SVM       valid 0.470 TESTE 0.458 acerta 0.800 | aparece + movimento + cor_e_luz + som + duracao
+SVM       valid 0.468 TESTE 0.448 acerta 0.794 | aparece + movimento + composicao + som + duracao
+arvores   valid 0.467 TESTE 0.431 acerta 0.786 | aparece + movimento + composicao + voz
+arvores   valid 0.467 TESTE 0.434 acerta 0.784 | aparece + movimento + cor_e_luz + composicao + voz + duracao
+SVM       valid 0.467 TESTE 0.443 acerta 0.792 | aparece + movimento + cor_e_luz + composicao + voz + duracao
+SVM       valid 0.467 TESTE 0.454 acerta 0.798 | aparece + movimento + cor_e_luz + som + voz + duracao
+SVM       valid 0.466 TESTE 0.452 acerta 0.797 | aparece + movimento + cor_e_luz + som
+1 caracteristicas: melhor TESTE pela validacao 0.415 0.776 SVM aparece
+2 caracteristicas: melhor TESTE pela validacao 0.441 0.79 SVM aparece+som
+3 caracteristicas: melhor TESTE pela validacao 0.438 0.789 SVM aparece+movimento+som
+4 caracteristicas: melhor TESTE pela validacao 0.431 0.786 arvores aparece+movimento+composicao+voz
+5 caracteristicas: melhor TESTE pela validacao 0.458 0.8 SVM aparece+movimento+cor_e_luz+som+duracao
+6 caracteristicas: melhor TESTE pela validacao 0.471 0.808 arvores aparece+movimento+composicao+som+voz+duracao
+7 caracteristicas: melhor TESTE pela validacao 0.45 0.796 SVM aparece+movimento+cortes+cor_e_luz+som+voz+duracao
+8 caracteristicas: melhor TESTE pela validacao 0.447 0.793 SVM aparece+movimento+cortes+cor_e_luz+composicao+som+voz+duracao
+quanto cada uma acrescenta em media:
+   aparece     linear +0.178 arvores +0.176 SVM +0.185
+   movimento   linear +0.016 arvores +0.020 SVM +0.021
+   cortes      linear -0.001 arvores +0.004 SVM -0.000
+   cor_e_luz   linear +0.020 arvores +0.014 SVM +0.016
+   composicao  linear +0.018 arvores +0.015 SVM +0.009
+   som         linear +0.064 arvores +0.054 SVM +0.060
+   voz         linear +0.012 arvores +0.025 SVM +0.008
+   duracao     linear +0.008 arvores +0.012 SVM +0.012
+
+ajustes testados 293
+
+## views
+ melhor ajuste: {'larg': [256, 256], 'K': 32, 'lr': 0.002, 'b': 2, 'r': 10, 'DROP': 0.3, 'ENT': 0.3, 'WD': 0.01, 'W0': 4.0, 'act': 'relu', 'grupos': ['horario', 'duracao', 'fala', 'imagem']}
+ 1 rede               val 0.062 | TESTE {'rho': -0.007, 'pos': 0.49, 'ganho': 0.3, 'lo': -3.0, 'hi': 3.9} | acerta melhor x pior 0.526
+ 10 redes relu        val 0.072 | TESTE {'rho': 0.093, 'pos': 0.79, 'ganho': 5.7, 'lo': 1.7, 'hi': 9.6} | acerta melhor x pior 0.573
+ 10 redes seno        val 0.058 | TESTE {'rho': 0.1, 'pos': 0.75, 'ganho': 7.6, 'lo': 3.1, 'hi': 12.2} | acerta melhor x pior 0.573
+ 10 melhores juntas   val 0.075 | TESTE {'rho': 0.103, 'pos': 0.79, 'ganho': 6.9, 'lo': 2.7, 'hi': 11.1} | acerta melhor x pior 0.578
+ arvores              val 0.053 | TESTE {'rho': 0.07, 'pos': 0.74, 'ganho': 5.8, 'lo': 1.9, 'hi': 9.5} | acerta melhor x pior 0.565
+ redes + arvores      val 0.069 | TESTE {'rho': 0.099, 'pos': 0.77, 'ganho': 6.7, 'lo': 3.1, 'hi': 10.5} | acerta melhor x pior 0.58
+
+## curtidas_por_view
+ melhor ajuste: {'larg': [64, 64, 64], 'K': 16, 'lr': 0.001, 'b': 0, 'r': 35, 'DROP': 0.3, 'ENT': 0.1, 'WD': 0.2, 'W0': 4.0, 'act': 'seno', 'grupos': ['duracao']}
+ 1 rede               val 0.290 | TESTE {'rho': 0.348, 'pos': 0.95, 'ganho': 9.6, 'lo': 7.9, 'hi': 11.2} | acerta melhor x pior 0.774
+ 10 redes relu        val 0.289 | TESTE {'rho': 0.35, 'pos': 0.95, 'ganho': 9.6, 'lo': 8.0, 'hi': 11.1} | acerta melhor x pior 0.774
+ 10 redes seno        val 0.289 | TESTE {'rho': 0.35, 'pos': 0.95, 'ganho': 9.6, 'lo': 8.0, 'hi': 11.1} | acerta melhor x pior 0.774
+ 10 melhores juntas   val 0.289 | TESTE {'rho': 0.35, 'pos': 0.95, 'ganho': 9.6, 'lo': 8.0, 'hi': 11.1} | acerta melhor x pior 0.774
+ arvores              val 0.255 | TESTE {'rho': 0.251, 'pos': 0.93, 'ganho': 7.7, 'lo': 6.0, 'hi': 9.3} | acerta melhor x pior 0.702
+ redes + arvores      val 0.289 | TESTE {'rho': 0.316, 'pos': 0.96, 'ganho': 9.2, 'lo': 7.6, 'hi': 10.9} | acerta melhor x pior 0.75
+
+## comentarios_por_view
+ melhor ajuste: {'larg': [128, 128, 128], 'K': 16, 'lr': 0.001, 'b': 2, 'r': 10, 'DROP': 0.1, 'ENT': 0.1, 'WD': 0.2, 'W0': 2.0, 'act': 'seno', 'grupos': ['duracao', 'forma_titulo', 'sentido_titulo', 'imagem', 'capa']}
+ 1 rede               val 0.163 | TESTE {'rho': 0.134, 'pos': 0.77, 'ganho': 9.3, 'lo': 5.7, 'hi': 13.1} | acerta melhor x pior 0.62
+ 10 redes relu        val 0.175 | TESTE {'rho': 0.161, 'pos': 0.82, 'ganho': 10.6, 'lo': 7.0, 'hi': 14.3} | acerta melhor x pior 0.631
+ 10 redes seno        val 0.169 | TESTE {'rho': 0.152, 'pos': 0.81, 'ganho': 9.7, 'lo': 5.9, 'hi': 13.5} | acerta melhor x pior 0.633
+ 10 melhores juntas   val 0.173 | TESTE {'rho': 0.157, 'pos': 0.82, 'ganho': 9.6, 'lo': 5.9, 'hi': 13.2} | acerta melhor x pior 0.632
+ arvores              val 0.164 | TESTE {'rho': 0.157, 'pos': 0.84, 'ganho': 10.8, 'lo': 7.6, 'hi': 13.9} | acerta melhor x pior 0.616
+ redes + arvores      val 0.182 | TESTE {'rho': 0.167, 'pos': 0.88, 'ganho': 11.4, 'lo': 8.1, 'hi': 14.9} | acerta melhor x pior 0.628
+
+### 1. chance de estouro depois de um estouro, contra a taxa do PROPRIO canal (y = contra a mediana dos vizinhos)
+  3x atraso  1: n 13596 chance  19.8% esperado  17.3% -> 1.15x [1.10 a 1.20]
+  3x atraso  2: n 13542 chance  18.7% esperado  17.3% -> 1.08x [1.04 a 1.12]
+  3x atraso  3: n 13506 chance  19.0% esperado  17.3% -> 1.10x [1.06 a 1.14]
+  3x atraso  5: n 13418 chance  18.1% esperado  17.3% -> 1.04x [1.01 a 1.08]
+  3x atraso  8: n 13291 chance  17.5% esperado  17.3% -> 1.01x [0.97 a 1.05]
+  3x atraso 12: n 13095 chance  16.7% esperado  17.3% -> 0.97x [0.93 a 1.00]
+  3x atraso 20: n 12692 chance  17.8% esperado  17.2% -> 1.03x [0.99 a 1.07]
+  3x atraso 40: n 11754 chance  17.2% esperado  17.1% -> 1.01x [0.97 a 1.04]
+  10x atraso  1: n  4652 chance  10.4% esperado   8.1% -> 1.29x [1.15 a 1.44]
+  10x atraso  2: n  4636 chance   9.9% esperado   8.1% -> 1.22x [1.11 a 1.36]
+  10x atraso  3: n  4625 chance   9.6% esperado   8.1% -> 1.19x [1.07 a 1.32]
+  10x atraso  5: n  4593 chance   9.0% esperado   8.1% -> 1.11x [1.00 a 1.23]
+  10x atraso  8: n  4554 chance   8.8% esperado   8.1% -> 1.09x [0.97 a 1.22]
+  10x atraso 12: n  4481 chance   8.1% esperado   8.0% -> 1.01x [0.90 a 1.11]
+  10x atraso 20: n  4331 chance   8.9% esperado   8.0% -> 1.12x [1.00 a 1.25]
+  10x atraso 40: n  3995 chance   8.6% esperado   7.8% -> 1.11x [0.99 a 1.21]
+
+### 2. depois de um estouro (3x+), o parecido rende mais? e ANTES dele? e depois de video normal?
+  ancora estourou 3x+        DEPOIS n 13200 | parecidos 1.35x, 3x+ em 19.8% | diferentes 1.14x, 3x+ em 16.5% | diferenca +18.8% [+13.4 a +24.7]
+  ancora estourou 3x+        ANTES  n 13123 | parecidos 1.39x, 3x+ em 20.7% | diferentes 1.12x, 3x+ em 16.1% | diferenca +24.6% [+19.0 a +30.3]
+  ancora estourou 10x+       DEPOIS n  4519 | parecidos 1.53x, 3x+ em 22.5% | diferentes 1.22x, 3x+ em 17.8% | diferenca +25.4% [+17.2 a +33.9]
+  ancora estourou 10x+       ANTES  n  4493 | parecidos 1.54x, 3x+ em 22.6% | diferentes 1.20x, 3x+ em 17.0% | diferenca +28.7% [+21.3 a +36.7]
+  ancora normal (0,7 a 1,4x) DEPOIS n 14436 | parecidos 1.22x, 3x+ em 12.7% | diferentes 1.17x, 3x+ em 13.0% | diferenca +3.5% [+0.5 a +6.2]
+  ancora normal (0,7 a 1,4x) ANTES  n 14522 | parecidos 1.23x, 3x+ em 13.1% | diferentes 1.15x, 3x+ em 12.1% | diferenca +7.1% [+4.6 a +10.0]
+  ancora flopou (<0,33x)     DEPOIS n  6531 | parecidos 1.09x, 3x+ em 17.9% | diferentes 1.14x, 3x+ em 18.6% | diferenca -4.1% [-7.8 a -0.2]
+  ancora flopou (<0,33x)     ANTES  n  6512 | parecidos 1.08x, 3x+ em 17.5% | diferentes 1.13x, 3x+ em 18.0% | diferenca -3.8% [-7.9 a +0.4]
+
+### 3. quanto dura e quao parecido precisa ser (ancora 3x+, semelhanca absoluta do titulo)
+  1-1 videos depois | sem.<0,2: 1.23x/18% (n4101) | 0,2-0,4: 1.29x/19% (n4979) | 0,4-0,6: 1.39x/20% (n2463) | 0,6-0,8: 1.55x/22% (n1049) | >0,8: 1.82x/30% (n1004)
+  2-3 videos depois | sem.<0,2: 1.20x/17% (n8251) | 0,2-0,4: 1.25x/18% (n10021) | 0,4-0,6: 1.38x/20% (n4944) | 0,6-0,8: 1.54x/24% (n1936) | >0,8: 1.49x/23% (n1896)
+  4-6 videos depois | sem.<0,2: 1.17x/17% (n12434) | 0,2-0,4: 1.23x/18% (n15063) | 0,4-0,6: 1.32x/19% (n7197) | 0,6-0,8: 1.44x/21% (n2938) | >0,8: 1.44x/22% (n2632)
+  7-10 videos depois | sem.<0,2: 1.10x/15% (n16535) | 0,2-0,4: 1.17x/17% (n20302) | 0,4-0,6: 1.24x/18% (n9427) | 0,6-0,8: 1.34x/20% (n3543) | >0,8: 1.36x/21% (n3269)
+  11-20 videos depois | sem.<0,2: 1.14x/16% (n40844) | 0,2-0,4: 1.21x/17% (n49755) | 0,4-0,6: 1.27x/18% (n23130) | 0,6-0,8: 1.37x/19% (n8156) | >0,8: 1.29x/20% (n7317)
+  21-40 videos depois | sem.<0,2: 1.18x/16% (n78549) | 0,2-0,4: 1.24x/18% (n95443) | 0,4-0,6: 1.30x/18% (n43863) | 0,6-0,8: 1.40x/20% (n14376) | >0,8: 1.30x/19% (n11829)
+  41-80 videos depois | sem.<0,2: 1.18x/16% (n142705) | 0,2-0,4: 1.24x/17% (n175967) | 0,4-0,6: 1.29x/18% (n78490) | 0,6-0,8: 1.33x/18% (n23643) | >0,8: 1.26x/18% (n17248)
+
+## MESMO CANAL (correlacao do desempenho entre pares; * = intervalo de 95% nao cruza zero)
+  ate 3 dias    <.1:-0.018* .1-.2:-0.019* .2-.3:-0.013* .3-.4:+0.005  .4-.5:+0.007  .5-.6:+0.034* .6-.7:+0.046* .7-.8:+0.042* .8-.9:+0.066* .9-.985:+0.145* igual:+0.051*
+  3 a 14 dias   <.1:-0.019* .1-.2:-0.013* .2-.3:-0.007* .3-.4:+0.001  .4-.5:+0.004  .5-.6:+0.012  .6-.7:+0.017* .7-.8:+0.038* .8-.9:+0.076* .9-.985:+0.110* igual:+0.020*
+  14 a 60 dias  <.1:-0.013* .1-.2:-0.009* .2-.3:-0.003  .3-.4:+0.003  .4-.5:+0.005  .5-.6:+0.016* .6-.7:+0.020* .7-.8:+0.047* .8-.9:+0.054* .9-.985:+0.088* igual:+0.015*
+  mais de 60    <.1:-0.009* .1-.2:-0.009* .2-.3:-0.005* .3-.4:+0.001  .4-.5:+0.005* .5-.6:+0.011* .6-.7:+0.020* .7-.8:+0.033* .8-.9:+0.045* .9-.985:+0.098* igual:-0.002 
+
+## CANAIS DIFERENTES (correlacao do desempenho entre pares; * = intervalo de 95% nao cruza zero)
+  ate 3 dias    <.1:-0.001  .1-.2:+0.001* .2-.3:+0.002* .3-.4:+0.001* .4-.5:+0.002* .5-.6:-0.001  .6-.7:+0.002  .7-.8:-0.001  .8-.9:-0.008  .9-.985:-0.024  igual:+0.006 
+  3 a 14 dias   <.1:-0.000  .1-.2:+0.001* .2-.3:+0.001* .3-.4:+0.001* .4-.5:+0.001  .5-.6:-0.001  .6-.7:-0.001  .7-.8:+0.002  .8-.9:+0.003  .9-.985:+0.002  igual:+0.002 
+  14 a 60 dias  <.1:-0.000  .1-.2:+0.001* .2-.3:+0.001* .3-.4:+0.001* .4-.5:+0.001  .5-.6:+0.000  .6-.7:+0.001  .7-.8:+0.004  .8-.9:-0.000  .9-.985:-0.003  igual:-0.001 
+  mais de 60    <.1:-0.001* .1-.2:+0.000* .2-.3:+0.001* .3-.4:+0.001* .4-.5:+0.001* .5-.6:+0.001  .6-.7:+0.000  .7-.8:+0.004  .8-.9:+0.003  .9-.985:-0.003  igual:+0.008*
