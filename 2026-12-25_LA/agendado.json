@@ -12,7 +12,8 @@
   "via": "pendente_api",
   "horario": "2026-12-25T11:00:00-03:00",
   "video": "upload.mp4",
-  "obs": "publica às 11h pela tarefa do Windows 'PipoPop - Instagram 2026-12-25_LA'"
+  "obs": "publica às 11h pela tarefa do Windows 'PipoPop - Instagram 2026-12-25_LA'",
+  "status": "não publicado"
  },
  "facebook": {
   "via": "api_meta",
@@ -44,6 +45,7 @@
   "motivo": "Instagram: tarefa do Windows às 11h (API não agenda)",
   "facebook": "1207396948392696",
   "facebook_via": "api_meta agendado",
-  "instagram_via": "tarefa_windows falhou: upload: ?: erro"
+  "instagram_via": "não publicado: tarefa e 3 tentativas com 400 ProcessingFailedError no rupload",
+  "instagram": "não enviar (Lucas, 25/12 à tarde)"
  }
 }
