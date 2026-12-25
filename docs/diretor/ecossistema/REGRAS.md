@@ -129,3 +129,5 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 3. Camada = ordem de desenho, número inteiro, MAIOR fica na frente; o mesmo sentido na decupagem, no produtor e no QA. "X na frente de Y" = onde os dois se cruzam, aparece X. [T]
 4. O produtor grava `WORK/camadas_produtor.json` (ordem de desenho e apoio de cada trecho). O QA, sem abrir esse arquivo, grava `WORK/qa_camadas.json` com o que viu em 1 quadro de cada trecho. `python3 kit/camadas.py WORK` compara: divergência é REPROVA, mesmo que o QA ache que o vídeo pode estar certo. O QA não deixa passar leve. [T kit/camadas.py]
 
+
+25. LONGO NÃO VAI PARA O INSTAGRAM (Lucas, 25/12): lá não dá visualização nem engajamento. Longo sai no YouTube e no Facebook; no Instagram vão só os verticais. Legenda de corte no Instagram não aponta para "reel vinculado" do longo.
