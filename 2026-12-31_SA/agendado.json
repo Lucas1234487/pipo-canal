@@ -2,17 +2,32 @@
  "aprovado": "Lucas, 25/12 19h42: \"Estão muito legais esses vídeos, já me manda todo o prompt para PC\"",
  "obs": "Entra no lugar de 2026-12-31_R (Sol), que vai para 07/01 18h03 sem subir de novo. Versão A no YouTube e no Facebook, versão B no Instagram e no TikTok.",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-31T18:03:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "CRc7Af2RmjA",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-25T20:05-03:00",
+  "link": "https://youtu.be/CRc7Af2RmjA"
  },
  "instagram": {
   "status": "não publicar",
   "motivo": "a outra versão vai nesta rede"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-31T18:03:00-03:00",
-  "video": "upload_hd.mp4"
- }
+  "video": "upload_hd.mp4",
+  "id": "2732884987227740",
+  "status": "agendado",
+  "subido_em": "2026-12-25T20:05-03:00",
+  "link": "https://www.facebook.com/reel/2732884987227740"
+ },
+ "ig_fb": {
+  "horario": "2026-12-31T18:03:00-03:00",
+  "instagram": "não publicar: a outra versão vai no Instagram",
+  "facebook": "2732884987227740",
+  "facebook_via": "api_meta agendado"
+ },
+ "upload_sha256": "ba81b9caa3f7738383020307f936ddbac0ee01dbbca933fc8bd46714ba2d3cba"
 }
