@@ -1,23 +1,43 @@
 {
  "aprovado": "Lucas, 25/12 14h03: \"Ok demais\"",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2027-01-01T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "id": "3HtLse2OkX4",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-25T18:07-03:00",
+  "link": "https://youtu.be/3HtLse2OkX4"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2027-01-01T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "status": "não publicar"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2027-01-01T11:00:00-03:00",
-  "video": "upload_fb.mp4"
+  "video": "upload_fb.mp4",
+  "id": "1656995259059991",
+  "status": "agendado",
+  "subido_em": "2026-12-25T18:07-03:00",
+  "link": "https://www.facebook.com/reel/1656995259059991"
  },
  "obs": "capa: miniatura_a.jpg (Em 2027 eu vou COMEÇAR, com moeda e mural)",
  "faixa_en": {
   "publicada": false,
   "motivo": "subir no Studio depois de publicar"
+ },
+ "ig_fb": {
+  "publicado": false,
+  "horario": "2027-01-01T11:00:00-03:00",
+  "facebook": "1656995259059991",
+  "facebook_via": "api_meta agendado",
+  "instagram": "não enviar (regra 25: longo não vai para o Instagram)"
+ },
+ "miniatura_youtube": {
+  "publicada": true,
+  "arquivo": "miniatura_a.jpg"
  }
 }
