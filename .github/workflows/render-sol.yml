@@ -1,0 +1,50 @@
+name: render-sol
+on:
+  push:
+    branches: [render-sol]
+permissions:
+  contents: read
+concurrency:
+  group: render-sol
+  cancel-in-progress: false
+jobs:
+  matriz:
+    runs-on: ubuntu-latest
+    outputs:
+      lista: ${{ steps.m.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: m
+        run: echo "lista=$(cat sol/lista.json)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: matriz
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.matriz.outputs.lista) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgomp1
+      - run: pip install -q bpy==5.3.1 scipy
+      - run: |
+          git init -q mh && cd mh && git remote add origin https://github.com/makehumancommunity/makehuman.git && git fetch -q --depth 1 origin a8bc2d54ff0ac92e78ff71431b1023eda42bf482 && git checkout -q FETCH_HEAD
+      - name: render
+        env:
+          MH: ${{ github.workspace }}/mh/makehuman/data
+          PANO: ${{ github.workspace }}/sol/pano.npz
+          INICIO: ${{ matrix.item.i }}
+          PASSO: ${{ matrix.item.p }}
+        run: python3 sol/filme3d.py "$INICIO" "$PASSO" 1 20 saida
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s-${{ matrix.item.p }}-${{ matrix.item.i }}
+          path: saida/*.exr
+          retention-days: 3
+          compression-level: 0
