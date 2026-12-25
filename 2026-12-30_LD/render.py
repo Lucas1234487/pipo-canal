@@ -187,10 +187,12 @@ def textos(f,t):
     for a,b,x in LEG:
         if a<=t<b and not TIT[0]<=t<TIT[1]: cola(f,mem('l'+x,lambda:leg_im(x)),min(1,(t-a)/.12+.2)); break
 # ---- mapa: textura da NASA com a linha da data (desenho aproximado) e pontos
-IDL=[(180,75),(180,71),(-169.5,68),(-169,65.5),(172,53),(170,51),(180,48),(180,5),(-160,5),(-150,4),(-150,-11),(-156,-11),(-172.5,-9),(-172.5,-15),(-172.5,-45),(180,-51),(180,-75)]
+_N=[(180,75),(180,71),(-169.5,68),(-169,65.5),(172,53),(170,51),(180,48),(180,5),(-160,5),(-150,4),(-150,-11),(-156,-11)]; _S=[(-172.5,-16.4),(-172.5,-45),(180,-51),(180,-75)]
+IDL=_N+[(-171.1,-9),(-171.1,-15.6)]+_S       # hoje: passa entre Samoa e Samoa Americana
+IDL95=_N+[(-173.5,-9),(-173.5,-15.6)]+_S     # de 1995 a 2011: Samoa ainda do lado leste
 IDL94=[(180,75),(180,71),(-169.5,68),(-169,65.5),(172,53),(170,51),(180,48),(180,-5),(-172.5,-15),(-172.5,-45),(180,-51),(180,-75)]
 MAPAS=dict(linha=((180,8),(178,4),(1.0,1.12),IDL,[],None),torta=((-178,10),(-166,-2),(1.35,1.9),IDL,[],None),filipinas=((150,14),(132,13),(1.2,2.1),None,[((121,14.6),'Filipinas')],None),
- kiribati0=((-178,-2),(-172,-3),(1.7,2.0),IDL94,[((173,1.4),'Kiribati: hoje'),((-157.4,1.9),'Kiribati: ontem')],None),kiribati1=((-172,-3),(-164,-3),(2.0,1.7),(IDL94,IDL),[((173,1.4),''),((-157.4,1.9),'Kiritimati')],None),
+ kiribati0=((-178,-2),(-172,-3),(1.7,2.0),IDL94,[((173,1.4),'Kiribati: hoje'),((-157.4,1.9),'Kiribati: ontem')],None),kiribati1=((-172,-3),(-164,-3),(2.0,1.7),(IDL94,IDL95),[((173,1.4),''),((-157.4,1.9),'Kiritimati')],None),
  samoa=((-172,-14),(-171.5,-14),(3.2,5.0),IDL,[((-172.1,-13.6),'Samoa'),((-170.7,-14.3),'Samoa Americana')],None))
 def mapa(nome,n,u0=0.):
     D=mem('dia',lambda:cv2.imread(B+'/tx/dia.jpg')[:,:,::-1].copy()); th,tw=D.shape[:2]; a,b,(z0,z1),lin,pts,_=MAPAS[nome]; D3=mem('dia3',lambda:np.concatenate([D,D],1))
@@ -213,7 +215,7 @@ def mapa(nome,n,u0=0.):
                 if 0<Y<H-h: A=np.asarray(s); al=A[...,3:]/255*min(1,u*5); f[Y:Y+h,X:X+w]=f[Y:Y+h,X:X+w]*(1-al)+A[...,:3]*al
         yield f
 def cena(c,n):
-    p=subprocess.Popen(['ffmpeg','-v','error','-i',f'{CE}/{c}_h.mkv','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE); u=None
+    p=subprocess.Popen(['ffmpeg','-v','error','-i',f'{CE}/novo_{c}.mkv','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE); u=None
     for j in range(n):
         b=p.stdout.read(W*H*3)
         if len(b)==W*H*3: u=np.frombuffer(b,np.uint8).reshape(H,W,3).copy()

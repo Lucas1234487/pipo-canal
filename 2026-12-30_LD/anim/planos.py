@@ -96,8 +96,7 @@ def aneis(q=None):
         c=g['geometry']; 
         for pl in (c['coordinates'] if c['type']=='MultiPolygon' else [c['coordinates']]): yield g['properties']['ADMIN'],np.array(pl[0],np.float32)
 # mesmo tracado dos outros mapas do longo; so o trecho junto de Samoa e Tokelau e detalhado, antes e depois de 2011
-NORTE=[(180,20),(180,5),(-160,5),(-150,4),(-150,-11),(-156,-11)]; SUL=[(-172.5,-16.4),(-172.5,-45),(180,-51),(180,-60)]
-ANTES=NORTE+[(-173.5,-9),(-173.5,-15.6)]+SUL; DEPOIS=NORTE+[(-171.1,-9),(-171.1,-15.6)]+SUL
+ANTES,DEPOIS=R.IDL95,R.IDL
 def carta(lo,la,pg,w,h,lin,luz=1.):
     D=R.mem('dia',lambda:cv2.imread(R.B+'/tx/dia.jpg')[:,:,::-1].copy()); D3=R.mem('dia3',lambda:np.concatenate([D,D],1)); th,tw=D.shape[:2]
     P=lambda q:np.stack([w/2+((q[:,0]-lo+540)%360-180)*pg,h/2-(q[:,1]-la)*pg],1); cx=((lo+180)%360)/360*tw; cx+=tw if cx<tw*.3 else 0; sc=pg*360/tw
