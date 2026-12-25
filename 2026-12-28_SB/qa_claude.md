@@ -1,5 +1,5 @@
 # Conferência: manga com leite (2026-12-28_SA e SB)
-VEREDITO: PASSA (falta o Lucas ouvir as vozes e aprovar)
+VEREDITO: APROVA (só a parte técnica; falta o Lucas ouvir e aprovar)
 
 - 36,95 s, 1080x1920, 30 quadros por segundo; -14,0 LUFS, pico 0,8.
 - 38 quadros olhados, do começo ao fim, incluindo as trocas de cena e o último quadro antes do loop.
