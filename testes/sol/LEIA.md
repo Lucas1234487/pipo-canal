@@ -1,6 +1,12 @@
 # Gravidade x Pressão (o Sol)
 
-Estado: as duas figuras do 1º portão (lâminas e magma) foram recusadas pelo Lucas, "muito genéricos". Conceito novo: o Véu e o Serafim, em `veu.py` e `veu_comp.py`, uma imagem parada à espera de OK. Nada na fila.
+Estado: as duas figuras do 1º portão (lâminas e magma) foram recusadas pelo Lucas, "muito genéricos". Conceito novo: o Véu e o Serafim, aprovado pelo Lucas em 24/12 ("BRUTAL, agora sim"). `sol.mp4` (25 s, laço) é o filme, à espera de OK. Nada na fila.
+
+## O filme
+1. `filme3d.py` rende as camadas do véu e das mãos (228 EXR, luzes separadas em R, G e B). Roda no Actions, branch `render-sol`, uns 15 a 25 min no lote.
+2. `trilha.py PASTA` gera voz, trilha original e `legendas.json`, a partir de `falas.json`.
+3. `monta.sh CAMADAS TRABALHO SAIDA.mp4` compõe em 10 pedaços (`filme.py`) e junta; pedaço pronto não é refeito. Espera o som em `/tmp/sol/som/som.wav`. Uns 20 min em 2 núcleos.
+Antes, crie `/tmp/sol/prom.npy`: a borda do disco dos 72 quadros AIA 304 em 2048 px, aberta em faixa de 160x4096 (raio de 405 a 505, na escala de 1024 px).
 
 ## O Véu e o Serafim
 `python3 veu.py pano` (simula o tecido, uns 3 min), depois `python3 veu.py veu 1 28 r/v_veu.exr` (e `serafim`, `pedras`) e `python3 veu_comp.py r veu.jpg`. Raiz: esculturas veladas do século XVIII; Isaías 6 e Ezequiel 1.
