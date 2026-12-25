@@ -1,7 +1,7 @@
 """Le os 5 primeiros segundos de videos da base publica SnapUGC e guarda so numeros (nenhum video fica no disco).
 Uso:  python coleta_pc.py --minutos 40            (usa todos os nucleos menos 1; pode parar e rodar de novo, continua de onde parou)
-Saida: pasta pipo_ml do usuario, arquivos snap_pc_1.npz, snap_pc_2.npz... (menos de 100 MB cada)
-Precisa: pip install numpy opencv-python-headless av onnxruntime"""
+Saida: pasta pipo_ml do usuario, arquivos snap_pc_1.npz, snap_pc_2.npz... (uns 20 MB cada)
+Precisa: pip install numpy opencv-python-headless av onnxruntime rapidocr-onnxruntime"""
 import os,sys,json,time,re,argparse,itertools,urllib.request,urllib.error,multiprocessing as mp
 from concurrent.futures import ThreadPoolExecutor
 CASA=os.path.join(os.path.expanduser('~'),'pipo_ml'); os.environ.setdefault('PIPO_ML',CASA); CASA=os.environ['PIPO_ML']; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -54,7 +54,7 @@ def trabalha(p,L,R,O,fim,cont):
             except Exception: time.sleep(2*(k+1))
         return x,None
     def salva():
-        if B: n=os.path.join(pasta,f'p{p}_{int(time.time()*1000)}.npz'); np.savez_compressed(n,v=np.array([b[0][0] for b in B]),y=np.array([b[0][1] for b in B]),s=np.array([b[0][2] for b in B]),c=np.stack([b[1][0] for b in B]),f=np.stack([b[1][1] for b in B]),w=np.stack([b[1][2] for b in B])); B.clear()
+        if B: n=os.path.join(pasta,f'p{p}_{int(time.time()*1000)}.npz'); np.savez_compressed(n,v=np.array([b[0][0] for b in B]),y=np.array([b[0][1] for b in B]),s=np.array([b[0][2] for b in B]),c=np.stack([b[1][0] for b in B]),f=np.stack([b[1][1] for b in B]),w=np.stack([b[1][2] for b in B]),t=np.array([b[1][3] for b in B])); B.clear()
     ex=ThreadPoolExecutor(3); fila=[]
     while time.time()<fim:
         while len(fila)<5:
@@ -72,10 +72,10 @@ def trabalha(p,L,R,O,fim,cont):
         if len(B)>=50: salva()
     salva()
 def junta(n):
-    import numpy as np; P=os.path.join(CASA,'partes'); Z=[np.load(os.path.join(P,f)) for f in sorted(os.listdir(P)) if f.endswith('.npz')]; J={k:np.concatenate([z[k] for z in Z]) for k in('v','y','s','c','f','w')}; _,i=np.unique(J['v'],return_index=True); np.random.default_rng(0).shuffle(i); k=0
+    import numpy as np; P=os.path.join(CASA,'partes'); Z=[np.load(os.path.join(P,f)) for f in sorted(os.listdir(P)) if f.endswith('.npz')]; J={k:np.concatenate([z[k] for z in Z]) for k in('v','y','s','c','f','w','t')}; _,i=np.unique(J['v'],return_index=True); np.random.default_rng(0).shuffle(i); k=0
     for f in os.listdir(CASA):
         if f.startswith('snap_pc'): os.remove(os.path.join(CASA,f))
-    for a in range(0,len(i),11000): k+=1; q=i[a:a+11000]; o=os.path.join(CASA,f'snap_pc_{k}.npz'); np.savez_compressed(o,base=np.array([n]),**{c:x[q] for c,x in J.items()}); print(f'{o}: {len(q)} videos, {os.path.getsize(o)/1e6:.0f} MB')
+    for a in range(0,len(i),3000): k+=1; q=i[a:a+3000]; o=os.path.join(CASA,f'snap_pc_{k}.npz'); np.savez_compressed(o,base=np.array([n]),**{c:x[q] for c,x in J.items()}); print(f'{o}: {len(q)} videos, {os.path.getsize(o)/1e6:.0f} MB')
     print(f'PRONTO: {len(i)} videos lidos, respostas {np.bincount(J["y"][i]).tolist()}')
 if __name__=='__main__':
     a=argparse.ArgumentParser(); a.add_argument('--minutos',type=float,default=40); a.add_argument('--base',type=int,default=1); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-1)); g=a.parse_args(); t0=time.time(); R,T,O=prepara(g.base); F=feitos(); L=[x for x in ordem(T,O) if x[0] not in F]; print(f'{len(F)} ja lidos, {len(L)} na fila, {g.processos} processos, {g.minutos:.0f} minutos',flush=True)

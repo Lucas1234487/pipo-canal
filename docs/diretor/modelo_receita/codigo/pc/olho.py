@@ -1,6 +1,11 @@
 # o que o video mostra e toca nos primeiros 5 segundos (serve para a base publica e para os nossos)
 import av,io,os,numpy as np,cv2,onnxruntime as ort
-cv2.setNumThreads(1); av.logging.set_level(av.logging.PANIC)
+cv2.setNumThreads(1); av.logging.set_level(av.logging.PANIC); _o=None
+def texto(im):   # o que esta escrito na tela: [texto, confianca, x0, y0, x1, y1]
+    global _o
+    if _o is None:
+        from rapidocr_onnxruntime import RapidOCR; _o=RapidOCR(intra_op_num_threads=1,inter_op_num_threads=1)
+    h,w=im.shape[:2]; r,_=_o(cv2.cvtColor(im,cv2.COLOR_RGB2BGR)); return [(x[1],round(float(x[2]),2),*(np.array(x[0]).min(0)/[w,h]).round(3).tolist(),*(np.array(x[0]).max(0)/[w,h]).round(3).tolist()) for x in (r or []) if float(x[2])>.6]
 TF=[0.,.5,1.,2.,3.,4.5]; _s=None
 def sess():
     global _s
@@ -59,7 +64,8 @@ def curvas(G):   # 8 pontos por segundo: luz, contraste, cor, detalhe, movimento
     C=np.stack([Y.mean((1,2)),Y.std((1,2)),((mx-mn)/(mx+1)).mean((1,2)),np.abs(np.diff(Y,axis=2)).mean((1,2)),np.r_[0,np.abs(np.diff(Y,axis=0)).mean((1,2))]],1); g=np.arange(40)/8
     return np.stack([np.interp(g,T,C[:,j]) for j in range(5)],1)
 def tudo(b):
-    G,K,dur,asp,ate=le(b)
+    import json; G,K,dur,asp,ate=le(b)
     if not K or ate<2.4: return None
+    T=json.dumps([texto(K[min(1,len(K)-1)]),texto(K[min(4,len(K)-1)])],ensure_ascii=False)
     while len(K)<len(TF): K.append(K[-1])
-    au=np.full((40,4),np.nan,np.float32); s=som(b,serie=au); return clip_im(K).astype(np.float16),np.r_[baixo(G),s,dur,asp,ate].astype(np.float32),np.hstack([curvas(G),au]).astype(np.float16)
+    au=np.full((40,4),np.nan,np.float32); s=som(b,serie=au); return clip_im(K).astype(np.float16),np.r_[baixo(G),s,dur,asp,ate].astype(np.float32),np.hstack([curvas(G),au]).astype(np.float16),T
