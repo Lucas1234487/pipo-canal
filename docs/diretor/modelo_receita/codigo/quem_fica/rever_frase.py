@@ -1,0 +1,9 @@
+import pickle,re,numpy as np; globals().update(pickle.load(open('/tmp/ml/cache4.pkl','rb'))); t0,tb=np.load('/tmp/ml/t0.npy',allow_pickle=True),np.load('/tmp/ml/tb.npy',allow_pickle=True); sal=lambda Y,k:((Y[k]==2).mean()-(Y[k]==0).mean())*100 if k.sum()>7 else np.nan
+nw=lambda t:len(re.findall(r"[a-z']{1,}",t)); n0,nb=np.array([nw(t) for t in t0]),np.array([nw(t) for t in tb]); sr=r"\bwhen\b|\bpov\b|^\W*me\b|\bme (when|trying|after|at|every|waiting|and my)\b|\bif\b|\bthat (moment|one|feeling|face|friend)\b|[\"“”]|\b(trying|tried|try) to\b|\bcan'?t\b|\bevery ?(one|body|time)?\b|\bno ?(one|body)\b"; s0,sb=np.array([bool(re.search(sr,t)) for t in t0])&F0,np.array([bool(re.search(sr,t)) for t in tb])&Fb
+G={'som fraco no comeco':(XV[:,10]==0,Xb[:,10]==0),'som forte':(XV[:,10]>0,Xb[:,10]>0),'cenario vazio':(XV[:,5]==0,Xb[:,5]==0),'com gente ou personagem':(XV[:,5]>0,Xb[:,5]>0),'com conflito':(XV[:,0]>0,Xb[:,0]>0),'sem conflito':(XV[:,0]==0,Xb[:,0]==0),'cara de animacao':(ani,None)}
+print('ganho sobre video sem frase: qualquer frase de 5+ | frase de situacao/fala/tentativa (base/PC)')
+for k,(a,b) in G.items():
+    f=lambda Y,z,F,n,s:(sal(Y,z&F&(n>=5)&~s)-sal(Y,z&~F),sal(Y,z&s)-sal(Y,z&~F)); u=f(y,a&lid,F0,n0,s0); v=f(yb,b&lb,Fb,nb,sb) if b is not None else (np.nan,)*2; print(f'  {k:26s} outra frase {u[0]:+.0f}|{v[0]:+.0f}   situacao {u[1]:+.0f}|{v[1]:+.0f}   n sit {(a&s0).sum()}/{(b&sb).sum() if b is not None else 0}')
+pr=lambda Y,k:f'{(Y[k]==2).mean()*100:.0f}/{(Y[k]==0).mean()*100:.0f} (n {k.sum()})' if k.sum()>7 else '-'
+print('segura/solta: sem frase | frase curta ou outra | situacao');
+for k,(a,b) in G.items(): print(f'  {k:26s} base {pr(y,a&lid&~F0)} | {pr(y,a&F0&~s0)} | {pr(y,a&s0)}'+('' if b is None else f'   PC {pr(yb,b&lb&~Fb)} | {pr(yb,b&Fb&~sb)} | {pr(yb,b&sb)}'))

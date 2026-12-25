@@ -1,42 +1,82 @@
-# Padrão de abertura "encrenca" (v1.1, 25/12/2026, confirmado em vídeos novos)
+# Padrão de abertura "encrenca" (v1.2, 25/12/2026, confirmado em vídeos novos)
 
 **Em uma linha:** nos 5 primeiros segundos alguém está prestes a se dar mal, e uma frase parada no alto conta a situação como se fosse com você. O fato curioso vem depois, como explicação.
 
 É ponto de partida, não obrigação. Serve para short novo e para corte de longo. Checagem: `python3 kit/padrao.py fila/<pasta>`.
 
-## Os itens
-"Chance" = quantas vezes mais o vídeo segura quando tem o item, já descontando os outros. Primeiro número: base de estudo (2.528 vídeos). Segundo: 1.829 vídeos novos, lidos no PC, com tudo já decidido antes.
+## Os 8 itens
+Um ponto para cada. Acerto em separar quem segura de quem solta: 76% nas duas bases (a lista antiga, de 13 itens, fazia 74% na de estudo e 71% nos vídeos do PC). Prova: escolhendo os itens só na base de estudo, 75,7% no PC; escolhendo em metade de tudo, 75,8% na outra metade.
 
-| Item | Como fazer | Chance | Base que segura | Nós hoje |
-|---|---|---|---|---|
-| 1. Som forte que depois baixa | batida ou pancada no instante 0; de 1 s em diante, mais baixo | 2,5x e 2,7x | 67% | 95% |
-| 2. Cara de meme com legenda | frase em cima, cena embaixo, tudo num quadro só | 1,6x e 2,4x | 48% | **0%** |
-| 3. Conflito entre dois personagens | quem ameaça e quem vai levar, os dois no quadro 0 | 1,6x e 2,1x | 47% | 39% |
-| 4. Movimento que para e anda | gesto brusco, pausa, gesto | 1,7x e 1,7x | 51% | 98% |
-| 5. Algo prestes a acontecer no centro | mão, vara, copo ou porta no meio do caminho; o desfecho só depois dos 5 s | 2,2x e 1,6x | 32% | **7%** |
-| 6. Frase de 6 palavras ou mais | ver abaixo | 1,5x e 1,5x | 38% | **2%** |
-
-**Opcionais** (ajudam só de carona nos outros; nos vídeos novos o efeito próprio sumiu): nada de cenário vazio (1,6x e 1,05x), duas coisas que não andam juntas (1,5x e 1,1x), frase que fala com você (1,7x e 0,9x), família na frase (1,2x e 1,0x). Ainda assim, abrir com cenário e sem frase é o pior começo nas duas bases (17% segura, 54% e 55% solta).
-
-Quanto mais itens, melhor. Só nos vídeos de prova, que não entraram na busca (13 itens contados):
-
-| Itens juntos | Segura / solta, base de estudo | Segura / solta, vídeos novos do PC |
+| Item | Como fazer | O que soma sozinho, em pontos (base e PC) |
 |---|---|---|
-| 0 ou 1 | 12% / 59% | 13% / 56% |
-| 2 ou 3 | 21% / 38% | 29% / 34% |
-| 4 ou 5 | 45% / 23% | 41% / 28% |
-| 6 ou 7 | 53% / 20% | 48% / 20% |
-| 8 ou mais | 65% / 14% | 62% / 14% |
+| 1. Mãos, algo prestes a acontecer | mão, vara, copo ou porta no meio do caminho; o desfecho só depois dos 5 s | +31 e +25 |
+| 2. Som forte que depois baixa | já tocando alto no quadro 0, sem crescer; primeira pancada depois de 0,5 s; daí em diante mais baixo | +28 e +28 |
+| 3. Frase de situação ou fala de alguém | ver "A frase" | +25 e +14 |
+| 4. Conflito entre dois personagens | quem ameaça e quem vai levar, os dois no quadro 0 | +20 e +25 |
+| 5. Cara irônica | cena comum com comentário debochado, ou personagem sério ouvindo um absurdo | +17 e +17 |
+| 6. Cara de meme com legenda | frase em cima, cena embaixo, tudo num quadro só | +14 e +19 |
+| 7. Movimento que para e anda | gesto, pausa, gesto. Melhor ainda: parado e, entre 1,5 e 3 s, um arranque com pancada junto | +15 e +15 |
+| 8. Frase na tela e fala logo | alguém já fala no 1º meio segundo | +15 e +9 |
 
-Os nossos publicados têm 4 (mediana). Os 11 agendados de 26 a 31/12 têm de 1 a 4.
+"Pontos" = quanto sobe a diferença entre os que seguram e os que soltam, já descontando os outros sete.
 
-## A frase, que é o que mais falta
-- **6 a 13 palavras, em 2 ou 3 linhas.** 7 a 9 palavras: segura 47%, solta 20%. Com 1 a 4: 36% e 31%.
+| Itens juntos | Segura / solta, base de estudo | Segura / solta, vídeos do PC |
+|---|---|---|
+| 0 | 7% / 67% | 6% / 66% |
+| 1 | 18% / 47% | 16% / 46% |
+| 2 | 33% / 31% | 31% / 34% |
+| 3 | 44% / 25% | 46% / 21% |
+| 4 | 53% / 20% | 48% / 21% |
+| 5 | 58% / 15% | 56% / 10% |
+| 6 ou mais | 65% / 11% | 65% / 20% |
+
+Ajudam de carona: trocar de cena pelo menos uma vez em 5 s (ficar na mesma cena tira 9 pontos), nada de cenário vazio, duas coisas que não andam juntas, família na frase.
+
+## A frase: o tipo pesa mais que o tamanho
+**Correção de 25/12, noite.** A regra antiga dizia "6 a 13 palavras". O leitor de texto colava palavras ("Whenyousubmit" contava como uma), e a contagem saía errada: a mediana era 5 e virou 8. Refeita a conta, o tamanho quase não importa. Frase longa que não é situação, não fala com você e não é fala de alguém tira 10 pontos.
+
+Efeito contra as outras frases, com o mesmo visual e o mesmo som, nas duas bases juntas (vídeos na base de estudo e no PC):
+
+| Tipo de frase | Efeito | Vídeos |
+|---|---|---|
+| **"POV: você..."** | +42 | 50 e 33 |
+| **Situação com virada** ("Quando..., até que...", "..., mas...") | +37 | 30 e 16 |
+| **Fala de alguém entre aspas** (Vendedor: "leva esse mesmo"), com o personagem reagindo calado | +29 | 86 e 59 |
+| "Todo mundo", "toda vez que", "ninguém" | +24 | 42 e 45 |
+| Alguém tentando e não conseguindo | +21 | 53 e 35 |
+| Situação em geral ("quando", "se", "eu tentando") | +19 | 298 e 167 |
+| "Depois de...", "antes de..." | +19 | 37 e 26 |
+| Desafio, adivinhe | +13 | 42 e 31 |
+| Família (mãe, pai, irmão, filho) | +13 | 90 e 58 |
+| Dizer "você" sem ser situação | −2 | 211 e 134 |
+| Número na frase | −4 | 281 e 192 |
+| Amor, saudade, beleza | −11 | 78 e 43 |
+
 - **No alto.** No alto 62%/12%; no meio 44%/23%; embaixo 40%/28%. Nos vídeos novos: 52%/16%, 44%/22% e 28%/26%.
-- **Letra de 3% a 7% da altura** (58 a 134 px em 1920). Menor ou maior que isso, 38%. Nos vídeos novos, de novo a melhor faixa.
-- Parada por 3 s, para dar tempo de ler. Aqui a base deu empate: parada 48%/20%, trocando antes 57%/27%.
-- Começa com "Quando", "Se", "POV: você", ou fala de "sua vó", "seu chefe". Frase assim com 6 a 9 palavras: 58%/12%.
+- **Letra de 3% a 7% da altura** (58 a 134 px em 1920).
+- **Frase e fala juntas:** situação na tela com alguém já falando no 1º meio segundo: +54 e +56 de saldo. Outra frase qualquer com a fala chegando depois: +8 e +8, e é onde estão 38% dos nossos.
 - Não abrir com número, data nem palavra solta.
+
+## O som, meio segundo por meio segundo
+O que ajuda, já descontando a imagem e a frase (as duas bases concordam em 0,94):
+1. **0 a 0,5 s:** já alto. Nada de silêncio nem de som crescendo.
+2. **0,5 a 2 s:** é onde a primeira pancada ajuda. Pancada antes disso atrapalha.
+3. **De 1 s até 5 s:** mais baixo que o começo.
+4. O movimento não tem hora certa; só o arranque depois de uma parada (+21 e +29 entre 1,5 e 2 s; em 1 s é cedo demais, −14 e −4).
+
+## Onde estão os nossos
+14 tipos de abertura achados pelo computador; as duas bases dão quase a mesma ordem (0,95).
+
+| Tipo | Saldo (base e PC) | Nossos |
+|---|---|---|
+| Som alto com imagem parada, frase que fala com você, cara de meme, conflito | +48 e +46 | 2% |
+| Parado e depois arranca, meme, emoção no rosto, problema do dia a dia | +33 e +38 | 2% |
+| Som alto e imagem parada, divertido, sem os outros | +3 e +17 | **40%** |
+| Fundo liso, poucos elementos, imagem antiga | +2 e −6 | **20%** |
+| Fofo, contando história, sem frase | −31 e −23 | 10% |
+| Cenário sem ninguém, clima de mistério | −61 e −70 | 6% |
+
+Nos vídeos da base mais parecidos com os nossos, o que mais ajuda é a frase de situação (+48), a pausa com som baixo e imagem parada no meio (+32) e falar com você (+31). O que mais tira é a cara de mistério e medo (−19). A cara fofa tira pontos na base, mas nos nossos ela não atrapalha.
 
 ## Relações novas (25/12, noite)
 Achadas na base de estudo e confirmadas nos vídeos novos do PC. Número = quantos pontos a mais de "segura" do que de "solta" (base | PC).
@@ -46,9 +86,17 @@ Achadas na base de estudo e confirmadas nos vídeos novos do PC. Número = quant
 | **Pausa dramática:** começa alto, quase some entre 1,5 e 3,5 s e volta alto | +39 | +32 |
 | Começa alto e continua alto, sem pausa | +18 | +19 |
 | Meio segundo mudo no começo | −28 | −27 |
-| Frase longa em vídeo de som fraco (ganho de pôr a frase) | +41 | +34 |
-| Frase longa em vídeo de cenário vazio (ganho) | +34 | +37 |
-| Frase longa em vídeo que já tem conflito (ganho) | +25 | +20 |
+
+**A frase de situação salva até começo ruim.** Ganho sobre o mesmo tipo de vídeo sem frase, em pontos (base | PC):
+
+| Tipo de vídeo | Outra frase | Situação, fala de alguém ou tentativa |
+|---|---|---|
+| Som fraco no começo | +33 e +35 | **+68 e +70** |
+| Cenário vazio | +31 e +43 | **+71 e +80** |
+| Com conflito | +24 e +17 | +45 e +30 |
+| Cara de animação (só na base) | +48 | **+92** (51 vídeos) |
+
+Na animação, que é o nosso caso: sem frase, 16% segura e 61% solta; com outra frase, 33% e 34%; com situação, fala ou tentativa, **59% e 12%**.
 
 - **O 1º segundo do som decide.** Só ele já acerta 70% de quem segura; cada um dos outros segundos, de 56% a 59%.
 - **Briga pesa mais que qualquer outra relação entre personagens** (0,65 nas duas bases; no nosso Instagram, +0,35 com as views). Quem briga importa menos, mas "professor e aluno discutindo" é a melhor combinação (0,68 e 0,68; no nosso Instagram, +0,32).
@@ -98,4 +146,4 @@ Frase de situação + conflito + som forte: 67%/10% (147). Sem frase e com cená
 1. Quatro temas novos, dois por versão em cada rede (`CICLO_2026-12-28.md`). Versão A: frase do padrão. Versão B: título curto de sempre. O resto é igual.
 2. Num tema a A vai no Instagram e a B no YouTube; no seguinte, o contrário. Na repostagem de janeiro, inverte.
 3. **Deu certo** se a A tiver até 25% de pulo no Instagram (hoje 31%) e 60% ou mais ficando no YouTube (hoje 53%). Aí os antigos ganham a frase. Se ficar igual a hoje, volta tudo como estava. São só 2 vídeos A por rede nesta semana: serve de primeiro sinal, e a decisão final sai depois da inversão de janeiro.
-4. Todo vídeo novo leva no `meta.json`: `"padrao": {"frase": "...", "versao": "A", "itens": ["som","meme","conflito","para_anda","prestes","frase"], "opcionais": ["sem_cenario","mistura"]}`.
+4. Todo vídeo novo leva no `meta.json`: `"padrao": {"frase": "...", "versao": "A", "itens": ["prestes","som","frase","conflito","ironia","meme","para_anda","fala_logo"], "opcionais": ["sem_cenario","mistura","troca_cena"]}`.

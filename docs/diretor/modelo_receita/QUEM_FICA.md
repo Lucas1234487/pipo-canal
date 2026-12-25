@@ -64,6 +64,13 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
 
 - **Terceira rodada:** curvas legíveis (EBM) acertam 78,0% nos vídeos do PC, contra 73,7% da conta simples de 13 itens. Pares, formas de curva de som, pedaço por pedaço do tempo, assuntos das frases e situações humanas: o que resistiu está em "Relações novas" do `PADRAO.md`. Códigos: relacoes2.py, relacoes3.py, som_novo.py.
 
+- **Quarta rodada (25/12, 20h):** outro jeito de pensar: em vez de prever quem segura, estimar o efeito de cada ação comparando vídeos com o mesmo visual (AIPW, 38 ações, com peso maior para os vídeos parecidos com os nossos). Junto: ordem dos acontecimentos, tom da frase e da imagem, quando a fala entra, som contra movimento, caminho da imagem, cardápio de frases e partitura do som.
+  - Mais vídeo da mesma base ajuda pouco: com 300 vídeos o acerto é 79%; com 1.200, 81%; com 3.081, 82%. O gargalo agora é medir coisas novas, não juntar mais do mesmo.
+  - Juntando quatro tipos de modelo e metade dos vídeos do PC no treino: 81% na outra metade. Nos 20% de que o modelo mais gosta, 80% seguram; nos 20% de que menos gosta, 7%.
+  - Corrigido: o leitor de texto colava palavras. Separadas, a mediana foi de 5 para 8 palavras por frase, e a regra do tamanho caiu.
+  - Não deu nada (0,45 a 0,56): tom da frase, frase com tom diferente do da imagem, quanto a imagem muda, se volta para o começo, exclamação, "-ing", superlativo.
+  - Códigos: relacoes4.py a relacoes7.py, frases2.py, conta2.py, conta3.py, rever_frase.py.
+
 Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.
 
 ## Próximo
