@@ -75,6 +75,7 @@ for s in G.SH:
     a,d=s['a'],s['b']-s['a']; soma(FX,vento(.28,.42),a-.14); soma(FX,papel(.62 if s['tp']!='F' else .5),a+.13); soma(FX,toc(43 if s['tp']!='R' else 40,.42),a+.14)
     if s['tp']=='F': soma(FX,vento(1.0,.5,100,1200,.8),a+.5)
     if s['tp']=='R': soma(FX,papel(.6),a+.38); soma(FX,toc(47,.6),a+.39)
+    if s['tp']=='C': [(soma(FX,papel(.7),G.palavra_t(s['i'],w)-.1),soma(FX,toc(45+3*k,.7),G.palavra_t(s['i'],w)-.09),soma(FX,sino(74+4*k,.5,1.),G.palavra_t(s['i'],w)+.2)) for k,w in enumerate(('ano','mês','semana'))]
     m=s['m']
     if m in('v134017','v326677'): [soma(FX,foguete(.16+.16*rng.random()),a+rng.random()*d) for _ in range(int(d*2))]
     if m in('v4006','v148597','v217850'): soma(FX,ruido(d+.6,150,1500,.045,.17),a-.2)
@@ -121,7 +122,7 @@ for lg in(sys.argv_lg if hasattr(sys,'argv_lg') else ('pt','en')):
         else:
             c=next((x[0] for x in G.CART if s<x[0]<prox),prox); y=ingles(LE['lines'][i],min(prox,c+.6)-s-.10)
         y=nivel(y); a=int(s*SR); e=min(n,a+len(y)); V[a:e]+=y[:e-a]
-    V*=1.5; en=media(np.abs(V),7200); du=np.clip(media(np.clip(en/.03,0,1),int(.18*SR)),0,1)[:,None]; med=lambda x:filt(filt(x,500,'high'),4500); M_=(MUS-med(MUS)*du*.6)*(1-.55*du)*.80+(FX-med(FX)*du*.4)*(1-.5*du)*.8; X=V[:,None]+M_
+    V*=1.5; en=media(np.abs(V),7200); du=np.clip(media(np.clip(en/.03,0,1),int(.18*SR)),0,1)[:,None]; med=lambda x:filt(filt(x,500,'high'),4500); M_=(MUS-med(MUS)*du*.6)*(1-.55*du)*.80+(FX-med(FX)*du*.6)*(1-.68*du)*.8; X=V[:,None]+M_
     o=[]; bl=int(.4*SR)
     for i in range(0,n-bl,bl):
         r=np.sqrt((V[i:i+bl]**2).mean()); r>.05 and o.append((20*np.log10(r/(np.sqrt((M_[i:i+bl]**2).mean())+1e-9)),i/SR))

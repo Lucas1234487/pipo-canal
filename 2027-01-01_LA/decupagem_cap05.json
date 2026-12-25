@@ -270,37 +270,11 @@
    "luz": "luz de porta entreaberta andando pela mesa",
    "elementos": [
     {
-     "id": "v197974",
-     "tipo": "midia",
-     "arquivo": "midia/v197974.mp4",
-     "licenca_id": "v197974",
-     "recorte": "16:9",
-     "plano": "fundo",
-     "camada": 1,
-     "entra_em": 341.8,
-     "sai_em": 345.04,
-     "estado": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
-     "movimento": {
-      "de": {
-       "zoom": 1.0,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "para": {
-       "zoom": 1.05,
-       "x": 0.5,
-       "y": 0.5
-      },
-      "velocidade": "lenta",
-      "easing": "suave"
-     }
-    },
-    {
      "id": "papel_C",
      "tipo": "cenario",
      "escala": 1.0,
      "plano": "meio",
-     "camada": 2,
+     "camada": 1,
      "posicao": {
       "x": 0.5,
       "y": 0.5
@@ -326,9 +300,8 @@
    ],
    "sfx": [],
    "liga_com": "a próxima foto cai por cima",
-   "foco_espectador": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+   "foco_espectador": "três folhas de calendário: ano, mês e semana",
    "shots": [
-    "vídeo real: calendar, desk calendar, spiral binding, calendar page",
     "três folhas de calendário: ano, mês e semana"
    ],
    "pipo": {
@@ -1053,16 +1026,42 @@
    "luz": "luz de porta entreaberta andando pela mesa",
    "elementos": [
     {
-     "id": "v197974",
+     "id": "v15629",
      "tipo": "midia",
-     "arquivo": "midia/v197974.mp4",
-     "licenca_id": "v197974",
+     "arquivo": "midia/v15629.mp4",
+     "licenca_id": "v15629",
      "recorte": "16:9",
      "plano": "fundo",
      "camada": 1,
      "entra_em": 396.57,
+     "sai_em": 399.61,
+     "estado": "vídeo real: alarm, clock, time, retro",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v8851",
+     "tipo": "midia",
+     "arquivo": "midia/v8851.mp4",
+     "licenca_id": "v8851",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 399.61,
      "sai_em": 404.8,
-     "estado": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+     "estado": "vídeo real: handwriting, notebook, writing, pen",
      "movimento": {
       "de": {
        "zoom": 1.0,
@@ -1097,9 +1096,10 @@
    ],
    "sfx": [],
    "liga_com": "a próxima foto cai por cima",
-   "foco_espectador": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+   "foco_espectador": "vídeo real: alarm, clock, time, retro",
    "shots": [
-    "vídeo real: calendar, desk calendar, spiral binding, calendar page"
+    "vídeo real: alarm, clock, time, retro",
+    "vídeo real: handwriting, notebook, writing, pen"
    ],
    "pipo": {
     "onde": "borda de baixo",

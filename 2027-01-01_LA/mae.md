@@ -15,7 +15,7 @@ fatos.md.
 B1 2027-01-01_K2 (tapa), B2 2027-01-02_K2 (palavra), B3 2027-01-04_K2 (Jano).
 
 ## arte
-Tapa: muralha de tijolo esmaltado. Palavra: folhinha de papel. Jano: colagem com moeda e gravura de acervo. Resto do longo: acervo.md, tratamento de cor único, a definir na montagem.
+Tapa: muralha de tijolo esmaltado. Palavra: folhinha de papel. Jano: colagem com moeda e gravura de acervo. Resto do longo: mesa de papel em que fotos, vídeos e peças de museu caem uma sobre a outra; cada capítulo tem uma cor e começa com uma porta que abre.
 
 ## chamada
 Curta e siga o PipoPop. (Facebook sem "curta")

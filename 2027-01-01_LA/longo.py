@@ -118,7 +118,7 @@ def especial(s,t):
                 q=min(1,max(0,(t-ta-k*.35)/.5)); r=mem(('ln',k,cor),lambda:svg(620,40,f'<path d="M6 24 C120 {8+k*8} 220 34 340 20 S540 {30-k*6} 612 18" stroke="rgb{cor}" stroke-width="7" fill="none" stroke-linecap="round"/>'))
                 if q>0: escreve(Q,r,830,435+j*280+k*85,q,44)
     elif s['tp']=='C':
-        i=s['i']; ts=[a+.12,palavra_t(i,'mês')-.1,palavra_t(i,'semana')-.1]
+        i=s['i']; ts=[palavra_t(i,'ano')-.1,palavra_t(i,'mês')-.1,palavra_t(i,'semana')-.1]
         for k,(tp,cor,d,ta) in enumerate(zip(('ANO','MÊS','SEMANA'),((214,44,30),(36,96,176),(232,150,30)),('1/1','DIA 1','SEG'),ts)):
             def pg(im,dr,tp=tp,cor=cor,d=d): w,h=im.size; dr.rectangle((0,0,w,120*S),fill=cor); dr.text((w/2,62*S),tp,font=fonte('Archivo Black',66*S),fill=CLARO,anchor='mm'); dr.text((w/2,330*S),d,font=fonte('Anton',(230 if len(d)<4 else 170)*S),fill=cor,anchor='mm')
             r=mem(('cal',k),lambda:folha(480,540,(252,248,236),4,pg)); cola(Q,r,410+k*550,480+[0,-24,10][k],t,ta,[-4,2,5][k],40+k*4)
