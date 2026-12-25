@@ -1,0 +1,1225 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 3,
+ "titulo": "Uma linha que ninguém assinou",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.9,
+   0.97
+  ],
+  "regra": "uma linha embaixo, com contorno"
+ },
+ "estilo": "dark: mídia real em tela cheia e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "chapéu de festa",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 188.45,
+   "fim": 198.68,
+   "fala": "Em mil oitocentos e oitenta e quatro, representantes",
+   "fala_idx": 30,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v107138",
+     "tipo": "midia",
+     "arquivo": "midia/v107138.mp4",
+     "licenca_id": "v107138",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 191.83,
+     "sai_em": 193.9,
+     "estado": "vídeo real: antique clock, clock, time, Roman numeral",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v239278",
+     "tipo": "midia",
+     "arquivo": "midia/v239278.mp4",
+     "licenca_id": "v239278",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 193.9,
+     "sai_em": 196.5,
+     "estado": "vídeo real: United States, Washington DC, United States Capitol, capitol building",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v30091",
+     "tipo": "midia",
+     "arquivo": "midia/v30091.mp4",
+     "licenca_id": "v30091",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 196.5,
+     "sai_em": 198.67,
+     "estado": "vídeo real: china, map, globe, earth",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: antique clock, clock, time, Roman numeral",
+   "shots": [
+    "vídeo real: antique clock, clock, time, Roman numeral",
+    "vídeo real: United States, Washington DC, United States Capitol, capitol building",
+    "vídeo real: china, map, globe, earth"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1884"
+     },
+     "em": 192.32,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T2",
+   "inicio": 198.68,
+   "fim": 206.17,
+   "fala": "O marco zero ficou em Greenwich, na Inglaterra.",
+   "fala_idx": 31,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v21470",
+     "tipo": "midia",
+     "arquivo": "midia/v21470.mp4",
+     "licenca_id": "v21470",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 198.67,
+     "sai_em": 202.43,
+     "estado": "vídeo real: Greenwich, London, England, architecture",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v78539",
+     "tipo": "midia",
+     "arquivo": "midia/v78539.mp4",
+     "licenca_id": "v78539",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 202.43,
+     "sai_em": 206.17,
+     "estado": "vídeo real: ocean, wave, sea foam, shoreline",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Greenwich, London, England, architecture",
+   "shots": [
+    "vídeo real: Greenwich, London, England, architecture",
+    "vídeo real: ocean, wave, sea foam, shoreline"
+   ]
+  },
+  {
+   "id": "C3T3",
+   "inicio": 206.17,
+   "fim": 212.22,
+   "fala": "É por ali que passa a linha da",
+   "fala_idx": 32,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 206.17,
+     "sai_em": 212.2,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+   "shots": [
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA"
+   ]
+  },
+  {
+   "id": "C3T4",
+   "inicio": 212.22,
+   "fim": 218.34,
+   "fala": "E aqui vem a parte estranha. Nenhum tratado",
+   "fala_idx": 33,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "r200265126",
+     "tipo": "midia",
+     "arquivo": "midia/r200265126.jpg",
+     "licenca_id": "r200265126",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 212.2,
+     "sai_em": 215.27,
+     "estado": "Missie-wereldkaart en religieuze scènes (drukker: Pieter Willem Marinus Trap (vermeld op object), Leiden)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.4,
+       "x": 0.62,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v99964",
+     "tipo": "midia",
+     "arquivo": "midia/v99964.mp4",
+     "licenca_id": "v99964",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 215.27,
+     "sai_em": 218.33,
+     "estado": "vídeo real: book, antique-book, page-turning, hand",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Missie-wereldkaart en religieuze scènes (drukker: Pieter Willem Marinus Trap (vermeld op object), Leiden)",
+   "shots": [
+    "Missie-wereldkaart en religieuze scènes (drukker: Pieter Willem Marinus Trap (vermeld op object), Leiden)",
+    "vídeo real: book, antique-book, page-turning, hand"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Nenhum tratado"
+     },
+     "em": 214.49,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T5",
+   "inicio": 218.34,
+   "fim": 225.39,
+   "fala": "Cada país escolhe a data do seu território.",
+   "fala_idx": 34,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v36510",
+     "tipo": "midia",
+     "arquivo": "midia/v36510.mp4",
+     "licenca_id": "v36510",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 218.33,
+     "sai_em": 221.3,
+     "estado": "vídeo real: airport, people, crowd, busy",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 221.3,
+     "sai_em": 225.4,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: airport, people, crowd, busy",
+   "shots": [
+    "vídeo real: airport, people, crowd, busy",
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA"
+   ]
+  },
+  {
+   "id": "C3T6",
+   "inicio": 225.39,
+   "fim": 232.47,
+   "fala": "E tem país que já trocou de lado.",
+   "fala_idx": 35,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v278802",
+     "tipo": "midia",
+     "arquivo": "midia/v278802.mp4",
+     "licenca_id": "v278802",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 225.4,
+     "sai_em": 228.07,
+     "estado": "vídeo real: sunset, boat, fishing boat, sea",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v298215",
+     "tipo": "midia",
+     "arquivo": "midia/v298215.mp4",
+     "licenca_id": "v298215",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 228.07,
+     "sai_em": 230.2,
+     "estado": "vídeo real: Manila, Philippines, city hall, clock tower",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v32052",
+     "tipo": "midia",
+     "arquivo": "midia/v32052.mp4",
+     "licenca_id": "v32052",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 230.2,
+     "sai_em": 232.47,
+     "estado": "vídeo real: cargo ship, container, freight, vessel",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunset, boat, fishing boat, sea",
+   "shots": [
+    "vídeo real: sunset, boat, fishing boat, sea",
+    "vídeo real: Manila, Philippines, city hall, clock tower",
+    "vídeo real: cargo ship, container, freight, vessel"
+   ]
+  },
+  {
+   "id": "C3T7",
+   "inicio": 232.47,
+   "fim": 239.92,
+   "fala": "Quando os negócios viraram pra Ásia, o governador",
+   "fala_idx": 36,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v116681",
+     "tipo": "midia",
+     "arquivo": "midia/v116681.mp4",
+     "licenca_id": "v116681",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 232.47,
+     "sai_em": 235.83,
+     "estado": "vídeo real: city, Manila, Philippines, skyline",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 235.83,
+     "sai_em": 239.93,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: city, Manila, Philippines, skyline",
+   "shots": [
+    "vídeo real: city, Manila, Philippines, skyline",
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "31 de dezembro de 1844"
+     },
+     "em": 235.94,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T8",
+   "inicio": 239.92,
+   "fim": 242.33,
+   "fala": "Justo a véspera de Ano-Novo.",
+   "fala_idx": 37,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v31451",
+     "tipo": "midia",
+     "arquivo": "midia/v31451.mp4",
+     "licenca_id": "v31451",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 239.93,
+     "sai_em": 242.33,
+     "estado": "vídeo real: fireworks, pyrotechnics, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fireworks, pyrotechnics, celebration, night",
+   "shots": [
+    "vídeo real: fireworks, pyrotechnics, celebration, night"
+   ]
+  },
+  {
+   "id": "C3T9",
+   "inicio": 242.33,
+   "fim": 248.08,
+   "fala": "Um século e meio depois, foi a vez",
+   "fala_idx": 38,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "niss053e180184",
+     "tipo": "midia",
+     "arquivo": "midia/niss053e180184.jpg",
+     "licenca_id": "niss053e180184",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 242.33,
+     "sai_em": 245.2,
+     "estado": "iss053e180184",
+     "movimento": {
+      "de": {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v75278",
+     "tipo": "midia",
+     "arquivo": "midia/v75278.mp4",
+     "licenca_id": "v75278",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 245.2,
+     "sai_em": 248.07,
+     "estado": "vídeo real: tropical island, lighthouse, aerial view, drone",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "iss053e180184",
+   "shots": [
+    "iss053e180184",
+    "vídeo real: tropical island, lighthouse, aerial view, drone"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Kiribati"
+     },
+     "em": 242.8,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C3T10",
+   "inicio": 248.08,
+   "fim": 258.05,
+   "fala": "A linha cortava o país em dois. Uma",
+   "fala_idx": 39,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 248.07,
+     "sai_em": 253.67,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v50570",
+     "tipo": "midia",
+     "arquivo": "midia/v50570.mp4",
+     "licenca_id": "v50570",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 253.67,
+     "sai_em": 256.07,
+     "estado": "vídeo real: fisherman, Vietnam, fishing-boat, swimmer",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v116179",
+     "tipo": "midia",
+     "arquivo": "midia/v116179.mp4",
+     "licenca_id": "v116179",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 256.07,
+     "sai_em": 258.07,
+     "estado": "vídeo real: rain, tropical, palm-tree, storm",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+   "shots": [
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+    "vídeo real: fisherman, Vietnam, fishing-boat, swimmer",
+    "vídeo real: rain, tropical, palm-tree, storm"
+   ]
+  },
+  {
+   "id": "C3T11",
+   "inicio": 258.05,
+   "fim": 264.99,
+   "fala": "A saída foi a mesma. Nas ilhas do",
+   "fala_idx": 40,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v169998",
+     "tipo": "midia",
+     "arquivo": "midia/v169998.mp4",
+     "licenca_id": "v169998",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 258.07,
+     "sai_em": 260.33,
+     "estado": "vídeo real: boat, fishing boat, beach, coastline",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v344380",
+     "tipo": "midia",
+     "arquivo": "midia/v344380.mp4",
+     "licenca_id": "v344380",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 260.33,
+     "sai_em": 262.43,
+     "estado": "vídeo real: aerial, beach, coastline, crystal",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v42894",
+     "tipo": "midia",
+     "arquivo": "midia/v42894.mp4",
+     "licenca_id": "v42894",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 262.43,
+     "sai_em": 265.0,
+     "estado": "vídeo real: beach, ocean, water, wave",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: boat, fishing boat, beach, coastline",
+   "shots": [
+    "vídeo real: boat, fishing boat, beach, coastline",
+    "vídeo real: aerial, beach, coastline, crystal",
+    "vídeo real: beach, ocean, water, wave"
+   ]
+  },
+  {
+   "id": "C3T12",
+   "inicio": 264.99,
+   "fim": 272.16,
+   "fala": "E a linha ganhou uma barriga enorme no",
+   "fala_idx": 41,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 265.0,
+     "sai_em": 269.3,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "niss020e016279",
+     "tipo": "midia",
+     "arquivo": "midia/niss020e016279.jpg",
+     "licenca_id": "niss020e016279",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 269.3,
+     "sai_em": 272.17,
+     "estado": "Earth Observations taken by the Expedition 20 crew",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+   "shots": [
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+    "Earth Observations taken by the Expedition 20 crew"
+   ]
+  },
+  {
+   "id": "C3T13",
+   "inicio": 272.16,
+   "fim": 278.59,
+   "fala": "Mas nenhum desses cortes foi tão recente, nem",
+   "fala_idx": 42,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v13773",
+     "tipo": "midia",
+     "arquivo": "midia/v13773.mp4",
+     "licenca_id": "v13773",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 272.17,
+     "sai_em": 275.37,
+     "estado": "vídeo real: surfer, surfing, surfboard, wave",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v20305",
+     "tipo": "midia",
+     "arquivo": "midia/v20305.mp4",
+     "licenca_id": "v20305",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 275.37,
+     "sai_em": 278.6,
+     "estado": "vídeo real: palm tree, palm, wind, strong wind",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: surfer, surfing, surfboard, wave",
+   "shots": [
+    "vídeo real: surfer, surfing, surfboard, wave",
+    "vídeo real: palm tree, palm, wind, strong wind"
+   ]
+  }
+ ]
+}

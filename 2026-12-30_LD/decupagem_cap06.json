@@ -1,0 +1,801 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 6,
+ "titulo": "Quem decide",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.9,
+   0.97
+  ],
+  "regra": "uma linha embaixo, com contorno"
+ },
+ "estilo": "dark: mídia real em tela cheia e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "chapéu de festa",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 419.52,
+   "fim": 425.81,
+   "fala": "Então, quem decide que dia é hoje?",
+   "fala_idx": 66,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "niss071e000922",
+     "tipo": "midia",
+     "arquivo": "midia/niss071e000922.jpg",
+     "licenca_id": "niss071e000922",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 422.93,
+     "sai_em": 425.8,
+     "estado": "Orbital Sunrise",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Orbital Sunrise",
+   "shots": [
+    "Orbital Sunrise"
+   ]
+  },
+  {
+   "id": "C6T2",
+   "inicio": 425.81,
+   "fim": 433.55,
+   "fala": "O Sol decide quando clareia. A Lua puxa",
+   "fala_idx": 67,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v124339",
+     "tipo": "midia",
+     "arquivo": "midia/v124339.mp4",
+     "licenca_id": "v124339",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 425.8,
+     "sai_em": 428.43,
+     "estado": "vídeo real: sunset, sun, cloud, hill",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v148100",
+     "tipo": "midia",
+     "arquivo": "midia/v148100.mp4",
+     "licenca_id": "v148100",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 428.43,
+     "sai_em": 431.0,
+     "estado": "vídeo real: moon, full moon, sea, ocean",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v50803",
+     "tipo": "midia",
+     "arquivo": "midia/v50803.mp4",
+     "licenca_id": "v50803",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 431.0,
+     "sai_em": 433.53,
+     "estado": "vídeo real: clock, time, minute, loop",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunset, sun, cloud, hill",
+   "shots": [
+    "vídeo real: sunset, sun, cloud, hill",
+    "vídeo real: moon, full moon, sea, ocean",
+    "vídeo real: clock, time, minute, loop"
+   ]
+  },
+  {
+   "id": "C6T3",
+   "inicio": 433.55,
+   "fim": 444.49,
+   "fala": "Foi um governador de olho no comércio. Um",
+   "fala_idx": 68,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v298216",
+     "tipo": "midia",
+     "arquivo": "midia/v298216.mp4",
+     "licenca_id": "v298216",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 433.53,
+     "sai_em": 435.97,
+     "estado": "vídeo real: Manila, Philippines, Pasig River, bridge",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "mapa_linha",
+     "tipo": "midia",
+     "arquivo": "midia/mapa_linha.jpg",
+     "licenca_id": "mapa_linha",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 435.97,
+     "sai_em": 438.57,
+     "estado": "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "nPIA11966",
+     "tipo": "midia",
+     "arquivo": "midia/nPIA11966.jpg",
+     "licenca_id": "nPIA11966",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 438.57,
+     "sai_em": 441.2,
+     "estado": "Independent State of Samoa, Shaded Relief and Colored Height",
+     "movimento": {
+      "de": {
+       "zoom": 1.6,
+       "x": 0.6,
+       "y": 0.55
+      },
+      "para": {
+       "zoom": 1.4,
+       "x": 0.6,
+       "y": 0.55
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c160940",
+     "tipo": "midia",
+     "arquivo": "midia/c160940.jpg",
+     "licenca_id": "c160940",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 4,
+     "entra_em": 441.2,
+     "sai_em": 444.5,
+     "estado": "Single Leaf from a Gospel Book with a  Portrait of Saint Luke (anônimo)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.36
+      },
+      "para": {
+       "zoom": 1.3,
+       "x": 0.5,
+       "y": 0.4
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Manila, Philippines, Pasig River, bridge",
+   "shots": [
+    "vídeo real: Manila, Philippines, Pasig River, bridge",
+    "mapa do canal com a linha da data (desenho aproximado) sobre imagem da NASA",
+    "Independent State of Samoa, Shaded Relief and Colored Height",
+    "Single Leaf from a Gospel Book with a  Portrait of Saint Luke (anônimo)"
+   ]
+  },
+  {
+   "id": "C6T4",
+   "inicio": 444.49,
+   "fim": 453.22,
+   "fala": "Quando os fogos subirem aqui, na Etiópia vai",
+   "fala_idx": 69,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v6633",
+     "tipo": "midia",
+     "arquivo": "midia/v6633.mp4",
+     "licenca_id": "v6633",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 444.5,
+     "sai_em": 447.1,
+     "estado": "vídeo real: fireworks, New Year, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v152308",
+     "tipo": "midia",
+     "arquivo": "midia/v152308.mp4",
+     "licenca_id": "v152308",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 447.1,
+     "sai_em": 450.27,
+     "estado": "vídeo real: street market, Addis Ababa, Ethiopia, urban street",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v152306",
+     "tipo": "midia",
+     "arquivo": "midia/v152306.mp4",
+     "licenca_id": "v152306",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 450.27,
+     "sai_em": 453.23,
+     "estado": "vídeo real: incense, frankincense, ethiopia, addis ababa",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fireworks, New Year, celebration, night",
+   "shots": [
+    "vídeo real: fireworks, New Year, celebration, night",
+    "vídeo real: street market, Addis Ababa, Ethiopia, urban street",
+    "vídeo real: incense, frankincense, ethiopia, addis ababa"
+   ]
+  },
+  {
+   "id": "C6T5",
+   "inicio": 453.22,
+   "fim": 460.3,
+   "fala": "E isso não estraga a virada. Talvez até",
+   "fala_idx": 70,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v232408",
+     "tipo": "midia",
+     "arquivo": "midia/v232408.mp4",
+     "licenca_id": "v232408",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 453.23,
+     "sai_em": 456.77,
+     "estado": "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v164014",
+     "tipo": "midia",
+     "arquivo": "midia/v164014.mp4",
+     "licenca_id": "v164014",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 456.77,
+     "sai_em": 460.3,
+     "estado": "vídeo real: Stonehenge, Milky Way, star, night sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky",
+   "shots": [
+    "vídeo real: mountain, sea-of-clouds, Milky-Way, night-sky",
+    "vídeo real: Stonehenge, Milky Way, star, night sky"
+   ]
+  },
+  {
+   "id": "C6T6",
+   "inicio": 460.3,
+   "fim": 466.63,
+   "fala": "A gente combina uma noite, olha pro mesmo",
+   "fala_idx": 71,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v18792",
+     "tipo": "midia",
+     "arquivo": "midia/v18792.mp4",
+     "licenca_id": "v18792",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 460.3,
+     "sai_em": 462.47,
+     "estado": "vídeo real: Big-Ben, London, clock-tower, Westminster",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v37006",
+     "tipo": "midia",
+     "arquivo": "midia/v37006.mp4",
+     "licenca_id": "v37006",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 462.47,
+     "sai_em": 464.33,
+     "estado": "vídeo real: clock, watch, time, analog",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v21534",
+     "tipo": "midia",
+     "arquivo": "midia/v21534.mp4",
+     "licenca_id": "v21534",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 464.33,
+     "sai_em": 466.63,
+     "estado": "vídeo real: sparkler, hand, person, spark",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Big-Ben, London, clock-tower, Westminster",
+   "shots": [
+    "vídeo real: Big-Ben, London, clock-tower, Westminster",
+    "vídeo real: clock, watch, time, analog",
+    "vídeo real: sparkler, hand, person, spark"
+   ]
+  },
+  {
+   "id": "C6T7",
+   "inicio": 466.63,
+   "fim": 472.22,
+   "fala": "E por que a gente faz promessa justo",
+   "fala_idx": 72,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v227528",
+     "tipo": "midia",
+     "arquivo": "midia/v227528.mp4",
+     "licenca_id": "v227528",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 466.63,
+     "sai_em": 469.43,
+     "estado": "vídeo real: boy, child, beach, sunset",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "niss071e439624",
+     "tipo": "midia",
+     "arquivo": "midia/niss071e439624.jpg",
+     "licenca_id": "niss071e439624",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 469.43,
+     "sai_em": 472.23,
+     "estado": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: boy, child, beach, sunset",
+   "shots": [
+    "vídeo real: boy, child, beach, sunset",
+    "An orbital sunrise colorfully illuminates the Earth's atmosphere"
+   ]
+  },
+  {
+   "id": "C6T8",
+   "inicio": 472.22,
+   "fim": 484.5,
+   "fala": "Se você gostou, curta o vídeo e siga",
+   "fala_idx": 73,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "niss071e439624",
+     "tipo": "midia",
+     "arquivo": "midia/niss071e439624.jpg",
+     "licenca_id": "niss071e439624",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 472.23,
+     "sai_em": 484.5,
+     "estado": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "o público",
+     "acao": "na marca do canal: a espiga ecoa, estoura e vira pipoca, enquanto o narrador convida"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+   "shots": [
+    "An orbital sunrise colorfully illuminates the Earth's atmosphere"
+   ],
+   "pipo": {
+    "onde": "canto inferior direito, pequena",
+    "reacao": "na marca do canal: a espiga ecoa, estoura e vira pipoca, enquanto o narrador convida",
+    "arco": "fecha",
+    "gesto_final": "na marca do canal: a espiga ecoa, estoura e vira pipoca, enquanto o narrador convida"
+   }
+  }
+ ]
+}

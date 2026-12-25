@@ -1,0 +1,155 @@
+{
+ "tipo": "dark",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "um país que ainda está em 2019",
+ "loop_grande": "Quem decide que dia é hoje?",
+ "short_origem": null,
+ "duracao_estimada_s": 484.5,
+ "duracao_s": 484.5,
+ "tempos": "reais (timing.json)",
+ "cenas_grandiosas_s": [
+  0.0,
+  25.91,
+  281.99,
+  308.06,
+  361.63,
+  385.01
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "O país que está em 2019",
+   "inicio": 0.0,
+   "fim": 57.78,
+   "pergunta": "Como um país pode estar em 2019?",
+   "re_gancho": "Então, quem decide que dia é hoje?",
+   "arquivo": "decupagem_cap00.json",
+   "recompensa": "O calendário etíope conta 7 ou 8 anos a menos e tem 13 meses."
+  },
+  {
+   "n": 1,
+   "titulo": "Quatro anos-novos",
+   "inicio": 57.78,
+   "fim": 130.62,
+   "pergunta": "Por que cada povo começa o ano numa data?",
+   "re_gancho": "Em 1522, dezoito homens descobriram que o dia também é combinado.",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "Sol, Lua ou os dois: cada calendário escolheu seu relógio."
+  },
+  {
+   "n": 2,
+   "titulo": "O dia que os marinheiros perderam",
+   "inicio": 130.62,
+   "fim": 188.45,
+   "pergunta": "Como marinheiros perderam um dia sem errar a conta?",
+   "re_gancho": "Alguém ia ter que riscar uma linha.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "Dar a volta ao mundo para o oeste consome um dia."
+  },
+  {
+   "n": 3,
+   "titulo": "Uma linha que ninguém assinou",
+   "inicio": 188.45,
+   "fim": 278.59,
+   "pergunta": "Quem decide por onde passa a linha da data?",
+   "re_gancho": "Nenhum corte foi tão bem registrado quanto o de um país vizinho.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "Nenhum tratado: cada país escolhe a data do seu território."
+  },
+  {
+   "n": 4,
+   "titulo": "A sexta que não existiu",
+   "inicio": 278.59,
+   "fim": 358.23,
+   "pergunta": "Como um país pulou uma sexta-feira?",
+   "re_gancho": "Essa vizinhança cria o momento mais esquisito do planeta.",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "Samoa cortou o dia 30/12/2011 para negociar com os vizinhos."
+  },
+  {
+   "n": 5,
+   "titulo": "Ontem, Hoje e Amanhã",
+   "inicio": 358.23,
+   "fim": 419.52,
+   "pergunta": "Como a Terra tem três datas ao mesmo tempo?",
+   "re_gancho": "Então, quem decide?",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Das 7h às 8h de Brasília há três datas nos lugares habitados."
+  },
+  {
+   "n": 6,
+   "titulo": "Quem decide",
+   "inicio": 419.52,
+   "fim": 484.5,
+   "pergunta": "Quem decide que dia é hoje?",
+   "re_gancho": "E por que a gente faz promessa justo nessa noite?",
+   "arquivo": "decupagem_cap06.json",
+   "recompensa": "Nós decidimos, por acordo.",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C0T1",
+   "ate": "C0T7",
+   "revisor": "short",
+   "por_que": "um país em 2019, em luta que explica a conta",
+   "abertura": "Existe um país que ainda está em 2019.",
+   "fecho": "E dá empate: 365 dias pra cada lado.",
+   "duracao_estimada_s": 35.1
+  },
+  {
+   "id": "k2",
+   "de": "C4T1",
+   "ate": "C4T7",
+   "revisor": "short",
+   "por_que": "a sexta-feira que não existiu em Samoa",
+   "abertura": "Um país inteiro dormiu na quinta e acordou no sábado.",
+   "fecho": "Recebeu o dia mesmo assim.",
+   "duracao_estimada_s": 36.6
+  },
+  {
+   "id": "k3",
+   "de": "C5T1",
+   "ate": "C5T7",
+   "revisor": "short",
+   "por_que": "três datas ao mesmo tempo, todo dia, às 7h de Brasília",
+   "abertura": "Todo dia, a Terra tem três datas ao mesmo tempo.",
+   "fecho": "O Hoje vai ser o Ontem.",
+   "duracao_estimada_s": 32.1
+  },
+  {
+   "id": "k4",
+   "de": "C2T3",
+   "ate": "C2T7",
+   "revisor": "longo",
+   "por_que": "o diário certo e o dia errado, em 1522",
+   "abertura": "O diário dizia quarta-feira. Em terra, era quinta.",
+   "fecho": "Eles viram o Sol nascer uma vez a menos.",
+   "duracao_estimada_s": 29.9
+  },
+  {
+   "id": "k5",
+   "de": "C3T4",
+   "ate": "C3T8",
+   "revisor": "longo",
+   "por_que": "nenhum tratado diz onde fica a linha da data",
+   "abertura": "Nenhuma lei diz onde o dia muda.",
+   "fecho": "Justo a véspera de Ano-Novo.",
+   "duracao_estimada_s": 29.4
+  },
+  {
+   "id": "k6",
+   "de": "C3T9",
+   "ate": "C3T12",
+   "revisor": "longo",
+   "por_que": "Kiribati, o país que vivia em dois dias",
+   "abertura": "Um país vivia hoje de um lado e ontem do outro.",
+   "fecho": "A primeira ilha habitada a entrar em cada ano novo.",
+   "duracao_estimada_s": 29.3
+  }
+ ]
+}

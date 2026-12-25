@@ -1,0 +1,1081 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 1,
+ "titulo": "Quatro anos-novos",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.9,
+   0.97
+  ],
+  "regra": "uma linha embaixo, com contorno"
+ },
+ "estilo": "dark: mídia real em tela cheia e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "chapéu de festa",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 57.78,
+   "fim": 68.42,
+   "fala": "Comece pelo ano. Em onze de setembro de",
+   "fala_idx": 11,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v150831",
+     "tipo": "midia",
+     "arquivo": "midia/v150831.mp4",
+     "licenca_id": "v150831",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 61.17,
+     "sai_em": 63.63,
+     "estado": "vídeo real: addis ababa, ethiopia, city, africa",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v152308",
+     "tipo": "midia",
+     "arquivo": "midia/v152308.mp4",
+     "licenca_id": "v152308",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 63.63,
+     "sai_em": 66.03,
+     "estado": "vídeo real: street market, Addis Ababa, Ethiopia, urban street",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v152306",
+     "tipo": "midia",
+     "arquivo": "midia/v152306.mp4",
+     "licenca_id": "v152306",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 66.03,
+     "sai_em": 68.43,
+     "estado": "vídeo real: incense, frankincense, ethiopia, addis ababa",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: addis ababa, ethiopia, city, africa",
+   "shots": [
+    "vídeo real: addis ababa, ethiopia, city, africa",
+    "vídeo real: street market, Addis Ababa, Ethiopia, urban street",
+    "vídeo real: incense, frankincense, ethiopia, addis ababa"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "11 de setembro de 2026"
+     },
+     "em": 61.95,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T2",
+   "inicio": 68.42,
+   "fim": 76.51,
+   "fala": "Naquele mesmo dia, quando o Sol se pôs,",
+   "fala_idx": 12,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v132435",
+     "tipo": "midia",
+     "arquivo": "midia/v132435.mp4",
+     "licenca_id": "v132435",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 68.43,
+     "sai_em": 71.67,
+     "estado": "vídeo real: Jerusalem, Old City, Western Wall, Wailing Wall",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v15230",
+     "tipo": "midia",
+     "arquivo": "midia/v15230.mp4",
+     "licenca_id": "v15230",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 71.67,
+     "sai_em": 74.1,
+     "estado": "vídeo real: jerusalem, western-wall, religion, prayer",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v15230",
+     "tipo": "midia",
+     "arquivo": "midia/v15230.mp4",
+     "licenca_id": "v15230",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 74.1,
+     "sai_em": 76.5,
+     "estado": "vídeo real: jerusalem, western-wall, religion, prayer",
+     "movimento": {
+      "de": {
+       "zoom": 1.6,
+       "x": 0.5,
+       "y": 0.3
+      },
+      "para": {
+       "zoom": 1.75,
+       "x": 0.5,
+       "y": 0.3
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: Jerusalem, Old City, Western Wall, Wailing Wall",
+   "shots": [
+    "vídeo real: Jerusalem, Old City, Western Wall, Wailing Wall",
+    "vídeo real: jerusalem, western-wall, religion, prayer",
+    "vídeo real: jerusalem, western-wall, religion, prayer"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "5787"
+     },
+     "em": 73.09,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T3",
+   "inicio": 76.51,
+   "fim": 81.53,
+   "fala": "Dois anos-novos no mesmo dia, com quase quatro",
+   "fala_idx": 13,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v143419",
+     "tipo": "midia",
+     "arquivo": "midia/v143419.mp4",
+     "licenca_id": "v143419",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 76.5,
+     "sai_em": 78.77,
+     "estado": "vídeo real: candle, lighting, flame, burning",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v111281",
+     "tipo": "midia",
+     "arquivo": "midia/v111281.mp4",
+     "licenca_id": "v111281",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 78.77,
+     "sai_em": 81.53,
+     "estado": "vídeo real: antique book, old book, reading, page-turning",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: candle, lighting, flame, burning",
+   "shots": [
+    "vídeo real: candle, lighting, flame, burning",
+    "vídeo real: antique book, old book, reading, page-turning"
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 81.53,
+   "fim": 89.16,
+   "fala": "O ano-novo chinês vem em seis de fevereiro.",
+   "fala_idx": 14,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v102609",
+     "tipo": "midia",
+     "arquivo": "midia/v102609.mp4",
+     "licenca_id": "v102609",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 81.53,
+     "sai_em": 85.33,
+     "estado": "vídeo real: lantern, Chinese lantern, red, gold",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v57770",
+     "tipo": "midia",
+     "arquivo": "midia/v57770.mp4",
+     "licenca_id": "v57770",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 85.33,
+     "sai_em": 89.17,
+     "estado": "vídeo real: Chinese lantern, red lantern, paper lantern, Chinatown",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: lantern, Chinese lantern, red, gold",
+   "shots": [
+    "vídeo real: lantern, Chinese lantern, red, gold",
+    "vídeo real: Chinese lantern, red lantern, paper lantern, Chinatown"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "6 de fevereiro de 2027"
+     },
+     "em": 82.0,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T5",
+   "inicio": 89.16,
+   "fim": 95.68,
+   "fala": "E o islâmico segue só a Lua. O",
+   "fala_idx": 15,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v227185",
+     "tipo": "midia",
+     "arquivo": "midia/v227185.mp4",
+     "licenca_id": "v227185",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 89.17,
+     "sai_em": 92.43,
+     "estado": "vídeo real: crescent moon, moon, night sky, cloud",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v284566",
+     "tipo": "midia",
+     "arquivo": "midia/v284566.mp4",
+     "licenca_id": "v284566",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 92.43,
+     "sai_em": 95.67,
+     "estado": "vídeo real: namibia, nature, africa, drone",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: crescent moon, moon, night sky, cloud",
+   "shots": [
+    "vídeo real: crescent moon, moon, night sky, cloud",
+    "vídeo real: namibia, nature, africa, drone"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "354 dias"
+     },
+     "em": 92.23,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C1T6",
+   "inicio": 95.68,
+   "fim": 103.74,
+   "fala": "Então, a cada ano, ele chega onze dias",
+   "fala_idx": 16,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v110790",
+     "tipo": "midia",
+     "arquivo": "midia/v110790.mp4",
+     "licenca_id": "v110790",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 95.67,
+     "sai_em": 98.43,
+     "estado": "vídeo real: sakura, flowers, spring, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v23881",
+     "tipo": "midia",
+     "arquivo": "midia/v23881.mp4",
+     "licenca_id": "v23881",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 98.43,
+     "sai_em": 101.07,
+     "estado": "vídeo real: fall, autumn, season, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v192357",
+     "tipo": "midia",
+     "arquivo": "midia/v192357.mp4",
+     "licenca_id": "v192357",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 101.07,
+     "sai_em": 103.73,
+     "estado": "vídeo real: snow, winter, forest, trees",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sakura, flowers, spring, nature",
+   "shots": [
+    "vídeo real: sakura, flowers, spring, nature",
+    "vídeo real: fall, autumn, season, nature",
+    "vídeo real: snow, winter, forest, trees"
+   ]
+  },
+  {
+   "id": "C1T7",
+   "inicio": 103.74,
+   "fim": 110.97,
+   "fala": "Ninguém errou a conta. Uns olharam pro Sol.",
+   "fala_idx": 17,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v28975",
+     "tipo": "midia",
+     "arquivo": "midia/v28975.mp4",
+     "licenca_id": "v28975",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 103.73,
+     "sai_em": 106.2,
+     "estado": "vídeo real: sunrise, fog, fog-sea, autumn",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v11721",
+     "tipo": "midia",
+     "arquivo": "midia/v11721.mp4",
+     "licenca_id": "v11721",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 106.2,
+     "sai_em": 108.6,
+     "estado": "vídeo real: full-moon, night, spooky, woods",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v238085",
+     "tipo": "midia",
+     "arquivo": "midia/v238085.mp4",
+     "licenca_id": "v238085",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 108.6,
+     "sai_em": 110.97,
+     "estado": "vídeo real: moon, moonlight, night, star",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sunrise, fog, fog-sea, autumn",
+   "shots": [
+    "vídeo real: sunrise, fog, fog-sea, autumn",
+    "vídeo real: full-moon, night, spooky, woods",
+    "vídeo real: moon, moonlight, night, star"
+   ]
+  },
+  {
+   "id": "C1T8",
+   "inicio": 110.97,
+   "fim": 116.73,
+   "fala": "E o nosso primeiro de janeiro nem no",
+   "fala_idx": 18,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "a6785",
+     "tipo": "midia",
+     "arquivo": "midia/a6785.jpg",
+     "licenca_id": "a6785",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 110.97,
+     "sai_em": 113.57,
+     "estado": "Didrachm (Coin) Depicting the God Janus (Roman)",
+     "movimento": {
+      "de": {
+       "zoom": 1.7,
+       "x": 0.25,
+       "y": 0.46
+      },
+      "para": {
+       "zoom": 1.9,
+       "x": 0.25,
+       "y": 0.46
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a6785",
+     "tipo": "midia",
+     "arquivo": "midia/a6785.jpg",
+     "licenca_id": "a6785",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 113.57,
+     "sai_em": 116.73,
+     "estado": "Didrachm (Coin) Depicting the God Janus (Roman)",
+     "movimento": {
+      "de": {
+       "zoom": 3.4,
+       "x": 0.215,
+       "y": 0.46
+      },
+      "para": {
+       "zoom": 4.2,
+       "x": 0.225,
+       "y": 0.44
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Didrachm (Coin) Depicting the God Janus (Roman)",
+   "shots": [
+    "Didrachm (Coin) Depicting the God Janus (Roman)",
+    "Didrachm (Coin) Depicting the God Janus (Roman)"
+   ]
+  },
+  {
+   "id": "C1T9",
+   "inicio": 116.73,
+   "fim": 125.66,
+   "fala": "Tudo bem. O ano é um combinado. Mas",
+   "fala_idx": 19,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v201528",
+     "tipo": "midia",
+     "arquivo": "midia/v201528.mp4",
+     "licenca_id": "v201528",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 116.73,
+     "sai_em": 119.4,
+     "estado": "vídeo real: hourglass, time, sand, timer",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v221180",
+     "tipo": "midia",
+     "arquivo": "midia/v221180.mp4",
+     "licenca_id": "v221180",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 119.4,
+     "sai_em": 121.63,
+     "estado": "vídeo real: sky, clouds, sunrays, cloudy",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v302176",
+     "tipo": "midia",
+     "arquivo": "midia/v302176.mp4",
+     "licenca_id": "v302176",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 121.63,
+     "sai_em": 123.43,
+     "estado": "vídeo real: africa, south africa, nature, drone",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v199001",
+     "tipo": "midia",
+     "arquivo": "midia/v199001.mp4",
+     "licenca_id": "v199001",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 4,
+     "entra_em": 123.43,
+     "sai_em": 125.67,
+     "estado": "vídeo real: sunrise, sea, ocean, waves",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: hourglass, time, sand, timer",
+   "shots": [
+    "vídeo real: hourglass, time, sand, timer",
+    "vídeo real: sky, clouds, sunrays, cloudy",
+    "vídeo real: africa, south africa, nature, drone",
+    "vídeo real: sunrise, sea, ocean, waves"
+   ]
+  },
+  {
+   "id": "C1T10",
+   "inicio": 125.66,
+   "fim": 130.62,
+   "fala": "Em mil quinhentos e vinte e dois, dezoito",
+   "fala_idx": 20,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v16160",
+     "tipo": "midia",
+     "arquivo": "midia/v16160.mp4",
+     "licenca_id": "v16160",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 125.67,
+     "sai_em": 128.13,
+     "estado": "vídeo real: storm, thunderstorm, ocean, sky",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200488828",
+     "tipo": "midia",
+     "arquivo": "midia/r200488828.jpg",
+     "licenca_id": "r200488828",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 128.13,
+     "sai_em": 130.63,
+     "estado": "Kaart van de zuidpunt van Zuid-Amerika met de Straat Magellaan, 1599-1600 (prentmaker: Baptista van Doetechum (vermeld op object), Noordelijke Nederlanden)",
+     "movimento": {
+      "de": {
+       "zoom": 1.2,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.9,
+       "x": 0.45,
+       "y": 0.6
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: storm, thunderstorm, ocean, sky",
+   "shots": [
+    "vídeo real: storm, thunderstorm, ocean, sky",
+    "Kaart van de zuidpunt van Zuid-Amerika met de Straat Magellaan, 1599-1600 (prentmaker: Baptista van Doetechum (vermeld op object), Noordelijke Nederlanden)"
+   ]
+  }
+ ]
+}

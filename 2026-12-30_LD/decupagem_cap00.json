@@ -1,0 +1,678 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 0,
+ "titulo": "O país que está em 2019",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.9,
+   0.97
+  ],
+  "regra": "uma linha embaixo, com contorno"
+ },
+ "estilo": "dark: mídia real em tela cheia e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "chapéu de festa",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 2.76,
+   "fala": "Existe um país que ainda está em dois",
+   "fala_idx": 0,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 9,
+     "posicao": {
+      "x": 0.9,
+      "y": 0.86
+     },
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a luta",
+     "acao": "de chapéu de festa ao fundo da luta, comemora o ano que está ganhando"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true,
+   "pipo": {
+    "onde": "canto inferior direito, pequena",
+    "reacao": "de chapéu de festa ao fundo da luta, comemora o ano que está ganhando",
+    "arco": "abre"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 2.76,
+   "fim": 7.69,
+   "fala": "É a Etiópia. E ninguém lá está atrasado.",
+   "fala_idx": 1,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T3",
+   "inicio": 7.69,
+   "fim": 15.17,
+   "fala": "Os dois contam os anos a partir de",
+   "fala_idx": 2,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T4",
+   "inicio": 15.17,
+   "fim": 19.8,
+   "fala": "O nosso ataca com doze meses desiguais: trinta",
+   "fala_idx": 3,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T5",
+   "inicio": 19.8,
+   "fim": 25.91,
+   "fala": "O etíope responde com doze meses iguais, de",
+   "fala_idx": 4,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T6",
+   "inicio": 25.91,
+   "fim": 30.83,
+   "fala": "O mês treze. Ele tem só cinco dias.",
+   "fala_idx": 5,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T7",
+   "inicio": 30.83,
+   "fim": 35.31,
+   "fala": "Faz a soma, e dá empate: trezentos e",
+   "fala_idx": 6,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T8",
+   "inicio": 35.31,
+   "fim": 40.3,
+   "fala": "O mesmo planeta, o mesmo Sol, e dois",
+   "fala_idx": 7,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "cena_calendarios",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)",
+   "shots": [
+    "luta em estilo estampa: o nosso calendário (2026) contra o etíope (2019)"
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T9",
+   "inicio": 40.3,
+   "fim": 46.96,
+   "fala": "Nesta semana, bilhões de pessoas vão contar de",
+   "fala_idx": 8,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v6633",
+     "tipo": "midia",
+     "arquivo": "midia/v6633.mp4",
+     "licenca_id": "v6633",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 40.3,
+     "sai_em": 42.7,
+     "estado": "vídeo real: fireworks, New Year, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v326677",
+     "tipo": "midia",
+     "arquivo": "midia/v326677.mp4",
+     "licenca_id": "v326677",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 42.7,
+     "sai_em": 44.83,
+     "estado": "vídeo real: fireworks, celebration, party, new year",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v21534",
+     "tipo": "midia",
+     "arquivo": "midia/v21534.mp4",
+     "licenca_id": "v21534",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 44.83,
+     "sai_em": 46.97,
+     "estado": "vídeo real: sparkler, hand, person, spark",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: fireworks, New Year, celebration, night",
+   "shots": [
+    "vídeo real: fireworks, New Year, celebration, night",
+    "vídeo real: fireworks, celebration, party, new year",
+    "vídeo real: sparkler, hand, person, spark"
+   ]
+  },
+  {
+   "id": "C0T10",
+   "inicio": 46.96,
+   "fim": 55.0,
+   "fala": "Não vira. Tem lugar onde o ano é",
+   "fala_idx": 9,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v171103",
+     "tipo": "midia",
+     "arquivo": "midia/v171103.mp4",
+     "licenca_id": "v171103",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 46.97,
+     "sai_em": 49.87,
+     "estado": "vídeo real: street, Amsterdam, Netherlands, night",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v148100",
+     "tipo": "midia",
+     "arquivo": "midia/v148100.mp4",
+     "licenca_id": "v148100",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 49.87,
+     "sai_em": 51.77,
+     "estado": "vídeo real: moon, full moon, sea, ocean",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v111608",
+     "tipo": "midia",
+     "arquivo": "midia/v111608.mp4",
+     "licenca_id": "v111608",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 51.77,
+     "sai_em": 55.0,
+     "estado": "vídeo real: ocean, sea, beach, storm",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: street, Amsterdam, Netherlands, night",
+   "shots": [
+    "vídeo real: street, Amsterdam, Netherlands, night",
+    "vídeo real: moon, full moon, sea, ocean",
+    "vídeo real: ocean, sea, beach, storm"
+   ]
+  },
+  {
+   "id": "C0T11",
+   "inicio": 55.0,
+   "fim": 57.78,
+   "fala": "Então, quem decide que dia é hoje?",
+   "fala_idx": 10,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "niss069e032117",
+     "tipo": "midia",
+     "arquivo": "midia/niss069e032117.jpg",
+     "licenca_id": "niss069e032117",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 55.0,
+     "sai_em": 57.77,
+     "estado": "iss069e032117",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.18,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "iss069e032117",
+   "shots": [
+    "iss069e032117"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,836 @@
+{
+ "formato": "16:9",
+ "pilar": "LD",
+ "capitulo": 2,
+ "titulo": "O dia que os marinheiros perderam",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.9,
+   0.97
+  ],
+  "regra": "uma linha embaixo, com contorno"
+ },
+ "estilo": "dark: mídia real em tela cheia e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "chapéu de festa",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 130.62,
+   "fim": 140.22,
+   "fala": "Eles eram o que restava da viagem de",
+   "fala_idx": 21,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "a267936",
+     "tipo": "midia",
+     "arquivo": "midia/a267936.jpg",
+     "licenca_id": "a267936",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 134.03,
+     "sai_em": 137.13,
+     "estado": "Magellan Seated on Deck, from Americae Retectio (Adriaen Collaert (Flemish, c. 1560–1618))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.35
+      },
+      "para": {
+       "zoom": 1.35,
+       "x": 0.5,
+       "y": 0.42
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200480753",
+     "tipo": "midia",
+     "arquivo": "midia/r200480753.jpg",
+     "licenca_id": "r200480753",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 137.13,
+     "sai_em": 140.23,
+     "estado": "Het schip Victoria, nr. 5 (after drawing by Hieronymus Cock)",
+     "movimento": {
+      "de": {
+       "zoom": 1.3,
+       "x": 0.45,
+       "y": 0.4
+      },
+      "para": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Magellan Seated on Deck, from Americae Retectio (Adriaen Collaert (Flemish, c. 1560–1618))",
+   "shots": [
+    "Magellan Seated on Deck, from Americae Retectio (Adriaen Collaert (Flemish, c. 1560–1618))",
+    "Het schip Victoria, nr. 5 (after drawing by Hieronymus Cock)"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1522"
+     },
+     "em": 134.49,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 140.22,
+   "fim": 145.92,
+   "fala": "Quase três anos depois, com um navio só,",
+   "fala_idx": 22,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v71122",
+     "tipo": "midia",
+     "arquivo": "midia/v71122.mp4",
+     "licenca_id": "v71122",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 140.23,
+     "sai_em": 143.07,
+     "estado": "vídeo real: waves, ocean, water, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a83583",
+     "tipo": "midia",
+     "arquivo": "midia/a83583.jpg",
+     "licenca_id": "a83583",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 143.07,
+     "sai_em": 145.93,
+     "estado": "Ships at Sea During Storm (Jules Dupré (French, 1811-1889))",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.6
+      },
+      "para": {
+       "zoom": 1.3,
+       "x": 0.55,
+       "y": 0.6
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: waves, ocean, water, nature",
+   "shots": [
+    "vídeo real: waves, ocean, water, nature",
+    "Ships at Sea During Storm (Jules Dupré (French, 1811-1889))"
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 145.92,
+   "fim": 154.11,
+   "fala": "A bordo, um homem chamado Antonio Pigafetta tinha",
+   "fala_idx": 23,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 145.93,
+     "sai_em": 148.7,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107240",
+     "tipo": "midia",
+     "arquivo": "midia/v107240.mp4",
+     "licenca_id": "v107240",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 148.7,
+     "sai_em": 151.4,
+     "estado": "vídeo real: writing, vintage, ink, pen",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 151.4,
+     "sai_em": 154.1,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.7,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "para": {
+       "zoom": 1.8,
+       "x": 0.5,
+       "y": 0.45
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: writing, quill, parchment, candle",
+   "shots": [
+    "vídeo real: writing, quill, parchment, candle",
+    "vídeo real: writing, vintage, ink, pen",
+    "vídeo real: writing, quill, parchment, candle"
+   ],
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Antonio Pigafetta"
+     },
+     "em": 146.39,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.8
+     },
+     "tamanho": "médio, 1 linha"
+    }
+   ]
+  },
+  {
+   "id": "C2T4",
+   "inicio": 154.11,
+   "fim": 157.62,
+   "fala": "Em terra, responderam: hoje é quinta.",
+   "fala_idx": 24,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v24216",
+     "tipo": "midia",
+     "arquivo": "midia/v24216.mp4",
+     "licenca_id": "v24216",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 154.1,
+     "sai_em": 157.6,
+     "estado": "vídeo real: sea, ocean, wave, beach",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.12,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sea, ocean, wave, beach",
+   "shots": [
+    "vídeo real: sea, ocean, wave, beach"
+   ]
+  },
+  {
+   "id": "C2T5",
+   "inicio": 157.62,
+   "fim": 162.81,
+   "fala": "Ninguém tinha esquecido nada. O diário estava certo.",
+   "fala_idx": 25,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v28446",
+     "tipo": "midia",
+     "arquivo": "midia/v28446.mp4",
+     "licenca_id": "v28446",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 157.6,
+     "sai_em": 160.2,
+     "estado": "vídeo real: compass, magnetic compass, navigation, direction",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v111280",
+     "tipo": "midia",
+     "arquivo": "midia/v111280.mp4",
+     "licenca_id": "v111280",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 160.2,
+     "sai_em": 162.8,
+     "estado": "vídeo real: antique, book, candlelight, compass",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: compass, magnetic compass, navigation, direction",
+   "shots": [
+    "vídeo real: compass, magnetic compass, navigation, direction",
+    "vídeo real: antique, book, candlelight, compass"
+   ]
+  },
+  {
+   "id": "C2T6",
+   "inicio": 162.81,
+   "fim": 169.23,
+   "fala": "Eles navegaram sempre pro oeste, fugindo do nascer",
+   "fala_idx": 26,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v138588",
+     "tipo": "midia",
+     "arquivo": "midia/v138588.mp4",
+     "licenca_id": "v138588",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 162.8,
+     "sai_em": 166.03,
+     "estado": "vídeo real: sea, ocean, beach, wave",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v275633",
+     "tipo": "midia",
+     "arquivo": "midia/v275633.mp4",
+     "licenca_id": "v275633",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 166.03,
+     "sai_em": 169.23,
+     "estado": "vídeo real: sea, ocean, wave, rock",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: sea, ocean, beach, wave",
+   "shots": [
+    "vídeo real: sea, ocean, beach, wave",
+    "vídeo real: sea, ocean, wave, rock"
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 169.23,
+   "fim": 176.45,
+   "fala": "De pouquinho em pouquinho, a volta inteira engoliu",
+   "fala_idx": 27,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v201308",
+     "tipo": "midia",
+     "arquivo": "midia/v201308.mp4",
+     "licenca_id": "v201308",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 169.23,
+     "sai_em": 171.83,
+     "estado": "vídeo real: beach, ocean, sunset, sea",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v144931",
+     "tipo": "midia",
+     "arquivo": "midia/v144931.mp4",
+     "licenca_id": "v144931",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 171.83,
+     "sai_em": 174.13,
+     "estado": "vídeo real: star, star trail, night sky, time-lapse",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v198987",
+     "tipo": "midia",
+     "arquivo": "midia/v198987.mp4",
+     "licenca_id": "v198987",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 174.13,
+     "sai_em": 176.47,
+     "estado": "vídeo real: sunset, beach, family, silhouette",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: beach, ocean, sunset, sea",
+   "shots": [
+    "vídeo real: beach, ocean, sunset, sea",
+    "vídeo real: star, star trail, night sky, time-lapse",
+    "vídeo real: sunset, beach, family, silhouette"
+   ]
+  },
+  {
+   "id": "C2T8",
+   "inicio": 176.45,
+   "fim": 184.15,
+   "fala": "Isso vale pra qualquer volta ao mundo. Em",
+   "fala_idx": 28,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "r200213528",
+     "tipo": "midia",
+     "arquivo": "midia/r200213528.jpg",
+     "licenca_id": "r200213528",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 176.47,
+     "sai_em": 179.23,
+     "estado": "Wereldkaart (prentmaker: Abraham van Krevelt (vermeld op object), Amsterdam)",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.5,
+       "x": 0.28,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v30088",
+     "tipo": "midia",
+     "arquivo": "midia/v30088.mp4",
+     "licenca_id": "v30088",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 179.23,
+     "sai_em": 181.7,
+     "estado": "vídeo real: Antarctica, map, antique, vintage",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "r200213528",
+     "tipo": "midia",
+     "arquivo": "midia/r200213528.jpg",
+     "licenca_id": "r200213528",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 181.7,
+     "sai_em": 184.17,
+     "estado": "Wereldkaart (prentmaker: Abraham van Krevelt (vermeld op object), Amsterdam)",
+     "movimento": {
+      "de": {
+       "zoom": 1.8,
+       "x": 0.75,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 2.3,
+       "x": 0.7,
+       "y": 0.45
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "Wereldkaart (prentmaker: Abraham van Krevelt (vermeld op object), Amsterdam)",
+   "shots": [
+    "Wereldkaart (prentmaker: Abraham van Krevelt (vermeld op object), Amsterdam)",
+    "vídeo real: Antarctica, map, antique, vintage",
+    "Wereldkaart (prentmaker: Abraham van Krevelt (vermeld op object), Amsterdam)"
+   ]
+  },
+  {
+   "id": "C2T9",
+   "inicio": 184.15,
+   "fim": 188.45,
+   "fala": "Só que ninguém queria essa linha passando no",
+   "fala_idx": 29,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "sem cenário: vídeo real, gravura ou imagem da NASA em tela cheia",
+   "luz": "escura, contraste alto, grão leve",
+   "elementos": [
+    {
+     "id": "v248156",
+     "tipo": "midia",
+     "arquivo": "midia/v248156.mp4",
+     "licenca_id": "v248156",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 184.17,
+     "sai_em": 188.43,
+     "estado": "vídeo real: wave, ocean, sea, aerial view",
+     "movimento": {
+      "de": {
+       "zoom": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    }
+   ],
+   "sfx": [],
+   "liga_com": "fusão curta",
+   "foco_espectador": "vídeo real: wave, ocean, sea, aerial view",
+   "shots": [
+    "vídeo real: wave, ocean, sea, aerial view"
+   ]
+  }
+ ]
+}
