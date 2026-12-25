@@ -192,6 +192,34 @@ class Res:
     def passou(s): return not any(i[0] == "FALHA" for i in s.itens)
 
 
+_MARCA_IA = re.compile(
+    r"(voz|narra\w+|v[íi]deo|imagens?|anima\w+|arte|trilha|feit[oa]s?|gerad[oa]s?|criad[oa]s?|produzid[oa]s?)[^.\n]{0,30}\b(de|com|por|em|via)\s+(uma\s+)?(voz\s+de\s+)?(IA|intelig[êe]ncia artificial)\b"
+    r"|voz (sint[ée]tica|artificial)|\bAI[- ](voice|generated|made|narrat\w+)|(made|generated|created|narrated) (with|by) (an? )?AI\b"
+    r"|#(IA|AI|AIart|feitocomIA)\b|\b(Claude|Gemini|ElevenLabs|ChatGPT)\b", re.I)
+
+
+def checa_sem_mencao_ia(R, meta):
+    """Descrição, título e comentário nunca dizem que o vídeo foi feito com IA (Lucas, 25/12 07:55)."""
+    ruins = []
+
+    def anda(v, k):
+        if isinstance(v, dict):
+            for a, b in v.items():
+                anda(b, a)
+        elif isinstance(v, list):
+            for b in v:
+                anda(b, k)
+        elif isinstance(v, str) and re.match(r"(titulo|descricao|legenda|comentario|hashtags|tags)", k or ""):
+            a = _MARCA_IA.search(v)
+            if a:
+                ruins.append(f"{k}: '{a.group(0)}'")
+    anda(meta, "")
+    if ruins:
+        R.falha("mencao_ia", "texto público diz que foi feito com IA: " + "; ".join(ruins[:4]))
+    else:
+        R.ok("mencao_ia", "nenhum texto público fala em IA")
+
+
 def ffprobe(p):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries",
                           "format=duration:stream=codec_type,width,height", "-of", "json", p],
@@ -579,6 +607,7 @@ def checa_longo(pasta, R=None):
         meta = json.load(open(os.path.join(pasta, "meta.json"), encoding="utf-8"))
     except Exception as e:
         R.falha("meta.json", f"ilegível: {e}")
+    checa_sem_mencao_ia(R, meta)
     tit, desc, com = meta.get("titulo", ""), meta.get("descricao", ""), meta.get("comentario_fixado", "")
     if not tit:
         R.falha("titulo", "vazio")
@@ -980,6 +1009,7 @@ def checa(pasta, pilar=None):
     checa_aval(R, pasta, pilar, meta)
     checa_bloco_idioma(R, pasta, meta)
     tit = meta.get("titulo", "")
+    checa_sem_mencao_ia(R, meta)
     desc = meta.get("descricao", "")
     if not tit:
         R.falha("titulo", "vazio")

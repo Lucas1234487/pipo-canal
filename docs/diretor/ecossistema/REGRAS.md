@@ -68,6 +68,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
       - quem vê sem som e sem contexto entende o que é aquilo? Linha da data solta no mar não se entende; no globo ou no mapa, sim. Símbolo abstrato (mancha, facho, aura) não substitui a coisa explicada.
    Proibido partir do último motor que funcionou. Reusar código pode; reusar a cara do vídeo anterior precisa de motivo escrito.
 23. MINIATURA também passa pela regra 22 (mesma mensagem: "nada criativa, sempre caindo nesse padrão, já disse que não é o que queria"). A receita da palavra gigante com eco e X nos olhos é UMA opção, não o padrão. Levar 3 capas de conceitos diferentes, no máximo 1 nessa receita. [D]
+24. SEM MENÇÃO A IA nos textos públicos (Lucas, 25/12 07:55: "não quero nada que indique que foi feito com IA, nem na descrição nem nos comentários, em nenhum dos vídeos, nunca"). Vale para título, descrição, legenda, hashtag e comentário, nas 5 redes. Crédito de imagem, música e fonte continua. Exceções: vídeo cujo assunto é IA pode falar do assunto; a marcação de conteúdo realista que a plataforma exige não é texto e segue a regra dela. Não negar para quem perguntar: não responder. [T mencao_ia]
 
 ## 5. Corte (short que sai do longo)
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
