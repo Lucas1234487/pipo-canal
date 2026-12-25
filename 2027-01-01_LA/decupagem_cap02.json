@@ -1,0 +1,1062 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 2,
+ "titulo": "Quem deve, paga",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C2T1",
+   "inicio": 89.27,
+   "fim": 98.03,
+   "fala": "Volta pra Babilônia, onde hoje é o Iraque.",
+   "fala_idx": 15,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m322585",
+     "tipo": "midia",
+     "arquivo": "midia/m322585.jpg",
+     "licenca_id": "m322585",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 89.27,
+     "sai_em": 93.83,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v41284",
+     "tipo": "midia",
+     "arquivo": "midia/v41284.mp4",
+     "licenca_id": "v41284",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 93.83,
+     "sai_em": 98.03,
+     "estado": "vídeo real: poppy, wheat, field, flower",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Panel with striding lion, ca. 604–562 BCE",
+   "shots": [
+    "Panel with striding lion, ca. 604–562 BCE",
+    "vídeo real: poppy, wheat, field, flower"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Babilônia"
+     },
+     "em": 89.73,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C2T2",
+   "inicio": 98.03,
+   "fim": 105.1,
+   "fala": "A festa se chamava Akitu e durava mais",
+   "fala_idx": 16,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m322585",
+     "tipo": "midia",
+     "arquivo": "midia/m322585.jpg",
+     "licenca_id": "m322585",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 98.03,
+     "sai_em": 105.1,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m322586",
+     "tipo": "midia",
+     "arquivo": "midia/m322586.jpg",
+     "licenca_id": "m322586",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 98.03,
+     "sai_em": 105.1,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Panel with striding lion, ca. 604–562 BCE",
+   "shots": [
+    "Panel with striding lion, ca. 604–562 BCE",
+    "Panel with striding lion, ca. 604–562 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Akitu"
+     },
+     "em": 98.5,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C2T3",
+   "inicio": 105.1,
+   "fim": 112.37,
+   "fala": "Um sacerdote recitava, diante de Marduk, o poema",
+   "fala_idx": 17,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m321937",
+     "tipo": "midia",
+     "arquivo": "midia/m321937.jpg",
+     "licenca_id": "m321937",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 105.1,
+     "sai_em": 109.1,
+     "estado": "Cuneiform tablet: hymn to Marduk, 1st millennium BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v43496",
+     "tipo": "midia",
+     "arquivo": "midia/v43496.mp4",
+     "licenca_id": "v43496",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 109.1,
+     "sai_em": 112.37,
+     "estado": "vídeo real: man, door, galaxy, opening",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Cuneiform tablet: hymn to Marduk, 1st millennium BCE",
+   "shots": [
+    "Cuneiform tablet: hymn to Marduk, 1st millennium BCE",
+    "vídeo real: man, door, galaxy, opening"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T4",
+   "inicio": 112.37,
+   "fim": 120.5,
+   "fala": "E, no quinto dia, longe da rua e",
+   "fala_idx": 18,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m329072",
+     "tipo": "midia",
+     "arquivo": "midia/m329072.jpg",
+     "licenca_id": "m329072",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 112.37,
+     "sai_em": 120.5,
+     "estado": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+   "shots": [
+    "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T5",
+   "inicio": 120.5,
+   "fim": 128.7,
+   "fala": "Ele não prometia nada. Ele se defendia. Dizia",
+   "fala_idx": 19,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m329072",
+     "tipo": "midia",
+     "arquivo": "midia/m329072.jpg",
+     "licenca_id": "m329072",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 120.5,
+     "sai_em": 124.19,
+     "estado": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m329072",
+     "tipo": "midia",
+     "arquivo": "midia/m329072.jpg",
+     "licenca_id": "m329072",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 124.19,
+     "sai_em": 128.7,
+     "estado": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+   "shots": [
+    "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+    "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T6",
+   "inicio": 128.7,
+   "fim": 138.7,
+   "fala": "Os textos que contam isso são tardios, de",
+   "fala_idx": 20,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m321849",
+     "tipo": "midia",
+     "arquivo": "midia/m321849.jpg",
+     "licenca_id": "m321849",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 128.7,
+     "sai_em": 133.7,
+     "estado": "Cuneiform tablet: fragment of an Emesal prayer, ca. 2nd–1st century BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m321937",
+     "tipo": "midia",
+     "arquivo": "midia/m321937.jpg",
+     "licenca_id": "m321937",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 133.7,
+     "sai_em": 138.7,
+     "estado": "Cuneiform tablet: hymn to Marduk, 1st millennium BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Cuneiform tablet: fragment of an Emesal prayer, ca. 2nd–1st century BCE",
+   "shots": [
+    "Cuneiform tablet: fragment of an Emesal prayer, ca. 2nd–1st century BCE",
+    "Cuneiform tablet: hymn to Marduk, 1st millennium BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Textos tardios"
+     },
+     "em": 129.16,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C2T7",
+   "inicio": 138.7,
+   "fim": 145.73,
+   "fala": "Você talvez já tenha ouvido que os babilônios",
+   "fala_idx": 21,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v84005",
+     "tipo": "midia",
+     "arquivo": "midia/v84005.mp4",
+     "licenca_id": "v84005",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 138.7,
+     "sai_em": 141.51,
+     "estado": "vídeo real: book, read, novel, literature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v227919",
+     "tipo": "midia",
+     "arquivo": "midia/v227919.mp4",
+     "licenca_id": "v227919",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 141.51,
+     "sai_em": 145.73,
+     "estado": "vídeo real: gardening, hoe, digging, soil",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: book, read, novel, literature",
+   "shots": [
+    "vídeo real: book, read, novel, literature",
+    "vídeo real: gardening, hoe, digging, soil"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T8",
+   "inicio": 145.73,
+   "fim": 152.53,
+   "fala": "Contam que sim. A história está em todo",
+   "fala_idx": 22,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v227919",
+     "tipo": "midia",
+     "arquivo": "midia/v227919.mp4",
+     "licenca_id": "v227919",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 145.73,
+     "sai_em": 148.79,
+     "estado": "vídeo real: gardening, hoe, digging, soil",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m321937",
+     "tipo": "midia",
+     "arquivo": "midia/m321937.jpg",
+     "licenca_id": "m321937",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 148.79,
+     "sai_em": 152.53,
+     "estado": "Cuneiform tablet: hymn to Marduk, 1st millennium BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: gardening, hoe, digging, soil",
+   "shots": [
+    "vídeo real: gardening, hoe, digging, soil",
+    "Cuneiform tablet: hymn to Marduk, 1st millennium BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T9",
+   "inicio": 152.53,
+   "fim": 161.33,
+   "fala": "O que dá pra dizer é menor, e",
+   "fala_idx": 23,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m322586",
+     "tipo": "midia",
+     "arquivo": "midia/m322586.jpg",
+     "licenca_id": "m322586",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 152.53,
+     "sai_em": 156.93,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m322585",
+     "tipo": "midia",
+     "arquivo": "midia/m322585.jpg",
+     "licenca_id": "m322585",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 156.93,
+     "sai_em": 161.33,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Panel with striding lion, ca. 604–562 BCE",
+   "shots": [
+    "Panel with striding lion, ca. 604–562 BCE",
+    "Panel with striding lion, ca. 604–562 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C2T10",
+   "inicio": 161.33,
+   "fim": 167.23,
+   "fala": "Faltava a outra metade. Olhar pra frente.",
+   "fala_idx": 24,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v153991",
+     "tipo": "midia",
+     "arquivo": "midia/v153991.mp4",
+     "licenca_id": "v153991",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 161.33,
+     "sai_em": 167.23,
+     "estado": "vídeo real: silhouette, person, walking, portal",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: silhouette, person, walking, portal",
+   "shots": [
+    "vídeo real: silhouette, person, walking, portal"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  }
+ ]
+}

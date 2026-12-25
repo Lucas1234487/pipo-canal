@@ -1,0 +1,547 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 6,
+ "titulo": "Troque uma palavra",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 404.8,
+   "fim": 407.37,
+   "fala": "Troque uma palavra na sua promessa de Ano-Novo.",
+   "fala_idx": 60,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T2",
+   "inicio": 407.37,
+   "fim": 409.8,
+   "fala": "Tire o parar. Ponha o começar.",
+   "fala_idx": 61,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T3",
+   "inicio": 409.8,
+   "fim": 413.13,
+   "fala": "Em vez de parar de comer mal, começar",
+   "fala_idx": 62,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T4",
+   "inicio": 413.13,
+   "fim": 418.43,
+   "fala": "Na Suécia, um estudo acompanhou promessas de Ano-Novo",
+   "fala_idx": 63,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T5",
+   "inicio": 418.43,
+   "fim": 422.73,
+   "fala": "De quem queria evitar alguma coisa, quarenta e",
+   "fala_idx": 64,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T6",
+   "inicio": 422.73,
+   "fim": 426.4,
+   "fala": "De quem queria começar alguma coisa, quase cinquenta",
+   "fala_idx": 65,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T7",
+   "inicio": 426.4,
+   "fim": 431.27,
+   "fala": "Não é mágica: cada um deu a própria",
+   "fala_idx": 66,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C6T8",
+   "inicio": 431.27,
+   "fim": 438.33,
+   "fala": "Mas parar deixa um buraco. Começar já diz",
+   "fala_idx": 67,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "de janela",
+   "elementos": [
+    {
+     "id": "cena_palavra",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda",
+   "shots": [
+    "folhinha de papel à esquerda e um segundo quadro à direita que mostra o que muda"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  }
+ ]
+}

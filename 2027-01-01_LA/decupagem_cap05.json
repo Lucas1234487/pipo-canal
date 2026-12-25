@@ -1,0 +1,1111 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 5,
+ "titulo": "A página em branco",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 329.07,
+   "fim": 334.23,
+   "fala": "Em dois mil e catorze, três pesquisadores nos",
+   "fala_idx": 49,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v256696",
+     "tipo": "midia",
+     "arquivo": "midia/v256696.mp4",
+     "licenca_id": "v256696",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 329.07,
+     "sai_em": 334.23,
+     "estado": "vídeo real: university, library, school, college",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: university, library, school, college",
+   "shots": [
+    "vídeo real: university, library, school, college"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2014"
+     },
+     "em": 329.54,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 334.23,
+   "fim": 341.8,
+   "fala": "Eles olharam as buscas pela palavra dieta, as",
+   "fala_idx": 50,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v232538",
+     "tipo": "midia",
+     "arquivo": "midia/v232538.mp4",
+     "licenca_id": "v232538",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 334.23,
+     "sai_em": 336.73,
+     "estado": "vídeo real: typing, hand, keyboard, computer",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v148204",
+     "tipo": "midia",
+     "arquivo": "midia/v148204.mp4",
+     "licenca_id": "v148204",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 336.73,
+     "sai_em": 339.23,
+     "estado": "vídeo real: woman, squat, barbell, gym",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v8851",
+     "tipo": "midia",
+     "arquivo": "midia/v8851.mp4",
+     "licenca_id": "v8851",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 339.23,
+     "sai_em": 341.8,
+     "estado": "vídeo real: handwriting, notebook, writing, pen",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: typing, hand, keyboard, computer",
+   "shots": [
+    "vídeo real: typing, hand, keyboard, computer",
+    "vídeo real: woman, squat, barbell, gym",
+    "vídeo real: handwriting, notebook, writing, pen"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T3",
+   "inicio": 341.8,
+   "fim": 349.9,
+   "fala": "As três coisas subiam nos mesmos dias. No",
+   "fala_idx": 51,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v197974",
+     "tipo": "midia",
+     "arquivo": "midia/v197974.mp4",
+     "licenca_id": "v197974",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 341.8,
+     "sai_em": 345.04,
+     "estado": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "papel_C",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 2,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "três folhas de calendário: ano, mês e semana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+   "shots": [
+    "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+    "três folhas de calendário: ano, mês e semana"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Ano, mês, semana"
+     },
+     "em": 342.26,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C5T4",
+   "inicio": 349.9,
+   "fim": 355.3,
+   "fala": "A sua dieta de segunda-feira tem explicação. Eles",
+   "fala_idx": 52,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v22728",
+     "tipo": "midia",
+     "arquivo": "midia/v22728.mp4",
+     "licenca_id": "v22728",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 349.9,
+     "sai_em": 355.3,
+     "estado": "vídeo real: cute, bear, mug, coffee",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: cute, bear, mug, coffee",
+   "shots": [
+    "vídeo real: cute, bear, mug, coffee"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "O efeito do recomeço"
+     },
+     "em": 350.39,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 355.3,
+   "fim": 362.47,
+   "fala": "E nem precisa ser data de todo mundo.",
+   "fala_idx": 53,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v145492",
+     "tipo": "midia",
+     "arquivo": "midia/v145492.mp4",
+     "licenca_id": "v145492",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 355.3,
+     "sai_em": 358.88,
+     "estado": "vídeo real: birthday, candle, cupcake, chocolate",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v22913",
+     "tipo": "midia",
+     "arquivo": "midia/v22913.mp4",
+     "licenca_id": "v22913",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 358.88,
+     "sai_em": 362.47,
+     "estado": "vídeo real: Ireland, Tramore, runner, running",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: birthday, candle, cupcake, chocolate",
+   "shots": [
+    "vídeo real: birthday, candle, cupcake, chocolate",
+    "vídeo real: Ireland, Tramore, runner, running"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T6",
+   "inicio": 362.47,
+   "fim": 371.17,
+   "fala": "Uma data dessas corta a vida em capítulos.",
+   "fala_idx": 54,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v84005",
+     "tipo": "midia",
+     "arquivo": "midia/v84005.mp4",
+     "licenca_id": "v84005",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 362.47,
+     "sai_em": 366.38,
+     "estado": "vídeo real: book, read, novel, literature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v202743",
+     "tipo": "midia",
+     "arquivo": "midia/v202743.mp4",
+     "licenca_id": "v202743",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 366.38,
+     "sai_em": 371.17,
+     "estado": "vídeo real: man, walking, path, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: book, read, novel, literature",
+   "shots": [
+    "vídeo real: book, read, novel, literature",
+    "vídeo real: man, walking, path, nature"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T7",
+   "inicio": 371.17,
+   "fim": 374.43,
+   "fala": "É um truque da cabeça. E é um",
+   "fala_idx": 55,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v217850",
+     "tipo": "midia",
+     "arquivo": "midia/v217850.mp4",
+     "licenca_id": "v217850",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 371.17,
+     "sai_em": 374.43,
+     "estado": "vídeo real: rock, stone, sunset, water",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: rock, stone, sunset, water",
+   "shots": [
+    "vídeo real: rock, stone, sunset, water"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T8",
+   "inicio": 374.43,
+   "fim": 381.83,
+   "fala": "Um estudo publicado em dois mil e dois",
+   "fala_idx": 56,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v108946",
+     "tipo": "midia",
+     "arquivo": "midia/v108946.mp4",
+     "licenca_id": "v108946",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 374.43,
+     "sai_em": 377.76,
+     "estado": "vídeo real: telephone, rotary-dial, vintage, retro",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v8851",
+     "tipo": "midia",
+     "arquivo": "midia/v8851.mp4",
+     "licenca_id": "v8851",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 377.76,
+     "sai_em": 381.83,
+     "estado": "vídeo real: handwriting, notebook, writing, pen",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: telephone, rotary-dial, vintage, retro",
+   "shots": [
+    "vídeo real: telephone, rotary-dial, vintage, retro",
+    "vídeo real: handwriting, notebook, writing, pen"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2002"
+     },
+     "em": 374.9,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 381.83,
+   "fim": 387.97,
+   "fala": "Entre os que prometeram, quarenta e seis por",
+   "fala_idx": 57,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "papel_B",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "pilhas de papel: 46% e 4%, a partir do zero"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "pilhas de papel: 46% e 4%, a partir do zero",
+   "shots": [
+    "pilhas de papel: 46% e 4%, a partir do zero"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "46% x 4%"
+     },
+     "em": 382.3,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C5T10",
+   "inicio": 387.97,
+   "fim": 396.57,
+   "fala": "Isso não quer dizer que a promessa faz",
+   "fala_idx": 58,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v6387",
+     "tipo": "midia",
+     "arquivo": "midia/v6387.mp4",
+     "licenca_id": "v6387",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 387.97,
+     "sai_em": 392.27,
+     "estado": "vídeo real: people, commerce, shopping, busy",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v202743",
+     "tipo": "midia",
+     "arquivo": "midia/v202743.mp4",
+     "licenca_id": "v202743",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 392.27,
+     "sai_em": 396.57,
+     "estado": "vídeo real: man, walking, path, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: people, commerce, shopping, busy",
+   "shots": [
+    "vídeo real: people, commerce, shopping, busy",
+    "vídeo real: man, walking, path, nature"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T11",
+   "inicio": 396.57,
+   "fim": 404.8,
+   "fala": "A pergunta fica mais prática. Se a data",
+   "fala_idx": 59,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v197974",
+     "tipo": "midia",
+     "arquivo": "midia/v197974.mp4",
+     "licenca_id": "v197974",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 396.57,
+     "sai_em": 404.8,
+     "estado": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: calendar, desk calendar, spiral binding, calendar page",
+   "shots": [
+    "vídeo real: calendar, desk calendar, spiral binding, calendar page"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  }
+ ]
+}

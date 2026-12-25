@@ -1,0 +1,803 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 7,
+ "titulo": "A porta",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C7T1",
+   "inicio": 438.33,
+   "fim": 441.87,
+   "fala": "Então, por que a gente promete justo nessa",
+   "fala_idx": 68,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v134017",
+     "tipo": "midia",
+     "arquivo": "midia/v134017.mp4",
+     "licenca_id": "v134017",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 438.33,
+     "sai_em": 441.87,
+     "estado": "vídeo real: firework, pyrotechnics, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: firework, pyrotechnics, celebration, night",
+   "shots": [
+    "vídeo real: firework, pyrotechnics, celebration, night"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T2",
+   "inicio": 441.87,
+   "fim": 449.0,
+   "fala": "Porque ela é uma porta. A Babilônia pôs",
+   "fala_idx": 69,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v6714",
+     "tipo": "midia",
+     "arquivo": "midia/v6714.mp4",
+     "licenca_id": "v6714",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 441.87,
+     "sai_em": 444.01,
+     "estado": "vídeo real: door, creak, open, dark",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m322586",
+     "tipo": "midia",
+     "arquivo": "midia/m322586.jpg",
+     "licenca_id": "m322586",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 444.01,
+     "sai_em": 446.57,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "a141618",
+     "tipo": "midia",
+     "arquivo": "midia/a141618.jpg",
+     "licenca_id": "a141618",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 446.57,
+     "sai_em": 449.0,
+     "estado": "Denarius (Coin) Depicting the God Janus, 119 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: door, creak, open, dark",
+   "shots": [
+    "vídeo real: door, creak, open, dark",
+    "Panel with striding lion, ca. 604–562 BCE",
+    "Denarius (Coin) Depicting the God Janus, 119 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T3",
+   "inicio": 449.0,
+   "fim": 457.03,
+   "fala": "Uma mulher, sozinha, pôs um caderno. E você,",
+   "fala_idx": 70,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 449.0,
+     "sai_em": 452.37,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v56914",
+     "tipo": "midia",
+     "arquivo": "midia/v56914.mp4",
+     "licenca_id": "v56914",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 452.37,
+     "sai_em": 457.03,
+     "estado": "vídeo real: wine, glass, red, pour",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: writing, quill, parchment, candle",
+   "shots": [
+    "vídeo real: writing, quill, parchment, candle",
+    "vídeo real: wine, glass, red, pour"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T4",
+   "inicio": 457.03,
+   "fim": 470.53,
+   "fala": "Repara no que mudou. Primeiro, a virada era",
+   "fala_idx": 71,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m329072",
+     "tipo": "midia",
+     "arquivo": "midia/m329072.jpg",
+     "licenca_id": "m329072",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 457.03,
+     "sai_em": 458.79,
+     "estado": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m322585",
+     "tipo": "midia",
+     "arquivo": "midia/m322585.jpg",
+     "licenca_id": "m322585",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 458.79,
+     "sai_em": 461.08,
+     "estado": "Panel with striding lion, ca. 604–562 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c163555",
+     "tipo": "midia",
+     "arquivo": "midia/c163555.jpg",
+     "licenca_id": "c163555",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 461.08,
+     "sai_em": 463.78,
+     "estado": "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse), 138–161 CE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 4,
+     "entra_em": 463.78,
+     "sai_em": 466.21,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v153991",
+     "tipo": "midia",
+     "arquivo": "midia/v153991.mp4",
+     "licenca_id": "v153991",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 5,
+     "entra_em": 466.21,
+     "sai_em": 470.53,
+     "estado": "vídeo real: silhouette, person, walking, portal",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+   "shots": [
+    "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”, ca. 2090 BCE",
+    "Panel with striding lion, ca. 604–562 BCE",
+    "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse), 138–161 CE",
+    "vídeo real: writing, quill, parchment, candle",
+    "vídeo real: silhouette, person, walking, portal"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T5",
+   "inicio": 470.53,
+   "fim": 476.9,
+   "fala": "A meia-noite não muda ninguém. Ela só deixa",
+   "fala_idx": 72,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v15629",
+     "tipo": "midia",
+     "arquivo": "midia/v15629.mp4",
+     "licenca_id": "v15629",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 470.53,
+     "sai_em": 473.08,
+     "estado": "vídeo real: alarm, clock, time, retro",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v43496",
+     "tipo": "midia",
+     "arquivo": "midia/v43496.mp4",
+     "licenca_id": "v43496",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 473.08,
+     "sai_em": 476.9,
+     "estado": "vídeo real: man, door, galaxy, opening",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: alarm, clock, time, retro",
+   "shots": [
+    "vídeo real: alarm, clock, time, retro",
+    "vídeo real: man, door, galaxy, opening"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T6",
+   "inicio": 476.9,
+   "fim": 484.87,
+   "fala": "Passar por ela é com você. E, se",
+   "fala_idx": 73,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v202743",
+     "tipo": "midia",
+     "arquivo": "midia/v202743.mp4",
+     "licenca_id": "v202743",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 476.9,
+     "sai_em": 480.88,
+     "estado": "vídeo real: man, walking, path, nature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v217850",
+     "tipo": "midia",
+     "arquivo": "midia/v217850.mp4",
+     "licenca_id": "v217850",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 480.88,
+     "sai_em": 484.87,
+     "estado": "vídeo real: rock, stone, sunset, water",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: man, walking, path, nature",
+   "shots": [
+    "vídeo real: man, walking, path, nature",
+    "vídeo real: rock, stone, sunset, water"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T7",
+   "inicio": 484.87,
+   "fim": 495.87,
+   "fala": "Se você gostou, curte. Segue o PipoPop. E",
+   "fala_idx": 74,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "fecho_papel",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "encerramento padrão \"O balão vazio\", tema papel"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "fecha o vídeo pedindo curtir, seguir e comentar, sem falar"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "encerramento padrão \"O balão vazio\", tema papel",
+   "shots": [
+    "encerramento padrão \"O balão vazio\", tema papel"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "fecha o vídeo pedindo curtir, seguir e comentar, sem falar",
+    "arco": "fecha",
+    "gesto_final": "fecha o vídeo pedindo curtir, seguir e comentar, sem falar"
+   }
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 0,
+ "titulo": "O tapa no rei",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 4.33,
+   "fala": "Um texto babilônico manda: no Ano-Novo, dê um",
+   "fala_idx": 0,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "abre"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T2",
+   "inicio": 4.33,
+   "fim": 6.57,
+   "fala": "E, se ele chorar, melhor.",
+   "fala_idx": 1,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T3",
+   "inicio": 6.57,
+   "fim": 12.8,
+   "fala": "É tudo a portas fechadas. No templo estão",
+   "fala_idx": 2,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T4",
+   "inicio": 12.8,
+   "fim": 16.73,
+   "fala": "O sacerdote tira a coroa do rei. E",
+   "fala_idx": 3,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T5",
+   "inicio": 16.73,
+   "fim": 21.07,
+   "fala": "De joelhos, o rei jura que não pecou.",
+   "fala_idx": 4,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T6",
+   "inicio": 21.07,
+   "fim": 23.27,
+   "fala": "E leva o segundo.",
+   "fala_idx": 5,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T7",
+   "inicio": 23.27,
+   "fim": 28.3,
+   "fala": "Se cair uma lágrima, o deus está contente.",
+   "fala_idx": 6,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T8",
+   "inicio": 28.3,
+   "fim": 36.5,
+   "fala": "Tem especialista que duvida que isso acontecesse mesmo.",
+   "fala_idx": 7,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "rasante, de tocha",
+   "elementos": [
+    {
+     "id": "cena_tapa",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede",
+   "shots": [
+    "muralha de tijolo esmaltado: rei, sacerdote e Marduk na mesma parede"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  }
+ ]
+}

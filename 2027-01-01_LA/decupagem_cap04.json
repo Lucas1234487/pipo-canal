@@ -1,0 +1,1139 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 4,
+ "titulo": "A promessa vira sua",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C4T1",
+   "inicio": 247.77,
+   "fim": 252.27,
+   "fala": "Pra promessa virar sua, ela precisou sair do",
+   "fala_idx": 38,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 247.77,
+     "sai_em": 252.27,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: writing, quill, parchment, candle",
+   "shots": [
+    "vídeo real: writing, quill, parchment, candle"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T2",
+   "inicio": 252.27,
+   "fim": 260.7,
+   "fala": "Dois de janeiro de mil seiscentos e setenta",
+   "fala_idx": 39,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v84005",
+     "tipo": "midia",
+     "arquivo": "midia/v84005.mp4",
+     "licenca_id": "v84005",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 252.27,
+     "sai_em": 256.48,
+     "estado": "vídeo real: book, read, novel, literature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 256.48,
+     "sai_em": 260.7,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: book, read, novel, literature",
+   "shots": [
+    "vídeo real: book, read, novel, literature",
+    "vídeo real: writing, quill, parchment, candle"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "2 de janeiro de 1671"
+     },
+     "em": 252.72,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C4T3",
+   "inicio": 260.7,
+   "fim": 268.4,
+   "fala": "Embaixo, uma lista. Muita coisa tirada da Bíblia.",
+   "fala_idx": 40,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "papel_N",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "meio",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "página pautada com as duas colunas da lista, desenhada por nós"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "página pautada com as duas colunas da lista, desenhada por nós",
+   "shots": [
+    "página pautada com as duas colunas da lista, desenhada por nós"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T4",
+   "inicio": 268.4,
+   "fim": 277.6,
+   "fala": "Não é a primeira promessa da história, e",
+   "fala_idx": 41,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v107189",
+     "tipo": "midia",
+     "arquivo": "midia/v107189.mp4",
+     "licenca_id": "v107189",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 268.4,
+     "sai_em": 273.0,
+     "estado": "vídeo real: writing, quill, parchment, candle",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v84005",
+     "tipo": "midia",
+     "arquivo": "midia/v84005.mp4",
+     "licenca_id": "v84005",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 273.0,
+     "sai_em": 277.6,
+     "estado": "vídeo real: book, read, novel, literature",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: writing, quill, parchment, candle",
+   "shots": [
+    "vídeo real: writing, quill, parchment, candle",
+    "vídeo real: book, read, novel, literature"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T5",
+   "inicio": 277.6,
+   "fim": 286.7,
+   "fala": "No século seguinte, em Londres, John Wesley, o",
+   "fala_idx": 42,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c143783",
+     "tipo": "midia",
+     "arquivo": "midia/c143783.jpg",
+     "licenca_id": "c143783",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 277.6,
+     "sai_em": 282.15,
+     "estado": "The Four Times of Day:  Night, 1738",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c143783",
+     "tipo": "midia",
+     "arquivo": "midia/c143783.jpg",
+     "licenca_id": "c143783",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 282.15,
+     "sai_em": 286.7,
+     "estado": "The Four Times of Day:  Night, 1738",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "The Four Times of Day:  Night, 1738",
+   "shots": [
+    "The Four Times of Day:  Night, 1738",
+    "The Four Times of Day:  Night, 1738"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1755"
+     },
+     "em": 278.06,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C4T6",
+   "inicio": 286.7,
+   "fim": 292.87,
+   "fala": "Foi em agosto. Mas o costume logo escorregou",
+   "fala_idx": 43,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v41284",
+     "tipo": "midia",
+     "arquivo": "midia/v41284.mp4",
+     "licenca_id": "v41284",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 286.7,
+     "sai_em": 289.48,
+     "estado": "vídeo real: poppy, wheat, field, flower",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v98983",
+     "tipo": "midia",
+     "arquivo": "midia/v98983.mp4",
+     "licenca_id": "v98983",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 289.48,
+     "sai_em": 292.87,
+     "estado": "vídeo real: church, winter, snow, snowfall",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: poppy, wheat, field, flower",
+   "shots": [
+    "vídeo real: poppy, wheat, field, flower",
+    "vídeo real: church, winter, snow, snowfall"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T7",
+   "inicio": 292.87,
+   "fim": 298.77,
+   "fala": "Em muitas igrejas metodistas ele existe até hoje,",
+   "fala_idx": 44,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v98983",
+     "tipo": "midia",
+     "arquivo": "midia/v98983.mp4",
+     "licenca_id": "v98983",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 292.87,
+     "sai_em": 298.77,
+     "estado": "vídeo real: church, winter, snow, snowfall",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: church, winter, snow, snowfall",
+   "shots": [
+    "vídeo real: church, winter, snow, snowfall"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T8",
+   "inicio": 298.77,
+   "fim": 309.37,
+   "fala": "E, onde tem promessa, tem promessa quebrada. Em",
+   "fala_idx": 45,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c140160",
+     "tipo": "midia",
+     "arquivo": "midia/c140160.jpg",
+     "licenca_id": "c140160",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 298.77,
+     "sai_em": 303.22,
+     "estado": "Portsmouth Point, 1814",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m811725",
+     "tipo": "midia",
+     "arquivo": "midia/m811725.jpg",
+     "licenca_id": "m811725",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 303.22,
+     "sai_em": 309.37,
+     "estado": "Doctor Syntax, in the Middle of a Smoking Hot Political Squabble, Wishes to Whet his Whistle, August 31, 1813",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Portsmouth Point, 1814",
+   "shots": [
+    "Portsmouth Point, 1814",
+    "Doctor Syntax, in the Middle of a Smoking Hot Political Squabble, Wishes to Whet his Whistle, August 31, 1813"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1802"
+     },
+     "em": 299.23,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C4T9",
+   "inicio": 309.37,
+   "fim": 314.7,
+   "fala": "Os políticos iam pensar só no bem do",
+   "fala_idx": 46,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "m811725",
+     "tipo": "midia",
+     "arquivo": "midia/m811725.jpg",
+     "licenca_id": "m811725",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 309.37,
+     "sai_em": 312.03,
+     "estado": "Doctor Syntax, in the Middle of a Smoking Hot Political Squabble, Wishes to Whet his Whistle, August 31, 1813",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "m811047",
+     "tipo": "midia",
+     "arquivo": "midia/m811047.jpg",
+     "licenca_id": "m811047",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 312.03,
+     "sai_em": 314.7,
+     "estado": "Intrusion, or The Doctor Disturb'd, January 1, 1786",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Doctor Syntax, in the Middle of a Smoking Hot Political Squabble, Wishes to Whet his Whistle, August 31, 1813",
+   "shots": [
+    "Doctor Syntax, in the Middle of a Smoking Hot Political Squabble, Wishes to Whet his Whistle, August 31, 1813",
+    "Intrusion, or The Doctor Disturb'd, January 1, 1786"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C4T10",
+   "inicio": 314.7,
+   "fim": 321.73,
+   "fala": "Onze anos depois, um jornal de Boston reclama",
+   "fala_idx": 47,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c164815",
+     "tipo": "midia",
+     "arquivo": "midia/c164815.jpg",
+     "licenca_id": "c164815",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 314.7,
+     "sai_em": 317.87,
+     "estado": "Art of the Lithograph: Printing Press, 1819",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c140160",
+     "tipo": "midia",
+     "arquivo": "midia/c140160.jpg",
+     "licenca_id": "c140160",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 317.87,
+     "sai_em": 321.73,
+     "estado": "Portsmouth Point, 1814",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Art of the Lithograph: Printing Press, 1819",
+   "shots": [
+    "Art of the Lithograph: Printing Press, 1819",
+    "Portsmouth Point, 1814"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1813"
+     },
+     "em": 315.18,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C4T11",
+   "inicio": 321.73,
+   "fim": 329.07,
+   "fala": "Dois séculos, e a gente não mudou nada.",
+   "fala_idx": 48,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v126845",
+     "tipo": "midia",
+     "arquivo": "midia/v126845.mp4",
+     "licenca_id": "v126845",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 321.73,
+     "sai_em": 324.34,
+     "estado": "vídeo real: street, Funchal, Madeira, Portugal",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v63970",
+     "tipo": "midia",
+     "arquivo": "midia/v63970.mp4",
+     "licenca_id": "v63970",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 324.34,
+     "sai_em": 329.07,
+     "estado": "vídeo real: snowfall, winter, night, city-street",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: street, Funchal, Madeira, Portugal",
+   "shots": [
+    "vídeo real: street, Funchal, Madeira, Portugal",
+    "vídeo real: snowfall, winter, night, city-street"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  }
+ ]
+}

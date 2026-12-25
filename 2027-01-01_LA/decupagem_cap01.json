@@ -1,0 +1,829 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 1,
+ "titulo": "A noite da promessa",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C1T1",
+   "inicio": 36.5,
+   "fim": 40.87,
+   "fala": "Ontem à noite, ninguém bateu em ninguém. Assim",
+   "fala_idx": 8,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v134017",
+     "tipo": "midia",
+     "arquivo": "midia/v134017.mp4",
+     "licenca_id": "v134017",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 36.5,
+     "sai_em": 38.9,
+     "estado": "vídeo real: firework, pyrotechnics, celebration, night",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v11832",
+     "tipo": "midia",
+     "arquivo": "midia/v11832.mp4",
+     "licenca_id": "v11832",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 38.9,
+     "sai_em": 40.87,
+     "estado": "vídeo real: concert, music, crowd, dancing",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: firework, pyrotechnics, celebration, night",
+   "shots": [
+    "vídeo real: firework, pyrotechnics, celebration, night",
+    "vídeo real: concert, music, crowd, dancing"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C1T2",
+   "inicio": 40.87,
+   "fim": 49.6,
+   "fala": "Mas muita gente parou um segundo, olhou pro",
+   "fala_idx": 9,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v326677",
+     "tipo": "midia",
+     "arquivo": "midia/v326677.mp4",
+     "licenca_id": "v326677",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 40.87,
+     "sai_em": 44.01,
+     "estado": "vídeo real: fireworks, celebration, party, new year",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v93550",
+     "tipo": "midia",
+     "arquivo": "midia/v93550.mp4",
+     "licenca_id": "v93550",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 44.01,
+     "sai_em": 45.76,
+     "estado": "vídeo real: piggy bank, coin, saving, savings",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v148204",
+     "tipo": "midia",
+     "arquivo": "midia/v148204.mp4",
+     "licenca_id": "v148204",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 45.76,
+     "sai_em": 47.5,
+     "estado": "vídeo real: woman, squat, barbell, gym",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v108946",
+     "tipo": "midia",
+     "arquivo": "midia/v108946.mp4",
+     "licenca_id": "v108946",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 4,
+     "entra_em": 47.5,
+     "sai_em": 49.6,
+     "estado": "vídeo real: telephone, rotary-dial, vintage, retro",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: fireworks, celebration, party, new year",
+   "shots": [
+    "vídeo real: fireworks, celebration, party, new year",
+    "vídeo real: piggy bank, coin, saving, savings",
+    "vídeo real: woman, squat, barbell, gym",
+    "vídeo real: telephone, rotary-dial, vintage, retro"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C1T3",
+   "inicio": 49.6,
+   "fim": 57.53,
+   "fala": "Numa pesquisa feita em trinta países, oitenta e",
+   "fala_idx": 10,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v22913",
+     "tipo": "midia",
+     "arquivo": "midia/v22913.mp4",
+     "licenca_id": "v22913",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 49.6,
+     "sai_em": 53.57,
+     "estado": "vídeo real: Ireland, Tramore, runner, running",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v22913",
+     "tipo": "midia",
+     "arquivo": "midia/v22913.mp4",
+     "licenca_id": "v22913",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 53.57,
+     "sai_em": 57.53,
+     "estado": "vídeo real: Ireland, Tramore, runner, running",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: Ireland, Tramore, runner, running",
+   "shots": [
+    "vídeo real: Ireland, Tramore, runner, running",
+    "vídeo real: Ireland, Tramore, runner, running"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "83%"
+     },
+     "em": 50.07,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C1T4",
+   "inicio": 57.53,
+   "fim": 63.03,
+   "fala": "E não é só saúde. Oitenta e cinco",
+   "fala_idx": 11,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v2339",
+     "tipo": "midia",
+     "arquivo": "midia/v2339.mp4",
+     "licenca_id": "v2339",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 57.53,
+     "sai_em": 63.03,
+     "estado": "vídeo real: lunch, meal, people, tea",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: lunch, meal, people, tea",
+   "shots": [
+    "vídeo real: lunch, meal, people, tea"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C1T5",
+   "inicio": 63.03,
+   "fim": 72.43,
+   "fala": "Cada um tem o seu jeito de selar",
+   "fala_idx": 12,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v148597",
+     "tipo": "midia",
+     "arquivo": "midia/v148597.mp4",
+     "licenca_id": "v148597",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 63.03,
+     "sai_em": 66.42,
+     "estado": "vídeo real: woman, sea, rocks, beach",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v4006",
+     "tipo": "midia",
+     "arquivo": "midia/v4006.mp4",
+     "licenca_id": "v4006",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 66.42,
+     "sai_em": 69.24,
+     "estado": "vídeo real: sea, wave, golden, sand",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v4006",
+     "tipo": "midia",
+     "arquivo": "midia/v4006.mp4",
+     "licenca_id": "v4006",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 3,
+     "entra_em": 69.24,
+     "sai_em": 72.43,
+     "estado": "vídeo real: sea, wave, golden, sand",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: woman, sea, rocks, beach",
+   "shots": [
+    "vídeo real: woman, sea, rocks, beach",
+    "vídeo real: sea, wave, golden, sand",
+    "vídeo real: sea, wave, golden, sand"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C1T6",
+   "inicio": 72.43,
+   "fim": 79.2,
+   "fala": "Só que pensa bem. Nada muda à meia-noite.",
+   "fala_idx": 13,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v15629",
+     "tipo": "midia",
+     "arquivo": "midia/v15629.mp4",
+     "licenca_id": "v15629",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 72.43,
+     "sai_em": 75.28,
+     "estado": "vídeo real: alarm, clock, time, retro",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v63970",
+     "tipo": "midia",
+     "arquivo": "midia/v63970.mp4",
+     "licenca_id": "v63970",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 75.28,
+     "sai_em": 79.2,
+     "estado": "vídeo real: snowfall, winter, night, city-street",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: alarm, clock, time, retro",
+   "shots": [
+    "vídeo real: alarm, clock, time, retro",
+    "vídeo real: snowfall, winter, night, city-street"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C1T7",
+   "inicio": 79.2,
+   "fim": 89.27,
+   "fala": "Então por que a gente promete justo nessa",
+   "fala_idx": 14,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "v11832",
+     "tipo": "midia",
+     "arquivo": "midia/v11832.mp4",
+     "licenca_id": "v11832",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 79.2,
+     "sai_em": 81.64,
+     "estado": "vídeo real: concert, music, crowd, dancing",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v6714",
+     "tipo": "midia",
+     "arquivo": "midia/v6714.mp4",
+     "licenca_id": "v6714",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 81.64,
+     "sai_em": 89.27,
+     "estado": "vídeo real: door, creak, open, dark",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "vídeo real: concert, music, crowd, dancing",
+   "shots": [
+    "vídeo real: concert, music, crowd, dancing",
+    "vídeo real: door, creak, open, dark"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  }
+ ]
+}

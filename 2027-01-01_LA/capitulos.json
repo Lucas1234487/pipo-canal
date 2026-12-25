@@ -1,0 +1,163 @@
+{
+ "tipo": "animacao",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "um texto babilônico manda dar um tapa na cara do rei",
+ "loop_grande": "Por que a gente promete justo nessa noite?",
+ "short_origem": null,
+ "duracao_estimada_s": 495.87,
+ "duracao_s": 495.87,
+ "tempos": "reais (timing.json)",
+ "cenas_grandiosas_s": [
+  0.0,
+  167.23,
+  187.23,
+  404.8
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "O tapa no rei",
+   "inicio": 0.0,
+   "fim": 36.5,
+   "pergunta": "Por que um texto manda bater no rei?",
+   "re_gancho": "Tem especialista que duvida que isso acontecesse mesmo. Mas a regra ficou escrita: antes do ano começar, até o rei presta contas.",
+   "arquivo": "decupagem_cap00.json",
+   "recompensa": "Um rito de Ano-Novo em que até o rei presta contas."
+  },
+  {
+   "n": 1,
+   "titulo": "A noite da promessa",
+   "inicio": 36.5,
+   "fim": 89.27,
+   "pergunta": "Por que a gente promete justo nessa noite?",
+   "re_gancho": "Então por que a gente promete justo nessa noite, e não numa terça qualquer de agosto?",
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "Nada muda à meia-noite, e mesmo assim todo mundo promete."
+  },
+  {
+   "n": 2,
+   "titulo": "Quem deve, paga",
+   "inicio": 89.27,
+   "fim": 167.23,
+   "pergunta": "O que os babilônios faziam na virada do ano?",
+   "re_gancho": "Faltava a outra metade. Olhar pra frente.",
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "O ano só começa direito depois que alguém responde pelo que passou."
+  },
+  {
+   "n": 3,
+   "titulo": "Janeiro tem duas caras",
+   "inicio": 167.23,
+   "fim": 247.77,
+   "pergunta": "Por que janeiro tem duas caras?",
+   "re_gancho": "Só que era o voto de um governo, em nome de todo mundo. Ninguém ali estava prometendo dormir mais cedo.",
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "Jano olha para os dois lados; em Roma, o dia 1 era dia de voto público."
+  },
+  {
+   "n": 4,
+   "titulo": "A promessa vira sua",
+   "inicio": 247.77,
+   "fim": 329.07,
+   "pergunta": "Quando a promessa virou coisa de cada um?",
+   "re_gancho": "Dois séculos, e a gente não mudou nada. O que será que essa data tem?",
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "Em 1671 a lista já estava num caderno; em 1802 já era piada."
+  },
+  {
+   "n": 5,
+   "titulo": "A página em branco",
+   "inicio": 329.07,
+   "fim": 404.8,
+   "pergunta": "O que o dia 1 tem de especial?",
+   "re_gancho": "A pergunta fica mais prática. Se a data ajuda, o que ajuda depois que a data passa?",
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Todo começo puxa a gente: ano, mês e semana."
+  },
+  {
+   "n": 6,
+   "titulo": "Troque uma palavra",
+   "inicio": 404.8,
+   "fim": 438.33,
+   "pergunta": "Como deixar a promessa mais fácil de cumprir?",
+   "re_gancho": "Mas parar deixa um buraco. Começar já diz o que fazer amanhã cedo.",
+   "arquivo": "decupagem_cap06.json",
+   "recompensa": "Metas de começar foram mais cumpridas que as de evitar, segundo quem prometeu."
+  },
+  {
+   "n": 7,
+   "titulo": "A porta",
+   "inicio": 438.33,
+   "fim": 495.87,
+   "pergunta": "Por que a gente promete justo nessa noite?",
+   "re_gancho": "Então, por que a gente promete justo nessa noite?",
+   "arquivo": "decupagem_cap07.json",
+   "recompensa": "A noite é uma porta: a gente para e vê os dois lados.",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C0T1",
+   "ate": "C0T8",
+   "revisor": "short",
+   "por_que": "um texto antigo manda dar um tapa no rei",
+   "abertura": "Um texto babilônico manda: no Ano-Novo, dê um tapa na cara do rei.",
+   "fecho": "Tem especialista que duvida que isso acontecesse mesmo. Mas a regra ficou escrita: antes do ano começar, até o rei presta contas.",
+   "duracao_estimada_s": 36.5
+  },
+  {
+   "id": "k2",
+   "de": "C6T1",
+   "ate": "C6T8",
+   "revisor": "short",
+   "por_que": "trocar uma palavra na promessa, com o estudo sueco",
+   "abertura": "Troque uma palavra na sua promessa de Ano-Novo.",
+   "fecho": "Mas parar deixa um buraco. Começar já diz o que fazer amanhã cedo.",
+   "duracao_estimada_s": 33.53
+  },
+  {
+   "id": "k3",
+   "de": "C3T1",
+   "ate": "C3T7",
+   "revisor": "short",
+   "por_que": "Jano, o deus de duas caras que olha a virada",
+   "abertura": "Janeiro tem duas caras.",
+   "fecho": "A meia-noite é uma porta. E é bem ali, no meio dela, que a gente promete.",
+   "duracao_estimada_s": 33.67
+  },
+  {
+   "id": "k4",
+   "de": "C4T2",
+   "ate": "C4T4",
+   "revisor": "longo",
+   "por_que": "a lista de resoluções de 1671",
+   "abertura": "Dois de janeiro de mil seiscentos e setenta e um. Uma escritora, Anne Halkett, abre o diário e escreve um título no alto da página: Resoluções.",
+   "fecho": "Não é a primeira promessa da história, e ninguém sabe qual foi. Mas já tem a nossa cara: uma pessoa, sozinha, com uma lista, no comecinho de janeiro.",
+   "duracao_estimada_s": 25.33
+  },
+  {
+   "id": "k5",
+   "de": "C4T8",
+   "ate": "C4T11",
+   "revisor": "longo",
+   "por_que": "a promessa quebrada já era piada em 1802",
+   "abertura": "E, onde tem promessa, tem promessa quebrada. Em mil oitocentos e dois, uma revista irlandesa publicou uma lista de resoluções pra cada profissão. Pelo jeito, era piada.",
+   "fecho": "Dois séculos, e a gente não mudou nada. O que será que essa data tem?",
+   "duracao_estimada_s": 30.3
+  },
+  {
+   "id": "k6",
+   "de": "C5T3",
+   "ate": "C5T6",
+   "revisor": "longo",
+   "por_que": "por que a dieta começa na segunda",
+   "abertura": "As três coisas subiam nos mesmos dias. No começo do ano. Mas também no começo do mês. E no começo da semana.",
+   "fecho": "Uma data dessas corta a vida em capítulos. Quem falhou foi aquela pessoa do ano passado. Você, não. Você acabou de chegar.",
+   "duracao_estimada_s": 29.37
+  }
+ ]
+}

@@ -9,7 +9,7 @@
  "voz": "pt-BR-AntonioNeural",
  "rotatividade": "normal",
  "titulo": "Por que a gente faz promessa no Ano-Novo?",
- "horario": "2027-01-01T11:00:00-03:00",
+ "descricao": "Um texto babilônico manda dar um tapa na cara do rei no Ano-Novo. Em Roma, janeiro ganhou um deus de duas caras. Em 1671, uma mulher escreveu \"Resoluções\" no alto de uma página. E você, ontem à noite, prometeu o quê?\n\nCapítulos:\n0:00 O tapa no rei\n0:36 A noite da promessa\n1:29 Quem deve, paga\n2:47 Janeiro tem duas caras\n4:07 A promessa vira sua\n5:29 A página em branco\n6:44 Troque uma palavra\n7:18 A porta\n\nFontes: ASOR (ANE Today); SOAS; Livius; Ovídio, Fastos; Smith, Dictionary of Greek and Roman Antiquities; The Conversation; Merriam-Webster; NPR; Igreja Metodista Unida; The Methodist Church in Singapore; Ipsos; CNN Brasil; Agência Brasil; BBC News Brasil; Dai, Milkman e Riis (2014); Norcross, Mrykalo e Blagys (2002); Oscarsson e colegas (2020), PLOS ONE; Wikipedia.\nO rito do tapa é conhecido por textos tardios, e há especialistas que duvidam que ele acontecesse. As porcentagens dos estudos são o que as próprias pessoas disseram. As gravuras e os vídeos são ilustrativos, e algumas peças são de outra época ou de outro lugar.\n\nImagens de museu (domínio público ou CC0): The Metropolitan Museum of Art; The Cleveland Museum of Art; Art Institute of Chicago.\nVídeos: Pixabay (adege, Alanchevereau, blackmarketmusic, ChristianBodhi, conolan, Coverr-Free-Footage, Darioguzben, Domka_1611, EnchantedStudios, Engin_Akyurt, Gylfi, Joe_hackney, Kmeel_com, krzys16, leovenezian, Life-Of-Vids, Mario_Krimer, Matthias_Groeneveld, Media_Hopper_Studio, mootlak, NickyPe, norbertodominguez, Oliver_GR, outlinez, Placidplace, santorihan, Secco60, tv84, wastedgeneration).\nAnimação e trilha originais do canal.\n\n#PipoPop #AnoNovo #História #Curiosidades #Janeiro",
  "comentario_fixado": "Qual palavra você vai trocar na sua promessa?",
  "hashtags": [
   "#PipoPop",
@@ -18,5 +18,69 @@
   "#Curiosidades",
   "#Janeiro"
  ],
- "status": "só roteiro, acervo e 3 shorts; longo ainda não montado, esperando o Lucas aprovar os shorts"
+ "horario": "2027-01-01T11:00:00-03:00",
+ "acessorio_pipo": "bilhete de promessa",
+ "melhoria_aplicada": "Animação própria só nos 3 trechos que viram short, recompostos para tela deitada; o resto é uma mesa de papel onde fotos, vídeos e peças de museu caem uma sobre a outra, com uma porta entre os capítulos.",
+ "capitulos_timestamps": [
+  "0:00 O tapa no rei",
+  "0:36 A noite da promessa",
+  "1:29 Quem deve, paga",
+  "2:47 Janeiro tem duas caras",
+  "4:07 A promessa vira sua",
+  "5:29 A página em branco",
+  "6:44 Troque uma palavra",
+  "7:18 A porta"
+ ],
+ "cenas_grandiosas_s": [
+  0.0,
+  167.23,
+  187.23,
+  404.8
+ ],
+ "cena_estampa_s": 0.4,
+ "cena_estampa_nota": "o tapa na muralha; estampa ainda não desenhada",
+ "encerramento": {
+  "inicio_s": 484.87,
+  "nome": "O balão vazio",
+  "tema": "papel",
+  "dur_s": 11,
+  "fala": "Se você gostou, curte. Segue o PipoPop. E comenta: qual palavra você vai trocar?",
+  "fala_fb": "Se você gostou, segue o PipoPop. E comenta: qual palavra você vai trocar?"
+ },
+ "upload_facebook": "upload_fb.mp4",
+ "upload_sha256": null,
+ "upload_fb_sha256": null,
+ "tela_final": {
+  "pt": "Qual palavra você vai trocar?"
+ },
+ "chamada_cortes": {
+  "dur_s": 3,
+  "chamada": "curtir",
+  "fala": "Curta e siga o PipoPop pra mais histórias assim.",
+  "tela": "Curta e siga",
+  "fala_fb": "Siga o PipoPop pra mais histórias assim."
+ },
+ "miniaturas": {
+  "a": "miniatura_a.jpg",
+  "b": "miniatura_b.jpg",
+  "c": "miniatura_c.jpg",
+  "recomendada": "a",
+  "ideia_a": "o tapa na muralha esmaltada",
+  "ideia_b": "a palavra arrancada do papel: PARAR riscado, COMEÇAR no lugar",
+  "ideia_c": "portas de 31 e 1 com a moeda de Jano no vão: PROMETEU?"
+ },
+ "e_musica": {
+  "yt": "trilha original feita por código (som_longo.py), sem material de terceiros"
+ },
+ "duracao_estimada_s": 495.87,
+ "duracao_s": 495.87,
+ "cobertura_acervo": 0.77,
+ "cortes": [
+  "2027-01-01_K2",
+  "2027-01-02_K2",
+  "2027-01-04_K2"
+ ],
+ "cortes_nota": "depois de publicar, gravar o id do YouTube deste longo em related_video no meta.json dos 3 cortes",
+ "som_pipo_longo": false,
+ "status": "pronto para o Lucas ver; não agendado"
 }

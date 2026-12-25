@@ -1,0 +1,1111 @@
+{
+ "formato": "16:9",
+ "pilar": "LA",
+ "capitulo": 3,
+ "titulo": "Janeiro tem duas caras",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.915,
+   0.985
+  ],
+  "regra": "uma linha embaixo, em placa escura"
+ },
+ "estilo": "mesa de papel com acervo e três cenas próprias",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.18,
+   "roupa": "bilhete de promessa na mão",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 167.23,
+   "fim": 169.07,
+   "fala": "Janeiro tem duas caras.",
+   "fala_idx": 25,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T2",
+   "inicio": 169.07,
+   "fim": 173.6,
+   "fala": "E as duas são dele: Jano, o deus",
+   "fala_idx": 26,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T3",
+   "inicio": 173.6,
+   "fim": 177.57,
+   "fala": "Uma cara vê um lado, a outra vê",
+   "fala_idx": 27,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T4",
+   "inicio": 177.57,
+   "fim": 183.93,
+   "fala": "E não é o velho contra o novo.",
+   "fala_idx": 28,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T5",
+   "inicio": 183.93,
+   "fim": 189.2,
+   "fala": "Pela explicação tradicional, é daí que vem o",
+   "fala_idx": 29,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T6",
+   "inicio": 189.2,
+   "fim": 195.4,
+   "fala": "No dia primeiro, os romanos trocavam doces e",
+   "fala_idx": 30,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T7",
+   "inicio": 195.4,
+   "fim": 200.9,
+   "fala": "A meia-noite é uma porta. E é bem",
+   "fala_idx": 31,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "animação própria",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "cena_jano",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "vive a história dela dentro da cena"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita",
+   "shots": [
+    "colagem: Jano no meio da virada, noite de um lado e manhã do outro, porta do arco à direita"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "vive a história dela dentro da cena",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C3T8",
+   "inicio": 200.9,
+   "fim": 210.53,
+   "fala": "Em Roma, a promessa era coisa de Estado.",
+   "fala_idx": 32,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c123013",
+     "tipo": "midia",
+     "arquivo": "midia/c123013.jpg",
+     "licenca_id": "c123013",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 200.9,
+     "sai_em": 205.72,
+     "estado": "Eighteen Views of Rome: The Campo Vaccino (The Roman Forum), 1665",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v56459",
+     "tipo": "midia",
+     "arquivo": "midia/v56459.mp4",
+     "licenca_id": "v56459",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 205.72,
+     "sai_em": 210.53,
+     "estado": "vídeo real: Rome, Italy, Roman Forum, Ancient ruin",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Eighteen Views of Rome: The Campo Vaccino (The Roman Forum), 1665",
+   "shots": [
+    "Eighteen Views of Rome: The Campo Vaccino (The Roman Forum), 1665",
+    "vídeo real: Rome, Italy, Roman Forum, Ancient ruin"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "153 a.C."
+     },
+     "em": 201.38,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C3T9",
+   "inicio": 210.53,
+   "fim": 217.83,
+   "fala": "Eles subiam a colina do Capitólio, sacrificavam touros",
+   "fala_idx": 33,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c123004",
+     "tipo": "midia",
+     "arquivo": "midia/c123004.jpg",
+     "licenca_id": "c123004",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 210.53,
+     "sai_em": 214.18,
+     "estado": "Eighteen Views of Rome: The Campidoglio, 1665",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c111818",
+     "tipo": "midia",
+     "arquivo": "midia/c111818.jpg",
+     "licenca_id": "c111818",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 214.18,
+     "sai_em": 217.83,
+     "estado": "Pawing Bull, 500–475 BCE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Eighteen Views of Rome: The Campidoglio, 1665",
+   "shots": [
+    "Eighteen Views of Rome: The Campidoglio, 1665",
+    "Pawing Bull, 500–475 BCE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T10",
+   "inicio": 217.83,
+   "fim": 224.1,
+   "fala": "Uma promessa pública, em voz alta, repetida no",
+   "fala_idx": 34,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c95008",
+     "tipo": "midia",
+     "arquivo": "midia/c95008.jpg",
+     "licenca_id": "c95008",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 217.83,
+     "sai_em": 220.97,
+     "estado": "Circular Altar with Hermes and Pallas Athena, 100 BCE–100 CE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "c143302",
+     "tipo": "midia",
+     "arquivo": "midia/c143302.jpg",
+     "licenca_id": "c143302",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 220.97,
+     "sai_em": 224.1,
+     "estado": "Views of Rome:  Forum of Nerva, c. 1770",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Circular Altar with Hermes and Pallas Athena, 100 BCE–100 CE",
+   "shots": [
+    "Circular Altar with Hermes and Pallas Athena, 100 BCE–100 CE",
+    "Views of Rome:  Forum of Nerva, c. 1770"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T11",
+   "inicio": 224.1,
+   "fim": 230.43,
+   "fala": "E voto, pra um romano, era um trato.",
+   "fala_idx": 35,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c163555",
+     "tipo": "midia",
+     "arquivo": "midia/c163555.jpg",
+     "licenca_id": "c163555",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 224.1,
+     "sai_em": 230.43,
+     "estado": "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse), 138–161 CE",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse), 138–161 CE",
+   "shots": [
+    "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse), 138–161 CE"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T12",
+   "inicio": 230.43,
+   "fim": 238.93,
+   "fala": "Em latim, essa promessa feita a um deus",
+   "fala_idx": 36,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c159902",
+     "tipo": "midia",
+     "arquivo": "midia/c159902.jpg",
+     "licenca_id": "c159902",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 230.43,
+     "sai_em": 234.26,
+     "estado": "View of the Capitol Stairs, Rome, 1846",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v56459",
+     "tipo": "midia",
+     "arquivo": "midia/v56459.mp4",
+     "licenca_id": "v56459",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 234.26,
+     "sai_em": 238.93,
+     "estado": "vídeo real: Rome, Italy, Roman Forum, Ancient ruin",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "View of the Capitol Stairs, Rome, 1846",
+   "shots": [
+    "View of the Capitol Stairs, Rome, 1846",
+    "vídeo real: Rome, Italy, Roman Forum, Ancient ruin"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "votum"
+     },
+     "em": 230.92,
+     "posicao": {
+      "x": "esquerda",
+      "y": 0.7
+     },
+     "tamanho": "médio"
+    }
+   ]
+  },
+  {
+   "id": "C3T13",
+   "inicio": 238.93,
+   "fim": 247.77,
+   "fala": "Só que era o voto de um governo,",
+   "fala_idx": 37,
+   "enquadramento": "geral",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "mesa de papel com fotos, vídeos e peças de museu",
+   "luz": "luz de porta entreaberta andando pela mesa",
+   "elementos": [
+    {
+     "id": "c143302",
+     "tipo": "midia",
+     "arquivo": "midia/c143302.jpg",
+     "licenca_id": "c143302",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 1,
+     "entra_em": 238.93,
+     "sai_em": 241.99,
+     "estado": "Views of Rome:  Forum of Nerva, c. 1770",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "v224421",
+     "tipo": "midia",
+     "arquivo": "midia/v224421.mp4",
+     "licenca_id": "v224421",
+     "recorte": "16:9",
+     "plano": "fundo",
+     "camada": 2,
+     "entra_em": 241.99,
+     "sai_em": 247.77,
+     "estado": "vídeo real: alarm clock, analog, red, clock",
+     "movimento": {
+      "de": {
+       "zoom": 1.0,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "para": {
+       "zoom": 1.05,
+       "x": 0.5,
+       "y": 0.5
+      },
+      "velocidade": "lenta",
+      "easing": "suave"
+     }
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.18,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.08,
+      "y": 0.93
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "a próxima foto cai por cima",
+   "foco_espectador": "Views of Rome:  Forum of Nerva, c. 1770",
+   "shots": [
+    "Views of Rome:  Forum of Nerva, c. 1770",
+    "vídeo real: alarm clock, analog, red, clock"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "anda pela borda da mesa com um bilhete de promessa, pula quando cai uma foto",
+    "arco": "segue"
+   }
+  }
+ ]
+}

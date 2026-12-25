@@ -97,6 +97,7 @@ if K.CFG[q]: # fecho: cama curta na cena final
     soma(MUS,baixo(38 if q!='jano' else 33,1.4,.7),t0+.05); soma(FX,toc(74,.6),t0+2.12); soma(FX,papel(.6),t0+2.14)
 env=np.ones(n)
 for a,z in SIL: i,j=int(a*SR),int(z*SR); env[i:j]=0; env[max(0,i-960):i]=np.linspace(1,0,min(960,i))
+if os.environ.get('SO_FUNDO'): i=int(D*SR); np.save(f'{W}/fundo.npy',np.stack([MUS[:i]*env[:i,None],FX[:i]*env[:i,None]]).astype(np.float32)); sys.exit()
 TT=ler(REPO+'/assets/som/pipo_tum_pim.wav')
 def nivel(y): y=sosfilt(butter(2,75,'high',fs=SR,output='sos'),y); y=y/np.sqrt((y[np.abs(y)>.01]**2).mean())*.11; return np.tanh(y*1.5)/1.5*1.05
 LE=json.load(open(P0+'/roteiro_en.json'))
