@@ -58,7 +58,7 @@ def delegacia(t):
     L=camada(lambda c:(c.save(),c.translate(x1,1142),manga_p(c,t,0. if t>12.45 else 1.,1. if 12.45<t<13.2 else 0.,.8 if t<13.2 else .9,0),c.restore(),c.save(),c.translate(x2,1142),leite_p(c,t,1. if 11.5<=t<13.2 else 0.,-.7),c.restore()),0,0,1.)
     im=poe(SALA.copy(),L)
     if q3>0: im=poe(im,camada(vulto,540,1012+640*(1-mola(t,13.3,9,7)),1.,t))
-    if t>12.45: k=1+1.1*math.exp(-(t-12.45)*16); im=cola(im,INOC,x1+6,980,k*.86,-12)
+    if t>12.45: k=1+1.1*math.exp(-(t-12.45)*16); im=cola(im,INOC,x1+44,980,k*.78,-10)
     if 11.62<t<13.15: e=mola(t,11.62,15,9); im=cola(im,ETQ,724,636,e,2)
     if 8.62<t<10.3: e=mola(t,8.62,15,9)*(1-sm(10.15,10.3,t)); im=cola(im,PODE,540,640,e,-3)
     # luz de holofote

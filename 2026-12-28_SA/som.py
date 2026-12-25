@@ -14,8 +14,9 @@ def sanfona(ms,d,v=1.):
     return est(filt(filt(o,220,'high'),2600)*(1+.14*np.sin(2*np.pi*5.6*t))*np.minimum(1,t*40)*np.minimum(1,(d-t)*22)*.030*v,.4)
 def pifano(m,d,v=1.): t=T(d); f=nota(m)*(1+.004*np.sin(2*np.pi*5.4*t)*np.minimum(1,t*4)); p=2*np.pi*np.cumsum(f)/SR; return est((np.sin(p)+.28*np.sin(2*p)+.1*np.sin(3*p)+filt(R(d),2500,'high')*.05)*np.minimum(1,t*45)*np.minimum(1,(d-t)*28)*.085*v,.6)
 def triang(v,ab): t=T(.5 if ab else .09); return est(sum(np.sin(2*np.pi*f*t+k)*a for k,(f,a) in enumerate(((5230,1),(7410,.7),(9120,.5),(6180,.6))))*np.exp(-t*(7 if ab else 55))*.022*v,.7)
+def disco(v=1.): t=T(.40); f=700+2600*np.abs(np.sin(2*np.pi*3.4*t))**1.5*np.exp(-t*2.2); return est((filt(filt(R(.40),500,'high'),5200)*np.sin(2*np.pi*np.cumsum(f)/SR)*1.1+np.sin(2*np.pi*np.cumsum(f*.5)/SR)*.22)*np.minimum(1,t*120)*np.minimum(1,(.40-t)*22)*.42*v)   # disco arranhando
 # 1. suspense e tempo parado
-susto(0); m_(pedal((38,45),3.7,1.3,420),0); batidas((1.72,2.3,2.86)); relogio(1.75,3.4,.34,.5); f_(plim(.55),1.66); f_(vento(.28,.55),1.90); f_(vento(.42,1.7,300,5200,.35),3.03); f_(aro(3.2),3.50); f_(toc(43,1.6),3.50); f_(glide(420,70,.22,.20),3.50)
+susto(0); m_(pedal((38,45),3.7,1.3,420),0); batidas((1.72,2.3,2.86)); relogio(1.75,3.4,.34,.5); f_(plim(.55),1.66); f_(vento(.28,.55),1.90); f_(vento(.42,1.7,300,5200,.35),3.03); f_(disco(1.5),3.47); f_(aro(3.2),3.50); f_(toc(43,1.6),3.50); f_(glide(420,70,.22,.20),3.50)
 relogio(3.98,7.3,.42,.5); m_(pedal((57,64,69),3.9,.9,1300),3.55); [m_(corda(k,.75,.35,1.2),3.98+i*.5) for i,k in enumerate((57,64,69,64,57,63,68))]
 [f_(toc(80+k%2*3,.45),4.5+1.55/4*k) for k in range(1,5)]; f_(glide(480,1500,.42,.11),6.34); f_(toc(72,.8),6.87)
 # 2. delegacia: baixo andando, estalos
@@ -49,7 +50,7 @@ f_(vento(2.75,1.15,200,4200,.94),28.92); [f_(sino(69+k*5,.75,1.),28.95+2.7*u) fo
 f_(aro(2.),31.65); relogio(31.7,32.7,.42,.5)
 for k in range(9): t=T(.10); f_(est(filt(R(.10),900+140*k)*np.sin(np.pi*t/.10)*.34*(1+.5*np.sin(2*np.pi*31*t))),31.70+k*.105)
 f_(vento(.36,1.7,300,5200,.8),32.74); f_(tapa_(1.55),33.04); f_(porta(1.),33.04); f_(cacos(1.1),33.08)
-[m_(sino(k,.9,1.6),33.5+i*.27) for i,k in enumerate((76,72,79,72,76))]; [f_(glide(190,320+30*k,.10,.30),33.82+k*.22) for k in range(3)]
+[m_(sino(k,.9,1.6),33.5+i*.27) for i,k in enumerate((76,72,79,72,76))]; [(f_(glide(170,330+30*k,.12,.62),33.80+k*.24),f_(glide(340,520+30*k,.07,.22),33.84+k*.24)) for k in range(4)]
 f_(aro(2.6),34.62); f_(toc(90,.9),34.63); susto(34.66,.72); m_(pedal((38,45),2.4,1.3,420),34.6); batidas((35.0,36.86-.3),.5)
 # mistura
 ler=lambda p:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(float); TT=ler(REPO+'/assets/som/pipo_tum_pim.wav'); V=np.zeros(n)
