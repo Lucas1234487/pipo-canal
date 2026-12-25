@@ -57,6 +57,13 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 19. Estilo ESTAMPA EM MOVIMENTO aprovado (Lucas, 24/12 08:16: "ficou muito legal", "vai virar Reels"). Modelo: `testes/estilo_estampa/`. Pede BEM mais exagero e música marcada. Serve para short autoral em loop e para encaixar nos vídeos: o longo é a cutscene e essa cena é "o jogo". Caminhos: confronto de personagens e progressão do fraco ao forte (jornada do herói). O exagero vem de movimento, escala, eco e explosão, nunca de mais clarões (no máximo 3 por segundo). A Pipo fica visível o tempo todo. Assinatura do estilo: antes da virada a tela escurece, a música para e tudo volta de uma vez (24/12 08:46: "a pausa, o tema ter ficado escuro e depois voltado. Fantástico"). Referência atual: `raio_v2.mp4`. [D]
 20. Série BATALHAS (24/12 08:52): sempre educativa, com a personalidade de cada personagem saindo da característica real dele. Elenco e regras em `docs/diretor/series/batalhas.md`. [D]
 21. FORMATO É POSSIBILIDADE, não obrigação (Lucas, 24/12 18:21: "tudo que a gente decide são possibilidades, nem tudo deve girar só nesse ecossistema"). Batalha, estampa viva, clímax primeiro, série, cena final: usar quando servir ao tema. Todo mês deixar espaço para vídeo solto, de estilo e tema diferentes. Seguem fixos: fato conferido, licença, segurança (clarões), nada publicado sem ok dele. [D]
+22. DIREÇÃO DE ARTE ANTES DE PRODUZIR (Lucas, 24/12 22:56: "perdeu o padrão de o produtor pensar no vídeo e no estilo"). Ordem obrigatória em todo vídeo, longo ou short: [D]
+   a) entender o tema: que sensação ele pede, qual imagem só este tema tem;
+   b) propor 3 direções visuais realmente diferentes entre si (técnica, paleta, câmera, tipo de personagem ou nenhum), cada uma com a referência de onde vem (escultura, cinema, gravura, cartaz, fotografia, brinquedo) e por que combina;
+   c) escolher uma e fazer 1 quadro parado dela, no tamanho do celular. Só anima o que impressiona parado;
+   d) mostrar o quadro ao Lucas antes do render. Foi assim que o Véu saiu, e foi sem isso que saíram os 3 shorts de 30/12 a 01/01, que ele não gostou e ficam só como teste.
+   Proibido partir do último motor que funcionou. Reusar código pode; reusar a cara do vídeo anterior precisa de motivo escrito.
+23. MINIATURA também passa pela regra 22 (mesma mensagem: "nada criativa, sempre caindo nesse padrão, já disse que não é o que queria"). A receita da palavra gigante com eco e X nos olhos é UMA opção, não o padrão. Levar 3 capas de conceitos diferentes, no máximo 1 nessa receita. [D]
 
 ## 5. Corte (short que sai do longo)
 1. Não precisa de loop. Termina numa cena final de 3 s com leve variação pelo tema. [T]
