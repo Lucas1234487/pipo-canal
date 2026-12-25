@@ -55,6 +55,7 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
 
 ## Segunda rodada (25/12, fim da tarde): 3.081 vídeos, todos com o texto lido
 - **Fórmulas inventadas pelo computador:** 17 milhões testadas em seis famílias. Prova (correlação): só somas 0,38; × e ÷ 0,33; tangente, seno e sino 0,41; "se, maior, menor" 0,39; primos e quebrados 0,34; tudo liberado 0,41. Mesmo podendo tudo, a evolução escolheu quase só soma e subtração. Não existe fórmula mágica: cada item soma um pouco.
+- **Ajustes:** 379 configurações (núcleos, árvores e redes com doze tipos de neurônio). As melhores de cada tipo param no mesmo lugar: 81% a 82% de acerto na prova; a média das 5 melhores, 82,8% (antes, 80,2%). Neurônio de tangente, de número primo e de parte quebrada ficou abaixo (79% a 80%). O teto agora é a quantidade de vídeos, não a conta.
 - **Primos, razão áurea, resto de divisão, letras em número primo:** nada (entre 0,46 e 0,54; sorte = 0,50).
 - **O jeito do som** foi a novidade que mais resistiu: começar forte e baixar.
 - **258 cenas testadas:** segura conflito, emoção de personagem, meme com legenda, escola, algo prestes a acontecer. Solta cenário sem ninguém, fundo liso, imagem antiga, fogos, vista de cima.
