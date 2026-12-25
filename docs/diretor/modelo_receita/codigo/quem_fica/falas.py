@@ -17,10 +17,10 @@ else:
                     if x['type']=='file': O[x['path']]=(x['lfs']['oid'] if 'lfs' in x else x['oid'],x['size'])
                 m=re.search(r'<([^>]+)>;\s*rel="next"',h.get('Link') or ''); u=m[1] if m else None
         json.dump(O,open(p,'w')); print('oids',len(O),flush=True)
-try: feito={json.loads(l)['v'] for l in open(SAI)}
-except OSError: feito=set()
-L=[v for v in V if v in O and v not in feito]; print(qual,len(V),'na lista,',len(L),'faltam',flush=True)
-from faster_whisper import WhisperModel; M=WhisperModel('/tmp/ml/wh/base',device='cpu',compute_type='int8',cpu_threads=2)
+import glob; feito=set()
+for a_ in glob.glob(f'/tmp/ml/falas/f{qual}*.jsonl'): feito|={json.loads(l)['v'] for l in open(a_)}
+L=[v for v in V if v in O and v not in feito]; L=[L[i] for i in np.random.default_rng(12).permutation(len(L))]; pp,nn=int(sys.argv[2]),int(sys.argv[3]); L=L[pp::nn]; SAI=SAI.replace('.jsonl',f'_{pp}.jsonl'); print(qual,len(V),'na lista,',len(L),'faltam',flush=True)
+from faster_whisper import WhisperModel; import faster_whisper.transcribe as ft; PT=ft.pad_or_trim; ft.pad_or_trim=(lambda a,length=3000,*,axis=-1: PT(a,1000,axis=axis)); M=WhisperModel('/tmp/ml/wh/base',device='cpu',compute_type='int8',cpu_threads=1)
 U={}
 def urls(q):
     b,_=pede(f'https://huggingface.co/datasets/tcm03/{R_}.git/info/lfs/objects/batch',json.dumps({'operation':'download','transfers':['basic'],'objects':[{'oid':O[x][0],'size':O[x][1]} for x in q],'hash_algo':'sha256'}).encode(),{'Accept':'application/vnd.git-lfs+json','Content-Type':'application/vnd.git-lfs+json'}); m={o['oid']:o['actions']['download']['href'] for o in json.loads(b)['objects'] if 'actions' in o}
@@ -44,12 +44,12 @@ def baixa(x):
     return x,None
 def ouve(a):
     if a is None or len(a)<8000 or np.sqrt((a**2).mean())<1e-3: return dict(t='',mudo=True)
-    S,i=M.transcribe(a,beam_size=1,temperature=0.,condition_on_previous_text=False,without_timestamps=False,word_timestamps=True,vad_filter=False); W=[];q=[];T=[]
-    for s in S: q.append((s.avg_logprob,s.no_speech_prob)); T.append(s.text.strip()); W+=[(round(w.start,2),round(w.end,2)) for w in (s.words or [])]
+    S,i=M.transcribe(a,beam_size=1,temperature=0.,condition_on_previous_text=False,without_timestamps=False,word_timestamps=True,vad_filter=False,max_new_tokens=48); W=[];q=[];T=[]
+    for s in S: q.append((s.avg_logprob,s.no_speech_prob)); T.append(s.text.strip()); W+=[(round(float(w.start),2),round(float(w.end),2)) for w in (s.words or [])]
     return dict(t=' '.join(T).strip(),l=i.language,lp=round(i.language_probability,2),w=W[:40],lg=round(float(np.mean([a for a,_ in q])),2) if q else None,ns=round(float(np.mean([b for _,b in q])),2) if q else None)
-ex=ThreadPoolExecutor(5); it=iter(L); esp=[]; fila=[]; n=0; t0=time.time(); sa=open(SAI,'a')
+ex=ThreadPoolExecutor(3); it=iter(L); esp=[]; fila=[]; n=0; t0=time.time(); sa=open(SAI,'a')
 while True:
-    while len(fila)<12:
+    while len(fila)<7:
         if not esp: esp=list(itertools.islice(it,700)); esp and urls(esp)
         if not esp: break
         fila.append(ex.submit(baixa,esp.pop(0)))

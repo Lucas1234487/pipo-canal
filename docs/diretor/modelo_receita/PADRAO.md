@@ -64,6 +64,14 @@ O que ajuda, já descontando a imagem e a frase (as duas bases concordam em 0,94
 3. **De 1 s até 5 s:** mais baixo que o começo.
 4. O movimento não tem hora certa; só o arranque depois de uma parada (+21 e +29 entre 1,5 e 2 s; em 1 s é cedo demais, −14 e −4).
 
+## A fala
+Transcrevemos os primeiros 6 s dos 4.910 vídeos (metade tem fala de verdade). Números em pontos, base e PC.
+- **Alguém falando desde 0,2 s:** +16 e +15. Ninguém falando: −11 e −11.
+- **Ritmo:** com 4,5 sílabas por segundo ou mais, +11 (erro de 5) já descontando imagem, som e frase. No nosso Instagram vai na mesma direção (0,23 com não pular, 76 vídeos); no YouTube, não. Os nossos têm mediana de 4,7; os 4 shorts do teste, de 2,3 a 3,7.
+- **Buraco na fala maior que 1,5 s** apaga o ganho (+2 e +8, contra +17 e +19 sem buraco). Isso puxa contra a "pausa dramática" do som, medida em menos vídeos. Na dúvida: pausa de até 0,8 s, com algo acontecendo na tela.
+- **Começar com ordem** ("olha", "para", "espera", "vem"): −17 (erro de 7). Começar com espanto: +21 (erro de 7).
+- Não muda nada: a voz ler a frase da tela ou dizer outra coisa (+3, erro de 6), "você", "eu", número, passado.
+
 ## Onde estão os nossos
 14 tipos de abertura achados pelo computador; as duas bases dão quase a mesma ordem (0,95).
 

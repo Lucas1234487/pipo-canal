@@ -71,6 +71,13 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
   - Não deu nada (0,45 a 0,56): tom da frase, frase com tom diferente do da imagem, quanto a imagem muda, se volta para o começo, exclamação, "-ing", superlativo.
   - Códigos: relacoes4.py a relacoes7.py, frases2.py, conta2.py, conta3.py, rever_frase.py.
 
+- **Quinta rodada (25/12, 20h30): o que é dito.** Medida nova: transcrição dos 6 primeiros segundos dos 4.910 vídeos. Ajuda a escrever a primeira fala (ver "A fala" no `PADRAO.md`), mas quase não muda a conta: 81,0% sem a fala, 81,3% com o ritmo dela, 81,2% com o sentido do que é dito. A base já ensinou o que tinha para ensinar.
+  - O próximo salto é medir a nossa curva de retenção, segundo a segundo (`docs/diretor/recados/2026-12-26_curvas_retencao.md`).
+  - Nossas aberturas: das 184 publicações medidas, nenhuma tem frase de situação ("quando", "POV", "se").
+  - Códigos: falas.py, falas_nossas.py, relacoes8.py, relacoes9.py, conta4.py, nossas_frases.py.
+
+**O que fez a conta fechar:** (1) prever quem fica em vez de prever views; (2) descrever o vídeo pelo que ele mostra, em 258 cenas, e não por brilho e corte; (3) buscar padrão em vez de nota; (4) conferir em vídeos que não entraram em nenhuma escolha.
+
 Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.
 
 ## Próximo
