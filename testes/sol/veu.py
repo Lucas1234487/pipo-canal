@@ -37,10 +37,10 @@ def m_marmore(luz=0.):
         b = N("BsdfPrincipled", Base__Color=rampa(N, x, [(0, (.030, .030, .033)), (1, (.30, .29, .27))]), Roughness=mt(N, "ADD", mt(N, "MULTIPLY", gr, .20), .22), Specular__IOR__Level=.6, Normal=N("Bump", Strength=.05, Distance=.02, Height=gr).outputs[0]).outputs[0]; return N("MixShader", i0=atrb(N, "vivo"), i1=N("Emission", Color=(0, 0, 0), Strength=0.).outputs[0], i2=b).outputs[0]
     return mat("marmore", k)
 def rosto(c): H = c.gl("head"); return c.ps("head") + H @ V(0, .62, .95), un(H @ V(0, 0, 1) * .55 + V(.03, -.80, .52))
-def suga(v, c, r0=.74, alc=2.0, fundo=3.2):
+def suga(v, c, r0=.74, alc=2.0, fundo=3.2, fase=0.):
     """o tecido corre para o vazio do rosto: aproxima, gira de leve, afunda e franze em pregas que convergem"""
     C, n = rosto(c); e1 = un(np.cross(V(0, 1, 0), n)); e2 = np.cross(n, e1); p = v - C; a, b, h = p @ e1, p @ e2, p @ n; r = np.hypot(a, b * .86) + 1e-6; th = np.arctan2(b, a); fr = np.exp(-(np.clip(h + .2, None, 0) / .8) ** 2); k = np.exp(-(r / alc) ** 2) * fr
-    pr = np.sin(17 * th + 2.2 * np.sin(2 * th + 1) + .8 * r) * .55 + np.sin(31 * th + 3 * np.sin(3 * th)) * .25; giro = .55 * np.exp(-r / 1.1) * fr; rn = r * (1 - .10 * np.exp(-(r / 1.5) ** 2) * fr); hn = h * (1 - k) + k * (.25 - fundo * np.exp(-(r / .72) ** 2)) + pr * k * .15 * np.clip(r / .5, 0, 1); th = th + giro
+    pr = np.sin(17 * th + fase + 2.2 * np.sin(2 * th + 1) + .8 * r) * .55 + np.sin(31 * th - fase + 3 * np.sin(3 * th)) * .25; giro = .55 * np.exp(-r / 1.1) * fr; rn = r * (1 - .10 * np.exp(-(r / 1.5) ** 2) * fr); hn = h * (1 - k) + k * (.25 - fundo * np.exp(-(r / .72) ** 2)) + pr * k * .15 * np.clip(r / .5, 0, 1); th = th + giro
     q = C + np.outer(rn * np.cos(th), e1) + np.outer(rn * np.sin(th) / .86 * .95, e2) + np.outer(hn, n); return q * fr[:, None] + v * (1 - fr[:, None]), 1 - np.exp(-(r / r0) ** 7) * (h > -2.4)
 def luz_rosto(s): C, n = rosto(corpo()); C = C * S; area(s, C + n * 5.5 + V(-1.2, -2.6, 0), C, 900, (1., .74, .42), .8); area(s, C + n * 1.0 + V(-3.4, 2.2, .5), C + n * .3, 500, (.85, .92, 1.), .5)
 def barra(v, f, n=160):
