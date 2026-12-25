@@ -107,19 +107,25 @@ Na animação, que é o nosso caso: sem frase, 16% segura e 61% solta; com outra
 - O formato da curva de movimento e de luz não diz nada; só importa ter arranque e parada.
 - 0,50 = não diz nada; acima, segura; abaixo, solta. 369 situações e 121 grupos visuais testados; os dois mapas batem entre as bases em 0,94 e 0,79.
 
-## Seis receitas, para não repetir sempre a mesma
-Achadas numa metade da base; os números são da outra parte, que não entrou na busca. Última coluna: os vídeos novos do PC.
+## Dez receitas, para não repetir sempre a mesma
+Achadas na base de estudo, nas duas metades dela, e conferidas no PC. Das 1.170 combinações que passaram na base, 86% continuaram bem acima da média no PC. Comparação: um vídeo qualquer segura 35% e solta 32%.
 
-| Receita | Segura | Solta | Vídeos | No PC (segura / solta, vídeos) |
+| Receita | O que tem | Base: segura / solta | PC: segura / solta | Vídeos |
 |---|---|---|---|---|
-| **Briga:** conflito + som forte que baixa + para e anda | 67% | 15% | 213 | 61% / 19%, 166 |
-| **É com você:** frase que fala com você + sem cenário vazio + som forte que baixa | 66% | 11% | 73 | 59% / 12%, 34 |
-| **Escola:** cena de escola + frase longa + som forte que baixa + coisas que não andam juntas | 63% | 11% | 38 | 60% / 10%, 20 |
-| **Vai dar certo?:** emoção no rosto + algo prestes a acontecer + frase longa | 62% | 17% | 29 | 47% / 27%, 15: não confirmou |
-| **Quando...:** frase com "quando", "POV" ou "se" + para e anda | 61% | 7% | 67 | 74% / 3%, 31 |
-| **Meme:** cara de meme + frase que fala com você | 61% | 14% | 125 | 55% / 11%, 66 |
+| **Bronca** | cara de reclamação + frase com alguém já falando + para e anda | 72 / 11 | 69 / 19 | 116 e 70 |
+| **Foto falante** (a mais barata) | imagem parada com som alto no 1º segundo + fala logo + cara de meme forte | 72 / 7 | 70 / 12 | 74 e 40 |
+| **Susto** | cara de meme forte + som forte que baixa + arranque depois de 1,5 s | 84 / 7 | 74 / 11 | 43 e 19 |
+| **Briga com pausa** | conflito + som e imagem alternados + arranque depois de 1,5 s | 82 / 7 | 64 / 9 | 56 e 22 |
+| **Quando...** | "quando", "POV" ou "se" + cara de meme + para e anda | 64 / 9 | 79 / 0 | 86 e 24 |
+| **Sala de aula** | escola + frase com alguém já falando + pausa de som baixo e imagem parada | 70 / 12 | 71 / 7 | 66 e 42 |
+| **Disseram isso** | fala de alguém entre aspas + cara de meme forte | 73 / 4 | 62 / 15 | 55 e 40 |
+| **É com você** | frase que fala com você + cara de meme + som forte que baixa | 67 / 11 | 64 / 9 | 132 e 47 |
+| **Dia a dia** | frase que fala com você + problema comum + gente em cena | 64 / 2 | 55 / 5 | 86 e 20 |
+| **Briga** | conflito + som alto no 1º segundo + para e anda | 67 / 14 | 67 / 19 | 207 e 100 |
 
-Frase de situação + conflito + som forte: 67%/10% (147). Sem frase e com cenário: 17%/54% (621).
+"Som e imagem alternados" = quando a imagem mexe, o som baixa; quando a imagem para, o som sobe.
+
+**Pior começo:** cenário e sem frase, 17% segura e 54% solta. Mapa antigo, livro aberto, retrato de rei, castelo, pirâmide e planeta girando estão entre os piores quadros de abertura testados (0,37 a 0,43; 0,50 = tanto faz).
 
 ## Como virar conhecimento em encrenca
 | Como está | Como ficaria |
