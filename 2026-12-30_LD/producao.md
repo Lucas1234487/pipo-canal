@@ -5,3 +5,4 @@ roteiro_fonte.py -> gera_roteiro.py -> voz.py e voz_en.py -> anim/cenas.py rende
 - Olhar antes de renderizar: python3 anim/cenas.py folha samoa 303,304.5
 - Linha da data: IDL (hoje), IDL95 (1995 a 2011) e IDL94 em render.py, usadas em todos os mapas.
 - Shorts: anim/base.py e curto.py com as cenas antigas (calendarios.py, samoa.py, datas.py). gera_meta.py só mexe neles com SHORTS=1. O som.py ainda lê os tempos de samoa.py e datas.py.
+- Trilha: depois do som.py, só os primeiros 40 s mudaram em 25/12 (folhas de papel no lugar dos golpes); de 41 s em diante foi emendado o fundo original. Refazendo do zero, a trilha sai com as mesmas notas, com variação pequena de sorteio.

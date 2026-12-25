@@ -211,7 +211,7 @@ def lente(k):   # k de 0 (linha a oeste) a 1 (a leste)
 def mapa_samoa(k,t,A):   # composicao aprovada; k = quanto a linha ja saltou
     o=mem('carta',_carta); f=o['a'].copy() if k<=0 else o['d'].copy() if k>=1 else cv2.addWeighted(o['d'],k,o['a'],1-k,0); Pj=o['P']; al=Pj(np.array([(-171.75,-13.95)],np.float32))[0]
     u=ease((A-S0-5.6)/.6)
-    if u>0:
+    if u>.03:
         c=(lerp(al[0],CL[0],u),lerp(al[1],CL[1],u)); r=RL*u; q=f.copy()
         for s in(-1,1): cv2.line(q,(int(al[0]),int(al[1]+s*16)),(int(c[0]-r*.42),int(c[1]+s*r*.9)),(250,240,215),3,cv2.LINE_AA)
         f=cv2.addWeighted(q,.8,f,.2,0); cv2.circle(f,(int(al[0]),int(al[1])),20,(250,240,215),4,cv2.LINE_AA); z,Q=lente(k)

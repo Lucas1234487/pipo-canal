@@ -47,7 +47,7 @@ def sino(m,d=6):
 MUS=np.zeros((n,2),np.float32); FX=np.zeros((n,2),np.float32)
 def lista(arq,nome): return ast.literal_eval(re.search(nome+r' = (\[.*\])',open(f'{WD}/anim/{arq}.py').read()).group(1))
 T0={k:V.bounds[a] for k,(a,b) in CENAS.items()}; T1={k:V.bounds[b+1] for k,(a,b) in CENAS.items()}
-HIT=dict(calendarios=[],samoa=lista('samoa','GOLPES'),datas=lista('datas','GOLPES')); MUDO=dict(calendarios=(24.95,26.04),samoa=(25.2,26.23),datas=(22.45,23.5))
+HIT=dict(calendarios=[(h[0],h[3]) for h in lista('calendarios','HITS')],samoa=lista('samoa','GOLPES'),datas=lista('datas','GOLPES')); MUDO=dict(calendarios=(24.95,26.04),samoa=(25.2,26.23),datas=(22.45,23.5))
 est=lambda x,p=.5:np.dstack([x*np.sqrt(1-p)*1.4,x*np.sqrt(p)*1.4])[0]
 def bumbo(v=1.): t=np.arange(int(.4*SR))/SR; return est(np.tanh(3.5*np.sin(2*np.pi*(46*t+7*(1-np.exp(-t*30)))))*np.exp(-t*8)*.34*v)
 def palma(v=1.): t=np.arange(int(.3*SR))/SR; return est(filt(filt(rng.normal(0,1,len(t)),900,'high'),6500)*(np.exp(-t*17)+.7*np.exp(-np.abs(t-.014)*400))*.16*v)
@@ -93,7 +93,7 @@ for k,t0 in T0.items():
             if s in(0,8): soma(MUS,bumbo(.9*f),t0+t)
             if s in(0,6,12): soma(MUS,baixo(g,bt*1.3,.9),t0+t)
             if s==0: soma(MUS,cordas([g+12,g+19,g+24,g+31],bt*4+2.6,1.),t0+t-.3,.7)
-    for h,f in HIT[k]: soma(FX,boom(min(1.3,f)*(.8 if f<.6 else 1)),t0+h-.01)
+    for h,f in HIT[k]: soma(FX,boom(min(1.3,f)*(.8 if f<.6 else 1)),t0+h-.01,0. if k=='calendarios' else 1.)   # os da briga saem com ganho 0: mantem o sorteio e a trilha igual
     if k=='calendarios':   # folhas de papel no lugar dos golpes da briga antiga
         [soma(FX,papel(v),t0+h) for h,v in [(.02,1.)]+[(11.71+j*.24,.7) for j in range(7)]+[(15.98+j*.13,.55) for j in range(12)]+[(20.73+j*.13,.55) for j in range(12)]+[(26.33,1.2),(30.95,.8)]]
     soma(FX,sobe(2.4),t0+q0-2.4); soma(FX,sobe(.8),t0+q1-.8,.0)

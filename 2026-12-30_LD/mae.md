@@ -15,7 +15,7 @@ fatos.md, 2 fontes por fato central.
 k1 2026-12-30_K1 (calendários), k2 2026-12-31_K1 (Samoa), k3 2027-01-01_K1 (três datas).
 
 ## arte
-Corpo em vídeo real, NASA e gravura, escuro. Três cenas próprias em anim/: luta estampa, mar cinematográfico, Terra do espaço. Pipo de chapéu de festa ao fundo das três.
+Corpo em vídeo real, NASA e gravura, escuro. Três trechos próprios em anim/cenas.py: Etiópia, Samoa e três datas, com fotos reais, bandeiras, mapas e folhas de papel. Os shorts seguem com as cenas antigas (anim/calendarios.py, samoa.py, datas.py), como teste.
 
 ## chamada
 Curta e siga o PipoPop pra mais histórias assim. (Facebook sem "curta")
