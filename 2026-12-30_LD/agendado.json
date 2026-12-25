@@ -1,23 +1,45 @@
 {
  "aprovado": "Lucas, 25/12 01h19: \"Fecha assim mesmo\"",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-30T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "id": "N1Tw-htOQq8",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-25T08:30-03:00",
+  "link": "https://youtu.be/N1Tw-htOQq8"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2026-12-30T11:00:00-03:00",
-  "video": "upload.mp4"
+  "video": "upload.mp4",
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_LD'"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-30T11:00:00-03:00",
-  "video": "upload_fb.mp4"
+  "video": "upload_fb.mp4",
+  "id": "1207172201998244",
+  "status": "agendado",
+  "subido_em": "2026-12-25T08:30-03:00",
+  "link": "https://www.facebook.com/reel/1207172201998244"
  },
  "obs": "capa: miniatura_a.jpg (roxa)",
  "faixa_en": {
   "publicada": false,
   "motivo": "subir no Studio depois de publicar"
- }
+ },
+ "ig_fb": {
+  "publicado": false,
+  "horario": "2026-12-30T11:00:00-03:00",
+  "facebook": "1207172201998244",
+  "facebook_via": "api_meta agendado",
+  "instagram": "reservado: tarefa do Windows publica em 30/12 11:00",
+  "instagram_via": "tarefa_windows"
+ },
+ "miniatura_youtube": {
+  "publicada": true,
+  "arquivo": "miniatura_a.jpg"
+ },
+ "upload_sha256": "8e4900481f11eabbbfbb59ba9e9c3a87a4cd4de8ebcd2a14e3e9c03e78ee4443"
 }
