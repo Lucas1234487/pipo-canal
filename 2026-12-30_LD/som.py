@@ -47,13 +47,16 @@ def sino(m,d=6):
 MUS=np.zeros((n,2),np.float32); FX=np.zeros((n,2),np.float32)
 def lista(arq,nome): return ast.literal_eval(re.search(nome+r' = (\[.*\])',open(f'{WD}/anim/{arq}.py').read()).group(1))
 T0={k:V.bounds[a] for k,(a,b) in CENAS.items()}; T1={k:V.bounds[b+1] for k,(a,b) in CENAS.items()}
-HIT=dict(calendarios=[(h[0],h[3]) for h in lista('calendarios','HITS')],samoa=lista('samoa','GOLPES'),datas=lista('datas','GOLPES')); MUDO=dict(calendarios=(24.95,26.04),samoa=(25.2,26.23),datas=(22.45,23.5))
+HIT=dict(calendarios=[],samoa=lista('samoa','GOLPES'),datas=lista('datas','GOLPES')); MUDO=dict(calendarios=(24.95,26.04),samoa=(25.2,26.23),datas=(22.45,23.5))
 est=lambda x,p=.5:np.dstack([x*np.sqrt(1-p)*1.4,x*np.sqrt(p)*1.4])[0]
 def bumbo(v=1.): t=np.arange(int(.4*SR))/SR; return est(np.tanh(3.5*np.sin(2*np.pi*(46*t+7*(1-np.exp(-t*30)))))*np.exp(-t*8)*.34*v)
 def palma(v=1.): t=np.arange(int(.3*SR))/SR; return est(filt(filt(rng.normal(0,1,len(t)),900,'high'),6500)*(np.exp(-t*17)+.7*np.exp(-np.abs(t-.014)*400))*.16*v)
 def baixo(m,d,v=1.,corte=520): t=np.arange(int(d*SR))/SR; f=nota(m); x=sum(((f*k*t+k)%1)-.5 for k in(1,1.006,.5)); return est(filt(np.tanh(x*1.6),corte)*np.exp(-t*1.4)*np.minimum(1,(d-t)*60)*np.minimum(1,t*300)*.2*v)
 def metal(m,d,v=1.,corte=2600): t=np.arange(int(d*SR))/SR; f=nota(m); x=sum(((f*k*t+i*.3)%1)-.5 for i,k in enumerate((1,1.007,1.498,2))); return est(filt(np.tanh(x*1.4),corte)*np.exp(-t*4.5)*np.minimum(1,t*200)*.12*v,.6)
 def boom(f): t=np.arange(int(2.4*SR))/SR; x=np.sin(2*np.pi*np.cumsum(30+90*np.exp(-t*7))/SR)*np.exp(-t*2)+filt(rng.normal(0,1,len(t)),700)*np.exp(-t*6)*1.5+rng.normal(0,1,len(t))*np.exp(-t*28)*.4; return est(np.tanh(x*1.6)*.30*f)
+rp=np.random.default_rng(77)   # sorteio proprio: o resto da trilha nao muda
+def papel(v=1.):   # folha: chiado curto e batida leve
+    t=np.arange(int(.26*SR))/SR; x=filt(filt(rp.normal(0,1,len(t)),1400,'high'),7500)*(np.exp(-t*30)*.5+np.exp(-((t-.05)/.03)**2)*.35)+np.sin(2*np.pi*165*t)*np.exp(-t*45)*.35; return est(x*np.minimum(1,t*600)*np.minimum(1,(.26-t)*60)*.20*v,.5)
 def sobe(d): t=np.arange(int(d*SR))/SR; u=t/d; return est((filt(rng.normal(0,1,len(t)),1600,'high')*u**2.6*.4+np.sin(2*np.pi*np.cumsum(70*2**(u*3.3))/SR)*u**2*.5)*np.minimum(1,(d-t)*150)*.22)
 def tique(m,v=1.,p=.5): t=np.arange(int(.12*SR))/SR; f=nota(m); return est((np.sin(2*np.pi*f*t)*np.exp(-t*60)+.6*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*90))*np.minimum(1,t*2500)*.075*v,p)
 def ult(i): return L[i]['start']+L[i]['dur']
@@ -91,6 +94,8 @@ for k,t0 in T0.items():
             if s in(0,6,12): soma(MUS,baixo(g,bt*1.3,.9),t0+t)
             if s==0: soma(MUS,cordas([g+12,g+19,g+24,g+31],bt*4+2.6,1.),t0+t-.3,.7)
     for h,f in HIT[k]: soma(FX,boom(min(1.3,f)*(.8 if f<.6 else 1)),t0+h-.01)
+    if k=='calendarios':   # folhas de papel no lugar dos golpes da briga antiga
+        [soma(FX,papel(v),t0+h) for h,v in [(.02,1.)]+[(11.71+j*.24,.7) for j in range(7)]+[(15.98+j*.13,.55) for j in range(12)]+[(20.73+j*.13,.55) for j in range(12)]+[(26.33,1.2),(30.95,.8)]]
     soma(FX,sobe(2.4),t0+q0-2.4); soma(FX,sobe(.8),t0+q1-.8,.0)
     for z in(.18,.36,.72): soma(FX,tique(45,1.6),t0+q0+z)   # so o relogio no escuro
 # ---- corpo do longo: relogio grave, cordas e piano; cada capitulo com sua harmonia

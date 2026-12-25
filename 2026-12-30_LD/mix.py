@@ -14,5 +14,5 @@ def lufs(x):
     r=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','ebur128','-f','null','-'],input=x.astype(np.float32).tobytes(),capture_output=True).stderr.decode(); return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1])
 X=V+F*.74; G=B+'/ganho.txt'; g=float(open(G).read()) if q=='fb' else 10**((-14-lufs(X))/20)
 if q=='pt': open(G,'w').write(str(g))
-subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={g*1.03},alimiter=limit=0.84:attack=4:release=80:level=0','-c:a','pcm_s16le',f'{B}/final_{q}.wav'],input=X.astype(np.float32).tobytes(),check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={g*1.03},alimiter=limit=0.76:attack=4:release=80:level=0','-c:a','pcm_s16le',f'{B}/final_{q}.wav'],input=X.astype(np.float32).tobytes(),check=True)
 print(q,'voz',lufs(V),'fundo',lufs(F*.74),'final',lufs(w(f'{B}/final_{q}.wav')))
