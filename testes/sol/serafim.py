@@ -59,7 +59,7 @@ class Serafim:
             mx, my = np.float32(p["k"] + (u + .25 * (n1 - .5)) * 60) % 4095, np.float32(3 + v.clip(0) ** .8 * 140 + 14 * (n1 - .5)).clip(0, 158); S = cv2.remap(np.asarray(s.pm[i0]), mx, my, cv2.INTER_LINEAR) * F3(1 - f) + cv2.remap(np.asarray(s.pm[(i0 + 1) % 72]), mx, my, cv2.INTER_LINEAR) * F3(f); S = S / 255.
             au = np.abs(u + .16 * (n1 - .5)); osso = p["fila"] == 2; e = sv(.94, .40, au) * (1 if osso else sv(0, .22 if p["fila"] == 0 else .12, v)) * sv(1.0, .90, v + .10 * (n2 - .5))
             if osso: x = e * (.30 + .75 * fib + .8 * S) * (.8 + .4 * n1)
-            else: ha = np.exp(-(u / .075) ** 2) * (1 - v) ** .5; bo = np.exp(-((au - .80) / .10) ** 2); x = e * (.24 + .55 * ha + .20 * bo * (.4 + n2) + .75 * fib * (.4 + .6 * au) + 1.9 * S ** 1.05) * (.72 + .5 * np.exp(-(v / .30) ** 2)) * (.80 + .4 * n1) * (.86 + .22 * u * p["x"]) * (1.12 if p["fila"] else 1.)
+            else: ha = np.exp(-(u / .075) ** 2) * (1 - v).clip(0) ** .5; bo = np.exp(-((au - .80) / .10) ** 2); x = e * (.24 + .55 * ha + .20 * bo * (.4 + n2) + .75 * fib * (.4 + .6 * au) + 1.9 * S ** 1.05) * (.72 + .5 * np.exp(-(v / .30) ** 2)) * (.80 + .4 * n1) * (.86 + .22 * u * p["x"]) * (1.12 if p["fila"] else 1.)
             al = np.where(m, np.clip(e * (.80 + x * .3), 0, .96), 0); x = np.where(m, x, 0) * forca * dict(abre=1.25, sobe=1.45, cobre=1.05)[p["asa"]]; r = I[y0:y1, x0:x1]; r[:] = r * (1 - al[..., None]) + cor_fogo(x); r = Al[y0:y1, x0:x1]; r[:] = r + al * (1 - r)
         return I, Al
     def aros(s, C, t):

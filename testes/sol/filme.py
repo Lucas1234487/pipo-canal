@@ -15,14 +15,14 @@ def K(t, *p):
 def solta_(t, t0, v): return 0. if t < t0 else 1 - math.exp(-(t - t0) * v)
 def roteiro(t):
     """o que cada força está fazendo em t"""
-    e = dict(cam="aberta", z=1., cx=540., cy=960., R=.93, qu=.15, br=1.1, solta=0., infla=.8, asa=.85, prata=1., ouro=1., olhos=.16, dentro=0., longe=0., treme=0., pipo=(540, 1800, .062))
+    e = dict(cam="aberta", z=1., cx=540., cy=960., R=.93, qu=.15, br=1.1, solta=0., infla=.8, asa=.85, prata=1., ouro=1., olhos=.16, dentro=0., longe=0., treme=0., pipo=(540, 1848, .060))
     if t < 2.6: e.update(z=K(t, (0, 1.16), (2.6, 1.04)), R=1.06 - .16 * solta_(t, 0, 2.2) + 0., qu=.05 + .25 * solta_(t, 0, 1.5), infla=.55, treme=math.exp(-t * 3))
     elif t < 6.1: e.update(cam="perto", z=K(t, (2.6, 1.0), (5.5, 1.10), (6.1, 1.55)), R=K(t, (2.6, 1.06), (3.2, .98), (3.5, .96), (4.2, .86), (4.6, .85), (5.5, .75), (6.1, .75)), qu=K(t, (2.6, 0), (5.6, 1.)), br=K(t, (2.6, 1.), (6., 1.45)), infla=.35, asa=.5, pipo=(905, 1500, .10))
     elif t < 10.: e.update(cam="perto", z=K(t, (6.1, 1.55), (7., 2.0), (10., 2.18)), R=.75, qu=1., br=1.35, dentro=K(t, (6.1, 0), (6.8, 1)), infla=.3, asa=K(t, (6, .4), (10, .9)), treme=K(t, (8.6, 0), (10., .5)), pipo=(150, 1440, .10), cy=930.)
     elif t < 15.: q = solta_(t, 10.05, 1.5); f = K(t, (13.35, 0), (13.85, 1)); g = solta_(t, 13.85, 4); e.update(z=K(t, (10, 1.22), (11.2, 1.0), (13.3, 1.0), (13.85, 1.05), (15, 1.12)), R=(.76 + .54 * q) * (1 - g) + .92 * g, qu=(1. - 1.75 * q) * (1 - g) + .25 * g, br=(1.5 - .55 * q) * (1 - g) + 1.15 * g, solta=17 * solta_(t, 10.15, 2.2) * (1 - f), infla=.25 + 1.0 * q - .55 * g, asa=.9 + .6 * math.exp(-max(0, t - 10) * .8), olhos=.16 + .25 * q * (1 - g), treme=1.2 * math.exp(-(t - 10) * 2.2) + (t > 13.85) * 1.3 * math.exp(-(t - 13.85) * 3)); e["br"] *= K(t, (14.55, 1), (15., .45)); e["prata"] = K(t, (14.55, 1), (15, .35))
     elif t < 17.6: k = K(t, (15., .45), (15.35, .0)); e.update(z=K(t, (15, 1.12), (17.6, 1.20)), R=.92, qu=-.75 * (1 - k), br=.075 + k, prata=.012 + .35 * k, ouro=.02 + k, asa=.035 + k * .8, olhos=.24, infla=.6)
     elif t < 20.: a = t - 17.6; e.update(z=K(t, (17.6, 1.30), (18.3, 1.10), (20., 1.0)), R=.90 + .035 * math.sin(a * 5.2) * math.exp(-a * .5), qu=.35, br=1.2 + .5 * math.exp(-a * 2.5), infla=1.05 + .10 * math.sin(a * 5.2 + 1), asa=1.15, prata=1.2, olhos=.42, treme=1.8 * math.exp(-a * 1.7))
-    else: v = K(t, (20., 0), (22.2, 1), (24.05, 1.06), (25., 0)); e.update(z=math.exp(math.log(1.0) * (1 - v) + math.log(.15) * v) if t < 24.05 else math.exp(math.log(1.16) * (1 - v / 1.06) + math.log(.143) * v / 1.06), longe=v, R=K(t, (20, .90), (24.1, .93), (25., 1.06)), qu=.1, infla=K(t, (20, 1.05), (25, .55)), asa=1., pipo=(540 - 260 * min(1, v), 1800 - 300 * min(1, v), .062 + .10 * min(1, v)))
+    else: v = K(t, (20., 0), (22.2, 1), (24.05, 1.06), (25., 0)); e.update(z=math.exp(math.log(1.0) * (1 - v) + math.log(.15) * v) if t < 24.05 else math.exp(math.log(1.16) * (1 - v / 1.06) + math.log(.143) * v / 1.06), longe=v, R=K(t, (20, .90), (24.1, .93), (25., 1.06)), qu=.1, infla=K(t, (20, 1.05), (25, .55)), asa=1., pipo=(540 - 260 * min(1, v), 1848 - 348 * min(1, v), .062 + .10 * min(1, v)))
     return e
 ONDAS = [(-.22, 1.5), (3.25, .7), (4.35, .8), (5.45, .8), (10.03, 1.3), (13.85, 1.7), (17.6, 2.1), (18.55, 1.5), (19.4, 1.1)]
 LEG = None
@@ -44,12 +44,12 @@ class Filme(Quadro):
     @functools.lru_cache(80)
     def tips(s, R): c = corpo(R); P = np.array([dedo(c, l, i) * ESC for l in "LR" for i in range(1, 6)]); return P
     def pedras_(s):
-        g = np.random.default_rng(8); f = (1 + 5 ** .5) / 2; v = un_(np.array([(a, b * f, 0) for a in (-1, 1) for b in (-1, 1)] + [(0, a, b * f) for a in (-1, 1) for b in (-1, 1)] + [(b * f, 0, a) for a in (-1, 1) for b in (-1, 1)], float)); from scipy.spatial import ConvexHull; F = ConvexHull(v).simplices; s.pd = [dict(r=g.random(), a=g.uniform(0, 6.28), w=g.normal(0, .16), t=.02 + .20 * g.random() ** 6 + .02 * g.random(), v=v * g.uniform(.5, 1.3, 3) * g.uniform(.75, 1.15, (12, 1)), e=g.normal(0, 1, 3), g=g.uniform(-4, 4), n=int(g.integers(1, 3))) for _ in range(190)]; s.pf = F; C, n = rosto(corpo()); s.vz = C * ESC, n, un_(np.cross(V3(0, 1, 0), n)); s.po = [(g.random(), g.uniform(0, 6.28), g.normal(0, .14), g.uniform(.08, .3), g.uniform(.1, .7), int(g.integers(1, 4))) for _ in range(330)]
+        g = np.random.default_rng(8); f = (1 + 5 ** .5) / 2; v = un_(np.array([(a, b * f, 0) for a in (-1, 1) for b in (-1, 1)] + [(0, a, b * f) for a in (-1, 1) for b in (-1, 1)] + [(b * f, 0, a) for a in (-1, 1) for b in (-1, 1)], float)); from scipy.spatial import ConvexHull; F = ConvexHull(v).simplices; v = un_(np.concatenate([v, np.unique(np.round([(v[a] + v[b]) / 2 for q in F for a, b in ((q[0], q[1]), (q[1], q[2]), (q[2], q[0]))], 6), axis=0)])); F = ConvexHull(v).simplices; s.pd = [dict(r=g.random(), a=g.uniform(0, 6.28), w=g.normal(0, .16), t=.02 + .20 * g.random() ** 6 + .02 * g.random(), v=talha(v, g), e=g.normal(0, 1, 3), g=g.uniform(-4, 4), n=int(g.integers(1, 3))) for _ in range(190)]; s.pf = F; C, n = rosto(corpo()); s.vz = C * ESC, n, un_(np.cross(V3(0, 1, 0), n)); s.po = [(g.random(), g.uniform(0, 6.28), g.normal(0, .14), g.uniform(.08, .3), g.uniform(.1, .7), int(g.integers(1, 4))) for _ in range(330)]
     def cai(s, r, a, w): C, n, e1 = s.vz; e2 = np.cross(n, e1); a = a + 2.4 * np.log(np.maximum(r, .1)); return C + np.multiply.outer(r * np.cos(a), e1) + np.multiply.outer(r * np.sin(a), e2) + np.multiply.outer(.35 + .42 * r + w * r, n)
     def pedras(s, im, t, prata):
         P, N, F, o = [], [], [], 0; u = t / DUR; lz = un_(V3(-14, 12, -5)); lz2 = un_(V3(13, 9, 3))
         for p in s.pd:
-            f = (p["r"] - u * p["n"]) % 1; r = .55 + 5.8 * f ** 1.2; c = s.cai(np.array([r]), p["a"], p["w"])[0]; tam = p["t"] * min(1, f * 6, (1 - f) * 8) * (.5 + r / 4); q = p["v"] @ rot(p["e"], p["g"] * u * 6.283 * 1.).T * tam + c; T = q[s.pf]; n = un_(np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0])); n *= np.sign(((T.mean(1) - c) * n).sum(1, keepdims=True)); P.append(T.reshape(-1, 3)); N.append(np.repeat(np.c_[np.clip(n @ lz, 0, 1) ** 2 * 1.7 + np.clip(n @ lz2, 0, 1) ** 2 * .6 + .012, np.clip(-n @ un_(c) , 0, 1) * .16], 3, 0))
+            f = (p["r"] - u * p["n"]) % 1; r = .55 + 5.8 * f ** 1.2; c = s.cai(np.array([r]), p["a"], p["w"])[0]; tam = p["t"] * min(1, f * 6, (1 - f) * 8) * (.5 + r / 4) * min(1, float(np.linalg.norm(c - s.cam_["pos"])) / 8.5) ** 1.5; q = p["v"] @ rot(p["e"], p["g"] * u * 6.283 * 1.).T * tam + c; T = q[s.pf]; n = un_(np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0])); n *= np.sign(((T.mean(1) - c) * n).sum(1, keepdims=True)); P.append(T.reshape(-1, 3)); N.append(np.repeat(np.c_[np.clip(n @ lz, 0, 1) ** 2 * 1.7 + np.clip(n @ lz2, 0, 1) ** 2 * .6 + .012, np.clip(-n @ un_(c) , 0, 1) * .16], 3, 0))
         P = s.prv(np.concatenate(P)); A = np.concatenate(N); O = np.zeros((H, W, 2)); zb = np.full((H, W), 1e9); from serafim import pinta; pinta(P, A, np.arange(len(P)).reshape(-1, 3), W, H, zb, O); m = zb < 1e8; im[m] = (F3(O[m][:, :1]) * F3([.84, .92, 1.]) * prata + F3(O[m][:, 1:]) * F3([1., .6, .24]))
         l = np.zeros((H, W), np.uint8)
         for r0, a0, w, L, b, n in s.po:
@@ -68,7 +68,7 @@ class Filme(Quadro):
             if f > .5:
                 u = (f - .5) / .5; m = int(R * .4); x0, y0 = max(0, int(cx) - m), max(0, int(cy) - m); x1, y1 = min(W, int(cx) + m), min(H, int(cy) + m)
                 if x1 > x0 and y1 > y0: D = np.hypot(s.XX[y0:y1, x0:x1] - cx, s.YY[y0:y1, x0:x1] - cy) / R; L[y0:y1, x0:x1] += ((np.exp(-(D / .06) ** 2) * (1 - u) ** 2 * 1.3 + np.exp(-((D - .34 * u) / .014) ** 2) * (1 - u) ** 1.5 * .55) * (.6 + .5 * g))[..., None] * F3([1., .86, .58])
-        return im * (1 - jan[..., None] * .95) + (fu + L) * jan[..., None]
+        im = im * (1 - (k * np.clip((1.02 - d) * 30, 0, 1))[..., None] * F3([-.10, .16, .42])); return im * (1 - jan[..., None] * .95) + (fu * 1.35 + L) * jan[..., None]
     def fase_nuc(s, t): a = t - 6.1; return .45 * a + .085 * a * a
     def onda(s, im, t, sx, sy, z):
         """frente que dobra o espaço (efeito visual): lente em anel que nasce no Sol e abre"""
@@ -77,6 +77,7 @@ class Filme(Quadro):
             for a in (t - t0, t - t0 - DUR):
                 if 0 <= a < 1.7: r0 = (150 + 1150 * a ** .85) * max(z, .3); q = (r - r0) / (150 * max(z, .3) * (1 + .5 * a)) + .35 * (s.nuv[1] - .5); en = np.exp(-q * q * .8) * f * math.exp(-a * 1.3) * min(1, r0 / 250); d = d + 38 * min(1, z) * np.sin(2.6 * q) * en; cr = cr + np.exp(-((q - .25) / .16) ** 2) * en * .10
         if np.isscalar(d): return im
+        d = d * np.clip(np.minimum(np.minimum(s.XX, W - 1 - s.XX), np.minimum(s.YY, H - 1 - s.YY)) / 110, 0, 1)
         im = np.dstack([cv2.remap(im[..., k], np.float32(s.XX + X / r * d * e), np.float32(s.YY + Y / r * d * e), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) for k, e in enumerate((.94, 1., 1.07))]); return im * (1 + 1.6 * cr[..., None]) + cr[..., None] * F3([.30, .32, .36])
     def quadro(s, t):
         t = t % DUR; e = roteiro(t); cam = e["cam"]; s.cam_ = CAMS[cam]; pr = lambda p: s.prv(np.asarray(p, float)[None])[0]; sx, sy, dz = pr((0, 0, 0)); fo = 960 / math.tan(math.radians(s.cam_["vert"] / 2)); R = e["R"] * fo / math.sqrt(max(1, dz ** 2 - e["R"] ** 2)); X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y); fx, fy, _ = pr(s.vz[0]); a, nev = s.nuv[0], np.clip(s.nuv[1] * 1.5 - .3, 0, 1); br, pt = e["br"], e["prata"]; nb = 1 - min(1, e["longe"] * 1.7) if t < 24.05 else 1 - min(1, e["longe"] * 1.2); fp = 2 * math.pi * t / DUR
@@ -121,6 +122,11 @@ class Filme(Quadro):
                     al = np.array(al); s.cl_[g["txt"]] = F3(np.array(q)), F3(al) / 255, F3(bl(cv2.dilate(al, np.ones((9, 9), np.uint8)), 8)) / 255
                 q, al, so = s.cl_[g["txt"]]; k = min(1, (t - g["a"]) / .09); r = im[1525:1655].astype(np.float32) * (1 - so[..., None] * .78 * k); im[1525:1655] = (r * (1 - al[..., None] * k) + q * al[..., None] * k).clip(0, 255).astype(np.uint8)
         q = Image.new("L", (W, 40)); ImageDraw.Draw(q).text((56, 8), "PIPOPOP  /  SOL: NASA/SDO, EQUIPE AIA", font=fonte("IBMPlexMono-Medium.ttf", 20), fill=140); b = im[1836:1876].astype(np.float32); b += (np.array(q) / 255.)[..., None] * (235 - b); im[1836:1876] = b.astype(np.uint8); return im
+def talha(v, g):
+    """pedra lascada: esfera achatada, cortada por planos e com a face irregular"""
+    q = v * g.uniform(.6, 1.25, 3) * g.uniform(.84, 1.10, (len(v), 1))
+    for d in un_(g.normal(0, 1, (6, 3))): q = q - np.outer(np.clip(q @ d - g.uniform(.45, .75), 0, None), d)
+    return q
 def un_(v): return v / (np.linalg.norm(v, axis=-1, keepdims=True) + 1e-12)
 def sv_(a, b, x): t = np.clip((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t)
 if __name__ == "__main__":
