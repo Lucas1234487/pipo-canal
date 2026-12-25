@@ -38,6 +38,27 @@ Os nossos publicados têm 4 (mediana). Os 11 agendados de 26 a 31/12 têm de 1 a
 - Começa com "Quando", "Se", "POV: você", ou fala de "sua vó", "seu chefe". Frase assim com 6 a 9 palavras: 58%/12%.
 - Não abrir com número, data nem palavra solta.
 
+## Relações novas (25/12, noite)
+Achadas na base de estudo e confirmadas nos vídeos novos do PC. Número = quantos pontos a mais de "segura" do que de "solta" (base | PC).
+
+| Relação | Base | PC |
+|---|---|---|
+| **Pausa dramática:** começa alto, quase some entre 1,5 e 3,5 s e volta alto | +39 | +32 |
+| Começa alto e continua alto, sem pausa | +18 | +19 |
+| Meio segundo mudo no começo | −28 | −27 |
+| Frase longa em vídeo de som fraco (ganho de pôr a frase) | +41 | +34 |
+| Frase longa em vídeo de cenário vazio (ganho) | +34 | +37 |
+| Frase longa em vídeo que já tem conflito (ganho) | +25 | +20 |
+
+- **O 1º segundo do som decide.** Só ele já acerta 70% de quem segura; cada um dos outros segundos, de 56% a 59%.
+- **Briga pesa mais que qualquer outra relação entre personagens** (0,65 nas duas bases; no nosso Instagram, +0,35 com as views). Quem briga importa menos, mas "professor e aluno discutindo" é a melhor combinação (0,68 e 0,68; no nosso Instagram, +0,32).
+- **Temas que seguram:** castigo injusto (0,69 e 0,70), truque revelado (0,67 e 0,65), ser julgado pelos outros (0,64 e 0,65), perder uma aposta (0,65 e 0,63), tradição estranha (0,62 e 0,61), recusar algo (0,62 e 0,62).
+- **Carinho solta:** mãe e filho abraçados, casal junto, alguém observando de longe (0,35 a 0,38).
+- **Batida:** pouca ou muita segura; meio-termo solta. Som reto, sem acento nenhum, solta (−15 e −16).
+- **Vídeo mudo sem frase é o pior** (−29 e −28). A frase resgata (+5 e +1).
+- O formato da curva de movimento e de luz não diz nada; só importa ter arranque e parada.
+- 0,50 = não diz nada; acima, segura; abaixo, solta. 369 situações e 121 grupos visuais testados; os dois mapas batem entre as bases em 0,94 e 0,79.
+
 ## Seis receitas, para não repetir sempre a mesma
 Achadas numa metade da base; os números são da outra parte, que não entrou na busca. Última coluna: os vídeos novos do PC.
 

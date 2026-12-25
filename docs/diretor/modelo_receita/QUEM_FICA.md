@@ -62,6 +62,8 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
 - **Quase gêmeos:** mesmo assunto e visual, resultado oposto. O que muda é a frase na tela e o som.
 - A avó: frase com família segura 55% contra 32%, mas em poucos vídeos, e não se sustenta sozinha.
 
+- **Terceira rodada:** curvas legíveis (EBM) acertam 78,0% nos vídeos do PC, contra 73,7% da conta simples de 13 itens. Pares, formas de curva de som, pedaço por pedaço do tempo, assuntos das frases e situações humanas: o que resistiu está em "Relações novas" do `PADRAO.md`. Códigos: relacoes2.py, relacoes3.py, som_novo.py.
+
 Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.
 
 ## Próximo
