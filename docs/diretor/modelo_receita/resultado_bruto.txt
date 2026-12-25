@@ -1,0 +1,18 @@
+92103 313 teste apos corte 27906
+desvio y 0.5003031619897865
+1 duracao, hora, dia, intervalo {'spearman': 0.02, 'canais_positivos': 0.606, 'n_canais': 251, 'ganho_1de3': 0.012, 'ganho_top20': 0.036, 'erro_abs': 0.354, 'erro_abs_chute': 0.348}
+2 + titulo (contagens, gancho) {'spearman': 0.03, 'canais_positivos': 0.59, 'n_canais': 251, 'ganho_1de3': 0.012, 'ganho_top20': 0.015, 'erro_abs': 0.354, 'erro_abs_chute': 0.348}
+3 + sentido do titulo (embedding) {'spearman': 0.051, 'canais_positivos': 0.641, 'n_canais': 251, 'ganho_1de3': 0.039, 'ganho_top20': 0.046, 'erro_abs': 0.354, 'erro_abs_chute': 0.348}
+4 + fala, imagem e capa {'spearman': 0.056, 'canais_positivos': 0.657, 'n_canais': 251, 'ganho_1de3': 0.045, 'ganho_top20': 0.08, 'erro_abs': 0.354, 'erro_abs_chute': 0.348}
+canal novo, valor                 todos             canais 251 spearman 0.056 pos 0.66 ganho 1 de 3 (%) [5.0, 3.0, 7.1] acerto top20: melhores 0.214 piores 0.180 media 0.198
+canal novo, valor                 ciencia+animacao  canais  36 spearman 0.022 pos 0.58 ganho 1 de 3 (%) [0.4, -4.1, 5.3] acerto top20: melhores 0.198 piores 0.186 media 0.200
+canal novo, chance de estourar    todos             canais 251 spearman 0.039 pos 0.62 ganho 1 de 3 (%) [3.6, 1.4, 6.0] acerto top20: melhores 0.208 piores 0.185 media 0.198
+canal novo, chance de estourar    ciencia+animacao  canais  36 spearman 0.019 pos 0.61 ganho 1 de 3 (%) [3.5, -1.4, 8.6] acerto top20: melhores 0.196 piores 0.180 media 0.200
+canal novo, ordem                 todos             canais 251 spearman 0.048 pos 0.62 ganho 1 de 3 (%) [3.7, 1.6, 6.0] acerto top20: melhores 0.210 piores 0.184 media 0.198
+canal novo, ordem                 ciencia+animacao  canais  36 spearman 0.065 pos 0.69 ganho 1 de 3 (%) [4.5, 0.4, 8.3] acerto top20: melhores 0.212 piores 0.165 media 0.200
+so nicho, ordem                   todos             canais  36 spearman -0.023 pos 0.47 ganho 1 de 3 (%) [-3.8, -9.7, 3.2] acerto top20: melhores 0.186 piores 0.200 media 0.200
+so nicho, ordem                   ciencia+animacao  canais  36 spearman -0.023 pos 0.47 ganho 1 de 3 (%) [-3.8, -9.7, 3.2] acerto top20: melhores 0.186 piores 0.200 media 0.200
+sem imagem (so roteiro), ordem    todos             canais 251 spearman 0.039 pos 0.57 ganho 1 de 3 (%) [3.2, 1.0, 5.4] acerto top20: melhores 0.210 piores 0.185 media 0.198
+sem imagem (so roteiro), ordem    ciencia+animacao  canais  36 spearman 0.040 pos 0.61 ganho 1 de 3 (%) [1.0, -3.8, 5.3] acerto top20: melhores 0.195 piores 0.165 media 0.200
+canal conhecido, valor            todos             canais 251 spearman 0.128 pos 0.76 ganho 1 de 3 (%) [10.4, 7.7, 12.7] acerto top20: melhores 0.246 piores 0.154 media 0.198
+canal conhecido, valor            ciencia+animacao  canais  36 spearman 0.137 pos 0.75 ganho 1 de 3 (%) [9.4, 3.0, 16.6] acerto top20: melhores 0.225 piores 0.156 media 0.200

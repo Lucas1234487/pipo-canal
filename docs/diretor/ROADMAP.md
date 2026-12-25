@@ -19,4 +19,6 @@ Ideias aprovadas para depois. Nada daqui começa sem o Lucas pedir.
 - Popularidade é instável e o engajamento é mais previsível (Wu, Rizoiu e Xie, arXiv 1709.02541).
 - Regras da API do YouTube limitam guardar estatísticas e criar métricas próprias: ler antes de coletar por ela.
 
-**Primeiro passo, quando ele pedir:** baixar a base, treinar o modelo simples e comparar com o chute pela média em canais nunca vistos. Se não ganhar, parar. Se ganhar, dar nota aos ganchos antes de produzir.
+**Feito em 25/12/2026 (ele pediu às 14h04):** resultado em `modelo_receita/LEIA.md`. Modelo genérico quase não ganha em canal novo; com histórico do canal, cerca de +10%. Retomar com 150 a 200 vídeos nossos medidos.
+
+**Primeiro passo (concluído):** baixar a base, treinar o modelo simples e comparar com o chute pela média em canais nunca vistos. Se não ganhar, parar. Se ganhar, dar nota aos ganchos antes de produzir.
