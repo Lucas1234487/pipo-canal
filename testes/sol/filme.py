@@ -68,7 +68,7 @@ class Filme(Quadro):
             if f > .5:
                 u = (f - .5) / .5; m = int(R * .4); x0, y0 = max(0, int(cx) - m), max(0, int(cy) - m); x1, y1 = min(W, int(cx) + m), min(H, int(cy) + m)
                 if x1 > x0 and y1 > y0: D = np.hypot(s.XX[y0:y1, x0:x1] - cx, s.YY[y0:y1, x0:x1] - cy) / R; L[y0:y1, x0:x1] += ((np.exp(-(D / .06) ** 2) * (1 - u) ** 2 * 1.3 + np.exp(-((D - .34 * u) / .014) ** 2) * (1 - u) ** 1.5 * .55) * (.6 + .5 * g))[..., None] * F3([1., .86, .58])
-        im = im * (1 - (k * np.clip((1.02 - d) * 30, 0, 1))[..., None] * F3([-.10, .16, .42])); return im * (1 - jan[..., None] * .95) + (fu * 1.35 + L) * jan[..., None]
+        return im * (1 - jan[..., None] * .95) + (fu * 1.35 + L) * jan[..., None]
     def fase_nuc(s, t): a = t - 6.1; return .45 * a + .085 * a * a
     def onda(s, im, t, sx, sy, z):
         """frente que dobra o espaço (efeito visual): lente em anel que nasce no Sol e abre"""
@@ -80,7 +80,7 @@ class Filme(Quadro):
         d = d * np.clip(np.minimum(np.minimum(s.XX, W - 1 - s.XX), np.minimum(s.YY, H - 1 - s.YY)) / 110, 0, 1)
         im = np.dstack([cv2.remap(im[..., k], np.float32(s.XX + X / r * d * e), np.float32(s.YY + Y / r * d * e), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) for k, e in enumerate((.94, 1., 1.07))]); return im * (1 + 1.6 * cr[..., None]) + cr[..., None] * F3([.30, .32, .36])
     def quadro(s, t):
-        t = t % DUR; e = roteiro(t); cam = e["cam"]; s.cam_ = CAMS[cam]; pr = lambda p: s.prv(np.asarray(p, float)[None])[0]; sx, sy, dz = pr((0, 0, 0)); fo = 960 / math.tan(math.radians(s.cam_["vert"] / 2)); R = e["R"] * fo / math.sqrt(max(1, dz ** 2 - e["R"] ** 2)); X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y); fx, fy, _ = pr(s.vz[0]); a, nev = s.nuv[0], np.clip(s.nuv[1] * 1.5 - .3, 0, 1); br, pt = e["br"], e["prata"]; nb = 1 - min(1, e["longe"] * 1.7) if t < 24.05 else 1 - min(1, e["longe"] * 1.2); fp = 2 * math.pi * t / DUR
+        t = t % DUR; e = roteiro(t); cam = e["cam"]; s.cam_ = CAMS[cam]; pr = lambda p: s.prv(np.asarray(p, float)[None])[0]; sx, sy, dz = pr((0, 0, 0)); fo = 960 / math.tan(math.radians(s.cam_["vert"] / 2)); R = e["R"] * fo / math.sqrt(max(1, dz ** 2 - e["R"] ** 2)); X, Y = s.XX - sx, s.YY - sy; r = np.hypot(X, Y); fx, fy, _ = pr(s.vz[0]); a, nev = s.nuv[0], np.clip(s.nuv[1] * 1.5 - .3, 0, 1); br, pt = e["br"], e["prata"]; nb = 1 - sv_(0, .20, e["longe"]); fp = 2 * math.pi * t / DUR
         im = s.cen.mean(2, keepdims=True) * .30 * (.25 + .75 * min(1, pt)) * nb; g = np.exp(-(((s.XX - fx + 60) / 560) ** 2 + ((s.YY - fy - 120) / 760) ** 2)) * (.45 + .75 * nev); im = im + (g * pt * nb)[..., None] * F3([.30, .325, .36])
         cor = np.float32([[1., .6, .24], [1., .73, .42], [.84, .90, 1.]]) * np.float32([[br * (1 if e["qu"] > -.3 else .8)], [e["ouro"]], [pt]]); pint = lambda v: (v[..., :3] @ cor) * F3([1., .97, .94])
         v = s.entre("pano", cam, t / DUR * 4 * NL, NL, True) if cam == "aberta" else s.entre("pano", cam, (t - 2.6) / DUR * 4 * NL, 56); al = v[..., 3:].clip(0, 1); im = im * (1 - al) + pint(v)
@@ -89,6 +89,7 @@ class Filme(Quadro):
         if e["dentro"] < 1 or True: im = s.pedras(im, t, pt) if e["dentro"] < .99 else im
         y0, y1 = max(0, int(sy - R)), min(H, int(sy + R) + 1); d_ = np.clip((R - r[y0:y1]) / 2, 0, 1)[..., None]; pre = im.copy(); s.sol(im, t, sx, sy, R, br, e["qu"]); q = im[y0:y1]; l = q.max(2, keepdims=True); q[:] = q * (1 - d_ + d_ * np.clip(l, .02, 9) ** .5) * (1 - d_ * (1 - min(1, br)) * .5); aperto = float(np.clip((1.12 - e["R"]) / .25, 0, 1)) * (e["solta"] < .05)
         if aperto > .02: luz = im - pre; T = s.tips(round(e["R"], 2)); T = T[T @ s.cam_["pos"] > .1 * e["R"] * np.linalg.norm(s.cam_["pos"])]; x0, y0, n, o = s.aperta(luz, sx, sy, R, s.prv(T)[:, :2] if len(T) else [], aperto); luz[y0:y0 + 2 * n, x0:x0 + 2 * n] = o; im = pre * (1 - np.clip((R - r) / 3, 0, 1))[..., None] + np.maximum(luz, 0)
+        qh = float(np.clip((e["qu"] - .3) / .7, 0, 1)); im = im * (1 - qh * np.clip((R - r) / 3 + .5, 0, 1)[..., None] * F3([-.08, .15, .40])) if qh > 0 else im
         if e["dentro"] > 0: im = s.nucleo(im, t, sx, sy, R, e["dentro"])
         k = ma * (.72 if e["dentro"] > .5 else 1.); im = im * (1 - k) + (mc + (gl * (.12 + .30 * nev) * br)[..., None] * F3([1., .56, .22]) * .12) * k
         hz = np.clip((s.YY - 1080) / 700, 0, 1) ** 1.2 * (.25 + .9 * nev); im = im * (1 - .55 * hz[..., None]) + hz[..., None] * F3([.085, .070, .058]) * min(1, pt) * nb
@@ -101,7 +102,7 @@ class Filme(Quadro):
         if cam == "aberta" and e["longe"] <= 0: M = np.float32([[z, 0, sx - z * sx + ox], [0, z, sy - z * sy + oy]]); im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); qx, qy = sx, sy
         elif cam == "perto": M = np.float32([[z, 0, px - z * sx + ox], [0, z, py - z * sy + oy]]) if t >= 5.5 else np.float32([[z, 0, sx - z * sx + ox], [0, z, sy - z * sy + oy]]); im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); qx, qy = M[0, 0] * sx + M[0, 2], M[1, 1] * sy + M[1, 2]
         else:
-            k = min(1, e["longe"]); qx, qy = sx + (540 - sx) * k, sy + (760 - sy) * k; z = e["z"]; M = np.float32([[z, 0, qx - z * sx], [0, z, qy - z * sy]]); some = 1 - sv_(.42, 1., np.hypot((s.XX - 540) / 600, (s.YY - 1000) / 1050)); mk = sv_(0, .25, k); peq = cv2.warpAffine(cv2.GaussianBlur(im, (0, 0), .45 / z) if z < .7 else im, M, (W, H), flags=cv2.INTER_LINEAR); ms = cv2.warpAffine(np.float32(some * mk + (1 - mk)), M, (W, H), flags=cv2.INTER_LINEAR); fundo = s.cen * .55 * k; im = fundo * (1 - ms[..., None]) + peq * ms[..., None] * (1 + .6 * k); s.irmas(im, t, k, qx, qy)
+            k = min(1, e["longe"]); qx, qy = sx + (540 - sx) * k, sy + (760 - sy) * k; z = e["z"]; M = np.float32([[z, 0, qx - z * sx], [0, z, qy - z * sy]]); some = 1 - sv_(.42, 1., np.hypot((s.XX - 540) / 600, (s.YY - 1000) / 1050)); mk = sv_(0, .018, k); peq = cv2.warpAffine(cv2.GaussianBlur(im, (0, 0), .45 / z) if z < .7 else im, M, (W, H), flags=cv2.INTER_LINEAR); ms = cv2.warpAffine(np.float32(some * mk + (1 - mk)), M, (W, H), flags=cv2.INTER_LINEAR); fundo = s.cen * .55 * k; im = fundo * (1 - ms[..., None]) + peq * ms[..., None] * (1 + .6 * k); s.irmas(im, t, k, qx, qy)
         im = s.onda(im, t, qx, qy, min(1., z)); s.sol_tela = (qx, qy); s.pipo(im, t, dict(fg=.1, fp=.6, br=min(1.25, .12 + br), vida=min(1, .15 + br), ceu=1.), *e["pipo"]); return s.revela(im, dict(bloom=1.05))
     def irmas(s, im, t, k, sx, sy):
         """a Terra, e a mesma disputa em outras estrelas"""
