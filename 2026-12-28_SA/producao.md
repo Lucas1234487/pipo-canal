@@ -6,3 +6,4 @@ voz.py -> som.py -> monta.py -> gera_meta.py. Temporários em /tmp/r28.
 - Depois de gerar os dois upload.mp4, rode gera_meta.py (grava o sha256).
 - Versão A = frase do padrão; versão B (pasta 2026-12-28_SB) = título curto. O resto é igual.
 - vo() e neto() aceitam as duas poses (copo na boca, chinelo erguido): servem para outros vídeos com os mesmos personagens.
+- Vozes: o Lucas não gostou das vozes da vó e do neto (tom alterado). Nos próximos, só o narrador fala; personagem reage sem voz.
