@@ -6,7 +6,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from multiprocessing import Pool
 cv2.setNumThreads(1); Image.MAX_IMAGE_PIXELS=None
 from roteiro_fonte import CENAS,CAPS
-B='/tmp/ld30'; S=B+'/mid/src'; SEG=B+'/seg'; CE=B+'/cena'; os.makedirs(SEG,exist_ok=True); W,H,FPS=1920,1080,30; XF=10
+B='/tmp/ld30'; S=B+'/mid/src'; SEG=B+'/seg'; CE=B+'/cena'; os.makedirs(SEG,exist_ok=True); W,H,FPS=1920,1080,30; XF=6
 ns={}; exec(open(WD+'/edl.py').read(),ns); EDL=ns['EDL']
 T=json.load(open(B+'/work/timing.json')); R=json.load(open(WD+'/roteiro.json')); L=T['lines']; RL=R['lines']; N=len(L); FB=bool(os.environ.get('FB'))
 if FB: RL[-1]=dict(RL[-1],text=R['fala_fb']); L[-1]=dict(T['fb'],start=L[-1]['start'],i=N-1)
