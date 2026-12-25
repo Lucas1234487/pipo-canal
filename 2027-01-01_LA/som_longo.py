@@ -1,5 +1,6 @@
 # Som do longo: voz + trilha original por capitulo + efeitos ligados a imagem. python3 som_longo.py -> /tmp/la01/mix_pt.wav, mix_fb.wav, mix_en.wav (-14 LUFS)
 import os,sys,json,subprocess,types
+if len(sys.argv)>1: sys.argv_lg=tuple(sys.argv[1].split(','))
 os.environ['LONGO16']='1'; P0=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,P0)
 todo=open(P0+'/som.py').read(); src=todo.split("SIL=[]; F=0")[0]+'\n'+next(l for l in todo.split('\n') if l.startswith('def ler(p)'))+'\n'+'def nivel'+todo.split('def nivel',1)[1].split('FL=K.falas')[0]; sys.argv=['som','tapa']; exec(src,globals()); sys.argv=['x','n']
 import longo as G
@@ -111,8 +112,8 @@ def fecho_en():
     y=[ingles(t,j) for t,j in zip(("If you liked it, hit like.","Follow PipoPop.","And tell us:","Which word will you change?"),J)]; ce.falas=[(a,v.astype(float),c) for (a,_,c),v in zip(ce.falas,y)]; ce.ps=[(ps[i][0],ps[i][0]+len(y[i])/SR) for i in range(4)]; SM.mixa(ce,o); return o
 def grava(x,p): subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-c:a','pcm_s16le',p],input=x.astype(np.float32).tobytes(),check=True)
 def limita(x,l): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'aresample=192000,alimiter=limit={l}:level=0:attack=2:release=70,aresample={SR}','-f','f32le','-'],input=x.astype(np.float32).tobytes(),capture_output=True).stdout,np.float32).reshape(-1,2)
-_s=sys.modules.pop('som',None)
-for lg in('pt','en'):
+_s=[sys.modules.pop(x,None) for x in('som','voz')]
+for lg in(sys.argv_lg if hasattr(sys,'argv_lg') else ('pt','en')):
     V=np.zeros(n); ap=[]
     for i in range(G.NL):
         s=L[i]['start']; prox=(L[i+1]['start'] if i+1<G.NL else FIMC)
