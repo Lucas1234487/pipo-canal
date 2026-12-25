@@ -1,23 +1,47 @@
 {
  "aprovado": "Lucas, 24/12 22h56 e 23h00: não gostou do visual, manter como teste",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2026-12-30T12:07:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "BzpPP0vLuSo",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-25T08:30-03:00",
+  "link": "https://youtu.be/BzpPP0vLuSo"
  },
  "instagram": {
   "via": "pendente_api",
   "horario": "2026-12-30T12:07:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_K1'"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-30T12:07:00-03:00",
-  "video": "upload_fb_hd.mp4"
+  "video": "upload_fb_hd.mp4",
+  "id": "1228620073060798",
+  "status": "agendado",
+  "subido_em": "2026-12-25T08:30-03:00",
+  "link": "https://www.facebook.com/reel/1228620073060798"
  },
  "obs": "1080x1920; ligados ao longo 2026-12-30_LD; YouTube: vídeo relacionado só depois das 11h de 30/12 (o seletor só lista vídeo público); Facebook: link do longo no Facebook na 1ª linha e no 1º comentário; Instagram: vincular o reel pelo celular",
  "faixa_en": {
   "publicada": false,
   "motivo": "subir no Studio depois de publicar"
- }
+ },
+ "ig_fb": {
+  "publicado": false,
+  "horario": "2026-12-30T12:07:00-03:00",
+  "facebook": "1228620073060798",
+  "facebook_via": "api_meta agendado",
+  "instagram": "reservado: tarefa do Windows publica em 30/12 12:07",
+  "instagram_via": "tarefa_windows"
+ },
+ "related_video": "N1Tw-htOQq8",
+ "video_relacionado": {
+  "id": "N1Tw-htOQq8",
+  "feito": false,
+  "obs": "no Studio, depois das 11h de 30/12"
+ },
+ "upload_sha256": "5858b97f97a469495ef4942bf5c3b7e0ec4a07e561bdc6db582263bb9c80de60"
 }
