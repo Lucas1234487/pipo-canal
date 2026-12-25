@@ -1,0 +1,7 @@
+import pickle,glob; from formula import *; from collections import defaultdict
+v,y,s,c,f,w=carrega(); te=s=='test'; tr=np.where(~te)[0]; ts=np.where(te)[0]; L=[q for p in glob.glob('/tmp/ml/gp/hiper[0-9].pkl') for q in pickle.load(open(p,'rb'))]; L.sort(key=lambda q:-q[0]); e=y[ts]!=1; T_=lambda p:f'{spearmanr(p,y[ts])[0]:.3f} acerta {AUC(y[ts][e]==2,p[e]):.3f}'
+print(len(L),'configuracoes testadas'); D=defaultdict(list); [D[(q[1]['m'],q[1]['a'])].append(q) for q in L]; print('melhor de cada jeito (escolhida na validacao) -> PROVA'); [print(f'  {k[0]:7s} {k[1]:11s} n {len(q):3d} | validacao {q[0][0]:.3f} mediana {np.median([z[0] for z in q]):.3f} | PROVA {T_(q[0][3])}') for k,q in sorted(D.items(),key=lambda t:-t[1][0][0])]
+for n in(1,5,15,40): print(f'media das {n:2d} melhores: validacao {spearmanr(np.mean([q[2] for q in L[:n]],0),y[tr])[0]:.3f} PROVA {T_(np.mean([q[3] for q in L[:n]],0))}')
+sel=[L[0]]; cur=L[0][2].copy()
+for _ in range(14): j=max(range(min(150,len(L))),key=lambda j:spearmanr(cur+L[j][2],y[tr])[0]); sel.append(L[j]); cur=cur+L[j][2]
+print('time montado um a um:',f'validacao {spearmanr(cur,y[tr])[0]:.3f} PROVA {T_(np.sum([q[3] for q in sel],0))}','|',', '.join(q[1]['a'] for q in sel)); top=L[:40]; print('peso medio dos grupos nas 40 melhores:',{k:round(np.mean([q[1]['g'][k] for q in top]),2) for k in top[0][1]['g']},'| em todas:',{k:round(np.mean([q[1]['g'][k] for q in L]),2) for k in top[0][1]['g']})

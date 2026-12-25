@@ -53,7 +53,17 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
 - Os 4 que menos fizeram pular (03/12 H, 10/12 C, 01/12 H, 21/12 H, de 18,7% a 25,5%) têm manchete de situação ou pergunta e personagem reagindo. Mas vários medianos também têm manchete: ajuda, não garante.
 - Os 8 shorts de 27 a 31/12 começam sem manchete de situação: número, palavra solta ou nada. Previsão registrada antes de publicar em `previsao_2026-12-25.json`.
 
+## Segunda rodada (25/12, fim da tarde): 3.081 vídeos, todos com o texto lido
+- **Fórmulas inventadas pelo computador:** 17 milhões testadas em seis famílias. Prova (correlação): só somas 0,38; × e ÷ 0,33; tangente, seno e sino 0,41; "se, maior, menor" 0,39; primos e quebrados 0,34; tudo liberado 0,41. Mesmo podendo tudo, a evolução escolheu quase só soma e subtração. Não existe fórmula mágica: cada item soma um pouco.
+- **Primos, razão áurea, resto de divisão, letras em número primo:** nada (entre 0,46 e 0,54; sorte = 0,50).
+- **O jeito do som** foi a novidade que mais resistiu: começar forte e baixar.
+- **258 cenas testadas:** segura conflito, emoção de personagem, meme com legenda, escola, algo prestes a acontecer. Solta cenário sem ninguém, fundo liso, imagem antiga, fogos, vista de cima.
+- **Quase gêmeos:** mesmo assunto e visual, resultado oposto. O que muda é a frase na tela e o som.
+- A avó: frase com família segura 55% contra 32%, mas em poucos vídeos, e não se sustenta sozinha.
+
+Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.
+
 ## Próximo
 1. Juntar a leitura do PC (dezenas de milhares de vídeos) e refazer tudo.
-2. Fechar vários padrões, com número de cada um.
-3. Só depois, o fluxo de criação e o teste com vídeos novos.
+2. Confirmar os 8 itens e as 6 receitas do `PADRAO.md` nos vídeos do PC, que são de outra parte da base.
+3. Teste com os vídeos novos e, depois, o fluxo de criação.

@@ -1,0 +1,7 @@
+import io,contextlib
+with contextlib.redirect_stdout(io.StringIO()): from receitas2 import *
+np_=np.array([len(q) for q in wd]); r3=lambda k:f'{(y[k]==2).mean()*100:3.0f}/{(y[k]==0).mean()*100:3.0f} (n {k.sum()})' if k.sum() else '-'
+FT=np.array([feat(b)[0] if False else [np.nan]*14 for b in []]) if False else le_ocr(v); print('PALAVRAS na tela no 1o quadro: '+' | '.join(f'{a}-{b}: {r3(lid&F0&(np_>=a)&(np_<=b))}' for a,b in((1,2),(3,4),(5,6),(7,9),(10,13),(14,20),(21,99)))); sit=B['frase com quando/POV/se']|B['frase fala com voce']
+print('  so frases de situacao ou com voce: '+' | '.join(f'{a}-{b}: {r3(lid&F0&sit&(np_>=a)&(np_<=b))}' for a,b in((1,5),(6,9),(10,13),(14,20),(21,99))))
+q=lid&F0&(np_>=6); print('com 6+ palavras: fica 3 s',r3(q&(FT[:,6]>0)),'| some antes',r3(q&(FT[:,6]==0)),'| no alto',r3(q&(FT[:,5]<.4)),'meio',r3(q&(FT[:,5]>=.4)&(FT[:,5]<.6)),'embaixo',r3(q&(FT[:,5]>=.6))); print('altura da letra (fracao da tela), 6+ palavras: '+' | '.join(f'{a}-{b}: {r3(q&(FT[:,3]>=a)&(FT[:,3]<b))}' for a,b in((0,.02),(.02,.03),(.03,.045),(.045,.07),(.07,1))),'| linhas: '+' | '.join(f'{a}-{b}: {r3(q&(FT[:,2]>=a)&(FT[:,2]<=b))}' for a,b in((1,1),(2,2),(3,3),(4,5),(6,30))))
+print('comeca com numero',r3(q&np.array([bool(re.match(r'\W*\d',t)) for t in T])),'| situacao + conflito + maos ou som forte',r3(lid&sit&(XV[:,0]>0)&(XV[:,10]>0)),'| situacao ou voce + sem cenario',r3(lid&sit&(XV[:,5]>0)),'| nada disso (sem frase, com cenario)',r3(lid&~F0&(XV[:,5]==0)))
