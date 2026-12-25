@@ -30,32 +30,37 @@ BONS = (1109, 73, 2253, 807, 958, 1259)   # onde a borda real tem proeminências
 class Serafim:
     def __init__(s, ruido, dados="/tmp/sol"):
         s.pm = np.load(dados + "/prom.npy", mmap_mode="r"); s.ru = ruido; g = np.random.default_rng(6); s.pen = []
-        for asa, (n, comp, lar) in dict(abre=(7, 3.5, .62), sobe=(4, 1.9, .36), cobre=(4, 2.5, .50)).items():
-            for x in (-1, 1): s.pen += [dict(asa=asa, x=x, s=(i + .5) / n, L=comp * g.uniform(.8, 1.15), w=lar * g.uniform(.8, 1.2), f=g.uniform(0, 6.28), k=int(BONS[g.integers(6)] * 4096 / 2400), sem=g.uniform(0, 900), cur=g.uniform(.25, .6)) for i in range(n)]
+        for asa, (n, comp, lar) in dict(abre=(11, 1.75, .185), sobe=(7, 1.15, .135), cobre=(8, 1.05, .13)).items():   # penas longas e, por cima da raiz delas, uma fila curta e o osso aceso
+            for x in (-1, 1):
+                for fila, m, kc, kl in ((0, n, 1., 1.), (1, n - 2, .46, 1.05), (2, 1, 1., 1.)): s.pen += [dict(asa=asa, x=x, fila=fila, s=(i + .5) / m, L=comp * kc * g.uniform(.93, 1.06), w=lar * kl * g.uniform(.92, 1.08), f=g.uniform(0, 6.28), k=int(BONS[g.integers(6)] * 4096 / 2400), sem=g.uniform(0, 900), cur=g.uniform(.10, .20)) for i in range(m)]
         s.ol = []
         for i, (R, n, S) in enumerate(((1.06, 26, .105), (.78, 19, .09), (.50, 13, .08))): s.ol += [dict(r=i, R=R, a=2 * math.pi * (j + g.uniform(-.2, .2)) / n, S=S * g.uniform(.75, 1.45), o=g.random(), f=g.uniform(0, 6.28)) for j in range(n)]
     def penas(s, C, t, infla, bate):
         """linha de centro, largura e frente de cada labareda. infla 0..1 abre as asas"""
         for p in s.pen:
-            x = p["x"]; e = lambda *q: [C + V(x * a, b, c) for a, b, c in q]; a = infla; u = p["s"]
-            if p["asa"] == "abre": osso = e((.3, 0, -.7), (1.6, 1.0 + .7 * a, -1.), (3.0, 1.0 + 1.3 * a, -.9), (4.2 + .9 * a, .2 + 1.2 * a, -.5)); d = un(V(x * (.35 + .8 * u), -1 + .75 * u * (.4 + a), .1))
-            elif p["asa"] == "sobe": osso = e((.15, .2, -.3), (1.5, .1, -.2), (2.3, .5 + .4 * a, -.3), (2.2, 1.0 + .55 * a, -.4)); d = un(V(x * (.85 - 1.05 * u), .25 + .8 * u, 0))
-            else: osso = e((.5, .5, .7), (1.5 + .3 * a, .6, .9), (1.8 + .5 * a, -.6, 1.), (1.2 + .5 * a, -1.7, 1.)); d = un(V(x * (.45 - .75 * u), -.9, .1))
-            b = bez(osso, u)[0]; k = np.linspace(0, 1, 34); lat = un(np.cross(V(0, 0, 1), d)) * x; L = p["L"] * (.72 + .33 * a) * (1 + .03 * math.sin(t + p["f"])); sw = .10 * np.sin(2.6 * k - 2 * t + p["f"]) * k
-            c = b + np.outer(k * L, d) + np.outer((k ** 2 * p["cur"] + sw) * L * .55, lat) + np.outer(k ** 2.4 * L * .10, V(0, -1, 0) if p["asa"] != "sobe" else V(0, .3, 0)) + np.outer(np.sin(np.pi * k) * .25, V(0, 0, 1)); yield p, c, lat, p["w"] * (.45 + 1.0 * np.sin(np.pi * np.clip(k * .8 + .10, 0, 1)) ** .8) * (.8 + .3 * a)
+            x = p["x"]; e = lambda *q: [C + V(x * a, b, c) for a, b, c in q]; a = infla; u = p["s"]; y = .06 * math.sin(t * 2)
+            if p["asa"] == "abre": osso = e((.25, .1, -.6), (.9 + .2 * a, .7 + .9 * a + y, -.8), (1.7 + .5 * a, .55 + 1.0 * a + y, -.8), (2.0 + .75 * a, .1 + .75 * a, -.6)); an = -84 + (30 + 66 * a) * u ** 1.05 + 8 * a; pl = .72 + .50 * math.sin(math.pi * (.25 + .5 * u))
+            elif p["asa"] == "sobe": osso = e((.15, .15, .1), (.9, -.05, .3), (1.45, .05 + .2 * a, .3), (1.45, .55 + .45 * a, .1)); an = 45 + (62 + 22 * a) * u + 12 * a; pl = .65 + .5 * u
+            else: osso = e((.45, .30, .8), (.85 + .35 * a, .30, .9), (1.10 + .45 * a, -.10, .9), (1.0 + .5 * a, -.65, .9)); an = -78 - 40 * u * (1 - .55 * a) + 14 * a; pl = .75 + .45 * math.sin(math.pi * u)
+            k = np.linspace(0, 1, 64)
+            if p["fila"] == 2: c = bez(osso, k); tg = un(np.gradient(c, axis=0)); lat = un(np.cross(V(0, 0, 1), tg)) * x; yield p, c + V(0, 0, .12), lat, p["w"] * .62 * np.sin(np.pi * np.clip(k * .92 + .06, 0, 1)) ** .5; continue
+            b = bez(osso, .06 + .92 * u)[0]; an = math.radians(an); d = V(x * math.cos(an), math.sin(an), 0); lat = un(np.cross(V(0, 0, 1), d)) * x; L = p["L"] * pl * (.80 + .22 * a) * (1 + .02 * math.sin(t + p["f"])); sw = .035 * np.sin(2.2 * k - 2 * t + 3 * u) * k; sg = -1 if p["asa"] != "sobe" else 1
+            c = b + np.outer(k * L, d) + np.outer((sg * k ** 2 * p["cur"] + sw) * L, lat) + np.outer(np.sin(np.pi * k) * .10 + .02 * p["fila"] - .012 * (u * 11 % 2), V(0, 0, 1)); yield p, c, lat, p["w"] * (.62 + .55 * np.sin(np.pi * np.clip(k, 0, .62) / 1.24)) * np.sqrt(np.clip(1 - np.clip((k - .70) / .30, 0, 1) ** 2, 0, 1)) * (.88 + .22 * a) + 1e-3
     def asas(s, pr, C, t, infla=1., forca=1., bate=0., solz=None):
         """camada em meia resolução: cor (já com a transparência) e transparência"""
-        w, h = 540, 960; I = np.zeros((h, w, 3), np.float32); Al = np.zeros((h, w), np.float32); T = grade(34, 7); U = np.tile(np.linspace(-1, 1, 7), 34); K = np.repeat(np.linspace(0, 1, 34), 7); fr = (t / (2 * math.pi) * 24) % 72; i0 = int(fr); f = fr - i0; L = []
-        for p, c, lat, la in s.penas(C, t, infla, bate): P = c[:, None] + (la[:, None] * np.linspace(-1, 1, 7))[..., None] * lat; q = pr(P.reshape(-1, 3)); q[:, :2] /= 2; L.append((q[:, 2].mean(), p, q))
-        for _, p, q in sorted(L, key=lambda z: -z[0]):
+        w, h = 540, 960; I = np.zeros((h, w, 3), np.float32); Al = np.zeros((h, w), np.float32); T = grade(64, 7); U = np.tile(np.linspace(-1, 1, 7), 64); K = np.repeat(np.linspace(0, 1, 64), 7); fr = (t / (2 * math.pi) * 24) % 72; i0 = int(fr); f = fr - i0; L = []
+        for p, c, lat, la in s.penas(C, t, infla, bate): P = c[:, None] + (la[:, None] * np.linspace(-1, 1, 7))[..., None] * lat.reshape(-1, 1, 3); q = pr(P.reshape(-1, 3)); q[:, :2] /= 2; L.append((q[:, 2].mean(), p, q))
+        for _, p, q in sorted(L, key=lambda z: ({"abre": 0, "sobe": 1, "cobre": 2}[z[1]["asa"]], z[1]["fila"], z[1]["s"])):
             x0, y0 = np.maximum(np.floor(q[:, :2].min(0)), 0).astype(int); x1, y1 = np.minimum(np.ceil(q[:, :2].max(0)) + 1, (w, h)).astype(int)
             if x1 - x0 < 3 or y1 - y0 < 3: continue
             q = q - (x0, y0, 0); O = np.zeros((y1 - y0, x1 - x0, 2)); zb = np.full(O.shape[:2], 1e9); pinta(q, np.stack([U, K], 1), T, O.shape[1], O.shape[0], zb, O); m = zb < 1e8; u, v = F3(O[..., 0]), F3(O[..., 1])
             if solz is not None: m &= ~solz(zb, x0, y0)
             sm = p["sem"]; n1 = s.ru(1, u * 60 + sm, v * 170 - t * 40.7 * 4 + sm) ; n2 = s.ru(2, u * 110 + 170 * n1 + 40 * np.sin(5 * v + sm) + sm, v * 95 - t * 40.7 * 6 + 110 * n1); n3 = s.ru(3, u * 130 + 210 * n2 + sm, v * 60 + 120 * n1 - t * 40.7 * 8); fib = np.clip(1 - np.abs(n2 - .5) * 6.5, 0, 1) ** 2 * .75 + np.clip(1 - np.abs(n3 - .5) * 7, 0, 1) ** 2 * .45
-            mx, my = np.float32(p["k"] + (u + .25 * (n1 - .5)) * 105) % 4095, np.float32(3 + v.clip(0) ** .8 * 140 + 14 * (n1 - .5)).clip(0, 158); S = cv2.remap(np.asarray(s.pm[i0]), mx, my, cv2.INTER_LINEAR) * F3(1 - f) + cv2.remap(np.asarray(s.pm[(i0 + 1) % 72]), mx, my, cv2.INTER_LINEAR) * F3(f); S = S / 255.
-            rasga = np.abs(u) ** 2.6 * 1.05 + .55 * (n1 - .5) + v ** 3 * .55 * (.5 + n2); bd = np.exp(-((rasga - .74) / .085) ** 2) * (1 - v) ** .5; e = sv(1., .72, rasga) * sv(1., .72, v + .30 * (n2 - .5)) * sv(0, .05, v); x = e * (.04 + .26 * bd * (.35 + n2) + .52 * fib * (1 - .45 * v) + 1.7 * S ** 1.05 * (1 - .4 * v) + .34 * np.exp(-(v / .20) ** 2)) * (.75 + .5 * n1)
-            al = np.where(m, np.clip(e * (.34 + x * .6), 0, .9), 0); x = np.where(m, x, 0) * forca * dict(abre=.92, sobe=1.15, cobre=.80)[p["asa"]]; r = I[y0:y1, x0:x1]; r[:] = r * (1 - al[..., None]) + cor_fogo(x); r = Al[y0:y1, x0:x1]; r[:] = r + al * (1 - r)
+            mx, my = np.float32(p["k"] + (u + .25 * (n1 - .5)) * 60) % 4095, np.float32(3 + v.clip(0) ** .8 * 140 + 14 * (n1 - .5)).clip(0, 158); S = cv2.remap(np.asarray(s.pm[i0]), mx, my, cv2.INTER_LINEAR) * F3(1 - f) + cv2.remap(np.asarray(s.pm[(i0 + 1) % 72]), mx, my, cv2.INTER_LINEAR) * F3(f); S = S / 255.
+            au = np.abs(u + .16 * (n1 - .5)); osso = p["fila"] == 2; e = sv(.94, .40, au) * (1 if osso else sv(0, .22 if p["fila"] == 0 else .12, v)) * sv(1.0, .90, v + .10 * (n2 - .5))
+            if osso: x = e * (.30 + .75 * fib + .8 * S) * (.8 + .4 * n1)
+            else: ha = np.exp(-(u / .075) ** 2) * (1 - v) ** .5; bo = np.exp(-((au - .80) / .10) ** 2); x = e * (.24 + .55 * ha + .20 * bo * (.4 + n2) + .75 * fib * (.4 + .6 * au) + 1.9 * S ** 1.05) * (.72 + .5 * np.exp(-(v / .30) ** 2)) * (.80 + .4 * n1) * (.86 + .22 * u * p["x"]) * (1.12 if p["fila"] else 1.)
+            al = np.where(m, np.clip(e * (.80 + x * .3), 0, .96), 0); x = np.where(m, x, 0) * forca * dict(abre=1.25, sobe=1.45, cobre=1.05)[p["asa"]]; r = I[y0:y1, x0:x1]; r[:] = r * (1 - al[..., None]) + cor_fogo(x); r = Al[y0:y1, x0:x1]; r[:] = r + al * (1 - r)
         return I, Al
     def aros(s, C, t):
         out = []

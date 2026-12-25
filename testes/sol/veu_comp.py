@@ -33,7 +33,7 @@ class Quadro(Comp):
         hz = np.clip((s.YY - 1080) / 700, 0, 1) ** 1.2 * (.25 + .9 * nev); im = im * (1 - .55 * hz[..., None]) + hz[..., None] * F3([.085, .070, .058])
         if not hasattr(s, "ser"): s.ser = Serafim(s.ru)
         dsol = np.linalg.norm(CAM["pos"]); solz = lambda zb, x, y: (np.hypot(s.xx[y:y + zb.shape[0], x:x + zb.shape[1]] * 2 - sx, s.yy[y:y + zb.shape[0], x:x + zb.shape[1]] * 2 - sy) < R) & (zb > dsol - .5)
-        w, al = s.ser.asas(s.prv, SER, 1., 1., .85, solz=solz); q = largo(cv2.resize(w, (270, 480), interpolation=cv2.INTER_AREA), 14); im += cv2.resize(q, (W, H), interpolation=cv2.INTER_CUBIC) * .25; im = im * (1 - cv2.resize(al, (W, H)))[..., None] + cv2.resize(w, (W, H), interpolation=cv2.INTER_CUBIC).clip(0)
+        w, al = s.ser.asas(s.prv, SER, 1., .8, .95, solz=solz); q = largo(cv2.resize(w, (270, 480), interpolation=cv2.INTER_AREA), 14); im += cv2.resize(q, (W, H), interpolation=cv2.INTER_CUBIC) * .55; im = im * (1 - cv2.resize(al, (W, H)))[..., None] + cv2.resize(w, (W, H), interpolation=cv2.INTER_CUBIC).clip(0)
         w, al = s.ser.rodas(s.prv, SER, 1., .7, .16, pos=CAM["pos"]); im = im * (1 - al)[..., None] + w
         # primeiro plano: bruma escura embaixo, e a Pipo, quase um ponto
         hz = np.clip((s.YY - 1560) / 360, 0, 1) ** 1.5 * (.6 + .5 * a); im = im * (1 - hz.clip(0, .93)[..., None]); s.sol_tela = (sx, sy); s.pipo(im, 3., dict(fg=.1, fp=.7, br=1.25, vida=1., ceu=1.), 540, 1812, .058)
