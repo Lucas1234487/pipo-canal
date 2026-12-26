@@ -6,11 +6,15 @@ A parte trancada nao e aberta aqui."""
 import os,sys,time,json,pickle,argparse,itertools,traceback; os.environ.setdefault('OMP_NUM_THREADS','1'); os.environ.setdefault('XLA_FLAGS','--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1')
 import warnings; warnings.filterwarnings('ignore')
 from estouro_dados import *
-RES=cam(f'resultado_{ALVO}.json'); OOF=cam('oof' if ALVO=='estouro' else 'oof_'+ALVO); os.makedirs(OOF,exist_ok=True)
-def le(): 
-    try: return json.load(open(RES,encoding='utf-8'))
-    except Exception: return {}
-def grava(k,v): r=le(); r[k]=v; json.dump(r,open(RES+'.t','w',encoding='utf-8'),ensure_ascii=False,indent=0); os.replace(RES+'.t',RES)
+RES=cam(f'res_{ALVO}'); OOF=cam('oof' if ALVO=='estouro' else 'oof_'+ALVO); os.makedirs(OOF,exist_ok=True); os.makedirs(RES,exist_ok=True)
+def le():   # um arquivo por etapa: varios processos podem gravar sem se atropelar
+    o={}
+    for f in os.listdir(RES):
+        if f.endswith('.json'):
+            try: o[f[:-5]]=json.load(open(os.path.join(RES,f),encoding='utf-8'))
+            except Exception: pass
+    return o
+def grava(k,v): p=os.path.join(RES,k+'.json'); json.dump(v,open(p+'.t','w',encoding='utf-8'),ensure_ascii=False,default=lambda x:x.item() if hasattr(x,'item') else str(x)); os.replace(p+'.t',p)
 D=None
 def dados(seq=False):
     global D

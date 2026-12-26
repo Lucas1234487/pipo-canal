@@ -1,0 +1,10 @@
+[
+ {"id":"e01_base","o_que":"baixa a base publica e monta as caracteristicas","cmd":["estouro_busca.py","--processos","{N}","--so","nada"],"env":{"ALVO":"estouro"}},
+ {"id":"e02_neuronios","o_que":"o melhor neuronio para cada caracteristica, todas as combinacoes de grupos e os pares nao obvios","cmd":["estouro_busca.py","--processos","{N}","--so","neuronios,combos,pares"],"env":{"ALVO":"estouro"},"depois_de":["e01_base"]},
+ {"id":"e03_disputa","o_que":"16 familias de modelo, no todo e em cada grupo","cmd":["estouro_busca.py","--processos","{N}","--so","disputa,saidas"],"env":{"ALVO":"estouro"},"depois_de":["e01_base"]},
+ {"id":"e04_formulas","o_que":"formulas inventadas pelo computador","cmd":["estouro_busca.py","--processos","{N}","--so","formulas","--minutos","60"],"env":{"ALVO":"estouro"},"depois_de":["e02_neuronios"]},
+ {"id":"i01_base","o_que":"o mesmo para inscrito","cmd":["estouro_busca.py","--processos","{N}","--so","nada"],"env":{"ALVO":"inscrito"},"depois_de":["e01_base"]},
+ {"id":"i02_neuronios","cmd":["estouro_busca.py","--processos","{N}","--so","neuronios,combos,pares"],"env":{"ALVO":"inscrito"},"depois_de":["i01_base"]},
+ {"id":"i03_disputa","cmd":["estouro_busca.py","--processos","{N}","--so","disputa,saidas"],"env":{"ALVO":"inscrito"},"depois_de":["i01_base"]},
+ {"id":"i04_formulas","cmd":["estouro_busca.py","--processos","{N}","--so","formulas","--minutos","60"],"env":{"ALVO":"inscrito"},"depois_de":["i02_neuronios"]}
+]
