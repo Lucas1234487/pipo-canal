@@ -18,6 +18,7 @@ Base: TikTok, 315 mil vídeos de 2.583 canais. "Bombar" = passar de 3x o costume
 | V4 | **Vídeo longo também foge do meio** (acima de 3 min) | 1,16 | 1,09 ± 0,13, não conclui | 1,06 | 1,58 ± 0,37 | Kuaishou: 1,24 e 1,14 de 2 a 5 min; 1,73 e 1,85 acima de 5 min. YouTube: 1,24 ± 0,08 de 2 a 3 min |
 | V5 | **Embalo:** o próximo vídeo depois de um que passou de 10x | 2,01 | 1,72 ± 0,13 | 1,97 | não medido | YouTube: 1,30 ± 0,08 |
 | V6 | **Continuação rápida:** o próximo, em até 1 dia, no mesmo assunto do que bombou | 2,71 | 2,14 ± 0,30 | 2,14 (até 4 vídeos depois) | não medido | YouTube, título muito parecido: 1,46 |
+| V17 | **Repetir o que deu certo há pouco no canal** | 1,66 | 1,59 ± 0,06 | 1,59 | não medido | Kuaishou 1,16 |
 | V7 | **Responder comentário com vídeo** | 1,43 | 1,59 ± 0,17 | 1,62 | 1,35 | sem dado |
 | V8 | **História de casal na frase da tela** | 1,43 | 1,36 ± 0,14 | 1,88 | 1,52 | Kuaishou 1,08. YouTube não confirmou (0,75 ± 0,13) |
 | V9 | **Bebê, gravidez, criança** | 1,37 | 1,42 ± 0,19 | 1,55 | 1,48 | Kuaishou 1,22; YouTube 1,18 ± 0,11 |
@@ -36,6 +37,8 @@ Base: TikTok, 315 mil vídeos de 2.583 canais. "Bombar" = passar de 3x o costume
 | **Nada escrito**, nem na tela nem na legenda | 0,60 | 0,62 | Kuaishou 0,65 e 0,65 |
 | **15 a 20 s** (em português ou espanhol: 0,64) | 0,87 | 0,85 | Kuaishou, 20 a 30 s: 0,85. YouTube, 20 a 25 s: 0,94 |
 | **"Meu dia", rotina** | 0,59 | 0,62 | |
+| **Mesmo assunto de novo em 7 dias, sem ele ter bombado** | 0,87 | 0,87 | |
+| **Som que já foi mal no canal** | 0,85 | 0,73 | |
 | **Som que já está esfriando** | 0,90 | 0,88 | |
 | **Mudar de assunto nos 12 vídeos depois de um que bombou** (10x) | 0,88 | 0,77 | YouTube 1,08 ± 0,07: lá não derruba |
 
@@ -84,6 +87,37 @@ Base: Kuaishou (KuaiRand), 469 mil vídeos de 31.982 canais, com as seguidas med
 | **Aviso, "cuidado", em saúde** (a mais) | 0,78 | 0,82 ± 0,07 |
 
 Salvar anda junto com seguir (0,53); curtir (0,44) e mandar (0,34) também; terminar o vídeo não (0,00).
+
+## Para o vídeo longo do YouTube
+
+Base: YouNiverse (CC BY 4.0), 1,39 milhão de vídeos de mais de 1 minuto, de 5.694 canais em inglês com 10 mil a 300 mil inscritos, até 2019. Cada vídeo contra os 24 vizinhos do mesmo canal. É antiga e em inglês: serve para escolher o que testar.
+
+| # | Padrão | Achou | Conferiu |
+|---|---|---|---|
+| L1 | **"Como fazer" no título** (how to) | 1,55 | 1,64 ± 0,08 |
+| L2 | **Reação a alguma coisa** | 1,46 | 1,55 ± 0,23 |
+| L3 | **Lista** ("10 coisas", "5 motivos") | 1,27 | 1,40 ± 0,10 |
+| L4 | **Descrição longa** (mais de 1.000 letras) | 1,30 | 1,34 ± 0,04 |
+| L5 | **"O mais, o maior, o pior"** | 1,14 | 1,30 ± 0,06 |
+| L6 | **Tutorial e dica** | 1,32 | 1,30 ± 0,07 |
+| L7 | **Comparação** ("isso contra aquilo") | 1,19 | 1,20 ± 0,09 |
+| L8 | **15 etiquetas ou mais** | 1,12 | 1,18 ± 0,03 |
+| L9 | **Um pouco mais longo que o costume** (1,2 a 1,6x) | 1,13 | 1,14 ± 0,02 |
+| L10 | **Título mais comprido que o costume** (3 palavras a mais) | 1,11 | 1,12 ± 0,02 |
+
+| O que derruba | Achou | Conferiu |
+|---|---|---|
+| **"Parte 2", "episódio" no título** | 0,69 | 0,73 ± 0,05 |
+| **Data comemorativa** | 0,67 | 0,73 ± 0,06 |
+| **Bem mais curto que o costume** | 0,68 | 0,73 ± 0,03 |
+| **Sem etiquetas** | 0,69 | 0,63 ± 0,03 |
+| **Descrição de até 100 letras** | 0,78 | 0,76 ± 0,03 |
+| **Ao vivo** | 0,66 | 0,68 ± 0,08 |
+| **Mais de 1 hora** (30 a 60 min: 0,86) | 0,82 | 0,72 ± 0,08 |
+| **Dois vídeos no mesmo dia** | 0,87 | 0,86 ± 0,03 |
+| **Título mais curto que o costume** | 0,86 | 0,84 ± 0,02 |
+
+Etiqueta e descrição podem ser só sinal de capricho: quem se dedica mais num vídeo também preenche mais. Não é prova de que a etiqueta em si traga view.
 
 ## Views e inscrito puxam para lados diferentes
 O curtinho com muito texto traz view e pouco inscrito. O mais longo que o costume traz inscrito e, acima de 2 minutos, também traz view no Kuaishou e no YouTube. O pior dos dois mundos é o vídeo do meio, de 15 a 30 s.

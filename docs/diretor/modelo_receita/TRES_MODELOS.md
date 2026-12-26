@@ -33,6 +33,35 @@ Pedido do Lucas (26/12, 08h34 e 08h37): arquivar o modelo da abertura e rodar o 
 Só um grupo por vez, estouro: memória do canal 60,5%, tom da frase 58,0%, assunto 57,5%, estilo do texto 56,7%, tipo de frase 56,6%, hashtags 54,5%, o que está quente fora 53,7%, som 52,2%, hora e dia 52,2%, duração 52,1%.
 Só um grupo por vez, inscrito: memória do canal 65,9%, duração 59,0%, tom 54,3%, o que rende nos outros 53,5%.
 
+## Disputa completa no PC (26/12, 12h55): qual conta ganha em cada parte (views)
+170 disputas, 16 tipos de conta, em canais que não participaram.
+
+| Parte | Melhor conta | Acerto | Conta reta |
+|---|---|---|---|
+| Tudo junto | CatBoost que escolhe 1 entre 6 | 64,9% | 63,9% |
+| Memória do canal | LightGBM | 60,7% | 60,5% |
+| Tom da frase | LightGBM | 58,6% | 58,0% |
+| Assunto | Extra Trees | 58,4% | 57,5% |
+| Estilo do texto | LDA | 56,9% | 56,7% |
+| Tipo de frase | LDA e CatBoost | 56,8% | 56,6% |
+| Trama do texto | logística com curvas | 55,9% | 53,2% |
+| Hashtags | Extra Trees | 55,1% | 54,5% |
+| O que está quente fora | XGBoost | 54,3% | 53,6% |
+| Som | LDA | 52,5% | 52,2% |
+| Duração | CatBoost | 52,4% | 52,1% |
+| Hora e dia | logística | 52,4% | 52,2% |
+
+**Resposta na saída:** treinar para "3x ou mais" acerta 64,6%; para "10x", 63,6%. A melhor combinação (razão, 3x e curtida) dá 64,9%.
+
+## Real ou sorte (pedido do Lucas, 13h21)
+- **Entre contas sozinhas:** a margem da diferença é de ± 0,45 ponto. As de cima estão empatadas.
+- **Mistura:** escolhida em metade dos canais e medida na outra metade, +0,60 ± 0,28 ponto, melhor em 24 de 24 tentativas.
+- **Respostas embaralhadas:** a melhor de 61 contas chega a 51,3% na metade que escolheu e 49,9% na outra. É o teto da sorte.
+
+## Combinações (ideia do Lucas, 13h19)
+- **Cada conjunto na sua melhor ML, conta final por cima:** 64,5% com MLs simples em cada conjunto. Empata com a melhor sozinha. Falta a versão do PC, com as 170.
+- **Cada característica no seu melhor neurônio:** piora. Conta reta 64,0% vira 62,1%; LDA 64,4% vira 62,7%; LightGBM 64,6% vira 63,3%. Trocar só onde a curva ganha, ou somar em vez de trocar, também não passa do original (63,9% e 64,1%). Escolher 365 neurônios um por um traz muito falso positivo.
+
 ## Achados que passaram em canal que não participou da busca
 Vezes = chance contra a do próprio canal.
 
