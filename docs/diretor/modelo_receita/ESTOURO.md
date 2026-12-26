@@ -1,4 +1,6 @@
-# O que faz um canal pequeno estourar (26/12/2026)
+# O que faz um canal pequeno estourar: primeira leitura (26/12/2026)
+
+**Estado: em aberto.** Foram umas 30 características comparadas com contas simples. O Lucas pediu o processo inteiro de aprendizado antes de qualquer decisão (26/12, 08h34). Nada daqui muda a produção ainda.
 
 **Em uma linha:** a abertura leva o vídeo até a parede. Quem passa dela repete o assunto que já foi o melhor do canal, põe gente conhecida em cena (amigo, casal, família) e dá motivo para mandar para alguém. Ganhar inscrito é outro jogo: vídeo mais longo, que se salva e se comenta.
 
@@ -64,12 +66,8 @@ Quanto maior o estouro, mais envio por view: 0,24 por 100 no vídeo comum, 0,47 
 - Pedir para seguir não mudou nada (amostra pequena).
 - Nos nossos, os que mais deram inscrito explicam uma coisa que acontece com a pessoa: pernilongo no ouvido (5), Lua no horizonte (4), Midas (4), olho do dinossauro (4), sorvete na testa (4). Números pequenos.
 
-## 6. Proposta (espera o ok do Lucas)
-1. **Short de pico:** até 30 s, assunto que já foi dos melhores, frase de situação com alguém do lado ("quando seu amigo..."), "manda pra quem..." na tela e na legenda. Serve para furar a parede.
-2. **Short de inscrito:** 45 a 75 s, explica algo que acontece com a pessoa, termina com pergunta ou com algo para guardar. Leva ao longo.
-3. **Regra dos 20:** todo vídeo que passar de 1,5 vez a nossa mediana ganha de 2 a 3 continuações do mesmo assunto nos 20 seguintes.
-4. A abertura v1.3 continua valendo nos dois.
-5. Medir envio, salvo e inscrito por mil views em cada vídeo, além do pulo.
+## 6. O que falta antes de decidir
+Três modelos independentes: quem fica (fechado), estouro e inscrito. Os dois novos passam pela mesma régua do primeiro: centenas de características, disputa de famílias, busca de ajustes, fórmulas inventadas pelo computador e canais trancados para a prova final. O padrão de produção não muda: shorts primeiro, longo montado em volta deles, avulsos completando os dias.
 
 ## Limites
 - É relação dentro do canal, não prova de causa. TikTok e YouTube não são o Instagram, e as taxas de envio de lá costumam ser maiores.
