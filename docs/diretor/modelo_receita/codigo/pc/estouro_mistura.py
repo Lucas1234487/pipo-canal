@@ -3,14 +3,14 @@ import estouro_busca as EB
 from estouro_dados import *
 def notas(d):
     N,Z=[],[]
-    for f in sorted(os.listdir(EB.OOF)):
+    base=EB.OOF[:-len(os.environ.get('RODADA',''))] if os.environ.get('RODADA') else EB.OOF; pas=[(EB.OOF,'')]+([(base,'r1 ')] if base!=EB.OOF and os.path.isdir(base) else [])
+    for pasta,f,ant in [(q,x,a) for q,a in pas for x in sorted(os.listdir(q))]:
         if not f.endswith('.npy') or f.startswith('mistura'): continue
-        o=np.load(os.path.join(EB.OOF,f)).astype(np.float64)
+        o=np.load(os.path.join(pasta,f)).astype(np.float64)
         if o.shape!=(len(d.y),) or not np.isfinite(o).all(): continue
-        if f.startswith('saida_') and d.out_n[int(f[6:-4])] in('curtida',): pass
         m=o.reshape(-1,Q); m=m-m.mean(1,keepdims=True); s=m.std()
         if s<1e-9: continue
-        r=np.argsort(np.argsort(m,1),1)-2.5; v=par(m); sg=1. if v>=.5 else -1.; Z+=[sg*m/s]; N+=[f[:-4]]      # nota normalizada
+        r=np.argsort(np.argsort(m,1),1)-2.5; v=par(m); sg=1. if v>=.5 else -1.; Z+=[sg*m/s]; N+=[ant+f[:-4]]      # nota normalizada
     return N,np.array(Z)
 def ganha(S): return ((S[...,:1]>S[...,1:])+.5*(S[...,:1]==S[...,1:])).mean(-1)
 def escolhe(Z,q,passos=30,ini=5):

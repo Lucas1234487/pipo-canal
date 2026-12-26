@@ -17,7 +17,9 @@ class Dados:
     def __init__(s,grupos=None,prova=False,seq=False,estado=False):
         if ALVO in KUAI: X=s._kuai(grupos,prova)
         else: X=s._tiktok(grupos or GRUPOS,prova,estado)
-        s.gr=np.array(s.gr); s.grupos=list(dict.fromkeys(s.gr.tolist())); f=cam(sf(f'escala{"_e" if estado else ""}.npz')); parcial=grupos is not None and tuple(grupos)!=tuple(GRUPOS)
+        for g in [x for x in os.environ.get('EXTRA','').split(',') if x]:      # grupos da 2a rodada
+            if grupos is None or g in grupos: Z=np.load(cam(f'{g}_{ALVO}_{VER}.npy'),mmap_mode='r'); n=json.load(open(cam(f'{g}.json'),encoding='utf-8')); X=np.concatenate([X,np.asarray(Z[(s.k[:,None]*Q+np.arange(Q)[None]).ravel()],np.float32)],1); s.nomes+=n; s.gr+=[g]*len(n)
+        s.gr=np.array(s.gr); s.grupos=list(dict.fromkeys(s.gr.tolist())); f=cam(sf(f'escala{"_e" if estado else ""}{os.environ.get("RODADA","")}.npz')); parcial=grupos is not None and tuple(grupos)!=tuple(GRUPOS)
         if prova: Z=np.load(f); med,lo,hi,mu,sd=(Z[k] for k in('med','lo','hi','mu','sd'))
         else:
             med=np.nan_to_num(np.nanmedian(X,0)); lo,hi=np.nanpercentile(X,[.5,99.5],0); lo,hi=np.nan_to_num(lo),np.nan_to_num(hi); hi=np.where(hi>lo,hi,np.nanmax(np.nan_to_num(X),0)); X1=np.clip(np.where(np.isfinite(X),X,med),lo,np.where(hi>lo,hi,lo+1)); mu,sd=X1.mean(0),X1.std(0)+1e-6

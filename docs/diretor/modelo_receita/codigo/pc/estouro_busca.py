@@ -6,7 +6,7 @@ A parte trancada nao e aberta aqui."""
 import os,sys,time,json,pickle,argparse,itertools,traceback; os.environ.setdefault('OMP_NUM_THREADS','1'); os.environ.setdefault('XLA_FLAGS','--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1')
 import warnings; warnings.filterwarnings('ignore')
 from estouro_dados import *
-RES=cam(f'res_{ALVO}_{VER}'); OOF=cam(f'oof_{ALVO}_{VER}'); os.makedirs(OOF,exist_ok=True); os.makedirs(RES,exist_ok=True)
+RES=cam(f'res_{ALVO}_{VER}'+os.environ.get('RODADA','')); OOF=cam(f'oof_{ALVO}_{VER}'+os.environ.get('RODADA','')); os.makedirs(OOF,exist_ok=True); os.makedirs(RES,exist_ok=True)
 def le():   # um arquivo por etapa: varios processos podem gravar sem se atropelar
     o={}
     for f in os.listdir(RES):
