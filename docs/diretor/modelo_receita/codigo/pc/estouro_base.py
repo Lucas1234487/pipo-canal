@@ -4,6 +4,10 @@ So entra na conta o que dava para saber ANTES de postar: o resultado dos videos 
 import os,sys,re,json,time,pickle,hashlib,zlib,collections,urllib.request
 import numpy as np
 CASA=os.path.join(os.environ.get('PIPO_ML') or os.path.join(os.path.expanduser('~'),'pipo_ml'),'estouro'); os.makedirs(CASA,exist_ok=True); cam=lambda *p:os.path.join(CASA,*p); HF='https://huggingface.co/'; D0=np.datetime64('2024-06-01')
+def sem_pad(t):   # a versao nova do pacote tirou este comando
+    try: t.no_padding()
+    except AttributeError: pass
+uteis=lambda e:[i for i,m in zip(e.ids,e.attention_mask) if m]
 tem=lambda *n:all(os.path.exists(cam(x)) for x in n)
 def diz(*a): print(time.strftime('%H:%M:%S'),*a,flush=True)
 def baixa(u,p):
@@ -73,9 +77,9 @@ def passo_sentido():
         for i in W: t=(ST[i]+' . ' if ST[i] else '')+re.sub(r'#(\w+)',lambda m:'' if GEN.match(m[1]) else m[1],LK.sub(' ',D[i])); T.append(re.sub(r'\s+',' ',t.replace('\xa0',' ')).strip()[:300])
         u,inv=np.unique(np.array(T,dtype=object).astype(str),return_inverse=True); np.save(cam('W.npy'),W); np.save(cam('inv.npy'),inv.astype(np.int32)); pickle.dump(list(u),open(cam('u.pkl'),'wb'),4); diz(len(W),'videos,',len(u),'textos diferentes')
     import struct; from tokenizers import Tokenizer
-    R=HF+'minishlab/potion-multilingual-128M/resolve/main/'; baixa(R+'model.safetensors',cam('m2v.safetensors')); baixa(R+'tokenizer.json',cam('m2v_tok.json')); f=open(cam('m2v.safetensors'),'rb'); h=struct.unpack('<Q',f.read(8))[0]; j=json.loads(f.read(h))['embeddings']; f.close(); V=np.memmap(cam('m2v.safetensors'),np.float32,'r',8+h+j['data_offsets'][0],tuple(j['shape'])); t=Tokenizer.from_file(cam('m2v_tok.json')); t.no_padding(); t.enable_truncation(64); u=pickle.load(open(cam('u.pkl'),'rb')); n=len(u); X=np.zeros((n,256),np.float32)
+    R=HF+'minishlab/potion-multilingual-128M/resolve/main/'; baixa(R+'model.safetensors',cam('m2v.safetensors')); baixa(R+'tokenizer.json',cam('m2v_tok.json')); f=open(cam('m2v.safetensors'),'rb'); h=struct.unpack('<Q',f.read(8))[0]; j=json.loads(f.read(h))['embeddings']; f.close(); V=np.memmap(cam('m2v.safetensors'),np.float32,'r',8+h+j['data_offsets'][0],tuple(j['shape'])); t=Tokenizer.from_file(cam('m2v_tok.json')); sem_pad(t); t.enable_truncation(64); u=pickle.load(open(cam('u.pkl'),'rb')); n=len(u); X=np.zeros((n,256),np.float32)
     for k in range(0,n,20000):
-        q=t.encode_batch_fast(u[k:k+20000],add_special_tokens=False) if hasattr(t,'encode_batch_fast') else t.encode_batch(u[k:k+20000],add_special_tokens=False); I=[e.ids for e in q]; c=np.array([len(i) for i in I]); z=np.concatenate([np.array(i,np.int64) for i in I]) if c.sum() else np.zeros(0,np.int64); uu,iv=np.unique(z,return_inverse=True); M=np.asarray(V[uu]); s=np.zeros((len(I),256),np.float32); np.add.at(s,np.repeat(np.arange(len(I)),c),M[iv]); X[k:k+20000]=s/np.maximum(np.linalg.norm(s,axis=1,keepdims=True),1e-6)
+        q=t.encode_batch_fast(u[k:k+20000],add_special_tokens=False) if hasattr(t,'encode_batch_fast') else t.encode_batch(u[k:k+20000],add_special_tokens=False); I=[uteis(e) for e in q]; c=np.array([len(i) for i in I]); z=np.concatenate([np.array(i,np.int64) for i in I]) if c.sum() else np.zeros(0,np.int64); uu,iv=np.unique(z,return_inverse=True); M=np.asarray(V[uu]); s=np.zeros((len(I),256),np.float32); np.add.at(s,np.repeat(np.arange(len(I)),c),M[iv]); X[k:k+20000]=s/np.maximum(np.linalg.norm(s,axis=1,keepdims=True),1e-6)
     r=np.random.default_rng(0); q=X[r.choice(n,min(n,80000),replace=False)]; m=q.mean(0); w,v=np.linalg.eigh(np.cov((q-m).T)); v=v[:,::-1][:,:96].astype(np.float32); E=np.zeros((n,96),np.float16)
     for k in range(0,n,50000): z=(X[k:k+50000]-m)@v; E[k:k+50000]=z/np.maximum(np.linalg.norm(z,axis=1,keepdims=True),1e-6)
     np.save(cam('E96.npy'),E); diz('sentido pronto',E.shape,'explica',round(float(w[::-1][:96].sum()/w.sum()),2))
