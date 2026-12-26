@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26 17:36",
+ "quando": "2026-12-26 17:44",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -75,6 +75,15 @@
    "min": 30.4,
    "fim": "17:36",
    "log": "17:06:10 lendo KuaiRand-1K/data/video_features_basic_1k.csv 0.4 GB (demora alguns minutos)\n17:08:18 lendo KuaiRand-1K/data/video_features_statistic_1k.csv 3.4 GB (demora alguns minutos)\n17:20:43 numeros prontos 4371868 videos, id maior 4371899\n17:20:44 canais 111184 videos 2004552\n17:20:47 rede <HTTPError 500: 'INTERNAL SERVER ERROR'>\n17:22:49 categories 0.6 milhoes de linhas\n17:22:58 captions 0.9 milhoes de linhas\n17:25:13 categories 2.0 milhoes de linhas\n17:25:25 captions 2.4 milhoes de linhas\n17:27:37 captions 3.9 milhoes de linhas\n17:27:41 categories 3.5 milhoes de linhas\n17:29:11 legendas 0.859 com texto na capa 0.232\n17:29:45 assuntos 0.994\n17:29:55 pedacos de texto 33224256\n17:32:19 sentido pronto (2004552, 96)\n17:32:23 seguir mesas 16000 canais 10651\n17:32:41 grupo memo (96000, 28)\n17:32:59 grupo mundo (96000, 8)\n17:32:59 grupo assunto (96000, 90)\n17:32:59 grupo dur (96000, 13)\n17:32:59 grupo forma (96000, 25)\n17:33:01 grupo texto (96000, 79)\n17:33:01 grupo estilo (96000, 24)\n17:33:12 grupo trama (96000, 9)\n17:33:12 grupo sentido (96000, 40)\n17:33:59 tom 1 de 10\n17:34:32 tom 2 de 10\n17:35:18 tom 3 de 10\n17:35:41 tom 4 de 10\n17:36:05 tom 5 de 10\n17:36:20 tom 6 de 10\n17:36:20 tom 7 de 10\n17:36:20 tom 8 de 10\n17:36:21 tom 9 de 10\n17:36:21 tom 10 de 10\n17:36:22 grupo tom (96000, 92)\n17:36:22 seguir pronto 96000 linhas 408 caracteristicas\n17:36:25 mesas 12812 caracteristicas 408 canais 8519\n17:36:25 PRONTO ~\\pipo_ml\\estouro\\res_seguir_v2\n"
+  },
+  "s02_neuronios": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 7.9,
+   "fim": "17:44",
+   "log": "17:36:35 mesas 12812 caracteristicas 408 canais 8519\n17:37:20 neuronio por caracteristica 408 de 408 em 45 s\n17:38:15 combinacoes de grupos 61 de 61 em 55 s\n17:44:21 pares nao obvios 168 de 168 em 366 s\n17:44:21 PRONTO ~\\pipo_ml\\estouro\\res_seguir_v2\n"
   }
  }
 }
