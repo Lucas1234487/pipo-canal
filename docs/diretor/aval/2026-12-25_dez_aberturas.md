@@ -1,4 +1,13 @@
-# Dez aberturas para janeiro (aguardando o Lucas)
+# Dez aberturas para janeiro
+
+**Aprovadas pelo Lucas em 25/12 às 21h55: 1, 2, 3, 4, 6, 9 e 10. Recusadas: 5, 7 e 8.** Ele pediu variações do 10; viraram a série "Culpa do cérebro":
+- Quarto: "Toda vez que você entra no quarto e esquece o que ia fazer". Só que a culpa pode ser da porta.
+- Geladeira: "Todo mundo abre a geladeira de novo achando que apareceu coisa nova". Só que pode não ser fome, e sim tédio.
+- Armário: "Todo mundo abre o armário cheio e jura que não tem roupa". Só que o problema é ter roupa demais.
+- Óculos: "Eu procurando os óculos com eles na cara". Só que seu cérebro apagou eles de propósito.
+- Celular: "Eu procurando o celular com a lanterna do celular". Só que a gente não vê o que não espera ver.
+
+Às 22h29 ele mandou seguir produzindo sem perguntar. Produzir, sim; agendar, só com o ok dele em cada vídeo.
 
 Uma receita e um tipo de frase diferentes em cada. Fato marcado com ✔ já tem fonte; os outros são conferidos antes do roteiro. Nenhum repete vídeo já feito.
 
