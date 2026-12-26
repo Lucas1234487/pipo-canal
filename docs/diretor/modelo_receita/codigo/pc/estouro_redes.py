@@ -107,7 +107,7 @@ def filme(d,t,so_filme=False,sems=2,ep=12):
         o[d.linhas(va)]=(z-z.mean())/(z.std()+1e-9)
     return o
 if __name__=='__main__':
-    from estouro_busca import grava,le,OOF
+    from estouro_busca import grava,le,OOF   # a evolucao de verdade esta em estouro_evolui.py (10 vezes mais rapida)
     a=argparse.ArgumentParser(); a.add_argument('--minutos',type=float,default=60); a.add_argument('--sem',type=int,default=0); a.add_argument('--redes',type=int,default=16); a.add_argument('--so',default=''); g=a.parse_args()
     if g.so!='evolucao':
         d=Dados(seq=True); R=[]
