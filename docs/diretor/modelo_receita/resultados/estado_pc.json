@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26 17:04",
+ "quando": "2026-12-26 17:05",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -48,6 +48,15 @@
    "min": 249.3,
    "fim": "17:04",
    "log": "12:55:15 baixando perg.onnx\n12:56:28 baixando perg_tok.json\n12:56:32 perguntas: 43685 textos x 44 em 22 lotes\n13:43:59 perguntas 1 de 22\n14:22:05 perguntas 6 de 22\n15:12:14 perguntas 11 de 22\n16:35:23 perguntas 16 de 22\n17:04:15 perguntas 21 de 22\n17:04:25 grupo perguntas (55296, 44)\n"
+  },
+  "e16_especialistas": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 1.1,
+   "fim": "17:05",
+   "log": "  {'acerto': 0.6362, 'topo': 0.2963, 'nossa': 0.6587, 'partes': [0.642, 0.642, 0.636, 0.625]}\n17:05:16 especialistas (todas de cada conjunto), conta final: reta                                       {'acerto': 0.648, 'topo': 0.3101, 'nossa': 0.6711, 'partes': [0.652, 0.651, 0.65, 0.638]}\n17:05:17 especialistas (todas de cada conjunto), conta final: escolha entre 6                            {'acerto': 0.6479, 'topo': 0.3114, 'nossa': 0.6715, 'partes': [0.652, 0.652, 0.649, 0.638]}\n17:05:18 especialistas (todas de cada conjunto), conta final: escolha entre 6 com pares                  {'acerto': 0.6432, 'topo': 0.3054, 'nossa': 0.6682, 'partes': [0.65, 0.645, 0.644, 0.634]}\n17:05:19 especialistas (todas de cada conjunto), conta final: curvas                                     {'acerto': 0.647, 'topo': 0.3087, 'nossa': 0.6672, 'partes': [0.653, 0.651, 0.646, 0.639]}\n17:05:22 especialistas (todas de cada conjunto), conta final: arvores                                    {'acerto': 0.6466, 'topo': 0.3074, 'nossa': 0.6684, 'partes': [0.651, 0.646, 0.649, 0.64]}\n17:05:26 especialistas (todas de cada conjunto), conta final: arvores que veem o canal                   {'acerto': 0.6472, 'topo': 0.3091, 'nossa': 0.6683, 'partes': [0.649, 0.652, 0.646, 0.641]}\n17:05:35 especialistas (todas de cada conjunto), conta final: rede                                       {'acerto': 0.6463, 'topo': 0.311, 'nossa': 0.67, 'partes': [0.651, 0.651, 0.648, 0.635]}\n17:05:35 PRONTO (so especialistas)\n"
   }
  }
 }
