@@ -29,7 +29,7 @@ Conta de trás para frente, no jeito do Moneyball: primeiro a meta, depois o que
 **O que trava não é inscrito, são os longos.** O caminho dos Shorts depende de viral: a 1.100 views por short, seriam 30 shorts por dia. O longo soma por um ano inteiro.
 
 ## O que fazer (proposta, espera o Lucas)
-1. **Longo sem data a partir de janeiro.** Os nossos 5 e os 3 agendados são quase todos presos ao calendário. Em canais parecidos, data comemorativa no título rende 0,73 do costume; "como" e "por que", 1,31; história antiga, 1,38; comparação, 1,87 (PADROES.md, canais novos). Tema que alguém procura o ano inteiro.
+1. **Longo sem data a partir de janeiro.** Os nossos 5 e os 3 agendados são quase todos presos ao calendário. Em canais de educação e ciência, data comemorativa no título rende 0,41 do costume (0,36 na conferência); "como" e "por que", 1,32 (1,31); história antiga, 1,34 (1,38); comparação, 1,33 (1,87). Tema que alguém procura o ano inteiro: `PAUTA_LONGOS_2027-01.md`.
 2. **Cada short aponta para um longo** (vídeo relacionado), e medir quantas pessoas atravessam.
 3. **Placar da semana com dois números:** inscritos e horas assistidas nos longos. View de short fica só como sinal de entrega.
 4. **Meta que cabe em 31/01:** 150 inscritos (2 shorts por dia) e o primeiro longo com 100 views.
