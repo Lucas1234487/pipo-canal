@@ -4,5 +4,15 @@
  {"id": "f03_disputa", "o_que": "16 familias de modelo, no todo e em cada grupo", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "disputa,saidas"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]},
  {"id": "f04_redes", "o_que": "redes que escolhem o proprio desenho: neuronio, tamanho e juncao por grupo", "cmd": ["estouro_evolui.py", "--processos", "{N}", "--minutos", "80", "--sem", "0"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]},
  {"id": "f05_formulas", "o_que": "formulas inventadas pelo computador", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "formulas", "--minutos", "60"], "env": {"ALVO": "estouro"}, "depois_de": ["f02_neuronios"]},
- {"id": "f06_filme", "o_que": "redes que leem os 20 videos anteriores do canal em ordem", "cmd": ["estouro_redes.py", "--so", "filme"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]}
+ {"id": "f06_filme", "o_que": "redes que leem os 20 videos anteriores do canal em ordem", "cmd": ["estouro_redes.py", "--so", "filme"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]},
+ {"id": "g07_grande", "o_que": "treino com os 600 mil videos", "cmd": ["estouro_grande.py", "--processos", "{N}"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]},
+ {"id": "s01_base", "o_que": "inscrito: base do Kuaishou, com seguidas medidas por video (baixa uns 2 GB)", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "nada"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}},
+ {"id": "s02_neuronios", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "neuronios,combos,pares"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s01_base"]},
+ {"id": "g08_ajustes", "o_que": "ajustes finos de 9 familias", "cmd": ["estouro_ajustes.py", "--processos", "{N}", "--minutos", "50"], "env": {"ALVO": "estouro"}, "depois_de": ["f01_base"]},
+ {"id": "s03_disputa", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "disputa,saidas"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s01_base"]},
+ {"id": "s04_redes", "cmd": ["estouro_evolui.py", "--processos", "{N}", "--minutos", "80", "--sem", "0"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s01_base"]},
+ {"id": "g09_mistura", "o_que": "junta as melhores contas do estouro", "cmd": ["estouro_mistura.py"], "env": {"ALVO": "estouro"}, "depois_de": ["f03_disputa", "g08_ajustes"]},
+ {"id": "s05_formulas", "cmd": ["estouro_busca.py", "--processos", "{N}", "--so", "formulas", "--minutos", "60"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s02_neuronios"]},
+ {"id": "s06_ajustes", "cmd": ["estouro_ajustes.py", "--processos", "{N}", "--minutos", "50"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s01_base"]},
+ {"id": "s07_mistura", "cmd": ["estouro_mistura.py"], "env": {"ALVO": "seguir", "TAM": "1K", "CANAIS": "120000", "MESAS": "40000"}, "depois_de": ["s03_disputa", "s06_ajustes"]}
 ]
