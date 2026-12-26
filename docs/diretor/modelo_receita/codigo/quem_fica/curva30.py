@@ -1,0 +1,7 @@
+# mais video ainda ajuda? mesma prova de 3.000 videos nunca usados; imagem + som + 13 itens
+import pickle,numpy as np,time,warnings; warnings.filterwarnings('ignore'); from sklearn.svm import SVR; from sklearn.decomposition import PCA; from sklearn.metrics import roc_auc_score as AUC
+globals().update(pickle.load(open('/tmp/ml/cache6.pkl','rb'))); novo=~np.isin(vb,np.load('/tmp/ml/snap/pc_all.npz')['v']); r=np.random.default_rng(9); te_=np.zeros(len(yb),bool); te_[r.permutation(np.where(novo)[0])[:3000]]=True
+suav=lambda x:np.stack([x[:,i*4:i*4+4].mean(1) for i in range(10)],1); som=lambda W_:np.hstack([suav(W_[:,:,CH.index(n)]) for n in('vol','mov','ataque','voz')]); im=lambda c_:np.concatenate([c_.mean(1),c_[:,0],c_[:,2:].mean(1)-c_[:,0]],1)
+C=np.vstack([c,cb]).astype(np.float32); S=som(np.vstack([W0,WP]).astype(np.float32)); m,d=S.mean(0),S.std(0); pc=PCA(160,random_state=0).fit(im(C[::3])); F=pc.transform(im(C)); F/=F[:,0].std(); I=np.nan_to_num(np.vstack([XV,Xb])).astype(np.float32); X=np.hstack([F,(S-m)/d*.2,I*.15]).astype(np.float32); Y=np.r_[y,yb].astype(float); T=np.r_[np.zeros(len(y),bool),te_]; tr=r.permutation(np.where(~T)[0]); yt_=Y[T]; k=yt_!=1; g=.6/X.shape[1]/X.var()
+for n in(1000,3000,10000,30000): t0=time.time(); i=tr[:n]; M=SVR(C=.7,gamma=g,cache_size=2500).fit(X[i],Y[i]); p=M.predict(X[T]); print(len(i),'videos: acerto',round(AUC(yt_[k]==2,p[k]),4),round(time.time()-t0),'s',flush=True)
+np.savez('/tmp/ml/v14_teste.npz',p=p,y=yt_)

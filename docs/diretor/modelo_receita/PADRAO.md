@@ -1,5 +1,9 @@
 # Padrão de abertura "encrenca" (v1.3, 25/12/2026, prova final em 6.320 vídeos novos)
 
+**26/12, confirmação:** a base inteira chegou (30.372 vídeos). Em 22.223 que nunca entraram em escolha nenhuma, os 8 itens acertam 75,5%: 0 item segura 10% e solta 63%; 3 itens, 42% e 24%; 5 itens, 59% e 14%; 6 ou mais, 66% e 12%. As dez receitas ficaram entre 59% e 68%. O modelo completo foi de 85,9% (10 mil vídeos) para 87,0% (30 mil): mais vídeo já quase não ajuda, a coleta pode parar.
+
+**Só a abertura não faz estourar.** Ela leva até a parede. O que passa dela está em `ESTOURO.md`.
+
 **Em uma linha:** nos 5 primeiros segundos alguém está prestes a se dar mal, e uma frase parada no alto conta a situação como se fosse com você. O fato curioso vem depois, como explicação.
 
 É ponto de partida, não obrigação. Serve para short novo e para corte de longo. Checagem: `python3 kit/padrao.py fila/<pasta>`.

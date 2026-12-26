@@ -1,5 +1,7 @@
 # Modelo que sugere a receita do vídeo: primeiro teste (25/12/2026)
 
+> Leituras seguintes: `QUEM_FICA.md` e `PADRAO.md` (abertura), `CURVA_2026-12-26.md` (retenção), `ESTOURO.md` (o que faz canal pequeno estourar e ganhar inscrito).
+
 **Resposta curta:** a receita sozinha quase não prevê views em canal novo. Não usar para decidir pauta, gancho nem horário. Com histórico do próprio canal melhora, e é esse o caminho.
 
 ## Base e alvo
