@@ -4,6 +4,7 @@ Uso: ALVO=estouro python padroes.py [--so conteudo]   |   ALVO=seguir python pad
 import os,sys,json,argparse,collections,time
 QUAL=os.environ.get('ALVO','estouro')
 if QUAL=='viewsk': os.environ['ALVO']='seguir'      # mesma base do Kuaishou, outra resposta
+if QUAL=='yt': os.environ['ALVO']='estouro'      # YTShorts-92K (CC0): 340 canais de Shorts, com medidas da imagem
 import numpy as np
 CONTROLE=('hora sen','hora cos','dia da semana sen','dia da semana cos')
 def temas(E,vz,H,n=90,sem=0):
@@ -18,7 +19,24 @@ def temas(E,vz,H,n=90,sem=0):
     N=len(ok); nome=[]
     for k in range(n): t=(g==k).sum(); L=sorted(((c/t*np.log((c/t)/(tot[h]/N)),h) for h,c in por[k].items() if c>=20),reverse=True)[:4]; nome.append('assunto: '+', '.join(h for _,h in L) if L else f'assunto {k}')
     return g,nome
+def carrega_yt():
+    import pickle,hashlib,pandas as pd; from estouro_feat import _texto_lote,PAD
+    d=pickle.load(open(os.environ.get('YT','/tmp/ml/base.pkl'),'rb')).sort_values(['channel_id','publishedAt']).reset_index(drop=True); v=d.views.values.astype(float); c,u=pd.factorize(d.channel_id); ini=np.r_[0,np.where(np.diff(c))[0]+1,len(d)]; m=np.full(len(d),np.nan)
+    for a,z in zip(ini[:-1],ini[1:]):
+        for i in range(z-a): j=np.r_[np.arange(max(0,i-15),i),np.arange(i+1,min(z-a,i+16))]; m[a+i]=np.median(v[a+j]) if len(j)>=10 else np.nan      # contra os 30 vizinhos no tempo
+    r=v/np.maximum(m,1); ok=np.isfinite(r); F,N,G=[],[],[]
+    def poe(g,n,x): x=np.asarray(x,bool)&ok; s=x[ok].mean(); (F.append(x),N.append(n),G.append(g)) if .003<s<.8 else None
+    num=dict(title_word_count='palavras no titulo',speech_rate_wpm='fala rapida',title_sentiment='titulo positivo',mean_frame_diff='muda a imagem (media)',max_frame_diff='muda a imagem (pico)',mean_flow='movimento (media)',max_flow='movimento (pico)',mean_entropy='imagem cheia de detalhe',std_entropy='detalhe varia ao longo do video',mean_brightness='claro',color_variance='cores variadas',text_presence_ratio='texto na tela o tempo todo',person_presence_ratio='gente na tela o tempo todo',mean_person_count='muita gente na tela',thumb_largest_person_ratio='pessoa grande na capa',thumb_largest_face_ratio='rosto grande na capa',thumb_text_ratio='area de texto na capa',thumb_mean_brightness='capa clara',thumb_mean_saturation='capa saturada',thumb_visual_complexity='capa complexa',title_thumbnail_consistency='titulo combina com a capa')
+    for n,q in num.items():
+        x=d[n].astype(float).values; f=np.isfinite(x)&ok; lo,hi=np.quantile(x[f],[.15,.85]); poe('imagem',q+' ALTO',f&(x>hi)); poe('imagem',q+' BAIXO',f&((x<lo) if lo>x[f].min() else (x<=lo)))
+        lm=pd.Series(np.where(f,x,np.nan)).groupby(c).transform('median').values; dm=x-lm; f2=np.isfinite(dm)&ok; lo,hi=np.quantile(dm[f2],[.12,.88]); poe('imagem contra o costume',q+' acima do costume',f2&(dm>hi)&(dm>0)); poe('imagem contra o costume',q+' abaixo do costume',f2&(dm<lo)&(dm<0))
+    for n in d.columns:
+        if n.startswith(('emotion_','hook_','title_has')) or n in('thumb_has_person','thumb_has_animal','thumb_has_food','thumb_has_text','thumb_has_objects_no_person','thumb_emotion_happy_ratio','thumb_emotion_sad_ratio','has_transcript','title_exclamation_count','title_question_count','title_number_count','title_hashtags_count','title_caps_count'): poe('gancho' if n.startswith('hook_') else 'emocao' if n.startswith('emotion_') else 'capa e titulo',n.replace('hook_','').replace('_',' '),d[n].astype(float).fillna(0).values>0)
+    du=d.duration.values.astype(float); [poe('dur',n,(du>a)&(du<=b)) for a,b,n in((0,7,'ate 7 s'),(7,10,'8 a 10 s'),(10,15,'11 a 15 s'),(15,20,'16 a 20 s'),(20,30,'21 a 30 s'),(30,45,'31 a 45 s'),(45,60,'46 a 60 s'),(60,90,'61 a 90 s'),(90,180,'91 a 180 s'),(180,1e6,'mais de 3 min'))]; md=pd.Series(du).groupby(c).transform('median').values; [poe('dur',n,q) for n,q in(('bem mais longo que o costume (1,6x)',du>1.6*md),('mais longo que o costume (1,2 a 1,6x)',(du>1.2*md)&(du<=1.6*md)),('mais curto que o costume',(du<.8*md)&(du>=.62*md)),('bem mais curto que o costume',du<.62*md))]
+    X,_,_=_texto_lote([(t or '','') for t in d.title.astype(str)]); [poe('titulo',n,X[:,j]>0) for j,n in enumerate(PAD)]
+    fd=np.array([int(hashlib.md5(str(x).encode()).hexdigest(),16)%4 for x in u])[c]; k=np.where(ok)[0]; return np.array(F)[:,k],N,G,c[k],fd[k],((r>=3)*1.+2*(r>=10))[k].astype(np.float32),np.ones(len(k),bool),400,k
 def carrega():
+    if QUAL=='yt': return carrega_yt()
     if QUAL=='estouro':
         import estouro_regras as ER; from estouro_dados import cam,pickle,Base,re,GEN; F,N,G,c,fd,y,y3,no=ER.bandeiras(); A=np.load(cam('alvo.npz')); R=np.where(A['sel'])[0]; q=R[np.where(A['fold'][R]<4)[0]]; f=cam('temas.npz')
         if not os.path.exists(f):
@@ -30,7 +48,7 @@ def carrega():
     s=np.where(ok&(fd<4))[0]; u,ci=np.unique(c[s],return_inverse=True); return F[:,s],N,G,ci,fd[s],v[s],np.ones(len(s),bool),25,s
 class Serie:
     def __init__(s,so=None,sem=0):
-        F,N,G,c,fd,v,no,teto,lin=carrega(); r=np.random.default_rng(sem); o=np.lexsort((r.random(len(c)),c)); pos=np.arange(len(c))-np.r_[0,np.where(np.diff(c[o]))[0]+1][np.cumsum(np.r_[0,np.diff(c[o])!=0])]; k=np.zeros(len(c),bool); k[o[pos<teto]]=True; tot=np.bincount(c[k],v[k],minlength=c.max()+1); k&=tot[c]>0      # canal sem nenhum acerto nao ensina nada aqui
+        F,N,G,c,fd,v,no,teto,lin=carrega(); teto=int(os.environ.get('TETO',teto)); r=np.random.default_rng(sem); o=np.lexsort((r.random(len(c)),c)); pos=np.arange(len(c))-np.r_[0,np.where(np.diff(c[o]))[0]+1][np.cumsum(np.r_[0,np.diff(c[o])!=0])]; k=np.zeros(len(c),bool); k[o[pos<teto]]=True; tot=np.bincount(c[k],v[k],minlength=c.max()+1); k&=tot[c]>0      # canal sem nenhum acerto nao ensina nada aqui
         g=[j for j in range(len(N)) if (so is None or (so=='conteudo' and G[j]!='memo')) and not N[j].startswith(CONTROLE)]; s.F=F[g][:,k]; s.N=[N[j] for j in g]; s.G=[G[j] for j in g]; _,s.c=np.unique(c[k],return_inverse=True); s.fd,s.v,s.no,s.lin=fd[k],v[k].astype(np.float64),no[k],lin[k]; s.nc=s.c.max()+1; s.V=np.bincount(s.c,s.v,minlength=s.nc); s.a=s.fd<3; s.p=s.fd==3; s.M=[]; s.beta=np.zeros(0); s.S=s.F[:,s.a].astype(np.float32); s.fora=[]; print(time.strftime('%H:%M:%S'),QUAL,len(s.N),'bandeiras |',s.a.sum(),'videos para achar em',len(np.unique(s.c[s.a])),'canais |',s.p.sum(),'para conferir em',len(np.unique(s.c[s.p])),flush=True)
     def esp(s,b=None):
         b=s.beta if b is None else b; f=np.exp(sum((bk*m for bk,m in zip(b,s.M)),np.zeros(len(s.v)))); return s.V[s.c]*f/np.bincount(s.c,f,minlength=s.nc)[s.c]
@@ -85,14 +103,14 @@ class Serie:
         return tuple(t),m
 def corre(so=None,maximo=60,sai=None,zmin=2.33):
     """1o as caracteristicas sozinhas, da mais segura para a menos; depois as duplas que valem mais que a soma das partes; depois as de 3 e 4"""
-    s=Serie(so); D=[]; rec=[]; gr=len(s.v)>200000
+    s=Serie(so); D=[]; rec=[]; gr=QUAL in('seguir','viewsk','enviar','salvar','comentar'); cm=30 if QUAL=='yt' else 0
     def grava(): json.dump(dict(alvo=QUAL,so=so,guardados=D,nao_passaram=rec),open(sai+'.t','w',encoding='utf-8'),ensure_ascii=False,indent=1); os.replace(sai+'.t',sai)
     for etapa,(fundo,desde,nmin,cmin,ganho,lim) in enumerate(((1,1,4000 if gr else 900,300 if gr else 150,1.10,26),(2,2,1200 if gr else 400,200 if gr else 120,1.2,16),(4,2,350 if gr else 200,120 if gr else 80,1.3,14))):
         falhas={1:0,-1:0}; ini=len(D); s.fora=[] if etapa==0 else s.fora
         while len(D)<maximo and len(D)-ini<lim and any(falhas[q]<10 for q in(1,-1)):
             for sg in(1,-1):
                 if falhas[sg]>=10 or len(D)-ini>=lim: continue
-                L=s.procura(sg,nmin,cmin,36 if etapa else 80,fundo,desde=desde); achou=False; e=s.esp()
+                L=s.procura(sg,nmin,cm or cmin,36 if etapa else 80,fundo,desde=desde); achou=False; e=s.esp()
                 for w,t,m in L[:12]:
                     if m['z']*sg<(3. if etapa==0 else 3.5): continue
                     if etapa==0 and not(m['vezes']>=ganho or m['vezes']<=1/ganho): continue

@@ -1,0 +1,96 @@
+# Caderno de padrões
+
+Pedido do Lucas (26/12, 11h36): "Quando encontrar 1 padrão pra cada, salvem, e procure outros".
+
+**Como cada um entra aqui.** A busca é em série: acha o mais forte, confere em canais que não participaram, guarda, desconta o efeito dele e procura o próximo. Assim o mesmo padrão não volta com outro nome. O número é sempre contra o costume do próprio canal: 1,5 quer dizer 50% mais chance que o normal daquele canal. "Achou" e "conferiu" são canais diferentes. A última prova, nos canais trancados, ainda não foi aberta.
+
+**Nada aqui mudou a produção.** São relações, não provas de causa: servem para escolher o que testar.
+
+## Para bombar em views
+
+Base: TikTok, 315 mil vídeos de 2.583 canais. "Bombar" = passar de 3x o costume, com peso maior para 10x. V5 e V6 são só de 10x.
+
+| # | Padrão | Achou | Conferiu | Canal pequeno | Canais em português ou espanhol | Outras redes |
+|---|---|---|---|---|---|---|
+| V1 | **Frase na tela com mais de 15 palavras** | 1,57 | 1,45 ± 0,08 | 1,76 | 1,49 | Kuaishou: capa com texto 1,15 |
+| V2 | **Até 7 s com mais de 25 palavras na tela** (a mais, por cima do V1) | 2,01 | 1,88 ± 0,25 | 3,38 | 19 vídeos, pouco | YouTube, até 7 s: muito texto 1,63, sem texto 0,65 |
+| V3 | **5 a 7 segundos** | 1,47 | 1,36 ± 0,08 | 1,50 | 1,66 | Kuaishou 1,29 e 1,29. YouTube 1,13 ± 0,13, na mesma direção |
+| V4 | **Vídeo longo também foge do meio** (acima de 3 min) | 1,16 | 1,09 ± 0,13, não conclui | 1,06 | 1,58 ± 0,37 | Kuaishou: 1,24 e 1,14 de 2 a 5 min; 1,73 e 1,85 acima de 5 min. YouTube: 1,24 ± 0,08 de 2 a 3 min |
+| V5 | **Embalo:** o próximo vídeo depois de um que passou de 10x | 2,01 | 1,72 ± 0,13 | 1,97 | não medido | YouTube: 1,30 ± 0,08 |
+| V6 | **Continuação rápida:** o próximo, em até 1 dia, no mesmo assunto do que bombou | 2,71 | 2,14 ± 0,30 | 2,14 (até 4 vídeos depois) | não medido | YouTube, título muito parecido: 1,46 |
+| V7 | **Responder comentário com vídeo** | 1,43 | 1,59 ± 0,17 | 1,62 | 1,35 | sem dado |
+| V8 | **História de casal na frase da tela** | 1,43 | 1,36 ± 0,14 | 1,88 | 1,52 | Kuaishou 1,08. YouTube não confirmou (0,75 ± 0,13) |
+| V9 | **Bebê, gravidez, criança** | 1,37 | 1,42 ± 0,19 | 1,55 | 1,48 | Kuaishou 1,22; YouTube 1,18 ± 0,11 |
+| V10 | **Hashtag que está quente em outros canais** | 1,35 | 1,33 ± 0,05 | 1,44 | 1,40 | sem dado |
+| V11 | **Foto (carrossel)** | 1,27 | 1,34 ± 0,10 | 1,37 | 1,39 | Kuaishou 1,34 e 1,46 |
+| V12 | **Emoji chorando** na legenda ou na tela | 1,27 | 1,37 ± 0,10 | 1,39 | 1,40 | |
+| V13 | **Emoji rindo** | 1,24 | 1,22 ± 0,08 | 1,32 | 1,49 | Kuaishou, riso 1,19 |
+| V14 | **Hashtags curtas** | 1,26 | 1,21 ± 0,07 | 1,34 | 1,32 | |
+| V15 | **Falar de outra pessoa** ("ele", "ela", "eles") | 1,20 | 1,18 ± 0,05 | 1,50 | 1,59 | Kuaishou 1,11; YouTube 1,12 ± 0,07 |
+| V16 | **Historinha em primeira pessoa, no passado, com muitas palavras** (a mais) | 1,89 | 1,91 ± 0,36 | 2,08 | pouco | |
+
+### O que derruba views
+
+| Padrão | Achou | Conferiu | Outras redes |
+|---|---|---|---|
+| **Nada escrito**, nem na tela nem na legenda | 0,60 | 0,62 | Kuaishou 0,65 e 0,65 |
+| **15 a 20 s** (em português ou espanhol: 0,64) | 0,87 | 0,85 | Kuaishou, 20 a 30 s: 0,85. YouTube, 20 a 25 s: 0,94 |
+| **"Meu dia", rotina** | 0,59 | 0,62 | |
+| **Som que já está esfriando** | 0,90 | 0,88 | |
+| **Mudar de assunto nos 12 vídeos depois de um que bombou** (10x) | 0,88 | 0,77 | YouTube 1,08 ± 0,07: lá não derruba |
+
+### Curva de duração (chance de passar de 3x o costume)
+
+| Segundos | TikTok | TikTok em pt e es | Kuaishou | YouTube Shorts |
+|---|---|---|---|---|
+| menos de 5 | 0,44 | pouco dado | 0,47 | 0,64 |
+| 5 a 7 | **1,42** | **1,66** | **1,17** | 1,13 |
+| 7 a 10 | 1,06 | 1,12 | 1,11 | 1,03 |
+| 10 a 15 | 0,94 | 0,87 | 1,01 | 0,98 |
+| 15 a 20 | 0,89 | 0,64 | 0,98 | 1,08 |
+| 20 a 25 | 0,88 | 0,89 | 0,90 | 0,94 |
+| 25 a 30 | 0,97 | 0,88 | 0,89 | 0,99 |
+| 30 a 60 | 0,95 | 0,94 | 0,94 | 1,01 |
+| 60 a 90 | 0,97 | 0,95 | 0,95 | 0,92 |
+| 90 a 120 | 0,99 | 1,21 (90 a 180) | 0,92 | 0,91 |
+| 120 a 180 | 0,96 | | 0,97 | **1,24** |
+| mais de 180 | 1,10 | 1,58 | 1,09 a **1,22** | sem dado |
+
+Os nossos shorts avulsos têm de 20 a 30 s, que é a faixa fraca nas três redes. O efeito do meio é pequeno (uns 10%); o das pontas é maior.
+
+## Para ganhar inscrito
+
+Base: Kuaishou (KuaiRand), 469 mil vídeos de 31.982 canais, com as seguidas medidas em cada vídeo. "Render" = seguidor por view, contra o resto do próprio canal.
+
+| # | Padrão | Achou | Conferiu |
+|---|---|---|---|
+| I1 | **Vídeo bem mais longo que o costume do canal** (1,6x ou mais) | 1,33 | 1,34 ± 0,02 |
+| I2 | **Repetir um tema que já trouxe seguidor** | 1,15 | 1,15 ± 0,01 |
+| I3 | I1 e I2 juntos | 1,51 | 1,46 ± 0,04 |
+| I4 | **Um pouco mais longo que o costume** (1,2 a 1,6x) | 1,11 | 1,11 ± 0,01 |
+| I5 | **Pedir para seguir, por escrito** | 1,19 | 1,15 ± 0,06 |
+| I6 | **Número na capa, num tema que já deu certo** | 1,13 | 1,19 ± 0,05 |
+| I7 | **Saúde e corpo, num vídeo bem mais longo que o costume** (a mais) | 1,11 | 1,17 ± 0,05 |
+| I8 | **Notícia e acontecimento, com 1 a 2 min** (a mais) | 1,20 | 1,20 ± 0,07 |
+
+### O que derruba inscrito
+
+| Padrão | Achou | Conferiu |
+|---|---|---|
+| **Até 7 s** | 0,82 | 0,78 ± 0,02 |
+| **Até 7 s sobre saúde** (a mais) | 0,73 | 0,68 ± 0,06 |
+| **Mais curto que o costume** | 0,83 | 0,81 ± 0,01 |
+| **Parecido com vídeos que não trouxeram seguidor** | 0,74 | 0,73 ± 0,01 |
+| **Aviso, "cuidado", em saúde** (a mais) | 0,78 | 0,82 ± 0,07 |
+
+Salvar anda junto com seguir (0,53); curtir (0,44) e mandar (0,34) também; terminar o vídeo não (0,00).
+
+## Views e inscrito puxam para lados diferentes
+O curtinho com muito texto traz view e pouco inscrito. O mais longo que o costume traz inscrito e, acima de 2 minutos, também traz view no Kuaishou e no YouTube. O pior dos dois mundos é o vídeo do meio, de 15 a 30 s.
+
+## O que procurei e não achei
+- **Palavra mágica:** 6.542 palavras, duplas e trios, na tela, na legenda e nas hashtags. Descontando os padrões acima, sobraram 6, e a melhor é "respondendo a" (V7).
+- **Tipo de gancho** nos Shorts do YouTube (segredo, desafio, virada, dia a dia, coisa satisfatória, teste): todos entre 0,96 e 1,05. Emoção do vídeo: entre 0,94 e 1,03. Movimento e ritmo de imagem: entre 0,94 e 1,00.
+- **Hora e dia de postar:** nada passou sozinho.
+
+Programas: `codigo/pc/padroes.py` (busca em série), `embalo.py`, `expressoes.py`. Resultados em `resultados/nuvem/`.
