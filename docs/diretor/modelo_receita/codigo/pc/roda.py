@@ -18,7 +18,10 @@ def junta():   # so numeros resumidos: nada da base sai daqui
     for d in glob.glob(os.path.join(CASA,'estouro','res_*')):
         q=os.path.join(DEV,os.path.basename(d)); os.makedirs(q,exist_ok=True); [shutil.copy2(f,q) for f in glob.glob(os.path.join(d,'*.json')) if os.path.getsize(f)<3e6]
     grava(os.path.join(DEV,'estado_pc.json'),dict(quando=time.strftime('%Y-%m-%d %H:%M'),nucleos=os.cpu_count(),python=platform.python_version(),sistema=platform.system(),feito=le(FEITO,{})))
+SO_MEU=os.path.normcase(os.path.realpath(AQUI)).startswith(os.path.normcase(os.path.realpath(CASA)))   # copia so da fila, dentro de ~/pipo_ml: so nela pode sobrescrever
 def atualiza(devolve=False):
+    if not SO_MEU:
+        ok,m=git('pull','-q','--ff-only'); junta() if devolve else None; return ok
     for k in range(4):
         ok,m=git('fetch','-q','--depth','1','origin','main')
         if not ok: diz('sem acesso ao repositorio agora:',m[-160:]); return False
