@@ -1,0 +1,35 @@
+{
+ "quando": "2026-12-26 10:54",
+ "nucleos": 12,
+ "python": "3.12.10",
+ "sistema": "Windows",
+ "feito": {
+  "e01_base": {
+   "ok": false,
+   "codigos": [
+    1
+   ],
+   "min": 22.9,
+   "fim": "10:18",
+   "log": "o_alvo(); passo_textos(); g_hist(); g_tempo_dur(); g_som_hash(); g_texto(nproc); passo_sentido(); amostra(); g_mesa(); g_mundo(); g_trama(); g_sentido(nproc)\n                                                                                                                             ^^^^^^^^^^^^^^^\n  File \"~\\pipo_ml\\repo\\docs\\diretor\\modelo_receita\\codigo\\pc\\estouro_base.py\", line 76, in passo_sentido\n    R=HF+'minishlab/potion-multilingual-128M/resolve/main/'; baixa(R+'model.safetensors',cam('m2v.safetensors')); baixa(R+'tokenizer.json',cam('m2v_tok.json')); f=open(cam('m2v.safetensors'),'rb'); h=struct.unpack('<Q',f.read(8))[0]; j=json.loads(f.read(h))['embeddings']; f.close(); V=np.memmap(cam('m2v.safetensors'),np.float32,'r',8+h+j['data_offsets'][0],tuple(j['shape'])); t=Tokenizer.from_file(cam('m2v_tok.json')); t.no_padding(); t.enable_truncation(64); u=pickle.load(open(cam('u.pkl'),'rb')); n=len(u); X=np.zeros((n,256),np.float32)\n                                                                                                                                                                                                                                                                                                                                                                                                                                       ^^^^^^^^^^^^\nAttributeError: 'tokenizers.Tokenizer' object has no attribute 'no_padding'. Did you mean: 'padding'?\n"
+  },
+  "f01_base": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 11.8,
+   "fim": "10:32",
+   "log": "10:23:50 sentido pronto (685765, 96) explica 0.74\n10:23:52 estouro mesas 9216 canais 1841 por parte [1749, 1825, 2010, 1827, 1805]\n10:24:28 memoria comum das mesas (55296, 50) filme (55296, 20, 14)\n10:24:43 mundo dia 60\n10:24:56 mundo dia 120\n10:25:06 mundo dia 180\n10:25:15 grupo mundo_estouro_v2 (606916, 10) faltando 0.932\n10:26:20 grupo trama_estouro_v2 (606916, 15) faltando 0.94\n10:26:24 baixando texto.onnx\n10:26:37 baixando texto_tok.json\n10:29:39 tom 1 de 6\n10:30:37 tom 2 de 6\n10:31:56 tom 3 de 6\n10:32:00 tom 4 de 6\n10:32:00 tom 5 de 6\n10:32:00 tom 6 de 6\n10:32:02 grupo sentido_estouro_v2 (606916, 130) faltando 0.694\n10:32:06 seguidores por video repartidos\n10:32:09 mesas 7411 caracteristicas 398 canais 1486\n10:32:09 PRONTO ~\\pipo_ml\\estouro\\res_estouro_v2\n"
+  },
+  "f02_neuronios": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 8.5,
+   "fim": "10:40",
+   "log": "10:32:20 mesas 7411 caracteristicas 398 canais 1486\n10:33:55 neuronio por caracteristica 398 de 398 em 95 s\n10:35:54 combinacoes de grupos 61 de 61 em 119 s\n10:40:41 pares nao obvios 160 de 160 em 287 s\n10:40:41 PRONTO ~\\pipo_ml\\estouro\\res_estouro_v2\n"
+  }
+ }
+}
