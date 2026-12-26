@@ -1,0 +1,57 @@
+# Três modelos independentes (26/12/2026, em andamento)
+
+Pedido do Lucas (26/12, 08h34 e 08h37): arquivar o modelo da abertura e rodar o processo inteiro para vídeo que estoura e, separado, para vídeo que ganha inscrito. **Nada aqui mudou a produção ainda.**
+
+| Modelo | Pergunta | Base | Estado |
+|---|---|---|---|
+| 1. Quem fica | a pessoa fica nos 5 primeiros segundos? | SnapUGC, 33.453 vídeos | fechado: 84,5% só com imagem e som, 87% lendo os itens. Uso em `codigo/quem_fica/nota_abertura.py` |
+| 2. Estouro | este vídeo passa de 10 vezes o costume do canal? | TikTok Creator and Video Engagement 1M, 606.916 vídeos de 4.035 canais | em busca |
+| 3. Inscrito | este vídeo rende mais seguidor por view que o resto do canal? | KuaiRand (Kuaishou), 4,4 milhões de vídeos com as seguidas medidas por vídeo; 721 mil escolhidos | em busca |
+
+## Como a prova é feita
+- **Mesa:** 1 vídeo que deu certo e 5 comuns do mesmo canal e da mesma época. O modelo tem de apontar o certo. Acerto = de quantos comuns ele ganha (sorte = 50%).
+- Canais divididos em 5 partes. As partes 0 a 3 servem para procurar; a **parte 4 está trancada** e abre uma vez só, no fim.
+- Só entra o que se sabia antes de postar.
+
+## Erros achados no caminho (e corrigidos)
+1. Os 5 comuns eram sorteados em volta do certo, então o certo ficava sempre no meio do tempo da mesa. Conta com curva colava por aí. Agora o sorteio é dentro de blocos fixos.
+2. A média da mesa mudava no último algarismo conforme a posição do certo. As árvores leram isso e deram 78%. Agora a soma é feita em ordem e arredondada.
+3. No Kuaishou, vídeo mais velho rende mais seguidor por view (aparece para mais gente que ainda não segue). Sem descontar, só a idade dava 67%. Agora a idade é descontada e a mesa é da mesma época.
+4. Comparar um vídeo com a média do canal que inclui ele mesmo cola ao contrário. Agora cada um é comparado com os outros.
+
+## Primeira rodada (partes 0 a 3)
+| Conta, com tudo | Estouro | Estouro, canal do nosso tamanho | Inscrito |
+|---|---|---|---|
+| LightGBM | 64,6% | 66,6% | 66,6% |
+| LightGBM que ordena | 64,5% | 66,7% | 66,5% |
+| XGBoost que ordena | 64,0% | 66,3% | 66,5% |
+| LDA | 64,4% | 66,8% | 66,6% |
+| Regressão logística (1 entre 6) | 64,0% | 66,2% | 66,2% |
+| Regressão linear | 64,0% | 66,0% | 66,2% |
+| Núcleo por ondas aleatórias | 63,8% | 66,0% | 66,2% |
+
+Só um grupo por vez, estouro: memória do canal 60,5%, tom da frase 58,0%, assunto 57,5%, estilo do texto 56,7%, tipo de frase 56,6%, hashtags 54,5%, o que está quente fora 53,7%, som 52,2%, hora e dia 52,2%, duração 52,1%.
+Só um grupo por vez, inscrito: memória do canal 65,9%, duração 59,0%, tom 54,3%, o que rende nos outros 53,5%.
+
+## Achados que passaram em canal que não participou da busca
+Vezes = chance contra a do próprio canal.
+
+| Receita | Achou | Conferiu em canais novos |
+|---|---|---|
+| **Até 7 s + mais de 25 palavras na tela + fala de "eu"** (3x ou mais) | 2,4 (73 de 251) | 3,1 ± 0,6 (20 de 56) |
+| Perto do centro dos 5 melhores do canal + hashtags que já deram certo e estão quentes (3x ou mais) | 1,9 (293 de 842) | 2,0 ± 0,2 (95 de 294) |
+| Parecido com o melhor de todos + perto do centro dos melhores + texto na tela (3x ou mais) | 1,9 (163 de 864) | 2,0 ± 0,3 (46 de 230) |
+| Inscrito: bem mais longo que o costume (1,6x) + repete o que já rendeu seguidor | 1,51 (2.919) | 1,46 ± 0,04 (950) |
+| Inscrito: curiosidade ou conhecimento + bem mais longo que o costume | 1,42 (944) | 1,44 ± 0,07 (277) |
+
+**Texto longo em vídeo curtíssimo, conferido em outra rede.** Nos Shorts da YTShorts-92K (92.648 vídeos, 340 canais), até 7 s, chance de 10x contra a do canal: sem texto na capa 0,65; pouco texto 0,59; médio 1,01; muito texto 1,63 ± 0,17 (650 vídeos). Em vídeo mais longo que isso, texto a mais não muda nada. No TikTok a escada é a mesma: 0 palavras 0,75; 1 a 7, 1,21; 8 a 14, 1,20; 15 a 25, 1,57; mais de 25, 2,27. No Kuaishou só há o texto da capa e o efeito não ficou claro (1,1 ± 0,15). Palpite do motivo, sem prova: não dá tempo de ler e a pessoa vê de novo.
+
+**Repetir o melhor, conferido no Kuaishou:** 1,37 ± 0,02 (5x) e 1,42 ± 0,03 (10x).
+
+**O que rende seguidor por view, canal contra canal (Kuaishou, mediana por mil views):** desenho e animação 2,4 a 2,7; educação 1,6; história e cultura 1,4; ciência 1,3; comédia 1,1; clipe de filme e novela 1,05. Terminar o vídeo não anda junto com seguir (0,00); salvar anda (0,53), curtir (0,44), mandar (0,34).
+
+## Limites
+- É relação, não prova de causa. As bases são de 2022 a 2026, de outros países e línguas.
+- A do TikTok é só para estudo (CC BY-NC 4.0). KuaiRand e as legendas são CC BY 4.0.
+
+Programas em `codigo/pc/`; resultados do PC em `resultados/`; receitas completas em `resultados/nuvem/`.
