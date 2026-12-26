@@ -56,6 +56,8 @@ if __name__=='__main__':
             o=np.zeros(len(d.y))
             for k in range(4): s=np.asarray(segundo(d,E[k],tipo,d.fd!=k,d.fd==k,estado),float); o[d.linhas(d.fd==k)]=(s-s.mean())/(s.std()+1e-9)
             c=f'especialistas ({"a melhor ML" if quantas==1 else "as 3 melhores" if quantas==3 else "todas"} de cada conjunto), conta final: {tipo}'; R[c]=mede(d,o); np.save(os.path.join(EB.OOF,f'esp{quantas}_{tipo.replace(" ","_")}.npy'),o.astype(np.float32)); diz(f'{c:95s}',{x:round(v,4) if not isinstance(v,list) else [round(z,3) for z in v] for x,v in R[c].items()})
+    EB.grava('especialistas',R)
+    if os.environ.get('NEURONIOS')=='0': diz('PRONTO (so especialistas)'); raise SystemExit(0)
     # 2) cada caracteristica no seu melhor neuronio, depois as MLs por cima
     f=os.path.join(EB.OOF,'..',f'neuronio_escolhido_{ALVO}{os.environ.get("RODADA","")}.json')
     if os.path.exists(f): J=json.load(open(f))
@@ -69,7 +71,7 @@ if __name__=='__main__':
         if modo=='troca so onde a curva ganha': return np.where(usa[None],T,X0)
         return np.hstack([X0,T[:,usa]])
     for modo in('troca','troca so onde a curva ganha','original + neuronio onde ganha'):
-        for m in('regressao linear','regressao logistica (escolha entre 6)','LDA','LightGBM')+(('CatBoost que escolhe',) if n>2 else ()):
+        for m in('regressao linear','regressao logistica (escolha entre 6)','LDA','LightGBM'):
             o=np.zeros(len(d.y))
             try:
                 for k in range(4): d.X=passa(k,modo); d.F=d.X.shape[1]; d.C=centra(d.X.reshape(d.ng,Q,-1)).reshape(d.ng*Q,-1); s=np.asarray(ms[m](d,d.linhas(d.fd!=k),d.linhas(d.fd==k),np.arange(d.F)),float); o[d.linhas(d.fd==k)]=(s-s.mean())/(s.std()+1e-9)
