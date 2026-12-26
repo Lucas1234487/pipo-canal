@@ -56,7 +56,7 @@ def quadro(t):
     im=poe(im,A(s))
     # menino
     y=CHAO-590*E; ol,bo,an,tb,pi,be,bd,fr,ocu,inc=(.7,.35),'reta',False,0.,0.,None,None,True,True,0.; L_=lambda px,py:((px-XP)/E,(py-y)/E)
-    if cava: ent=1. if t<2.0 or t>5.2 else (1-sm(2.0,2.22,t)) if t<3 else sm(5.0,5.2,t); q=t*13; inc=.13*ent; bd=[(96,76),(mix(142,228,ent),mix(170,120+22*math.sin(q),ent)),(mix(132,322+34*math.sin(q),ent),mix(262,176+30*math.cos(q),ent))]; be=[(-104,76),(mix(-150,10,ent),mix(170,190-16*math.sin(q),ent)),(mix(-140,300-34*math.sin(q),ent),mix(264,214-30*math.cos(q),ent))]; ol=(.62+.12*math.sin(t*5),.62); bo='torta' if (t*1.4)%1<.5 else 'reta'; tb=.04*math.sin(q)
+    if cava: ent=1. if t<2.0 or t>5.2 else (1-sm(2.0,2.22,t)) if t<3 else sm(5.0,5.2,t); q=t*13; inc=.13*ent; bd=[(96,76),(mix(142,240,ent),mix(170,60+18*math.sin(q),ent)),(mix(132,372+26*math.sin(q),ent),mix(262,176+24*math.cos(q),ent))]; be=[(-104,76),(mix(-150,140,ent),mix(170,72-14*math.sin(q),ent)),(mix(-140,400-26*math.sin(q),ent),mix(264,200-22*math.cos(q),ent))]; ol=(.62+.12*math.sin(t*5),.62); bo='torta' if (t*1.4)%1<.5 else 'reta'; tb=.04*math.sin(q)
     elif t<3.60: k=sm(2.36,2.56,t)*(1-sm(3.46,3.58,t)); bd=[(96,76),(mix(142,210,k),mix(170,34,k)),(mix(132,330,k),mix(262,-36+8*math.sin(t*22),k))]; ol,an,bo=(.82,-.12),k>.5,'torta' if t<2.7 else 'grita' if t<3.2 else 'reta'
     elif t<5.0:
         k=sm(3.60,3.80,t)*(1-sm(3.86,4.02,t))+sm(4.44,4.62,t)*(1-sm(4.70,4.90,t)); w=26*math.sin(t*26)*(4.0<t<4.44); ocu=not semo; bd=[(96,76),(mix(156,196,k),mix(170,20,k)),(mix(34+w,140,k),mix(206,-226,k))]; be=[(-104,76),(-160,176),(-20-w*.4,214)]; ol=(.1,.2) if semo else (.0,.1); pi=.52 if semo else 0.; bo='reta'

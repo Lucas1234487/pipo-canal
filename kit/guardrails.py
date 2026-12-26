@@ -23,7 +23,7 @@ LIMITES = {
     "largura": 720, "altura": 1280,
     # 02/12 (ciclo 03, E4): C e M curtos em loop. No Studio, duração x % visto = -0,69 (n=23);
     # o único C/M de 22 s teve 76,8% visto contra mediana de 57% dos de 28-43 s. H segue 45-75.
-    "duracao": {"M": (15, 30), "H": (45, 75), "C": (15, 30), "_": (15, 95)},
+    "duracao": {"M": (15, 30), "H": (45, 75), "C": (15, 30), "_": (15, 95), "S7": (5, 8)},
     "titulo_max": 60,          # YouTube corta perto de 50 no celular; >60 é falha
     "titulo_ideal": 50,
     "hashtags": (3, 5),
@@ -967,8 +967,10 @@ def checa(pasta, pilar=None):
             R.falha("resolucao", f"{v[0].get('width') if v else '?'}x{v[0].get('height') if v else '?'} (esperado 720x1280)")
         (R.ok if a else R.falha)("audio", "tem trilha" if a else "sem áudio")
         dur = float(info.get("format", {}).get("duration", 0))
-        lo, hi = LIMITES["duracao"].get(pilar, LIMITES["duracao"]["_"])
-        (R.ok if lo <= dur <= hi else R.falha)("duracao", f"{dur:.1f}s (pilar {pilar}: {lo}-{hi}s)")
+        # 26/12: pasta "_S7" = formato de 7 s com texto longo (docs/diretor/modelo_receita/PADROES.md, V1 a V3)
+        pd = "S7" if os.path.basename(os.path.normpath(pasta)).endswith("_S7") else pilar
+        lo, hi = LIMITES["duracao"].get(pd, LIMITES["duracao"]["_"])
+        (R.ok if lo <= dur <= hi else R.falha)("duracao", f"{dur:.1f}s (pilar {pd}: {lo}-{hi}s)")
         # Ciclo 04 (02/12): o FB recusou o C da vó em 01/12 ("unable to process the media") porque o upload.mp4
         # foi regravado depois de agendado. Quem agenda grava o sha256 em agendado.json ("upload_sha256",
         # `python3 kit/guardrails.py --marca <pasta>`); se o arquivo mudar depois, é FALHA: reagendar, nunca trocar por baixo.
