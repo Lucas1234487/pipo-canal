@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26 17:06",
+ "quando": "2026-12-26 17:36",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -66,6 +66,15 @@
    "min": 0.3,
    "fim": "17:06",
    "log": " 0.001092969909593955,\n   \"de\": -0.0037432257835373294,\n   \"ate\": 0.005668711880617765,\n   \"chance_de_ser_melhor\": 0.674\n  },\n  {\n   \"conta\": \"LightGBM_que_ordena_(xendcg)__tudo\",\n   \"acerto\": 0.6460801511267036,\n   \"vantagem\": 0.000890568074483955,\n   \"de\": -0.003260382118499486,\n   \"ate\": 0.005076109891977165,\n   \"chance_de_ser_melhor\": 0.646\n  }\n ],\n \"melhor sozinha: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6499034548416135,\n  \"na_outra_metade\": 0.6461348547326166,\n  \"a_conta_de_base_na_outra\": 0.6452928059931492,\n  \"vantagem_real\": 0.0008420487394674528,\n  \"erro\": 0.0028679862393459193,\n  \"mais_escolhidas\": [\n   [\n    \"CatBoost_que_escolhe__tudo\",\n    133\n   ],\n   [\n    \"esp3_rede\",\n    34\n   ],\n   [\n    \"esp99_reta\",\n    33\n   ],\n   [\n    \"esp99_escolha_entre_6\",\n    17\n   ],\n   [\n    \"saida_1\",\n    16\n   ],\n   [\n    \"esp3_arvores\",\n    13\n   ]\n  ]\n },\n \"mistura: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6560132694248536,\n  \"na_outra_metade\": 0.6524938797749447,\n  \"a_conta_de_base_na_outra\": 0.6468430189660972,\n  \"vantagem_real\": 0.005650860808847469,\n  \"erro\": 0.0027406823098375726,\n  \"vezes_que_ganhou\": 0.9583333333333334,\n  \"contas_na_mistura\": 9.25\n },\n \"respostas embaralhadas\": {\n  \"melhor_de_todas_na_metade_que_escolheu\": 0.5160913559830177,\n  \"melhor_de_todas_na_outra\": 0.49740861726188473,\n  \"mistura_na_metade_que_escolheu\": 0.5220565892692577,\n  \"mistura_na_outra\": 0.49606584386045033,\n  \"pior_caso_mistura_na_outra\": 0.5045223441263046\n }\n}\n"
+  },
+  "s01_base": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 30.4,
+   "fim": "17:36",
+   "log": "17:06:10 lendo KuaiRand-1K/data/video_features_basic_1k.csv 0.4 GB (demora alguns minutos)\n17:08:18 lendo KuaiRand-1K/data/video_features_statistic_1k.csv 3.4 GB (demora alguns minutos)\n17:20:43 numeros prontos 4371868 videos, id maior 4371899\n17:20:44 canais 111184 videos 2004552\n17:20:47 rede <HTTPError 500: 'INTERNAL SERVER ERROR'>\n17:22:49 categories 0.6 milhoes de linhas\n17:22:58 captions 0.9 milhoes de linhas\n17:25:13 categories 2.0 milhoes de linhas\n17:25:25 captions 2.4 milhoes de linhas\n17:27:37 captions 3.9 milhoes de linhas\n17:27:41 categories 3.5 milhoes de linhas\n17:29:11 legendas 0.859 com texto na capa 0.232\n17:29:45 assuntos 0.994\n17:29:55 pedacos de texto 33224256\n17:32:19 sentido pronto (2004552, 96)\n17:32:23 seguir mesas 16000 canais 10651\n17:32:41 grupo memo (96000, 28)\n17:32:59 grupo mundo (96000, 8)\n17:32:59 grupo assunto (96000, 90)\n17:32:59 grupo dur (96000, 13)\n17:32:59 grupo forma (96000, 25)\n17:33:01 grupo texto (96000, 79)\n17:33:01 grupo estilo (96000, 24)\n17:33:12 grupo trama (96000, 9)\n17:33:12 grupo sentido (96000, 40)\n17:33:59 tom 1 de 10\n17:34:32 tom 2 de 10\n17:35:18 tom 3 de 10\n17:35:41 tom 4 de 10\n17:36:05 tom 5 de 10\n17:36:20 tom 6 de 10\n17:36:20 tom 7 de 10\n17:36:20 tom 8 de 10\n17:36:21 tom 9 de 10\n17:36:21 tom 10 de 10\n17:36:22 grupo tom (96000, 92)\n17:36:22 seguir pronto 96000 linhas 408 caracteristicas\n17:36:25 mesas 12812 caracteristicas 408 canais 8519\n17:36:25 PRONTO ~\\pipo_ml\\estouro\\res_seguir_v2\n"
   }
  }
 }
