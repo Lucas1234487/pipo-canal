@@ -2,7 +2,7 @@
 
 Teste visual do achado do estudo (`docs/diretor/modelo_receita/TRES_MODELOS.md`): vídeo de até 7 s com mais de 25 palavras na tela. Sem fala, em laço: o menino entra no quarto, esquece, volta para o corredor, lembra e entra de novo.
 
-**v2 (26/12, 11h12), pedido do Lucas:** texto mais para cima, mais objetos embaixo e nada óbvio, para a pessoa querer achar o que acontece. Escondido na cena: o recado na parede diz o que ele foi buscar; a Pipo está entre os bichos da prateleira cortando bonequinhos de papel e congela quando ele olha; a noite inteira passa na janela e no relógio; o retrato segue ele com os olhos; o gato só acorda quando ele sai. Ele gostou do formato sem narrador.
+**v2 (26/12, 11h12), pedido do Lucas:** texto mais para cima, mais objetos embaixo e nada óbvio, para a pessoa querer achar o que acontece. Escondido na cena: o recado na parede diz o que ele foi buscar; a Pipo está entre os bichos da prateleira cortando bonequinhos de papel e congela quando ele olha; a noite inteira passa na janela e no relógio; o retrato segue ele com os olhos; o gato só acorda quando ele sai. Ele gostou do formato sem narrador. **v3 (11h21):** a tesoura voltou para o balão, porque sem ela a frase "pegar uma coisa" ficava solta.
 
  **Não é decisão de formato; o Lucas ainda vai dizer o que acha.**
 

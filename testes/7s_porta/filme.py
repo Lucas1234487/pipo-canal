@@ -50,7 +50,7 @@ def tesoura(c,x,y,e,g=0.,ab=1.):
 def balao(c,x,y,e,t,modo):
     if e<.03: return
     c.save(); c.translate(x,y); c.scale(e,e); [elip(c,a,b,r,r,INK,18) for a,b,r in((-64,0,58),(0,-30,74),(66,-2,58),(0,30,64))]; [elip(c,a,b,r,r,(255,255,255),0) for a,b,r in((-64,0,58),(0,-30,74),(66,-2,58),(0,30,64))]; [elip(c,a,b,r,r,(255,255,255),8) for a,b,r in((-46,106,17),(-64,144,10))]
-    if modo=='sabe': [risco(c,[(math.cos(a)*62,-14+math.sin(a)*62),(math.cos(a)*(78+5*math.sin(t*12)),-14+math.sin(a)*(78+5*math.sin(t*12)))],8,(255,190,60)) for a in np.arange(7)*math.pi/6-math.pi]; elip(c,0,-16,38,40,(255,224,96),8); ret(c,-17,22,34,30,6,(150,156,180),7); risco(c,[(-12,-8),(-4,-22),(4,-8),(12,-22)],5,(190,120,30))
+    if modo=='sabe': tesoura(c,0,14,.74,.35+.10*math.sin(t*6))      # o que ele vai pegar: sem isso a frase fica solta
     else: [elip(c,48*math.cos(q*math.pi/4),48*math.sin(q*math.pi/4)-4,10,10,(70,76,110) if (q/8-t*1.1)%1>.55 else (206,210,226),0) for q in range(8)]
     c.restore()
 def guri(c,t,fase,amp,olhar,boca,an=False,tomba=0.,pisca=0.):
