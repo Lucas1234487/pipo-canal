@@ -46,10 +46,15 @@ def carrega():
     if QUAL=='viewsk': md=np.array([np.median(B.pl[a:b]) for a,b in zip(B.ini[:-1],B.ini[1:])])[c]; z=B.pl/np.maximum(md,1); v=((z>=3)*1.+2*(z>=10)).astype(np.float32); ok=np.ones(B.N,bool)
     else: x,_,r=B.taxa(SB.ALVOS[QUAL]); mu=B.pl*r; ok=mu>=3; v=np.minimum(x/np.maximum(mu,1e-9),8).astype(np.float32)
     s=np.where(ok&(fd<4))[0]; u,ci=np.unique(c[s],return_inverse=True); return F[:,s],N,G,ci,fd[s],v[s],np.ones(len(s),bool),25,s
+def arquivo_mais():
+    from estouro_dados import cam; return cam(f"mais_{os.environ.get('MAIS','perguntas')}_{QUAL}_{os.environ.get('TETO','0')}.npz")
 class Serie:
     def __init__(s,so=None,sem=0):
         F,N,G,c,fd,v,no,teto,lin=carrega(); teto=int(os.environ.get('TETO',teto)); r=np.random.default_rng(sem); o=np.lexsort((r.random(len(c)),c)); pos=np.arange(len(c))-np.r_[0,np.where(np.diff(c[o]))[0]+1][np.cumsum(np.r_[0,np.diff(c[o])!=0])]; k=np.zeros(len(c),bool); k[o[pos<teto]]=True; tot=np.bincount(c[k],v[k],minlength=c.max()+1); k&=tot[c]>0      # canal sem nenhum acerto nao ensina nada aqui
-        g=[j for j in range(len(N)) if (so is None or (so=='conteudo' and G[j]!='memo')) and not N[j].startswith(CONTROLE)]; s.F=F[g][:,k]; s.N=[N[j] for j in g]; s.G=[G[j] for j in g]; _,s.c=np.unique(c[k],return_inverse=True); s.fd,s.v,s.no,s.lin=fd[k],v[k].astype(np.float64),no[k],lin[k]; s.nc=s.c.max()+1; s.V=np.bincount(s.c,s.v,minlength=s.nc); s.a=s.fd<3; s.p=s.fd==3; s.M=[]; s.beta=np.zeros(0); s.S=s.F[:,s.a].astype(np.float32); s.fora=[]; print(time.strftime('%H:%M:%S'),QUAL,len(s.N),'bandeiras |',s.a.sum(),'videos para achar em',len(np.unique(s.c[s.a])),'canais |',s.p.sum(),'para conferir em',len(np.unique(s.c[s.p])),flush=True)
+        g=[j for j in range(len(N)) if (so is None or (so=='conteudo' and G[j]!='memo')) and not N[j].startswith(CONTROLE)]; s.F=F[g][:,k]; s.N=[N[j] for j in g]; s.G=[G[j] for j in g]; _,s.c=np.unique(c[k],return_inverse=True); s.fd,s.v,s.no,s.lin=fd[k],v[k].astype(np.float64),no[k],lin[k]; s.nc=s.c.max()+1
+        if os.environ.get('MAIS'):      # bandeiras a mais, ja na ordem das linhas escolhidas
+            Z=np.load(arquivo_mais()); assert (Z['lin']==s.lin).all(); s.F=np.concatenate([s.F,Z['F']]); s.N+=[str(x) for x in Z['N']]; s.G+=['pergunta']*len(Z['N'])
+        s.V=np.bincount(s.c,s.v,minlength=s.nc); s.a=s.fd<3; s.p=s.fd==3; s.M=[]; s.beta=np.zeros(0); s.S=s.F[:,s.a].astype(np.float32); s.fora=[]; print(time.strftime('%H:%M:%S'),QUAL,len(s.N),'bandeiras |',s.a.sum(),'videos para achar em',len(np.unique(s.c[s.a])),'canais |',s.p.sum(),'para conferir em',len(np.unique(s.c[s.p])),flush=True)
     def esp(s,b=None):
         b=s.beta if b is None else b; f=np.exp(sum((bk*m for bk,m in zip(b,s.M)),np.zeros(len(s.v)))); return s.V[s.c]*f/np.bincount(s.c,f,minlength=s.nc)[s.c]
     def ajusta(s,q):
@@ -129,4 +134,4 @@ def corre(so=None,maximo=60,sai=None,zmin=2.33):
     print('guardados',len(D),'recusados',len(rec),flush=True); return D,s
 if __name__=='__main__':
     a=argparse.ArgumentParser(); a.add_argument('--so',default=None); a.add_argument('--maximo',type=int,default=60); a.add_argument('--sai',default=None); a.add_argument('--processos',default=1); g=a.parse_args()
-    import estouro_busca as EB; corre(g.so,g.maximo,g.sai or os.path.join(EB.RES,f'padroes_{QUAL}{"_"+g.so if g.so else ""}.json'))
+    import estouro_busca as EB; corre(g.so,g.maximo,g.sai or os.path.join(EB.RES,f'padroes_{QUAL}{"_"+g.so if g.so else ""}{"_"+os.environ["MAIS"] if os.environ.get("MAIS") else ""}{"_c"+os.environ["TETO"] if os.environ.get("TETO") else ""}.json'))
