@@ -76,6 +76,13 @@ O pior grupo de começos: paisagem, estátua e pintura antiga (9% segura, 70% so
   - Nossas aberturas: das 184 publicações medidas, nenhuma tem frase de situação ("quando", "POV", "se").
   - Códigos: falas.py, falas_nossas.py, relacoes8.py, relacoes9.py, conta4.py, nossas_frases.py.
 
+- **Sexta rodada (25/12, 21h30): 8.149 vídeos do PC, 6.320 nunca usados.** Prova final do padrão: 8 itens acertam 74,5%, e as 10 receitas ficaram acima da média (ver `PADRAO.md` v1.3).
+  - **Corrigido:** eu tinha escrito que mais vídeo quase não melhorava. Melhora: na mesma prova de 1.500 vídeos, 82,3% treinando com 1.000, 83,5% com 3.000, 84,3% com 6.000 e 85,4% com 9.730. Cada vez que a base dobra, sobe perto de 1 ponto.
+  - Nos 10% de que o modelo mais gosta, 76% seguram e 7% soltam; nos 10% de que menos gosta, 5% e 83%.
+  - **Nos nossos** (só imagem e som): no Instagram a nota acompanha as views (+0,25, 76 vídeos, 3% de chance de ser acaso; terço de nota alta com mediana de 1.282 views, terço de nota baixa com 309), mas o pulo é igual nos três terços. No YouTube vai ao contrário (−0,25, 55 vídeos).
+  - Lugar na base, de 0 a 100: escola 87 a 90, manga 70 a 75, reclamação 67 a 74, cutucador 64 a 66; os que saíram, Sol 35, Gelo x Vulcão 28, vírus 28, touro 23. Mediana dos nossos publicados: 64.
+  - Códigos: junta_pc.py, final1.py, final2.py, palavras.py, tudo.py, nossos_nota.py.
+
 **O que fez a conta fechar:** (1) prever quem fica em vez de prever views; (2) descrever o vídeo pelo que ele mostra, em 258 cenas, e não por brilho e corte; (3) buscar padrão em vez de nota; (4) conferir em vídeos que não entraram em nenhuma escolha.
 
 Tudo isso virou o `PADRAO.md` e o teste do `CICLO_2026-12-28.md`.

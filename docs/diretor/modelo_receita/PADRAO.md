@@ -1,61 +1,75 @@
-# Padrão de abertura "encrenca" (v1.2, 25/12/2026, confirmado em vídeos novos)
+# Padrão de abertura "encrenca" (v1.3, 25/12/2026, prova final em 6.320 vídeos novos)
 
 **Em uma linha:** nos 5 primeiros segundos alguém está prestes a se dar mal, e uma frase parada no alto conta a situação como se fosse com você. O fato curioso vem depois, como explicação.
 
 É ponto de partida, não obrigação. Serve para short novo e para corte de longo. Checagem: `python3 kit/padrao.py fila/<pasta>`.
 
+## Prova final
+Tudo o que está aqui foi escolhido antes de chegarem 6.320 vídeos novos lidos no PC. Os números abaixo são só deles, salvo quando diz outra coisa. "Pontos" = quanto sobe a diferença entre os que seguram e os que soltam.
+
 ## Os 8 itens
-Um ponto para cada. Acerto em separar quem segura de quem solta: 76% nas duas bases (a lista antiga, de 13 itens, fazia 74% na de estudo e 71% nos vídeos do PC). Prova: escolhendo os itens só na base de estudo, 75,7% no PC; escolhendo em metade de tudo, 75,8% na outra metade.
+Um ponto para cada. Acerto em separar quem segura de quem solta: 74,5% (a lista antiga, de 13 itens: 71,8%).
 
-| Item | Como fazer | O que soma sozinho, em pontos (base e PC) |
+| Item | Como fazer | Soma, descontando os outros |
 |---|---|---|
-| 1. Mãos, algo prestes a acontecer | mão, vara, copo ou porta no meio do caminho; o desfecho só depois dos 5 s | +31 e +25 |
-| 2. Som forte que depois baixa | já tocando alto no quadro 0, sem crescer; primeira pancada depois de 0,5 s; daí em diante mais baixo | +28 e +28 |
-| 3. Frase de situação ou fala de alguém | ver "A frase" | +25 e +14 |
-| 4. Conflito entre dois personagens | quem ameaça e quem vai levar, os dois no quadro 0 | +20 e +25 |
-| 5. Cara irônica | cena comum com comentário debochado, ou personagem sério ouvindo um absurdo | +17 e +17 |
-| 6. Cara de meme com legenda | frase em cima, cena embaixo, tudo num quadro só | +14 e +19 |
-| 7. Movimento que para e anda | gesto, pausa, gesto. Melhor ainda: parado e, entre 1,5 e 3 s, um arranque com pancada junto | +15 e +15 |
-| 8. Frase na tela e fala logo | alguém já fala no 1º meio segundo | +15 e +9 |
+| 1. Mãos, algo prestes a acontecer | mão, vara, copo ou porta no meio do caminho; o desfecho só depois dos 5 s | +24 |
+| 2. Som forte que depois baixa | já tocando alto no quadro 0, sem crescer; primeira pancada depois de 0,5 s; daí em diante mais baixo | +24 |
+| 3. Frase de situação ou fala de alguém | ver "A frase" | +20 |
+| 4. Conflito entre dois personagens | quem ameaça e quem vai levar, os dois no quadro 0 | +19 |
+| 5. Cara irônica | cena comum com comentário debochado, ou personagem sério ouvindo um absurdo | +18 |
+| 6. Frase na tela e fala logo | alguém já fala no 1º meio segundo | +15 |
+| 7. Cara de meme com legenda | frase em cima, cena embaixo, tudo num quadro só | +14 |
+| 8. Movimento que para e anda | gesto, pausa, gesto; ou parado e, entre 1,5 e 3 s, um arranque | +14 |
 
-"Pontos" = quanto sobe a diferença entre os que seguram e os que soltam, já descontando os outros sete.
+| Itens juntos | Segura | Solta | Vídeos |
+|---|---|---|---|
+| 0 | 11% | 61% | 725 |
+| 1 | 18% | 48% | 1.358 |
+| 2 | 31% | 31% | 1.429 |
+| 3 | 41% | 24% | 1.192 |
+| 4 | 47% | 20% | 859 |
+| 5 | 59% | 16% | 494 |
+| 6 ou mais | 64% | 12% | 263 |
 
-| Itens juntos | Segura / solta, base de estudo | Segura / solta, vídeos do PC |
-|---|---|---|
-| 0 | 7% / 67% | 6% / 66% |
-| 1 | 18% / 47% | 16% / 46% |
-| 2 | 33% / 31% | 31% / 34% |
-| 3 | 44% / 25% | 46% / 21% |
-| 4 | 53% / 20% | 48% / 21% |
-| 5 | 58% / 15% | 56% / 10% |
-| 6 ou mais | 65% / 11% | 65% / 20% |
+O que mais tira: meio segundo mudo no começo (−18), ficar 5 s na mesma cena (−15), ninguém falando (−9). Nos vídeos parecidos com os nossos, clima de mistério tira 13.
 
-Ajudam de carona: trocar de cena pelo menos uma vez em 5 s (ficar na mesma cena tira 9 pontos), nada de cenário vazio, duas coisas que não andam juntas, família na frase.
+**Não se confirmou:** pausa com som baixo e imagem parada no meio (−1, erro de 2).
 
 ## A frase: o tipo pesa mais que o tamanho
-**Correção de 25/12, noite.** A regra antiga dizia "6 a 13 palavras". O leitor de texto colava palavras ("Whenyousubmit" contava como uma), e a contagem saía errada: a mediana era 5 e virou 8. Refeita a conta, o tamanho quase não importa. Frase longa que não é situação, não fala com você e não é fala de alguém tira 10 pontos.
+| Abertura | Segura | Solta | Vídeos |
+|---|---|---|---|
+| Sem frase | 22% | 47% | 2.014 |
+| Outra frase | 35% | 30% | 3.403 |
+| Situação, fala de alguém ou tentativa | **53%** | **17%** | 903 |
 
-Efeito contra as outras frases, com o mesmo visual e o mesmo som, nas duas bases juntas (vídeos na base de estudo e no PC):
+Vale até para começo ruim: em cenário vazio, a situação leva de 17% / 53% para 46% / 20%.
 
-| Tipo de frase | Efeito | Vídeos |
+Efeito de cada tipo contra as outras frases, com o mesmo visual e o mesmo som:
+
+| Tipo de frase | Efeito (erro) | Vídeos |
 |---|---|---|
-| **"POV: você..."** | +42 | 50 e 33 |
-| **Situação com virada** ("Quando..., até que...", "..., mas...") | +37 | 30 e 16 |
-| **Fala de alguém entre aspas** (Vendedor: "leva esse mesmo"), com o personagem reagindo calado | +29 | 86 e 59 |
-| "Todo mundo", "toda vez que", "ninguém" | +24 | 42 e 45 |
-| Alguém tentando e não conseguindo | +21 | 53 e 35 |
-| Situação em geral ("quando", "se", "eu tentando") | +19 | 298 e 167 |
-| "Depois de...", "antes de..." | +19 | 37 e 26 |
-| Desafio, adivinhe | +13 | 42 e 31 |
-| Família (mãe, pai, irmão, filho) | +13 | 90 e 58 |
-| Dizer "você" sem ser situação | −2 | 211 e 134 |
-| Número na frase | −4 | 281 e 192 |
-| Amor, saudade, beleza | −11 | 78 e 43 |
+| "Eu quando...", "eu tentando..." | +29 (4) | 69 |
+| Situação com família | +23 (4) | 59 |
+| **Fala de alguém entre aspas**, com o personagem reagindo calado | +22 (4) | 175 |
+| **"Todo mundo", "toda vez que", "ninguém"** | +22 (4) | 126 |
+| Situação com virada ("até que", "mas") | +20 (4) | 61 |
+| **"Quando..."** | +19 (4) | 302 |
+| Pergunta | +18 (5) | 304 |
+| Escola e trabalho | +18 (5) | 111 |
+| Dinheiro | +17 (4) | 99 |
+| "Se você..." | +17 (5) | 119 |
+| Família | +16 (5) | 237 |
+| Desafio, adivinhe | +16 (5) | 98 |
+| Tentando e não conseguindo | +12 (4) | 103 |
+| "POV: você..." | +9 (4) | 98 |
+| Dizer "você" sem ser situação | +1 (5) | 469 |
+| Número na frase | −6 (4) | 571 |
+| 16 a 22 palavras | −12 (4) | 374 |
 
-- **No alto.** No alto 62%/12%; no meio 44%/23%; embaixo 40%/28%. Nos vídeos novos: 52%/16%, 44%/22% e 28%/26%.
-- **Letra de 3% a 7% da altura** (58 a 134 px em 1920).
-- **Frase e fala juntas:** situação na tela com alguém já falando no 1º meio segundo: +54 e +56 de saldo. Outra frase qualquer com a fala chegando depois: +8 e +8, e é onde estão 38% dos nossos.
-- Não abrir com número, data nem palavra solta.
+- "POV" parecia o melhor de todos (+42 na primeira amostra) e encolheu para +9. Com poucos vídeos e efeito ainda maior: "aquele momento em que" e "Nome: fala" (+40 a +47, de 20 a 31 vídeos).
+- **Não existe palavra mágica.** 346 palavras e pedaços de frase testados: o que funciona numa parte dos vídeos não se repete na outra (0,09; 1 = igual). O que se repetiu foi começar com "você", as aspas e os dois-pontos de fala.
+- O tamanho quase não importa até 15 palavras.
+- **No alto da tela, letra de 3% a 7% da altura** (58 a 134 px em 1920). Não abrir com número, data nem palavra solta.
 
 ## O som, meio segundo por meio segundo
 O que ajuda, já descontando a imagem e a frase (as duas bases concordam em 0,94):
@@ -90,7 +104,7 @@ De cada 100 que estão no 5º segundo, 67 chegam ao 10º. Indícios de 62 vídeo
 | Fofo, contando história, sem frase | −31 e −23 | 10% |
 | Cenário sem ninguém, clima de mistério | −61 e −70 | 6% |
 
-Nos vídeos da base mais parecidos com os nossos, o que mais ajuda é a frase de situação (+48), a pausa com som baixo e imagem parada no meio (+32) e falar com você (+31). O que mais tira é a cara de mistério e medo (−19). A cara fofa tira pontos na base, mas nos nossos ela não atrapalha.
+Nos vídeos da base mais parecidos com os nossos, o que mais ajuda é frase com alguém já falando (+40), arranque depois de uma parada (+39) e situação (+28). O que mais tira: meio segundo mudo (−21), ninguém falando (−16) e ficar na mesma cena (−14).
 
 ## Relações novas (25/12, noite)
 Achadas na base de estudo e confirmadas nos vídeos novos do PC. Número = quantos pontos a mais de "segura" do que de "solta" (base | PC).
@@ -122,22 +136,22 @@ Na animação, que é o nosso caso: sem frase, 16% segura e 61% solta; com outra
 - 0,50 = não diz nada; acima, segura; abaixo, solta. 369 situações e 121 grupos visuais testados; os dois mapas batem entre as bases em 0,94 e 0,79.
 
 ## Dez receitas, para não repetir sempre a mesma
-Achadas na base de estudo, nas duas metades dela, e conferidas no PC. Das 1.170 combinações que passaram na base, 86% continuaram bem acima da média no PC. Comparação: um vídeo qualquer segura 35% e solta 32%.
+Nos 6.320 novos. Comparação: um vídeo qualquer segura 34% e solta 34%.
 
-| Receita | O que tem | Base: segura / solta | PC: segura / solta | Vídeos |
-|---|---|---|---|---|
-| **Bronca** | cara de reclamação + frase com alguém já falando + para e anda | 72 / 11 | 69 / 19 | 116 e 70 |
-| **Foto falante** (a mais barata) | imagem parada com som alto no 1º segundo + fala logo + cara de meme forte | 72 / 7 | 70 / 12 | 74 e 40 |
-| **Susto** | cara de meme forte + som forte que baixa + arranque depois de 1,5 s | 84 / 7 | 74 / 11 | 43 e 19 |
-| **Briga com pausa** | conflito + som e imagem alternados + arranque depois de 1,5 s | 82 / 7 | 64 / 9 | 56 e 22 |
-| **Quando...** | "quando", "POV" ou "se" + cara de meme + para e anda | 64 / 9 | 79 / 0 | 86 e 24 |
-| **Sala de aula** | escola + frase com alguém já falando + pausa de som baixo e imagem parada | 70 / 12 | 71 / 7 | 66 e 42 |
-| **Disseram isso** | fala de alguém entre aspas + cara de meme forte | 73 / 4 | 62 / 15 | 55 e 40 |
-| **É com você** | frase que fala com você + cara de meme + som forte que baixa | 67 / 11 | 64 / 9 | 132 e 47 |
-| **Dia a dia** | frase que fala com você + problema comum + gente em cena | 64 / 2 | 55 / 5 | 86 e 20 |
-| **Briga** | conflito + som alto no 1º segundo + para e anda | 67 / 14 | 67 / 19 | 207 e 100 |
+| Receita | O que tem | Segura / solta | Vídeos |
+|---|---|---|---|
+| **Briga com pausa** | conflito + som e imagem alternados + arranque depois de 1,5 s | 68 / 14 | 73 |
+| **Susto** | cara de meme forte + som forte que baixa + arranque depois de 1,5 s | 66 / 11 | 71 |
+| **Briga** | conflito + som alto no 1º segundo + para e anda | 66 / 17 | 338 |
+| **É com você** | frase que fala com você + cara de meme + som forte que baixa | 63 / 15 | 137 |
+| **Foto falante** (a mais barata) | imagem parada com som alto no 1º segundo + fala logo + cara de meme forte | 58 / 19 | 139 |
+| **Bronca** | cara de reclamação + frase com alguém já falando + para e anda | 58 / 20 | 207 |
+| **Disseram isso** | fala de alguém entre aspas + cara de meme forte | 56 / 16 | 103 |
+| Dia a dia | frase que fala com você + problema comum + gente em cena | 52 / 24 | 75 |
+| Quando... | "quando", "POV" ou "se" + cara de meme + para e anda | 49 / 19 | 85 |
+| Sala de aula | escola + frase com alguém já falando + pausa | 48 / 18 | 130 |
 
-"Som e imagem alternados" = quando a imagem mexe, o som baixa; quando a imagem para, o som sobe.
+As três últimas encolheram na prova final. "Som e imagem alternados" = quando a imagem mexe, o som baixa; quando ela para, o som sobe.
 
 **Pior começo:** cenário e sem frase, 17% segura e 54% solta. Mapa antigo, livro aberto, retrato de rei, castelo, pirâmide e planeta girando estão entre os piores quadros de abertura testados (0,37 a 0,43; 0,50 = tanto faz).
 

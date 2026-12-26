@@ -1,0 +1,13 @@
+# o modelo com tudo: quanto melhora com 9.700 videos; prova em 1.500 novos separados
+import io,contextlib,re,pickle,time
+with contextlib.redirect_stdout(io.StringIO()):
+    s=open('/tmp/ml/run5/conta2.py').read().split('nm=list(IT); A=')[0]; exec(s); sys.path.insert(0,'/tmp/ml/run5'); from conceitos import emb
+from sklearn.svm import SVR; from sklearn.decomposition import PCA; import lightgbm as lgb
+novo=~np.isin(vb,np.load('/tmp/ml/snap/pc1.npz')['v']); r=np.random.default_rng(9); te_=np.zeros(len(yb),bool); te_[r.permutation(np.where(novo)[0])[:1500]]=True
+suav=lambda x:np.stack([x[:,i*4:i*4+4].mean(1) for i in range(10)],1); som=lambda W_:np.hstack([suav(W_[:,:,CH.index(n)]) for n in('vol','mov','ataque','voz')])
+im=lambda c_:np.concatenate([c_.mean(1),c_[:,0],c_[:,2:].mean(1)-c_[:,0]],1); C_all=np.vstack([im(c),im(cb)]); pc=PCA(200,random_state=0).fit(C_all[::2]); I_=pc.transform(C_all); I_/=I_[:,0].std(); S_=np.vstack([som(W0),som(WP)]); S_=(S_-S_.mean(0))/S_.std(0); tt=np.r_[t0,tb]; Fr=np.r_[F0,Fb]; ET_=emb([str(q)[:200] if str(q) else 'x' for q in tt]); ET_=np.where(Fr[:,None],ET_-ET_[Fr].mean(0),0); pt=PCA(60,random_state=0).fit(ET_[Fr]); Tt=pt.transform(ET_)/pt.transform(ET_[Fr])[:,0].std()
+itn=[k for k in IT]; Itm=np.column_stack([np.r_[np.asarray(IT[k][0]),np.asarray(IT[k][1])] for k in itn]).astype(float); Z=np.hstack([I_*1.,S_*.18,Itm*.45,Tt*.35,np.vstack([im0,imb])*6]); Y=np.r_[y,yb].astype(float); tr=np.r_[np.ones(len(y),bool),~te_]; i_tr=r.permutation(np.where(tr)[0]); i_te=len(y)+np.where(te_)[0]; yt_=yb[te_]; au=lambda p:roc_auc_score(yt_[yt_!=1]==2,p[yt_!=1]); print('treino',len(i_tr),'prova',len(i_te),'medidas',Z.shape[1],flush=True)
+np.savez('/tmp/ml/tudo.npz',Z=Z.astype(np.float32),Y=Y,i_tr=i_tr,i_te=i_te)
+for n in(1000,3000,6000,len(i_tr)):
+    a=i_tr[:n]; t=time.time(); g=1/Z.shape[1]/Z[a].var(); p=SVR(C=.7,gamma=g*.6,cache_size=1500).fit(Z[a],Y[a]).predict(Z[i_te]); q=Ridge(300).fit(Z[a],Y[a]).predict(Z[i_te]); b=np.mean([lgb.train(dict(objective='huber',learning_rate=.03,num_leaves=15,min_data_in_leaf=40,feature_fraction=.3,bagging_fraction=.7,bagging_freq=1,lambda_l2=10,verbose=-1,num_threads=2,seed=s_),lgb.Dataset(Z[a],Y[a]),350).predict(Z[i_te]) for s_ in range(2)],0); rk=lambda v:rankdata(v)/len(v); print(f'  {n} videos: SVR {au(p):.3f} | reta {au(q):.3f} | arvores {au(b):.3f} | juntos {au(rk(p)*1.5+rk(q)+rk(b)):.3f}  ({time.time()-t:.0f}s)',flush=True)
+j=rk(p)*1.5+rk(q)+rk(b); o=np.argsort(j); m=len(o)//10; print('  10% de que ele mais gosta: segura',round((yt_[o[-m:]]==2).mean()*100),'solta',round((yt_[o[-m:]]==0).mean()*100),'| 10% de que menos gosta: segura',round((yt_[o[:m]]==2).mean()*100),'solta',round((yt_[o[:m]]==0).mean()*100))
