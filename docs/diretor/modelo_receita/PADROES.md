@@ -130,7 +130,7 @@ Busca em série com a resposta "quantos inscritos este vídeo trouxe, contra o c
 
 Só no nicho, em série: **views** = deitado 1,72 (2,17), 7 a 15 s e mais curto que o costume 1,79 (1,82), 1 a 2 min 0,69 (0,67), nada escrito 0,59 (0,42). **Inscrito por view** = bem mais longo 1,33 (1,23), um pouco mais longo 1,15 (1,16), mais curto 0,88 (0,85), foge do que rendeu 0,74 (0,82).
 
-### O nosso Moneyball: qual número anda junto com inscrito (26/12, 20h45)
+### O nosso Moneyball: qual número anda junto com inscrito (26/12, 20h32)
 Ideia do Lucas: o Oakland A's de 2002 achou o número que ganhava jogo e que ninguém olhava. Conta com 61 shorts nossos do YouTube com coleta completa, 72 inscritos (`codigo/nosso_canal_moneyball.py`). De -1 a 1, e entre parênteses a chance de ser sorte:
 
 | Número | Junto com inscrito | Descontando a época (4 e 8 épocas) |
@@ -147,7 +147,7 @@ Ideia do Lucas: o Oakland A's de 2002 achou o número que ganhava jogo e que nin
 - **Uso:** curtida é a medida de apoio para ler testes com poucos vídeos. É relação, não causa: pedir curtida não é o mesmo que merecer.
 
 ### No nosso canal, a duração não se confirma
-**Corrigido em 26/12 às 20h45.** A coleta das curvas perdeu o primeiro dia de 16 vídeos das 21h (o YouTube conta o dia pelo horário da Califórnia). Refeita só com os completos: 29 a 37 s, 1,69 inscrito por vídeo (13 vídeos); até 28 s, 0,86 (35). Sem descontar nada, 1,9x (sorte daria em 3%). **Descontando a época, 1,04x e 0,94x: a vantagem some.** Em novembro tudo rendia 2 por vídeo, curto ou longo. A conta anterior (1,54x e 1,21x) usava os vídeos com o primeiro dia faltando. O teste de 25 contra 35 s decide (`docs/diretor/testes/2027-01_duracao_25x35.md`).
+**Corrigido em 26/12 às 20h32.** A coleta das curvas perdeu o primeiro dia de 16 vídeos das 21h (o YouTube conta o dia pelo horário da Califórnia). Refeita só com os completos: 29 a 37 s, 1,69 inscrito por vídeo (13 vídeos); até 28 s, 0,86 (35). Sem descontar nada, 1,9x (sorte daria em 3%). **Descontando a época, 1,04x e 0,94x: a vantagem some.** Em novembro tudo rendia 2 por vídeo, curto ou longo. A conta anterior (1,54x e 1,21x) usava os vídeos com o primeiro dia faltando. O teste de 25 contra 35 s decide (`docs/diretor/testes/2027-01_duracao_25x35.md`).
 
 **Tema também não separou** (`codigo/nosso_canal_temas.py`): céu 1,28 vezes o esperado, história 1,18, bicho 1,07, dia a dia 1,00, dinheiro 0,89, Natal e debate de família 0,76. Tudo dentro do acaso.
 
