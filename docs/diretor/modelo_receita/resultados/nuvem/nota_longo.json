@@ -1,0 +1,419 @@
+{
+ "f_medio": 1.0162302411565634,
+ "nota_percentis": {
+  "5": 0.614,
+  "10": 0.693,
+  "25": 0.825,
+  "50": 0.977,
+  "75": 1.146,
+  "90": 1.331,
+  "95": 1.461,
+  "98": 1.633,
+  "99": 1.759
+ },
+ "padroes": {
+  "como fazer (how to)": {
+   "sozinho_nao": 0,
+   "junto": 1.13,
+   "usado": 1.102,
+   "erro": 0.076
+  },
+  "como, por que": {
+   "sozinho_nao": 0,
+   "junto": 1.206,
+   "usado": 1.174,
+   "erro": 0.061
+  },
+  "lista (top 10, 5 coisas)": {
+   "sozinho_nao": 0,
+   "junto": 1.174,
+   "usado": 1.141,
+   "erro": 0.07
+  },
+  "o mais (superlativo)": {
+   "sozinho_nao": 0,
+   "junto": 1.028,
+   "usado": 1.023,
+   "erro": 0.063
+  },
+  "contra (vs)": {
+   "sozinho_nao": 0,
+   "junto": 1.343,
+   "usado": 1.29,
+   "erro": 0.06
+  },
+  "nao, nunca": {
+   "sozinho_nao": 0,
+   "junto": 1.164,
+   "usado": 1.148,
+   "erro": 0.047
+  },
+  "historia, antigo": {
+   "sozinho_nao": 0,
+   "junto": 1.258,
+   "usado": 1.187,
+   "erro": 0.088
+  },
+  "misterio, medo": {
+   "sozinho_nao": 0,
+   "junto": 1.16,
+   "usado": 1.085,
+   "erro": 0.136
+  },
+  "a verdade, segredo": {
+   "sozinho_nao": 0,
+   "junto": 1.117,
+   "usado": 1.085,
+   "erro": 0.089
+  },
+  "dinheiro": {
+   "sozinho_nao": 0,
+   "junto": 1.077,
+   "usado": 1.059,
+   "erro": 0.08
+  },
+  "comeca perguntando": {
+   "sozinho_nao": 0,
+   "junto": 1.022,
+   "usado": 1.019,
+   "erro": 0.061
+  },
+  "interrogacao": {
+   "sozinho_nao": 0,
+   "junto": 0.951,
+   "usado": 0.955,
+   "erro": 0.042
+  },
+  "exclamacao": {
+   "sozinho_nao": 0,
+   "junto": 0.915,
+   "usado": 0.92,
+   "erro": 0.038
+  },
+  "dois pontos": {
+   "sozinho_nao": 0,
+   "junto": 0.933,
+   "usado": 0.939,
+   "erro": 0.049
+  },
+  "hashtag": {
+   "sozinho_nao": 0,
+   "junto": 1.039,
+   "usado": 1.029,
+   "erro": 0.086
+  },
+  "reticencias": {
+   "sozinho_nao": 0,
+   "junto": 0.927,
+   "usado": 0.948,
+   "erro": 0.097
+  },
+  "parenteses ou colchetes": {
+   "sozinho_nao": 0,
+   "junto": 1.151,
+   "usado": 1.142,
+   "erro": 0.036
+  },
+  "eu, meu": {
+   "sozinho_nao": 0,
+   "junto": 0.843,
+   "usado": 0.853,
+   "erro": 0.039
+  },
+  "voce": {
+   "sozinho_nao": 0,
+   "junto": 0.981,
+   "usado": 0.982,
+   "erro": 0.044
+  },
+  "numero no comeco": {
+   "sozinho_nao": 0,
+   "junto": 1.062,
+   "usado": 1.053,
+   "erro": 0.059
+  },
+  "1 a 3 palavras": {
+   "sozinho_nao": 0,
+   "junto": 0.814,
+   "usado": 0.832,
+   "erro": 0.052
+  },
+  "4 a 6 palavras": {
+   "sozinho_nao": 0,
+   "junto": 0.941,
+   "usado": 0.943,
+   "erro": 0.025
+  },
+  "10 a 13 palavras": {
+   "sozinho_nao": 0,
+   "junto": 1.03,
+   "usado": 1.029,
+   "erro": 0.023
+  },
+  "14 ou mais palavras": {
+   "sozinho_nao": 0,
+   "junto": 1.09,
+   "usado": 1.083,
+   "erro": 0.042
+  },
+  "parte, episodio": {
+   "sozinho_nao": 0,
+   "junto": 0.714,
+   "usado": 0.758,
+   "erro": 0.07
+  },
+  "data comemorativa": {
+   "sozinho_nao": 0,
+   "junto": 0.706,
+   "usado": 0.773,
+   "erro": 0.089
+  },
+  "ao vivo": {
+   "sozinho_nao": 0,
+   "junto": 0.677,
+   "usado": 0.826,
+   "erro": 0.153
+  },
+  "reacao": {
+   "sozinho_nao": 0,
+   "junto": 1.669,
+   "usado": 1.199,
+   "erro": 0.203
+  },
+  "trailer, musica": {
+   "sozinho_nao": 0,
+   "junto": 1.273,
+   "usado": 1.215,
+   "erro": 0.074
+  },
+  "descricao longa (mais de 1000)": {
+   "sozinho_nao": 0,
+   "junto": 1.247,
+   "usado": 1.233,
+   "erro": 0.035
+  },
+  "descricao curta (ate 100 letras)": {
+   "sozinho_nao": 0,
+   "junto": 0.807,
+   "usado": 0.819,
+   "erro": 0.04
+  },
+  "muitas etiquetas (15 ou mais)": {
+   "sozinho_nao": 0,
+   "junto": 1.11,
+   "usado": 1.106,
+   "erro": 0.028
+  },
+  "sem etiquetas": {
+   "sozinho_nao": 0,
+   "junto": 0.685,
+   "usado": 0.714,
+   "erro": 0.053
+  },
+  "1 a 2 min": {
+   "sozinho_nao": 0,
+   "junto": 0.621,
+   "usado": 0.654,
+   "erro": 0.053
+  },
+  "2 a 3 min": {
+   "sozinho_nao": 0,
+   "junto": 0.758,
+   "usado": 0.775,
+   "erro": 0.044
+  },
+  "3 a 5 min": {
+   "sozinho_nao": 0,
+   "junto": 0.842,
+   "usado": 0.848,
+   "erro": 0.032
+  },
+  "8 a 10 min": {
+   "sozinho_nao": 0,
+   "junto": 1.113,
+   "usado": 1.108,
+   "erro": 0.034
+  },
+  "10 a 12 min": {
+   "sozinho_nao": 0,
+   "junto": 1.146,
+   "usado": 1.137,
+   "erro": 0.038
+  },
+  "12 a 15 min": {
+   "sozinho_nao": 0,
+   "junto": 1.23,
+   "usado": 1.211,
+   "erro": 0.043
+  },
+  "15 a 20 min": {
+   "sozinho_nao": 0,
+   "junto": 1.297,
+   "usado": 1.266,
+   "erro": 0.048
+  },
+  "20 a 30 min": {
+   "sozinho_nao": 0,
+   "junto": 1.333,
+   "usado": 1.285,
+   "erro": 0.057
+  },
+  "30 a 60 min": {
+   "sozinho_nao": 0,
+   "junto": 1.194,
+   "usado": 1.153,
+   "erro": 0.074
+  },
+  "mais de 1 hora": {
+   "sozinho_nao": 0,
+   "junto": 1.384,
+   "usado": 1.225,
+   "erro": 0.116
+  },
+  "no mesmo dia de outro video": {
+   "sozinho_nao": 0,
+   "junto": 0.862,
+   "usado": 0.868,
+   "erro": 0.031
+  },
+  "1 a 2 dias depois do anterior": {
+   "sozinho_nao": 0,
+   "junto": 0.965,
+   "usado": 0.965,
+   "erro": 0.021
+  },
+  "mais de 20 dias sem postar": {
+   "sozinho_nao": 0,
+   "junto": 1.153,
+   "usado": 1.148,
+   "erro": 0.027
+  },
+  "passado": {
+   "sozinho_nao": 0,
+   "junto": 1.071,
+   "usado": 1.067,
+   "erro": 0.036
+  },
+  "ele, ela, eles": {
+   "sozinho_nao": 0,
+   "junto": 1.191,
+   "usado": 1.155,
+   "erro": 0.069
+  },
+  "familia": {
+   "sozinho_nao": 0,
+   "junto": 1.13,
+   "usado": 1.09,
+   "erro": 0.097
+  },
+  "casal": {
+   "sozinho_nao": 0,
+   "junto": 1.269,
+   "usado": 1.146,
+   "erro": 0.13
+  },
+  "crianca, bebe": {
+   "sozinho_nao": 0,
+   "junto": 1.047,
+   "usado": 1.039,
+   "erro": 0.07
+  },
+  "corpo, saude": {
+   "sozinho_nao": 0,
+   "junto": 1.212,
+   "usado": 1.162,
+   "erro": 0.079
+  },
+  "morte, doenca": {
+   "sozinho_nao": 0,
+   "junto": 1.132,
+   "usado": 1.099,
+   "erro": 0.084
+  },
+  "ciencia, espaco": {
+   "sozinho_nao": 0,
+   "junto": 0.962,
+   "usado": 0.969,
+   "erro": 0.074
+  },
+  "bicho": {
+   "sozinho_nao": 0,
+   "junto": 1.024,
+   "usado": 1.017,
+   "erro": 0.1
+  },
+  "comida": {
+   "sozinho_nao": 0,
+   "junto": 0.92,
+   "usado": 0.949,
+   "erro": 0.114
+  }
+ },
+ "prova": [
+  [
+   0,
+   0.5,
+   499,
+   0.43304114655679415,
+   0.28404262569152583,
+   0.05932751914103103
+  ],
+  [
+   0.5,
+   0.7,
+   3223,
+   0.6237164749634272,
+   0.5894848180613024,
+   0.04436591969267064
+  ],
+  [
+   0.7,
+   0.85,
+   6261,
+   0.783027008512534,
+   0.7629045975461254,
+   0.0296344467797006
+  ],
+  [
+   0.85,
+   1,
+   8605,
+   0.9258774092649323,
+   0.9051395021076581,
+   0.0239226985152178
+  ],
+  [
+   1,
+   1.2,
+   9303,
+   1.0896580524290609,
+   1.0868685169589503,
+   0.023809353337511843
+  ],
+  [
+   1.2,
+   1.5,
+   5407,
+   1.3145277390170453,
+   1.4153206570126537,
+   0.040662484183752894
+  ],
+  [
+   1.5,
+   2,
+   1333,
+   1.6471421854040884,
+   1.6564907460058969,
+   0.09151223240290514
+  ],
+  [
+   2,
+   3,
+   80,
+   2.155183355198146,
+   1.8474150288093827,
+   0.299740625235174
+  ]
+ ],
+ "canais": 1269
+}

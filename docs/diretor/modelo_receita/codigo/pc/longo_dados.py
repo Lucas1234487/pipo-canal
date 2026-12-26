@@ -62,4 +62,7 @@ def carrega(qual):
     D,T=le(); q,r,c=razao(D); print(time.strftime('%H:%M:%S'),'videos longos',len(q),'canais',c.max()+1,'3x',round(float((r>=3).mean()),3),'10x',round(float((r>=10).mean()),4),flush=True)
     if qual=='longo_ins': y=inscritos(D,q,c); k=np.isfinite(y); print('com inscritos medidos',k.sum(),flush=True); q,r,y=q[k],r[k],y[k]; c=np.unique(c[k],return_inverse=True)[1]; n=np.bincount(c)[c]>=8; q,y=q[n],y[n]; c=np.unique(c[n],return_inverse=True)[1]; v=y.astype(np.float32)
     else: v=((r>=3)*1.+2*(r>=10)).astype(np.float32)
-    F,N,G=bandeiras(D,T,q,c); u=D['canal'][q][np.r_[0,np.where(np.diff(c))[0]+1]]; fd=np.array([int(hashlib.md5(str(x).encode()).hexdigest()[8:16],16)%5 for x in u])[c]; k=fd<4; return F[:,k],N,G,np.unique(c[k],return_inverse=True)[1],fd[k],v[k],np.ones(k.sum(),bool),150,q[k]
+    f=cam(f'band_{qual}_{len(q)}.npz')
+    if os.path.exists(f): Z=np.load(f); F=np.unpackbits(Z['F'],axis=1)[:,:len(q)].astype(bool); N,G=[str(x) for x in Z['N']],[str(x) for x in Z['G']]
+    else: F,N,G=bandeiras(D,T,q,c); np.savez(f,F=np.packbits(F,axis=1),N=np.array(N),G=np.array(G))
+    u=D['canal'][q][np.r_[0,np.where(np.diff(c))[0]+1]]; fd=np.array([int(hashlib.md5(str(x).encode()).hexdigest()[8:16],16)%5 for x in u])[c]; k=fd<4; return F[:,k],N,G,np.unique(c[k],return_inverse=True)[1],fd[k],v[k],np.ones(k.sum(),bool),150,q[k]
