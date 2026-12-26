@@ -6,10 +6,13 @@
   "motivo": "a outra versão vai nesta rede"
  },
  "instagram": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-25T21:30:00-03:00",
   "video": "upload_hd.mp4",
-  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_SA'"
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_SA'",
+  "id": "17986621238922561",
+  "status": "publicado",
+  "link": "https://www.instagram.com/reel/DhZEagHKxRc/"
  },
  "facebook": {
   "status": "não publicar",
@@ -17,15 +20,20 @@
  },
  "ig_fb": {
   "horario": "2026-12-25T21:30:00-03:00",
-  "instagram": "reservado: tarefa do Windows publica em 25/12 21:30",
-  "instagram_via": "tarefa_windows"
+  "instagram": "17986621238922561",
+  "instagram_via": "api_meta, sem música (kit/meta_publicar.py, upload_hd.mp4)",
+  "instagram_em": "2026-12-25T21:30-03:00",
+  "publicado": true,
+  "link": "https://www.instagram.com/reel/DhZEagHKxRc/"
  },
  "tiktok": {
   "via": "chrome_pessoal (TikTok Studio)",
-  "horario": "2026-12-30T18:05:00-03:00",
-  "status": "agendado",
-  "agendado_em": "2026-12-25T20:05-03:00",
-  "video": "upload_hd.mp4 comprimido para caber nos 10 MB (1080p)"
+  "horario": "2026-12-25T21:21:00-03:00",
+  "status": "publicado",
+  "agendado_em": "2026-12-25T21:21-03:00",
+  "video": "upload_hd.mp4 comprimido para caber nos 10 MB (1080p)",
+  "link": "https://www.tiktok.com/@pipopop.88/video/7723401180042300690",
+  "obs": "o TikTok não deixa editar agendamento: publicado na hora e o de 30/12 apagado"
  },
  "upload_sha256": "e5c1aed743fc9e78d24eac53a1285468b3a0dd96edbf2cb0ff81902745371e75",
  "remarcado": {
