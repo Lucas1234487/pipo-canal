@@ -2,17 +2,32 @@
  "aprovado": "Lucas, 26/12 19h20: \"Ok\" para a lista de quatro itens (os 3 shorts prontos em 8, 9 e 10/1; contam como os de 25 s no teste de duração)",
  "obs": "Aprovado para 10/01 18h03. Versão A no YouTube e no Facebook, versão B no Instagram e no TikTok.",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2027-01-10T18:03:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "8l8utanpXCc",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-26T20:58-03:00",
+  "link": "https://youtu.be/8l8utanpXCc"
  },
  "instagram": {
   "status": "não publicar",
   "motivo": "a outra versão vai nesta rede"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2027-01-10T18:03:00-03:00",
-  "video": "upload_hd.mp4"
- }
+  "video": "upload_hd.mp4",
+  "id": "3140472266351890",
+  "status": "agendado",
+  "subido_em": "2026-12-26T20:58-03:00",
+  "link": "https://www.facebook.com/reel/3140472266351890"
+ },
+ "ig_fb": {
+  "horario": "2027-01-10T18:03:00-03:00",
+  "facebook": "3140472266351890",
+  "facebook_via": "api_meta agendado",
+  "instagram": "não publicar: a outra versão vai no Instagram"
+ },
+ "upload_sha256": "e36f53e080e4207fb5c218a398f5f950297ee3b7ddc44d49b0b672c78a6523d5"
 }

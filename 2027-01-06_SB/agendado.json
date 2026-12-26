@@ -2,17 +2,32 @@
  "aprovado": "Lucas, 25/12 22h29: \"segue fazendo sem me perguntar nada vou dormir, aprovado\"",
  "obs": "Vaga livre de 06/01 18h03. Versão A no Instagram e no TikTok, versão B no YouTube e no Facebook.",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2027-01-06T18:03:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "HFSVKSizhjU",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-26T20:58-03:00",
+  "link": "https://youtu.be/HFSVKSizhjU"
  },
  "instagram": {
   "status": "não publicar",
   "motivo": "a outra versão vai nesta rede"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2027-01-06T18:03:00-03:00",
-  "video": "upload_hd.mp4"
- }
+  "video": "upload_hd.mp4",
+  "id": "1697530125157030",
+  "status": "agendado",
+  "subido_em": "2026-12-26T20:58-03:00",
+  "link": "https://www.facebook.com/reel/1697530125157030"
+ },
+ "ig_fb": {
+  "horario": "2027-01-06T18:03:00-03:00",
+  "facebook": "1697530125157030",
+  "facebook_via": "api_meta agendado",
+  "instagram": "não publicar: a outra versão vai no Instagram"
+ },
+ "upload_sha256": "b823b70c02a73f44877e35c9910ce414f78633f80ba8aa4647a6c841f856b743"
 }
