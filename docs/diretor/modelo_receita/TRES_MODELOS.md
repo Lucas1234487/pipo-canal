@@ -62,6 +62,26 @@ Só um grupo por vez, inscrito: memória do canal 65,9%, duração 59,0%, tom 54
 - **Cada conjunto na sua melhor ML, conta final por cima:** 64,5% com MLs simples em cada conjunto. Empata com a melhor sozinha. Falta a versão do PC, com as 170.
 - **Cada característica no seu melhor neurônio:** piora. Conta reta 64,0% vira 62,1%; LDA 64,4% vira 62,7%; LightGBM 64,6% vira 63,3%. Trocar só onde a curva ganha, ou somar em vez de trocar, também não passa do original (63,9% e 64,1%). Escolher 365 neurônios um por um traz muito falso positivo.
 
+## Rede que lê a frase inteira (26/12, 14h41)
+Lê palavra por palavra o texto da tela e a legenda, treinada nos 498 mil vídeos (`le_frase.py`, versão que soma as palavras com atenção). Sozinha, só com o texto e a duração: **59,9%**, a melhor conta só de texto (antes, 58,6%). Na mistura quase não soma: 5 contas simples juntas dão 65,6%; com a rede, 65,7%.
+
+**Leitura:** com texto, duração e histórico do canal, o teto desta base está perto de 65,7% (**68,2% em canal do nosso tamanho**). Conta nova não abre mais espaço. O que falta está fora dela: a imagem e o som (modelo 1) e a reação depois de postar (régua do 1º dia, em ALGORITMO.md).
+
+## A nota de ideia (`codigo/nota_ideia.py`)
+Transforma os padrões conferidos em uma nota que dá para fazer de cabeça: cada padrão multiplica. Prova em canais que não participaram:
+
+| Nota (vezes o costume) | Curto: aconteceu | Longo do nicho: aconteceu |
+|---|---|---|
+| 0,5 a 0,7 | 0,53 ± 0,05 | 0,59 ± 0,04 |
+| 0,7 a 0,85 | 0,73 ± 0,03 | 0,76 ± 0,03 |
+| 0,85 a 1 | 0,92 ± 0,03 | 0,91 ± 0,02 |
+| 1 a 1,2 | 1,11 ± 0,04 | 1,09 ± 0,02 |
+| 1,2 a 1,5 | 1,34 ± 0,06 | 1,42 ± 0,04 |
+| 1,5 a 2 | 1,92 ± 0,10 | 1,66 ± 0,09 |
+| 2 a 3 | 2,49 ± 0,27 | 1,85 ± 0,30 |
+
+O curto vem do TikTok (canal pequeno) e o longo do YouTube em inglês até 2019 (educação, ciência, animação e entretenimento). Serve para comparar ideias entre si.
+
 ## Achados que passaram em canal que não participou da busca
 Vezes = chance contra a do próprio canal.
 
