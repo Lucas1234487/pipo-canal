@@ -1,4 +1,4 @@
-"""Confere a abertura contra o padrão "encrenca" (docs/diretor/modelo_receita/PADRAO.md, v1.2). Só avisa, nunca bloqueia.
+"""Confere a abertura contra o padrão "encrenca" (docs/diretor/modelo_receita/PADRAO.md, v1.3). Só avisa, nunca bloqueia.
 Uso: python3 kit/padrao.py fila/<pasta> [...]   |   python3 kit/padrao.py --frase "Quando sua vó te pega..."
 Lê "padrao" do meta.json: {"frase": "...", "versao": "A", "itens": [...]}. A fala logo no começo é lida do roteiro.json."""
 import json, os, re, sys
