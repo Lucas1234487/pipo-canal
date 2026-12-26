@@ -86,6 +86,37 @@ Base: Kuaishou (KuaiRand), 469 mil vídeos de 31.982 canais, com as seguidas med
 | **Parecido com vídeos que não trouxeram seguidor** | 0,74 | 0,73 ± 0,01 |
 | **Aviso, "cuidado", em saúde** (a mais) | 0,78 | 0,82 ± 0,07 |
 
+### Inscrito no vídeo longo do YouTube
+**Dentro do mesmo canal** (28,5 mil vídeos em que dá para separar as views novas): o tamanho é o que mais mexe. Bem mais longo que o costume 1,07 ± 0,02; bem mais curto 0,93 ± 0,02; postado 1 a 2 dias depois do anterior 0,88 ± 0,03. É a mesma direção do Kuaishou, mais fraca. Título, número e tema não mudaram nada que passasse na conferência.
+
+**Canal contra canal** (YouNiverse, 5.464 canais de 10 mil a 300 mil inscritos, 2015 a 2019, mediana de inscritos novos por mil views):
+
+| Tipo de canal | Inscritos por mil views |
+|---|---|
+| Como fazer e estilo | 9,0 |
+| **Educação** | **8,4** |
+| Ciência e tecnologia | 6,5 |
+| Entretenimento | 5,1 |
+| **Animação e filme** | **4,4** |
+| Música | 3,5 |
+
+| Duração mediana do canal (educação, ciência, animação e entretenimento) | Inscritos por mil views |
+|---|---|
+| até 3 min | 3,4 |
+| 3 a 5 min | 4,6 |
+| 5 a 8 min | 6,6 |
+| **8 a 12 min** | **7,1** |
+| 12 a 20 min | 7,7 |
+
+| Vídeos por semana | Inscritos por mil views | Inscritos por vídeo |
+|---|---|---|
+| até 1 | 6,5 | 272 |
+| 1 a 2 | 6,4 | 176 |
+| 2 a 4 | 4,9 | 93 |
+| mais de 4 | 3,8 | 60 |
+
+**Comparação com o nosso canal:** os shorts de 20 a 30 s rendem 0,66 inscrito por mil views e os de 30 s ou mais, 1,55. Uma view de vídeo longo desses canais vale de 4 a 10 views do nosso short para ganhar inscrito. Cuidado: são canais que já deram certo, de outra época e em inglês.
+
 Salvar anda junto com seguir (0,53); curtir (0,44) e mandar (0,34) também; terminar o vídeo não (0,00).
 
 ## Para o vídeo longo do YouTube
