@@ -1,4 +1,5 @@
-"""Duracao dos nossos shorts contra inscritos (YouTube), descontando a epoca. Uso, na raiz do repositorio: python3 docs/diretor/modelo_receita/codigo/nosso_canal_duracao.py"""
+"""SUBSTITUIDO por nosso_canal_moneyball.py: este usa videos com o primeiro dia faltando.
+Duracao dos nossos shorts contra inscritos (YouTube), descontando a epoca. Uso, na raiz do repositorio: python3 docs/diretor/modelo_receita/codigo/nosso_canal_duracao.py"""
 import json,numpy as np,re
 d=json.load(open('dados/yt_curvas_2026-12-26.json')); R=[]
 for k,v in d.items():

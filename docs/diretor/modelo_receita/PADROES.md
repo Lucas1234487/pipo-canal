@@ -130,20 +130,28 @@ Busca em série com a resposta "quantos inscritos este vídeo trouxe, contra o c
 
 Só no nicho, em série: **views** = deitado 1,72 (2,17), 7 a 15 s e mais curto que o costume 1,79 (1,82), 1 a 2 min 0,69 (0,67), nada escrito 0,59 (0,42). **Inscrito por view** = bem mais longo 1,33 (1,23), um pouco mais longo 1,15 (1,16), mais curto 0,88 (0,85), foge do que rendeu 0,74 (0,82).
 
-### No nosso canal, a duração aponta para o mesmo lado
-64 shorts nossos no YouTube com 300 views ou mais, 76 inscritos (`codigo/nosso_canal_duracao.py`, dados de 25/12).
+### O nosso Moneyball: qual número anda junto com inscrito (26/12, 20h45)
+Ideia do Lucas: o Oakland A's de 2002 achou o número que ganhava jogo e que ninguém olhava. Conta com 61 shorts nossos do YouTube com coleta completa, 72 inscritos (`codigo/nosso_canal_moneyball.py`). De -1 a 1, e entre parênteses a chance de ser sorte:
 
-| Duração | Vídeos | Views por vídeo | Inscritos por mil views | Inscritos por vídeo |
-|---|---|---|---|---|
-| até 20 s | 4 | 1.236 | 1,01 | 1,25 |
-| 21 a 23 s | 25 | 1.195 | 0,60 | 0,72 |
-| 24 a 28 s | 7 | 1.207 | 0,83 | 1,00 |
-| **29 a 35 s** | 10 | 1.191 | **1,51** | **1,80** |
-| 36 a 49 s | 8 | 1.111 | 1,58 | 1,75 |
-| 50 a 98 s | 10 | 863 | 1,62 | 1,40 |
+| Número | Junto com inscrito | Descontando a época (4 e 8 épocas) |
+|---|---|---|
+| **Curtidas** | **0,53** (0%) | **0,38** (0%) e **0,42** (0%) |
+| Views | 0,36 (0%) | 0,19 (15%) e 0,24 (8%) |
+| Porcentagem assistida | -0,20 (13%) | 0,10 (46%) e 0,10 (49%) |
+| Duração | 0,20 (10%) | -0,01 (95%) e -0,02 (87%) |
 
-De 29 a 35 s traz as mesmas views e 2,5x os inscritos de 21 a 23 s. **É indício, não prova:** os mais longos são quase todos de novembro. Descontando a época em 4 blocos, a vantagem é 1,54x e o acaso daria isso em 3% das vezes; em 8 blocos, 1,21x e 15%. Nas três épocas em que há dos dois tipos, o mais longo ganhou (1,69 contra 0,80; 1,80 contra 0,47; 1,63 contra 0,80 por mil).
-**Teste que resolve (proposta, espera o Lucas):** por duas semanas, os shorts próprios das 18h03 alternam 25 s e 35 s, com o resto igual.
+- **É o mesmo que o Kuaishou mostrou em 469 mil vídeos:** salvar (0,53) e curtir (0,44) andam com seguir; terminar o vídeo, não (0,00).
+- **Um inscrito a cada 13 curtidas.** Até 10 curtidas: 0,33 inscrito por vídeo (15 vídeos). De 11 a 20: 1,24 (34). De 21 a 35: 2,18 (11).
+- **View quase não varia:** dos 84 shorts no ar, 62 têm entre 900 e 1.400. Um short traz 1,2 inscrito em média; 100 inscritos pedem uns 85 shorts, ou mais inscrito por short.
+- **Em português, 1,55 inscrito por vídeo (40); em inglês, 0,48 (21).**
+- **Uso:** curtida é a medida de apoio para ler testes com poucos vídeos. É relação, não causa: pedir curtida não é o mesmo que merecer.
+
+### No nosso canal, a duração não se confirma
+**Corrigido em 26/12 às 20h45.** A coleta das curvas perdeu o primeiro dia de 16 vídeos das 21h (o YouTube conta o dia pelo horário da Califórnia). Refeita só com os completos: 29 a 37 s, 1,69 inscrito por vídeo (13 vídeos); até 28 s, 0,86 (35). Sem descontar nada, 1,9x (sorte daria em 3%). **Descontando a época, 1,04x e 0,94x: a vantagem some.** Em novembro tudo rendia 2 por vídeo, curto ou longo. A conta anterior (1,54x e 1,21x) usava os vídeos com o primeiro dia faltando. O teste de 25 contra 35 s decide (`docs/diretor/testes/2027-01_duracao_25x35.md`).
+
+**Tema também não separou** (`codigo/nosso_canal_temas.py`): céu 1,28 vezes o esperado, história 1,18, bicho 1,07, dia a dia 1,00, dinheiro 0,89, Natal e debate de família 0,76. Tudo dentro do acaso.
+
+**Alarme falso que quase entrou aqui:** pelo arquivo, short das 21h em diante parecia morrer (11 de 16 abaixo de 300 views, chance de sorte de 0,01%). A contagem do canal mostrou que era o buraco da coleta: quase todos têm mil views. Antes de virar padrão, conferir na fonte.
 
 ### Tom da frase: parecia padrão e não serve para nós
 Dei nota a cada texto de quanto ele soa como 60 coisas (fato surpreendente, dica prática, pegadinha, diário, opinião...).
