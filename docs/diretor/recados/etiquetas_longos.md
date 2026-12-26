@@ -2,7 +2,7 @@
 
 **Por quê:** nenhum longo nosso tem etiqueta. Na base de 1,39 milhão de vídeos longos (PADROES.md), vídeo sem etiqueta fica em 0,71x o costume do canal e com 15 ou mais em 1,11x, já descontando título, duração e descrição. Pode ser só sinal de capricho: o próprio YouTube diz que etiqueta tem papel pequeno. Custa um minuto por vídeo e não mexe em mais nada.
 
-**Estado:** proposta. Só vai para o prompt do PC antigo com o ok do Lucas.
+**Estado:** aprovado pelo Lucas em 26/12 às 19h20. Vai no recado `2027-01_lote.md`; a lista por id está em `etiquetas_longos.json`.
 
 | Vídeo | Etiquetas (colar de uma vez, separadas por vírgula) |
 |---|---|
