@@ -6,7 +6,7 @@ A parte trancada nao e aberta aqui."""
 import os,sys,time,json,pickle,argparse,itertools,traceback; os.environ.setdefault('OMP_NUM_THREADS','1'); os.environ.setdefault('XLA_FLAGS','--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1')
 import warnings; warnings.filterwarnings('ignore')
 from estouro_dados import *
-RES=cam(f'res_{ALVO}'); OOF=cam('oof' if ALVO=='estouro' else 'oof_'+ALVO); os.makedirs(OOF,exist_ok=True); os.makedirs(RES,exist_ok=True)
+RES=cam(f'res_{ALVO}_{VER}'); OOF=cam(f'oof_{ALVO}_{VER}'); os.makedirs(OOF,exist_ok=True); os.makedirs(RES,exist_ok=True)
 def le():   # um arquivo por etapa: varios processos podem gravar sem se atropelar
     o={}
     for f in os.listdir(RES):
@@ -119,6 +119,9 @@ def t_formula(a):
     fam,sem,seg,top=a; import estouro_formula as EF; d=dados(); r=np.random.default_rng(sem); tr=np.where(d.fd!=3)[0]; g=r.permutation(tr)[:1800]; i=(g[:,None]*Q+np.arange(Q)[None]).ravel(); X=d.X[i][:,top].T.copy(); L,n=EF.busca(X,len(g),Q,d.fd[g],[d.nomes[t] for t in top],fam,seg,sem); o=[]
     for f in L[:6]: s=EF.aplica(f,d.X[:,top].T); s=s*np.sign(par(s[d.linhas(d.fd!=3)])-.5); o.append(dict(familia=fam,no_treino=par(s[d.linhas(d.fd!=3)]),fora=par(s[d.linhas(d.fd==3)]),tamanho=f[1],formula=f[5],bruto=[f[1],f[2],[int(top[q]) for q in f[3]],f[4]]))
     return dict(n=n,L=o)
+def prepara(n):
+    if ALVO in KUAI: import seguir_base as SB; SB.monta(ALVO,n)
+    else: tudo(n)
 def pool(n):
     import multiprocessing as mp; return mp.get_context('spawn' if os.name=='nt' else 'fork').Pool(n)
 def corre(f,T,n,nome,lim=None):
@@ -151,4 +154,4 @@ def etapas(n,minutos,so=None):
             if c[x['g']]<14: c[x['g']]+=1; o.append(d.nomes.index(x['n']))
         top=np.array(o[:110]); seg=max(40,min(900,(minutos*60-(time.time()-ini))/3/max(1,len(EF.FAM)*2/n))); r=corre(t_formula,[(f,s,seg,top) for s in range(2) for f in EF.FAM],n,'formulas'); L=sorted(sum([x['L'] for x in r],[]),key=lambda x:-min(x['no_treino'],x['fora'])); grava('formulas',dict(testadas=int(sum(x['n'] for x in r)),melhores=L[:40]))
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--minutos',type=float,default=240); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--so',default=None); g=a.parse_args(); tudo(g.processos); etapas(g.processos,g.minutos,g.so.split(',') if g.so else None); diz('PRONTO',RES)
+    a=argparse.ArgumentParser(); a.add_argument('--minutos',type=float,default=240); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--so',default=None); g=a.parse_args(); prepara(g.processos); etapas(g.processos,g.minutos,g.so.split(',') if g.so else None); diz('PRONTO',RES)

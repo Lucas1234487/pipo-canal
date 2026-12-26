@@ -3,7 +3,7 @@ Regra: so o que se sabia antes de postar. O resultado de um video anterior e lid
 import warnings; warnings.filterwarnings('ignore')
 from estouro_base import *
 nm=lambda f,x,**k:f(x,axis=1,**k); L3,L10=np.log(3),np.log(10)
-def guarda(g,X,nomes): X=np.asarray(X,np.float32); assert X.shape[1]==len(nomes),(g,X.shape,len(nomes)); X[~np.isfinite(X)]=np.nan; np.save(cam(f'f_{g}.npy'),X.astype(np.float16)); json.dump(nomes,open(cam(f'f_{g}.json'),'w'),ensure_ascii=False); diz('grupo',g,X.shape,'faltando',round(float(np.isnan(X).mean()),3))
+def guarda(g,X,nomes): X=np.asarray(X,np.float32); assert X.shape[1]==len(nomes),(g,X.shape,len(nomes)); X[~np.isfinite(X)]=np.nan; np.save(cam(f'f_{g}.npy'),X.astype(np.float16)); json.dump(nomes,open(cam(f'f_{g}.json'),'w',encoding='utf-8'),ensure_ascii=False); diz('grupo',g,X.shape,'faltando',round(float(np.isnan(X).mean()),3))
 def maturidade(B,A):   # que parte das views de 14 dias ja existe em cada idade
     k=np.where(A['sel']&(A['fin']>=300))[0][::7]; P=np.asarray(B.P[k],np.float64); f=np.median(np.maximum(P,0)/np.maximum(A['fin'][k][:,None],1),0); return np.log(np.clip(f,.03,1.3)).astype(np.float32)
 def janela(n,w=50): J=np.arange(n)[:,None]-1-np.arange(w)[None]; return np.maximum(J,0),J>=0
@@ -107,7 +107,7 @@ def g_texto(nproc=1):
             q+=1
     guarda('texto',X,list(PAD)+['TELA '+k for k in TELA]); guarda('estilo',np.hstack([Y,I,M['en'][R][:,None],M['ai'][R][:,None]]),N_EST+['raridade media das palavras','palavra mais rara','palavra mais comum','ingles','marcado como feito com IA'])
 CONC='a funny relatable everyday situation|an embarrassing moment|a complaint about a partner|a mother and child moment|a joke about friends|a workplace annoyance|a school memory|a shocking unexpected twist|a scary mystery|a sad personal story|an inspiring motivational message|a practical tip or tutorial|a recipe|a surprising fact|a historical story|a product recommendation|a before and after transformation|a question to the audience|a challenge or game|a hot take or strong opinion|celebrity gossip|a song or music promotion|a dance|a pet doing something cute|a prank|a rant|a secret being revealed|a warning|nostalgia about childhood|a romantic message|sarcasm|bragging or showing off|a travel moment|a sports highlight|a video game clip|a movie or series scene|religious message|political news|a holiday celebration|daily vlog|satisfying cleaning|makeup and beauty|outfit of the day|fitness and gym|cars|small business owner|health and body|money and saving|a parenting struggle|an apology or announcement'.split('|')
-ALVO=os.environ.get('ALVO','estouro'); sf=lambda n:n if ALVO=='estouro' else n.replace('.',f'_{ALVO}.')
+ALVO=os.environ.get('ALVO','estouro'); VER='v2'; sf=lambda n:n.replace('.',f'_{ALVO}_{VER}.')   # v2: mesas sorteadas dentro de blocos (na v1 o video certo ficava no meio do tempo da mesa e uma conta curva colava)
 def rende():
     """quanto cada video rendeu de seguidor: divide o ganho do dia (acima do normal do canal) entre os videos conforme as views novas de cada um, por 8 dias"""
     if tem('rende.npz'): Z=np.load(cam('rende.npz')); return Z['ganho'],Z['views'],Z['dono']
@@ -127,12 +127,12 @@ def amostra(por=5,teto=15):
     if ALVO=='estouro': pos=np.where(A['sel']&A['y'])[0]; normal=A['sel']&(r<3); w=15
     else:
         ga,vi,do=rende(); bom=A['sel']&(vi>=1000)&(do>=.4); n=len(B.ini)-1; tx=np.maximum(np.bincount(B.can[bom],ga[bom],minlength=n),1)/np.maximum(np.bincount(B.can[bom],vi[bom],minlength=n),1); y=ga/np.maximum(vi,1)/np.maximum(tx,2e-4)[B.can]; pos=np.where(bom&(y>=3)&(ga>=15))[0]; normal=bom&(y<=1); w=50
-    vis=collections.Counter()
+    vis=collections.Counter(); nb=31 if ALVO=='estouro' else 101; desl=rng.integers(0,nb,len(B.ini)); bloco=(np.arange(B.N)-B.ini[B.can]+desl[B.can])//nb   # blocos fixos: dentro deles qualquer video podia ser o certo, entao a posicao no tempo nao entrega a resposta
     for i in rng.permutation(pos):
         c=B.can[i]
         if vis[c]>=teto: continue
-        j=np.arange(max(B.ini[c],i-w),min(B.ini[c+1],i+w+1)); j=j[normal[j]]
-        if ALVO!='estouro': j=j[np.abs(np.log(vi[j]/vi[i]))<np.log(4)]
+        j=np.arange(max(B.ini[c],i-nb),min(B.ini[c+1],i+nb+1)); j=j[normal[j]&(bloco[j]==bloco[i])&(j!=i)]
+        if ALVO!='estouro': fx=np.floor(np.log(np.maximum(vi[j],1))/np.log(5)+desl[c]/nb); j=j[fx==np.floor(np.log(max(vi[i],1))/np.log(5)+desl[c]/nb)]
         if len(j)<por: continue
         j=rng.choice(j,por,replace=False); t=min(i,j.min())
         if t-B.ini[c]<10: continue
@@ -179,7 +179,7 @@ def g_mesa():
     M[M==-9]=np.nan; np.save(cam(sf('m_memo.npy')),np.where(np.isfinite(M),M,np.nan)); np.save(cam(sf('m_estado.npy')),np.where(np.isfinite(S_),S_,np.nan)); np.save(cam(sf('m_seq.npy')),F.astype(np.float16)); diz('memoria comum das mesas',M.shape,'filme',F.shape)
 def g_sentido(nproc=1):
     if tem(sf('f_sentido.npy')): return
-    A=np.load(cam('alvo.npz')); R=np.where(A['sel'])[0]; W=np.load(cam('W.npy')); inv=np.load(cam('inv.npy')); E=np.load(cam('E96.npy')); pw=np.zeros(W.max()+1,np.int64); pw[W]=np.arange(len(W)); u=pickle.load(open(cam('u.pkl'),'rb')); vaz=np.array([not t for t in u]); q=inv[pw[R]]; x=E[q][:,:40].astype(np.float32); x[vaz[q]]=np.nan; lin=np.unique(amostra()[0]); qq=q[lin]; uq,iv=np.unique(qq,return_inverse=True); X=tom([u[i] for i in uq]+CONC,nproc); c=X[-len(CONC):]; t=X[:-len(CONC)]; s=t@c.T; s-=s.mean(1,keepdims=True); m=t.mean(0); w,v=np.linalg.eigh(np.cov((t-m).T)); p=(t-m)@v[:,::-1][:,:40]; Y=np.full((len(R),40+len(CONC)),np.nan,np.float32); Y[lin]=np.hstack([p,s])[iv]; Y[lin[vaz[qq]]]=np.nan; guarda('sentido' if ALVO=='estouro' else 'sentido_'+ALVO,np.hstack([x,Y]),[f'assunto {i}' for i in range(40)]+[f'tom {i}' for i in range(40)]+['parece: '+t for t in CONC])
+    A=np.load(cam('alvo.npz')); R=np.where(A['sel'])[0]; W=np.load(cam('W.npy')); inv=np.load(cam('inv.npy')); E=np.load(cam('E96.npy')); pw=np.zeros(W.max()+1,np.int64); pw[W]=np.arange(len(W)); u=pickle.load(open(cam('u.pkl'),'rb')); vaz=np.array([not t for t in u]); q=inv[pw[R]]; x=E[q][:,:40].astype(np.float32); x[vaz[q]]=np.nan; lin=np.unique(amostra()[0]); qq=q[lin]; uq,iv=np.unique(qq,return_inverse=True); X=tom([u[i] for i in uq]+CONC,nproc); c=X[-len(CONC):]; t=X[:-len(CONC)]; s=t@c.T; s-=s.mean(1,keepdims=True); m=t.mean(0); w,v=np.linalg.eigh(np.cov((t-m).T)); p=(t-m)@v[:,::-1][:,:40]; Y=np.full((len(R),40+len(CONC)),np.nan,np.float32); Y[lin]=np.hstack([p,s])[iv]; Y[lin[vaz[qq]]]=np.nan; guarda(sf('sentido.')[:-1],np.hstack([x,Y]),[f'assunto {i}' for i in range(40)]+[f'tom {i}' for i in range(40)]+['parece: '+t for t in CONC])
 def g_mundo():
     """o assunto esta quente nos OUTROS canais? vizinhos por sentido, postados entre 14 e 3 dias antes"""
     if tem(sf('f_mundo.npy')): return
@@ -191,7 +191,7 @@ def g_mundo():
         for p in range(0,len(q),800):
             i=q[p:p+800]; S=E[inv[pw[R[i]]]]@EW[a:c].T; S[B.can[R[i]][:,None]==cw[a:c][None]]=-1; n1=b-a; V=S[:,:n1]; y=rw[a:b]; fy=np.isfinite(y); V2=np.where(fy[None],V,-1); t=np.argpartition(-V2,20,1)[:,:20]; s=np.take_along_axis(V2,t,1); yt=np.where(s>0,np.nan_to_num(y)[t],0); w=np.where(s>0,np.exp((s-.6)/.1),0); v14=(V>=.65).sum(1); v3=(S[:,n1:]>=.65).sum(1); o=np.argsort(-s,1)[:,:5]
             X[i]=np.column_stack([(w*yt).sum(1)/(w.sum(1)+2),np.take_along_axis(yt,o,1).mean(1),((yt>=L3)&(s>0)).mean(1),s.mean(1),s.max(1),np.log1p(v14),np.log1p(v3),np.log1p(v3)-np.log1p(v14*2/12),np.where((V>=.75).any(1),np.where(V2>=.75,np.nan_to_num(y)[None],-9).max(1),-9),np.log1p((V>=.75).sum(1))])
-    X[X==-9]=np.nan; Y=np.full((len(R0),10),np.nan,np.float32); Y[lin]=X; guarda('mundo' if ALVO=='estouro' else 'mundo_'+ALVO,Y,['assunto quente nos outros (media pesada)','assunto quente nos outros (5 mais perto)','parte dos vizinhos com 3x','quao perto estao os vizinhos','vizinho mais perto','quantos falaram disso em 14 dias','quantos falaram disso em 3 dias','assunto acelerando','melhor vizinho muito parecido','quantos muito parecidos'])
+    X[X==-9]=np.nan; Y=np.full((len(R0),10),np.nan,np.float32); Y[lin]=X; guarda(sf('mundo.')[:-1],Y,['assunto quente nos outros (media pesada)','assunto quente nos outros (5 mais perto)','parte dos vizinhos com 3x','quao perto estao os vizinhos','vizinho mais perto','quantos falaram disso em 14 dias','quantos falaram disso em 3 dias','assunto acelerando','melhor vizinho muito parecido','quantos muito parecidos'])
 N_TRA=['tela e legenda falam do mesmo assunto','1a e 2a metade da tela combinam','1a e 2a metade do texto combinam','palavras que nao andam juntas (media)','par de palavras mais distante','par de palavras mais proximo','ultima palavra foge do resto','1a palavra foge do resto','nomes proprios','raridade da 1a palavra','raridade da ultima palavra','hashtags combinam com o texto','volta ao comeco (1a e ultima palavra)','quanto o sentido anda ao longo do texto','palavra mais fora do lugar']
 def g_trama():
     """a 'historia' dentro do texto: contraste, virada, palavras que nao costumam andar juntas"""
@@ -208,7 +208,7 @@ def g_trama():
         if len(w)<2: continue
         w=w[:40]; E=np.stack([v(x.lower()) for x in w]); z=np.array([max(.3,lg-np.log(df[x.lower()]+1)) for x in w],np.float32); ea=un((E[:len(wa)]*z[:len(wa),None])) if wa else None; eb=un(E[len(wa):]*z[len(wa):,None]) if len(w)>len(wa) else None; m=len(w)//2; ma=len(wa)//2; c=[k for k in range(len(w)) if z[k]>2.5] or list(range(len(w))); G=E[c]@E[c].T; iu=np.triu_indices(len(c),1); g=G[iu] if len(c)>1 else np.array([1.]); T_=un(E*z[:,None]); ph=[un(E[k:k+3]) for k in range(0,len(w),3)]; pr=[x for k,x in enumerate(w) if k>0 and k!=len(wa) and x[0].isupper() and not x.isupper() and len(x)>2]; hv=un([v(x) for x in hh.split()[:12]]) if hh else None; tot=(E*z[:,None]).sum(0); fora=[float(E[k]@un([tot-E[k]*z[k]])) for k in c] if len(c)>2 else [np.nan]
         X[q]=[co(ea,eb),co(un(E[:ma]*z[:ma,None]) if ma else None,un(E[ma:len(wa)]*z[ma:len(wa),None])) if ma else np.nan,co(un(E[:m]*z[:m,None]),un(E[m:]*z[m:,None])),g.mean(),g.min(),g.max(),co(E[-1],un(E[:-1]*z[:-1,None])),co(E[0],un(E[1:]*z[1:,None])),min(len(pr),6),z[0],z[-1],co(hv,T_),co(E[0],E[-1]),float(np.mean([1-co(x,y) for x,y in zip(ph[:-1],ph[1:])])) if len(ph)>1 else 0,np.nanmin(fora)]
-    guarda('trama' if ALVO=='estouro' else 'trama_'+ALVO,X,N_TRA)
+    guarda(sf('trama.')[:-1],X,N_TRA)
 GRUPOS=('memo','tempo','dur','som','hash','texto','estilo','trama','assunto','tom','mundo')   # 'estado' (igual para a mesa toda) entra so nas contas que cruzam caracteristicas
 TIRA={'longe da hora dos 3 melhores','longe da hora de costume','hora fixa ou solta','duracao contra o costume','longe do costume (duracao)','duracao contra os 3 melhores','longe dos 3 melhores (duracao)','costume varia (duracao)','mais longo que todos os 20','mais curto que todos os 20','vezes que o canal ja usou','resultado do canal com esse som','igual a um dos 3 melhores (som)','novas para o canal','resultado do canal com elas (media)','resultado do canal com elas (melhor)','resultado do canal com elas (pior)','parecidas com as dos 3 melhores','parecidas com as do ultimo','iguais as do ultimo','hashtag sobre hashtag do resto do canal'}   # dependiam do historico de cada video: trocadas pelas da memoria comum
 def tudo(nproc=1): passo_tabelas(); passo_alvo(); passo_textos(); g_hist(); g_tempo_dur(); g_som_hash(); g_texto(nproc); passo_sentido(); amostra(); g_mesa(); g_mundo(); g_trama(); g_sentido(nproc)
