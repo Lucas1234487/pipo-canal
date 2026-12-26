@@ -29,16 +29,20 @@ def inscritos(D,q,c):
     for a,z in zip(ini[:-1],ini[1:]):
         s=S.get(str(ca[a]))
         if not s or len(s)<20: continue
-        s=sorted(s); t=np.array([x[0] for x in s],dtype='datetime64[D]').astype(int); V=np.array([x[1] for x in s]); I=np.array([x[2] for x in s]); d=dt[a:z]; todos=np.sort(D['data'][D['canal']==ca[a]].astype(int)) if False else d
-        dv,di=np.diff(V),np.diff(I); passo=np.diff(t); bom=(passo<=8)&(dv>=300)&(I[:-1]>=500)
-        # janela de 2 semanas a partir da leitura anterior ao video
-        k=np.searchsorted(t,d,'right')-1; w2=lambda x,j:x[j]+x[j+1]; J=np.arange(len(dv)-1); g2=(bom[:-1]&bom[1:]); tx=np.where(g2,(w2(di,J)+0.)/np.maximum(w2(dv,J),1)*1000,np.nan)
-        if g2.sum()<15: continue
-        md=np.nanmedian(tx[g2]); 
-        if not md>0: continue
-        n14=np.searchsorted(d,d+7,'right')-np.searchsorted(d,d-7,'left')      # quantos videos perto
+        s=sorted(s); t=np.array([x[0] for x in s],dtype='datetime64[D]').astype(int); V=np.array([x[1] for x in s]); I=np.array([x[2] for x in s]); d=dt[a:z]
+        dv,di=np.diff(V),np.diff(I); passo=np.diff(t); bom=(passo<=8)&(dv>=0)&(I[:-1]>=500); J=np.arange(len(dv)-1); g2=bom[:-1]&bom[1:]
+        if g2.sum()<20: continue
+        v2,i2=np.maximum(dv[:-1]+dv[1:],1.),di[:-1]+di[1:]; base=np.array([np.quantile(v2[max(0,j-13):j+14][g2[max(0,j-13):j+14]],.25) if g2[max(0,j-13):j+14].sum()>=8 else np.nan for j in J]); al=np.array([np.median((i2/v2)[max(0,j-13):j+14][g2[max(0,j-13):j+14]]) if g2[max(0,j-13):j+14].sum()>=8 else np.nan for j in J])      # o que o catalogo antigo rende em 2 semanas, na mesma epoca
+        k=np.searchsorted(t,d,'right')-1; n14=np.searchsorted(d,d+7,'right')-np.searchsorted(d,d-7,'left'); ro=np.full(z-a,np.nan)
         for i in range(z-a):
-            if 0<=k[i]<len(tx) and np.isfinite(tx[k[i]]) and n14[i]<=2: y[a+i]=np.clip(tx[k[i]]/md,0,6)
+            j=k[i]
+            if 0<=j<len(J) and g2[j] and np.isfinite(base[j]) and n14[i]<=2 and v2[j]>=1000:
+                ve=v2[j]-base[j]
+                if ve>=.3*v2[j]: ro[i]=(i2[j]-al[j]*base[j])/ve      # inscritos por view so da parte nova
+        f=np.isfinite(ro)
+        if f.sum()<8: continue
+        md=np.median(ro[f])
+        if md>1e-5: y[a:z][f]=np.clip(ro[f]/md,0,6)
     return y
 def bandeiras(D,T,q,c):
     import sys; from estouro_feat import _texto_lote,PAD

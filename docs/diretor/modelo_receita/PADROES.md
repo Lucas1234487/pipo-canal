@@ -117,6 +117,39 @@ Base: YouNiverse (CC BY 4.0), 1,39 milhão de vídeos de mais de 1 minuto, de 5.
 | **Dois vídeos no mesmo dia** | 0,87 | 0,86 ± 0,03 |
 | **Título mais curto que o costume** | 0,86 | 0,84 ± 0,02 |
 
+**Só nos nichos parecidos com o nosso** (o número entre parênteses é a conferência em canais novos):
+
+| Educação e ciência (414 canais, 50 mil vídeos) | Vezes |
+|---|---|
+| Bem mais longo que o costume do canal | 1,49 (1,58) |
+| 20 a 30 min | 1,42 (1,69) |
+| Mais de 1.000 letras na descrição | 1,37 (1,38) |
+| "Como fazer" | 1,37 (1,46) |
+| História antiga | 1,34 (1,38) |
+| Comparação ("contra") | 1,33 (1,87) |
+| "Como" ou "por que" no título | 1,32 (1,31) |
+| 15 a 20 min | 1,30 (1,42) |
+| "Não" ou "nunca" no título | 1,28 (1,29) |
+| 3 a 5 min | 0,84 (0,83) |
+| "Eu", "meu" no título | 0,81 (0,74) |
+| Parte, episódio | 0,67 (0,67) |
+| 1 a 2 min | 0,61 (0,64) |
+| Data comemorativa | 0,41 (0,36) |
+
+| Animação (178 canais, 18 mil vídeos) | Vezes |
+|---|---|
+| Lista | 1,88 (2,03) |
+| "Como fazer" | 1,76 (1,86) |
+| "Como" ou "por que" | 1,50 (1,59) |
+| "Não" ou "nunca" | 1,33 (1,33) |
+| Título que começa perguntando | 1,29 (1,68) |
+| Ponto de exclamação | 0,83 (0,86) |
+| "Eu", "meu" | 0,75 (0,75) |
+| Data comemorativa | 0,68 (0,45) |
+| Parte, episódio | 0,63 (0,60) |
+
+**No longo, "eu" no título atrapalha; no curtinho com texto, "eu" ajuda.** São públicos em momentos diferentes.
+
 Etiqueta e descrição podem ser só sinal de capricho: quem se dedica mais num vídeo também preenche mais. Não é prova de que a etiqueta em si traga view.
 
 ## Views e inscrito puxam para lados diferentes
