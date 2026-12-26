@@ -4,7 +4,7 @@ Uso: ALVO=estouro python padroes.py [--so conteudo]   |   ALVO=seguir python pad
 import os,sys,json,argparse,collections,time
 QUAL=os.environ.get('ALVO','estouro')
 if QUAL=='viewsk': os.environ['ALVO']='seguir'      # mesma base do Kuaishou, outra resposta
-if QUAL=='yt': os.environ['ALVO']='estouro'      # YTShorts-92K (CC0): 340 canais de Shorts, com medidas da imagem
+if QUAL in('yt','longo','longo_ins'): os.environ['ALVO']='estouro'      # YTShorts-92K (CC0): 340 canais de Shorts, com medidas da imagem
 import numpy as np
 CONTROLE=('hora sen','hora cos','dia da semana sen','dia da semana cos')
 def temas(E,vz,H,n=90,sem=0):
@@ -37,6 +37,7 @@ def carrega_yt():
     fd=np.array([int(hashlib.md5(str(x).encode()).hexdigest(),16)%4 for x in u])[c]; k=np.where(ok)[0]; return np.array(F)[:,k],N,G,c[k],fd[k],((r>=3)*1.+2*(r>=10))[k].astype(np.float32),np.ones(len(k),bool),400,k
 def carrega():
     if QUAL=='yt': return carrega_yt()
+    if QUAL.startswith('longo'): import longo_dados as LD; return LD.carrega(QUAL)
     if QUAL=='estouro':
         import estouro_regras as ER; from estouro_dados import cam,pickle,Base,re,GEN; F,N,G,c,fd,y,y3,no=ER.bandeiras(); A=np.load(cam('alvo.npz')); R=np.where(A['sel'])[0]; q=R[np.where(A['fold'][R]<4)[0]]; f=cam('temas.npz')
         if not os.path.exists(f):
@@ -108,7 +109,7 @@ class Serie:
         return tuple(t),m
 def corre(so=None,maximo=60,sai=None,zmin=2.33):
     """1o as caracteristicas sozinhas, da mais segura para a menos; depois as duplas que valem mais que a soma das partes; depois as de 3 e 4"""
-    s=Serie(so); D=[]; rec=[]; gr=QUAL in('seguir','viewsk','enviar','salvar','comentar'); cm=30 if QUAL=='yt' else 0
+    s=Serie(so); D=[]; rec=[]; gr=QUAL in('seguir','viewsk','enviar','salvar','comentar') or len(s.v)>400000; cm=30 if QUAL=='yt' else 0
     def grava(): json.dump(dict(alvo=QUAL,so=so,guardados=D,nao_passaram=rec),open(sai+'.t','w',encoding='utf-8'),ensure_ascii=False,indent=1); os.replace(sai+'.t',sai)
     for etapa,(fundo,desde,nmin,cmin,ganho,lim) in enumerate(((1,1,4000 if gr else 900,300 if gr else 150,1.10,26),(2,2,1200 if gr else 400,200 if gr else 120,1.2,16),(4,2,350 if gr else 200,120 if gr else 80,1.3,14))):
         falhas={1:0,-1:0}; ini=len(D); s.fora=[] if etapa==0 else s.fora
