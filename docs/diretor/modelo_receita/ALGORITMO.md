@@ -33,11 +33,43 @@ Todos juntos explicam **20%** do que o app mostrou. O resto é gosto de cada pes
 
 **A equação que sai daqui:** o que mais pesa é a pessoa ficar vendo. É o que o modelo 1 (quem fica) prevê. Envio e salvo, que puxam no TikTok, não dá para medir nessa base.
 
-## Onde parei (12h10, limite de uso das 5 horas)
-1. **Testar a ideia:** trocar o alvo do `estouro_grande.py` por "nota do algoritmo" (envio e salvo com esses pesos, mais o ritmo do 1º dia) e ver se o acerto em estouro sobe acima de 64,6%. Só vale se subir em canal novo.
-2. **Kuaishou:** `show_cnt` (quantas vezes o app mostrou) contra terminar, ficar pouco, seguir, mandar, salvar e "não me mostre".
-3. **YouTube e Instagram:** conferir com `dados/yt_curvas_2026-12-26.json` e as curvas dos nossos.
-4. **Instagram pelo caminho oficial:** a API Business Discovery da Meta devolve `view_count` dos Reels de outras contas profissionais. Falta ler a página de regras de uso e os limites antes de propor. Cadastro de desenvolvedor e termos são do Lucas. Raspar está fora: os termos proíbem e o risco é da conta dele.
-5. `longo_base.py` estava baixando a YouNiverse (CC BY 4.0, Zenodo 4650046): refazer com `PIPO_ML=/tmp/pm python3 longo_base.py --gb 3.4`.
-6. `perguntas_todos.py` (as 44 perguntas para todos os vídeos) escrito, falta terminar o teste antes de pôr na fila do PC.
-7. `le_frase.py` (rede que lê a frase, em torch): 57,2% só com texto, 40% dos dados e 1 volta; falta rodar inteira.
+## O teste da ideia: usar o algoritmo como alvo das outras MLs
+Mesma conta, mesmos 498 mil vídeos, 13 alvos diferentes. Prova: achar o vídeo que bombou, em canais que não participaram.
+
+| Alvo do treino | Acerto |
+|---|---|
+| Como era (razão, 3x e 10x juntos) | **64,15%** |
+| Como era + envio, salvo, curtida e comentário | 64,16% |
+| Como era + tudo do algoritmo | 63,92% |
+| Só os alvos do algoritmo | 62,69% |
+| Views do 1º dia | 60,76% |
+| Envio, salvo, curtida ou comentário sozinhos | 48% a 51% (sorte) |
+| Empurrão depois do 1º dia | 49,55% (sorte) |
+
+**Não melhorou.** E mostra por quê: antes de postar dá para prever o arranque (60,8%), mas **não dá para prever o empurrão que vem depois** (49,6%, igual a jogar moeda). O empurrão depende de como as pessoas reagem, e isso só aparece com o vídeo no ar.
+
+## Onde a ideia funciona: depois de postar (régua do 1º dia)
+TikTok, canais do nosso tamanho, 328 mil vídeos. Views até a meia-noite do dia da postagem, contra o que o canal costuma fazer em 14 dias:
+
+| Views no dia da postagem | Chance de passar de 3x | Chance de passar de 10x | Com envio entre os 20% de cima |
+|---|---|---|---|
+| menos de 1x o costume | 2 a 5% | 0,7 a 1,7% | 3 a 4% e 1,2 a 1,4% |
+| 1 a 1,5x | 9% | 2,4% | 11% e 3,7% |
+| 1,5 a 2x | 27% | 6% | 36% e 11% |
+| 2 a 3x | 58% | 11% | 73% e 20% |
+
+Com as mesmas views, **muito envio dobra a chance de 10x**. Junta com o padrão V6 (continuação rápida): passou de 1,5x o costume no 1º dia e tem bastante envio, vale soltar a continuação no dia seguinte. No YouTube a curva é mais lenta; falta conferir com os nossos números antes de virar regra.
+
+## Instagram e YouTube: o que dá para buscar dentro da regra (lido em 26/12)
+- **Raspar:** fora. Os termos proíbem e o risco é da conta do Lucas.
+- **API da Meta (Business Discovery):** traz views, curtidas, comentários, legenda e data dos Reels de outras contas profissionais, sem duração. Mas a página de permissões exige App Review para dado que não é da própria conta. Não compensa agora.
+- **Metricool, que já usamos:** no plano grátis dá para acompanhar 5 perfis do Instagram, com curtidas e comentários (sem views). A escolha é definitiva. Concorrente no YouTube só no plano pago (10 canais, com views).
+- **Bases públicas de YouTube em uso:** YTShorts-92K (CC0) e YouNiverse (CC BY 4.0).
+
+## Onde parei (26/12, 14h)
+1. Inscrito no vídeo longo: `longo_dados.inscritos` refeito para contar só as views novas; falta rodar (`ALVO=longo_ins python padroes.py`).
+2. PC: na fila, `e16_especialistas` e `e17_real_ou_sorte` com as 170 contas.
+3. `perguntas_todos.py`: terminar o teste e pôr na fila.
+4. `le_frase.py`: rodar inteira (rede que lê a frase).
+5. `nota_ideia.py`: primeira versão pronta; falta calibrar a nota com os canais da conferência.
+6. Régua do 1º dia com as nossas curvas do YouTube.
