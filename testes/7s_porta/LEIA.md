@@ -6,7 +6,7 @@ Teste visual do achado do estudo (`docs/diretor/modelo_receita/TRES_MODELOS.md`)
 
  **Não é decisão de formato; o Lucas ainda vai dizer o que acha.**
 
-- Texto: 34 palavras, em primeira pessoa.
+- Texto: 35 palavras, em primeira pessoa. **v4 (11h47):** o fim virou "até esqueço quem eu sou", pedido do Lucas.
 - Antes de publicar: conferir a explicação (passar pela porta e esquecer) com fonte e pôr na legenda.
 - Refazer: `som.py` e `filme.py video saida.mkv` (temporários em /tmp/p7), depois juntar com a marca animada dentro da moldura do corredor (150 px em x=69, y=521, só os 1,95 s iniciais e o último quadro parado).
 

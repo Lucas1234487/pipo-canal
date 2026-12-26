@@ -4,7 +4,7 @@
 import os,sys; P0=os.path.dirname(os.path.abspath(__file__)); F0=os.path.dirname(os.path.dirname(P0))+'/fila'; sys.path[:0]=[P0,F0+'/2027-01-09_SA']
 from comum import *
 FIM=198/30; POR=486; CHAO=1690; T1=96
-TXT=['eu entrando no quarto decidido a pegar','uma coisa e, no segundo em que passo','pela porta, meu cérebro apaga o que era,','por que eu levantei e, às vezes,','até quem eu sou']
+TXT=['eu entrando no quarto decidido a pegar','uma coisa e, no segundo em que passo','pela porta, meu cérebro apaga o que era,','por que eu levantei e, às vezes,','até esqueço quem eu sou']
 def faixa7(z=52):
     f=mont(800,z); lh=int(z*1.27); h=T1+lh*len(TXT)+30; s,c=S(1080,h+8); cor(c,INK); c.rectangle(0,0,1080,h+8); c.fill(); cor(c,(255,255,255)); c.rectangle(0,0,1080,h); c.fill(); a=A(s)
     for k,l in enumerate(TXT): q=letra(l,f,INK); hh,w=q.shape[:2]; e=min(1,1016/w); q=cv2.resize(q,None,fx=e,fy=e,interpolation=cv2.INTER_AREA) if e<1 else q; hh,w=q.shape[:2]; y=T1-12+k*lh; a[y:y+hh,540-w//2:540-w//2+w]=poe_l(a[y:y+hh,540-w//2:540-w//2+w],q)
