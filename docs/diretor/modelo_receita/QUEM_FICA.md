@@ -1,5 +1,7 @@
 # O que faz a pessoa ficar no vídeo (25/12/2026)
 
+> **Fechado e arquivado em 26/12/2026.** A versão final aprendeu com 33.453 vídeos e acerta 84,5% só com imagem e som (87% quando também lê os itens do `PADRAO.md`). Para dar nota a um vídeo novo: `codigo/quem_fica/nota_abertura.py`. O arquivo do modelo fica no repo privado (`orion-vida`, ramo `artes-pipopop`, pasta `pipopop-artes/modelos`). Serve para escolher entre duas aberturas; não prevê estouro nem inscrito.
+
 **Resumo:** prever views direto quase não funciona. Prever quem fica nos primeiros 5 segundos funciona bem na base pública. Falta provar nos nossos.
 
 ## Por que mirar em quem fica

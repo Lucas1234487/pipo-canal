@@ -1,0 +1,15 @@
+# fecha o modelo 1 (quem fica): imagem + som dos 5 primeiros segundos, nucleo RBF por ondas aleatorias, arquivo pequeno
+import os; os.environ['OMP_NUM_THREADS']='1'
+import pickle,numpy as np,time; from sklearn.metrics import roc_auc_score as AUC
+globals().update({k:v for k,v in pickle.load(open('/tmp/ml/cache6.pkl','rb')).items() if k in('c','cb','cn','W0','WP','WN','CH','y','yb','vb','ig','vw','yt','dia','du','K')})
+print('videos',len(y),len(yb),c.shape,W0.shape,CH,flush=True)
+suav=lambda x:np.stack([x[:,i*4:i*4+4].mean(1) for i in range(10)],1); som=lambda W_:np.hstack([suav(W_[:,:,CH.index(n)]) for n in('vol','mov','ataque','voz')]); im=lambda c_:np.concatenate([c_.mean(1),c_[:,0],c_[:,2:].mean(1)-c_[:,0]],1)
+C=im(np.vstack([c,cb]).astype(np.float32)); S=som(np.vstack([W0,WP]).astype(np.float32)); Y=np.r_[y,yb].astype(np.float32); N=len(Y); r=np.random.default_rng(9); te=np.zeros(N,bool); te[r.permutation(np.arange(len(y),N))[:3000]]=True
+def monta(tr,D=6000):
+    mc=C[tr].mean(0); w,v=np.linalg.eigh(np.cov((C[tr]-mc).T)); v=v[:,::-1][:,:200].astype(np.float32); s1=float(np.sqrt(w[::-1][0])); ms,ds=S[tr].mean(0),S[tr].std(0); f=lambda C_,S_:np.hstack([(C_-mc)@v/s1,(S_-ms)/ds*.2]).astype(np.float32); X=f(C[tr],S[tr]); g=.6/X.shape[1]/X.var(); q=np.random.default_rng(1); W=(q.normal(size=(X.shape[1],D))*np.sqrt(2*g)).astype(np.float32); b=q.uniform(0,2*np.pi,D).astype(np.float32); G=np.zeros((D+1,D+1)); h=np.zeros(D+1)
+    for k in range(0,len(X),4000): Z=np.hstack([np.cos(X[k:k+4000]@W+b)*np.sqrt(2/D),np.ones((len(X[k:k+4000]),1),np.float32)]).astype(np.float64); G+=Z.T@Z; h+=Z.T@Y[tr][k:k+4000]
+    G[np.diag_indices(D)]+=.7; w_=np.linalg.solve(G,h).astype(np.float32); return dict(mc=mc,v=v,s1=s1,ms=ms,ds=ds,W=W,b=b,w=w_)
+def nota(M,C_,S_): X=np.hstack([(C_-M['mc'])@M['v']/M['s1'],(S_-M['ms'])/M['ds']*.2]); D=len(M['b']); return np.concatenate([np.cos(X[k:k+4000]@M['W']+M['b'])*np.sqrt(2/D)@M['w'][:-1]+M['w'][-1] for k in range(0,len(X),4000)])
+t=time.time(); M=monta(np.where(~te)[0]); p=nota(M,C[te],S[te]); k=Y[te]!=1; print('prova em 3.000 nunca usados (so imagem e som):',round(AUC(Y[te][k]==2,p[k]),4),round(time.time()-t),'s',flush=True)
+q=np.percentile(p,[20,40,60,80]); f=np.digitize(p,q); print('de cada 100: '+' | '.join(f'faixa {i+1}: seguram {100*(Y[te][f==i]==2).mean():.0f}, soltam {100*(Y[te][f==i]==0).mean():.0f}' for i in range(5)),flush=True)
+M=monta(np.arange(N)); a=nota(M,C[::5],S[::5]); np.savez_compressed('/tmp/arq/quem_fica_v2.npz',**{k:(np.asarray(v,np.float16) if k in('W','v') else np.asarray(v,np.float32)) for k,v in M.items()},regua=np.percentile(p,np.arange(101)).astype(np.float32),seguram=np.array([(Y[te][f==i]==2).mean() for i in range(5)],np.float32),soltam=np.array([(Y[te][f==i]==0).mean() for i in range(5)],np.float32),videos=N,acerto=AUC(Y[te][k]==2,p[k]),canais=np.array(CH),mediana_som=np.nanmedian(W0.reshape(-1,W0.shape[2]),0).astype(np.float32)); print('gravado',os.path.getsize('/tmp/arq/quem_fica_v2.npz')//1024,'KB',round(time.time()-t),'s')
