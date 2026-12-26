@@ -43,23 +43,30 @@ def feitos():
     for f in os.listdir(os.path.join(CASA,'partes')):
         if f.endswith('.npz'): F|=set(np.load(os.path.join(CASA,'partes',f))['v'].tolist())
     return F
-def trabalha(p,L,R,O,fim,cont):
+def trabalha(p,L,R,O,fim,cont,pulou):
     import numpy as np; from olho import tudo; U={}; B=[]; pasta=os.path.join(CASA,'partes'); it=iter(L); espera=[]
     def urls(q):
-        b,_=pede(f'{BASE}datasets/{R}.git/info/lfs/objects/batch',json.dumps({'operation':'download','transfers':['basic'],'objects':[{'oid':O[x[0]][0],'size':O[x[0]][1]} for x in q],'hash_algo':'sha256'}).encode(),{'Accept':'application/vnd.git-lfs+json','Content-Type':'application/vnd.git-lfs+json'}); m={o['oid']:o['actions']['download']['href'] for o in json.loads(b)['objects'] if 'actions' in o}; [U.__setitem__(x[0],m.get(O[x[0]][0])) for x in q]
+        b,_=pede(f'{BASE}datasets/{R}.git/info/lfs/objects/batch',json.dumps({'operation':'download','transfers':['basic'],'objects':[{'oid':O[x[0]][0],'size':O[x[0]][1]} for x in q],'hash_algo':'sha256'}).encode(),{'Accept':'application/vnd.git-lfs+json','Content-Type':'application/vnd.git-lfs+json'}); m={o['oid']:o['actions']['download']['href'] for o in json.loads(b)['objects'] if 'actions' in o}; agora=time.time(); [U.__setitem__(x[0],(m[O[x[0]][0]],agora)) for x in q if O[x[0]][0] in m]
     def pega(x):
-        u=U.pop(x[0],None)
-        for k in range(3 if u else 0):
-            try: b=urllib.request.urlopen(urllib.request.Request(u,headers={**UA,'Range':'bytes=0-1300000'}),timeout=40).read(); return x,(b if len(b)>20000 else None)
+        for k in range(3):
+            u,quando=U.get(x[0]) or (None,0)
+            if not u or time.time()-quando>2700:   # os links valem 1 hora: com 45 min, pede outro
+                try: urls([x]); u,quando=U.get(x[0]) or (None,0)
+                except Exception: u=None
+            if not u: time.sleep(2*(k+1)); continue
+            try: b=urllib.request.urlopen(urllib.request.Request(u,headers={**UA,'Range':'bytes=0-1300000'}),timeout=40).read(); U.pop(x[0],None); return x,(b if len(b)>20000 else None)
+            except urllib.error.HTTPError as e:
+                if e.code in(400,401,403): U.pop(x[0],None)   # link vencido ou recusado
+                time.sleep(2*(k+1))
             except Exception: time.sleep(2*(k+1))
-        return x,None
+        U.pop(x[0],None); return x,None
     def salva():
         if B: n=os.path.join(pasta,f'p{p}_{int(time.time()*1000)}.npz'); np.savez_compressed(n,v=np.array([b[0][0] for b in B]),y=np.array([b[0][1] for b in B]),s=np.array([b[0][2] for b in B]),c=np.stack([b[1][0] for b in B]),f=np.stack([b[1][1] for b in B]),w=np.stack([b[1][2] for b in B]),t=np.array([b[1][3] for b in B])); B.clear()
     ex=ThreadPoolExecutor(3); fila=[]
     while time.time()<fim:
         while len(fila)<5:
             if not espera:
-                espera=list(itertools.islice(it,300)); 
+                espera=list(itertools.islice(it,100)); 
                 if espera: urls(espera)
             if not espera: break
             fila.append(ex.submit(pega,espera.pop(0)))
@@ -68,6 +75,8 @@ def trabalha(p,L,R,O,fim,cont):
         try: r=tudo(b) if b else None
         except Exception: r=None
         if r: B.append((x,r))
+        else:
+            with pulou.get_lock(): pulou.value+=1
         with cont.get_lock(): cont.value+=1
         if len(B)>=50: salva()
     salva()
@@ -79,6 +88,7 @@ def junta(n):
     print(f'PRONTO: {len(i)} videos lidos, respostas {np.bincount(J["y"][i]).tolist()}')
 if __name__=='__main__':
     a=argparse.ArgumentParser(); a.add_argument('--minutos',type=float,default=40); a.add_argument('--base',type=int,default=1); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-1)); g=a.parse_args(); t0=time.time(); R,T,O=prepara(g.base); F=feitos(); L=[x for x in ordem(T,O) if x[0] not in F]; print(f'{len(F)} ja lidos, {len(L)} na fila, {g.processos} processos, {g.minutos:.0f} minutos',flush=True)
-    fim=time.time()+g.minutos*60; c=mp.Value('i',0); W=[mp.Process(target=trabalha,args=(p,L[p::g.processos],R,O,fim,c)) for p in range(g.processos)]; [w.start() for w in W]
-    while any(w.is_alive() for w in W): time.sleep(20); print(f'  {c.value} videos em {(time.time()-t0)/60:.0f} min',flush=True)
+    fim=time.time()+g.minutos*60; c=mp.Value('i',0); pu=mp.Value('i',0); W=[mp.Process(target=trabalha,args=(p,L[p::g.processos],R,O,fim,c,pu)) for p in range(g.processos)]; [w.start() for w in W]
+    while any(w.is_alive() for w in W): time.sleep(20); print(f'  {c.value} videos em {(time.time()-t0)/60:.0f} min, {pu.value} pulados',flush=True)
     junta(g.base)
+    if pu.value: print(f'{pu.value} videos nao abriram nesta rodada. Rode de novo para tentar outra vez: ele so le o que falta.')
