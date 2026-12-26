@@ -86,6 +86,33 @@ Base: Kuaishou (KuaiRand), 469 mil vídeos de 31.982 canais, com as seguidas med
 | **Parecido com vídeos que não trouxeram seguidor** | 0,74 | 0,73 ± 0,01 |
 | **Aviso, "cuidado", em saúde** (a mais) | 0,78 | 0,82 ± 0,07 |
 
+### Só no nosso nicho: animação, ciência, história e coisa estranha (Kuaishou)
+Inscrito: 994 canais, 17,7 mil vídeos. Views: 872 canais, 16,2 mil vídeos. Entre parênteses, a conferência em canais novos.
+
+| Característica | Inscrito por view | Views |
+|---|---|---|
+| Repete o que já deu certo no canal | **1,27** (1,16) | **1,34** (1,56) |
+| Bem mais longo que o costume | **1,31** (1,22) | |
+| 2 a 5 min | **1,22** (1,21) | |
+| Mais de 5 min | 1,21 (1,17) | **1,81** (2,17) |
+| 7 a 15 s | 0,89 (0,84) | **1,48** (1,37) |
+| 30 a 60 s | 0,91 (0,87) | |
+| 1 a 2 min | 0,92 (0,91) | **0,69** (0,75) |
+| Bicho | | 1,36 (1,37); em ciência e história 1,59 (1,60) |
+| "Por que", em ciência e história | | 1,40 (1,91) |
+| Mãe, pai, avós | | 1,28 (1,43) |
+| "Não", "nunca" | | 1,22 (1,32) |
+| Número na legenda | | 1,20 (1,49) |
+| "O mais", "o único" | | 1,17 (1,17) |
+| Termina com pergunta | 0,92 (0,91) | |
+| Mais curto que o costume | **0,80** (0,80) | |
+| Foto | 0,60 (0,49) | |
+| Nada escrito | | **0,52** (0,38) |
+
+**A nota de inscrito também passou na prova:** quando disse 0,66, aconteceu 0,62; 0,81 deu 0,81; 1,26 deu 1,28; 1,62 deu 1,84 (canais que não participaram).
+
+**Conta que importa: inscritos no total = views x inscrito por view.** O curtinho de 7 s com muito texto rende 0,7x por view, mas traz 2,6x as views: no total, 1,8x os inscritos.
+
 ### Inscrito no vídeo longo do YouTube
 **Dentro do mesmo canal** (28,5 mil vídeos em que dá para separar as views novas): o tamanho é o que mais mexe. Bem mais longo que o costume 1,07 ± 0,02; bem mais curto 0,93 ± 0,02; postado 1 a 2 dias depois do anterior 0,88 ± 0,03. É a mesma direção do Kuaishou, mais fraca. Título, número e tema não mudaram nada que passasse na conferência.
 

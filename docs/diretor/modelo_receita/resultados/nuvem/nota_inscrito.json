@@ -1,0 +1,151 @@
+{
+ "f_medio": 1.0179479440269548,
+ "nota_percentis": {
+  "5": 0.822,
+  "10": 0.85,
+  "25": 0.956,
+  "50": 0.993,
+  "75": 1.04,
+  "90": 1.135,
+  "95": 1.231,
+  "98": 1.269,
+  "99": 1.296
+ },
+ "padroes": {
+  "bem mais longo que o costume (1,6x)": {
+   "sozinho_nao": 0,
+   "junto": 1.291,
+   "usado": 1.291,
+   "erro": 0.007
+  },
+  "mais curto que o costume": {
+   "sozinho_nao": 0,
+   "junto": 0.852,
+   "usado": 0.852,
+   "erro": 0.006
+  },
+  "mais longo que o costume (1,2 a 1,6x)": {
+   "sozinho_nao": 0,
+   "junto": 1.107,
+   "usado": 1.107,
+   "erro": 0.005
+  },
+  "ate 7 s": {
+   "sozinho_nao": 0,
+   "junto": 0.841,
+   "usado": 0.843,
+   "erro": 0.015
+  },
+  "subtema 穿搭": {
+   "sozinho_nao": 0,
+   "junto": 1.12,
+   "usado": 1.119,
+   "erro": 0.012
+  },
+  "subtema 社会事件": {
+   "sozinho_nao": 0,
+   "junto": 0.828,
+   "usado": 0.831,
+   "erro": 0.021
+  },
+  "pede para seguir": {
+   "sozinho_nao": 0,
+   "junto": 1.188,
+   "usado": 1.184,
+   "erro": 0.023
+  },
+  "1 a 2 min + subtema 社会事件": {
+   "sozinho_nao": 0,
+   "junto": 1.213,
+   "usado": 1.201,
+   "erro": 0.036
+  },
+  "ate 7 s + tema 健康": {
+   "sozinho_nao": 0,
+   "junto": 0.779,
+   "usado": 0.802,
+   "erro": 0.054
+  },
+  "mais curto que o costume + tema 颜值": {
+   "sozinho_nao": 0,
+   "junto": 1.122,
+   "usado": 1.119,
+   "erro": 0.025
+  },
+  "jogo + 30 a 60 s": {
+   "sozinho_nao": 0,
+   "junto": 0.873,
+   "usado": 0.877,
+   "erro": 0.029
+  },
+  "saude, corpo + bem mais longo que o costume (1,6x)": {
+   "sozinho_nao": 0,
+   "junto": 1.059,
+   "usado": 1.057,
+   "erro": 0.027
+  },
+  "bem mais longo que o costume (1,6x) + envio ShortImport": {
+   "sozinho_nao": 0,
+   "junto": 0.854,
+   "usado": 0.858,
+   "erro": 0.026
+  },
+  "bem mais longo que o costume (1,6x) + subtema 看病治病": {
+   "sozinho_nao": 0,
+   "junto": 1.292,
+   "usado": 1.252,
+   "erro": 0.056
+  }
+ },
+ "prova": [
+  [
+   0.5,
+   0.7,
+   554,
+   0.6578057476666984,
+   0.619816757477335,
+   0.027895285825514333
+  ],
+  [
+   0.7,
+   0.85,
+   12695,
+   0.8136620627066271,
+   0.8081978488464174,
+   0.008080024511118587
+  ],
+  [
+   0.85,
+   1,
+   61709,
+   0.9580445086258258,
+   0.953637942488394,
+   0.002605053812748589
+  ],
+  [
+   1,
+   1.2,
+   50021,
+   1.0511172749152227,
+   1.0516446807924698,
+   0.0029647295074359866
+  ],
+  [
+   1.2,
+   1.5,
+   9678,
+   1.2553500015602683,
+   1.280215733147205,
+   0.011542378702570273
+  ],
+  [
+   1.5,
+   2,
+   186,
+   1.6234014517024262,
+   1.8443909331170567,
+   0.12571990254854695
+  ]
+ ],
+ "canais": 31982
+}
