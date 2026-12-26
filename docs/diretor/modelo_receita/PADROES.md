@@ -113,6 +113,45 @@ Inscrito: 994 canais, 17,7 mil vídeos. Views: 872 canais, 16,2 mil vídeos. Ent
 
 **Conta que importa: inscritos no total = views x inscrito por view.** O curtinho de 7 s com muito texto rende 0,7x por view, mas traz 2,6x as views: no total, 1,8x os inscritos.
 
+### Inscritos no total (views vezes inscrito por view): a conta que decide
+Busca em série com a resposta "quantos inscritos este vídeo trouxe, contra o costume do canal". Entre parênteses, a conferência em canais que não participaram.
+
+| Padrão | Todos os canais (468 mil vídeos) | Só o nosso nicho (15 mil vídeos) |
+|---|---|---|
+| **Repete o que já rendeu inscrito no canal** | 1,27 (1,30) | **1,41 (1,51)** |
+| **Bem mais longo que o costume do canal** (1,6x) | 1,26 (1,24) | **1,37 (1,38)** |
+| Um pouco mais longo (1,2 a 1,6x) | 1,14 (1,12) | não separou |
+| Mais de 5 min | 1,32 (1,39) | não separou |
+| 2 a 5 min | 1,20 (1,14) | não separou |
+| **Nada escrito** | 0,81 (0,80) | **0,70 (0,70)** |
+| **1 a 2 min** | não passou | **0,77 (0,75)** |
+| Foge do que já rendeu | 0,82 (0,80) | 0,82 (0,78) |
+| Mais curto que o costume | 0,90 (0,90) | 0,67 (0,46) quando o vídeo é importado |
+
+Só no nicho, em série: **views** = deitado 1,72 (2,17), 7 a 15 s e mais curto que o costume 1,79 (1,82), 1 a 2 min 0,69 (0,67), nada escrito 0,59 (0,42). **Inscrito por view** = bem mais longo 1,33 (1,23), um pouco mais longo 1,15 (1,16), mais curto 0,88 (0,85), foge do que rendeu 0,74 (0,82).
+
+### No nosso canal, a duração aponta para o mesmo lado
+64 shorts nossos no YouTube com 300 views ou mais, 76 inscritos (`codigo/nosso_canal_duracao.py`, dados de 25/12).
+
+| Duração | Vídeos | Views por vídeo | Inscritos por mil views | Inscritos por vídeo |
+|---|---|---|---|---|
+| até 20 s | 4 | 1.236 | 1,01 | 1,25 |
+| 21 a 23 s | 25 | 1.195 | 0,60 | 0,72 |
+| 24 a 28 s | 7 | 1.207 | 0,83 | 1,00 |
+| **29 a 35 s** | 10 | 1.191 | **1,51** | **1,80** |
+| 36 a 49 s | 8 | 1.111 | 1,58 | 1,75 |
+| 50 a 98 s | 10 | 863 | 1,62 | 1,40 |
+
+De 29 a 35 s traz as mesmas views e 2,5x os inscritos de 21 a 23 s. **É indício, não prova:** os mais longos são quase todos de novembro. Descontando a época em 4 blocos, a vantagem é 1,54x e o acaso daria isso em 3% das vezes; em 8 blocos, 1,21x e 15%. Nas três épocas em que há dos dois tipos, o mais longo ganhou (1,69 contra 0,80; 1,80 contra 0,47; 1,63 contra 0,80 por mil).
+**Teste que resolve (proposta, espera o Lucas):** por duas semanas, os shorts próprios das 18h03 alternam 25 s e 35 s, com o resto igual.
+
+### Tom da frase: parecia padrão e não serve para nós
+Dei nota a cada texto de quanto ele soa como 60 coisas (fato surpreendente, dica prática, pegadinha, diário, opinião...).
+- **Em geral, o tom que traz view é o contrário do que traz inscrito por view.** Correlação de -0,64 entre as duas listas de 45 tons (TikTok para views, Kuaishou para inscrito) e -0,66 repetindo em canais novos. "Fato surpreendente": views 1,38 (1,33), inscrito por view 0,78 (0,77). "Mensagem que inspira": 0,85 (0,87) e 1,22 (1,16).
+- **No total de inscritos dá empate:** dos 60 tons, só "mãe e filho" repetiu, e fraco (1,09 e 1,10).
+- **Em canal que já é assim, some.** No TikTok, "fato surpreendente" rende 1,56 em canal que quase nunca usa e 1,07 em canal que sempre usa. No nosso nicho (956 canais), nenhum tom passou.
+- **Decisão:** não mudar o tom por causa disso.
+
 ### Inscrito no vídeo longo do YouTube
 **Dentro do mesmo canal** (28,5 mil vídeos em que dá para separar as views novas): o tamanho é o que mais mexe. Bem mais longo que o costume 1,07 ± 0,02; bem mais curto 0,93 ± 0,02; postado 1 a 2 dias depois do anterior 0,88 ± 0,03. É a mesma direção do Kuaishou, mais fraca. Título, número e tema não mudaram nada que passasse na conferência.
 
@@ -217,5 +256,6 @@ O curtinho com muito texto traz view e pouco inscrito. O mais longo que o costum
 - **Palavra mágica:** 6.542 palavras, duplas e trios, na tela, na legenda e nas hashtags. Descontando os padrões acima, sobraram 6, e a melhor é "respondendo a" (V7).
 - **Tipo de gancho** nos Shorts do YouTube (segredo, desafio, virada, dia a dia, coisa satisfatória, teste): todos entre 0,96 e 1,05. Emoção do vídeo: entre 0,94 e 1,03. Movimento e ritmo de imagem: entre 0,94 e 1,00.
 - **Hora e dia de postar:** nada passou sozinho.
+- **Tom da frase no nosso nicho:** 60 tons, nenhum passou (acima).
 
 Programas: `codigo/pc/padroes.py` (busca em série), `embalo.py`, `expressoes.py`. Resultados em `resultados/nuvem/`.

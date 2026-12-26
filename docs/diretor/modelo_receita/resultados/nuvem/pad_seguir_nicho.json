@@ -1,0 +1,603 @@
+{
+ "alvo": "seguir",
+ "so": null,
+ "guardados": [
+  {
+   "etapa": 1,
+   "receita": [
+    "bem mais longo que o costume (1,6x) [dur]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.3285118027460163,
+    "erro": 0.04891826521499637,
+    "z": 7.7144237363257435,
+    "videos": 907,
+    "canais": 355
+   },
+   "conferiu": {
+    "vezes": 1.2273670597496953,
+    "erro": 0.0839146111439482,
+    "z": 2.9965252627268453,
+    "videos": 248,
+    "canais": 114
+   },
+   "nossa": {
+    "vezes": 1.3060414349971212,
+    "erro": 0.042432096440662814,
+    "z": 8.218166931693213,
+    "videos": 1155,
+    "canais": 469
+   },
+   "junto_com_os_outros": {
+    "achou": [
+     1.2989049296679285,
+     0.04811870954707059
+    ],
+    "conferiu": [
+     1.1914039044907534,
+     0.0834994034971442
+    ]
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "repete o que ja rendeu (previsao) BAIXO [memo]"
+   ],
+   "sentido": "derruba",
+   "achou": {
+    "vezes": 0.7362958882150265,
+    "erro": 0.02504896948182179,
+    "z": -8.998265082667453,
+    "videos": 2098,
+    "canais": 548
+   },
+   "conferiu": {
+    "vezes": 0.8180145980783771,
+    "erro": 0.037873130830053746,
+    "z": -4.338663260926683,
+    "videos": 586,
+    "canais": 160
+   },
+   "nossa": {
+    "vezes": 0.7541414680811144,
+    "erro": 0.021375315687446078,
+    "z": -9.955413149152047,
+    "videos": 2684,
+    "canais": 708
+   },
+   "junto_com_os_outros": {
+    "achou": [
+     0.7452368428806815,
+     0.024788609339497992
+    ],
+    "conferiu": [
+     0.8303478207620498,
+     0.037824385688622925
+    ]
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "mais longo que o costume (1,2 a 1,6x) [dur]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.1483140816590125,
+    "erro": 0.028572787864364502,
+    "z": 5.557942939212123,
+    "videos": 1727,
+    "canais": 601
+   },
+   "conferiu": {
+    "vezes": 1.1630861497898102,
+    "erro": 0.044050978774004206,
+    "z": 3.9889125885442853,
+    "videos": 509,
+    "canais": 186
+   },
+   "nossa": {
+    "vezes": 1.1516917470263004,
+    "erro": 0.02423907528129279,
+    "z": 6.710473252881953,
+    "videos": 2236,
+    "canais": 787
+   },
+   "junto_com_os_outros": {
+    "achou": [
+     1.1161641513970877,
+     0.02841769465058789
+    ],
+    "conferiu": [
+     1.12440244817092,
+     0.044004555248057145
+    ]
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "mais curto que o costume [dur]"
+   ],
+   "sentido": "derruba",
+   "achou": {
+    "vezes": 0.8755527803565786,
+    "erro": 0.029122542814910064,
+    "z": -3.9955586257625577,
+    "videos": 1406,
+    "canais": 484
+   },
+   "conferiu": {
+    "vezes": 0.8451930099463867,
+    "erro": 0.04588202949340957,
+    "z": -3.0982333754574745,
+    "videos": 453,
+    "canais": 153
+   },
+   "nossa": {
+    "vezes": 0.8683066447997505,
+    "erro": 0.024749811705521853,
+    "z": -4.954134037960116,
+    "videos": 1859,
+    "canais": 637
+   },
+   "junto_com_os_outros": {
+    "achou": [
+     0.8680757471519251,
+     0.029381226889065457
+    ],
+    "conferiu": [
+     0.8225191097906619,
+     0.04507168329411158
+    ]
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "sem nada escrito [estilo]",
+    "os 3 mais parecidos renderam BAIXO [memo]"
+   ],
+   "sentido": "derruba",
+   "achou": {
+    "vezes": 0.6807072599726383,
+    "erro": 0.03871854133689087,
+    "z": -6.762021860744987,
+    "videos": 641,
+    "canais": 205
+   },
+   "conferiu": {
+    "vezes": 0.7546594812691988,
+    "erro": 0.06886036901852718,
+    "z": -3.0849105423410776,
+    "videos": 140,
+    "canais": 56
+   },
+   "nossa": {
+    "vezes": 0.6953482776396068,
+    "erro": 0.03410912588904804,
+    "z": -7.407095118466969,
+    "videos": 781,
+    "canais": 261
+   },
+   "junto_com_os_outros": {
+    "achou": [
+     0.680109222933102,
+     0.038442782867417105
+    ],
+    "conferiu": [
+     0.7505294684994629,
+     0.06705153733945014
+    ]
+   }
+  }
+ ],
+ "nao_passaram": [
+  {
+   "etapa": 1,
+   "receita": [
+    "repete o que ja rendeu (previsao) ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2865103053049516,
+    "erro": 0.03949635445856753,
+    "z": 8.206197059361234,
+    "videos": 2019,
+    "canais": 522
+   },
+   "conferiu": {
+    "vezes": 1.1377078925234378,
+    "erro": 0.06493457867089834,
+    "z": 2.2604610615232135,
+    "videos": 565,
+    "canais": 161
+   },
+   "nossa": {
+    "vezes": 1.252614195050695,
+    "erro": 0.03397617984078042,
+    "z": 8.30375009744075,
+    "videos": 2584,
+    "canais": 683
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "parecido com os 3 melhores do canal ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2152743116313438,
+    "erro": 0.041816873188179976,
+    "z": 5.666177272433651,
+    "videos": 1362,
+    "canais": 414
+   },
+   "conferiu": {
+    "vezes": 1.0414850355525331,
+    "erro": 0.05492000404318288,
+    "z": 0.7708280775596281,
+    "videos": 443,
+    "canais": 134
+   },
+   "nossa": {
+    "vezes": 1.1713997915980998,
+    "erro": 0.03432614951997933,
+    "z": 5.398647673830908,
+    "videos": 1805,
+    "canais": 548
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "os 3 mais parecidos renderam BAIXO [memo]"
+   ],
+   "sentido": "derruba",
+   "achou": {
+    "vezes": 0.8297057270417957,
+    "erro": 0.027702107835044502,
+    "z": -5.5913773728165355,
+    "videos": 2169,
+    "canais": 573
+   },
+   "conferiu": {
+    "vezes": 0.9602848946211255,
+    "erro": 0.04885299042963466,
+    "z": -0.796590085346082,
+    "videos": 567,
+    "canais": 149
+   },
+   "nossa": {
+    "vezes": 0.8568461985685848,
+    "erro": 0.024320878213225844,
+    "z": -5.4430613108409425,
+    "videos": 2736,
+    "canais": 722
+   }
+  },
+  {
+   "etapa": 1,
+   "receita": [
+    "os 3 mais parecidos renderam ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.154128799326413,
+    "erro": 0.03828194479327215,
+    "z": 4.32160606893856,
+    "videos": 1862,
+    "canais": 514
+   },
+   "conferiu": {
+    "vezes": 1.0579824342376039,
+    "erro": 0.06526361230518227,
+    "z": 0.9137072664080996,
+    "videos": 538,
+    "canais": 160
+   },
+   "nossa": {
+    "vezes": 1.1326626272066302,
+    "erro": 0.0331862156011536,
+    "z": 4.251678118340807,
+    "videos": 2400,
+    "canais": 674
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "envio Web [forma]",
+    "repete o que ja rendeu (previsao) ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2502578362112424,
+    "erro": 0.060640359079641486,
+    "z": 4.60493375484587,
+    "videos": 703,
+    "canais": 190
+   },
+   "conferiu": {
+    "vezes": 1.1899385400762736,
+    "erro": 0.10846161062957281,
+    "z": 1.907885055202131,
+    "videos": 232,
+    "canais": 61
+   },
+   "nossa": {
+    "vezes": 1.236228018931686,
+    "erro": 0.05305385317563298,
+    "z": 4.941403136095082,
+    "videos": 935,
+    "canais": 251
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "2 a 5 min [dur]",
+    "deitado [forma]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2302914656381962,
+    "erro": 0.053427133901692105,
+    "z": 4.772467609768824,
+    "videos": 1187,
+    "canais": 166
+   },
+   "conferiu": {
+    "vezes": 1.0305318107757986,
+    "erro": 0.07763027599266466,
+    "z": 0.3992415799992796,
+    "videos": 417,
+    "canais": 54
+   },
+   "nossa": {
+    "vezes": 1.1831608137927323,
+    "erro": 0.04559369807627406,
+    "z": 4.364533904983525,
+    "videos": 1604,
+    "canais": 220
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "2 a 5 min [dur]",
+    "os 3 mais parecidos renderam ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2420323797608501,
+    "erro": 0.06502202861289608,
+    "z": 4.140279054426937,
+    "videos": 563,
+    "canais": 208
+   },
+   "conferiu": {
+    "vezes": 1.1570148984879347,
+    "erro": 0.10882375605788512,
+    "z": 1.550607201317553,
+    "videos": 170,
+    "canais": 68
+   },
+   "nossa": {
+    "vezes": 1.2216662512256218,
+    "erro": 0.05599350431604366,
+    "z": 4.3683061940474435,
+    "videos": 733,
+    "canais": 276
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "sem nada escrito [estilo]",
+    "os 3 mais parecidos renderam ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2554929469704026,
+    "erro": 0.07630715322243053,
+    "z": 3.7435566796924986,
+    "videos": 455,
+    "canais": 153
+   },
+   "conferiu": {
+    "vezes": 1.1160280716054667,
+    "erro": 0.11852929181309757,
+    "z": 1.0336104700012128,
+    "videos": 142,
+    "canais": 46
+   },
+   "nossa": {
+    "vezes": 1.2243012032773712,
+    "erro": 0.06503301201017353,
+    "z": 3.8097900507637457,
+    "videos": 597,
+    "canais": 199
+   }
+  },
+  {
+   "etapa": 2,
+   "receita": [
+    "subtema 动画 [assunto]",
+    "os 3 mais parecidos renderam ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.192747899616182,
+    "erro": 0.048665757474760804,
+    "z": 4.319947381025906,
+    "videos": 928,
+    "canais": 293
+   },
+   "conferiu": {
+    "vezes": 1.0983519396465908,
+    "erro": 0.07344170488785266,
+    "z": 1.4029807160570393,
+    "videos": 243,
+    "canais": 81
+   },
+   "nossa": {
+    "vezes": 1.1713923285430787,
+    "erro": 0.041193013868357456,
+    "z": 4.498484722857429,
+    "videos": 1171,
+    "canais": 374
+   }
+  },
+  {
+   "etapa": 3,
+   "receita": [
+    "2 a 5 min [dur]",
+    "repete o que ja rendeu (previsao) ALTO [memo]",
+    "parecido com os 3 melhores do canal ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.3333292365000404,
+    "erro": 0.09046034459762359,
+    "z": 4.240209595663644,
+    "videos": 229,
+    "canais": 118
+   },
+   "conferiu": {
+    "vezes": 1.0625759657364526,
+    "erro": 0.1261914261941193,
+    "z": 0.5110825392118942,
+    "videos": 90,
+    "canais": 43
+   },
+   "nossa": {
+    "vezes": 1.2595772355258077,
+    "erro": 0.07587486513815551,
+    "z": 3.8310495645383926,
+    "videos": 319,
+    "canais": 161
+   }
+  },
+  {
+   "etapa": 3,
+   "receita": [
+    "numero [texto]",
+    "parecido com os 3 melhores do canal ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.3497959168010678,
+    "erro": 0.10662363755544976,
+    "z": 3.797243228734454,
+    "videos": 239,
+    "canais": 121
+   },
+   "conferiu": {
+    "vezes": 1.1771585543588368,
+    "erro": 0.12682075865080528,
+    "z": 1.5139376028173739,
+    "videos": 80,
+    "canais": 39
+   },
+   "nossa": {
+    "vezes": 1.307519822223611,
+    "erro": 0.08680190999246433,
+    "z": 4.038943451808663,
+    "videos": 319,
+    "canais": 160
+   }
+  },
+  {
+   "etapa": 3,
+   "receita": [
+    "2 a 5 min [dur]",
+    "envio Web [forma]",
+    "os 3 mais parecidos renderam ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.3242589048846194,
+    "erro": 0.10194174100266576,
+    "z": 3.6483786118937993,
+    "videos": 234,
+    "canais": 85
+   },
+   "conferiu": {
+    "vezes": 1.157415517395799,
+    "erro": 0.12868291817664593,
+    "z": 1.314875494481081,
+    "videos": 83,
+    "canais": 33
+   },
+   "nossa": {
+    "vezes": 1.2785500095516673,
+    "erro": 0.08182709742509339,
+    "z": 3.839483447706083,
+    "videos": 317,
+    "canais": 118
+   }
+  },
+  {
+   "etapa": 3,
+   "receita": [
+    "virgulas ALTO [estilo]",
+    "repete o que ja rendeu (previsao) ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.2515417699778222,
+    "erro": 0.07558258641899383,
+    "z": 3.715355730527944,
+    "videos": 299,
+    "canais": 144
+   },
+   "conferiu": {
+    "vezes": 0.8519548640872748,
+    "erro": 0.09096497297452169,
+    "z": -1.5005960835799108,
+    "videos": 71,
+    "canais": 39
+   },
+   "nossa": {
+    "vezes": 1.176992351327519,
+    "erro": 0.06510682037590455,
+    "z": 2.9460111034931606,
+    "videos": 370,
+    "canais": 183
+   }
+  },
+  {
+   "etapa": 3,
+   "receita": [
+    "letras na legenda ALTO [estilo]",
+    "repete o que ja rendeu (previsao) ALTO [memo]"
+   ],
+   "sentido": "ajuda",
+   "achou": {
+    "vezes": 1.256550089055432,
+    "erro": 0.0788405238756439,
+    "z": 3.639730633363701,
+    "videos": 214,
+    "canais": 101
+   },
+   "conferiu": {
+    "vezes": 1.2435187384814548,
+    "erro": 0.23411647425434065,
+    "z": 1.157623608469913,
+    "videos": 44,
+    "canais": 26
+   },
+   "nossa": {
+    "vezes": 1.2542152859162528,
+    "erro": 0.07715842250222546,
+    "z": 3.681936841026579,
+    "videos": 258,
+    "canais": 127
+   }
+  }
+ ]
+}

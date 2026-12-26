@@ -1,9 +1,10 @@
 """Caderno de padroes, em serie: acha o mais forte (partes 0 a 2), confere em canais que nao participaram (parte 3), guarda, desconta o efeito dele e procura o proximo.
 O efeito e sempre contra o proprio canal, ja descontando os padroes guardados antes. A parte 4 continua trancada.
-Uso: ALVO=estouro python padroes.py [--so conteudo]   |   ALVO=seguir python padroes.py   |   ALVO=viewsk python padroes.py (views no Kuaishou, para conferir em outra rede)"""
+Uso: ALVO=estouro python padroes.py [--so conteudo]   |   ALVO=seguir python padroes.py   |   ALVO=viewsk python padroes.py (views no Kuaishou, para conferir em outra rede)   |   ALVO=total (inscritos que o video trouxe)   |   NICHO=1 so animacao, ciencia, historia e coisa estranha"""
 import os,sys,json,argparse,collections,time
 QUAL=os.environ.get('ALVO','estouro')
-if QUAL=='viewsk': os.environ['ALVO']='seguir'      # mesma base do Kuaishou, outra resposta
+if QUAL in('viewsk','total'): os.environ['ALVO']='seguir'      # mesma base do Kuaishou, outra resposta. total = inscritos que o video trouxe (views x inscrito por view)
+NICHO=['动画','科学','历史','异事','异象','小众新奇文化','心理猎奇','前沿科技'] if os.environ.get('NICHO') else []      # animacao, ciencia, historia, coisa estranha
 if QUAL in('yt','longo','longo_ins'): os.environ['ALVO']='estouro'      # YTShorts-92K (CC0): 340 canais de Shorts, com medidas da imagem
 import numpy as np
 CONTROLE=('hora sen','hora cos','dia da semana sen','dia da semana cos')
@@ -45,7 +46,9 @@ def carrega():
         Z=np.load(f); g,nm=Z['g'],[str(x) for x in Z['nm']]; F=np.concatenate([F,np.stack([g==k for k in range(len(nm))])]); N=N+nm; G=G+['assunto']*len(nm); return F,N,G,c,fd,(y3+2*y).astype(np.float32),no,60,q
     import seguir_base as SB,seguir_regras as SR; F,N,G=SR.tudo_k(1); B=SB.Kuai(); c=B.can; fd=B.fold[c]
     if QUAL=='viewsk': md=np.array([np.median(B.pl[a:b]) for a,b in zip(B.ini[:-1],B.ini[1:])])[c]; z=B.pl/np.maximum(md,1); v=((z>=3)*1.+2*(z>=10)).astype(np.float32); ok=np.ones(B.N,bool)
+    elif QUAL=='total': x,_,r=B.taxa(SB.ALVOS['seguir']); ok=B.pl*r>=3; m_=np.bincount(c,x*ok,minlength=B.nc)/np.maximum(np.bincount(c,ok,minlength=B.nc),1); v=np.minimum(x/np.maximum(m_[c],1e-9),20).astype(np.float32); ok&=m_[c]>=5
     else: x,_,r=B.taxa(SB.ALVOS[QUAL]); mu=B.pl*r; ok=mu>=3; v=np.minimum(x/np.maximum(mu,1e-9),8).astype(np.float32)
+    if NICHO: K=np.load(SB.k('cat.npz'))['K'][:,1]; nm=json.load(open(SB.k('cat_nomes.json'),encoding='utf-8')); fr=np.bincount(c,np.isin(K,[int(q[2:]) for q,w in nm.items() if q.startswith('1_') and w in NICHO]),minlength=B.nc)/np.maximum(np.bincount(c,minlength=B.nc),1); ok=ok&(fr>=.4)[c]
     s=np.where(ok&(fd<4))[0]; u,ci=np.unique(c[s],return_inverse=True); return F[:,s],N,G,ci,fd[s],v[s],np.ones(len(s),bool),25,s
 def arquivo_mais():
     from estouro_dados import cam; return cam(f"mais_{os.environ.get('MAIS','perguntas')}_{QUAL}_{os.environ.get('TETO','0')}.npz")
@@ -109,7 +112,7 @@ class Serie:
         return tuple(t),m
 def corre(so=None,maximo=60,sai=None,zmin=2.33):
     """1o as caracteristicas sozinhas, da mais segura para a menos; depois as duplas que valem mais que a soma das partes; depois as de 3 e 4"""
-    s=Serie(so); D=[]; rec=[]; gr=QUAL in('seguir','viewsk','enviar','salvar','comentar') or len(s.v)>400000; cm=30 if QUAL=='yt' else 0
+    s=Serie(so); D=[]; rec=[]; gr=not NICHO and (QUAL in('seguir','viewsk','total','enviar','salvar','comentar') or len(s.v)>400000); cm=30 if QUAL=='yt' else 0
     def grava(): json.dump(dict(alvo=QUAL,so=so,guardados=D,nao_passaram=rec),open(sai+'.t','w',encoding='utf-8'),ensure_ascii=False,indent=1); os.replace(sai+'.t',sai)
     for etapa,(fundo,desde,nmin,cmin,ganho,lim) in enumerate(((1,1,4000 if gr else 900,300 if gr else 150,1.10,26),(2,2,1200 if gr else 400,200 if gr else 120,1.2,16),(4,2,350 if gr else 200,120 if gr else 80,1.3,14))):
         falhas={1:0,-1:0}; ini=len(D); s.fora=[] if etapa==0 else s.fora
@@ -135,4 +138,4 @@ def corre(so=None,maximo=60,sai=None,zmin=2.33):
     print('guardados',len(D),'recusados',len(rec),flush=True); return D,s
 if __name__=='__main__':
     a=argparse.ArgumentParser(); a.add_argument('--so',default=None); a.add_argument('--maximo',type=int,default=60); a.add_argument('--sai',default=None); a.add_argument('--processos',default=1); g=a.parse_args()
-    import estouro_busca as EB; corre(g.so,g.maximo,g.sai or os.path.join(EB.RES,f'padroes_{QUAL}{"_"+g.so if g.so else ""}{"_"+os.environ["MAIS"] if os.environ.get("MAIS") else ""}{"_c"+os.environ["TETO"] if os.environ.get("TETO") else ""}.json'))
+    import estouro_busca as EB; corre(g.so,g.maximo,g.sai or os.path.join(EB.RES,f'padroes_{QUAL}{"_"+g.so if g.so else ""}{"_"+os.environ["MAIS"] if os.environ.get("MAIS") else ""}{"_c"+os.environ["TETO"] if os.environ.get("TETO") else ""}{"_nicho" if NICHO else ""}.json'))

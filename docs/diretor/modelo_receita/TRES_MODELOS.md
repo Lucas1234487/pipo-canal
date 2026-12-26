@@ -53,14 +53,36 @@ Só um grupo por vez, inscrito: memória do canal 65,9%, duração 59,0%, tom 54
 
 **Resposta na saída:** treinar para "3x ou mais" acerta 64,6%; para "10x", 63,6%. A melhor combinação (razão, 3x e curtida) dá 64,9%.
 
+## Disputa completa no PC (26/12, 18h29): qual conta ganha em cada parte (inscrito)
+91 disputas, 12.812 mesas de 8.519 canais do Kuaishou, sempre em canais que não participaram.
+
+| Parte | Melhor conta | Acerto | Conta reta |
+|---|---|---|---|
+| Tudo junto | CatBoost que escolhe 1 entre 6 | **67,8%** | 66,9% |
+| Memória do canal | CatBoost | 66,5% | 66,4% |
+| Duração | Naive Bayes (empata com LDA e com a reta) | 59,5% | 59,5% |
+| Tom da frase | LightGBM | 55,5% | 54,6% |
+| O que rende nos outros canais | CatBoost | 55,5% | 54,4% |
+| Sentido do texto | CatBoost | 55,2% | 54,4% |
+| Tipo de frase | LightGBM | 53,7% | 52,5% |
+| Assunto | CatBoost | 53,4% | 52,3% |
+| Forma (em pé, som, tipo de envio) | núcleo por ondas aleatórias | 53,1% | 52,9% |
+| Estilo do texto | LightGBM | 52,4% | 50,5% |
+| Trama do texto | CatBoost | 50,8% | 50,3% |
+
+**Entrada:** memória do canal + duração + o que rende nos outros + sentido já dão 67,2%; as outras seis partes somam meio ponto. **Saída:** treinar só para "este é o campeão da mesa" dá 67,3%; juntar seguir, curtir e baixar dá 67,8%.
+
+**Views com inscrito:** memória do canal pesa mais no inscrito (66,5%) do que nas views (60,7%). Texto pesa mais nas views (tom 58,6% contra 55,5%).
+
 ## Real ou sorte (pedido do Lucas, 13h21)
 - **Entre contas sozinhas:** a margem da diferença é de ± 0,45 ponto. As de cima estão empatadas.
 - **Mistura:** escolhida em metade dos canais e medida na outra metade, +0,60 ± 0,28 ponto, melhor em 24 de 24 tentativas.
 - **Respostas embaralhadas:** a melhor de 61 contas chega a 51,3% na metade que escolheu e 49,9% na outra. É o teto da sorte.
+- **De novo no PC, com todas as contas:** views, 202 contas: a melhor sozinha ganha 0,08 ± 0,29 (empate) e a mistura ganha **0,57 ± 0,27** (23 de 24). Inscrito, 135 contas: a melhor sozinha ganha 0,15 ± 0,19 (empate) e a mistura ganha **0,35 ± 0,15** (22 de 24). Respostas embaralhadas: 51,6% na metade que escolheu, 49,7% e 50,3% na outra.
 
 ## Combinações (ideia do Lucas, 13h19)
-- **Cada conjunto na sua melhor ML, conta final por cima:** 64,5% com MLs simples em cada conjunto. Empata com a melhor sozinha. Falta a versão do PC, com as 170.
-- **Cada característica no seu melhor neurônio:** piora. Conta reta 64,0% vira 62,1%; LDA 64,4% vira 62,7%; LightGBM 64,6% vira 63,3%. Trocar só onde a curva ganha, ou somar em vez de trocar, também não passa do original (63,9% e 64,1%). Escolher 365 neurônios um por um traz muito falso positivo.
+- **Cada conjunto na sua melhor ML, conta final por cima:** 64,5% com MLs simples em cada conjunto. Empata com a melhor sozinha. No PC, com as 170 contas: views 64,8% (a melhor sozinha faz 64,9%); inscrito 67,9% com as 3 melhores de cada conjunto (a melhor sozinha faz 67,8%). Empate nos dois.
+- **Cada característica no seu melhor neurônio:** piora. Conta reta 64,0% vira 62,1%; LDA 64,4% vira 62,7%; LightGBM 64,6% vira 63,3%. Trocar só onde a curva ganha, ou somar em vez de trocar, também não passa do original (63,9% e 64,1%). Escolher 365 neurônios um por um traz muito falso positivo. No inscrito é igual: LightGBM 67,6% vira 67,2%, LDA 67,2% vira 66,5%.
 
 ## Rede que lê a frase inteira (26/12, 14h41)
 Lê palavra por palavra o texto da tela e a legenda, treinada nos 498 mil vídeos (`le_frase.py`, versão que soma as palavras com atenção). Sozinha, só com o texto e a duração: **59,9%**, a melhor conta só de texto (antes, 58,6%). Na mistura quase não soma: 5 contas simples juntas dão 65,6%; com a rede, 65,7%.
