@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26 18:29",
+ "quando": "2026-12-26 18:50",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -111,6 +111,15 @@
    "min": 0.3,
    "fim": "18:29",
    "log": ": 0.0016468935373087357,\n   \"de\": -0.0014702604251222938,\n   \"ate\": 0.004745146760056516,\n   \"chance_de_ser_melhor\": 0.841\n  },\n  {\n   \"conta\": \"esp99_curvas\",\n   \"acerto\": 0.6769747112082424,\n   \"vantagem\": 0.001428348423353154,\n   \"de\": -0.0017081642180334007,\n   \"ate\": 0.004344464344866573,\n   \"chance_de_ser_melhor\": 0.812\n  }\n ],\n \"melhor sozinha: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6793118935185096,\n  \"na_outra_metade\": 0.6768834766133239,\n  \"a_conta_de_base_na_outra\": 0.6753482683918317,\n  \"vantagem_real\": 0.0015352082214921262,\n  \"erro\": 0.0019058555774838402,\n  \"mais_escolhidas\": [\n   [\n    \"esp3_reta\",\n    104\n   ],\n   [\n    \"CatBoost_que_escolhe__tudo\",\n    43\n   ],\n   [\n    \"esp3_escolha_entre_6\",\n    39\n   ],\n   [\n    \"esp3_rede\",\n    33\n   ],\n   [\n    \"esp1_rede\",\n    11\n   ],\n   [\n    \"neu27_LightGBM__tudo\",\n    10\n   ]\n  ]\n },\n \"mistura: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6832493283971965,\n  \"na_outra_metade\": 0.6795564003472426,\n  \"a_conta_de_base_na_outra\": 0.6760565806978684,\n  \"vantagem_real\": 0.0034998196493743056,\n  \"erro\": 0.0015262067162031992,\n  \"vezes_que_ganhou\": 0.9166666666666666,\n  \"contas_na_mistura\": 8.541666666666666\n },\n \"respostas embaralhadas\": {\n  \"melhor_de_todas_na_metade_que_escolheu\": 0.5099430064412483,\n  \"melhor_de_todas_na_outra\": 0.5026645794068051,\n  \"mistura_na_metade_que_escolheu\": 0.512087972924616,\n  \"mistura_na_outra\": 0.5029810237513348,\n  \"pior_caso_mistura_na_outra\": 0.5091383399209486\n }\n}\n"
+  },
+  "n20_frase_media": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 20.7,
+   "fim": "18:50",
+   "log": "019 videos por segundo\n18:44:06 parte 2 passo 1200/2178 perda 1.1994 4955 videos por segundo\n18:44:26 parte 2 passo 1400/2178 perda 1.1820 4980 videos por segundo\n18:44:46 parte 2 passo 1600/2178 perda 1.1734 5005 videos por segundo\n18:45:08 parte 2 passo 1800/2178 perda 1.1643 4955 videos por segundo\n18:45:29 parte 2 passo 2000/2178 perda 1.1625 4944 videos por segundo\n18:45:49 parte 2 {'principal': 0.5918, 'raro': 0.5987, 'juntas': 0.5962} [('razao', 0.5918), ('envio', 0.4158), ('salvo', 0.4356), ('comentario', 0.4734), ('curtida', 0.5457)] 226 s\n18:46:15 parte 3 passo 200/2169 perda 1.3021 3877 videos por segundo\n18:46:38 parte 3 passo 400/2169 perda 1.2497 4199 videos por segundo\n18:47:23 parte 3 passo 600/2169 perda 1.2456 3277 videos por segundo\n18:47:59 parte 3 passo 800/2169 perda 1.2456 3142 videos por segundo\n18:48:23 parte 3 passo 1000/2169 perda 1.2339 3330 videos por segundo\n18:48:46 parte 3 passo 1200/2169 perda 1.2236 3470 videos por segundo\n18:49:06 parte 3 passo 1400/2169 perda 1.2305 3641 videos por segundo\n18:49:26 parte 3 passo 1600/2169 perda 1.1958 3770 videos por segundo\n18:49:47 parte 3 passo 1800/2169 perda 1.2077 3875 videos por segundo\n18:50:07 parte 3 passo 2000/2169 perda 1.2133 3960 videos por segundo\n18:50:25 parte 3 {'principal': 0.588, 'raro': 0.5945, 'juntas': 0.5958} [('razao', 0.588), ('envio', 0.4337), ('salvo', 0.4443), ('comentario', 0.4638), ('curtida', 0.5267)] 276 s\n18:50:25 FIM {'principal': 0.5925, 'raro': 0.5995, 'juntas': 0.5989}\n"
   }
  }
 }
