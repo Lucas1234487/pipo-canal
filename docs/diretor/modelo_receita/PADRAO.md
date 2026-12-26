@@ -72,6 +72,12 @@ Transcrevemos os primeiros 6 s dos 4.910 vídeos (metade tem fala de verdade). N
 - **Começar com ordem** ("olha", "para", "espera", "vem"): −17 (erro de 7). Começar com espanto: +21 (erro de 7).
 - Não muda nada: a voz ler a frase da tela ou dizer outra coisa (+3, erro de 6), "você", "eu", número, passado.
 
+## Depois da abertura: do 4º ao 10º segundo (nossa curva do YouTube)
+De cada 100 que estão no 5º segundo, 67 chegam ao 10º. Indícios de 62 vídeos nossos (`CURVA_2026-12-26.md`):
+- Virada falada ("mas", "só que") entre 4 e 5 s, com algo mexendo junto.
+- Número falado derruba: escrever na tela, depois da virada.
+- Título e primeira fala não entregam a resposta.
+
 ## Onde estão os nossos
 14 tipos de abertura achados pelo computador; as duas bases dão quase a mesma ordem (0,95).
 

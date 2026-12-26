@@ -1,0 +1,12 @@
+# o degrau dos 5 s: e do conteudo ou da contagem do YouTube?
+import json,numpy as np,re; from scipy.stats import spearmanr; J=json.load(open('/home/claude/pipo-canal/dados/yt_curvas_2026-12-26.json')); z=np.load('/tmp/ml/curva2.npz'); ids=[str(a) for a in z['ids']]
+g=np.arange(0,14,.5); P=[]
+for k in ids: 
+    d=float(np.load(f'/tmp/ml/seg/{k}.npz')['dur']); a=[p[1] for p in J[k]['curva']]; x=np.r_[0,np.arange(1,101)/100*d]; P.append(np.interp(g,x,np.r_[a[0],a]))
+P=np.array(P); H=-np.diff(np.log(P),axis=1)*200; print('perda por segundo (%), a cada 0,5 s, mediana | 1/4 menor | 1/4 maior'); [print(f'  {g[i]:.1f}-{g[i+1]:.1f}s  {np.median(H[:,i]):5.1f} | {np.percentile(H[:,i],25):5.1f} | {np.percentile(H[:,i],75):5.1f}') for i in range(2,24)]
+# tempo do maior degrau x fim das frases x cortes
+R=[]
+for i,k in enumerate(ids):
+    s=np.load(f'/tmp/ml/seg/{k}.npz'); W=[w for w in json.loads(str(s['w'])) if w[2]>w[1]]; fim=[w[2] for w in W if re.search(r'[.!?…]$',w[0])]; h=H[i,6:22]; tm=g[6+int(np.argmax(h))]+.25; E=s['E'].astype(np.float32); E/=np.linalg.norm(E,axis=1,keepdims=True); c=1-(E[1:]*E[:-1]).sum(1); te=s['te'][1:]; co=te[(c>np.percentile(c,75))&(te>2)]; R.append((tm,fim[0] if fim else np.nan,fim[1] if len(fim)>1 else np.nan,co[0] if len(co) else np.nan,h.max(),P[i,10]/P[i,0],P[i,20]/P[i,10],float(s['dur']),np.mean([len([w for w in W if a<=w[1]<a+1]) for a in range(4,9)]),z['X'][z['vid']==i][4:9,list(z['nm']).index('movimento')].mean(),P[i,0]))
+R=np.array(R); f=lambda a,b:(lambda m:f'{spearmanr(R[m,a],R[m,b])[0]:+.2f}')(np.isfinite(R[:,a])&np.isfinite(R[:,b])); print('hora do maior degrau (3 a 11 s): quartis',np.percentile(R[:,0],[10,25,50,75,90]),'| com fim da 1a frase',f(0,1),'| 2a frase',f(0,2),'| 1o corte',f(0,3)); print('fim da 1a frase: quartis',np.nanpercentile(R[:,1],[25,50,75]).round(1),'| 2a',np.nanpercentile(R[:,2],[25,50,75]).round(1)); print('quem fica de 5 a 10 s: quartis',(np.percentile(R[:,6],[10,25,50,75,90])*100).round(),'| x duracao',f(6,7),'| x palavras por segundo entre 4 e 9 s',f(6,8),'| x movimento entre 4 e 9 s',f(6,9),'| x quem fica ate 5 s',f(6,5),'| x loops',f(6,10))
+o=np.argsort(-R[:,6]); print('os que mais seguram de 5 a 10 s:'); [print('  ',f'{R[i,6]*100:.0f}%',J[ids[i]]['pasta'],J[ids[i]]['titulo'][:60],'| dur',round(R[i,7])) for i in o[:9]]; print('os que menos:'); [print('  ',f'{R[i,6]*100:.0f}%',J[ids[i]]['pasta'],J[ids[i]]['titulo'][:60],'| dur',round(R[i,7])) for i in o[-9:]]
