@@ -21,8 +21,8 @@ def bandeiras():
     for a,b,n in((1,7,'1 a 7 palavras na tela'),(8,14,'8 a 14 palavras na tela'),(15,25,'15 a 25 palavras na tela'),(26,999,'mais de 25 palavras na tela')): F.append((x>=a)&(x<=b)); N.append(n); G.append('estilo')
     return np.array(F),N,G,c,fd,y.astype(np.float32),y3.astype(np.float32),A['nossa'][R[q]]
 def base(c,y): n=c.max()+1; return ((np.bincount(c,y,minlength=n)+.0)/np.maximum(np.bincount(c,minlength=n),1))[c].astype(np.float32)
-def corre(nmin=250,cmin=90,feixe=80,fundo=5,teto=60):
-    F,N,G,c,fd,y,y3,nossa=bandeiras(); b,b3=base(c,y),base(c,y3); r=np.random.default_rng(0); o=np.lexsort((r.random(len(c)),c)); pos=np.arange(len(c))-np.r_[0,np.where(np.diff(c[o]))[0]+1][np.cumsum(np.r_[0,np.diff(c[o])!=0])]; cabe=np.zeros(len(c),bool); cabe[o[pos<teto]]=True      # no maximo 60 videos por canal: sem isso meia duzia de canais manda na conta
+def corre(nmin=250,cmin=90,feixe=80,fundo=5,teto=60,dados=None,nome='regras'):
+    F,N,G,c,fd,y,y3,nossa=dados or bandeiras(); b,b3=base(c,y),base(c,y3); r=np.random.default_rng(0); o=np.lexsort((r.random(len(c)),c)); pos=np.arange(len(c))-np.r_[0,np.where(np.diff(c[o]))[0]+1][np.cumsum(np.r_[0,np.diff(c[o])!=0])]; cabe=np.zeros(len(c),bool); cabe[o[pos<teto]]=True      # no maximo 60 videos por canal: sem isso meia duzia de canais manda na conta
     ach=(fd<3)&cabe; pro=(fd==3)&cabe; diz(len(N),'bandeiras,',ach.sum(),'videos para achar,',pro.sum(),'para conferir'); L=ach; Fa=F[:,L]; ya,ba,y3a,b3a,ca=y[L],b[L],y3[L],b3[L],c[L]
     def mede(k,m): s=k&m; o,e,o3,e3=y[s].sum(),b[s].sum(),y3[s].sum(),b3[s].sum(); cc=c[s]; n_=c.max()+1; oc,ec=np.bincount(cc,y3[s],minlength=n_),np.bincount(cc,b3[s],minlength=n_); q=ec>0; rz=o3/max(e3,1e-9); er=float(np.sqrt(((oc[q]-rz*ec[q])**2).sum())/max(e3,1e-9)); return dict(erro3=er,vezes=float(o/max(e,1e-9)),estouros=int(o),videos=int(s.sum()),canais=int(len(np.unique(c[s]))),vezes3=float(o3/max(e3,1e-9)),acima3=int(o3))
     def nota(o,e): return (o-1.3*np.sqrt(o+1))/np.maximum(e,1e-9)      # limite de baixo: nao se empolga com pouco caso
@@ -50,5 +50,5 @@ def corre(nmin=250,cmin=90,feixe=80,fundo=5,teto=60):
         if any((k&q).sum()/max((k|q).sum(),1)>.6 for q in jac): continue
         jac.append(k); sai.append(dict(receita=[f'{N[i]} [{G[i]}]' for i in t],achar=mede(k,ach),conferir=mede(k,pro),nossa_faixa=mede(k&nossa,fd<4)))
         if len(sai)>=80: break
-    sai.sort(key=lambda x:-(x['achar']['vezes3']-1.5*x['achar']['erro3'])); r=[x for x in sai if x['conferir']['videos']>=40]; diz('na conferencia:',round(float(np.median([x['conferir']['vezes3'] for x in r])),2),'vezes (3x ou mais) na mediana das',len(r)); EB.grava('regras',dict(testadas=len(vistos)+len(N),receitas=sai)); return sai
+    sai.sort(key=lambda x:-(x['achar']['vezes3']-1.5*x['achar']['erro3'])); r=[x for x in sai if x['conferir']['videos']>=40]; diz('na conferencia:',round(float(np.median([x['conferir']['vezes3'] for x in r])),2),'vezes (3x ou mais) na mediana das',len(r)); EB.grava(nome,dict(testadas=len(vistos)+len(N),receitas=sai)); return sai
 if __name__=='__main__': [print(' + '.join(x['receita']),'| achar',{k:round(v,2) if isinstance(v,float) else v for k,v in x['achar'].items()},'| conferir',{k:round(v,2) if isinstance(v,float) else v for k,v in x['conferir'].items()}) for x in corre()[:40]]
