@@ -31,11 +31,11 @@
 | Até 10 segundos | 1,3 | só TikTok; no YouTube a duração não mudou nada |
 | "Não", "nunca", "ninguém" | 1,3 | |
 | Situação ("quando...", "POV", "eu tentando...") | 1,3 | |
-| Repetir o melhor + frase + gente ou situação | 2,2 | chance real contra a média do canal, 121 estouros |
+| Repetir o melhor + frase na tela + dois destes: gente, situação, "nunca" | 2,2 | chance contra a média do próprio canal, 121 estouros |
 
-O estouro se parece **menos** com a média do canal e **mais** com os melhores dele. Isso apareceu igual nas duas bases. As cinco primeiras linhas se repetem nas duas metades do período, em inglês e em outras línguas, e em canal de até 5 mil seguidores.
+O estouro se parece **menos** com a média do canal e **mais** com os melhores dele. Isso apareceu igual nas duas bases. Menos a dos 10 segundos, que não passou por esse teste, todas se repetem nas duas metades do período, em inglês e em outras línguas, e em canal de até 5 mil seguidores.
 
-Não mudou nada: hora, pergunta, número no começo, "parte 2", som da moda, emoção e tipo de gancho anotados na base do YouTube.
+Mudou quase nada: hora, pergunta, número no começo, "parte 2", som da moda, emoção e tipo de gancho anotados na base do YouTube.
 
 **Quanto a conta acerta:** em canal nunca visto, escolhe o estouro contra um normal em 61% das vezes (sorte = 50%); quando tem mais certeza, 74%. É empurrão, não garantia.
 
