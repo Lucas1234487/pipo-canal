@@ -4,7 +4,7 @@
 Situação: esperando o ok do Lucas.
 
 ## Parte 1: o longo `2027-01-03_LF`, "7 profissões absurdas que já existiram"
-1. `git pull` na main e na fila. Rode o Gemini (`avaliacao_gemini.md`) e `kit/guardrails.py`. Só pare por erro de fato, de texto na tela ou de áudio.
+1. `git pull` na main e na fila. Rode o Gemini (`avaliacao_gemini.md`) e `kit/guardrails.py`. Só pare por erro de fato, de texto na tela ou de áudio. O portão acusa uma falha conhecida: "Comenta só o número", dita 27 segundos antes do fim (a regra só deixa pedir nas 2 últimas falas). Ela vale como exceção se a linha acima disser APROVADO.
 2. YouTube, domingo 03/01 às 11h: `upload.mp4`, privado com publishAt, título, descrição e comentário do `meta.json`, legenda `legenda_pt.srt`, etiquetas de `etiquetas.json` e a capa que o Lucas escolheu (veja a linha "Capa").
 3. Faixa em inglês (`faixa_en.mp3`) pelo Studio, com o título em inglês "7 absurd jobs that really existed".
 4. Teste de capas no Studio com as três: `miniatura_a.jpg`, `miniatura_b.jpg` e `miniatura_c.jpg`.

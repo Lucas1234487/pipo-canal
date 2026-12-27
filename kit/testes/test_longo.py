@@ -152,6 +152,15 @@ def test_midia_pronta_exige_licenca():
     assert _roda(mexe=midia_ok, licencas={"itens": [{"id": "L1"}]})[0] == []
 
 
+def test_formato_lista_aceita_sete_itens():
+    """27/12: no formato lista cada item é um capítulo (longos/README, L-LISTA); fora dele continua 4 a 6."""
+    t = 505.0 / 9
+    ci = dict(_indice(), capitulos=[dict(n=n, titulo=f"item {n}", inicio=round(n * t, 3), fim=round((n + 1) * t, 3), pergunta="?") for n in range(9)])
+    ci["capitulos"][-1]["final"] = True
+    assert any("capítulos de conteúdo" in x for x in dc.valida_capitulos(ci)[0])
+    assert not any("capítulos de conteúdo" in x for x in dc.valida_capitulos(dict(ci, lista=True))[0])
+
+
 def test_cast_igual_em_todos_os_capitulos():
     def cast(n, d):
         if n == 3:

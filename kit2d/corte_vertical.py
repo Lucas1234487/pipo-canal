@@ -36,9 +36,9 @@ class Corte:
         for k,(a,b) in enumerate(P): a-=.10; b+=c.get('respiro',.30) if k<len(P)-1 else c.get('fim',.55); a,b=round(a*FPS)/FPS,round(b*FPS)/FPS; s.P.append((a,b,o)); o+=b-a
         s.D=round(o*FPS)/FPS; s.N=round(s.D*FPS); s.PL=c['planos']
     def tl(s,t):
-        ab=s.c.get('abre')      # abre [segundos, tempo_do_longo]: a imagem comeca por outra cena (a mais forte) e a voz segue normal
+        ab=s.c.get('abre')      # abre [segundos, tempo_do_longo(, zoom, x, y)]: a imagem comeca por outra cena (a mais forte) e a voz segue normal
         if ab and t<ab[0]: return ab[1]+t
-        return s.tl_(t)
+        return min(s.tl_(t),s.c.get('trava',9e9))      # trava: ultimo tempo do longo que a imagem mostra (nao vaza a cena seguinte)
     def tl_(s,t): a,b,o=next((p for p in reversed(s.P) if t>=p[2]-1e-6),s.P[0]); return max(s.c.get('imagem_desde',0) if a==s.P[0][0] else 0,min(a+t-o,b-1/FPS))      # tempo do corte -> tempo do longo (imagem_desde: pula o escuro do comeco, so na imagem)
     def tc(s,tl): return next((o+tl-a for a,b,o in s.P if a-.2<=tl<=b+.01),None)                                 # tempo do longo -> tempo do corte
     def quadros(s,ts):      # quadros do longo nos tempos ts (crescentes dentro de cada pedaco)
@@ -70,8 +70,8 @@ class Corte:
             f=s.PL[k+1][0] if k+1<len(s.PL) else s.P[-1][1]; u=min(1,max(0,(t-p[0])/max(.1,f-p[0]))); z+=(p[4]-z)*u; x+=(p[5]-x)*u
         return z,x,y
     def vertical(s,im,t,tcut):
-        z,x0,yc=s.plano(t); a,b=s.c.get('corta',[0,1]); h0,w0=im.shape[:2]; im=im[int(a*h0):int(b*h0)]; h0=im.shape[0]; z=max(z,H/h0) if z>=1.7 else z
-        z*=1+.10*np.exp(-tcut*7); vw=W/z; cxm=min(max(x0+W/s.plano(t)[0]/2,vw/2),w0-vw/2); xa=cxm-vw/2; ph=int(round(h0*z)); p=cv2.warpAffine(im,np.float32([[z,0,-xa*z],[0,z,0]]),(W,ph),flags=cv2.INTER_CUBIC if z>1 else cv2.INTER_AREA,borderMode=cv2.BORDER_REPLICATE)
+        ab=s.c.get('abre') or [0]; z,x0,yc=q0=ab[2:5] if tcut<ab[0] and len(ab)>2 else s.plano(t); a,b=s.c.get('corta',[0,1]); h0,w0=im.shape[:2]; im=im[int(a*h0):int(b*h0)]; h0=im.shape[0]; z=max(z,H/h0) if z>=1.7 else z
+        z*=1+.10*np.exp(-tcut*7); vw=W/z; cxm=min(max(x0+W/q0[0]/2,vw/2),w0-vw/2); xa=cxm-vw/2; ph=int(round(h0*z)); p=cv2.warpAffine(im,np.float32([[z,0,-xa*z],[0,z,0]]),(W,ph),flags=cv2.INTER_CUBIC if z>1 else cv2.INTER_AREA,borderMode=cv2.BORDER_REPLICATE)
         if z<1: p=cv2.resize(im[:,int(xa):int(xa)+int(vw)],(W,ph),interpolation=cv2.INTER_AREA)
         if ph>=H: y=int((ph-H)*min(1,max(0,yc/H))) if yc<H else (ph-H)//2; return p[y:y+H].copy()
         y=max(0,min(H-ph,int(yc-ph/2))); out=np.empty((H,W,3),np.uint8); esc=s.c.get('escurece',.62)

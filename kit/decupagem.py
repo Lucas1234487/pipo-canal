@@ -66,6 +66,7 @@ TIPOS_LONGO = {"oC": "16:9", "oH": "16:9", "comp": "9:16",   # grade antiga: ter
                "dark": "16:9", "animacao": "16:9", "3d": "16:9", "curta": "16:9"}
 DUR_LONGO = (480.0, 630.0)        # 19/12 (Lucas): "no mínimo 8 minutos a todos... de 8 a 10 e meio" (12/12 era 6 a 9 min)
 CAPS_CONTEUDO = (4, 6)            # LC1: 4 a 6 capítulos (fora o cap00 e um capítulo "final" separado)
+CAPS_LISTA = (5, 12)              # formato lista ("lista": true no capitulos.json): cada item é um capítulo (longos/README, L-LISTA)
 TRECHO_LONGO_S = (3.0, 8.0)       # LN2: a tela muda a cada ~3 a 8 s (fora disso é aviso)
 CAMPOS_TRECHO_LONGO = tuple(k for k in CAMPOS_TRECHO if k != "pipo")   # a Pipo é trama secundária: não está em todo trecho
 CAMPOS_MIDIA = ("id", "arquivo", "licenca_id", "plano", "camada")
@@ -683,8 +684,9 @@ def valida_capitulos(ci):
     if fin is not caps[-1]:
         F.append("o capítulo final (payoff + tela final) tem que ser o último da lista")
     conteudo = [c for c in caps if c.get("n") != 0 and not (explicito and c is fin)]
-    if not CAPS_CONTEUDO[0] <= len(conteudo) <= CAPS_CONTEUDO[1]:
-        F.append(f"{len(conteudo)} capítulos de conteúdo: tem que ter {CAPS_CONTEUDO[0]} a {CAPS_CONTEUDO[1]} (LC1)")
+    faixa = CAPS_LISTA if ci.get("lista") is True else CAPS_CONTEUDO
+    if not faixa[0] <= len(conteudo) <= faixa[1]:
+        F.append(f"{len(conteudo)} capítulos de conteúdo: tem que ter {faixa[0]} a {faixa[1]} (LC1)")
     total = caps[-1]["fim"]
     if not DUR_LONGO[0] <= total <= DUR_LONGO[1]:
         F.append(f"o longo tem {total:.0f} s: tem que ter {DUR_LONGO[0]:.0f} a {DUR_LONGO[1]:.0f} s (8 a 10,5 min, Lucas 19/12)")
