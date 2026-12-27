@@ -50,10 +50,10 @@ class Corte:
                     if not ok: break
                     im=x; pos+=1
                 yield im
-        else:
-            v=cv2.VideoCapture(s.L+'/upload.mp4'); pos=-1; im=None
+        else:      # 'upload' (o longo pronto) ou 'arq:/caminho.mkv' (trecho sem legenda, que comeca no segundo arq_ini do longo)
+            v=cv2.VideoCapture(f[4:] if f.startswith('arq:') else s.L+'/upload.mp4'); pos=-1; im=None; ai=s.c.get('arq_ini',0) if f.startswith('arq:') else 0
             for t in ts:
-                j=int(round(t*FPS))
+                j=max(0,int(round((t-ai)*FPS)))
                 if j<pos or j-pos>60: v.set(1,j); pos=j-1
                 while pos<j:
                     ok,x=v.read()

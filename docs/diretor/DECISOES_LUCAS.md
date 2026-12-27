@@ -44,3 +44,10 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 - Publicação: YouTube e Instagram pela API do Órion local, Buffer de reserva, Chrome por último.
 - Pauta Aura de 24 e 25/12 é exceção única; daqui em diante o produto vem depois do vídeo.
 - As 4 rotinas velhas (pautas, 2ª tentativa, vigia, semanal) ganham o texto novo de `docs/diretor/prompts/`.
+
+## 27/12/2026
+- 09h46: aprovou o piloto de 1min10 das "7 profissões" e fechar as 7 vagas nesse estilo.
+- 10h16: "por que tá com um dia sem vídeo agendado? [...] A gente tem produção pra caramba feita aí. E já agenda toda essa brincadeira." 10h20: "Não só lá, em todos os lugares, com estratégias." Virou `ESTRATEGIA_REDES.md`, `kit/calendario.py` e o recado `2026-12-27_calendario_cheio.md`.
+- Causa do TikTok vazio: 12 pastas (cortes K e batalhas R) foram agendadas sem o TikTok no recado.
+- Achado no caminho: o app da Meta que publica no Facebook estava "Em desenvolvimento"; desde 24/12 12h15 os posts feitos pela API não aparecem para o público (1 a 4 views em 5 posts). Falta publicar o app; pedido de ok feito a ele em 27/12.
+- O sorteio da Mega da Virada de 2026 é em 1º/01/2027, às 11h, e não na noite do dia 31.
