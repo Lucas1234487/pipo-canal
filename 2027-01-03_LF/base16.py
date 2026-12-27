@@ -62,7 +62,10 @@ def move(im,sh=(0,0),z=1.,cx=960,cy=540,rot=0.): return im if z==1 and not rot a
 def leva(im,x,y,z): M=np.float64([[z,0,960-x*z],[0,z,540-y*z]]); return cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)      # poe (x,y) no centro da tela, com zoom z
 def cena(im,*L,mapa=None,rim=None,M=None):      # L=[(desenho,x,y,escala[,angulo])]; escala negativa espelha
     s,c=S()
-    for q in L: f,x,y,e=q[:4]; c.save(); c.translate(x,y); (c.rotate(q[4]) if len(q)>4 else None); c.scale(e,abs(e)); f(c); c.restore()
+    for q in L:
+        f,x,y,e=q[:4]
+        if abs(e)<.002: continue
+        c.save(); c.translate(x,y); (c.rotate(q[4]) if len(q)>4 else None); c.scale(e,abs(e)); f(c); c.restore()
     l=A(s); l=ilumina(l,mapa,rim,(8,-2),8) if mapa is not None else l; return poe(im,l,M)
 def solto(im,f): s,c=S(); f(c); return poe(im,A(s))
 _g=lambda a,b:np.broadcast_to((np.array(a)+(np.array(b)-np.array(a))*np.linspace(0,1,W)[:,None])[None],(H,W,3)).astype(np.uint8).copy()

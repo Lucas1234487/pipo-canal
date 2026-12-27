@@ -8,7 +8,7 @@ if FB:   # fala sem "curte" para o Facebook
         if w[0][-1] in '.,' and len(g)>2 or len(g)>=6: LEG.append([g[0][1]-.05,g[-1][1]+g[-1][2]+.3,g]); g=[]
     if g: LEG.append([g[0][1]-.05,g[-1][1]+g[-1][2]+.3,g])
     for x,y in zip(LEG,LEG[1:]): x[1]=min(x[1],y[0])
-FIMV=I['i7'][1]+1.05
+FIMV=round((I['i7'][1]+1.75)*30)/30
 NUM=('um','dois','três','quatro','cinco','seis','sete'); NOMES=('DESPERTADOR','CUTUCADOR','MÚSICO DE DENTISTA','FAREJADOR','EREMITA','BANHEIRO DO REI','BUMBULUM')
 FN8={k:luzes(560,520,mc(q,(255,255,255),.55),q) for k,q in CORES.items() if k<8}
 def item(k):
@@ -94,9 +94,9 @@ def contratada(t):   # a Pipo faz o numero e e aprovada
     im=cena(im,*[((lambda c,P=P,k=k,x=x:pessoa(c,t+k,P,(.8 if x<960 else -.8,-.3 if h>40 else .2),'ri' if f else 'sorriso' if h<40 else 'o',0.,BE_CIMA if f else None,BD_CIMA if f else None)),x,540-(20*abs(math.sin(t*9+k)) if f else 0),.72) for k,(P,x) in enumerate(((REIM,200),(CORTE[0],440),(ROLA,1480),(AGNES,1720)))],mapa=MN,rim=(255,220,160))
     im=solto(im,lambda c:elip(c,960,985,170-h*.3,22-h*.04,(40,16,40,.42),0)); w=1. if pi-.1<t<sm_-.1 else 0.; im=pp(im,t,960+6*math.sin(t*40)*(v-.35<t<v),990-24*0,.98,'o' if w or f and d<.3 else 'sorriso' if t<v-.35 or f else 'reta','camera' if not f else 'cima',h+(40*abs(math.sin(d*8))*math.exp(-d*1.5) if f else 0))
     if w: im=cena(im,*[((lambda c,k=k:nota(c,((255,206,84),(236,96,128),(90,190,220))[k%3],k)),1120+80*k+110*u,560-60*k-150*u,1.*min(1,u*5)*(1-.6*u)) for k in range(3) for u in[(t-pi-.08*k)%.9/.9] if t>pi+.1*k])
-    if f: n=26; s,c=S(); [(c.save(),c.translate(960+math.cos(a)*r_*min(d,1.2),700+math.sin(a)*r_*min(d,1.2)*1.1+760*d*d-120*d),c.rotate(d*6+k),pipoca(c,.62+.3*(k%3)/2),c.restore()) for k in range(n) for a,r_ in[(-math.pi*(k+.5)/n,520+(k*137%5)*120)]]; im=poe(im,A(s)); im=pop(im,tt('POC!',210,(255,250,232),20,True),960,190,t,q,1-sm(q+.42,q+.55,t),-4); im=bate_(im,VPR,960,300,t,q+.50,1.05,-7) if t>q+.5 else im; im=move(im,tremor(t,[(q,38),(q+.58,20)]))
-    if cu and t<v+9: im=pop(im,CU,1500,180,t,cu-.08,1.*(1+.08*math.exp(-abs(t-cu-.2)*8)),3)
-    im=pop(im,SG,(1500 if cu else 1500),(340 if cu else 200),t,se-.08,1.*(1+.08*math.exp(-abs(t-se-.2)*8)),-3); return fecha(im)
+    if f: n=26; s,c=S(); [(c.save(),c.translate(960+math.cos(a)*r_*min(d,1.2),700+math.sin(a)*r_*min(d,1.2)*1.1+760*d*d-120*d),c.rotate(d*6+k),pipoca(c,.62+.3*(k%3)/2),c.restore()) for k in range(n) for a,r_ in[(-math.pi*(k+.5)/n,520+(k*137%5)*120)]]; im=poe(im,A(s)); im=pop(im,tt('POC!',210,(255,250,232),20,True),960,190,t,q,1-sm(q+.42,q+.55,t),-4); im=pop(im,tt('CONTRATADA!',170,(150,250,170),18,True),960,190,t,q+.50,1.,-3); im=move(im,tremor(t,[(q,38),(q+.58,20)]))
+    if cu and t<v+9: im=pop(im,CU,380,880,t,cu-.08,1.*(1+.08*math.exp(-abs(t-cu-.2)*8)),3)
+    im=pop(im,SG,1540,880,t,se-.08,1.*(1+.08*math.exp(-abs(t-se-.2)*8)),-3); return fecha(im)
 def final(t):
     c=C8
     for k,f in enumerate((qual,comenta,segunda,museu,amanha,ervilha_),1):

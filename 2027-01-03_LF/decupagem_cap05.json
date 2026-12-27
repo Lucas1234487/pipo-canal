@@ -1,0 +1,1015 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 5,
+ "titulo": "5. Eremita de jardim",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.89,
+   0.97
+  ],
+  "regra": "uma linha embaixo"
+ },
+ "estilo": "desenho do canal, o mesmo dos shorts aprovados em 25 e 26/12",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.16,
+   "roupa": "nenhuma",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C5T1",
+   "inicio": 271.43,
+   "fim": 274.86,
+   "fala": "Vaga cinco. Essa é pra quem vive dizendo",
+   "fala_idx": 56,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: VAGA 5; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: VAGA 5; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VAGA 5"
+     },
+     "em": 270.75,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T2",
+   "inicio": 274.86,
+   "fim": 283.4,
+   "fala": "Inglaterra, século dezoito. O jardim de gente rica",
+   "fala_idx": 57,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Inglaterra, século 18; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Inglaterra, século 18; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Inglaterra, século 18"
+     },
+     "em": 275.16,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T3",
+   "inicio": 283.4,
+   "fim": 288.73,
+   "fala": "Um eremita. De verdade, barbudo, morando numa cabaninha,",
+   "fala_idx": 58,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T4",
+   "inicio": 288.73,
+   "fim": 294.28,
+   "fala": "Charles Hamilton era um desses ricos, e o",
+   "fala_idx": 59,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 7 anos; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 7 anos; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "7 anos"
+     },
+     "em": 289.03,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T5",
+   "inicio": 294.28,
+   "fim": 299.85,
+   "fala": "Nesses sete anos, você não corta o cabelo.",
+   "fala_idx": 60,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C5T6",
+   "inicio": 299.85,
+   "fim": 303.93,
+   "fala": "Não sai da propriedade. E não troca uma",
+   "fala_idx": 61,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T7",
+   "inicio": 303.93,
+   "fim": 309.86,
+   "fala": "Em troca, comida, uma Bíblia, um par de",
+   "fala_idx": 62,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T8",
+   "inicio": 309.86,
+   "fim": 316.67,
+   "fala": "E no final, uma fortuna. Coisa de mais",
+   "fala_idx": 63,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 700 libras; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 700 libras; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "700 libras"
+     },
+     "em": 310.16,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T9",
+   "inicio": 316.67,
+   "fim": 320.14,
+   "fala": "Um homem aceitou. E quanto tempo ele aguentou?",
+   "fala_idx": 64,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T10",
+   "inicio": 320.14,
+   "fim": 321.49,
+   "fala": "Três semanas.",
+   "fala_idx": 65,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 3 semanas; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 3 semanas; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "3 semanas"
+     },
+     "em": 320.44,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T11",
+   "inicio": 321.49,
+   "fim": 323.43,
+   "fala": "Dizem que foi encontrado no bar.",
+   "fala_idx": 66,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T12",
+   "inicio": 323.43,
+   "fim": 329.62,
+   "fala": "Em outro jardim, quando o eremita cochilava, eles",
+   "fala_idx": 67,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Hawkstone Park; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Hawkstone Park; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Hawkstone Park"
+     },
+     "em": 323.73,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C5T13",
+   "inicio": 329.62,
+   "fim": 333.32,
+   "fala": "Ou seja: já naquela época, teve gente trocada",
+   "fala_idx": 68,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C5T14",
+   "inicio": 333.32,
+   "fim": 337.43,
+   "fala": "Aceita? Pensa na unha do pé.",
+   "fala_idx": 69,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "jardim inglês com lago, gruta e cabana",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_5",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "jardim inglês com lago, gruta e cabana"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "tenta ser eremita"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "porta da próxima vaga",
+   "foco_espectador": "na tela: ACEITA?; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: ACEITA?; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "tenta ser eremita",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ACEITA?"
+     },
+     "em": 333.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  }
+ ]
+}

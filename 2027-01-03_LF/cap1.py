@@ -223,6 +223,6 @@ ini_rel=qd(pal('b3','relógio')-.16); ini_mad=qd(pal('b4','ela')-.16)
 F1,A1=qd(fim('a7')+.32),qd(fim('b1')*0+pal('b1','precisa')-.34)
 def quadro(t):
     if t<F1-.32: return abre(t)
-    if t<A1+.34: return passagem(t,F1,A1,1,abre,desperta,'Inglaterra, século 19',pal('b1','um'))
+    if t<A1+.34: return passagem(t,F1,A1,1,abre,desperta,'Inglaterra, séculos 19 e 20',pal('b1','um'))
     return desperta(t)
 if __name__=='__main__': linha(lambda t:legenda(quadro(t),t))

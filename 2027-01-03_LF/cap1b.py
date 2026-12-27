@@ -55,7 +55,7 @@ def troca(t):
     if y<1000: [risco(c,[(x+math.cos(k+t)*110,y+math.sin(k+t)*110),(x+math.cos(k+t)*146,y+math.sin(k+t)*146)],16,(255,214,80)) for k in np.arange(10)*math.pi/5]; elip(c,x,y,86,86,(255,220,90),11)
     im=poe(im,A(s)); dor=t>so-.12; im=cena(im,((lambda c:cama(c,t,KNOCK,0.)),620,690,1.) if dor else ((lambda c:pessoa(c,t,KNOCK,(.6,0),'sorriso',0,[(-126,80),(-190,190),(-90,250)],[(126,80),(214,120),(190,10)],marcha=t)),mix(420,1100,lin(C1['b12'],so,t)),640-(14*abs(math.sin(t*9))),.62),mapa=None,rim=None)
     if not dor: xk=mix(420,1100,lin(C1['b12'],so,t)); im=solto(im,lambda c:(IG.vara(c,(xk+60,820),(xk+210,250),15),mao_punho(c,xk+190*.62,646,20,KNOCK['pele'],7)))
-    if dor: im=pop(im,bl(['psiu!'],60),960,360,t,so+.35,1.,-5) if 0 else im; im=pp(im,t,1480,1000,.42,'reta','esq')
+    if dor: im=pop(im,tg('EXCEÇÃO: UM DELES, EM BOLTON, USAVA DESPERTADOR',(214,60,66),40),960,96,t,so+.35,1.,0); im=pp(im,t,1480,1000,.42,'reta','esq')
     return fecha(im)
 def _ceus():
     r=[]

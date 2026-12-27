@@ -1,0 +1,191 @@
+{
+ "tipo": "curta",
+ "genero": "everyday-things-history",
+ "formato": "16:9",
+ "capitulos_ligados": true,
+ "promessa_0_10": "um homem ganhou terra de um rei para pular, assobiar e soltar um pum",
+ "loop_grande": "Qual dessas sete vagas você aceitaria?",
+ "short_origem": "2026-12-30_SB, 2027-01-08_SA, 2027-01-10_SA",
+ "duracao_estimada_s": 505.23,
+ "duracao_s": 505.23,
+ "tempos": "reais (tempos.py)",
+ "cenas_grandiosas_s": [
+  6.94,
+  294.38,
+  424.94,
+  431.23
+ ],
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "Procura-se",
+   "inicio": 0.0,
+   "fim": 31.33,
+   "pergunta": "Que emprego do passado você aceitaria?",
+   "re_gancho": [
+    "Já teve gente que ganhava a vida cutucando quem dormia na igreja."
+   ],
+   "arquivo": "decupagem_cap00.json",
+   "recompensa": "Sete vagas de verdade, e a última paga uma terra por um pum."
+  },
+  {
+   "n": 1,
+   "titulo": "1. Despertador",
+   "inicio": 31.33,
+   "fim": 102.73,
+   "pergunta": "Quem acordava o despertador?",
+   "re_gancho": [
+    "Vaga um. Precisa-se de alguém que acorde cedo. Muito cedo."
+   ],
+   "arquivo": "decupagem_cap01.json",
+   "recompensa": "Ninguém: eles trocavam o dia pela noite."
+  },
+  {
+   "n": 2,
+   "titulo": "2. Cutucador de igreja",
+   "inicio": 102.73,
+   "fim": 159.57,
+   "pergunta": "Quem era pago para cutucar quem dormia na igreja?",
+   "re_gancho": [
+    "Vaga dois. Também é pra acordar os outros. Só que esses aqui não pediram."
+   ],
+   "arquivo": "decupagem_cap02.json",
+   "recompensa": "Às vezes quem pagava era um morto, pelo testamento."
+  },
+  {
+   "n": 3,
+   "titulo": "3. Músico de dentista",
+   "inicio": 159.57,
+   "fim": 219.8,
+   "pergunta": "Por que um dentista precisava de uma banda?",
+   "re_gancho": [
+    "Vaga três. Precisa tocar corneta. Bem alto."
+   ],
+   "arquivo": "decupagem_cap03.json",
+   "recompensa": "A banda cobria os gritos, e o dentista mudou o nome para Sem Dor."
+  },
+  {
+   "n": 4,
+   "titulo": "4. Farejador de café",
+   "inicio": 219.8,
+   "fim": 271.43,
+   "pergunta": "Como a polícia do café encontrava o café?",
+   "re_gancho": [
+    "Vaga quatro. Requisito único: ter nariz."
+   ],
+   "arquivo": "decupagem_cap04.json",
+   "recompensa": "Ex-soldados cheiravam a rua e ficavam com um quarto da multa."
+  },
+  {
+   "n": 5,
+   "titulo": "5. Eremita de jardim",
+   "inicio": 271.43,
+   "fim": 337.43,
+   "pergunta": "Quanto tempo o eremita contratado aguentou?",
+   "re_gancho": [
+    "Vaga cinco. Essa é pra quem vive dizendo que queria sumir e morar no mato."
+   ],
+   "arquivo": "decupagem_cap05.json",
+   "recompensa": "Três semanas, de um contrato de sete anos."
+  },
+  {
+   "n": 6,
+   "titulo": "6. Banheiro do rei",
+   "inicio": 337.43,
+   "fim": 399.63,
+   "pergunta": "Por que os nobres brigavam pela vaga no banheiro do rei?",
+   "re_gancho": [
+    "As duas últimas são dentro do palácio. E a seis era a mais disputada da corte."
+   ],
+   "arquivo": "decupagem_cap06.json",
+   "recompensa": "Era o único lugar a sós com o rei; um deles perdeu a cabeça."
+  },
+  {
+   "n": 7,
+   "titulo": "7. O emprego de um pum só",
+   "inicio": 399.63,
+   "fim": 462.99,
+   "pergunta": "O que Roland fazia para ganhar uma propriedade?",
+   "re_gancho": [
+    "E chegamos na última. Talvez a mais bem paga da história... por segundo trabalhado."
+   ],
+   "arquivo": "decupagem_cap07.json",
+   "recompensa": "Um pulo, um assobio e um pum no Natal; a terra passava de pai para filho."
+  },
+  {
+   "n": 8,
+   "titulo": "E a sua?",
+   "inicio": 462.99,
+   "fim": 505.23,
+   "pergunta": "Qual é a sua vaga?",
+   "re_gancho": [
+    "Então, qual é a sua? Um, despertador. Dois, cutucador. Três, músico de dentista. Quatro, farejador. Cinco, eremita. Seis, banheiro do rei. Sete... bumbulum."
+   ],
+   "arquivo": "decupagem_cap08.json",
+   "recompensa": "A pergunta do começo volta com as sete vagas na tela.",
+   "final": true
+  }
+ ],
+ "cortes_candidatos": [
+  {
+   "id": "k1",
+   "de": "C1T2",
+   "ate": "C1T10",
+   "revisor": "longo",
+   "por_que": "a mulher que soprava ervilha na janela",
+   "abertura": "O cargo é despertador. Não é vender, nem consertar. É ser o despertador.",
+   "fecho": "Quando ela parou, a filha herdou o canudo.",
+   "duracao_estimada_s": 44.36
+  },
+  {
+   "id": "k2",
+   "de": "C2T6",
+   "ate": "C2T9",
+   "revisor": "short",
+   "por_que": "o morto que pagava o cutucador",
+   "abertura": "E sabe quem pagava? Às vezes, um morto.",
+   "fecho": "Pensa bem: o homem estava morrendo, e a preocupação dele era quem ia cochilar.",
+   "duracao_estimada_s": 17.55
+  },
+  {
+   "id": "k3",
+   "de": "C3T2",
+   "ate": "C3T9",
+   "revisor": "longo",
+   "por_que": "o dentista que mudou o nome para Sem Dor",
+   "abertura": "Estados Unidos, por volta de mil e novecentos. Um dentista chamado Parker rodava as cidades numa carroça, com palco, plateia... e banda.",
+   "fecho": "Sabe o que ele fez? Mudou de nome. Na lei, passou a se chamar Sem Dor Parker.",
+   "duracao_estimada_s": 44.92
+  },
+  {
+   "id": "k4",
+   "de": "C5T2",
+   "ate": "C5T11",
+   "revisor": "longo",
+   "por_que": "sete anos de contrato, três semanas de eremita",
+   "abertura": "Inglaterra, século dezoito. O jardim de gente rica tinha lago, tinha gruta, tinha ruína falsa. E aí a moda pediu mais uma coisa.",
+   "fecho": "Dizem que foi encontrado no bar.",
+   "duracao_estimada_s": 48.21
+  },
+  {
+   "id": "k5",
+   "de": "C6T1",
+   "ate": "C6T9",
+   "revisor": "short",
+   "por_que": "o emprego mais disputado da corte era no banheiro",
+   "abertura": "As duas últimas são dentro do palácio. E a seis era a mais disputada da corte.",
+   "fecho": "Alguém escreveu isso. Alguém leu. E alguém guardou por quase quinhentos anos.",
+   "duracao_estimada_s": 47.63
+  },
+  {
+   "id": "k6",
+   "de": "C7T2",
+   "ate": "C7T9",
+   "revisor": "short",
+   "por_que": "uma terra inteira por um pum por ano",
+   "abertura": "Inglaterra, uns novecentos anos atrás. O homem se chamava Roland. E nos documentos, o sobrenome dele era a profissão.",
+   "fecho": "Por um pum por ano.",
+   "duracao_estimada_s": 34.18
+  }
+ ]
+}

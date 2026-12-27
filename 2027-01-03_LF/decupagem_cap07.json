@@ -1,0 +1,1029 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 7,
+ "titulo": "7. O emprego de um pum só",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.89,
+   0.97
+  ],
+  "regra": "uma linha embaixo"
+ },
+ "estilo": "desenho do canal, o mesmo dos shorts aprovados em 25 e 26/12",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.16,
+   "roupa": "nenhuma",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C7T1",
+   "inicio": 399.63,
+   "fim": 403.73,
+   "fala": "E chegamos na última. Talvez a mais bem",
+   "fala_idx": 82,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: VAGA 7; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: VAGA 7; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VAGA 7"
+     },
+     "em": 399.15,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T2",
+   "inicio": 403.73,
+   "fim": 411.51,
+   "fala": "Inglaterra, uns novecentos anos atrás. O homem se",
+   "fala_idx": 83,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Inglaterra, anos 1100; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Inglaterra, anos 1100; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Inglaterra, anos 1100"
+     },
+     "em": 404.03,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T3",
+   "inicio": 411.51,
+   "fim": 413.47,
+   "fala": "Roland, o Peidorreiro.",
+   "fala_idx": 84,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Roland le Fartere; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Roland le Fartere; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Roland le Fartere"
+     },
+     "em": 411.81,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T4",
+   "inicio": 413.47,
+   "fim": 418.19,
+   "fala": "Ele trabalhava um dia por ano. No Natal,",
+   "fala_idx": 85,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T5",
+   "inicio": 418.19,
+   "fim": 424.84,
+   "fala": "E a obrigação está anotada num livro oficial",
+   "fala_idx": 86,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: unum saltum et siffletum et unum bumbulum; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: unum saltum et siffletum et unum bumbulum; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "unum saltum et siffletum et unum bumbulum"
+     },
+     "em": 418.49,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T6",
+   "inicio": 424.84,
+   "fim": 428.38,
+   "fala": "Um pulo. Um assobio. E um bumbulum.",
+   "fala_idx": 87,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C7T7",
+   "inicio": 428.38,
+   "fim": 431.13,
+   "fala": "É. Bumbulum é isso mesmo que você pensou.",
+   "fala_idx": 88,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T8",
+   "inicio": 431.13,
+   "fim": 436.9,
+   "fala": "Pagamento: uma propriedade inteira. Um dos documentos fala",
+   "fala_idx": 89,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 110 acres em Suffolk; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 110 acres em Suffolk; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "110 acres em Suffolk"
+     },
+     "em": 431.43,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ],
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C7T9",
+   "inicio": 436.9,
+   "fim": 438.32,
+   "fala": "Por um pum por ano.",
+   "fala_idx": 90,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T10",
+   "inicio": 438.32,
+   "fim": 443.17,
+   "fala": "E olha a melhor parte: a terra passava",
+   "fala_idx": 91,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T11",
+   "inicio": 443.17,
+   "fim": 447.21,
+   "fala": "Do Roland foi pro filho, do filho pro",
+   "fala_idx": 92,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C7T12",
+   "inicio": 447.21,
+   "fim": 451.09,
+   "fala": "Imagina a Agnes, toda feliz com a herança...",
+   "fala_idx": 93,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Agnes, 1205; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Agnes, 1205; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Agnes, 1205"
+     },
+     "em": 447.51,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T13",
+   "inicio": 451.09,
+   "fim": 459.32,
+   "fala": "E ele nem era o único. Na Irlanda,",
+   "fala_idx": 94,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Salão de Tara, Irlanda; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Salão de Tara, Irlanda; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Salão de Tara, Irlanda"
+     },
+     "em": 451.39,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C7T14",
+   "inicio": 459.32,
+   "fim": 462.99,
+   "fala": "Aceita? Olha que é só uma vez por",
+   "fala_idx": 95,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "salão do rei no Natal e a fazenda vista de cima",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_7",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "salão do rei no Natal e a fazenda vista de cima"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ensaia o pulo e o assobio"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "porta da próxima vaga",
+   "foco_espectador": "na tela: ACEITA?; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: ACEITA?; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ensaia o pulo e o assobio",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ACEITA?"
+     },
+     "em": 459.62,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  }
+ ]
+}

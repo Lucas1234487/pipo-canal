@@ -1,0 +1,860 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 6,
+ "titulo": "6. Banheiro do rei",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.89,
+   0.97
+  ],
+  "regra": "uma linha embaixo"
+ },
+ "estilo": "desenho do canal, o mesmo dos shorts aprovados em 25 e 26/12",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.16,
+   "roupa": "nenhuma",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C6T1",
+   "inicio": 337.43,
+   "fim": 341.61,
+   "fala": "As duas últimas são dentro do palácio. E",
+   "fala_idx": 70,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: VAGA 6; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: VAGA 6; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VAGA 6"
+     },
+     "em": 337.09,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C6T2",
+   "inicio": 341.61,
+   "fim": 346.55,
+   "fala": "Inglaterra, rei Henrique Oitavo. O cargo: acompanhar o",
+   "fala_idx": 71,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Inglaterra, anos 1500; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Inglaterra, anos 1500; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Inglaterra, anos 1500"
+     },
+     "em": 341.91,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C6T3",
+   "inicio": 346.55,
+   "fim": 354.27,
+   "fala": "O trono, no caso, era uma cadeira forrada",
+   "fala_idx": 72,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T4",
+   "inicio": 354.27,
+   "fim": 357.62,
+   "fala": "Você levava água, levava toalha... e esperava.",
+   "fala_idx": 73,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T5",
+   "inicio": 357.62,
+   "fim": 361.06,
+   "fala": "Parece castigo? Os nobres brigavam por essa vaga.",
+   "fala_idx": 74,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T6",
+   "inicio": 361.06,
+   "fim": 368.28,
+   "fala": "Porque era o único lugar do palácio onde",
+   "fala_idx": 75,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T7",
+   "inicio": 368.28,
+   "fim": 371.3,
+   "fala": "Um deles chegou a guardar o carimbo com",
+   "fala_idx": 76,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T8",
+   "inicio": 371.3,
+   "fim": 379.48,
+   "fala": "E tinha relatório. Em mil quinhentos e trinta",
+   "fala_idx": 77,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 1539; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 1539; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "1539"
+     },
+     "em": 371.6,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C6T9",
+   "inicio": 379.48,
+   "fim": 384.72,
+   "fala": "Alguém escreveu isso. Alguém leu. E alguém guardou",
+   "fala_idx": 78,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T10",
+   "inicio": 384.72,
+   "fim": 391.02,
+   "fala": "Mas ficar perto do poder tem preço. Um",
+   "fala_idx": 79,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Henry Norris, 1536; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Henry Norris, 1536; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Henry Norris, 1536"
+     },
+     "em": 385.02,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C6T11",
+   "inicio": 391.02,
+   "fim": 396.9,
+   "fala": "Casa no palácio, roupa boa, amizade com o",
+   "fala_idx": 80,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C6T12",
+   "inicio": 396.9,
+   "fim": 399.63,
+   "fala": "Aceita?",
+   "fala_idx": 81,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "palácio, corredor e cadeira de veludo",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_6",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "palácio, corredor e cadeira de veludo"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "leva a toalha do rei"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "porta da próxima vaga",
+   "foco_espectador": "na tela: ACEITA?; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: ACEITA?; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "leva a toalha do rei",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ACEITA?"
+     },
+     "em": 397.2,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  }
+ ]
+}

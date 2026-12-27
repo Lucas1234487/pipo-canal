@@ -1,0 +1,873 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 3,
+ "titulo": "3. Músico de dentista",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.89,
+   0.97
+  ],
+  "regra": "uma linha embaixo"
+ },
+ "estilo": "desenho do canal, o mesmo dos shorts aprovados em 25 e 26/12",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.16,
+   "roupa": "nenhuma",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C3T1",
+   "inicio": 159.57,
+   "fim": 162.51,
+   "fala": "Vaga três. Precisa tocar corneta. Bem alto.",
+   "fala_idx": 33,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: VAGA 3; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: VAGA 3; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "VAGA 3"
+     },
+     "em": 158.86,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C3T2",
+   "inicio": 162.51,
+   "fim": 170.91,
+   "fala": "Estados Unidos, por volta de mil e novecentos.",
+   "fala_idx": 34,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: EUA, por volta de 1900; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: EUA, por volta de 1900; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "EUA, por volta de 1900"
+     },
+     "em": 162.81,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C3T3",
+   "inicio": 170.91,
+   "fim": 177.51,
+   "fala": "No cartaz, ele jurava: arranco o seu dente",
+   "fala_idx": 35,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: SEM DOR; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: SEM DOR; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "SEM DOR"
+     },
+     "em": 171.21,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C3T4",
+   "inicio": 177.51,
+   "fim": 180.3,
+   "fala": "E é aqui que você entra. Porque doía.",
+   "fala_idx": 36,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T5",
+   "inicio": 180.3,
+   "fim": 186.31,
+   "fala": "Quando o cliente ia gritar, o dentista batia",
+   "fala_idx": 37,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T6",
+   "inicio": 186.31,
+   "fim": 191.41,
+   "fala": "Da plateia, ninguém ouvia grito. Ouvia festa. E",
+   "fala_idx": 38,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T7",
+   "inicio": 191.41,
+   "fim": 197.06,
+   "fala": "Ele andava com um colar de dentes no",
+   "fala_idx": 39,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 357 dentes, dizia ele; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 357 dentes, dizia ele; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "357 dentes, dizia ele"
+     },
+     "em": 191.71,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C3T8",
+   "inicio": 197.06,
+   "fim": 202.25,
+   "fala": "Até que acusaram ele de propaganda enganosa. Dizer",
+   "fala_idx": 40,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T9",
+   "inicio": 202.25,
+   "fim": 207.72,
+   "fala": "Sabe o que ele fez? Mudou de nome.",
+   "fala_idx": 41,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: Painless Parker, 1915; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: Painless Parker, 1915; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "Painless Parker, 1915"
+     },
+     "em": 202.55,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C3T10",
+   "inicio": 207.72,
+   "fim": 211.1,
+   "fala": "Aí não era mais propaganda. Era a assinatura",
+   "fala_idx": 42,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T11",
+   "inicio": 211.1,
+   "fim": 216.89,
+   "fala": "Pra banda, emprego garantido. Só tem uma regra:",
+   "fala_idx": 43,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C3T12",
+   "inicio": 216.89,
+   "fim": 219.8,
+   "fala": "Aceita?",
+   "fala_idx": 44,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "praça com carroça, palco e banda",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_3",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "praça com carroça, palco e banda"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "ajuda a banda com um pratinho"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "porta da próxima vaga",
+   "foco_espectador": "na tela: ACEITA?; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: ACEITA?; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "ajuda a banda com um pratinho",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "ACEITA?"
+     },
+     "em": 217.19,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  }
+ ]
+}

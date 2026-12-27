@@ -1,0 +1,489 @@
+{
+ "formato": "16:9",
+ "pilar": "LF",
+ "capitulo": 0,
+ "titulo": "Procura-se",
+ "legenda_16x9": {
+  "fixa": "baixo",
+  "faixa_y": [
+   0.89,
+   0.97
+  ],
+  "regra": "uma linha embaixo"
+ },
+ "estilo": "desenho do canal, o mesmo dos shorts aprovados em 25 e 26/12",
+ "cast": [
+  {
+   "id": "pipo",
+   "nome": "Pipo",
+   "especie": "pipo",
+   "escala_base": 0.16,
+   "roupa": "nenhuma",
+   "folha_poses": "kit2d/poses.py"
+  }
+ ],
+ "trechos": [
+  {
+   "id": "C0T1",
+   "inicio": 0.0,
+   "fim": 3.24,
+   "fala": "Já teve gente que ganhava a vida cutucando",
+   "fala_idx": 0,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "abre"
+   }
+  },
+  {
+   "id": "C0T2",
+   "inicio": 3.24,
+   "fim": 6.84,
+   "fala": "Já teve soldado pago pra andar na rua",
+   "fala_idx": 1,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C0T3",
+   "inicio": 6.84,
+   "fim": 13.97,
+   "fala": "E já teve um homem que ganhou terra",
+   "fala_idx": 2,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   },
+   "cena_grandiosa": true
+  },
+  {
+   "id": "C0T4",
+   "inicio": 13.97,
+   "fim": 15.31,
+   "fala": "Nessa ordem.",
+   "fala_idx": 3,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C0T5",
+   "inicio": 15.31,
+   "fim": 18.18,
+   "fala": "Tudo isso era emprego. Com pagamento e tudo.",
+   "fala_idx": 4,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   }
+  },
+  {
+   "id": "C0T6",
+   "inicio": 18.18,
+   "fim": 23.58,
+   "fala": "Então hoje a gente vai procurar trabalho no",
+   "fala_idx": 5,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "corte seco",
+   "foco_espectador": "na tela: 7 VAGAS; cena desenhada que mostra a fala",
+   "shots": [
+    "na tela: 7 VAGAS; cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   },
+   "texto_tela": [
+    {
+     "texto": {
+      "pt": "7 VAGAS"
+     },
+     "em": 18.48,
+     "posicao": {
+      "x": "centro",
+      "y": 0.2
+     },
+     "tamanho": "grande"
+    }
+   ]
+  },
+  {
+   "id": "C0T7",
+   "inicio": 23.58,
+   "fim": 31.33,
+   "fala": "Eu leio o anúncio, você decide se aceita.",
+   "fala_idx": 6,
+   "enquadramento": "médio",
+   "camera": {
+    "tipo": "zoom",
+    "de": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "para": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "lugar": "rua com sete portas e cartazes de vaga",
+   "luz": "da janela ou da tocha da cena",
+   "elementos": [
+    {
+     "id": "cena_0",
+     "tipo": "cenario",
+     "escala": 1.0,
+     "plano": "fundo",
+     "camada": 1,
+     "posicao": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "estado": "rua com sete portas e cartazes de vaga"
+    },
+    {
+     "id": "pipo",
+     "tipo": "personagem",
+     "escala": 0.16,
+     "plano": "frente",
+     "camada": 20,
+     "posicao": {
+      "x": 0.1,
+      "y": 0.9
+     },
+     "orientacao": "frente",
+     "pose": "em_pe",
+     "expressao": "curiosa",
+     "olhar": "a cena",
+     "acao": "procura vaga nos cartazes"
+    }
+   ],
+   "sfx": [],
+   "liga_com": "porta da próxima vaga",
+   "foco_espectador": "cena desenhada que mostra a fala",
+   "shots": [
+    "cena desenhada que mostra a fala"
+   ],
+   "pipo": {
+    "onde": "borda de baixo",
+    "reacao": "procura vaga nos cartazes",
+    "arco": "segue"
+   }
+  }
+ ]
+}

@@ -1,16 +1,35 @@
-# som do longo das vagas: narrador + trilha por vaga + efeitos na hora da imagem. python3 som_longo.py [fim em segundos]
+# som do longo das vagas: narrador + trilha por vaga + efeitos na hora da imagem. python3 som_longo.py pt|fb|en [fim em segundos] -> /tmp/pf/som_pt.wav
 import os,sys,json,subprocess; P0=os.path.dirname(os.path.abspath(__file__)); REPO=os.path.dirname(os.path.dirname(P0)); sys.path[:0]=[P0,os.path.dirname(P0)+'/2027-01-09_SA']; from som_comum import CAB,CAU
-FIMS=float(sys.argv[1]) if len(sys.argv)>1 else None; sys.argv=['x']
-import numpy as np,cap1 as K
-B='/tmp/pf'; D=FIMS or round(K.TOTAL,2); SEM=27; pal=K.pal
+LG=sys.argv[1] if len(sys.argv)>1 else 'pt'; FIMS=float(sys.argv[2]) if len(sys.argv)>2 else None; sys.argv=['x']
+import numpy as np; from tempos import Tempos; K=Tempos(LG=='fb')
+B='/tmp/pf'; D=FIMS or round(K.FIMV,3); SEM=27; pal=K.pal
 # voz no formato que a mistura comum espera
-tm={}
-for i,r in enumerate(K.RL):
-    a,b,w=K.I[r['id']]
+tm={}; FI='l_fb.wav' if LG=='fb' else None; ORD=K.ORD; NOP=('-f','f32le','-ac','1','-ar','48000','-')
+def le1(p,*fx): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,*fx,*NOP],capture_output=True,check=True).stdout,np.float32)
+for i,id_ in enumerate(ORD):
+    a,b,w=K.I[id_]
     if a>=D: break
-    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{B}/work/aud/l{i}.wav','-f','f32le','-ac','1','-ar','48000','-'],capture_output=True,check=True).stdout,np.float32); np.save(f"{B}/l_{r['id']}.npy",x); tm[r['id']]=dict(ini=a,dur=b-a,palavras=w)
-json.dump(tm,open(B+'/timing.json','w')); ENV=([0,.9,1.2,D],[1.30,1.12,1.0,1.]); GAN={'a1':1.12,'a3':1.12,'a5':1.30,'a6':1.08,'b3':1.20,'b5':1.25}
-exec(CAB)
+    if LG=='en':   # a fala em ingles cabe no tempo da fala em portugues
+        x=le1(f'{B}/en/l{i}.mp3'); q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-900):q[-1]+3600]; prox=K.I[ORD[i+1]][0] if i+1<len(ORD) else D-.5; cabe=prox-a-.10; r=len(x)/48000/cabe
+        if r>1:
+            if r>1.38: print('AVISO en apertado',id_,round(r,2))
+            y=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar','48000','-ac','1','-i','-','-af',f'atempo={r:.4f}',*NOP],input=x.tobytes(),capture_output=True,check=True).stdout; x=np.frombuffer(y,np.float32)
+        b=a+len(x)/48000
+    else: x=le1(f"{B}/work/aud/{FI if FI and id_=='i7' else f'l{i}.wav'}")
+    np.save(f"{B}/l_{id_}.npy",x); tm[id_]=dict(ini=a,dur=b-a,palavras=w)
+json.dump(tm,open(B+'/timing.json','w')); ENV=([0,.9,1.2,D],[1.30,1.12,1.0,1.]); GAN={'a1':1.12,'a3':1.12,'a5':1.25,'a6':1.08,'b3':1.15,'b5':1.2,'i7':1.2,'h6':1.2,'g5':1.2,'h3':1.2,'f10':1.2,'e6':1.15,'i1':1.12}
+exec(CAB.replace('np.zeros((n,2))','np.zeros((n,2),np.float32)'))
+class Guarda:   # guarda notas repetidas, com teto de memoria
+    d={}; tam=0
+def guarda(f):
+    def g(*a):
+        k=(f.__name__,)+a
+        if k in Guarda.d: return Guarda.d[k]
+        y=f(*a).astype(np.float32)
+        if Guarda.tam<450e6: Guarda.d[k]=y; Guarda.tam+=y.nbytes
+        return y
+    return g
+for _n in('corda','baixo','metal','sino','tambor','dum','tek','aro','toc','poc','pifano','palma','cravo'): globals()[_n]=guarda(globals()[_n])
 def funga(t,v=1.,d=.17): x=T(d); f_(est(filt(filt(R(d),700,'high'),2600)*np.sin(np.pi*np.minimum(1,x/d))**.6*(x/d)**.7*1.1*v),t)
 def vira(t,v=.8): f_(vento(.2,v,300,4500,.6),t-.12)
 def carimba(t,v=1.): f_(bate(1.5*v),t); m_(dum(1.6*v),t); f_(tapa_(1.0*v)[:int(.22*SR)],t)
@@ -81,4 +100,31 @@ a=b['b6']; q,g,e,p,l=pal('b6','quadrinho'),pal('b6','escrita'),pal('b6','giz'),p
 a=b['b7']; nm,nv,vv=pal('b7','mary'),pal('b7','não'),pal('b7','vara'); vira(a,.6); tema(a+.03,vv,.60,104,-3,1,0); [passo(a+.10+k*.39,.5,54) for k in range(4)]; f_(poc(1.),nm-.08); [f_(sino(k,.5,1.),nm-.04+i*.06) for i,k in enumerate((79,83,86,91))]; f_(vento(.2,.7,200,3000,.7),nv-.36); f_(toc(52,1.1),nv-.24); erra(vv+.02,1.); f_(tapa_(.7)[:int(.2*SR)],vv+.02); [f_(toc(z,1.0-.12*i),vv+.42+t) for i,(z,t) in enumerate(((58,0),(65,.12),(56,.21),(63,.29))) if vv+.42+t<b['b8']+.3]
 # a ervilha
 a=b['b8']; cn,sp,ev,vd=pal('b8','canudo'),pal('b8','soprava'),pal('b8','ervilha'),pal('b8','vidro'); TI,TV=ev+.06,vd-.02; vira(a,.6); m_(pedal((45,51,57),TI-a+.1,.75,600),a); [m_(pizz(k,.85),a+.05+i*.21) for i,k in enumerate((57,60,63,66,69,72))]; f_(poc(.9),cn-.22); f_(toc(70,.8),cn-.2); f_(vento(max(.3,TI-sp-.02),1.15,500,3200,.94),sp); f_(poc(2.),TI); f_(vento(.12,1.4,900,8000,.15),TI); f_(glide(700,1750,TV-TI,.055),TI); vidro(TV,1.75); f_(poc(.8),TV); [m_(pizz(k,.95,1.),TV+.04) for k in(57,61,64,69)]; [f_(toc(88,.55*g),TV+t_) for t_,g in((.34,1.),(.50,.6),(.60,.35))]
-exec(CAU)
+exec(open(P0+'/som_vagas.py').read())
+Guarda.d.clear()
+# ---- mistura em blocos, para caber na memoria
+from scipy.ndimage import uniform_filter1d
+def nivel(y): y=sosfilt(butter(2,75,'high',fs=SR,output='sos'),y); y=y/np.sqrt((y[np.abs(y)>.01]**2).mean())*.11; return np.tanh(y*1.5)/1.5*1.05
+V=np.zeros(n,np.float32)
+for k,v in tm.items(): y=nivel(np.load(f'{B}/l_{k}.npy').astype(float))*GAN.get(k,1.); a=int(v['ini']*SR); y=y[:n-a]; V[a:a+len(y)]+=y.astype(np.float32)
+du=np.clip(uniform_filter1d(np.abs(V),7200)/.03,0,1); sh=butter(2,500,'high',fs=SR,output='sos'); sl=butter(2,4500,'low',fs=SR,output='sos'); BL=SR*8; est_={}
+def meio(nome,x):   # faixa da voz, bloco a bloco
+    z=est_.get(nome) or (np.zeros((1,2,2)),np.zeros((1,2,2))); y,z1=sosfilt(sh,x,axis=0,zi=z[0]); y,z2=sosfilt(sl,y,axis=0,zi=z[1]); est_[nome]=(z1,z2); return y
+TT=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',REPO+'/assets/som/pipo_tum_pim.wav','-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
+Mx=np.zeros((n,2),np.float32)
+for i in range(0,n,BL):
+    d=du[i:i+BL,None].astype(float); a,b=MUS[i:i+BL].astype(float),FX[i:i+BL].astype(float); Mx[i:i+BL]=(a-meio('m',a)*d*.65)*(1-.55*d)*.60+(b-meio('f',b)*d*.4)*(1-.50*d)*.80
+del MUS,FX
+# onde o fundo encosta na voz, ele abaixa so durante aquela fala
+r_=lambda q:np.sqrt((q.astype(float)**2).mean())+1e-9; PIADA={'h6','i1','h3','i7','g5','f10','e6','b5'}; baixa=np.ones(n,np.float32)
+for k,v in tm.items():
+    a,b=int(v['ini']*SR),min(n,int((v['ini']+v['dur'])*SR)); q=20*np.log10(r_(V[a:b]*1.5)/r_(Mx[a:b])); alvo=4. if k in PIADA else 6.
+    if q<alvo: baixa[a:b]=10**((q-alvo)/20)
+Mx*=uniform_filter1d(baixa,int(.08*SR))[:,None]
+env=np.interp(np.arange(0,n,480)/SR,*ENV); env=np.repeat(env,480)[:n].astype(np.float32); kf=int(.30*SR); env[-kf:]*=np.linspace(1,0,kf); X=(Mx+(V*1.5)[:,None]); X[:len(TT)]+=TT*.30; X*=env[:,None]; X.tofile(B+'/x.f32')
+def mede(p,af): r=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ac','2','-ar',str(SR),'-i',p,'-af',af+'ebur128=peak=true','-f','null','-'],capture_output=True).stderr.decode(); return float(r.rsplit('I:',1)[1].split('LUFS')[0]),float(r.rsplit('Peak:',1)[1].split('dBFS')[0])
+g=0.; LIM='aresample=192000,alimiter=limit=.76:level=0:attack=2:release=70,aresample=48000'
+for _ in range(4):
+    L,pk=mede(B+'/x.f32',f'volume={g:.2f}dB,{LIM},'); g+=-14-L
+    if abs(L+14)<.12: break
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i',B+'/x.f32','-af',f'volume={g:.2f}dB,{LIM}','-t',str(D),'-c:a','pcm_s16le',B+f'/som_{LG}.wav'],check=True); os.remove(B+'/x.f32'); print(LG,'LUFS',L,'pico',pk,'ganho',round(g,2)); q=sorted((20*np.log10(r_(V[int(v['ini']*SR):int((v['ini']+v['dur'])*SR)]*1.5)/r_(Mx[int(v['ini']*SR):int((v['ini']+v['dur'])*SR)])),k) for k,v in tm.items()); print('voz sobre o fundo: mediana',round(q[len(q)//2][0],1),'| as mais apertadas:',' '.join(f'{k} {a:.1f}' for a,k in q[:22]))
