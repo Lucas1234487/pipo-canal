@@ -5,8 +5,9 @@ def tt(tx,z,q=(255,255,255),b=12,slab=False,qb=INK):   # texto com contorno, gua
     k=(tx,z,q,b,slab,qb)
     if k not in _tx: _tx[k]=letra(tx,fonte(SLAB,z) if slab else mont(900,z),q,b,qb)
     return _tx[k]
-_tg={}
+_tg={}; _SL=os.environ.get('SEM_LEG'); LUGAR={'INGLATERRA, ANOS 1100','INGLATERRA, SÉCULO 18','LATIM','DIZEM'}      # no corte em pe estas etiquetas do alto ficam cortadas: some
 def tg(tx,q=(214,60,66),z=48,qt=(255,255,255)):
+    if _SL and tx in LUGAR: return np.zeros((8,8,4),np.uint8)
     k=(tx,q,z,qt)
     if k not in _tg: _tg[k]=tag(tx,q,z,qt)
     return _tg[k]

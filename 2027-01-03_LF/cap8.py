@@ -58,14 +58,17 @@ def _museu():
 MUS_=_museu()
 def vitrine(c,q=(120,240,250)): ret(c,-250,-420,500,640,26,(190,230,250,.20),13); ret(c,-280,210,560,110,14,(70,76,120),12); [risco(c,[(-210+k*34,-380),(-236+k*34,-200)],8,(255,255,255,.5)) for k in(0,1)]
 def museu(t):
-    T0=C8['i4']; p,cc,m,g=pal('i4','passeador'),pal('i4','cem'),pal('i4','testador'),pal('i4','gente'); cx=pal('i4','caixa'); im=MUS_.copy(); Q=[p-.2,m-.2,g-.2]; im=pop(im,tt('MUSEU DE 2126',104,(140,240,250),15,True),960,84,t,cc-.35,1.,0); T_=('PASSEADOR DE CACHORRO','TESTADOR DE COLCHÃO','ABRIDOR DE CAIXA')
+    T0=C8['i4']; p,cc,m,g=pal('i4','passeador'),pal('i4','cem'),pal('i4','testador'),pal('i4','gente'); cx=pal('i4','caixa'); im=MUS_.copy(); Q=[p-.2,m-.2,g-.2]; im=pop(im,tt('MUSEU DE 2126',104,(140,240,250),15,True),960,84,t,T0+.12,1.,0); T_=('PASSEADOR DE CACHORRO','TESTADOR DE COLCHÃO','ABRIDOR DE CAIXA')
     for k,x in enumerate((340,960,1580)):
-        if t<Q[k]: continue
+        if t<Q[k]:
+            t0=T0+.38+.2*k; e=mola(t,t0,11,8)
+            if e>.01: im=cena(im,((lambda c:(ret(c,-236,-406,472,612,20,(34,38,78),0),vitrine(c))),x,580,.94*e)); im=pop(im,tt('?',250,(255,214,74),18,True),x,500+8*math.sin(t*3+k),t,t0+.12,1.,5*math.sin(t*2.4+k*2))
+            continue
         e=mola(t,Q[k],11,8); 
         if k==0: L=[((lambda c:pessoa(c,t,HOJE[0],(0,0),'ri',0.,[(-126,80),(-190,190),(-90,250)],[(126,80),(200,190),(110,250)])),x-70,500,.62*e),((lambda c:cao(c,t,(214,150,84),0.)),x+110,690,.62*e),((lambda c:cao(c,t+1,(240,232,220),0.)),x-20,720,.42*e)]
         elif k==1: L=[((lambda c:(ret(c,-230,40,460,110,30,(240,244,252),11),[risco(c,[(-190+j*76,50),(-190+j*76,140)],5,(206,212,230)) for j in range(6)],c.translate(-120,20),c.rotate(-1.35),c.scale(.62,.62),rosto(c,t,HOJE[2],(0,0),'ronca',0.,pisca=1.))),x+52,580,.74*e),((lambda c:forma(c,[(-150,0),(-60,-70),(120,-60),(210,10),(210,50),(-150,50)],(120,90,200),10,.15)),x+66,591,.74*e)]
         else: ab=t>cx; L=[((lambda c:pessoa(c,t,HOJE[1],(-.2,.4) if not ab else (0,0),'o' if ab else 'sorriso',0.,[(-126,80),(-190,170),(-110,230)],[(126,80),(190,170),(110,230)],so_cima=True)),x-10,480,.66*e),((lambda c:(forma(c,[(-110,-60),(-170,-120),(-60,-90)],(206,160,104),9,.04),forma(c,[(110,-60),(170,-120),(60,-90)],(206,160,104),9,.04),ret(c,-110,-64,220,150,6,(214,168,110),10),ret(c,-14,-64,28,150,0,(240,214,160),0))),x-10,690,.9*e),((lambda c:(ret(c,-50,-34,100,68,12,(50,54,74),9),elip(c,-64,0,26,26,(120,190,230),8),risco(c,[(0,34),(-30,170)],10),risco(c,[(0,34),(30,170)],10))),x+190,560,.8*e)]
-        im=cena(im,*L,mapa=MD); im=cena(im,((lambda c:vitrine(c)),x,580,.94*e)); im=pop(im,tg(T_[k],(70,60,140),30),x,832,t,Q[k]+.1,1.,0)
+        im=cena(im,*L,mapa=MD); im=cena(im,((lambda c:vitrine(c)),x,580,.94*(.9+.1*e))); im=pop(im,tg(T_[k],(70,60,140),30),x,832,t,Q[k]+.1,1.,0)
     xr=mix(-200,1700,lin(T0,C8['i5'],t)); im=cena(im,((lambda c:robo(c,t)),xr,930,.40),((lambda c:robo(c,t+1,(220,160,190))),xr-190,940,.34)); return fecha(im)
 def _quarto26():
     s,c=S(); c.set_source(grad(0,0,0,860,(0,(80,96,150)),(1,(120,130,180)))); c.paint(); c.rectangle(0,850,W,240); cor(c,(96,80,110)); c.fill(); risco(c,[(-10,850),(W+10,850)],11); ret(c,300,120,300,220,8,(240,236,226),10); flor(c,450,230,50,(236,120,140),(250,214,120)); return A(s)[...,:3].copy()
@@ -102,5 +105,11 @@ def final(t):
     for k,f in enumerate((qual,comenta,segunda,museu,amanha,ervilha_),1):
         if t<c[f'i{k+1}']: return corta(f(t),t,c[f'i{k}'])
     return corta(contratada(t),t,c['i7'])
-def quadro8(t): return final(t) if t>=C8['i1'] else quadro7(t)
-if __name__=='__main__': linha(lambda t:legenda(quadro8(t),t))
+import cap1 as _c1
+def quadro8(t):      # o video inteiro: cada quadroN so vale da vaga N-1 (ja aberta) ate a vaga N
+    if t>=C8['i1']: return final(t)
+    if t<C1['b9']: return _c1.quadro(t)
+    for lim,f in((A2,quadro2),(A3,quadro3),(A4,quadro4),(A5,quadro5),(A6,quadro6)):
+        if t<lim+.34: return f(t)
+    return quadro7(t)
+if __name__=='__main__': linha(quadro8 if os.environ.get('SEM_LEG') else (lambda t:legenda(quadro8(t),t)))      # SEM_LEG=1: sem legenda, para os cortes em pe

@@ -7,7 +7,9 @@ from base import pipo
 W,H=(1920,1080) if os.environ.get('L16') else (1080,1920); INK=(20,15,38); EL=lambda r:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,)*2)
 sm=lambda a,b,t:(lambda u:u*u*(3-2*u))(min(1,max(0,(t-a)/(b-a)))); mix=lambda a,b,u:a+(b-a)*u; mc=lambda a,b,u:tuple(mix(p,q,u) for p,q in zip(a,b))
 def mola(t,a,f=16,k=7): d=t-a; return 0 if d<0 else 1-math.exp(-k*d)*math.cos(f*d)
-def S(w=W,h=H): s=cairo.ImageSurface(cairo.FORMAT_ARGB32,w,h); c=cairo.Context(s); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND); return s,c
+class Ctx(cairo.Context):      # escala zero (objeto que ainda nao abriu) derrubava o render: vira quase zero
+    def scale(s,x,y): super().scale(x if abs(x)>1e-4 else 1e-4,y if abs(y)>1e-4 else 1e-4)
+def S(w=W,h=H): s=cairo.ImageSurface(cairo.FORMAT_ARGB32,w,h); c=Ctx(s); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND); return s,c
 def A(s): s.flush(); return np.ndarray((s.get_height(),s.get_width(),4),np.uint8,s.get_data(),0,(s.get_stride(),4,1)).copy()   # BGRA ja multiplicado
 def cor(c,q,a=1.): c.set_source_rgba(q[0]/255,q[1]/255,q[2]/255,q[3] if len(q)>3 else a)
 def suave(c,P,fecha=True,k=.17):

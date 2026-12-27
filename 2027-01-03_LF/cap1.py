@@ -135,7 +135,7 @@ HJ=halo(1470,370,620,(150,170,255),.34)
 # ---- vila de mineiro, com o quadro da hora
 HORAS=('3:30','4:15','5:00','4:40')
 def _vila():
-    w=W*2; s=cairo.ImageSurface(cairo.FORMAT_ARGB32,w,H); c=cairo.Context(s); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source(grad(0,0,0,520,(0,AZN[0]),(1,AZN[1]))); c.paint(); r=np.random.default_rng(6); [elip(c,r.uniform(0,w),r.uniform(0,260),u,u,(255,250,230,.8),0) for u in r.uniform(1.4,3.4,110)]; lua(c,420,110,56)
+    w=W*2; s,c=S(W*2,H); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source(grad(0,0,0,520,(0,AZN[0]),(1,AZN[1]))); c.paint(); r=np.random.default_rng(6); [elip(c,r.uniform(0,w),r.uniform(0,260),u,u,(255,250,230,.8),0) for u in r.uniform(1.4,3.4,110)]; lua(c,420,110,56)
     forma(c,[(2300,330),(2700,60),(3150,330)],(44,42,78),9,.02); ret(c,2860,40,30,280,4,(44,42,78),8); elip(c,2875,70,60,60,None,10)   # torre da mina
     for k in range(4):
         x=60+k*940; q=((150,96,84),(120,104,120),(156,110,80),(112,92,112))[k]; forma(c,[(x-30,330),(x+80,170),(x+760,170),(x+870,330)],mc(q,INK,.45),12,.02); [risco(c,[(x+80-u*100,170+u*150),(x+760+u*100,170+u*150)],5,mc(q,INK,.6)) for u in(.35,.7)]; ret(c,x+600,90,80,110,4,mc(q,INK,.2),10); tijolos(c,x,330,840,550,q,k+3); [risco(c,[(a,330),(a,880)],11) for a in(x,x+840)]; risco(c,[(x,330),(x+840,330)],11); porta_(c,x+110,880,200,380,((70,120,110),(150,70,76),(70,96,150),(130,90,60))[k]); janela(c,x+560,440,200,230)
