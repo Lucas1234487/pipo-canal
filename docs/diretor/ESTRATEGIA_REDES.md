@@ -21,7 +21,7 @@ Números lidos em 27/12 no Metricool (87 reels do Instagram e 88 do Facebook, de
 - Entre 12h e 15h, 8 de 24 pegaram; depois das 20h, 1 de 23. Sem aquelas três repostagens, é **indício** (p = 0,13): a melhor vaga é 12h07 ou 15h07, e nada à noite.
 - Volta com frase nova, em até 7 dias: quem passou de 3 vezes o costume. Depois disso, ainda vale, com menos chance.
 - **Post pela API só aparece com o app da Meta publicado.** De 24 a 27/12, com o app em desenvolvimento, os posts tiveram de 1 a 4 views. O app foi publicado em 27/12 às 12h12 e os antigos passaram a abrir. Conferir sempre deslogado.
-- Deslogado também aparece a marca de 18+: o cutucador pegou uma (só ele, em 13 conferidos).
+- Deslogado também aparece a marca de 18+: o cutucador pegou uma (só ele, em 11 conferidos).
 
 ## TikTok: devagar e sempre
 - 9 vídeos em 43 minutos (22/12): zero views em todos. Depois, um de cada vez: de 214 a 507. A uva-passa fez 0 no lote e 435 sozinha.

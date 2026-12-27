@@ -35,7 +35,11 @@ class Corte:
         s.P=[]; o=0.
         for k,(a,b) in enumerate(P): a-=.10; b+=c.get('respiro',.30) if k<len(P)-1 else c.get('fim',.55); a,b=round(a*FPS)/FPS,round(b*FPS)/FPS; s.P.append((a,b,o)); o+=b-a
         s.D=round(o*FPS)/FPS; s.N=round(s.D*FPS); s.PL=c['planos']
-    def tl(s,t): a,b,o=next((p for p in reversed(s.P) if t>=p[2]-1e-6),s.P[0]); return max(s.c.get('imagem_desde',0) if a==s.P[0][0] else 0,min(a+t-o,b-1/FPS))      # tempo do corte -> tempo do longo (imagem_desde: pula o escuro do comeco, so na imagem)
+    def tl(s,t):
+        ab=s.c.get('abre')      # abre [segundos, tempo_do_longo]: a imagem comeca por outra cena (a mais forte) e a voz segue normal
+        if ab and t<ab[0]: return ab[1]+t
+        return s.tl_(t)
+    def tl_(s,t): a,b,o=next((p for p in reversed(s.P) if t>=p[2]-1e-6),s.P[0]); return max(s.c.get('imagem_desde',0) if a==s.P[0][0] else 0,min(a+t-o,b-1/FPS))      # tempo do corte -> tempo do longo (imagem_desde: pula o escuro do comeco, so na imagem)
     def tc(s,tl): return next((o+tl-a for a,b,o in s.P if a-.2<=tl<=b+.01),None)                                 # tempo do longo -> tempo do corte
     def quadros(s,ts):      # quadros do longo nos tempos ts (crescentes dentro de cada pedaco)
         f=s.c['fonte']

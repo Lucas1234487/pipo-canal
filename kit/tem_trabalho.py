@@ -168,4 +168,11 @@ if __name__ == "__main__":
     r = triagem(a[0] if a else "fila", agora)
     print(json.dumps(r, ensure_ascii=False) if "--json" in sys.argv else
           f"produzir: {r['produzir'] or '-'} | agendar: {r['agendar'] or '-'} | trava: {r['trava_ativa']} | retentar: {[(x['pasta'], x['rede'], x['horario']) for x in r['retentar']] or '-'} | comentários: {r['comentarios_pendentes']} | NÃO PUBLICADO (avisar o Lucas): {[(x['pasta'], x['redes'], 'ATRASADO >24h' if x.get('atrasado_24h') else 'hoje/ontem') for x in r['publicar']] or '-'}")
+    if "--json" not in sys.argv:
+        try:      # 27/12 (Lucas: nenhum dia vazio, em rede nenhuma). A vigia só avisa; não cria vídeo para tapar buraco
+            import calendario
+            calendario.FILA = os.path.abspath(a[0] if a else "fila"); b = calendario.buracos(5)
+            print("CALENDÁRIO, próximos 5 dias (piso de 2 por rede): " + ("BURACO em " + "; ".join(b) + ". Diga ao Lucas em 1 linha; não crie vídeo." if b else "sem buraco"))
+        except Exception as e:
+            print("CALENDÁRIO: não consegui ler:", e)
     sys.exit(10 if (r["produzir"] or r["agendar"] or r["retentar"] or r["publicar"]) else 0)

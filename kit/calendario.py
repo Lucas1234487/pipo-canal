@@ -29,6 +29,12 @@ def le():
     return S
 
 
+def buracos(dias=5):
+    """Buracos dos próximos dias (hoje fica de fora), para a vigia avisar. ["28/12 youtube: 1", ...]"""
+    S = le(); L = [(date.today() + timedelta(k), r) for k in range(1, dias + 1) for r in REDES]
+    return [f"{d:%d/%m} {r}: {n}" for d, r in L for n in [sum(t.date() == d for t, _ in S[r])] if n < PISO]
+
+
 def main():
     a = argparse.ArgumentParser(); a.add_argument("--dias", type=int, default=14); a.add_argument("--json", action="store_true"); a = a.parse_args(); S = le(); hoje = date.today(); T, falhas = {}, []
     for k in range(a.dias):
