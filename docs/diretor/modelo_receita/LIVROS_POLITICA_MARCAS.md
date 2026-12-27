@@ -15,8 +15,18 @@ Pedido do Lucas: "Em paralelo pesquise mais, livros, políticos, marcas famosas"
 | **O Gemini perde para a duração** | Nota de Brier (0 é perfeito, 0,250 é cara ou coroa), 62 shorts nossos, evento "metade de cima em qualidade, sem contar o tamanho": Gemini 0,222; só a duração, 0,211; os dois juntos, 0,207. Só em português: 0,243; 0,217; 0,214 | O Gemini fica como revisor de defeito, não como juiz de qualidade. O placar abaixo tira a dúvida |
 
 ## Placar de previsões (de 27/12 a 11/01)
-Do livro Superforecasting: quem acerta não é quem fala bonito, é quem diz a chance antes e aceita a conta depois. Gravei a chance de 22 shorts ficarem acima da média do canal, antes de qualquer um sair, dada por três: a conta da duração, o Gemini e o Diretor. Está em `../testes/previsoes_2027-01.json`. A conferência é `codigo/placar_previsoes.py`, em 18/01 (7 dias depois do último).
+Do livro Superforecasting: quem acerta não é quem fala bonito, é quem diz a chance antes e aceita a conta depois. Gravei a chance de 21 shorts ficarem acima da média do canal, antes de qualquer um sair, dada por três: a conta da duração, o Gemini e o Diretor. Está em `../testes/previsoes_2027-01.json`. A conferência é `codigo/placar_previsoes.py`, em 18/01 (7 dias depois do último).
 Onde eles mais brigam: os cinco de 7 segundos (a conta diz 10%, o Gemini 54 a 70%) e a greve (a conta diz 85%).
+
+## Quem passa na régua de repostagem hoje (Instagram, últimos 7 dias)
+| Vídeo | Saiu | Fez | O que fazer |
+|---|---|---|---|
+| Dormiu na igreja? (cutucador) | 25/12 | 2,4x, pulo de 22% | A versão B nunca saiu no Instagram nem no TikTok: repostar até 01/01, sem custo de produção |
+| Rojão no seu quintal | 22/12 | 1,9x | Combina com a virada do ano |
+| Extinto há 66 milhões de anos | 22/12 | 1,8x | Pode, com outra frase no topo |
+| Três álibis, uma mentira; fruta do panetone | 21/12 | 3,5x e 2,9x | São de Natal: só no fim de 2027 |
+
+Nada disso vai ao ar sem o ok do Lucas.
 
 ## O nosso canal nessas contas
 - **Os nossos shorts ganham quase todos o mesmo tanto de views no YouTube:** mediana de 1.106, e dois terços ficam a 14% do costume. Num canal comum do TikTok a diferença normal entre dois vídeos é de 2,5x. Nenhum dos 71 com 4 dias ou mais passou de 3x.
@@ -57,7 +67,7 @@ Onde eles mais brigam: os cinco de 7 segundos (a conta diz 10%, o Gemini 54 a 70
 ## Cuidados
 - As repostagens são escolha do dono do canal, e parte pode ser gravação nova com a mesma frase. São 122 casos de 3x ou mais.
 - No Kuaishou a mesma conta não serviu: legenda e duração iguais não garantem o mesmo vídeo lá (a fatia de quem termina mal se repetia). Ficou de fora.
-- No nosso YouTube, a única repostagem (uva-passa, 25/12) fez 13 views. O original tinha feito 1,2x o costume, então a régua já diria para não repostar. A régua vale para TikTok, Instagram e Facebook; no YouTube, só com começo novo e como teste.
+- **A nossa única repostagem (uva-passa) já mostrou a diferença entre as redes.** No Instagram, a primeira fez 1,6x o costume (2.028 views, 03/12) e a segunda, 1,5x (1.646 views, 25/12). No YouTube, a segunda fez 13 views. A régua vale para TikTok, Instagram e Facebook; no YouTube, só com começo novo e como teste.
 - As contas de longo são de canais em inglês, até 2019.
 
 Programas: `codigo/repostar.py`, `formula_q.py`, `nosso_canal_sorte.py`, `leis_de_marca.py`, `o_que_se_manda.py`, `regra_envelhece.py`, `regra_envelhece_shorts.py`, `placar_previsoes.py`. A parte 4 dos canais continua trancada em todos.
