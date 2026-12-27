@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 16:45",
+ "quando": "2026-12-27 17:48",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -255,6 +255,15 @@
    "min": 1.0,
    "fim": "16:45",
    "log": "1092969909593955,\n   \"de\": -0.0037432257835373294,\n   \"ate\": 0.005668711880617765,\n   \"chance_de_ser_melhor\": 0.674\n  },\n  {\n   \"conta\": \"r1 LightGBM_que_ordena_(xendcg)__tudo\",\n   \"acerto\": 0.6460801511267036,\n   \"vantagem\": 0.000890568074483955,\n   \"de\": -0.003260382118499486,\n   \"ate\": 0.005076109891977165,\n   \"chance_de_ser_melhor\": 0.646\n  }\n ],\n \"melhor sozinha: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6499370842097962,\n  \"na_outra_metade\": 0.6459213528962696,\n  \"a_conta_de_base_na_outra\": 0.6452928059931492,\n  \"vantagem_real\": 0.0006285469031205312,\n  \"erro\": 0.003062298192008611,\n  \"mais_escolhidas\": [\n   [\n    \"r1 CatBoost_que_escolhe__tudo\",\n    131\n   ],\n   [\n    \"r1 esp99_reta\",\n    33\n   ],\n   [\n    \"r1 esp3_rede\",\n    32\n   ],\n   [\n    \"r1 saida_1\",\n    15\n   ],\n   [\n    \"r1 esp99_escolha_entre_6\",\n    15\n   ],\n   [\n    \"r1 esp3_arvores\",\n    13\n   ]\n  ]\n },\n \"mistura: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6589382359828185,\n  \"na_outra_metade\": 0.6554682594126147,\n  \"a_conta_de_base_na_outra\": 0.6468430189660972,\n  \"vantagem_real\": 0.008625240446517454,\n  \"erro\": 0.002722333478750713,\n  \"vezes_que_ganhou\": 1.0,\n  \"contas_na_mistura\": 9.375\n },\n \"respostas embaralhadas\": {\n  \"melhor_de_todas_na_metade_que_escolheu\": 0.5160913559830177,\n  \"melhor_de_todas_na_outra\": 0.49740861726188473,\n  \"mistura_na_metade_que_escolheu\": 0.5222356284890789,\n  \"mistura_na_outra\": 0.49588073361033386,\n  \"pior_caso_mistura_na_outra\": 0.5037730800107038\n }\n}\n"
+  },
+  "s04_redes": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 62.6,
+   "fim": "17:48",
+   "log": ":57:02 redes 41 melhor 0.6751 min 11.1\n16:58:08 redes 51 melhor 0.6757 min 12.2\n16:59:12 redes 55 melhor 0.6757 min 13.3\n17:00:15 redes 65 melhor 0.6757 min 14.3\n17:01:16 redes 75 melhor 0.6757 min 15.3\n17:02:18 redes 84 melhor 0.6757 min 16.4\n17:03:21 redes 89 melhor 0.6757 min 17.4\n17:04:22 redes 93 melhor 0.6757 min 18.4\n17:05:23 redes 103 melhor 0.6757 min 19.4\n17:06:31 redes 108 melhor 0.6757 min 20.6\n17:07:32 redes 115 melhor 0.6757 min 21.6\n17:08:34 redes 123 melhor 0.6757 min 22.6\n17:09:51 redes 131 melhor 0.6757 min 23.9\n17:10:52 redes 137 melhor 0.6757 min 24.9\n17:11:56 redes 144 melhor 0.6757 min 26.0\n17:13:01 redes 147 melhor 0.6757 min 27.1\n17:14:13 redes 148 melhor 0.6757 min 28.3\n17:15:14 redes 154 melhor 0.6757 min 29.3\n17:16:16 redes 164 melhor 0.6757 min 30.3\n17:17:20 redes 171 melhor 0.6757 min 31.4\n17:18:37 redes 181 melhor 0.6757 min 32.7\n17:19:54 redes 188 melhor 0.6757 min 34.0\n17:21:09 redes 196 melhor 0.6757 min 35.2\n17:22:22 redes 206 melhor 0.6757 min 36.4\n17:23:25 redes 209 melhor 0.6757 min 37.5\n17:24:26 redes 215 melhor 0.6757 min 38.5\n17:25:39 redes 220 melhor 0.6757 min 39.7\n17:27:03 redes 227 melhor 0.6757 min 41.1\n17:28:08 redes 236 melhor 0.6757 min 42.2\n17:29:08 redes 240 melhor 0.6757 min 43.2\n17:30:14 redes 243 melhor 0.6757 min 44.3\n17:31:20 redes 244 melhor 0.6757 min 45.4\n17:32:27 redes 244 melhor 0.6757 min 46.5\n17:48:23 refeitas [0.6749, 0.6734, 0.6749, 0.6744, 0.6739, 0.6751, 0.674, 0.6763, 0.6737, 0.6732] mistura 0.6755 topo 0.364\n"
   }
  }
 }
