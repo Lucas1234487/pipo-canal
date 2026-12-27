@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 16:43",
+ "quando": "2026-12-27 16:44",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -237,6 +237,15 @@
    "min": 93.3,
    "fim": "16:43",
    "log": "t64(0.6081), 'mlp': np.float64(0.628)}\n15:46:14 ajustes 228 {'lgb': np.float64(0.6387), 'lgb_ordena': np.float64(0.638), 'xgb': np.float64(0.6356), 'cat': np.float64(0.6385), 'logit': np.float64(0.6422), 'ondas': np.float64(0.6404), 'svm': np.float64(0.6267), 'knn': np.float64(0.6081), 'mlp': np.float64(0.6332)}\n15:47:44 ajustes 249 {'lgb': np.float64(0.6387), 'lgb_ordena': np.float64(0.638), 'xgb': np.float64(0.6356), 'cat': np.float64(0.6385), 'logit': np.float64(0.6422), 'ondas': np.float64(0.6404), 'svm': np.float64(0.6267), 'knn': np.float64(0.6085), 'mlp': np.float64(0.6332)}\n15:49:14 ajustes 258 {'lgb': np.float64(0.6387), 'lgb_ordena': np.float64(0.638), 'xgb': np.float64(0.6356), 'cat': np.float64(0.6385), 'logit': np.float64(0.6422), 'ondas': np.float64(0.6404), 'svm': np.float64(0.6267), 'knn': np.float64(0.6085), 'mlp': np.float64(0.6332)}\n15:50:44 ajustes 266 {'lgb': np.float64(0.6387), 'lgb_ordena': np.float64(0.638), 'xgb': np.float64(0.6356), 'cat': np.float64(0.6385), 'logit': np.float64(0.6422), 'ondas': np.float64(0.6404), 'svm': np.float64(0.6267), 'knn': np.float64(0.6085), 'mlp': np.float64(0.6332)}\n16:43:22 refeitas com outra semente {'lgb_0': 0.6418, 'lgb_1': 0.64, 'lgb_ordena_0': 0.6392, 'lgb_ordena_1': 0.6248, 'xgb_0': 0.6378, 'xgb_1': 0.6355, 'cat_0': 0.6403, 'logit_0': 0.6423, 'logit_1': 0.6419, 'ondas_0': 0.639, 'cat_1': 0.6408, 'ondas_1': 0.6399, 'svm_0': 0.629, 'svm_1': 0.6124, 'knn_0': 0.6086, 'knn_1': 0.6082, 'mlp_0': 0.6268, 'mlp_1': 0.6299}\n"
+  },
+  "h14_mistura": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 1.0,
+   "fim": "16:44",
+   "log": "16:43:53 242 contas para misturar\n16:44:01 parte 0 escolheu 18\n16:44:07 parte 1 escolheu 15\n16:44:14 parte 2 escolheu 17\n16:44:20 parte 3 escolheu 12\n16:44:29 melhor sozinha (0.6491, 'r1 CatBoost_que_escolhe__tudo') | mistura {'acerto': 0.6549453515045203, 'topo': 0.3269464309809742, 'nossa': 0.6797138769670958, 'topo_com_certeza': 0.4430652995143011, 'erro': 0.004415197141960101, 'partes': [0.659576901086335, 0.6541369863013698, 0.6540298507462686, 0.6523262178434592]} | todas 0.6504385373094049 | 10 melhores 0.6511671839158009\n"
   }
  }
 }
