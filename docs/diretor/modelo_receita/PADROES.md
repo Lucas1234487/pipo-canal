@@ -23,12 +23,20 @@ Base: TikTok, 315 mil vídeos de 2.583 canais. "Bombar" = passar de 3x o costume
 | V8 | **História de casal na frase da tela** | 1,43 | 1,36 ± 0,14 | 1,88 | 1,52 | Kuaishou 1,08. YouTube não confirmou (0,75 ± 0,13) |
 | V9 | **Bebê, gravidez, criança** | 1,37 | 1,42 ± 0,19 | 1,55 | 1,48 | Kuaishou 1,22; YouTube 1,18 ± 0,11 |
 | V10 | **Hashtag que está quente em outros canais** | 1,35 | 1,33 ± 0,05 | 1,44 | 1,40 | sem dado |
-| V11 | **Foto (carrossel)** | 1,27 | 1,34 ± 0,10 | 1,37 | 1,39 | Kuaishou 1,34 e 1,46 |
+| V11 | **Foto (carrossel)** (perdeu força: 1,13 até setembro de 2024, 1,01 depois; não usar) | 1,27 | 1,34 ± 0,10 | 1,37 | 1,39 | Kuaishou 1,34 e 1,46 |
 | V12 | **Emoji chorando** na legenda ou na tela | 1,27 | 1,37 ± 0,10 | 1,39 | 1,40 | |
 | V13 | **Emoji rindo** | 1,24 | 1,22 ± 0,08 | 1,32 | 1,49 | Kuaishou, riso 1,19 |
 | V14 | **Hashtags curtas** | 1,26 | 1,21 ± 0,07 | 1,34 | 1,32 | |
 | V15 | **Falar de outra pessoa** ("ele", "ela", "eles") | 1,20 | 1,18 ± 0,05 | 1,50 | 1,59 | Kuaishou 1,11; YouTube 1,12 ± 0,07 |
 | V16 | **Historinha em primeira pessoa, no passado, com muitas palavras** (a mais) | 1,89 | 1,91 ± 0,36 | 2,08 | pouco | |
+
+### Prazo de validade (26/12, 21h45)
+Repeti a conta em duas épocas do TikTok (junho a setembro de 2024 e outubro de 2024 a janeiro de 2025). Das 150 características fortes, 99% apontaram para o mesmo lado. Nos longos do YouTube (2013 a 2019) sobra uns 94% do efeito a cada ano.
+- **Ganhando força:** até 7 s (1,19 e 1,42), "ele, ela" na tela (1,29 e 1,55), muitas palavras na tela (1,15 e 1,27), frase com "quando" (1,16 e 1,35), casal na tela (1,43 e 1,74).
+- **Perdendo:** foto (1,13 e 1,01), resposta a comentário (1,40 e 1,27), começar com número (1,18 e 1,00).
+- **Nos longos, subindo:** "deu errado" (0,89 em 2013 a 2015, 1,23 em 2018 e 2019), "ele, ela" (1,07 e 1,18), "antes e agora" (0,94 e 1,08). **Descendo:** lista (1,48 e 1,32), "como fazer" (1,38 e 1,20). **Parado:** "por que" (1,18 e 1,19).
+
+Programas: `codigo/regra_envelhece_shorts.py` e `codigo/regra_envelhece.py`.
 
 ### O que derruba views
 

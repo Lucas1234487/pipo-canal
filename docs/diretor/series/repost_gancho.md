@@ -9,6 +9,18 @@ Pedido do Lucas, 24/12 13:13: depois das festas, "repostar mudando o gancho". In
 4. Mudar só o gancho em cada teste. Comparar com o original no mesmo prazo (7 dias): pulo nos 3 s, views e envios por mil views.
 5. Tema de Natal e Ano-Novo fica fora até o fim de 2027.
 
+## Régua medida em 26/12 (652 repostagens no TikTok, `modelo_receita/LIVROS_POLITICA_MARCAS.md`)
+| A primeira vez fez | Chance de passar de 3x na segunda, contra um vídeo novo |
+|---|---|
+| 3x o costume ou mais | 2,1x (2,6x se for em até 7 dias; 1,5x depois disso) |
+| de 1,5x a 3x | 1,8x |
+| o de sempre | 0,6x: pior que um vídeo novo |
+
+- **Vale no TikTok, no Instagram e no Facebook.** No YouTube a única repostagem nossa fez 13 views (uva-passa, 25/12).
+- A regra das 3 semanas (item 2) sai para quem passou de 1,5x: aí a versão nova vem em até 7 dias. Falta o ok do Lucas.
+- Essa conta é da mesma frase repetida. Começo novo num vídeo que segurou bem e quase não foi entregue continua sendo teste, sem prova.
+- Pela régua, da lista abaixo só "A voz da sua filha pedindo Pix" bombou. É a primeira.
+
 ## Primeiros candidatos (Instagram, dezembro de 2026)
 | Vídeo | Views | Pulo nos 3 s | Por quê |
 |---|---|---|---|
