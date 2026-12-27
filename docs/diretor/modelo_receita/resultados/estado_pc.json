@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 13:37",
+ "quando": "2026-12-27 13:57",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -201,6 +201,15 @@
    "min": 163.6,
    "fim": "13:37",
    "log": "('razao', 0.5835), ('envio', 0.4228), ('salvo', 0.4653), ('comentario', 0.4849), ('curtida', 0.5295)] 2783 s\n12:32:42 parte 2 passo 200/1452 perda 1.2534 278 videos por segundo\n12:37:04 parte 2 passo 400/1452 perda 1.2273 326 videos por segundo\n12:42:13 parte 2 passo 600/1452 perda 1.2353 327 videos por segundo\n12:46:44 parte 2 passo 800/1452 perda 1.2065 339 videos por segundo\n12:49:14 parte 2 passo 1000/1452 perda 1.2058 377 videos por segundo\n12:52:30 parte 2 passo 1200/1452 perda 1.2072 395 videos por segundo\n12:55:37 parte 2 passo 1400/1452 perda 1.1900 411 videos por segundo\n12:57:14 parte 2 {'principal': 0.5927, 'raro': 0.5986, 'juntas': 0.5958} [('razao', 0.5927), ('envio', 0.4199), ('salvo', 0.4344), ('comentario', 0.4813), ('curtida', 0.5405)] 1840 s\n13:02:47 parte 3 passo 200/1446 perda 1.3028 308 videos por segundo\n13:08:19 parte 3 passo 400/1446 perda 1.2610 308 videos por segundo\n13:13:50 parte 3 passo 600/1446 perda 1.2531 309 videos por segundo\n13:19:22 parte 3 passo 800/1446 perda 1.2479 309 videos por segundo\n13:24:58 parte 3 passo 1000/1446 perda 1.2413 308 videos por segundo\n13:30:30 parte 3 passo 1200/1446 perda 1.2314 308 videos por segundo\n13:36:07 parte 3 passo 1400/1446 perda 1.2402 307 videos por segundo\n13:37:33 parte 3 {'principal': 0.5783, 'raro': 0.579, 'juntas': 0.5816} [('razao', 0.5783), ('envio', 0.4383), ('salvo', 0.4495), ('comentario', 0.4856), ('curtida', 0.5339)] 2418 s\n13:37:33 FIM {'principal': 0.586, 'raro': 0.5879, 'juntas': 0.5887}\n"
+  },
+  "g07_grande": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 19.5,
+   "fim": "13:57",
+   "log": "13:38:22 treino (497920, 305) mesas (44466, 305)\n13:44:18 razao {'acerto': 0.6335987046282553, 'topo': 0.29199838078531914, 'nossa': 0.6533905579399142, 'partes': [0.6261863922241281, 0.6485479452054794, 0.6291542288557214, 0.6306513409961686]}\n13:51:28 estouro {'acerto': 0.6333018486034273, 'topo': 0.292942922682499, 'nossa': 0.6559942775393419, 'partes': [0.6307032590051458, 0.6436164383561643, 0.6303980099502487, 0.6286808976464149]}\n13:57:16 tres {'acerto': 0.6394818513021184, 'topo': 0.30373768722169747, 'nossa': 0.6602575107296137, 'partes': [0.6427672955974842, 0.6376986301369864, 0.64, 0.6375478927203065]}\n13:57:16 juntas {'acerto': 0.6450141681284577, 'topo': 0.3180407502361355, 'nossa': 0.6681545064377682}\n"
   }
  }
 }
