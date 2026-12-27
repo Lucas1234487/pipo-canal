@@ -2,21 +2,36 @@
  "aprovado": "Lucas, 26/12 21h52: \"1 e 2 aprovados\" (1 = a greve pode ir ao ar)",
  "obs": "11/01 às 18h03. Versão A no YouTube e no Facebook, versão B no Instagram e no TikTok (18h05). Recado: docs/diretor/recados/2026-12-27_greve_e_cutucador.md",
  "youtube": {
-  "via": "pendente_api",
+  "via": "api_direta",
   "horario": "2027-01-11T18:03:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "ULjyCoS8wgc",
+  "status": "agendado (privado com publishAt)",
+  "subido_em": "2026-12-27T09:38-03:00",
+  "link": "https://youtu.be/ULjyCoS8wgc"
  },
  "instagram": {
   "status": "não publicar",
   "motivo": "a outra versão vai nesta rede"
  },
  "facebook": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2027-01-11T18:03:00-03:00",
-  "video": "upload_hd.mp4"
+  "video": "upload_hd.mp4",
+  "id": "1074846665696434",
+  "status": "agendado",
+  "subido_em": "2026-12-27T09:38-03:00",
+  "link": "https://www.facebook.com/reel/1074846665696434"
  },
  "tiktok": {
   "status": "não publicar",
   "motivo": "a outra versão vai nesta rede"
- }
+ },
+ "ig_fb": {
+  "horario": "2027-01-11T18:03:00-03:00",
+  "instagram": "não publicar: a outra versão vai no Instagram",
+  "facebook": "1074846665696434",
+  "facebook_via": "api_meta agendado"
+ },
+ "upload_sha256": "514fa18b9c6f8a249bb34ac64b5b62d24d7ff42054c163930f392d7f31ab0b85"
 }
