@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 16:44",
+ "quando": "2026-12-27 16:45",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -246,6 +246,15 @@
    "min": 1.0,
    "fim": "16:44",
    "log": "16:43:53 242 contas para misturar\n16:44:01 parte 0 escolheu 18\n16:44:07 parte 1 escolheu 15\n16:44:14 parte 2 escolheu 17\n16:44:20 parte 3 escolheu 12\n16:44:29 melhor sozinha (0.6491, 'r1 CatBoost_que_escolhe__tudo') | mistura {'acerto': 0.6549453515045203, 'topo': 0.3269464309809742, 'nossa': 0.6797138769670958, 'topo_com_certeza': 0.4430652995143011, 'erro': 0.004415197141960101, 'partes': [0.659576901086335, 0.6541369863013698, 0.6540298507462686, 0.6523262178434592]} | todas 0.6504385373094049 | 10 melhores 0.6511671839158009\n"
+  },
+  "z18_real_ou_sorte": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 1.0,
+   "fim": "16:45",
+   "log": "1092969909593955,\n   \"de\": -0.0037432257835373294,\n   \"ate\": 0.005668711880617765,\n   \"chance_de_ser_melhor\": 0.674\n  },\n  {\n   \"conta\": \"r1 LightGBM_que_ordena_(xendcg)__tudo\",\n   \"acerto\": 0.6460801511267036,\n   \"vantagem\": 0.000890568074483955,\n   \"de\": -0.003260382118499486,\n   \"ate\": 0.005076109891977165,\n   \"chance_de_ser_melhor\": 0.646\n  }\n ],\n \"melhor sozinha: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6499370842097962,\n  \"na_outra_metade\": 0.6459213528962696,\n  \"a_conta_de_base_na_outra\": 0.6452928059931492,\n  \"vantagem_real\": 0.0006285469031205312,\n  \"erro\": 0.003062298192008611,\n  \"mais_escolhidas\": [\n   [\n    \"r1 CatBoost_que_escolhe__tudo\",\n    131\n   ],\n   [\n    \"r1 esp99_reta\",\n    33\n   ],\n   [\n    \"r1 esp3_rede\",\n    32\n   ],\n   [\n    \"r1 saida_1\",\n    15\n   ],\n   [\n    \"r1 esp99_escolha_entre_6\",\n    15\n   ],\n   [\n    \"r1 esp3_arvores\",\n    13\n   ]\n  ]\n },\n \"mistura: escolhe e confere\": {\n  \"na_metade_que_escolheu\": 0.6589382359828185,\n  \"na_outra_metade\": 0.6554682594126147,\n  \"a_conta_de_base_na_outra\": 0.6468430189660972,\n  \"vantagem_real\": 0.008625240446517454,\n  \"erro\": 0.002722333478750713,\n  \"vezes_que_ganhou\": 1.0,\n  \"contas_na_mistura\": 9.375\n },\n \"respostas embaralhadas\": {\n  \"melhor_de_todas_na_metade_que_escolheu\": 0.5160913559830177,\n  \"melhor_de_todas_na_outra\": 0.49740861726188473,\n  \"mistura_na_metade_que_escolheu\": 0.5222356284890789,\n  \"mistura_na_outra\": 0.49588073361033386,\n  \"pior_caso_mistura_na_outra\": 0.5037730800107038\n }\n}\n"
   }
  }
 }
