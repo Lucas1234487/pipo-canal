@@ -4,7 +4,7 @@ os.environ['FMT']='v'; P0=os.path.dirname(os.path.abspath(__file__)); REPO=os.pa
 import cairo,cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from base import pipo
-W,H=1080,1920; INK=(20,15,38); EL=lambda r:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,)*2)
+W,H=(1920,1080) if os.environ.get('L16') else (1080,1920); INK=(20,15,38); EL=lambda r:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,)*2)
 sm=lambda a,b,t:(lambda u:u*u*(3-2*u))(min(1,max(0,(t-a)/(b-a)))); mix=lambda a,b,u:a+(b-a)*u; mc=lambda a,b,u:tuple(mix(p,q,u) for p,q in zip(a,b))
 def mola(t,a,f=16,k=7): d=t-a; return 0 if d<0 else 1-math.exp(-k*d)*math.cos(f*d)
 def S(w=W,h=H): s=cairo.ImageSurface(cairo.FORMAT_ARGB32,w,h); c=cairo.Context(s); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND); return s,c
