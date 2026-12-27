@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 17:48",
+ "quando": "2026-12-27 19:19",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -264,6 +264,15 @@
    "min": 62.6,
    "fim": "17:48",
    "log": ":57:02 redes 41 melhor 0.6751 min 11.1\n16:58:08 redes 51 melhor 0.6757 min 12.2\n16:59:12 redes 55 melhor 0.6757 min 13.3\n17:00:15 redes 65 melhor 0.6757 min 14.3\n17:01:16 redes 75 melhor 0.6757 min 15.3\n17:02:18 redes 84 melhor 0.6757 min 16.4\n17:03:21 redes 89 melhor 0.6757 min 17.4\n17:04:22 redes 93 melhor 0.6757 min 18.4\n17:05:23 redes 103 melhor 0.6757 min 19.4\n17:06:31 redes 108 melhor 0.6757 min 20.6\n17:07:32 redes 115 melhor 0.6757 min 21.6\n17:08:34 redes 123 melhor 0.6757 min 22.6\n17:09:51 redes 131 melhor 0.6757 min 23.9\n17:10:52 redes 137 melhor 0.6757 min 24.9\n17:11:56 redes 144 melhor 0.6757 min 26.0\n17:13:01 redes 147 melhor 0.6757 min 27.1\n17:14:13 redes 148 melhor 0.6757 min 28.3\n17:15:14 redes 154 melhor 0.6757 min 29.3\n17:16:16 redes 164 melhor 0.6757 min 30.3\n17:17:20 redes 171 melhor 0.6757 min 31.4\n17:18:37 redes 181 melhor 0.6757 min 32.7\n17:19:54 redes 188 melhor 0.6757 min 34.0\n17:21:09 redes 196 melhor 0.6757 min 35.2\n17:22:22 redes 206 melhor 0.6757 min 36.4\n17:23:25 redes 209 melhor 0.6757 min 37.5\n17:24:26 redes 215 melhor 0.6757 min 38.5\n17:25:39 redes 220 melhor 0.6757 min 39.7\n17:27:03 redes 227 melhor 0.6757 min 41.1\n17:28:08 redes 236 melhor 0.6757 min 42.2\n17:29:08 redes 240 melhor 0.6757 min 43.2\n17:30:14 redes 243 melhor 0.6757 min 44.3\n17:31:20 redes 244 melhor 0.6757 min 45.4\n17:32:27 redes 244 melhor 0.6757 min 46.5\n17:48:23 refeitas [0.6749, 0.6734, 0.6749, 0.6744, 0.6739, 0.6751, 0.674, 0.6763, 0.6737, 0.6732] mistura 0.6755 topo 0.364\n"
+  },
+  "s06_ajustes": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 90.9,
+   "fim": "19:19",
+   "log": "m': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.6589)}\n18:27:38 ajustes 59 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.67), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.6589)}\n18:29:08 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.67), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n18:30:38 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.6776), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n18:32:08 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.6776), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n19:19:25 refeitas com outra semente {'lgb_0': 0.6703, 'lgb_1': 0.6303, 'lgb_ordena_0': 0.6717, 'lgb_ordena_1': 0.6103, 'xgb_1': 0.6595, 'xgb_0': 0.6735, 'cat_1': 0.6743, 'cat_0': 0.6768, 'logit_0': 0.6729, 'logit_1': 0.6726, 'ondas_0': 0.6683, 'ondas_1': 0.6607, 'svm_0': 0.6545, 'knn_0': 0.631, 'knn_1': 0.6088, 'mlp_0': 0.6647, 'mlp_1': 0.6599}\n"
   }
  }
 }
