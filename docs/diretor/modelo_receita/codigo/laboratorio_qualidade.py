@@ -11,8 +11,8 @@ def local(Z,k=6):   # menos a media dos k antes e k depois, no mesmo canal
     Z=Z if Z.ndim==2 else Z[:,None]; cs=np.vstack([np.zeros((1,Z.shape[1])),np.cumsum(Z,0)]); a=np.repeat(ini[:-1],tam); b=np.repeat(ini[1:],tam); i=np.arange(len(Z)); lo,hi=np.maximum(a,i-k),np.minimum(b,i+k+1); n=hi-lo-1; m=(cs[hi]-cs[lo]-Z)/np.maximum(n,1)[:,None]; return Z-m,n
 R={k:X[:,C[k]]/N for k in('fim','longa','pulo','curtida','comentario','seguir','envio','baixar','salvo')}; seg=np.clip(X[:,3]/N/1000,.3,None)
 # tempo visto, corrigido pelo tamanho do video
-ld=np.log(du); bx=np.quantile(ld,np.linspace(0,1,41)); q=np.clip(np.searchsorted(bx,ld,'right')-1,0,39)
-def tira(y): m=np.array([np.median(y[q==j]) for j in range(40)]); ce=np.array([np.median(ld[q==j]) for j in range(40)]); return y-np.interp(ld,ce,m)
+ld=np.log(du); bx=np.quantile(ld,np.linspace(0,1,41)); faixa=np.clip(np.searchsorted(bx,ld,'right')-1,0,39)
+def tira(y): m=np.array([np.median(y[faixa==j]) for j in range(40)]); ce=np.array([np.median(ld[faixa==j]) for j in range(40)]); return y-np.interp(ld,ce,m)
 lo=lambda r,a=1e-6: np.log(np.clip(r,a,None)); logit=lambda r: np.log(np.clip(r,1e-3,1-1e-3)/(1-np.clip(r,1e-3,1-1e-3)))
 V,nv=local(lo((X[:,C['seguir']]+.5)/N)); V=V[:,0]; bom=nv>=6; print('com vizinhos',bom.sum())
 def medidas(n):
