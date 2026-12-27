@@ -138,6 +138,34 @@ Busca em série com a resposta "quantos inscritos este vídeo trouxe, contra o c
 
 Só no nicho, em série: **views** = deitado 1,72 (2,17), 7 a 15 s e mais curto que o costume 1,79 (1,82), 1 a 2 min 0,69 (0,67), nada escrito 0,59 (0,42). **Inscrito por view** = bem mais longo 1,33 (1,23), um pouco mais longo 1,15 (1,16), mais curto 0,88 (0,85), foge do que rendeu 0,74 (0,82).
 
+### O PC novo refez a conta do nicho com o dobro de canais (27/12, 1h09)
+Kuaishou, só animação, ciência, história e coisa estranha. Primeiro número: canais da busca. Entre parênteses: canais que não participaram. A última coluna diz quantos canais têm vídeo daquele jeito.
+
+| O que conta | Característica | Vezes o costume | Canais |
+|---|---|---|---|
+| inscritos no total | Repete o que já rendeu | **1,29** (1,36) | 1873 |
+| inscritos no total | Nada escrito | **0,70** (0,67) | 2104 |
+| inscritos no total | Mais de 5 min | **1,71** (1,59) | 446 |
+| inscritos no total | Os 3 vídeos mais parecidos do canal renderam pouco | **0,80** (0,78) | 1899 |
+| inscritos no total | 2 a 5 min | **1,33** (1,37) | 1553 |
+| inscritos no total | Deitado | **1,33** (1,45) | 1071 |
+| inscrito por view | Os 3 vídeos mais parecidos do canal renderam muito | **1,26** (1,20) | 1835 |
+| inscrito por view | Foge do que já rendeu | **0,78** (0,80) | 1863 |
+| inscrito por view | Bem mais longo que o costume (1,6x) | **1,29** (1,28) | 1253 |
+| inscrito por view | Mais curto que o costume | **0,85** (0,87) | 1734 |
+| inscrito por view | Um pouco mais longo (1,2 a 1,6x) | **1,11** (1,11) | 2138 |
+| inscrito por view | Os 3 vídeos mais parecidos do canal renderam pouco | **0,87** (0,88) | 1899 |
+| views | Mais de 5 min | **1,88** (1,77) | 390 |
+| views | Nada escrito | **0,55** (0,46) | 1882 |
+| views | Deitado | **1,54** (1,80) | 957 |
+| views | 1 a 2 min | **0,78** (0,79) | 1567 |
+
+**O que mudou:** com menos canais, "2 a 5 min" e "mais de 5 min" não separavam no total de inscritos. Agora separam, e o vídeo deitado também. Os três apontam para o mesmo lado: no nosso nicho, vídeo comprido e deitado traz mais inscrito que o curtinho. É Kuaishou, então serve de reforço para os longos, não de prova para o YouTube.
+
+**Leitura da frase por rede neural (conv), sem mais nada:** acerta 59,9% dos pares de estouro (62,8% em canais do nosso tamanho). Lendo só a frase, chega perto do modelo completo (64,9%), que usa também duração, som e histórico do canal.
+
+**A fila não terminou:** o limite de 14 horas acabou à 1h09, com 17 das 34 tarefas feitas. Faltam as redes grandes, os ajustes finos e as misturas. Para continuar: `roda.py --horas 24`; ela pula o que já fez.
+
 ### O nosso Moneyball: qual número anda junto com inscrito (26/12, 20h32)
 Ideia do Lucas: o Oakland A's de 2002 achou o número que ganhava jogo e que ninguém olhava. Conta com 61 shorts nossos do YouTube com coleta completa, 72 inscritos (`codigo/nosso_canal_moneyball.py`). De -1 a 1, e entre parênteses a chance de ser sorte:
 
