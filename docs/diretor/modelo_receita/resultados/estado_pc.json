@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26 22:34",
+ "quando": "2026-12-26 22:51",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -129,6 +129,15 @@
    "min": 224.3,
    "fim": "22:34",
    "log": "perda 1.2008 99 videos por segundo\n21:40:49 parte 2 passo 1200/2178 perda 1.1973 90 videos por segundo\n21:45:35 parte 2 passo 1400/2178 perda 1.1818 101 videos por segundo\n21:54:04 parte 2 passo 1600/2178 perda 1.1718 108 videos por segundo\n21:55:19 parte 2 passo 1800/2178 perda 1.1616 120 videos por segundo\n21:56:24 parte 2 passo 2000/2178 perda 1.1620 132 videos por segundo\n22:03:56 parte 2 {'principal': 0.5898, 'raro': 0.5941, 'juntas': 0.5944} [('razao', 0.5898), ('envio', 0.4245), ('salvo', 0.4496), ('comentario', 0.4899), ('curtida', 0.5438)] 8190 s\n22:05:20 parte 3 passo 200/2169 perda 1.3036 1232 videos por segundo\n22:06:28 parte 3 passo 400/2169 perda 1.2644 1358 videos por segundo\n22:13:22 parte 3 passo 600/2169 perda 1.2555 544 videos por segundo\n22:17:09 parte 3 passo 800/2169 perda 1.2524 517 videos por segundo\n22:21:38 parte 3 passo 1000/2169 perda 1.2354 483 videos por segundo\n22:25:31 parte 3 passo 1200/2169 perda 1.2278 475 videos por segundo\n22:27:41 parte 3 passo 1400/2169 perda 1.2326 503 videos por segundo\n22:29:11 parte 3 passo 1600/2169 perda 1.1953 541 videos por segundo\n22:30:49 parte 3 passo 1800/2169 perda 1.2065 572 videos por segundo\n22:32:52 parte 3 passo 2000/2169 perda 1.2133 590 videos por segundo\n22:34:48 parte 3 {'principal': 0.5946, 'raro': 0.5943, 'juntas': 0.595} [('razao', 0.5946), ('envio', 0.429), ('salvo', 0.4389), ('comentario', 0.4773), ('curtida', 0.5191)] 1851 s\n22:34:49 FIM {'principal': 0.5954, 'raro': 0.5979, 'juntas': 0.5989}\n"
+  },
+  "p30_nicho_total": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 16.0,
+   "fim": "22:51",
+   "log": "[dur] + bem mais longo que o costume (1,6x) [dur] + deitado [forma] | 1.43+-0.14 (346) -> 1.26+-0.26 (67, z 1.1)\n22:50:45 3 nao passou | o mais, o unico [texto] + 2 a 5 min [dur] + envio Web [forma] | 1.41+-0.13 (357) -> 0.93+-0.12 (142, z -0.6)\n22:50:45 3 nao passou | 2 a 5 min [dur] + bem mais longo que o costume (1,6x) [dur] + subtema 动画 [assunto] | 1.35+-0.12 (429) -> 1.22+-0.21 (119, z 1.2)\n22:50:48 3 nao passou | exclamacoes ALTO [estilo] + subtema 动画 [assunto] + repete o que ja rendeu (previsao) BAIXO [memo] + os 3 mais parecidos renderam BAIXO [memo] | 0.59+-0.07 (235) -> 0.66+-0.16 (81, z -1.7)\n22:50:48 3 nao passou | exclamacoes ALTO [estilo] + deitado [forma] + repete o que ja rendeu (previsao) BAIXO [memo] | 0.61+-0.08 (226) -> 0.78+-0.18 (79, z -1.1)\n22:50:48 3 nao passou | arte, feito a mao [texto] + mais curto que o costume [dur] | 0.64+-0.07 (235) -> 1.21+-0.41 (49, z 0.6)\n22:50:48 3 nao passou | 2 a 5 min [dur] + mais curto que o costume [dur] | 0.67+-0.07 (325) -> 0.92+-0.16 (118, z -0.5)\n22:50:48 3 nao passou | desenho animado [texto] + mais curto que o costume [dur] + deitado [forma] | 0.70+-0.07 (261) -> 0.90+-0.17 (93, z -0.5)\n22:50:48 3 nao passou | mais curto que o costume [dur] + envio LongImport [forma] + tema 二次元 [assunto] | 0.73+-0.06 (541) -> 0.89+-0.16 (172, z -0.6)\n22:50:52 3 GUARDOU | envio Web [forma] + subtema 动画 [assunto] + repete o que ja rendeu (previsao) BAIXO [memo] | 0.75+-0.05 (852) -> 0.75+-0.09 (222, z -2.4)\nguardados 7 recusados 20\n"
   }
  }
 }
