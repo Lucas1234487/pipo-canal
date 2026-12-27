@@ -1,7 +1,7 @@
 # Recado para o Órion do PC antigo: longo de domingo, 03/01, e os 4 cortes dele
 
 **Só comece se a linha abaixo disser APROVADO.**
-Situação: esperando o ok do Lucas.
+Situação: APROVADO pelo Lucas em 27/12 às 16h09 ("pode, me mostra a capa A").
 
 ## Parte 1: o longo `2027-01-03_LF`, "7 profissões absurdas que já existiram"
 1. `git pull` na main e na fila. Rode o Gemini (`avaliacao_gemini.md`) e `kit/guardrails.py`. Só pare por erro de fato, de texto na tela ou de áudio. O portão acusa uma falha conhecida: "Comenta só o número", dita 27 segundos antes do fim (a regra só deixa pedir nas 2 últimas falas). Ela vale como exceção se a linha acima disser APROVADO.
@@ -11,7 +11,7 @@ Situação: esperando o ok do Lucas.
 5. Facebook, no mesmo horário: `upload_fb.mp4`. Antes, confira se o app da Meta está publicado e se um post antigo abre deslogado.
 6. Instagram e TikTok: não publicar o longo.
 
-Capa: (o Lucas escolhe)
+Capa: `miniatura_a.jpg` (o homem de verde, "1 PUM" e a casa). As outras duas entram no teste de capas do item 4.
 
 ## Parte 2: os 4 cortes
 | Dia | YouTube e Instagram | TikTok | Facebook | Pasta | Tema |
