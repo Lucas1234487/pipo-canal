@@ -8,13 +8,17 @@ FALAS=[('v1',A,'+19%','-2Hz',.10,'O salário atrasou. Mas olha... tem bolinho!')
  ('n2',A,'+19%','-2Hz',.24,'Essa desculpa é do tempo dos faraós.'),
  ('n3',A,'+13%','-2Hz',.24,'Só que quem ficou sem receber... fazia a tumba do rei.'),
  ('n4',A,'+15%','-2Hz',.26,'E o salário era comida. Atrasou, a família não janta.'),
- ('n5',A,'+15%','-2Hz',.26,'Aí eles largaram as ferramentas e sentaram atrás de um templo. Dali, ninguém saía.'),
- ('n6',A,'+15%','-2Hz',.24,'A chefia não sabia o que fazer com uma greve.'),
+ ('n5',A,'+16%','-2Hz',.26,'Aí eles largaram as ferramentas, passaram pelos guardas e sentaram atrás de um templo.'),
+ ('n6',A,'+15%','-2Hz',.24,'A chefia mandou todo mundo voltar. Ninguém levantou.'),
  ('n7',A,'+13%','-2Hz',.24,'Então mandou bolinho. Contado, um por um.'),
- ('n8',A,'+15%','-2Hz',.28,'Não colou. No outro dia eles entraram num templo, e o atrasado apareceu.'),
- ('n9',A,'+17%','-2Hz',.24,'Até o chefe da polícia se ofereceu pra levar todo mundo ao próximo.'),
- ('n10',A,'+14%','-2Hz',.26,'É a greve mais antiga que alguém anotou.'),
- ('n11',A,'+12%','-2Hz',.30,'E a sua empresa... já mandou o bolinho?')]
+ ('n8',A,'+15%','-2Hz',.28,'Não colou. No outro dia eles ocuparam outro templo, e o atrasado apareceu.'),
+ ('n9',A,'+15%','-2Hz',.24,'Só que era o do mês passado. Faltava o deste.'),
+ ('n10',A,'+17%','-2Hz',.26,'Aí o chefe da polícia fez o quê? Falou pra pegarem a família e irem pro próximo.'),
+ ('n11',A,'+13%','-2Hz',.26,'Eles pediram cevada pra fazer cerveja. Veio um jarro. Pra todo mundo.'),
+ ('n12',A,'+12%','-2Hz',.28,'Naquela noite, eles saíram com tochas na mão.'),
+ ('n13',A,'+13%','-2Hz',.30,'Sabe o que chegou logo depois? O salário.'),
+ ('n14',A,'+14%','-2Hz',.28,'É a greve mais antiga que alguém anotou.'),
+ ('n15',A,'+12%','-2Hz',.30,'E a sua empresa... já mandou o bolinho?')]
 def edge(t,v,r,p):
     k=f'{B}/voz/'+hashlib.md5((t+v+r+p).encode()).hexdigest()
     if not os.path.exists(k+'.json'):

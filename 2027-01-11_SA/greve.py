@@ -15,12 +15,13 @@ def boca_(c,b,y=-84,t=0.):
     else: risco(c,[(-30,y),(30,y)],9)
 def cabeca_eg(c,t,p,olhar=(0,0),boca='reta',an=0.,cab='curta',suor=0.,pisca=0.,faixa_=None,kohl=True):   # an: 1 bravo, -1 preocupado
     c.save(); c.rotate(math.sin(t*1.9)*.014)
-    B={'curta':[(-146,-300),(-92,-366),(0,-384),(92,-366),(146,-300),(160,-160),(140,-60),(-140,-60),(-160,-160)],'longa':[(-150,-300),(-92,-370),(0,-388),(92,-370),(150,-300),(178,-120),(172,70),(96,84),(-96,84),(-172,70),(-178,-120)],'rico':[(-158,-300),(-96,-372),(0,-390),(96,-372),(158,-300),(186,-120),(184,40),(100,54),(-100,54),(-184,40),(-186,-120)],'crianca':[(-128,-290),(-70,-336),(0,-344),(70,-336),(128,-290),(132,-200),(-132,-200)],'nada':None}[cab]
-    if B: forma(c,B,PRETO,10,.12); [risco(c,[(x,-300),(x*1.12,(-70 if cab=='curta' else 40))],5,(74,62,88)) for x in(-140,-122,122,140)] if cab!='crianca' else None
+    B={'curta':[(-146,-300),(-92,-366),(0,-384),(92,-366),(146,-300),(160,-160),(140,-60),(-140,-60),(-160,-160)],'longa':[(-150,-300),(-92,-370),(0,-388),(92,-370),(150,-300),(178,-120),(172,70),(96,84),(-96,84),(-172,70),(-178,-120)],'rico':[(-158,-300),(-96,-372),(0,-390),(96,-372),(158,-300),(186,-120),(184,40),(100,54),(-100,54),(-184,40),(-186,-120)],'crianca':[(-128,-290),(-70,-336),(0,-344),(70,-336),(128,-290),(132,-200),(-132,-200)],'moderna':[(-124,-236),(-136,-300),(-92,-362),(-10,-384),(84,-366),(136,-306),(124,-236)],'nada':None}[cab]
+    if B: forma(c,B,PRETO,10,.12); [risco(c,[(x,-300),(x*1.12,(-70 if cab=='curta' else 40))],5,(74,62,88)) for x in(-140,-122,122,140)] if cab not in('crianca','moderna') else None
     if cab=='crianca': tubo(c,[(118,-270),(168,-200),(150,-120)],24,PRETO,8); ret(c,136,-206,36,18,6,OURO,5)
     [elip(c,s*128,-172,22,30,p,9) for s in(-1,1)]; [elip(c,s*132,-132,9,9,OURO,5) for s in(-1,1)] if cab in('longa','rico') else None
     forma(c,[(-114,-262),(-58,-300),(58,-300),(114,-262),(126,-172),(90,-52),(0,-12),(-90,-52),(-126,-172)],p,10,.17,lambda c:(cor(c,mc(p,INK,.20)),c.new_path(),c.arc(140,-130,96,0,7),c.fill(),cor(c,(236,96,84),.40),c.new_path(),c.arc(-76,-108,26,0,7),c.fill(),c.new_path(),c.arc(76,-108,26,0,7),c.fill()))
-    if cab!='nada' and cab!='crianca': forma(c,[(-132,-316),(0,-352),(132,-316),(126,-240),(0,-256),(-126,-240)],PRETO,8,.12); [risco(c,[(x,-322+abs(x)*.06),(x*1.0,-250+abs(x)*.05)],5,(74,62,88)) for x in(-96,-60,-22,22,60,96)]
+    if cab=='moderna': forma(c,[(-120,-250),(-128,-312),(-60,-352),(30,-350),(112,-330),(128,-262),(92,-292),(40,-274),(-10,-296),(-70,-270)],PRETO,9,.14)
+    elif cab!='nada' and cab!='crianca': forma(c,[(-132,-316),(0,-352),(132,-316),(126,-240),(0,-256),(-126,-240)],PRETO,8,.12); [risco(c,[(x,-322+abs(x)*.06),(x*1.0,-250+abs(x)*.05)],5,(74,62,88)) for x in(-96,-60,-22,22,60,96)]
     if faixa_: risco(c,[(-138,-296),(0,-326),(138,-296)],24,INK); risco(c,[(-138,-296),(0,-326),(138,-296)],12,faixa_)
     for s in(-1,1): (risco(c,[(s*92,-176),(s*134,-188)],10) if kohl else None); olho(c,s*52,-180,39,44,*olhar,13,pisca); risco(c,[(s*92,-238-8*an),(s*54,-242+2*an),(s*18,-228+20*an)],15,PRETO)
     risco(c,[(-6,-138),(10,-118),(-4,-110)],7); boca_(c,boca,-70,t)
@@ -32,14 +33,14 @@ def operario(c,t,k=0,olhar=(0,0),boca='brava',an=1.,be=None,bd=None,frente=True,
     if not sentado:
         for s in(-1,1): d=26*max(0,math.sin(marcha*9+(0 if s>0 else math.pi)))*(marcha!=0); (perna(c,s*52,400-d,560-d,p,1) if not moderno else (tubo(c,[(s*52,380),(s*56,560)],62,(60,66,100)),forma(c,[(s*56-34,556),(s*56+30,556),(s*56+64,596),(s*56-36,596)],(50,40,54),9,.1)))
     def corpo(c):
-        cor(c,mc(p,INK,.18) if not (moderno or vestido) else mc(q,INK,.2)); c.rectangle(66,-20,200,420); c.fill()
+        cor(c,mc(p,INK,.18) if not (moderno or vestido) else LINHO2 if vestido else mc(q,INK,.2)); c.rectangle(66,-20,200,420); c.fill()
         if not (moderno or vestido): risco(c,[(-70,96),(-34,112),(-4,96)],6,mc(p,INK,.35)); risco(c,[(4,96),(34,112),(70,96)],6,mc(p,INK,.35)); elip(c,0,226,7,9,mc(p,INK,.4),0); [elip(c,x,y,r,r*.8,w,0) for x,y,r,w in((-84,60,16,(232,74,70)),(-60,150,12,(70,150,210)),(72,190,18,(250,206,80)),(24,60,10,(90,180,110)))] if tinta else None
         if moderno: risco(c,[(0,10),(0,330)],6,mc(q,INK,.3)); risco(c,[(-46,0),(-22,130)],7,(70,90,150)); risco(c,[(46,0),(22,130)],7,(70,90,150)); ret(c,-28,128,56,72,6,BR,6); elip(c,0,152,11,12,p,0)
     if be and not frente: braco_(c,be,p if not moderno else q,p)
     forma(c,[(-62,0),(62,0),(122,34),(142,170),(130,330),(-130,330),(-142,170),(-122,34)],p if not (moderno or vestido) else q if not vestido else LINHO,10,.12,corpo)
     if not moderno and not sentado: forma(c,[(-128,262),(128,262),(172,440),(-172,440)] if not vestido else [(-130,250),(130,250),(150,560),(-150,560)],LINHO,10,.05,lambda c:([risco(c,[(x*.8,262),(x,560)],6,LINHO2) for x in(-120,-80,-40,0,40,80,120)],cor(c,LINHO2),c.rectangle(104,240,120,400),c.fill())); ret(c,-134,248,268,30,8,q,8)
     if sentado: forma(c,[(-190,330),(-120,262),(120,262),(190,330),(210,400),(120,430),(-120,430),(-210,400)],LINHO if not moderno else (60,66,100),10,.16,lambda c:[risco(c,[(x*.6,262),(x,430)],6,LINHO2) for x in(-150,-90,-30,30,90,150)]); [tubo(c,[(s*196,392),(s*60,436)],50,p) for s in(-1,1)]; [elip(c,s*44,440,34,20,p,8) for s in(-1,1)]
-    tubo(c,[(0,16),(0,-30)],66,p,10); cabeca_eg(c,t,p,olhar,boca,an,cab,suor,pisca,None if cab!='longa' else q,kohl=not moderno)
+    tubo(c,[(0,16),(0,-30)],66,p,10); cabeca_eg(c,t,p,olhar,boca,an,cab if not moderno or cab!='curta' else 'moderna',suor,pisca,None if cab!='longa' else q,kohl=not moderno)
     if braco:
         if be is None and bd is None: # bracos cruzados
             tubo(c,[(-114,70),(-168,176),(-40,214),(60,196)],52,p if not moderno else q); tubo(c,[(114,70),(168,176),(50,176),(-56,190)],52,p if not moderno else q); mao_punho(c,-70,190,28,p); mao_punho(c,78,196,28,p)
@@ -66,7 +67,7 @@ def chefe(c,t,olhar=(.8,.2),boca='ri',an=-.4,mx=300,my=170,tampa=0.,bol=1.,moder
     if not moderno: 
         for r,q in((150,TURQ),(124,OURO),(98,(214,70,66)),(74,TURQ)): c.save(); c.new_path(); c.arc(0,-24,r,.12,math.pi-.12); c.set_line_width(28); cor(c,INK); c.stroke(); c.arc(0,-24,r,.12,math.pi-.12); c.set_line_width(20); cor(c,q); c.stroke(); c.restore()
         ret(c,-200,330,400,34,10,OURO,8)
-    tubo(c,[(0,14),(0,-34)],80,p,10); cabeca_eg(c,t,p,olhar,boca,an,'rico' if not moderno else 'curta',suor,0.,OURO if not moderno else None,kohl=not moderno); forma(c,[(-16,-18),(16,-18),(10,26),(-10,26)],PRETO,7,.05) if not moderno else None
+    tubo(c,[(0,14),(0,-34)],80,p,10); cabeca_eg(c,t,p,olhar,boca,an,'rico' if not moderno else 'moderna',suor,0.,OURO if not moderno else None,kohl=not moderno); forma(c,[(-16,-18),(16,-18),(10,26),(-10,26)],PRETO,7,.05) if not moderno else None
     if colou>0: bolinho(c,-6,-196,1.0*colou)
     if not sem:
         braco_(c,[(128,80),(mix(128,mx,.55),max(210,my+80)),(mx-60,my+26)],R,p,62,34); bandeja(c,mx+40,my,1.,tampa,t,bol)
@@ -78,8 +79,8 @@ def farao(c,t,olhar=(-.7,.3),boca='brava',an=1.,pe=0.):
     tubo(c,[(0,14),(0,-34)],74,p,10); c.save(); c.rotate(math.sin(t*1.7)*.012); cabeca_eg(c,t,p,olhar,boca,an,'nada'); forma(c,[(-134,-300),(0,-336),(134,-300),(130,-256),(0,-284),(-130,-256)],OURO,9,.12); tubo(c,[(0,-300),(-12,-340),(14,-366),(0,-394)],15,(90,170,110),7); elip(c,0,-398,16,12,(90,170,110),7); c.restore(); forma(c,[(-20,-20),(20,-20),(26,70),(0,92),(-26,70)],AZF_,8,.08,lambda c:[risco(c,[(-30,k*20-10),(30,k*20-10)],7,OURO) for k in range(6)])
     for s in(-1,1): tubo(c,[(s*132,76),(s*186,210),(s*30,226),(-s*76,150)],58,p); 
     tubo(c,[(-60,170),(-120,-10),(-150,-60),(-112,-92),(-84,-56)],18,OURO,8); tubo(c,[(60,170),(126,-20)],18,AZF_,8); [tubo(c,[(126,-20),(126+d,56)],11,OURO,6) for d in(-26,4,34)]; [mao_punho(c,s*66,156,32,p) for s in(-1,1)]; [ret(c,s*150-26,150,52,26,8,OURO,7) for s in(-1,1)]
-def policial(c,t,olhar=(.7,0),boca='ri',an=-.3,mx=-190,my=40,aponta=None):
-    p=(112,68,46); c.save(); [perna(c,s*60,420,610,p,1) for s in(-1,1)]; forma(c,[(-70,-4),(70,-4),(146,36),(162,190),(136,340),(-136,340),(-162,190),(-146,36)],p,11,.12,lambda c:(cor(c,mc(p,INK,.22)),c.rectangle(76,-20,200,420),c.fill(),risco(c,[(-90,110),(-40,128),(-4,108)],7,mc(p,INK,.4)),risco(c,[(4,108),(40,128),(90,110)],7,mc(p,INK,.4)),risco(c,[(-140,20),(150,330)],34,INK),risco(c,[(-140,20),(150,330)],24,(170,70,56))))
+def policial(c,t,olhar=(.7,0),boca='ri',an=-.3,mx=-190,my=40,aponta=None,pl=None):
+    p=pl or (112,68,46); c.save(); [perna(c,s*60,420,610,p,1) for s in(-1,1)]; forma(c,[(-70,-4),(70,-4),(146,36),(162,190),(136,340),(-136,340),(-162,190),(-146,36)],p,11,.12,lambda c:(cor(c,mc(p,INK,.22)),c.rectangle(76,-20,200,420),c.fill(),risco(c,[(-90,110),(-40,128),(-4,108)],7,mc(p,INK,.4)),risco(c,[(4,108),(40,128),(90,110)],7,mc(p,INK,.4)),risco(c,[(-140,20),(150,330)],34,INK),risco(c,[(-140,20),(150,330)],24,(170,70,56))))
     forma(c,[(-134,290),(134,290),(170,470),(-170,470)],(222,170,96),10,.05,lambda c:[elip(c,-140+(k%6)*56+(28 if (k//6)%2 else 0),320+(k//6)*44,13,10,(150,96,56),0) for k in range(24)]); ret(c,-140,276,280,34,8,(170,70,56),9)
     tubo(c,[(0,16),(0,-34)],78,p,10); cabeca_eg(c,t,p,olhar,boca,an,'curta',0,0,(214,70,66)); forma(c,[(60,-330),(88,-440),(128,-500),(126,-420),(96,-318)],BR,8,.12); c.restore()
     c.save(); c.translate(mx,my); risco(c,[(0,-420),(0,560)],26,INK); risco(c,[(0,-420),(0,560)],13,(170,112,70)); forma(c,[(-34,-420),(0,-520),(34,-420),(0,-396)],(206,214,230),9,.05); c.restore(); braco_(c,[(-130,76),(-216,170),(mx,my+80)],p,p,58,34)
