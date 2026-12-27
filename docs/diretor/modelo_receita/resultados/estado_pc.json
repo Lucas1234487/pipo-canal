@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 19:19",
+ "quando": "2026-12-27 19:20",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -273,6 +273,15 @@
    "min": 90.9,
    "fim": "19:19",
    "log": "m': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.6589)}\n18:27:38 ajustes 59 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.67), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.6589)}\n18:29:08 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.67), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n18:30:38 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.6776), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n18:32:08 ajustes 66 {'lgb': np.float64(0.6686), 'lgb_ordena': np.float64(0.6677), 'xgb': np.float64(0.6736), 'cat': np.float64(0.6776), 'logit': np.float64(0.673), 'ondas': np.float64(0.662), 'svm': np.float64(0.639), 'knn': np.float64(0.631), 'mlp': np.float64(0.666)}\n19:19:25 refeitas com outra semente {'lgb_0': 0.6703, 'lgb_1': 0.6303, 'lgb_ordena_0': 0.6717, 'lgb_ordena_1': 0.6103, 'xgb_1': 0.6595, 'xgb_0': 0.6735, 'cat_1': 0.6743, 'cat_0': 0.6768, 'logit_0': 0.6729, 'logit_1': 0.6726, 'ondas_0': 0.6683, 'ondas_1': 0.6607, 'svm_0': 0.6545, 'knn_0': 0.631, 'knn_1': 0.6088, 'mlp_0': 0.6647, 'mlp_1': 0.6599}\n"
+  },
+  "s07_mistura": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 0.8,
+   "fim": "19:20",
+   "log": "19:19:52 162 contas para misturar\n19:19:56 parte 0 escolheu 7\n19:20:00 parte 1 escolheu 8\n19:20:05 parte 2 escolheu 8\n19:20:09 parte 3 escolheu 9\n19:20:17 melhor sozinha (0.6788, 'esp3_reta') | mistura {'acerto': 0.678847955042148, 'topo': 0.36902903527942554, 'nossa': 0.669236276849642, 'topo_com_certeza': 0.5972525757102716, 'erro': 0.0029074051059792064, 'partes': [0.677192418888532, 0.6760584376863447, 0.6782773907536416, 0.6839661123313461]} | todas 0.6757102716203559 | 10 melhores 0.6794255385576022\n"
   }
  }
 }
