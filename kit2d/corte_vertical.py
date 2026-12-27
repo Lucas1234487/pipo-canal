@@ -115,7 +115,9 @@ class Corte:
         return cv2.cvtColor(np.array(im),cv2.COLOR_RGBA2BGRA)
     def cola(s,im,q,cx,cy,k=1.):
         if k!=1: q=cv2.resize(q,None,fx=k,fy=k,interpolation=cv2.INTER_LINEAR)
-        h,w=q.shape[:2]; x=int(cx-w/2); y=int(cy-h/2); x0,y0=max(0,x),max(0,y); x1,y1=min(W,x+w),min(H,y+h); r=q[y0-y:y1-y,x0-x:x1-x]; a=r[...,3:].astype(np.uint16); b=im[y0:y1,x0:x1]; b[:]=((r[...,:3].astype(np.uint16)*a+b.astype(np.uint16)*(255-a))//255).astype(np.uint8); return im
+        h,w=q.shape[:2]; x=int(cx-w/2); y=int(cy-h/2); x0,y0=max(0,x),max(0,y); x1,y1=min(W,x+w),min(H,y+h)
+        if x1<=x0 or y1<=y0: return im
+        r=q[y0-y:y1-y,x0-x:x1-x]; a=r[...,3:].astype(np.uint16); b=im[y0:y1,x0:x1]; b[:]=((r[...,:3].astype(np.uint16)*a+b.astype(np.uint16)*(255-a))//255).astype(np.uint8); return im
     def pinta(s,im,t):
         if not hasattr(s,'LG'): s.LG=s.legendas(); s.FX=s.cartao(s.c['faixa'],s.c.get('z_faixa',66),880,True); s.CQ={}
         s.cola(im,s.FX,W/2,s.c.get('y_faixa',330),1+.10*np.exp(-t*9))
@@ -157,7 +159,7 @@ class Corte:
             open(f'{W_}/l{u}.txt','w').write(f"file '{W_}/corpo.mkv'\nfile '{fk}'\n")
             sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{W_}/l{u}.txt','-c:v','libvpx-vp9','-i',MARCA,'-i',f"{W_}/som_{'fb' if fb else 'pt'}.wav",'-filter_complex','[1]scale=190:-1[m];[0][m]overlay=W-w-24:4:eof_action=pass[v]','-map','[v]','-map','2:a','-c:v','libx264','-preset','veryfast','-crf','18','-maxrate','9M','-bufsize','18M',*COR,'-c:a','aac','-b:a','160k','-t',f'{dur:.3f}','-movflags','+faststart',f'{s.o}/upload{u}_hd.mp4')
             br=int((3.46e6*8/dur-88e3)/1000)
-            for ps in('1','2'): sh('ffmpeg','-v','error','-y','-i',f'{s.o}/upload{u}_hd.mp4','-vf','scale=720:1280:flags=lanczos','-c:v','libx264','-preset','medium','-b:v',f'{br}k','-maxrate',f'{br*3}k','-bufsize',f'{br*6}k','-pass',ps,'-passlogfile',f'{W_}/2p{u}',*COR,*(['-an','-f','null','/dev/null'] if ps=='1' else ['-c:a','aac','-b:a','80k','-movflags','+faststart',f'{s.o}/upload{u}.mp4']))
+            for ps in('1','2'): sh('ffmpeg','-v','error','-y','-i',f'{s.o}/upload{u}_hd.mp4','-vf','scale=720:1280:flags=lanczos','-c:v','libx264','-preset','veryfast','-b:v',f'{br}k','-maxrate',f'{br*3}k','-bufsize',f'{br*6}k','-pass',ps,'-passlogfile',f'{W_}/2p{u}',*COR,*(['-an','-f','null','/dev/null'] if ps=='1' else ['-c:a','aac','-b:a','80k','-movflags','+faststart',f'{s.o}/upload{u}.mp4']))
             if not fb: sh('ffmpeg','-v','error','-y','-i',fk,'-vf','scale=720:1280','-c:v','libx264','-crf','23',s.o+'/cena_final.mp4')
         sh('ffmpeg','-v','error','-y','-i',W_+'/som_en.wav','-b:a','160k',s.o+'/faixa_en.mp3')
         json.dump(dict(em=[0.0],asset='assets/som/pipo_tum_pim.wav',formato='9:16'),open(s.o+'/som_pipo.json','w')); json.dump(dict(em=0.0,lado_px=127,x=577,y=3,asset='assets/marca/marca_animada_eco.webm',bytes=os.path.getsize(s.o+'/upload.mp4')),open(s.o+'/marca_eco.json','w')); print('OK',s.nome,round(dur,2),{os.path.basename(f):os.path.getsize(f)//1000 for f in sorted(glob.glob(s.o+'/upload*.mp4'))},flush=True)

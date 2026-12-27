@@ -15,11 +15,11 @@ def faz(q):
         if not ok: break
         t=i/fps; im=cv2.resize(im,(W,H),interpolation=cv2.INTER_CUBIC); im=cv2.addWeighted(im,1.35,cv2.GaussianBlur(im,(0,0),2.2),-.35,0); z=1+.14*np.exp(-t*6)
         if z>1.002: im=cv2.warpAffine(im,np.float32([[z,0,W/2*(1-z)],[0,z,H*.46*(1-z)]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
-        if t<D+.3: u=max(0,(t-D)/.3); k.cola(im,fx,W/2,300-520*u*u,1+.12*np.exp(-t*9))
+        if t<D+.3: u=max(0,(t-D)/.3); k.cola(im,fx,W/2,q.get('y',300)-620*u*u,1+.12*np.exp(-t*9))
         if i in(0,int(fps),int(D*fps),n//2): quadros.append(cv2.resize(im,(216,384),interpolation=cv2.INTER_AREA))
         p.stdin.write(im.tobytes())
     p.stdin.close(); assert p.wait()==0; dur=n/fps; br=int((3.46e6*8/dur-88e3)/1000)
-    subprocess.run(['ffmpeg','-v','error','-y','-i',hd,'-vf','scale=720:1280:flags=lanczos','-c:v','libx264','-preset','fast','-b:v',f'{br}k','-maxrate',f'{br*3}k','-bufsize',f'{br*6}k','-c:a','aac','-b:a','80k','-movflags','+faststart',o+'/upload.mp4'],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',hd,'-vf','scale=720:1280:flags=lanczos','-c:v','libx264','-preset','veryfast','-b:v',f'{br}k','-maxrate',f'{br*3}k','-bufsize',f'{br*6}k','-c:a','aac','-b:a','80k','-movflags','+faststart',o+'/upload.mp4'],check=True)
     tg=' '.join(q['tags']); json.dump(dict(pilar='RP',formato='reprise',origem=q['de'].split('/')[0],lang_audio='pt',formato_tela='9:16',titulo=q['titulo'],faixa_topo=q['faixa'],descricao=f"{q['curto']}\n\n{tg}",comentario_fixado=q['pergunta'],hashtags=q['tags'],horarios=q['horarios'],duracao_s=round(dur,1),por_que=q['por_que'],redes='só as que estão em horarios; nunca no YouTube (lá a repetição fez 13 views)',instagram=dict(legenda=f"{q['curto']} {q['pergunta']}\n\n{tg}",comentario_fixado=q['pergunta']),facebook=dict(legenda=f"{q['curto']} {q['pergunta']}\n\n{tg}",comentario_fixado=q['pergunta']),status='pronto; ok do Lucas em 27/12 10h16 e 10h20 para agendar'),open(o+'/meta.json','w'),ensure_ascii=False,indent=1)
     print(q['pasta'],round(dur,1),'s ganho',round(g,1),'LUFS final',lufs(hd),flush=True); return np.hstack(quadros)
 if __name__=='__main__':
