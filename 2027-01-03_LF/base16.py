@@ -23,8 +23,9 @@ def fonte(n,z):
     if (n,z) not in _fo: _fo[n,z]=ImageFont.truetype(F+'/2027-01-03_LF/fontes/'+n,z)
     return _fo[n,z]
 SLAB='AlfaSlabOne-Regular.ttf'
-def centro(a,l,x,y): h,w=l.shape[:2]; x0,y0=int(x-w/2),int(y-h/2); a[y0:y0+h,x0:x0+w]=poe_l(a[y0:y0+h,x0:x0+w],l)
-def esq(a,l,x,y): h,w=l.shape[:2]; y0=int(y-h/2); a[y0:y0+h,x:x+w]=poe_l(a[y0:y0+h,x:x+w],l)
+def _cabe(l,m): h,w=l.shape[:2]; return l if w<=m else cv2.resize(l,(int(m),max(1,int(h*m/w))),interpolation=cv2.INTER_AREA)
+def centro(a,l,x,y): l=_cabe(l,2*min(x,a.shape[1]-x)-70); h,w=l.shape[:2]; x0,y0=int(x-w/2),int(y-h/2); a[y0:y0+h,x0:x0+w]=poe_l(a[y0:y0+h,x0:x0+w],l)
+def esq(a,l,x,y): l=_cabe(l,a.shape[1]-x-2); h,w=l.shape[:2]; y0=int(y-h/2); a[y0:y0+h,x:x+w]=poe_l(a[y0:y0+h,x:x+w],l)
 PAPEL=(250,240,214)
 def papel(w,h,q=PAPEL,sem=1):   # recorte de jornal
     s,c=S(w,h); r=np.random.default_rng(sem); P=[(22+r.uniform(-7,7),22+i*(h-44)/9) for i in range(10)]; D=[(w-22+r.uniform(-7,7),22+i*(h-44)/9) for i in range(10)]; forma(c,P[::-1]+D,q,9,.02); return s,c
