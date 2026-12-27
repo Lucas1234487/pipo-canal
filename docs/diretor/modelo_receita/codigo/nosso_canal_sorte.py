@@ -1,8 +1,8 @@
 """O nosso canal visto por tres contas de fora: quanto os videos variam (formula Q), de quantos o canal vive (tamanho efetivo do catalogo, Netflix) e quem continua vivo depois do empurrao (Crane e Sornette).
 Rodar na raiz do repositorio: python3 docs/diretor/modelo_receita/codigo/nosso_canal_sorte.py"""
-import json,sys,os,datetime as dt,numpy as np; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import json,sys,os,glob,datetime as dt,numpy as np; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from nota_qualidade import le
-R=le(); v=np.array([r['v'] for r in R]); q=np.array([(r['q'].replace(tzinfo=None)-dt.datetime(2026,11,1)).total_seconds()/86400 for r in R]); D=json.load(open('dados/yt_dias_2026-12-27.json')); ult=max(x[0] for k in D for x in D[k]['dias']); fim=(dt.datetime.fromisoformat(ult)-dt.datetime(2026,11,1)).days+1
+R=le(); v=np.array([r['v'] for r in R]); q=np.array([(r['q'].replace(tzinfo=None)-dt.datetime(2026,11,1)).total_seconds()/86400 for r in R]); D=json.load(open(sorted(glob.glob('dados/yt_dias_*.json'))[-1])); ult=max(x[0] for k in D for x in D[k]['dias']); fim=(dt.datetime.fromisoformat(ult)-dt.datetime(2026,11,1)).days+1
 ok=(fim-q>=4)&(v>0); print(len(R),'shorts,',ok.sum(),'com 4 dias ou mais de vida; dados ate',ult)
 # costume = mediana dos 15 vizinhos (7 antes, 7 depois)
 i=np.where(ok)[0]; lv=np.log(v[i]); b=np.array([np.median(np.delete(lv,k)[max(0,k-7):k+7]) for k in range(len(i))]); y=lv-b; print('mediana de views',np.median(v[i]),'| maior',v[i].max(),'| desvio de log(views/costume)',round(y.std(),2),'| miolo (percentil 16 a 84)',round((np.quantile(y,.84)-np.quantile(y,.16))/2,2))

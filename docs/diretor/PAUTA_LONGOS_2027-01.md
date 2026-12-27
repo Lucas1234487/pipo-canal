@@ -16,7 +16,17 @@
 
 Descartado: "as primeiras vezes da história" (primeira greve, primeira reclamação, primeiro puxa-saco). Temos 3 shorts prontos, mas ninguém procura isso: a busca devolve piada e música.
 
-**2 por semana em vez de 4 (proposta).** Nos canais parecidos, quem posta de 1 a 2 longos por semana ganha 176 inscritos por vídeo; de 2 a 4, 93. Na semana dá quase o mesmo com metade do trabalho. É comparação entre canais, não prova. Dias: domingo e quarta, 11h.
+**Ritmo: 4 por semana, como já era.** Eu tinha proposto 2, com base em canais diferentes (176 inscritos por vídeo com 1 a 2 por semana, 93 com 2 a 4). O Lucas perguntou por quê (26/12, 21h52), refiz a conta dentro do mesmo canal e do mesmo ano (247 mil vídeos, 2.303 canais de educação, ciência, animação e entretenimento) e ela diz o contrário:
+
+| Longos por semana | Views de cada vídeo | Views da semana |
+|---|---|---|
+| 1 | 1,12x | 0,63x |
+| **2** | 1 | 1 |
+| 3 | 0,94x | 1,41x |
+| **4** | 0,85x | **1,82x** |
+| 7 | 0,82x | 2,89x |
+
+O que falta para monetizar é hora assistida, então 4 ganha de 2. O limite é o custo de produção: se o uso apertar, sai o 3D de sábado. Programa: `modelo_receita/codigo/ritmo_dos_longos.py`.
 
 **Depois do 7:** 27 e 31/01 saem do que tiver ido melhor.
 

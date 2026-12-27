@@ -2,11 +2,12 @@
 Pesos e pontos de virada medidos em 377 mil videos do Kuaishou (laboratorio_qualidade.py), com as taxas do nosso canal.
 nota = 100 * curtida^0,42 * segura^0,30 * tamanho^0,21 * envio^0,13 * comentario^0,04 * inscrito^0,66   (cada um dividido pela media do canal e puxado para ela quando ha pouca view)
 Uso, na raiz do repositorio: python3 docs/diretor/modelo_receita/codigo/nota_qualidade.py [--lista]"""
-import json,sys,re,datetime as dt,numpy as np
+import json,sys,re,glob,datetime as dt,numpy as np
 from scipy.stats import rankdata
 PESO=dict(curtida=.42,segura=.30,tamanho=.21,envio=.13,comentario=.04,inscrito=.66); SEM=dict(curtida=.51,segura=.36,tamanho=.25,envio=.17,comentario=.05)
 K=dict(curtida=330,comentario=1670,envio=13180,inscrito=2420)          # views em que metade do numero ja e sinal
-def le(dias='dados/yt_dias_2026-12-27.json',curvas='dados/yt_curvas_2026-12-26.json'):
+def le(dias=None,curvas=None):   # sem nada, usa a coleta mais nova
+    dias=dias or sorted(glob.glob('dados/yt_dias_*.json'))[-1]; curvas=curvas or sorted(glob.glob('dados/yt_curvas_*.json'))[-1]
     d,cu=json.load(open(dias)),json.load(open(curvas)); R=[]
     for k,v in d.items():
         if v['duracao_s']>180 or v['publicado'][:10]<'2026-11-21' or not v['dias']: continue

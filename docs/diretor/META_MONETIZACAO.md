@@ -31,5 +31,6 @@ Conta de trás para frente, no jeito do Moneyball: primeiro a meta, depois o que
 ## O que fazer (proposta, espera o Lucas)
 1. **Longo sem data a partir de janeiro.** Os nossos 5 e os 3 agendados são quase todos presos ao calendário. Em canais de educação e ciência, data comemorativa no título rende 0,41 do costume (0,36 na conferência); "como" e "por que", 1,32 (1,31); história antiga, 1,34 (1,38); comparação, 1,33 (1,87). Tema que alguém procura o ano inteiro: `PAUTA_LONGOS_2027-01.md`.
 2. **Cada short aponta para um longo** (vídeo relacionado), e medir quantas pessoas atravessam.
-3. **Placar da semana com dois números:** inscritos e horas assistidas nos longos. View de short fica só como sinal de entrega.
-4. **Meta que cabe em 31/01:** 150 inscritos (2 shorts por dia) e o primeiro longo com 100 views.
+3. **Ritmo dos longos: 4 por semana.** Dentro do mesmo canal, 4 por semana dão 1,82x as views de 2 (cada vídeo cai para 0,85x). Conta em `PAUTA_LONGOS_2027-01.md`.
+4. **Placar da semana com dois números:** inscritos e horas assistidas nos longos. View de short fica só como sinal de entrega.
+5. **Meta que cabe em 31/01:** 150 inscritos (2 shorts por dia) e o primeiro longo com 100 views.
