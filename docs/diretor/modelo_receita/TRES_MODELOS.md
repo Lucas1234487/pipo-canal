@@ -126,3 +126,15 @@ Vezes = chance contra a do próprio canal.
 - A do TikTok é só para estudo (CC BY-NC 4.0). KuaiRand e as legendas são CC BY 4.0.
 
 Programas em `codigo/pc/`; resultados do PC em `resultados/`; receitas completas em `resultados/nuvem/`.
+
+## Fechamento das tarefas do PC novo (terminaram em 27/12, lidas em 28/12)
+34 tarefas certas e 1 com erro (`e01_base`, refeita como `f01_base`). Partes 0 a 3; a parte 4 continua trancada.
+
+| Pergunta | Melhor conta sozinha | Mistura | Canal do nosso tamanho | Aponta o campeão entre 6 (sorte 16,7%) |
+|---|---|---|---|---|
+| Estouro | 64,9% (CatBoost que escolhe 1 entre 6) | **65,5%** | 68,0% | 32,7%; com certeza alta, 44,3% |
+| Inscrito | 67,9% (especialistas com conta reta) | 67,9% (empate) | 66,9% | 36,9%; com certeza alta, 59,7% |
+
+- **O que não passou do teto:** 266 ajustes, 481 desenhos de rede evoluídos (64,6%), 15,7 milhões de fórmulas (a melhor escolhida faz 61,8% fora do treino), redes que leem o filme do canal (56,2% sozinhas, 63,8% com o resto) e as que leem a frase (59,9%).
+- **Leitura:** com o que se sabe antes de postar, o teto é 65,5% para estourar e 67,9% para inscrito. O que mais pesa é o histórico do canal (quantos dos últimos 50 passaram de 3x o costume). Conta nova não abre mais espaço.
+- **Falta:** no PC novo, `python prova_final.py --plano` (só partes 0 a 3), guardar o plano no repositório e abrir a parte 4 uma vez com `--abrir`.
