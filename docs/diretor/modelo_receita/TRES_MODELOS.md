@@ -137,4 +137,4 @@ Programas em `codigo/pc/`; resultados do PC em `resultados/`; receitas completas
 
 - **O que não passou do teto:** 266 ajustes, 481 desenhos de rede evoluídos (64,6%), 15,7 milhões de fórmulas (a melhor escolhida faz 61,8% fora do treino), redes que leem o filme do canal (56,2% sozinhas, 63,8% com o resto) e as que leem a frase (59,9%).
 - **Leitura:** com o que se sabe antes de postar, o teto é 65,5% para estourar e 67,9% para inscrito. O que mais pesa é o histórico do canal (quantos dos últimos 50 passaram de 3x o costume). Conta nova não abre mais espaço.
-- **Falta:** no PC novo, `python prova_final.py --plano` (só partes 0 a 3), guardar o plano no repositório e abrir a parte 4 uma vez com `--abrir`.
+- **Falta, sem data:** o Lucas avisa quando o PC novo estiver livre. Aí, `python prova_final.py --plano` (só partes 0 a 3), guardar o plano no repositório e abrir a parte 4 uma vez com `--abrir`.
