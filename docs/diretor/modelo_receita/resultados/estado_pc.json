@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27 21:18",
+ "quando": "2026-12-27 21:46",
  "nucleos": 12,
  "python": "3.12.10",
  "sistema": "Windows",
@@ -309,6 +309,15 @@
    "min": 29.1,
    "fim": "21:18",
    "log": "20:49:06 mesas 12812 caracteristicas 408 canais 8519\n21:18:04 formulas 14 de 14 em 1737 s\n21:18:04 PRONTO ~\\pipo_ml\\estouro\\res_seguir_v2\n"
+  },
+  "f06_filme": {
+   "ok": true,
+   "codigos": [
+    0
+   ],
+   "min": 28.5,
+   "fim": "21:46",
+   "log": "21:21:34 {'rede': 'GRU', 'entrada': 'so o filme do canal', 'acerto': 0.5606800701659695, 'topo': 0.22115773849682904, 'seg': 194}\n21:24:42 {'rede': 'GRU', 'entrada': 'filme + tudo', 'acerto': 0.635487788422615, 'topo': 0.2968560248279584, 'seg': 188}\n21:27:59 {'rede': 'LSTM', 'entrada': 'so o filme do canal', 'acerto': 0.5462960464174875, 'topo': 0.20833895560653085, 'seg': 197}\n21:31:25 {'rede': 'LSTM', 'entrada': 'filme + tudo', 'acerto': 0.6347321549048711, 'topo': 0.2976656321683983, 'seg': 207}\n21:32:50 {'rede': 'CNN', 'entrada': 'so o filme do canal', 'acerto': 0.5513965726622588, 'topo': 0.21319659964917015, 'seg': 85}\n21:34:30 {'rede': 'CNN', 'entrada': 'filme + tudo', 'acerto': 0.6327621103764675, 'topo': 0.29469707192011874, 'seg': 100}\n21:40:03 {'rede': 'Transformer', 'entrada': 'so o filme do canal', 'acerto': 0.5617325597085414, 'topo': 0.2206180002698691, 'seg': 333}\n21:45:10 {'rede': 'Transformer', 'entrada': 'filme + tudo', 'acerto': 0.6350829847523951, 'topo': 0.2957765483740386, 'seg': 307}\n21:45:58 {'rede': 'memoria com atencao', 'entrada': 'so o filme do canal', 'acerto': 0.5607880178113614, 'topo': 0.22183241128052894, 'seg': 48}\n21:46:42 {'rede': 'memoria com atencao', 'entrada': 'filme + tudo', 'acerto': 0.6376737282418027, 'topo': 0.29523681014707864, 'seg': 44}\n"
   }
  }
 }
