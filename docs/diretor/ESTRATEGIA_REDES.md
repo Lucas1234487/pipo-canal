@@ -28,6 +28,14 @@ Números lidos em 27/12 no Metricool (87 reels do Instagram e 88 do Facebook, de
 - 3 por dia, com pelo menos 2h30 entre um e outro: 12h10, 18h05 e 21h35.
 - O acervo inteiro é inédito lá. Entra pela data (praia no sábado, árvore no Dia de Reis) e pela nota de qualidade.
 
+## Vídeo que responde um comentário
+Primeiro teste em 28/12 (`2026-12-28_SG`, "A Pipo responde"): o comentário fica preso no alto da tela, e cada trecho ganha um cenário com a resposta.
+- **Instagram, só pelo celular do Lucas:** notificações, o comentário, três pontinhos, "responder com reel". No computador o menu só tem denunciar, eliminar e fixar. Nas outras redes sai como vídeo comum.
+- **Nome fora e palavrão coberto**, na tela e no som. A figurinha do próprio Instagram mostra o @ e o texto sem censura: pequena, no canto de baixo.
+- **Comentário com palavrão some da lista** pelo filtro do Instagram, mas segue no ar e abre pela notificação. Não quer dizer que a pessoa apagou.
+- **A resposta corrige a nós também:** o que não foi confirmado entra como "o motivo que ele deu", e o ponto em que a pessoa tem razão é dito.
+- O teatrinho serve para o próximo: em `papel.py`, troque o texto do comentário e os cenários.
+
 ## Quando conferir
 - 04/01: o que cada rede fez na semana cheia, contra estes números.
 - 18/01: placar das previsões. Se uma regra marcada como indício cair, sai daqui.
