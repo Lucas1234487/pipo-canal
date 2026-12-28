@@ -13,3 +13,9 @@
 
 Cuidados: o país sumindo do mapa é imaginação, com "E se" na frase do alto e "isso não aconteceu" na narração. Cada alerta tem dono (segundo os EUA, conta do IISS, fotos divulgadas por Trump). Nenhuma fala inventada para o Trump. "Alerta" é cenário de terror, sem imitar aviso oficial de emergência. Trump e a ilha são desenho próprio, sem foto.
 A CBS diz que o ataque foi limitado e que não há outro planejado. Conferir de novo feridos, mortos e novos ataques antes de publicar.
+
+## Conferido de novo às 19h15 de 28/12, antes de sair
+- Segue uma pessoa ferida, sem mortes, sem novo ataque e sem ataque cubano (CBS News, Al Jazeera e elTOQUE, ao vivo). Cuba rompeu relações com os Estados Unidos.
+- Trump disse que a primeira fase "não é o fim" (NBC News) e que o ataque "não vai acontecer de novo" (CBS News): as duas falas são do mesmo dia.
+- Fotos: seguem sem confirmação. Especialistas ouvidos pela ABC News dizem que os drones das fotos não parecem capazes de chegar aos Estados Unidos: https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557
+- Nada do que os dois vídeos dizem ficou errado. Saem às 19h50.
