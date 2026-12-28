@@ -111,7 +111,7 @@ BLOQ=tag('petróleo barrado pelos EUA, 2026',INK,46,AMA); H20=tag('até 20 h por
 def barra(c,g,L=340): ret(c,-40,-40,80,460,10,(90,96,124),12); c.save(); c.rotate(g); ret(c,-L,-32,L+30,64,10,BR,12); c.rectangle(-L+4,-26,L-40,52); c.clip(); [(c.new_path(),c.move_to(-L+k*150,-28),c.line_to(-L+k*150+76,-28),c.line_to(-L+k*150+46,28),c.line_to(-L+k*150-30,28),c.close_path(),cor(c,VEC if k%2==0 else (40,52,110)),c.fill()) for k in range(5)]; c.restore(); elip(c,0,0,42,42,(200,206,222),11); est5(c,0,0,26,(40,52,110))
 def petroleo(t):
     BA=29.70; g=1.45*(1-min(1.,max(0,(t-29.46)/(BA-29.46)))**2)-(.10*abs(math.sin((t-BA)*18))*math.exp(-(t-BA)*7) if t>BA else 0); x=mix(-420,292,min(1,(t-T8)/(BA-T8))) if t<BA else 292-26*math.exp(-(t-BA)*4)*math.sin((t-BA)*14); im=MARS.copy(); im=poe(im,ILHA); s,c=S(); mastro(c,772,1290,600,b_eua,190,126,t,10); c.save(); c.translate(x,1092+8*math.sin(t*3)); c.rotate(.02*math.sin(t*2.6)-(.07*math.exp(-(t-BA)*3)*math.cos((t-BA)*9) if t>BA else 0)); c.scale(.72,.72); navio(c); c.restore(); c.save(); c.translate(772,1000); barra(c,g); c.restore(); fumo_n(c,x-200,852,t); onda_mar(c,t); im=poe(im,A(s))
-    im=pop(im,BLOQ,540,300,t,29.74,1.,-2); return fecha(pipin(im,t,x=930,y=1130,e=.24,boca='o' if t>BA else 'ri',olhar='esq'),t,T8,tremor(t,[(BA,36)]))
+    im=pop(im,BLOQ,540,300,t,29.74,1.,-2); return fecha(pipin(im,t,x=930,y=1130,e=.24,boca='o' if t>BA else 'sorriso',olhar='esq'),t,T8,tremor(t,[(BA,36)]))
 def fumo_n(c,x,y,t): [elip(c,x-60*u,y-190*u,18+34*u,16+30*u,(120,124,146,.8*(1-u)),0) for i in range(4) for u in[(t*.6+i/4)%1]]
 JANP=[(x,y) for y in JY for x in JX]; _rp=np.random.default_rng(3); OFFP=[31.45+1.75*v for v in _rp.permutation(len(JANP))/len(JANP)]
 def apagao(t):
@@ -124,7 +124,7 @@ def apagao(t):
             elif i%4==2: ret(c,x-30,y+4,60,40,4,q,0); elip(c,x+20,y-24,9,9,q,0)
             risco(c,[(x,y-46),(x,y+46)],6); risco(c,[(x-56,y),(x+56,y)],6)
     h=6+20*sm(32.3,33.95,t); c.save(); c.translate(540,286); relogio_(c,h,150); c.restore(); im=poe(im,A(s)); f=vivos/len(JANP); im=acende(im,mc((92,96,150),(255,255,255),f),[(540,286,250,(255,240,206),.8*(1-f)),(822,470,240,CERA,1.1*(1-f)*treme_v(t))]); s,c=S(); vela(c,806,488,.62,t,1.); im=poe(im,A(s)); im=soma(im,[(806,400,90,(120,70,20),.8*(1-f*.6))])
-    im=pop(im,H20,540,1500,t,33.02,1.,-2); return fecha(pipin(im,t,x=890,y=500,e=.27,boca='o' if t>31.6 else 'ri',olhar='esq'),t,T8b,(0,0),1.02)
+    im=pop(im,H20,540,1500,t,33.02,1.,-2); return fecha(pipin(im,t,x=890,y=500,e=.27,boca='o' if t>31.6 else 'sorriso',olhar='esq'),t,T8b,(0,0),1.02)
 # 9. dois megafones, um menino no meio
 def megaf(c,t,fala,us=True):   # boca do megafone em (0,0), corpo para a esquerda
     q=(44,58,116) if us else (104,116,70); j=6*math.sin(t*50)*fala; c.save(); c.translate(j,0); forma(c,[(-560,-84),(-60,-250),(-60,250),(-560,84)],q,14,.02,lambda c:(cor(c,VEC if us else (206,40,52)),c.rectangle(-330,-300,90,600),c.fill(),cor(c,BR if us else OURO),c.rectangle(-240,-300,40,600),c.fill(),cor(c,(0,0,0,.16)),c.rectangle(-700,40,700,300),c.fill())); est5(c,-440,0,44,BR if us else VEC,9); ret(c,-640,-64,100,128,18,(70,70,96),12); elip(c,-60,0,58,256,(236,236,244) if us else (226,214,170),14); elip(c,-54,0,34,206,(70,60,86),0); tubo(c,[(-470,90),(-470,190),(-390,210)],34,(70,70,96),10); c.restore()
@@ -143,7 +143,7 @@ def festa(t):
     im=MIAMI.copy(); im=cola(im,NEON,540,440,1.+.02*math.sin(t*20),-3); im=soma(im,[(540,440,330,(110,20,70),.7+.2*math.sin(t*20))]); s,c=S(); [mastro(c,x,1500-30*abs(math.sin(t*7+k)),760+60*k,b_cuba,260,164,t+k) for k,x in enumerate((60,640))]; im=poe(im,A(s))
     for j,(x,e,P,k) in enumerate(((190,.80,HOMV,0),(880,.80,MOCA,1.4),(540,1.02,JOVE,.7))):
         y=(1200 if j<2 else 1130)-56*abs(math.sin(t*7+k)); im=poe(im,camada(pessoa,x,y,e,t+k,P,(0,-.1),'ri' if j else 'grita',-.6,be=[(-126,80),(-230,10),(-200,-140)],bd=[(126,80),(230,10),(150+50*abs(math.sin(t*15+k)),-150)])); s,c=S(); panela(c,x-206*e-8,y-170*e,-.1,1.05*e); colher(c,x+(150+50*abs(math.sin(t*15+k)))*e-10,y-160*e,-1.+.5*abs(math.sin(t*15+k)),e); im=poe(im,A(s))
-    s,c=S(); [ (c.save(),c.translate(x+30*math.sin(t*3+x),(v*H+(t-T10)*q)%H),c.rotate(t*6+x),c.rectangle(-9,-6,18,12),cor(c,cr),c.fill(),c.restore()) for x,v,q,cr in CONF]; return fecha(pipin(poe(im,A(s)),t,x=965,y=1900,e=.30,boca='ri',olhar='esq',p=30*abs(math.sin(t*7))),t,T10)
+    s,c=S(); [ (c.save(),c.translate(x+30*math.sin(t*3+x),(v*H+(t-T10)*q)%H),c.rotate(t*6+x),c.rectangle(-9,-6,18,12),cor(c,cr),c.fill(),c.restore()) for x,v,q,cr in CONF]; return fecha(pipin(poe(im,A(s)),t,x=965,y=1900,e=.30,boca='sorriso',olhar='esq',p=30*abs(math.sin(t*7))),t,T10)
 FALTC=cheio(FALT,240)
 def papel(t):
     c0=T10b; z=1.+.07*sm(42.4,44.2,t); im=warp(WASH,cam(540,960,1.04,0,0,-150)); k=mola(t,c0-.05,11,8); f=t>41.4
@@ -172,20 +172,20 @@ def escolher(t):
     if q>0: L=[P[0],P[1]] if q<.4 else [P[0],P[1],(mix(P[1][0],P[2][0],(q-.4)/.6),mix(P[1][1],P[2][1],(q-.4)/.6))]; risco(c,L,34); risco(c,L,18,(40,150,90))
     px,py=(mix(700,P[0][0],sm(T12b+.1,V,t)),mix(1500,P[0][1],sm(T12b+.1,V,t))) if q<=0 else (P[1] if q<.4 else P[2]); c.save(); c.translate(px,py); lapis(c,.6,.95); c.restore(); return fecha(pop(poe(im,A(s)),ESC,540,1540,t,T12b+.10,.92),t,T12b,tremor(t,[(V+.1,14)]))
 def ficar(t):
-    im=CAMPO.copy(); lado_=t<52.24; s,c=S(); c.save(); c.translate(352,1110); c.scale(.92,.92); placa_d(c); c.restore(); im=poe(im,A(s)); f=sm(T12c+.05,T12c+.4,t); im=poe(im,camada(pessoa,800,1070,1.0,t,MOCA,(-.7,-.1) if t<52.9 else (0,0),'sorriso' if t<52.9 else 'ri',-.4,be=[(-126,80),(-236,60),(-262,-40)] if t<52.9 else [(-126,80),(-190,190),(-130,250)],bd=[(126,80),(180,190),(150,320)] if f<1 else [(126,80),(190,190),(130,250)])); s,c=S(); mala(c,960-10*f,1400+190*f,(206,90,80),1.2,0); im=poe(im,A(s)); return fecha(pipin(pop(im,FIC,540,1700,t,T12c+.12,.88),t,x=520,y=1660,e=.32,boca='ri',olhar='dir',p=26*abs(math.sin(t*7))) if 0 else pop(im,FIC,540,430,t,T12c+.12,.88),t,T12c)
+    im=CAMPO.copy(); lado_=t<52.24; s,c=S(); c.save(); c.translate(352,1110); c.scale(.92,.92); placa_d(c); c.restore(); im=poe(im,A(s)); f=sm(T12c+.05,T12c+.4,t); im=poe(im,camada(pessoa,800,1070,1.0,t,MOCA,(-.7,-.1) if t<52.9 else (0,0),'sorriso' if t<52.9 else 'ri',-.4,be=[(-126,80),(-236,60),(-262,-40)] if t<52.9 else [(-126,80),(-190,190),(-130,250)],bd=[(126,80),(180,190),(150,320)] if f<1 else [(126,80),(190,190),(130,250)])); s,c=S(); mala(c,960-10*f,1400+190*f,(206,90,80),1.2,0); im=poe(im,A(s)); return fecha(pipin(pop(im,FIC,540,1700,t,T12c+.12,.88),t,x=520,y=1660,e=.32,boca='sorriso',olhar='dir',p=26*abs(math.sin(t*7))) if 0 else pop(im,FIC,540,430,t,T12c+.12,.88),t,T12c)
 # 13. a mesma janela, agora o sol
 def sol(t):
-    am=sm(54.9,56.7,t); im=quarto(t,0.,1.-.55*am,(-.7,.0) if t<56 else (-.5,-.1),(-.4,-.4),'reta' if t<56.2 else 'sorriso','reta' if t<56.0 else 'ri',(0,0),am=am,trem=.10*(1-am),z=1.05+.05*sm(T13,T14,t),anN=-.6); return pipin(clarao(im,t,T13,.1,.3),t,x=930,y=1890,e=.34,boca='reta' if t<56 else 'ri',olhar='esq',luz=.75+.25*am)
+    am=sm(54.9,56.7,t); im=quarto(t,0.,1.-.55*am,(-.7,.0) if t<56 else (-.5,-.1),(-.4,-.4),'reta' if t<56.2 else 'sorriso','reta' if t<56.0 else 'ri',(0,0),am=am,trem=.10*(1-am),z=1.05+.05*sm(T13,T14,t),anN=-.6); return pipin(clarao(im,t,T13,.1,.3),t,x=930,y=1890,e=.34,boca='reta' if t<56 else 'sorriso',olhar='esq',luz=.75+.25*am)
 # 14. a pipo pergunta
 Q1,Q2=letra('DE QUE LADO',mont(900,128),(255,255,255),18),letra('VOCÊ ESTÁ?',mont(900,142),AMA,18); COM=tag('comenta aqui embaixo',INK,54,AMA)
 def _fundo14():
     s,c=S(); c.rectangle(0,0,W,H); c.set_source(grad(0,0,0,1300,(0,(74,120,190)),(.6,(255,196,130)),(1,(255,224,160)))); c.fill(); elip(c,540,1040,330,330,(255,244,196),0); [ (c.new_path(),c.move_to(540,1040),c.line_to(540+2200*math.cos(a),1040+2200*math.sin(a)),c.line_to(540+2200*math.cos(a+.14),1040+2200*math.sin(a+.14)),cor(c,(255,255,255,.16)),c.fill()) for a in np.arange(22)*math.tau/22]; im=A(s)[...,:3].copy(); M=np.float32([[1,0,0],[0,1,330]]); return poe(im,cv2.warpAffine(GENTES,M,(W,H)))
 FUN14=_fundo14()
 def final(t):
-    im=FUN14.copy(); d=min(1.04,mola(t+.05,T14,10,7)); s,c=S(); [ (c.save(),c.translate(540+s_*(700-440*d),1010),c.scale(-s_,1),c.rotate(.20),c.scale(.62,.62),megaf(c,t,False,s_<0),c.restore()) for s_ in(-1,1)]; im=poe(im,A(s)); im=acende(im,(255,246,236),[]); SO=59.86; ol='esq' if t<57.75 else 'dir' if t<58.15 else 'camera'; bo='reta' if t<58.2 else ('fala' if 0 else 'ri') if t<SO-.1 else 'o' if t<SO+.22 else 'ri'
+    im=FUN14.copy(); d=min(1.04,mola(t+.05,T14,10,7)); s,c=S(); [ (c.save(),c.translate(540+s_*(700-440*d),1010),c.scale(-s_,1),c.rotate(.20),c.scale(.62,.62),megaf(c,t,False,s_<0),c.restore()) for s_ in(-1,1)]; im=poe(im,A(s)); im=acende(im,(255,246,236),[]); SO=59.86; ol='esq' if t<57.75 else 'dir' if t<58.15 else 'camera'; bo='reta' if t<57.5 else ('o' if int(t*8)%2 else 'sorriso') if t<59.7 else 'sorriso' if t<SO-.1 else 'o' if t<SO+.22 else 'sorriso'
     im=pipin(im,t,x=520,y=1640,e=.92,boca=bo,olhar=ol,p=18*abs(math.sin(t*5))*(t>58.2)); s,c=S(); k=1-sm(SO,SO+.12,t); vela(c,800,1640,1.5,t,k)
     if t>SO: u=t-SO; [elip(c,800+math.sin(u*6+i)*22,1420-260*u-i*46,(16+20*u)*(1-.1*i),(14+18*u)*(1-.1*i),(236,236,244,max(0,.8-u)),0) for i in range(4)]
-    im=poe(im,A(s)); im=soma(im,[(800,1410,120,(110,60,16),.7*k)]) if k>0 else im; im=pop(im,Q1,540,330,t,58.28,1.); im=pop(im,Q2,540,500,t,58.94,1.); im=pop(im,COM,540,1780,t,59.6,1.); return fecha(im,t,T14,(0,0),1.02,.5)
+    im=poe(im,A(s)); im=soma(im,[(800,1410,120,(110,60,16),.7*k)]) if k>0 else im; im=cola(im,Q1,540,330,.96*sm(58.24,58.40,t)*(1+.05*math.exp(-max(0,t-58.40)*14)),0) if t>58.24 else im; im=cola(im,Q2,540,500,.98*sm(58.90,59.06,t)*(1+.05*math.exp(-max(0,t-59.06)*14)),0) if t>58.90 else im; im=pop(im,COM,540,1780,t,59.6,1.); return fecha(im,t,T14,(0,0),1.02,.5)
 def quadro(t):
     for a,f in((T1,abre),(T2,noite1),(T3,porto),(T4,mapa),(T5,cadeira),(T6,cedula),(T7,presa),(T8,malas),(T8b,petroleo),(T9,apagao),(T10,megafones),(T10b,festa),(T11,papel),(T11b,discute),(T12,velas),(T12b,falar),(T12c,escolher),(T13,ficar),(T14,sol),(99,final)):
         if t<a: return f(t)
