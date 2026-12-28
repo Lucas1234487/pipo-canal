@@ -13,10 +13,10 @@ def _mesa_g():
 MESAG=_mesa_g()
 def botao(c,ap):   # ap 0..1 apertado
     y=1396; h=92*(1-.68*ap); c.new_path(); c.move_to(400,y); c.curve_to(400,y-h*1.5,680,y-h*1.5,680,y); c.curve_to(680,y+46,400,y+46,400,y); c.close_path(); c.set_source(rgrad(500,y-h*.8,230,(0,(255,120,104)),(.45,(236,34,44)),(1,(158,12,34)))); c.fill_preserve(); cor(c,INK); c.set_line_width(13); c.stroke(); elip(c,484,y-h*.72,46,14*(1-.5*ap),(255,214,204,.85),0,-.2)
-def presid(c,t,olhar=(0,.05),pal=.34,an=1.,tensao=0.):   # origem no pescoco
+def presid(c,t,olhar=(0,.05),pal=.34,an=1.,tensao=0.,grav=True):   # origem no pescoco
     P=PELE
     forma(c,[(-76,-10),(76,-10),(178,36),(248,170),(262,330),(256,620),(-256,620),(-262,330),(-248,170),(-178,36)],TERNO,12,.12,lambda c:(cor(c,TERNO2),c.rectangle(120,-20,260,760),c.fill()))
-    forma(c,[(-70,-14),(70,-14),(96,60),(0,360),(-96,60)],BR,10,.04); forma(c,[(-30,34),(30,34),(22,74),(48,330),(0,390),(-48,330),(-22,74)],(206,30,46),10,.05,lambda c:(cor(c,(160,16,38)),c.rectangle(10,60,80,400),c.fill())); forma(c,[(-34,14),(34,14),(24,72),(-24,72)],(220,40,54),9,.10)
+    forma(c,[(-70,-14),(70,-14),(96,60),(0,360),(-96,60)],BR,10,.04); (forma(c,[(-30,34),(30,34),(22,74),(48,330),(0,390),(-48,330),(-22,74)],(206,30,46),10,.05,lambda c:(cor(c,(160,16,38)),c.rectangle(10,60,80,400),c.fill())) if grav else None); forma(c,[(-34,14),(34,14),(24,72),(-24,72)],(220,40,54),9,.10)
     for s in(-1,1): forma(c,[(s*72,-16),(s*128,26),(s*120,150),(s*20,372),(s*82,120)],mc(TERNO,INK,.12),10,.04); forma(c,[(s*66,-18),(s*92,40),(s*36,64),(s*8,24)],BR,9,.05)
     c.save(); c.translate(-166,150); c.scale(.36,.36); b_eua(c,-60,-40,130,86,0,16); c.restore()
     tubo(c,[(0,8),(0,-40)],92,P,11); c.save(); c.translate(0,math.sin(t*2.3)*1.6+tensao*3*math.sin(t*46)); c.rotate(-.012)
