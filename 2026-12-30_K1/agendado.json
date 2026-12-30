@@ -11,10 +11,13 @@
   "related_video_status": "ligado ao longo N1Tw-htOQq8 no Studio em 30/12"
  },
  "instagram": {
-  "via": "pendente_api",
+  "via": "api_meta",
   "horario": "2026-12-30T12:07:00-03:00",
   "video": "upload_hd.mp4",
-  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_K1'"
+  "obs": "publica pela tarefa do Windows 'PipoPop - Instagram 2026-12-30_K1'",
+  "id": "18003065679061089",
+  "status": "publicado",
+  "link": "https://www.instagram.com/reel/Dhk78yJhmpE/"
  },
  "facebook": {
   "via": "api_meta",
@@ -31,12 +34,14 @@
   "motivo": "subir no Studio depois de publicar"
  },
  "ig_fb": {
-  "publicado": false,
+  "publicado": true,
   "horario": "2026-12-30T12:07:00-03:00",
   "facebook": "1228620073060798",
   "facebook_via": "api_meta agendado",
-  "instagram": "reservado: tarefa do Windows publica em 30/12 12:07",
-  "instagram_via": "tarefa_windows"
+  "instagram": "18003065679061089",
+  "instagram_via": "api_meta, sem música (kit/meta_publicar.py, upload_hd.mp4)",
+  "instagram_em": "2026-12-30T12:07-03:00",
+  "link": "https://www.instagram.com/reel/Dhk78yJhmpE/"
  },
  "related_video": "N1Tw-htOQq8",
  "video_relacionado": {
