@@ -15,3 +15,6 @@ O caminho antigo continua por baixo: `docs/diretor/ciclos/` virou `docs/arquivo/
 | 1 | 01/01/2027 | episódios ep007 a ep021 | `episodios/` | fase 3D, parados desde novembro |
 | 1 | 01/01/2027 | referências 3D | `referencias/` | fase 3D |
 | 1 | 01/01/2027 | estudo de vídeo do Órion | `orion-video/` | estudo de novembro e dezembro |
+| 3 | 01/01/2027 | base de conhecimento de 22/11 (fase 3D) | `docs/BASE_CONHECIMENTO.md`, agora `BASE_CONHECIMENTO_2026-11.md` | o nome ficou para a base viva nova |
+| 3 | 01/01/2027 | bíblia do canal (fundamentos de novembro) | `docs/biblia_do_canal.md` | substituída pelo REGRAS.md e pela base viva |
+| 3 | 01/01/2027 | índice da bíblia de crescimento | `docs/biblia/00_INDICE.md` | as leis e o índice dos capítulos foram para `docs/BASE_CONHECIMENTO.md`; os capítulos continuam em `docs/biblia/` |
