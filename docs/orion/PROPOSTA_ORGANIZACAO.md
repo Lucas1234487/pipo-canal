@@ -1,6 +1,19 @@
 # Proposta de organização do pipo-canal
 
-Situação: proposta, 01/01/2027. Segue o `NORTE_PARA_DUET.md` do Órion. Nada aqui foi movido: cada lote só anda com o sim do Lucas, e o Órion confere antes de juntar ao `main`.
+Situação: aprovada pelo Lucas com ajustes em 01/01/2027, às 17h52. Espera a conferência do Órion antes do lote 1. Segue o `NORTE_PARA_DUET.md`. Nada foi movido ainda.
+
+## Decisões do Lucas (01/01/2027)
+
+- Aprovado com ajustes.
+- Saem do lote 1: `pesquisa_longos_ingles/`, `REVISAO_LUCAS_2026-11-24.md`, `RESGATE_PESQUISA.md` e `MELHORIAS.md` (ou entram com os links corrigidos no mesmo lote). Escolhi tirar: ficam no lugar.
+- Entra a skill pipo-publicacao entre as que serão reescritas.
+- Cada lote entra no `main` como um merge único.
+- `orion/` e `orion-video/`: arquivar.
+- `episodios/` e `referencias/`: arquivar no lote 1.
+- Skills pipo-diretor, pipo-producao e pipo-publicacao: reescrever as três.
+- Base viva: manter o nome `docs/BASE_CONHECIMENTO.md`.
+- Ramos velhos: só listar.
+- O Órion confere o mapa e as chamadas antes do lote 1.
 
 Junto desta proposta:
 - `MAPA.md`: cada pasta e documento com situação, data e quem chama.
@@ -10,7 +23,7 @@ Junto desta proposta:
 
 A tabela da parte 3 do norte bate com o que achei nos programas. Achei mais quatro coisas que mudam a ordem dos lotes:
 
-1. **As skills pipo-diretor e pipo-producao mandam ler documentos que o norte quer arquivar.** A posse do Diretor manda ler `docs/sistema/02_GUARDRAILS.md`, seguir `03_CICLO.md` e usar `APOSENTADORIA.md`, `05_CONTINUIDADE.md`, `04_MELHORA_CONTINUA.md`, `06_CRESCIMENTO.md` e o `PLACAR.md`. A de produção cita `03_CICLO.md`, `04_FORMATO_2D.md` e os pilares M, H e C, que não existem mais. Arquivar esses documentos sem mexer nas skills deixa a skill apontando para o vazio. As skills moram na conta do Lucas, fora do repositório.
+1. **As skills pipo-diretor, pipo-producao e pipo-publicacao mandam ler documentos que o norte quer arquivar.** A posse do Diretor manda ler `docs/sistema/02_GUARDRAILS.md`, seguir `03_CICLO.md` e usar `APOSENTADORIA.md`, `05_CONTINUIDADE.md`, `04_MELHORA_CONTINUA.md`, `06_CRESCIMENTO.md` e o `PLACAR.md`. A de produção cita `03_CICLO.md`, `04_FORMATO_2D.md` e os pilares M, H e C, que não existem mais. A de publicação cita `03_CICLO.md`, `specs/G6_metricas.md`, `specs/G7_redes.md` e `fila/social/`. Arquivar esses documentos sem mexer nas skills deixa a skill apontando para o vazio. As skills moram na conta do Lucas, fora do repositório.
 2. **A rotina semanal escreve no `docs/BASE_CONHECIMENTO.md`** (passo 10, "BASE_CONHECIMENTO com data") e lê `docs/diretor/cadernos/`. Juntar as bases (lote 3) pede mudar o texto dessa rotina junto, e só o Lucas muda texto de rotina.
 3. **Dois lembretes de uma vez leem caminhos de `docs/`:** 02/01 lê `modelo_receita/CICLO_2026-12-28.md`, `PADRAO.md` e `previsao_2026-12-25.json`; 05/01 lê `docs/diretor/series/repost_gancho.md`. O lote 4 só depois dos dois, e `series/` fica onde está.
 4. **`kit/estado.py` cita o `PLACAR.md`** na lista "sob demanda" que ele grava no `ESTADO.md`. Não lê o arquivo, mas manda o Diretor ler. Arquivar o placar pede trocar essa linha, e `kit/` é do Órion.
@@ -32,18 +45,34 @@ Critério: nenhum programa, teste, skill, rotina ou texto de rotina chama. Só d
 | `docs/diretor/ciclos/` (54) | `docs/arquivo/diretor/ciclos/` | parado desde 08/12, fase dos pilares | handovers antigos, `orion/`, specs G1 e G6 (texto) |
 | `docs/diretor/briefs_0812/` | `docs/arquivo/diretor/briefs_0812/` | briefs de um dia | ninguém |
 | `docs/diretor/revisor_eua/` | `docs/arquivo/diretor/revisor_eua/` | canal para os EUA acabou | ninguém |
-| `docs/diretor/pesquisa_longos_ingles/` | `docs/arquivo/diretor/pesquisa_longos_ingles/` | idem | documentos antigos |
-| `docs/diretor/pesquisa_0812.md`, `pesquisa_1112.md`, `RESGATE_PESQUISA.md`, `REVISAO_LUCAS_2026-11-24.md`, `MELHORIAS.md` | `docs/arquivo/diretor/` | pesquisa e revisão de novembro e dezembro | documentos antigos |
+| `docs/diretor/pesquisa_0812.md`, `pesquisa_1112.md` | `docs/arquivo/diretor/` | pesquisa de dezembro | um documento antigo |
 | `docs/decisoes_pendentes.md` | `docs/arquivo/` | ele mesmo se diz histórico, 21/11 | ninguém |
 | `docs/sistema/01_ORGANOGRAMA.md`, `BRIEFING_v3.md`, `COMO_TRABALHAMOS.md` | `docs/arquivo/sistema/` | novembro, fase 3D | documentos antigos |
 | handovers de antes de 02/12 (16 arquivos) | `docs/arquivo/diretor/handovers/` | mais de 30 dias | handovers entre si |
 | `episodios/`, `referencias/` | `docs/arquivo/raiz/` | fase 3D, parados desde novembro | documentos antigos e `orion/` |
+| `orion/`, `orion-video/` | `docs/arquivo/raiz/` | Órion anterior e estudo, não instalados | `kit2d/estilos/__init__.py` (só comentário), documentos antigos, o ofício (como fonte) |
 
-Fica fora do lote 1, mesmo parado: `generos_eua/` (o `contrato_roteiro.py` a cita como reserva), `PLACAR.md`, `APOSENTADORIA.md`, `02_GUARDRAILS.md`, `03_CICLO.md`, `05_CONTINUIDADE.md` e `BRIEFING_DIRETOR.md` (as skills chamam), `orion/` e `orion-video/` (decisão do Lucas, abaixo).
+Fica fora do lote 1, mesmo parado: `generos_eua/` (o `contrato_roteiro.py` a cita como reserva), `PLACAR.md`, `APOSENTADORIA.md`, `02_GUARDRAILS.md`, `03_CICLO.md`, `05_CONTINUIDADE.md` e `BRIEFING_DIRETOR.md` (as skills chamam), e os quatro que o Lucas tirou (`pesquisa_longos_ingles/`, `REVISAO_LUCAS_2026-11-24.md`, `RESGATE_PESQUISA.md`, `MELHORIAS.md`), citados por documentos vivos.
+
+Links a corrigir no mesmo lote, no commit separado do `git mv` (só documentos; nada em `kit/`, `kit2d/`, `prompts/`, `recados/` ou `redes/`):
+
+| arquivo | cita |
+|---|---|
+| `README.md` | `orion/` |
+| `docs/sistema/00_LEIA_PRIMEIRO.md` | `01_ORGANOGRAMA.md`, `BRIEFING_v3.md`, `COMO_TRABALHAMOS.md` |
+| `docs/sistema/10_ESTILOS_VISUAIS.md` | `orion-video/` |
+| `docs/sistema/specs/G1_pesquisa.md`, `G6_metricas.md` | `docs/diretor/ciclos/` |
+| `docs/sistema/ARQUITETURA.md`, `docs/diretor/FUNCOES.md`, `APOSENTADORIA.md`, `BRIEFING_DIRETOR.md`, `docs/biblia/05_gemini.md` | `ciclos/` ou `01_ORGANOGRAMA.md` |
+| `docs/BASE_CONHECIMENTO.md`, `docs/diretor/FUNCOES.md` | `referencias/` |
+| `docs/diretor/auditoria_1212/1_consistencia.md`, `docs/diretor/ecossistema/revisao_2212/relatorio.md` | `orion/` (registros antigos: troco só o caminho) |
+
+Handovers e os próprios arquivos arquivados não são corrigidos: são registro do que foi.
+
+O comentário de `kit2d/estilos/__init__.py` que cita `orion-video/` fica como está: `kit2d/` é do Órion, e o comentário não quebra nada. Aviso no recado do lote.
 
 Handovers: `kit/estado.py` pega o último arquivo de `docs/diretor/handovers/*.md` em ordem de nome. Tirar os antigos não muda qual é o último.
 
-Desfazer: um `git revert` do commit do lote. Cada lote faz só `git mv` num commit e as correções de link em outro, como o norte pede.
+Desfazer: um `git revert -m 1` do merge do lote. Dentro do ramo, `git mv` num commit e as correções de link em outro, como o norte pede; no `main`, o lote entra como um merge único.
 
 ## Lote 2: README e LEIA_PRIMEIRO novos
 
@@ -73,14 +102,12 @@ Não agora. Espera o lembrete de 02/01, a prova dos três modelos que espera o P
 1. Lucas aprova o norte e esta proposta (ou corta itens).
 2. Lote 1, num ramo próprio, com `docs/orion/EM_USO.md` no `main` enquanto durar, fora dos horários das rotinas.
 3. Órion confere e junta. Depois lote 2, depois lote 3, um por vez.
-4. As skills pipo-diretor e pipo-producao são atualizadas antes de arquivar o que elas chamam (lotes 2 e 3).
+4. As skills pipo-diretor, pipo-producao e pipo-publicacao são reescritas para a regra atual antes de arquivar o que elas chamam (lotes 2 e 3). Eu preparo o texto novo; quem salva a skill é o Lucas.
 5. Lote 4 depois de 11/01.
 
-## Decisões do Lucas
+## Para o Órion conferir antes do lote 1
 
-1. Aprovar o norte do Órion e esta proposta, inteira ou por lote.
-2. `orion/` e `orion-video/`: arquivar em `docs/arquivo/raiz/` (recomendo) ou apagar. O ofício cita as lições do `orion/` como fonte, então arquivar é mais seguro que apagar.
-3. `episodios/` e `referencias/`: arquivar junto no lote 1 (recomendo) ou deixar.
-4. Skills pipo-diretor e pipo-producao: reescrever as duas para a regra atual (recomendo, elas ainda falam de pilares M, H e C) ou deixar como estão e manter os documentos que elas chamam no lugar.
-5. Texto da rotina semanal: manter o nome `BASE_CONHECIMENTO.md` (recomendo, não precisa mudar a rotina) ou trocar.
-6. Ramos velhos (`render/*`, `render-out/*`, `kaggle-teste`, `pc-antigo-*`, `claude/*` de sessões antigas, `orion-video`): só listar por enquanto, ou apagar os que o Órion confirmar.
+1. A tabela do lote 1 contra `CHAMADAS_POR_CAMINHO.md` e contra o que o computador que publica chama, que eu não vejo daqui.
+2. Se arquivar `orion/` afeta alguma coisa no PC novo (o norte diz que ele não está instalado lá).
+3. O nome do ramo: usei o desta sessão; posso abrir o lote 1 em `organizacao/lote-1`, como o norte pede.
+4. A data e a hora do lote 1, fora das rotinas (10h17 todo dia, sábado 22h30, domingo 21h47), com `docs/orion/EM_USO.md` no `main` enquanto durar.
