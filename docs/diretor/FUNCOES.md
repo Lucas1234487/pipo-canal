@@ -1,5 +1,7 @@
 # Funções da equipe e modelos de briefing
 
+> Situação: histórico (fase de novembro e dezembro de 2026). Vale `docs/diretor/ecossistema/REGRAS.md`; índice em `docs/sistema/00_LEIA_PRIMEIRO.md`.
+
 O Diretor contrata cada funcionário com a ferramenta Agent e um briefing escrito a partir dos modelos abaixo. Cada funcionário faz uma tarefa, entrega e se aposenta (ver APOSENTADORIA.md).
 
 Todo briefing começa com este cabeçalho, sem cortar nada:

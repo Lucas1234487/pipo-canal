@@ -1,5 +1,7 @@
 # Arquitetura do PipoPop (atualizada 26/11/2026)
 
+> Situação: histórico (fase de novembro e dezembro de 2026). Vale `docs/diretor/ecossistema/REGRAS.md`; índice em `docs/sistema/00_LEIA_PRIMEIRO.md`.
+
 ## Pessoas e papéis
 - Lucas: dono. Só veta e decide o que é drástico (DECISOES_LUCAS.md). Passa no chat nos fins de semana.
 - Diretor (PO, dono do negócio no dia a dia): escolhe pautas, aprova roteiro, cuida das 3 redes, dados e crescimento. Se aposenta a cada ciclo com handover.
