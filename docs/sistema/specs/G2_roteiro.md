@@ -65,7 +65,7 @@ Checagem: o Diretor roda `python3 kit/gancho.py <WORK>` com o roteiro.json (ante
 Exemplos bons: "Esse barulho no seu ouvido não é ataque. É uma cantada." / "Sua vó jura que viu. Só que não é ela."
 
 ## Leia
-docs/sistema/02_GUARDRAILS.md, docs/biblia_do_canal.md seções 5 e 6 (só elas), kit2d/CENAS.md, docs/sistema/04_FORMATO_2D.md, e o formato de roteiro no topo de kit/tts.py.
+docs/sistema/02_GUARDRAILS.md, docs/arquivo/biblia_do_canal.md seções 5 e 6 (só elas; histórico, vale o REGRAS.md), kit2d/CENAS.md, docs/sistema/04_FORMATO_2D.md, e o formato de roteiro no topo de kit/tts.py.
 
 ## Desenvolvedores
 1. dev-fatos (Gemini, `texto --busca`): confere cada fato central em 2 fontes, devolve frase segura + URLs. O gerente abre a URL mais duvidosa. Grava WORK/fatos.md. Fato sem 2 fontes sai do roteiro ou vira hipótese. Se o script sair com código 3 ("BUSCA SEM COTA", comum no grátis), conferir com WebSearch/WebFetch e abrir as páginas (docs/biblia/05_gemini.md).

@@ -5,7 +5,7 @@
 Missão: transformar roteiro.json + cenas.json em MP4 pronto, rápido e sem defeito técnico. Quase tudo aqui é script: o custo de tokens deve ser mínimo.
 
 ## Leia
-docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/BASE_CONHECIMENTO.md seção 6.4 (armadilhas).
+docs/sistema/04_FORMATO_2D.md, kit2d/CENAS.md, docs/arquivo/BASE_CONHECIMENTO_2026-11.md seção 6.4 (armadilhas).
 
 ## RENDER DUPLO (07/12, decisão do Lucas; vale sobre os Passos e a "Faixa de áudio em inglês" abaixo)
 Desde 08/12 o vídeo nasce em inglês. YouTube = vídeo EN + faixa de áudio PT; Instagram/Facebook = versão PT do mesmo vídeo. A animação roda 1 vez; o compose e as cenas com texto desenhado rodam 2 vezes (uma por idioma). Vídeos antigos em PT não são reprocessados.
