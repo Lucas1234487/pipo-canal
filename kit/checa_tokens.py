@@ -16,6 +16,7 @@ import json, os, sys, time, urllib.parse, urllib.request
 
 DIAS_AVISO_YT = 6          # refresh_token em modo teste vence em 7 dias
 DIAS_AVISO_META = 3
+ESCOPO_ANALYTICS = "https://www.googleapis.com/auth/yt-analytics.readonly"   # o guardrail semanal (44) lê retenção e inscritos
 
 
 def _http(url, dados=None):
@@ -64,6 +65,9 @@ def checa_youtube(caminho, http=_http, agora=None):
         return "aviso", f"sem rede para testar o YouTube ({r.get('erro_rede', '')})"
     if st != 200 or not r.get("access_token"):
         return "falha", f"YouTube: token recusado ({r.get('error', st)}): refazer o login (modo teste vence a cada 7 dias)"
+    concedido = r.get("scope")   # o Google devolve o que foi CONCEDIDO (a pessoa pode desmarcar na tela de consentimento)
+    if concedido and ESCOPO_ANALYTICS not in concedido.split():
+        return "falha", "YouTube: token sem o escopo yt-analytics.readonly (o guardrail semanal não lê a Analytics): refazer o login marcando todas as caixas"
     idade = (agora - os.path.getmtime(caminho)) / 86400
     if idade >= DIAS_AVISO_YT:
         return "aviso", f"YouTube ok, mas yt_token.json tem {idade:.1f} dias (modo teste vence em 7): renove antes"

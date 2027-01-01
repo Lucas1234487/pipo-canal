@@ -27,6 +27,14 @@ def test_youtube_ok_vencido_e_velho():
     assert ct.roda(_dir(yt={"refresh_token": "r"}), lambda u, d=None: (200, {}))[0][1] == "falha"
 
 
+def test_youtube_escopo_analytics():
+    com = lambda u, d=None: (200, {"access_token": "a", "scope": "x https://www.googleapis.com/auth/yt-analytics.readonly"})
+    sem = lambda u, d=None: (200, {"access_token": "a", "scope": "https://www.googleapis.com/auth/youtube.force-ssl"})
+    assert ct.roda(_dir(yt=YT), com)[0][1] == "ok"
+    r = ct.roda(_dir(yt=YT), sem)[0]
+    assert r[1] == "falha" and "yt-analytics.readonly" in r[2] and ct.codigo([("youtube",) + r[1:]]) == 1
+
+
 def test_meta_valido_vencido_e_perto():
     agora = 1_800_000_000
     ok = lambda u, d=None: (200, {"data": {"is_valid": True, "expires_at": agora + 40 * 86400}})
