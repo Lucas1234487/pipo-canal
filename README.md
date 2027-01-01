@@ -27,7 +27,7 @@ Canal de vídeos curtos (YouTube Shorts @pipopo.88, Instagram Reels @pipo.pop88,
 | 05_CONTINUIDADE | o canal nunca para: cadeia de fallback, trava, avisos ao Lucas |
 | 06_CRESCIMENTO | metas de monetização, detector de estagnação, carteira diária, 5 perguntas de todo vídeo |
 | 07_DADOS | tudo vira dado: por vídeo x rede x janela, análise semanal e mensal |
-| BRIEFING_v3, ARQUITETURA, COMO_TRABALHAMOS | hierarquia e funcionamento |
+| ARQUITETURA (BRIEFING_v3 e COMO_TRABALHAMOS em `docs/arquivo/sistema/`) | hierarquia e funcionamento |
 | specs/G1..G7, O1..O4, QA_claude | o como de cada papel |
 | diretor/APOSENTADORIA | passagem de bastão: contexto vazio, mas nunca burro |
 

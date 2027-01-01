@@ -21,7 +21,7 @@ O que fizemos (dados/videos.jsonl) + onde postamos (posts.jsonl) + o que acontec
 ## Memória
 - Permanente: specs, GUARDRAILS, 03..07, BASE_CONHECIMENTO.md.
 - Por papel: cadernos (~40 linhas).
-- Por ciclo: handovers (curtos), bilhetes dos agentes em docs/diretor/ciclos/.
+- Por ciclo: handovers (curtos), bilhetes dos agentes em docs/diretor/ciclos/ (os antigos estão em docs/arquivo/diretor/ciclos/).
 - Do negócio: PLACAR, EXPERIMENTOS, MELHORIAS, DECISOES_LUCAS, boletins, análises, pedidos_lucas/.
 
 ## Por que é assim

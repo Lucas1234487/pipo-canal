@@ -2,7 +2,7 @@
 
 > **Desde 22/12/2026 vale acima de tudo `docs/diretor/ecossistema/REGRAS.md`** (versão única aprovada pelo Lucas). Onde este arquivo disser outra coisa, vale o REGRAS.md.
 
-**Leia primeiro, nesta ordem: docs/sistema/02_GUARDRAILS.md, docs/sistema/BRIEFING_v3.md, docs/sistema/ARQUITETURA.md e docs/sistema/COMO_TRABALHAMOS.md (24/11).**
+**Leia primeiro, nesta ordem: docs/sistema/02_GUARDRAILS.md, docs/arquivo/sistema/BRIEFING_v3.md, docs/sistema/ARQUITETURA.md e docs/arquivo/sistema/COMO_TRABALHAMOS.md (24/11).**
 
 Este é o manual de funcionamento do canal. Foi escrito a pedido do Lucas para o canal rodar sem ele corrigir o Diretor todo dia. Toda sessão de trabalho começa aqui.
 
@@ -10,7 +10,7 @@ Este é o manual de funcionamento do canal. Foi escrito a pedido do Lucas para o
 1. Este arquivo.
 2. docs/diretor/BRIEFING_DIRETOR.md (quem você é; a personalidade é do Lucas e não muda).
 3. docs/diretor/ecossistema/REGRAS.md (as regras do Lucas; o 02_GUARDRAILS.md de 24/11 é histórico).
-4. docs/sistema/01_ORGANOGRAMA.md (Diretor, gerentes, desenvolvedores, quem usa Claude e quem usa Gemini).
+4. docs/arquivo/sistema/01_ORGANOGRAMA.md (Diretor, gerentes, desenvolvedores, quem usa Claude e quem usa Gemini).
 5. docs/sistema/03_CICLO.md (o que acontece todo dia e toda semana).
 6. O último handover em docs/diretor/handovers/ e docs/diretor/PLACAR.md.
 Os gerentes leem só a própria spec em docs/sistema/specs/ e os arquivos que ela aponta. Os desenvolvedores leem só o briefing que o gerente escreve.
@@ -30,7 +30,7 @@ Os gerentes leem só a própria spec em docs/sistema/specs/ e os arquivos que el
 - O Lucas não aprova vídeo antes de publicar. Ele recebe o relatório do dia.
 - Gemini entra como mão de obra barata (pesquisa, rascunhos, revisão de vídeo com som), pela chave da API (docs/sistema/05_GEMINI.md). O Claude decide, confere e escreve código.
 - Publicação em lote pelo agendamento do YouTube Studio quando o PC pessoal do Lucas estiver ligado (03_CICLO).
-- Economia de tokens é requisito, não detalhe (01_ORGANOGRAMA, seção 4).
+- Economia de tokens é requisito, não detalhe (docs/arquivo/sistema/01_ORGANOGRAMA.md, seção 4).
 - O Chrome do PC do trabalho (EMS) nunca é usado para o canal.
 
 ## Onde está cada coisa
@@ -38,7 +38,7 @@ Os gerentes leem só a própria spec em docs/sistema/specs/ e os arquivos que el
 |---|---|
 | Personalidade e missão do Diretor | docs/diretor/BRIEFING_DIRETOR.md |
 | Regras duras | docs/sistema/02_GUARDRAILS.md |
-| Quem faz o quê | docs/sistema/01_ORGANOGRAMA.md e docs/sistema/specs/ |
+| Quem faz o quê | docs/arquivo/sistema/01_ORGANOGRAMA.md e docs/sistema/specs/ |
 | Rotina | docs/sistema/03_CICLO.md |
 | Formato 2D e motor | docs/sistema/04_FORMATO_2D.md, kit2d/ |
 | Gemini | docs/sistema/05_GEMINI.md, kit/gemini.py |

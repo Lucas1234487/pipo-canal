@@ -32,14 +32,14 @@ Conferido nas rotinas agendadas em 22/12, 07:30 BRT:
 
 ### 1.4 Docs que os agentes ainda leem e contradizem as regras (~25)
 - Tema proibido: `02_GUARDRAILS.md:18`, `BRIEFING_DIRETOR.md:60`, `FUNCOES.md:21`, `nucleo.md:18,58`, `G2_roteiro.md:148`, `juiz.md:71`, `juiz_longo.md:33`, `arco_pipo.md:25`, a skill `pipo-diretor` e a skill `pipo-publicacao`, que manda não responder comentário de tema proibido.
-- 3 pilares por dia e grade C/M/H: `02_GUARDRAILS.md:6`, `03_CICLO.md`, `BRIEFING_v3.md:33`, `06_CRESCIMENTO.md:30`, as skills.
+- 3 pilares por dia e grade C/M/H: `02_GUARDRAILS.md:6`, `03_CICLO.md`, `docs/arquivo/sistema/BRIEFING_v3.md:33`, `06_CRESCIMENTO.md:30`, as skills.
 - Canal em inglês e narrador fixo EN: `nucleo.md` I1 a I5, `roteiro/README.md`, `decupagem.md`, `textos_por_rede.md`, `nucleo_longo.md` LX3 e LT1, espinhas, índices de cartões, specs G1, G2, G3 e G5, o cabeçalho do `ESTADO.md` (gerado por `kit/estado.py`).
-- Imagem só CC0: `02_GUARDRAILS.md:22`, `BRIEFING_v3.md:37`, `nucleo_longo.md` LM1 e LM2, `juiz_longo.md:27`, `QA_claude.md:12`.
+- Imagem só CC0: `02_GUARDRAILS.md:22`, `docs/arquivo/sistema/BRIEFING_v3.md:37`, `nucleo_longo.md` LM1 e LM2, `juiz_longo.md:27`, `QA_claude.md:12`.
 - Corte "ganha loop e gesto final" e "abertura própria": `longos/cortes.md:16,31`, `juiz_longo.md:46`, dois cartões de longo. O prompt de produção manda ler o `cortes.md`.
 - Longo antigo (1 por semana, 6 a 9 min, tipos L-LISTA/L-ENSAIO): `nucleo_longo.md`, `espinha_longo.md`. Não existe espinha para dark, animação séria, 3D nem curta.
 - Terror: desligado em `nucleo.md`, `nucleo_longo.md` LT2, `roteiro/README.md` e 3 cartões; permitido em `08_HISTORIAS_E_VISUAL.md` e `09_BANCO_DE_PAUTAS.md`; R66 fala em "Pipo no estilo terror". Vira a P2.
 - Publicação: o prompt de produção (21/12) manda YouTube e IG/FB pelo Buffer; as suas decisões de 15 e 18/12 (`PAUTAS.md`, `05_CONTINUIDADE.md`, `ESTADO.md`) mandam YouTube pela API local e IG pela API da Meta, com o Buffer de reserva. Vira a P12.
-- Gasto: `semanal.md:23`, `BRIEFING_DIRETOR.md:26` e `decisoes_pendentes.md` ainda falam em "pago com prova nos números".
+- Gasto: `semanal.md:23`, `BRIEFING_DIRETOR.md:26` e `docs/arquivo/decisoes_pendentes.md` ainda falam em "pago com prova nos números".
 
 ### 1.5 Ganchos dos vídeos (primeiros segundos)
 As regras de gancho se contradizem entre si: o quadro 0 pede rosto com emoção (`nucleo.md` G1), objeto grande com a Pipo reagindo (`nucleo_longo.md` LA2) ou a cena mais estranha (AN1); o pico ou a virada cai entre 9 e 18 s numa espinha e até 10 s em outra; "nunca abre com número" versus motores de gancho com "número chocante"; no longo, a promessa até 0:10 versus cold open até 0:20. O `kit/gancho.py` só reconhece os pilares C, M e H e os longos LH, LC e LK; cortes e extras caem em regra de pilar que não existe mais. E nenhum doc de gancho conta com o "tum, pim" no 1º segundo nem diz como mostrar um viral (fofoca, meme) sem imagem de pessoa real.

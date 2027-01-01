@@ -350,7 +350,7 @@ Regras de voz
 
 ### 8.2 Licença da voz (verificado na web em 21/11/2026)
 Os termos de produto da Microsoft dão direito de uso comercial do áudio das vozes neurais prontas SOMENTE a clientes do nível PAGO do Azure Speech. Moderadores da Microsoft confirmaram que o nível gratuito F0 é para avaliação e NÃO dá esse direito. O relatório 14 estava errado nesse ponto; o 12 estava certo. O edge-tts (endpoint não oficial do Edge) também não tem licença comercial.
-Regra: prototipar no edge-tts; publicar com Azure Speech pago (S0 ou pague pelo uso). As vozes são as mesmas, então a troca é uma linha no código (função sintetizar com dois backends). O volume do canal (cerca de 150 a 250 mil caracteres por mês somando PT e EN) custa poucos dólares por mês na tabela de vozes neurais padrão; confirmar o preço na criação da conta. [DECISÃO PENDENTE: contratar Azure pago. Ver decisoes_pendentes.md, item 2.]
+Regra: prototipar no edge-tts; publicar com Azure Speech pago (S0 ou pague pelo uso). As vozes são as mesmas, então a troca é uma linha no código (função sintetizar com dois backends). O volume do canal (cerca de 150 a 250 mil caracteres por mês somando PT e EN) custa poucos dólares por mês na tabela de vozes neurais padrão; confirmar o preço na criação da conta. [DECISÃO PENDENTE: contratar Azure pago. Ver docs/arquivo/decisoes_pendentes.md, item 2.]
 
 ### 8.3 Trilha e efeitos
 - 100% áudio original: efeitos e trilhas gerados por código (/home/claude/canal/pesquisa/vozes/sfx_procedural.py) mais acervo CC0 baixado uma vez (Kenney, Freesound só CC0, Sonniss GDC). Todo arquivo de terceiros entra em acervo/manifesto.csv (arquivo, origem, licença, data). Nunca baixar som na hora.
@@ -418,7 +418,7 @@ Reserva: manter sempre 2 vídeos evergreen prontos por idioma para cobrir um dia
 
 ## 10. Idiomas
 
-[DECISÃO PENDENTE: arquitetura de idiomas. Ver decisoes_pendentes.md, item 1. Padrão até decidir:]
+[DECISÃO PENDENTE: arquitetura de idiomas. Ver docs/arquivo/decisoes_pendentes.md, item 1. Padrão até decidir:]
 - YouTube PT: canal Pipo, vídeo com áudio PT e legenda PT queimada.
 - YouTube EN: canal separado (Pipo EN), vídeo com áudio EN e legenda EN queimada. Motivo: legenda queimada é obrigatória (7.1), e um canal único com faixa de áudio EN mostraria legenda em português para o americano.
 - Instagram: só o perfil PT na fase 1. Perfil EN avaliado em 60 dias.
@@ -646,6 +646,6 @@ As personas 09 (Davi) e 10 (Renata) funcionam como revisoras rápidas do roteiro
 
 ### 16.4 Tarefas manuais do Lucas (mínimas)
 - Fixar o comentário do canal (1 min por vídeo, texto pronto).
-- Responder as pendências de decisoes_pendentes.md.
+- Responder as pendências de docs/arquivo/decisoes_pendentes.md.
 - Ouvir as vozes uma vez (10 min).
 - Vetar séries, se quiser.
