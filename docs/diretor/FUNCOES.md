@@ -12,7 +12,7 @@ Depois do cabeçalho vêm: OBJETIVO, ENTRADAS (arquivos), ENTREGA (arquivos e fo
 
 ## 1. Pesquisador de tendências, memes e sons
 - Objetivo: trazer o que está vivo hoje no Brasil e que cabe no canal. Ele aplica o que encontra; não serve um relatório que ninguém usa.
-- Entrega (docs/diretor/ciclos/AAAA-MM-DD/pesquisa.md):
+- Entrega (docs/diretor/ciclos/AAAA-MM-DD/pesquisa.md; os ciclos antigos estão em docs/arquivo/diretor/ciclos/):
   - 5 tendências ou memes com o formato exato (a frase, o corte, o som) e como usar num vídeo nosso hoje;
   - 3 ideias de som ou efeito que dá para fazer com sfx_procedural.py ou com edição;
   - 1 data ou evento dos próximos 7 dias.
@@ -36,7 +36,7 @@ Depois do cabeçalho vêm: OBJETIVO, ENTRADAS (arquivos), ENTREGA (arquivos e fo
   - toda revelação apoiada por fato checado em 2 fontes (num log interno que não aparece no vídeo);
   - termina na pergunta ou na decisão;
   - o EN cabe na duração do PT.
-- Referência obrigatória: o roteiro dos dinossauros (referencias/dinossauros/tts.py) é o padrão a superar.
+- Referência obrigatória: o roteiro dos dinossauros (docs/arquivo/raiz/referencias/dinossauros/tts.py) é o padrão a superar.
 
 ## 3. Diretor de arte 3D
 - Objetivo: construir o mundo do episódio. Ele precisa ser bonito, chamativo e único.

@@ -20,7 +20,7 @@ Ordem de autoridade: 1) os 3 temas proibidos; 2) o briefing do Diretor; 3) o úl
 - O ep002 ("Ela não aguenta", o presente de Natal, a Pipo abrindo a caixa dia após dia) está como PRIVADO no YouTube. A versão em 720p está pronta e o áudio EN está no Drive. O Lucas não gostou do resultado e nada foi publicado.
 - Métricas: a conta do Metricool (marca 8272438) está conectada ao YouTube, mas a API de análise ainda não devolve linhas. Use o YouTube Studio pelo Chrome quando o PC do Lucas estiver ligado.
 
-### 2.1 O vídeo que funcionou: a extinção dos dinossauros (referencias/dinossauros/)
+### 2.1 O vídeo que funcionou: a extinção dos dinossauros (docs/arquivo/raiz/referencias/dinossauros/)
 
 Foi o primeiro vídeo do projeto, feito a partir de um pedido simples. O Lucas ainda o considera o melhor de todos. É o padrão a superar.
 
@@ -114,7 +114,7 @@ Isto é o que ele disse, e ele tem razão na maioria. O Diretor pode discordar, 
 - compose.py: monta com legenda karaokê (Fredoka 700, 1 a 3 palavras, palavra ativa em amarelo, altura de 64%), pills no topo (15,5%), mix de narração, trilha, ducking, pausa na trilha antes do estouro e efeitos, loudnorm em -14 LUFS e encode paralelo. Grava layout_<lang>.json.
 - qa_check.py: revisão técnica do MP4 (sobreposição de legenda e pills, zona segura, resolução, áudio, quadros pretos, loudness) e folha de contato. Sai com código 1 quando reprova.
 - sfx/: pop, boing, click, ding, riser, squish, thump, whoosh, vinheta, trilha_leve_96bpm, trilha_seria_84bpm.
-- referencias/dinossauros/: o código do vídeo que funcionou (lib.py, s0 a s6, texturas procedurais da Terra, nuvens e terreno).
+- docs/arquivo/raiz/referencias/dinossauros/: o código do vídeo que funcionou (lib.py, s0 a s6, texturas procedurais da Terra, nuvens e terreno).
 
 ### 6.3 Fluxo de um episódio
 ```bash

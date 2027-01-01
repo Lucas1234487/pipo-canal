@@ -3,7 +3,7 @@
 Escrito em 02/12/2026. Complementa docs/sistema/05_GEMINI.md (acesso e tarefas), que continua valendo.
 
 ## O sintoma
-- Desde 26/11 o `kit/gemini.py texto --busca` dá 429 em todos os modelos Flash 3.x (docs/diretor/ciclos/2026-11-26/g1_err.txt).
+- Desde 26/11 o `kit/gemini.py texto --busca` dá 429 em todos os modelos Flash 3.x (docs/arquivo/diretor/ciclos/2026-11-26/g1_err.txt).
 - Handovers 0014, 0015 e 0017: sem busca, o gemini-2.5-flash funciona (plateia, pronúncia, comparação, rascunhos). Com busca, 429 o dia todo.
 - Os Pro (4 Argon, Carbon, Neon, 3.1 Pro) estão em 429 desde 24/11 porque a chave está no nível grátis.
 

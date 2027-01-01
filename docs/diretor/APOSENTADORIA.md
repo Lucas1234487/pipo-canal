@@ -11,7 +11,7 @@ Contexto cheio deixa qualquer um burro: ele esquece regra, repete erro e confund
   - o que ficou pendente;
   - o que deu errado e como resolveu;
   - o que faria diferente.
-- O Diretor guarda os bilhetes em docs/diretor/ciclos/AAAA-MM-DD/bilhetes.md.
+- O Diretor guarda os bilhetes em docs/diretor/ciclos/AAAA-MM-DD/bilhetes.md (os ciclos antigos estão em docs/arquivo/diretor/ciclos/).
 
 ## Diretor
 - Ele se aposenta ao fim de cada ciclo: uma sessão de produção, ou um dia. Também se aposenta antes do fim se perceber que o contexto pesou (conversa longa, muitas imagens lidas, começou a esquecer regras). Nesse caso, termina a tarefa em andamento, escreve o handover e encerra.

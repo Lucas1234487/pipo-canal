@@ -22,7 +22,7 @@ Se o script sair com código 3 ("BUSCA SEM COTA"), o dev-tendências faz a mesma
 ## Modo semanal (domingo)
 Desenvolvedores Gemini (com --busca): dev-tendências (semana e 4 semanas à frente), dev-concorrentes (3 canais de Shorts em PT/EN crescendo agora no nosso nicho: o que fazem no primeiro segundo, duração, pergunta final, números), dev-temas (20 temas de curiosidade do cotidiano adulto com ângulo novo e destinatário), dev-banco (10 pautas para dados/banco_pautas.jsonl, pelo menos 2 de família nova ou cruzada, cada uma com a prova pública de que o tema prende). O gerente filtra pelos guardrails e pelo filtro de atenção (09 §3), reabastece PAUTAS.md (M e C-COTIDIANO) e o banco (H e C).
 
-## Entrega (ao Diretor, até 15 linhas + arquivo docs/diretor/ciclos/AAAA-MM-DD/pesquisa.md)
+## Entrega (ao Diretor, até 15 linhas + arquivo docs/diretor/ciclos/AAAA-MM-DD/pesquisa.md; os antigos estão em docs/arquivo/diretor/ciclos/)
 5 pautas, cada uma com: tipo (A cotidiano/humor ou B curiosidade), título de trabalho, gancho do quadro 1 (imagem + frase de até 11 palavras), o que está em jogo, a revelação, a pergunta final com lado, o comentário exato que alguém faria, para quem a pessoa mandaria, nota de 1 a 5 em "mandável", e as fontes.
 
 ## Aceite
