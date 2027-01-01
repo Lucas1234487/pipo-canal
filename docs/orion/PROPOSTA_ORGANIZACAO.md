@@ -133,3 +133,15 @@ Tabela do lote 1 conferida: nenhum programa depende dos alvos. Pedidos dele já 
 2. Se arquivar `orion/` afeta alguma coisa no PC novo (o norte diz que ele não está instalado lá).
 3. O nome do ramo: usei o desta sessão; posso abrir o lote 1 em `organizacao/lote-1`, como o norte pede.
 4. A data e a hora do lote 1, fora das rotinas (10h17 todo dia, sábado 22h30, domingo 21h47), com `docs/orion/EM_USO.md` no `main` enquanto durar.
+
+## Lote 1 feito, esperando a conferência (01/01/2027, 18h)
+
+O Lucas pediu o lote 1 no mesmo dia, sem `orion/`. Está no ramo `organizacao/lote-1`, ainda não juntado ao `main`.
+
+- `main`: só o `docs/orion/EM_USO.md` (dda73bb).
+- `a06acc4`: só `git mv` para `docs/arquivo/` (321 arquivos) e o `docs/arquivo/LEIA.md`.
+- `508ead8`: só links, em 15 documentos. Incluí os quatro que o Órion apontou e mais três que a busca achou (`README.md`, `BRIEFING_DIRETOR.md`, `00_LEIA_PRIMEIRO.md`).
+- `f21b3fc`: apaga o `EM_USO.md`, para ele sair no merge.
+- Ficou de fora: `orion/` (espera saber do PC antigo) e o comentário de `kit2d/estilos/__init__.py` que cita `orion-video/`, porque `kit2d/` não se toca neste lote.
+- Conferido: `kit/testes/` igual antes e depois (337 passaram, 1 erro de coleta por falta do cairo nos dois); `kit/estado.py`, `kit/calendario.py --dias 7` e `kit/tem_trabalho.py` com saída igual (sem clone da `fila`, com pasta vazia); nenhum caminho antigo fora de `docs/arquivo/`, dos handovers e de `docs/orion/`.
+- Juntar: um merge único (`git merge --no-ff organizacao/lote-1`). Desfazer: `git revert -m 1` do merge.
