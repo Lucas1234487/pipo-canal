@@ -30,3 +30,4 @@ Arquivo morto da lista brasileira: ../cartoes_br/.
 | could-you-survive | Could you survive...? | C, H | o amigo que se acha durão |
 | spot-the-clue | Spot the clue (cozy whodunit, 2 partes) | H, C | o amigo que se acha detetive |
 | logic-puzzle | Logic puzzle (gut answer is wrong) | C, H | o amigo que se acha bom de lógica |
+| personagem-fixo | Personagem fixo com mistério por episódio (série BR, jan/2027) | C, H | quem tem "um desses" na vida (o vizinho, o colega do ônibus, o amigo da padaria) |

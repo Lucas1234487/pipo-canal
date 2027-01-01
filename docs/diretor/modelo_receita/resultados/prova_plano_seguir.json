@@ -1,0 +1,31 @@
+{
+ "alvo": "seguir",
+ "contas": {
+  "CatBoost que escolhe": 1,
+  "LightGBM que ordena (xendcg)": 1,
+  "LightGBM": 1,
+  "regressao logistica (escolha entre 6)": 1
+ },
+ "desvio": {
+  "CatBoost que escolhe": 0.9215342237155558,
+  "LightGBM": 0.9700438748644145,
+  "LightGBM que ordena (xendcg)": 0.9225197160735644,
+  "regressao logistica (escolha entre 6)": 0.7483723703262259
+ },
+ "esperado": {
+  "acerto": 0.6800499531689042,
+  "topo": 0.3691070871058383,
+  "nossa": 0.6709546539379475,
+  "erro": 0.0028734677625362227
+ },
+ "sozinhas": {
+  "CatBoost que escolhe": 0.6778,
+  "LightGBM": 0.6755,
+  "LightGBM que ordena (xendcg)": 0.676,
+  "LDA": 0.6718,
+  "regressao logistica (escolha entre 6)": 0.6704,
+  "logistica com curvas": 0.6689,
+  "nucleo por ondas aleatorias": 0.666,
+  "XGBoost que ordena": 0.6734
+ }
+}

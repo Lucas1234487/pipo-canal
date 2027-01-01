@@ -1,0 +1,119 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "pitch": "-2Hz",
+ "lead": 0.15,
+ "trim": true,
+ "trim_tail": 0.1,
+ "lang": "pt",
+ "pilar": "T1",
+ "serie": "personagens fixos (aposta 1)",
+ "personagem": "Dona Celma",
+ "episodio": "C1",
+ "titulo_episodio": "A síndica proibiu água",
+ "narrador": "Caio, 24 anos, morador novo do 203 (voz fixa nos 4 episódios da Dona Celma)",
+ "tema": "Garrafa PET cheia de água no parapeito, no sol, vira lente e faz a almofada fumaçar; a síndica tinha proibido antes.",
+ "bíblia": "docs/diretor/series/personagens_fixos.md",
+ "contrato": {
+  "genero": "personagem-fixo",
+  "modificador": "nenhum",
+  "pra_quem_manda": "quem tem uma síndica implicante no prédio e quem deixa garrafa d'água no carro ou na janela",
+  "pedido_pipo": "a Pipo (adesivo na prancheta) vira o rosto para a câmera quando a síndica aparece na porta; sem fala e sem pedido",
+  "detalhe_rever": "a etiqueta de inspeção do extintor tem a data de amanhã; a Dona Celma já está na porta antes da campainha"
+ },
+ "pauta": {
+  "tema": "garrafa de água no sol pode pegar fogo (efeito lente)",
+  "genero": "personagem-fixo",
+  "tendencia": {
+   "fonte": "alertas de bombeiros que voltam a cada onda de calor (CBS News; Observador, 07/06/2019; reportagens brasileiras de nov/2026 sobre garrafa no banco do carro)",
+   "sinal": "o alerta circula todo verão e janeiro é pleno verão no Brasil"
+  },
+  "atencao": {
+   "aposta": 2,
+   "provado": 2,
+   "nome": 1,
+   "bar": 2,
+   "virada": 2
+  },
+  "prova_crenca": {
+   "tipo": "crença",
+   "numero": "não medido",
+   "fonte": "a crença é 'garrafa de água é inofensiva'; o alerta dos bombeiros existe porque ela é comum"
+  }
+ },
+ "story_loop": [
+  {
+   "em_jogo": "a almofada (e o apartamento) do Caio",
+   "grande_pergunta": "por que a síndica proibiu água na janela?",
+   "finta": "parece implicância da síndica",
+   "novo_gancho": "a garrafa vira lupa",
+   "ate_s": 28
+  },
+  {
+   "em_jogo": "quem é a Dona Celma",
+   "grande_pergunta": "como ela sabia antes?",
+   "finta": "ela só leu sobre isso",
+   "novo_gancho": "ela estava na porta antes da campainha, e o extintor tem a data de amanhã",
+   "ate_s": 52
+  }
+ ],
+ "elenco_fixo": {
+  "dona_celma": "ficha visual em personagens_fixos.md §3: coque lilás #B9A7C9 de 1,3x a cabeça, cardigã mostarda, prancheta transparente, óculos vermelhos na corrente; hoje o objeto espetado no coque é um lápis (e dele sai o extintor pequeno no fim)",
+  "caio": "24 anos, camiseta cinza, cabelo curto, trabalha em casa; ironia leve, um pouco medroso dela"
+ },
+ "pipo": "adesivo minúsculo na prancheta da Dona Celma: aparece no corredor (5 a 12 s) e na porta, no fim, quando vira o rosto para a câmera (tum-pim). Correção do Diretor: no texto do roteirista a reação era na fumaça, mas a síndica não está no apartamento nessa hora (a prancheta não estaria em cena)",
+ "lines": [
+  {
+   "text": "A síndica do meu prédio proibiu água.",
+   "pause": 0.2,
+   "shot": "QUADRO 0 (sem som entende): celular em primeiro plano com a notificação do grupo 'Síndica: PROIBIDO garrafa de água na janela.'; atrás, no parapeito do 203, uma garrafa PET cheia brilhando de sol e um pontinho de luz na almofada; Caio revirando os olhos"
+  },
+  {
+   "text": "E às duas da tarde a minha almofada começou a fumaçar.",
+   "pause": 0.2,
+   "shot": "corte seco: fio de fumaça subindo da almofada no sofá perto da janela; relógio de parede 14:00"
+  },
+  {
+   "text": "Essa é a Dona Celma. Síndica. O coque é assim mesmo, ninguém pergunta.",
+   "pause": 0.2,
+   "shot": "flashback de manhã, corredor do 2º andar: Dona Celma passa DE LADO pela porta por causa do coque (o coque nunca atravessa o batente); prancheta debaixo do braço com a Pipo adesivo"
+  },
+  {
+   "text": "Eu achei que era implicância. Deixei a garrafa lá. Por pirraça.",
+   "pause": 0.2,
+   "shot": "Caio põe a garrafa no parapeito de propósito, olhando para a porta"
+  },
+  {
+   "text": "Só que garrafa cheia de água, no sol, vira lupa.",
+   "pause": 0.2,
+   "shot": "sol batendo na garrafa; raios finos desenhados atravessando a água e se juntando num ponto na almofada"
+  },
+  {
+   "text": "Ela junta a luz num ponto só. E esse ponto esquenta até queimar tecido.",
+   "pause": 0.2,
+   "shot": "close no ponto de luz escurecendo o tecido; fumaça fina subindo"
+  },
+  {
+   "text": "Bombeiros nos Estados Unidos queimaram papel com uma garrafinha dessas, só pra provar.",
+   "pause": 0.2,
+   "shot": "Caio joga a garrafa para longe do parapeito e abana a fumaça; inserto pequeno: garrafa sobre folha de papel que escurece (ilustração, sem passo a passo)"
+  },
+  {
+   "text": "A pergunta é: como ela sabia? Ela estava na porta antes de eu ouvir a campainha.",
+   "pause": 0.0,
+   "shot": "campainha; Dona Celma na porta, de lado, tira do coque um extintor pequeno e entrega sem dizer nada; na prancheta debaixo do braço dela, a Pipo adesivo minúsculo vira o rosto para a câmera (tum-pim); close na etiqueta de inspeção com a data de amanhã; ela vai embora de lado. Último quadro: o celular do Caio na mesa com o grupo aberto, igual ao quadro 0 (emenda)"
+  }
+ ],
+ "loop": "o último quadro é o celular com a mensagem da síndica, o mesmo do quadro 0; '...antes de eu ouvir a campainha.' emenda em 'A síndica do meu prédio proibiu água.'",
+ "capas": {
+  "A": "NÃO DEIXA NA JANELA",
+  "B": "Garrafa d'água pode pegar fogo?",
+  "uso": "semana 1: A no Instagram, B no YouTube"
+ },
+ "estampa": "a garrafa PET no parapeito com o raio de luz virando um ponto, silhueta do coque ao fundo; texto 'NÃO DEIXA NA JANELA'",
+ "fatos": "fatos.md (2 fontes)",
+ "duracao_alvo_s": [
+  45,
+  55
+ ]
+}

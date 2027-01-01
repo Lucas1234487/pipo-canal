@@ -1,0 +1,18 @@
+# Personagem fixo com mistério por episódio (série própria, janeiro de 2027)
+- pilares: C, H (o calendário usa a vaga T1; a coluna existe por compatibilidade com kit/contrato_roteiro.py)
+- promessa: "Esse personagem de novo, e hoje a regra absurda dele tem um motivo real."
+- pra quem manda: o vizinho, o colega de ônibus ou o amigo da padaria que tem "uma Dona Celma" na vida (o "é igualzinho a fulano")
+- bíblia: docs/diretor/series/personagens_fixos.md (personagens, fichas visuais, vozes, 12 episódios)
+- motores de lacuna: proibição absurda, detalhe impossível na virada, mistério sobre QUEM é o personagem (nunca sobre o episódio)
+- ganchos-modelo:
+  - "A síndica do meu prédio proibiu água."
+  - "O cobrador do 7 arrancou o celular da mão de uma moça."
+  - "Um francês entrou na padaria e pediu pão francês."
+- virada típica (4 a 5 s): o detalhe que torna impossível sair ("E às duas da tarde a minha almofada começou a fumaçar.")
+- resposta: o fato verdadeiro, com 2 fontes, explica a regra absurda (~40 a 48 s)
+- final: a ponta sobre o personagem (3 a 5 s), sem cena final; o último quadro emenda no 1º (loop suave)
+- legenda: pergunta ABC sobre o personagem + "Personagens fictícios. O fato é real." (pergunta na legenda, nunca falada como pedido)
+- como vira H: o próprio episódio (45 a 55 s, narrador em 1ª pessoa)
+- Pipo: objeto pequeno e fixo do cenário do personagem (ficha), reage uma vez com tum-pim; nunca resolve nada
+- proibido: "parte 2" ou mistério que atravessa episódios; personagem-título falando mais que 3 palavras (Celma, Jurema); fonte única; passo a passo de fogo, gás ou explosão; copiar traço de personagem alheio
+- exemplo de pauta: C1 "A síndica proibiu água" (garrafa na janela vira lente)

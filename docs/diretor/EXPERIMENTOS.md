@@ -1,4 +1,5 @@
 # Experimentos (o Diretor abre até 2 por dia; checa na data)
+> 01/01/2027 (Lucas: "gosto de todas as ideias", "aprovo o calendario"): de 04 a 31/01/2027 o limite de 2 (e o "só 2 por vez" de 12/12) fica suspenso para os testes do calendário de janeiro, que seguem a regra dele: nunca dois testes que medem a mesma coisa no mesmo período, braços equilibrados, critério escrito antes. Tabela no fim deste arquivo. REGRAS.md §12; literal em pedidos_lucas/2027-01-01_calendario_janeiro.md.
 Desde 02/12 (ciclo 06): a conta de E1, E3, E4 e E5 sai de `python3 kit/julgar.py <E> <csv>` (formato do CSV no cabeçalho do script). Sem dados no período, anote o que falta e a data.
 | Data | Hipótese | Vídeos | Medir | Checar em | Resultado | O que muda |
 |---|---|---|---|---|---|---|
@@ -40,3 +41,25 @@ A virada para o inglês (08/12) troca idioma, público e grade de uma vez. Nenhu
 - E8 (pauta do banco BR): encerrado com 03 a 06/12, banco BR apagado em 07/12. Ler por família só como referência para os cartões EUA.
 - E6 e E7 (série e remake): desenhados para o canal PT; arquivados. Se o Lucas quiser, voltam como hipóteses do canal EN depois do teste de horário.
 - O que passar vale para o canal EN só como hipótese a confirmar: os primeiros 14 dias EN são o teste de horário (03_CICLO) e servem de nova base.
+
+## Calendário de testes de janeiro de 2027 (aprovado pelo Lucas em 01/01/2027; critério escrito antes, copiado de CALENDARIO_2027-01.md §3)
+Base do canal (síntese de 01/01): YouTube ~1.100 views/short no 1º dia; IG teto ~1.547 de alcance, envios 0,3/mil, pulo 3 s mediana 31%; TikTok 200 a 500; Facebook ~230 com picos de 5 mil. Leitura pelo grupo, nunca por 1 vídeo.
+| Data | Hipótese | Vídeos | Medir | Checar em | Resultado | O que muda |
+|---|---|---|---|---|---|---|
+| 01/01 | A1 (aposta 1): personagem fixo próprio, com mistério pequeno por episódio, quebra o teto de distribuição | 12 episódios na vaga T1, 04 a 15/01 (Dona Celma, Brito, Jurema, 4 cada; bíblia em series/personagens_fixos.md); 16 e 17/01 reserva | alcance IG, envios/mil, comentários/mil, pulo 3 s; views 1º dia YT | 1º dia de cada ep; decisão 18/01 | | personagem vence se 2 de 4 eps passam de 3.000 de alcance IG ou 3.000 views YT no 1º dia, ou envios > 1/mil: ganha 1 episódio por dia até 31/01 (vaga T1). Nenhum vence: volta à aposta 2 pura |
+| 01/01 | A2 (aposta 2): capa de aviso curto (A) reduz o pulo de 3 s contra a capa de hoje (B) | 5 pares A/B na vaga T2, 04 a 13/01 (par 6 A em 14/01 fica fora da conta); rede de estreia alterna por par | pulo 3 s IG; "escolheram assistir" YT | 15/01 | | A vence se pulo <= 27% em 4 de 5 pares: capa A vira padrão |
+| 01/01 | A3 (aposta 3): o vencedor do Trial Reel prevê o vencedor publicado | aberturas de cada episódio da A1 como teste no IG; Lucas promove a melhor em 24 h | vencedora do teste x desempenho publicado | 18/01 | | vira rotina se a vencedora do teste vence na publicação em 3 de 4 casos |
+| 01/01 | A4 (aposta 4): dobrar o que pega | regra diária, qualquer vídeo | views 1º dia | diário | | > 3x a mediana da rede no 1º dia: continuação ou variação em até 24 h, na vaga de reserva ou no lugar de short normal, nunca no lugar de braço de teste |
+| 01/01 | D1: semear a 1ª hora no canal de WhatsApp PipoPop sobe o 1º dia | T1 e T2 alternados por dia (coluna D1 dos avals), a partir do dia em que o Lucas criar o canal | views/alcance 1ª hora e 1º dia, envios/mil | 18/01 (16 vídeos; sem canal até 03/01, o julgamento anda 14 dias) | | semeado com mediana do 1º dia >= 1,5x e ganho que continua depois da 1ª hora: fica |
+| 01/01 | D3: Kwai e Facebook nativo com o mesmo arquivo trazem views a custo quase zero | Kwai 2 por dia à mão, 04 a 17/01 (28 vídeos); FB pelo Metricool 12:07/15:07 | mediana de views Kwai; temas com pico no FB | 18/01 | | Kwai continua se mediana > ~300 ou 1 vídeo > 10 mil |
+| 01/01 | D4: tradução automática da Meta para espanhol sobe o alcance no IG | metade dos reels de teste de 04 a 17/01, sorteio semente 20270101 (T1: C2, C3, B3, B4, J1, J4 e 17/01; T2: pares 1 e 3 inteiros, 15, 16 e 17/01) | alcance, % de público fora do BR | 18/01 | | >= 1,3x alcance ou >= 20% de fora sem queda no BR: fica |
+| 01/01 | D5: SEO de busca (termo no título, 1ª frase e tela) rende cauda longa | 10 vídeos de busca x 10 normais, de 25/01 | views em 30 dias, % de busca | 30 dias após o último (março) | | >= 1,5x e >= 15% de busca |
+| 01/01 | D2: collab com criador maior traz seguidores | 6 collabs (contatos em janeiro, publicação em fevereiro) | seguidores em 48 h, alcance | 7 dias após a 6ª (fim de fev) | | média >= 300 seguidores ou 1 post > 20 mil; média < 100, parar |
+| 01/01 | F1: "O Brasileiro em seu habitat" (documentário de natureza) | 4 vídeos, vaga T2, 18 a 24/01 | views YT / alcance IG 1º dia, envios/mil, comentários marcando amigo | 25/01 | | vence se 2 de 4 passam de 3.000 no 1º dia ou envios > 1/mil |
+| 01/01 | F2: narração de TV em situação banal | 4 vídeos, vaga T2, 19 a 25/01 | igual F1 + retenção até o fim e pulo 3 s | 26/01 (ep 4 sai 25/01) | | igual F1 |
+| 01/01 | F3: mistério com pista escondida em loop | 6 shorts, vaga T3, 22 a 27/01 | % visualizado YT (> 100% = replay), comentários/mil | 28/01 | | 2 de 6 acima de 3x a mediana ou comentários/mil >= 3x a mediana dos últimos 30 dias |
+| 01/01 | F4: simulador/HUD de jogo no cotidiano | 4 vídeos, vaga T2, 26 a 29/01 | critério comum + pulo 3 s e salvos | 30/01 | | 2 de 4 passam de 3.000 no 1º dia ou envios > 1/mil |
+| 01/01 | P1: vídeo que responde comentário | 4 vídeos (T3 28/01; T2 30 e 31/01; 4º a definir) | alcance, seguidores, comentários no vídeo seguinte, salvos/mil | 01/02 | | 2 de 4 >= 2x a mediana de comentários |
+| 01/01 | P2: frase "manda pra quem..." na legenda sobe envios | 10 shorts do vencedor da A1 na T1, 19 a 31/01 (5 com, 5 sem) | envios/mil | 01/02 | | com frase >= +25% de envios/mil sobre sem frase |
+| 01/01 | PL1: oferta de animação sob encomenda | página até 10/01, 20 contatos a partir de 11/01 (envio é do Lucas) | pedidos e vendas | 10/02 | | 1 venda ou 3 pedidos de orçamento em 30 dias |
+Ordem de corte se faltar capacidade: P1, depois F4, depois F2; A1, A2, D1, F1 e F3 ficam.

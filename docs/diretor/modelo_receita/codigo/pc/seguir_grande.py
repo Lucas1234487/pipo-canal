@@ -1,7 +1,8 @@
-"""Inscrito com TODOS os videos escolhidos do Kuaishou, nao so as mesas: cada video contra o resto do proprio canal. A prova e nas mesmas mesas. Uso: ALVO=seguir python seguir_grande.py --processos 8 [--tom 1]"""
+"""Inscrito com TODOS os videos escolhidos do Kuaishou, nao so as mesas: cada video contra o resto do proprio canal. A prova e nas mesmas mesas. Uso: ALVO=seguir python seguir_grande.py --processos 8 [--tom 1]
+--prova [aberta|ensaio]: notas nas mesas trancadas (parte 4) para o prova_final.py, sem olhar resultado; ensaio = faz de conta que a parte 3 e a trancada"""
 import os,sys,argparse
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--arvores',type=int,default=700); a.add_argument('--tom',type=int,default=0); g=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--arvores',type=int,default=700); a.add_argument('--tom',type=int,default=0); a.add_argument('--prova',nargs='?',const='aberta',choices=['aberta','ensaio'],default=None); g=a.parse_args()
 import seguir_base as SB
 from seguir_base import *
 import estouro_busca as EB
@@ -39,9 +40,18 @@ def tudo_linhas(nproc,comtom):
     np.save(k(f),X); diz('linhas prontas',X.shape,'vazias',[n for j,n in enumerate(N) if not np.isfinite(X[:2000,j]).any()][:6]); return np.load(k(f),mmap_mode='r'),N,G,Z
 if __name__=='__main__':
     import lightgbm as lgb; n=g.processos; X,N,G,Z=tudo_linhas(n,bool(g.tom)); B=Kuai(); x,g0,r=B.taxa(ALVOS[ALVO]); mu=B.pl*r; bom=mu>=3; Y=np.clip(np.log((x+r*1000)/(B.pl+1000)/r),-2.5,3); y2=(x>=2*mu)&(x>=10)&((x-mu)/np.sqrt(mu+1)>=3); fd=B.fold[B.can]; peso=mu/(mu+5); d=Dados(); L=Z['L'][d.k].ravel(); Zx=Z['X'][(d.k[:,None]*Q+np.arange(Q)[None]).ravel()].astype(np.float32); us=[j for j,q in enumerate(G) if g.tom or q!='tom']; suf='_tom' if g.tom else ''; res,O={}, {}; imp=np.zeros(len(us))
+    P_=lambda ob:dict(verbose=-1,num_threads=n,learning_rate=.05,num_leaves=31,min_data_in_leaf=300,feature_fraction=.35,bagging_fraction=.7,bagging_freq=1,lambda_l2=20,objective=ob,max_bin=63)
+    if g.prova:   # mesmas contas do OOF, nota = media delas (como no prova_final.py); na parte 4 so grava, nao mede
+        ens=g.prova=='ensaio'; treino=[0,1,2] if ens else [0,1,2,3]; k4=np.where(Z['fold']==4)[0]; Zp=Zx[d.linhas(d.fd==3)] if ens else Z['X'][(k4[:,None]*Q+np.arange(Q)[None]).ravel()].astype(np.float32); diz('prova',g.prova,'mesas',len(Zp)//Q)
+        for alvo,ob,yy,ww in(('taxa','huber',Y,peso),('dobro','binary',y2.astype(float),None)):
+            o=np.zeros(len(Zp))
+            for f in treino: a=np.where(bom&(fd!=f)&np.isin(fd,treino))[0]; m=lgb.train(P_(ob),lgb.Dataset(np.asarray(X[a][:,us],np.float32),yy[a],weight=None if ww is None else ww[a]),g.arvores); s=m.predict(Zp[:,us]); o+=(s-s.mean())/(s.std()+1e-9)
+            o=(o/len(treino)).astype(np.float32); fn=os.path.join(EB.OOF,f'prova_{g.prova}_grande{suf}_{alvo}.npy'); np.save(fn,o); diz('gravado',fn,o.shape)
+            if ens: diz(alvo,'ensaio na parte 3',round(par(o),4))
+        raise SystemExit(0)
     for alvo,ob,yy,ww in(('taxa','huber',Y,peso),('dobro','binary',y2.astype(float),None)):
         o=np.zeros(len(d.y),np.float32)
         for f in range(4):
-            a=np.where(bom&(fd!=f)&(fd<4))[0]; b=d.linhas(d.fd==f); P=dict(verbose=-1,num_threads=n,learning_rate=.05,num_leaves=31,min_data_in_leaf=300,feature_fraction=.35,bagging_fraction=.7,bagging_freq=1,lambda_l2=20,objective=ob,max_bin=63); m=lgb.train(P,lgb.Dataset(np.asarray(X[a][:,us],np.float32),yy[a],weight=None if ww is None else ww[a]),g.arvores); s=m.predict(Zx[b][:,us]); o[b]=(s-s.mean())/(s.std()+1e-9); imp+=m.feature_importance('gain')/m.feature_importance('gain').sum()
+            a=np.where(bom&(fd!=f)&(fd<4))[0]; b=d.linhas(d.fd==f); P=P_(ob); m=lgb.train(P,lgb.Dataset(np.asarray(X[a][:,us],np.float32),yy[a],weight=None if ww is None else ww[a]),g.arvores); s=m.predict(Zx[b][:,us]); o[b]=(s-s.mean())/(s.std()+1e-9); imp+=m.feature_importance('gain')/m.feature_importance('gain').sum()
         O[alvo]=o; res[alvo]=dict(acerto=par(o),topo=topo(o),nossa=par(o,d.nossa),partes=[par(o[d.linhas(d.fd==f)]) for f in range(4)]); diz(alvo,res[alvo]); np.save(os.path.join(EB.OOF,f'grande{suf}_{alvo}.npy'),o)
     s=sum(O.values()); res['juntas']=dict(acerto=par(s),topo=topo(s),nossa=par(s,d.nossa)); diz('juntas',res['juntas']); q=np.argsort(-imp); EB.grava('grande'+suf,dict(linhas=int((bom&(fd<4)).sum()),resultado=res,importancia=[(round(float(imp[j]/imp.sum()*100),2),G[us[j]],N[us[j]]) for j in q[:80]]))

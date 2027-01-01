@@ -1,8 +1,10 @@
 """Rede que le a frase palavra por palavra e na ordem (o que esta escrito na tela e a legenda), treinada em TODOS os videos, com varias respostas na saida (estouro, 3x, razao, envio, salvo...).
-A prova e nas mesmas mesas das outras contas. Uso: ALVO=estouro python le_frase.py --processos 10 --tipo conv --epocas 3"""
+A prova e nas mesmas mesas das outras contas. Uso: ALVO=estouro python le_frase.py --processos 10 --tipo conv --epocas 3
+  --prova [aberta|ensaio] (com os mesmos --tipo/--sem/--epocas/--d/--drop/--nome): notas nas mesas trancadas para o prova_final.py, sem olhar resultado.
+  Na aberta reaproveita as redes _p0.._p3.pt do OOF (mesmo treino: partes 0-3 sem uma); --retreina treina de novo. No ensaio treina sem a parte 3 e da nota nela."""
 import os,sys,argparse,time
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--tipo',default='conv'); a.add_argument('--epocas',type=float,default=3); a.add_argument('--partes',default='0,1,2,3'); a.add_argument('--fr',type=float,default=1.); a.add_argument('--d',type=int,default=128); a.add_argument('--sem',type=int,default=0); a.add_argument('--drop',type=float,default=.2); a.add_argument('--nome',default=''); g=a.parse_args(); os.environ['OMP_NUM_THREADS']=str(g.processos)
+    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--tipo',default='conv'); a.add_argument('--epocas',type=float,default=3); a.add_argument('--partes',default='0,1,2,3'); a.add_argument('--fr',type=float,default=1.); a.add_argument('--d',type=int,default=128); a.add_argument('--sem',type=int,default=0); a.add_argument('--drop',type=float,default=.2); a.add_argument('--nome',default=''); a.add_argument('--prova',nargs='?',const='aberta',choices=['aberta','ensaio'],default=None); a.add_argument('--retreina',action='store_true'); g=a.parse_args(); os.environ['OMP_NUM_THREADS']=str(g.processos)
 import estouro_busca as EB
 from estouro_dados import *
 def garante(p):
@@ -59,8 +61,8 @@ def corre(g):
     cheio=nt+nl; 
     def lote(i): 
         t=T[i]; m=t>=0; n=m.sum(1); mx=max(1,int(n.max())); o=np.argsort(~m,1,kind='stable')[:,:mx]; t2=np.take_along_axis(t,o,1); m2=np.arange(mx)[None]<n[:,None]; return torch.from_numpy(np.where(m2,t2+1,0).astype(np.int64)),torch.from_numpy(m2.astype(np.float32)),torch.from_numpy((o>=TL).astype(np.int64)),torch.from_numpy(o.astype(np.int64)),torch.from_numpy(tab[i])
-    for k in [int(x) for x in g.partes.split(',')]:
-        torch.manual_seed(g.sem*10+k); r=np.random.default_rng(g.sem*10+k); tr=np.where((fd!=k)&(fd<4)&bom)[0]
+    def treina(k,tr):
+        torch.manual_seed(g.sem*10+k); r=np.random.default_rng(g.sem*10+k)
         if g.fr<1: tr=r.choice(tr,int(len(tr)*g.fr),replace=False)
         rede=monta(V,tab.shape[1],nr+Bi.shape[1],g.d,g.tipo,g.drop,usa); ex=[p for n,p in rede.named_parameters() if n.startswith('extra')]; ou=[p for n,p in rede.named_parameters() if not n.startswith(('extra','fixo'))]; op=torch.optim.AdamW([dict(params=ou,lr=2e-3,weight_decay=.02),dict(params=ex,lr=2e-3,weight_decay=.3)]); bs=512; N=int(g.epocas*len(tr)//bs); st=0; t0=time.time(); so=0.; pos=torch.tensor(np.sqrt((1-Bi[tr].mean(0))/Bi[tr].mean(0)).astype(np.float32)); PR=torch.tensor(pesoR); rede.train()
         while st<N:
@@ -72,10 +74,35 @@ def corre(g):
                     if st%200==0: diz(f'parte {k} passo {st}/{N} perda {so/(1-.98**st):.4f} {st*bs/(time.time()-t0):.0f} videos por segundo')
                     if st>=N: break
                 if st>=N: break
-        rede.eval(); lin=d.linhas(d.fd==k); q=mt[lin]; P=[]
+        rede.eval(); return rede
+    def preve(rede,q):
+        P=[]
         with torch.no_grad():
             for a in range(0,len(q),2048): P.append(rede(*lote(q[a:a+2048])).numpy())
-        P=np.concatenate(P); z=lambda v:(v-v.mean())/(v.std()+1e-9); O['principal'][lin]=z(P[:,0]); O['raro'][lin]=z(z(P[:,nr:]).sum(1) if P[:,nr:].ndim>1 else P[:,nr]); O['juntas'][lin]=O['principal'][lin]+O['raro'][lin]; feito.append(k); diz('parte',k,{n:round(par(o[lin]),4) for n,o in O.items()},[(n,round(par(P[:,j]),4)) for j,n in enumerate(no)],round(time.time()-t0),'s'); torch.save({n:v for n,v in rede.state_dict().items() if n!='fixo.weight'},ca(f'{suf}_p{k}.pt'))
+        return np.concatenate(P)
+    if g.prova: return prova(g,treina,preve,monta_=lambda:monta(V,tab.shape[1],nr+Bi.shape[1],g.d,g.tipo,g.drop,usa),fd=fd,bom=bom,L=L,d=d,nr=nr,suf=suf)
+    for k in [int(x) for x in g.partes.split(',')]:
+        t0=time.time(); rede=treina(k,np.where((fd!=k)&(fd<4)&bom)[0]); lin=d.linhas(d.fd==k); q=mt[lin]
+        P=preve(rede,q); z=lambda v:(v-v.mean())/(v.std()+1e-9); O['principal'][lin]=z(P[:,0]); O['raro'][lin]=z(z(P[:,nr:]).sum(1) if P[:,nr:].ndim>1 else P[:,nr]); O['juntas'][lin]=O['principal'][lin]+O['raro'][lin]; feito.append(k); diz('parte',k,{n:round(par(o[lin]),4) for n,o in O.items()},[(n,round(par(P[:,j]),4)) for j,n in enumerate(no)],round(time.time()-t0),'s'); torch.save({n:v for n,v in rede.state_dict().items() if n!='fixo.weight'},ca(f'{suf}_p{k}.pt'))
     if len(feito)==4:
         [np.save(os.path.join(EB.OOF,f'{suf}_{n}.npy'),o) for n,o in O.items()]; R=dict(tipo=g.tipo,epocas=g.epocas,resultado={n:dict(acerto=par(o),topo=topo(o),nossa=par(o,d.nossa),partes=[par(o[d.linhas(d.fd==k)]) for k in range(4)]) for n,o in O.items()}); EB.grava(suf,R); diz('FIM',{n:round(v['acerto'],4) for n,v in R['resultado'].items()})
+def mesas_trancadas():
+    """as mesas da parte 4, na mesma ordem do Dados(prova=True) que o prova_final.py usa"""
+    if ALVO in KUAI: return np.where(np.load(SB.monta(ALVO))['fold']==4)[0]
+    A=np.load(cam('alvo.npz')); R=np.where(A['sel'])[0]; L,_=amostra(); return np.where(A['fold'][R[L[:,0]]]==4)[0]
+def prova(g,treina,preve,monta_,fd,bom,L,d,nr,suf):
+    """mesmas contas do OOF, nota = media das redes (como no prova_final.py). Na parte 4 nao calcula acerto, so grava."""
+    import torch; ens=g.prova=='ensaio'; treino=[0,1,2] if ens else [0,1,2,3]
+    q=L[d.k].ravel()[d.linhas(d.fd==3)] if ens else L[mesas_trancadas()].ravel(); z=lambda v:(v-v.mean())/(v.std()+1e-9); O={n:np.zeros(len(q)) for n in('principal','raro','juntas')}
+    usa_pt=not ens and not g.retreina and g.fr>=1 and all(os.path.exists(ca(f'{suf}_p{k}.pt')) for k in treino)
+    diz('prova',g.prova,'mesas',len(q)//Q,'redes do OOF reaproveitadas' if usa_pt else 'treinando as redes')
+    for k in treino:
+        if usa_pt:
+            rede=monta_(); r_=rede.load_state_dict(torch.load(ca(f'{suf}_p{k}.pt')),strict=False); rede.eval()
+            if list(r_.missing_keys)!=['fixo.weight'] or r_.unexpected_keys: raise SystemExit(f'rede {suf}_p{k}.pt nao bate com estes parametros: {r_}')
+        else: rede=treina(k,np.where((fd!=k)&np.isin(fd,treino)&bom)[0])
+        P=preve(rede,q); a_=z(P[:,0]); b_=z(z(P[:,nr:]).sum(1) if P[:,nr:].ndim>1 else P[:,nr]); O['principal']+=a_; O['raro']+=b_; O['juntas']+=a_+b_
+    for n,o in O.items():
+        o=(o/len(treino)).astype(np.float32); f=os.path.join(EB.OOF,f'prova_{g.prova}_{suf}_{n}.npy'); np.save(f,o); diz('gravado',f,o.shape)
+        if ens: diz(n,'ensaio na parte 3',round(par(o),4))
 if __name__=='__main__': corre(g)

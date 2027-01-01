@@ -1,8 +1,9 @@
 """Treino com TODOS os videos (600 mil), nao so as mesas. Cada video entra com o que o canal sabia na vespera dele; a prova e nas mesmas mesas das outras contas.
-Uso: python estouro_grande.py --processos 8 [--canais 0.2 para teste]"""
+Uso: python estouro_grande.py --processos 8 [--canais 0.2 para teste]
+     python estouro_grande.py --prova [aberta|ensaio]   notas nas mesas da prova (parte 4) para o prova_final.py, sem olhar resultado; ensaio = faz de conta que a parte 3 e a trancada"""
 import os,sys,argparse
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--canais',type=float,default=1.); a.add_argument('--arvores',type=int,default=700); a.add_argument('--tom',type=int,default=0); g=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('--processos',type=int,default=max(1,(os.cpu_count() or 2)-2)); a.add_argument('--canais',type=float,default=1.); a.add_argument('--arvores',type=int,default=700); a.add_argument('--tom',type=int,default=0); a.add_argument('--prova',nargs='?',const='aberta',choices=['aberta','ensaio'],default=None); g=a.parse_args()
 import estouro_busca as EB
 from estouro_dados import *
 def passo_tom_tudo(nproc):
@@ -33,11 +34,28 @@ def das_mesas(d,N,G):   # as mesmas colunas, para as linhas das mesas
             if g not in C: C[g]=(np.load(cam(f'f_{g}.npy'),mmap_mode='r')[L],json.load(open(cam(f'f_{g}.json'),encoding='utf-8')))
             X[:,j]=C[g][0][:,C[g][1].index(n)]
     return X
-if __name__=='__main__':
+def params(ob,n): return dict(verbose=-1,num_threads=n,learning_rate=.05,num_leaves=31,min_data_in_leaf=300,feature_fraction=.35,bagging_fraction=.7,bagging_freq=1,lambda_l2=20,objective=ob,max_bin=63)
+ALVOS_G=(('razao','huber'),('estouro','binary'),('tres','binary'))
+def prova(g):
+    """as mesmas contas do OOF (cada uma treinada sem uma das partes de treino), agora nas mesas trancadas; a nota e a media delas, como no prova_final.py.
+    Nao calcula acerto na parte 4: so grava as notas. No ensaio as partes de treino sao 0 a 2 e as mesas sao as da parte 3."""
+    import lightgbm as lgb; ens=g.prova=='ensaio'
+    if not tem(sf('f_sentido.npy')): raise SystemExit('falta f_sentido: rode antes sem --prova (o plano foi feito com todos os grupos)')
+    g_memo_tudo(g.processos); g.tom and passo_tom_tudo(g.processos); d=Dados(); T=d if ens else Dados(prova=True); treino=[0,1,2] if ens else [0,1,2,3]
+    X,N,G,Y,fd,can=matriz(g.canais,bool(g.tom)); Z=das_mesas(T,N,G)
+    if ens: Z=Z[T.linhas(T.fd==3)]
+    suf='_tom' if g.tom else ''; diz('prova',g.prova,'treino',X.shape,'mesas',Z.shape)
+    for alvo,ob in ALVOS_G:
+        o=np.zeros(len(Z))
+        for k in treino: a=np.where(np.isin(fd,treino)&(fd!=k))[0]; m=lgb.train(params(ob,g.processos),lgb.Dataset(X[a].astype(np.float32),Y[alvo][a],feature_name=[f'c{j}' for j in range(len(N))]),g.arvores); s=m.predict(Z); o+=(s-s.mean())/(s.std()+1e-9)
+        o=(o/len(treino)).astype(np.float32); f=os.path.join(EB.OOF,f'prova_{g.prova}_grande{suf}_{alvo}.npy'); np.save(f,o); diz('gravado',f,o.shape)
+        if ens: diz(alvo,'ensaio na parte 3',round(par(o),4))
+if __name__=='__main__' and g.prova: prova(g)
+elif __name__=='__main__':
     import lightgbm as lgb; tem(sf('f_sentido.npy')) or g.canais<1 or EB.prepara(g.processos); g_memo_tudo(g.processos); d=Dados(None if tem(sf('f_sentido.npy')) else [x for x in GRUPOS if x not in('assunto','tom')]); g.tom and passo_tom_tudo(g.processos); X,N,G,Y,fd,can=matriz(g.canais,bool(g.tom)); suf='_tom' if g.tom else ''; Z=das_mesas(d,N,G); diz('treino',X.shape,'mesas',Z.shape); res={}; imp=np.zeros(len(N)); O={}
-    for alvo,ob in(('razao','huber'),('estouro','binary'),('tres','binary')):
+    for alvo,ob in ALVOS_G:
         o=np.zeros(len(d.y),np.float32)
         for k in range(4):
-            a=np.where(fd!=k)[0]; b=d.linhas(d.fd==k); P=dict(verbose=-1,num_threads=g.processos,learning_rate=.05,num_leaves=31,min_data_in_leaf=300,feature_fraction=.35,bagging_fraction=.7,bagging_freq=1,lambda_l2=20,objective=ob,max_bin=63); m=lgb.train(P,lgb.Dataset(X[a].astype(np.float32),Y[alvo][a],feature_name=[f'c{j}' for j in range(len(N))]),g.arvores); s=m.predict(Z[b]); o[b]=(s-s.mean())/(s.std()+1e-9); imp+=m.feature_importance('gain')/m.feature_importance('gain').sum() if alvo=='estouro' else 0
+            a=np.where(fd!=k)[0]; b=d.linhas(d.fd==k); P=params(ob,g.processos); m=lgb.train(P,lgb.Dataset(X[a].astype(np.float32),Y[alvo][a],feature_name=[f'c{j}' for j in range(len(N))]),g.arvores); s=m.predict(Z[b]); o[b]=(s-s.mean())/(s.std()+1e-9); imp+=m.feature_importance('gain')/m.feature_importance('gain').sum() if alvo=='estouro' else 0
         O[alvo]=o; res[alvo]=dict(acerto=par(o),topo=topo(o),nossa=par(o,d.nossa),partes=[par(o[d.linhas(d.fd==k)]) for k in range(4)]); diz(alvo,res[alvo]); np.save(os.path.join(EB.OOF,f'grande{suf}_{alvo}.npy'),o)
     s=sum(O.values()); res['juntas']=dict(acerto=par(s),topo=topo(s),nossa=par(s,d.nossa)); diz('juntas',res['juntas']); o=np.argsort(-imp); EB.grava('grande'+suf,dict(linhas=int(X.shape[0]),resultado=res,importancia=[(round(float(imp[j]/imp.sum()*100),2),G[j],N[j]) for j in o[:80]]))
