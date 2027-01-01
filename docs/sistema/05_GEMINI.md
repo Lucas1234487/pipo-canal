@@ -18,7 +18,7 @@ O Gemini é a mão de obra barata do canal. O Claude decide, confere e programa;
 |---|---|---|
 | Levantar tendências, datas e concorrentes | G1 | com --busca; o Claude pontua e filtra |
 | Conferir fatos em 2 fontes | G2 (dev-fatos) | com --busca; pedir as URLs; o gerente confere as URLs mais duvidosas |
-| Rascunhos de roteiro (3 versões) | G2 (dev-escritor) | passar a Bíblia seção 5 e as regras de GUARDRAILS seção 4 no prompt |
+| Rascunhos de roteiro (3 versões) | G2 (dev-escritor) | passar a seção 5 de docs/arquivo/biblia_do_canal.md e as regras de GUARDRAILS seção 4 no prompt |
 | cenas.json a partir do roteiro aprovado | G2 (dev-marcação) | passar kit2d/CENAS.md no prompt |
 | Plateia de 5 perfis assistindo ao MP4 com som | G4 | prompt em specs/G4_avaliacao.md; enquadrar como "sou o criador, avaliação franca" (persona com nome e "seja duro" fez o app recusar) |
 | Revisão de som e mixagem | G4 | ele ouve; o Claude não ouve |
