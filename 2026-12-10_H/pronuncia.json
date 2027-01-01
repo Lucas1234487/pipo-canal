@@ -1,0 +1,98 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 4,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You'd think she vanished. She was actually reading about it.",
+   "ouvido": "You'd think she vanished. She was actually reading about it.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Because in December nineteen twenty-six, mystery writer Agatha Christie drove away from home.",
+   "ouvido": "Because in December 1926, mystery writer Agatha Christie drove away from home.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But next morning, her car turned up on a hillside, lights on, fur coat inside.",
+   "ouvido": "But next morning, her car turned up on a hillside. Lights on for code inside.",
+   "suspeitas": [
+    {
+     "palavra": "coat",
+     "ouvido": "for code"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "So thousands of volunteers combed the hills for her.",
+   "ouvido": "So thousands of volunteers combed the hill for her.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "But at home, her husband Archie had asked for a divorce. He loved a woman named Nancy Neele.",
+   "ouvido": "But at home, her husband Archie had asked for a divorce. He loved a woman named Nancy Neal.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "So her face made every front page.",
+   "ouvido": "So our face made every front page.",
+   "suspeitas": [
+    {
+     "palavra": "her",
+     "ouvido": "our"
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "texto": "But over two hundred miles north, in a Harrogate spa hotel, a cheerful guest sang at the piano and read every story.",
+   "ouvido": "But over 200 miles north in a Harrogate spa hotel, a cheerful guest sang at the piano, and read every story.",
+   "suspeitas": []
+  },
+  {
+   "fala": 7,
+   "texto": "But on day eleven, the hotel's banjo player recognized her.",
+   "ouvido": "But on day 11, the hotel's banjo player recognized her.",
+   "suspeitas": []
+  },
+  {
+   "fala": 8,
+   "texto": "But look at the name she signed in with: Teresa Neele. Same last name as her husband's love.",
+   "ouvido": "But look at the name she signed in with, Theresa Neal. Same last name as her husband's love. //",
+   "suspeitas": []
+  },
+  {
+   "fala": 9,
+   "texto": "So her family said she'd lost her memory. Doctors agreed.",
+   "ouvido": "So her family said she'd lost her memory. Doctors agreed.",
+   "suspeitas": []
+  },
+  {
+   "fala": 10,
+   "texto": "But her autobiography skips those eleven days completely.",
+   "ouvido": "But her autobiography skips those 11 days completely.",
+   "suspeitas": []
+  },
+  {
+   "fala": 11,
+   "texto": "So why did she go? A century later, nobody knows. One thing's for sure:",
+   "ouvido": "So why don't you go? A century later, nobody knows. One thing's for sure.",
+   "suspeitas": [
+    {
+     "palavra": "did",
+     "ouvido": "don't you"
+    },
+    {
+     "palavra": "she",
+     "ouvido": "don't you"
+    }
+   ]
+  }
+ ]
+}

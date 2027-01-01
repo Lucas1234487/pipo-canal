@@ -1,0 +1,52 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "It's not your tree anymore. It's your cat's climbing wall.",
+   "ouvido": "It's not your tree anymore. It's your cat's climbing wall.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "Almost one in three cat owners say theirs gets climbed.",
+   "ouvido": "Almost one in three cat owners say theirs gets climbed.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But to her, it's not a toy. It's the tallest new thing around.",
+   "ouvido": "But to her, it's not a toy. It's the tallest new thing around.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Vets say up high, cats see everything and feel safe.",
+   "ouvido": "Let's say a pie. Catchy everything and feel safe.",
+   "suspeitas": [
+    {
+     "palavra": "high",
+     "ouvido": "a pie catchy"
+    },
+    {
+     "palavra": "see",
+     "ouvido": "a pie catchy"
+    }
+   ]
+  },
+  {
+   "fala": 4,
+   "texto": "So the best seat isn't the couch. It's the top.",
+   "ouvido": "So the best seat isn't the couch. It's the top.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "She's not wrecking Christmas. She's guarding the view. And that's why",
+   "ouvido": "She's not wrecking Christmas. She's guarding the view. And that's why.",
+   "suspeitas": []
+  }
+ ]
+}

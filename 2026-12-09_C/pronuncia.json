@@ -1,0 +1,52 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You think your friend replies slow. NASA waits two days.",
+   "ouvido": "You think your friend replies slow. NASA waits two days.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So picture it: light hits the Moon in about a second.",
+   "ouvido": "So picture it. Light hits the moon in about a second.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "The Sun? About eight minutes.",
+   "ouvido": "The sun, about eight minutes.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "But Voyager 1, launched in 1977, just passed one light-day away.",
+   "ouvido": "But Voyager 1, launched in 1977, just passed one light day away.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Sixteen billion miles. A hello takes a whole day to arrive,",
+   "ouvido": "16 billion miles. A hello takes a whole day to arrive.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "and a whole day to answer. Every single time. So when",
+   "ouvido": "and a whole data answer every single time. So when...",
+   "suspeitas": [
+    {
+     "palavra": "day",
+     "ouvido": "data"
+    },
+    {
+     "palavra": "to",
+     "ouvido": "data"
+    }
+   ]
+  }
+ ]
+}

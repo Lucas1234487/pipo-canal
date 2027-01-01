@@ -1,0 +1,48 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You call those red things petals. They're actually leaves.",
+   "ouvido": "You call those red things petals. They're actually leaves.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So where's the flower? Those tiny yellow dots in the middle.",
+   "ouvido": "So where's the flower? Those tiny yellow dots in the middle.",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But in Mexico, it's no little houseplant. It grows wild, over ten feet tall.",
+   "ouvido": "But in Mexico, it's no little house plant. It grows wild, over 10 feet tall.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "So an American diplomat, Joel Poinsett, shipped it north in the 1820s.",
+   "ouvido": "So an American diplomat, Joel Poinsett, shipped it north in the 1820s.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "So it got his name, and Congress gave it a day: December twelfth.",
+   "ouvido": "So it got his name and Congress gave it a day, December 12th.",
+   "suspeitas": [
+    {
+     "palavra": "twelfth",
+     "ouvido": ""
+    }
+   ]
+  },
+  {
+   "fala": 5,
+   "texto": "Now look at yours again, because",
+   "ouvido": "Now look at yours again because",
+   "suspeitas": []
+  }
+ ]
+}

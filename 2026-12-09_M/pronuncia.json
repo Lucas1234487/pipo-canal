@@ -1,0 +1,47 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 2,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "Your mom's money really multiplied. It's not luck, it's a trap.",
+   "ouvido": "Your mom's money really multiplied. It's not luck, it's a trap.",
+   "suspeitas": []
+  },
+  {
+   "fala": 1,
+   "texto": "So a Christmas Pix table goes around Brazil: send ten, get a hundred.",
+   "ouvido": "So a Christmas picks table goes around Brazil, send ten, get a hundred.",
+   "suspeitas": [
+    {
+     "palavra": "pix",
+     "ouvido": "picks"
+    }
+   ]
+  },
+  {
+   "fala": 2,
+   "texto": "Pix is Brazil's instant-payment system, and the hundred really lands.",
+   "ouvido": "Pics is Brazil's instant payment system, and the 100 really lands.",
+   "suspeitas": [
+    {
+     "palavra": "pix",
+     "ouvido": "pics"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "texto": "But that payout is bait. Next she sends a thousand, and gets blocked.",
+   "ouvido": "but that payout is bait. Next she sends a thousand and gets blocked.",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "So the sign: money that multiplies in minutes. And that's why",
+   "ouvido": "So the sign, money that multiplies in minutes. And that's why.",
+   "suspeitas": []
+  }
+ ]
+}

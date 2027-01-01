@@ -1,0 +1,48 @@
+{
+ "lang": "en",
+ "modelo": "base.en",
+ "suspeitas": 1,
+ "falas": [
+  {
+   "fala": 0,
+   "texto": "You see red, green and blue. It's actually one color.",
+   "ouvido": "You see red, green and blue, this is actually one color.",
+   "suspeitas": [
+    {
+     "palavra": "it's",
+     "ouvido": "this is"
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "texto": "So check them: three ornaments, three paint jobs, right?",
+   "ouvido": "So check them, 3 ornaments, 3 paint jobs, right?",
+   "suspeitas": []
+  },
+  {
+   "fala": 2,
+   "texto": "But pull the thin stripes off, and every ball is the same plain beige.",
+   "ouvido": "But pull the thin stripes off and every ball is the same plain beige.",
+   "suspeitas": []
+  },
+  {
+   "fala": 3,
+   "texto": "Each stripe leaks its color into the ball. Your brain blends them.",
+   "ouvido": "Each stripe leaks its color into the ball. Your brain blends them. //",
+   "suspeitas": []
+  },
+  {
+   "fala": 4,
+   "texto": "Scientists call it the confetti illusion.",
+   "ouvido": "Scientists call it the confetti illusion.",
+   "suspeitas": []
+  },
+  {
+   "fala": 5,
+   "texto": "Put the stripes back on, and even knowing that,",
+   "ouvido": "Put the stripes back on, and even knowing that...",
+   "suspeitas": []
+  }
+ ]
+}
