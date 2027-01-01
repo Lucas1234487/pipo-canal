@@ -1,57 +1,52 @@
 # PipoPop
 
-Canal de vídeos curtos (YouTube Shorts @pipopo.88, Instagram Reels @pipo.pop88, página do Facebook "PipoPop"), feito em 2D por código e comandado por agentes. O dono do negócio no dia a dia é o **Diretor**; o Lucas só veta e decide o que é drástico.
+Canal de vídeos em português, animados por código e feitos por agentes: YouTube @pipopo.88 (longos e shorts), Instagram @pipo.pop88, página do Facebook PipoPop e TikTok. O YouTube leva faixa de áudio em inglês. O Lucas decide o que é drástico; o Diretor toca o resto.
 
-## Comece aqui (qualquer agente)
-1. `docs/sistema/00_LEIA_PRIMEIRO.md` (índice de tudo)
-2. `docs/diretor/ecossistema/REGRAS.md` (as regras do Lucas, versão única de 22/12; vale acima de tudo)
-3. `docs/sistema/ARQUITETURA.md` (o mapa: peças, fluxo do dia, dados, publicação)
-4. O briefing/spec do seu papel em `docs/sistema/specs/` + o seu caderno em `docs/diretor/cadernos/`
-5. Diretor: o último handover em `docs/diretor/handovers/` e `docs/diretor/DECISOES_LUCAS.md`
+## Comece aqui
+1. `docs/diretor/ecossistema/REGRAS.md`: a regra única. Vale acima de qualquer outro documento, skill ou código.
+2. `docs/sistema/longos/README.md`: como se faz longo e corte.
+3. `docs/diretor/ESTRATEGIA_REDES.md`: horário e papel de cada rede.
+4. O último arquivo de `docs/diretor/handovers/` e os de `docs/diretor/recados/`: o que mudou e o que foi combinado.
+5. `python3 kit/estado.py fila` gera `docs/diretor/ESTADO.md` (não se edita à mão).
 
-## O que o Lucas pediu (as palavras dele, para entender o sentimento)
-`docs/diretor/pedidos_lucas/`: melhora contínua, furar a bolha, transcender. O objetivo nº 1 é crescer e chegar na monetização nas 3 redes (`docs/sistema/06_CRESCIMENTO.md`).
+O índice completo está em `docs/sistema/00_LEIA_PRIMEIRO.md`.
 
-## Órion (conversa com o Lucas)
-`orion/`: o Órion do PipoPop, a porta de conversa do Lucas para pedir vídeo, vetar, publicar e ver o canal (plugin do Claude Code com gerentes, agentes, guardas, aposentadoria, lições e painel). Ele segue estas mesmas regras e escreve nos mesmos lugares. Comece por `orion/README.md`. As tarefas da nuvem não leem `orion/` e seguem iguais.
-
-## Bíblia de crescimento
-`docs/biblia/00_INDICE.md`: como Shorts e Reels crescem, com fonte, e o que o PipoPop faz com isso.
-
-## Documentos do sistema
-| Arquivo | Para quê |
+## Onde mora cada coisa
+| O quê | Onde |
 |---|---|
-| 02_GUARDRAILS | regras e piso de qualidade |
-| 03_CICLO | o que acontece todo dia e toda semana; slots de horário |
-| 04_MELHORA_CONTINUA | revisão semanal rígida, boletim por papel, base que evolui |
-| 05_CONTINUIDADE | o canal nunca para: cadeia de fallback, trava, avisos ao Lucas |
-| 06_CRESCIMENTO | metas de monetização, detector de estagnação, carteira diária, 5 perguntas de todo vídeo |
-| 07_DADOS | tudo vira dado: por vídeo x rede x janela, análise semanal e mensal |
-| ARQUITETURA (BRIEFING_v3 e COMO_TRABALHAMOS em `docs/arquivo/sistema/`) | hierarquia e funcionamento |
-| specs/G1..G7, O1..O4, QA_claude | o como de cada papel |
-| diretor/APOSENTADORIA | passagem de bastão: contexto vazio, mas nunca burro |
+| Programas do dia a dia e testes | `kit/`, `kit/testes/` |
+| Motor 2D | `kit2d/` |
+| Marca, som, modelos | `assets/` |
+| Dados que os programas leem e gravam | `dados/` |
+| Vídeos prontos e publicados | ramo `fila`, uma pasta por vídeo (`AAAA-MM-DD_XX`), com `meta.json` e `agendado.json` |
+| Regras, estratégia, decisões, handovers | `docs/diretor/` |
+| Manual de produção (roteiro, specs, longos) | `docs/sistema/` |
+| Estudos dos modelos de previsão | `docs/diretor/modelo_receita/` |
+| Pesquisa | `docs/pesquisa/` |
+| Provas de estilo visual | `testes/` |
+| Recados entre quem mexe no repositório | `docs/orion/` |
+| O que venceu | `docs/arquivo/` (ver `docs/arquivo/LEIA.md`) |
 
-## Código (`kit/`, `kit2d/`)
+O Órion atual trabalha fora deste repositório e fala com quem mexe aqui por `docs/orion/`. A pasta `orion/` é o Órion anterior, só da Pipo, e não está instalada no PC novo.
+
+## Comandos que mais aparecem
 | Comando | O que faz |
 |---|---|
-| `python3 kit/tts.py WORK` | narração (edge-tts) |
-| `python3 kit2d/render2d.py WORK [--previa]` | render 2D (pycairo) |
-| `python3 kit/compose.py WORK` | montagem, legenda, som |
-| `python3 kit/qa_check.py WORK pt` | QA técnico do vídeo |
-| `python3 kit/gemini.py video ...` | QA-Gemini (plateia + pronúncia) |
-| `python3 kit/guardrails.py <pasta>` | portão determinístico antes de agendar (saída 1 = não agenda) |
-| `python3 kit/buffer.py agendar ...` | publicar pelo Buffer (caminho 2) |
+| `python3 kit/guardrails.py <pasta>` | portão de cada vídeo antes de agendar (saída 1 = não agenda) |
+| `python3 kit/guardrail.py ...` | revisão da semana (programa diferente do de cima) |
+| `python3 kit/calendario.py --dias 7` | buracos no calendário por rede |
+| `python3 kit/tem_trabalho.py fila` | triagem da vigia: o que está sem sair |
+| `python3 kit/cortes.py lista` | cortes dos longos e as datas |
 | `python3 kit/dados.py video/post/metrica/tabela/analise` | base de dados do canal |
-| `python3 kit/imagens.py`, `kit/checa_sons.py` | fotos CC0/NASA com proveniência; audibilidade dos sons |
+| `python3 kit/buffer.py ...` | publicação de reserva pelo Buffer |
+| `python3 kit/gemini.py ...` | Gemini (pesquisa e QA de vídeo) |
 
-## Onde fica cada coisa
-- Vídeos prontos e publicados: branch `fila` (pastas `AAAA-MM-DD_M/H/C`, `arquivo/`, `social/`). Nunca apagar vídeo publicado.
-- Dados: `dados/` (videos.jsonl, posts.jsonl, metricas.jsonl).
-- Memória do Diretor: `docs/diretor/` (handovers, cadernos, boletins, análises, EXPERIMENTOS, MELHORIAS, PLACAR, DECISOES_LUCAS, redes/).
-- Marca: `assets/marca/` (avatar, banner, capa).
-- Segredos: NUNCA no git. Drive "PipoPop - segredos" (Gemini) e "PipoPop - segredos Buffer" -> `~/.pipo/` (chmod 600).
+No Windows, rode com `python -X utf8`.
 
-## Tarefas agendadas
-Produção diária 03:37 · Vigia 09:23, 15:23, 20:23 · Semanal domingo 21:47 (horário de Brasília).
+## Rotinas
+O texto de cada rotina da nuvem é cópia de um arquivo de `docs/diretor/prompts/`, e o horário está lá. Mudou a regra, muda a rotina no mesmo dia; só o Lucas muda o texto da rotina.
 
-_Histórico: o canal começou em 3D (Blender) em 21/11/2026 e virou 2D em 24/11/2026; o kit 3D antigo continua em `kit/` só como referência._
+## Segredos
+Nunca no git: chave, senha, e-mail, telefone ou documento. As rotinas sabem onde buscar as chaves.
+
+_Histórico: o canal começou em 3D em 21/11/2026, virou 2D em 24/11, teve uma fase em inglês em dezembro e, desde 19/12, é em português com longos. O que era dessas fases está em `docs/arquivo/`._
