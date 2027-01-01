@@ -1,6 +1,6 @@
 # Proposta de organização do pipo-canal
 
-Situação: aprovada pelo Lucas com ajustes em 01/01/2027, às 17h52. Espera a conferência do Órion antes do lote 1. Segue o `NORTE_PARA_DUET.md`. Nada foi movido ainda.
+Situação: aprovada pelo Lucas com ajustes em 01/01/2027, às 17h52, e conferida pelo Órion no que toca o lote 1, às 17h57. Lote 1 marcado para sábado 02/01/2027, das 13h30 às 18h (Brasília), no ramo `organizacao/lote-1`. Este ramo fica como registro da proposta. Nada foi movido ainda.
 
 ## Decisões do Lucas (01/01/2027)
 
@@ -50,21 +50,29 @@ Critério: nenhum programa, teste, skill, rotina ou texto de rotina chama. Só d
 | `docs/sistema/01_ORGANOGRAMA.md`, `BRIEFING_v3.md`, `COMO_TRABALHAMOS.md` | `docs/arquivo/sistema/` | novembro, fase 3D | documentos antigos |
 | handovers de antes de 02/12 (16 arquivos) | `docs/arquivo/diretor/handovers/` | mais de 30 dias | handovers entre si |
 | `episodios/`, `referencias/` | `docs/arquivo/raiz/` | fase 3D, parados desde novembro | documentos antigos e `orion/` |
-| `orion/`, `orion-video/` | `docs/arquivo/raiz/` | Órion anterior e estudo, não instalados | `kit2d/estilos/__init__.py` (só comentário), documentos antigos, o ofício (como fonte) |
+| `orion-video/` | `docs/arquivo/raiz/` | estudo de novembro e dezembro | `kit2d/estilos/__init__.py` (só comentário), dois documentos |
+| `orion/` (condicional) | `docs/arquivo/raiz/` | Órion anterior, não instalado no PC novo | ver abaixo |
 
 Fica fora do lote 1, mesmo parado: `generos_eua/` (o `contrato_roteiro.py` a cita como reserva), `PLACAR.md`, `APOSENTADORIA.md`, `02_GUARDRAILS.md`, `03_CICLO.md`, `05_CONTINUIDADE.md` e `BRIEFING_DIRETOR.md` (as skills chamam), e os quatro que o Lucas tirou (`pesquisa_longos_ingles/`, `REVISAO_LUCAS_2026-11-24.md`, `RESGATE_PESQUISA.md`, `MELHORIAS.md`), citados por documentos vivos.
+
+**Condição do `orion/` (conferência do Órion):** no PC novo não afeta. No PC antigo pode afetar: a janela diária das 12h (`docs/diretor/prompts/janela_chrome.md`) usa o agente `orion-pipo:comentarista`, que vem do `orion/`. Se o Lucas confirmar que o PC antigo está desligado, `orion/` entra no lote 1. Se não, fica de fora, junto com as linhas de link dele abaixo.
 
 Links a corrigir no mesmo lote, no commit separado do `git mv` (só documentos; nada em `kit/`, `kit2d/`, `prompts/`, `recados/` ou `redes/`):
 
 | arquivo | cita |
 |---|---|
 | `README.md` | `orion/` |
+| `README.md` | `BRIEFING_v3.md`, `COMO_TRABALHAMOS.md` |
 | `docs/sistema/00_LEIA_PRIMEIRO.md` | `01_ORGANOGRAMA.md`, `BRIEFING_v3.md`, `COMO_TRABALHAMOS.md` |
+| `docs/sistema/03_CICLO.md` | `BRIEFING_v3` (linha 27) |
+| `docs/diretor/DECISOES_LUCAS.md` | `orion-video/` (linha 9). O `kit/estado.py` lê as linhas dessa tabela: troco só o caminho, sem mexer nas colunas nem no status |
+| `docs/biblia_do_canal.md`, `docs/diretor/ecossistema/revisao_2212/relatorio.md` | `decisoes_pendentes.md` |
 | `docs/sistema/10_ESTILOS_VISUAIS.md` | `orion-video/` |
 | `docs/sistema/specs/G1_pesquisa.md`, `G6_metricas.md` | `docs/diretor/ciclos/` |
 | `docs/sistema/ARQUITETURA.md`, `docs/diretor/FUNCOES.md`, `APOSENTADORIA.md`, `BRIEFING_DIRETOR.md`, `docs/biblia/05_gemini.md` | `ciclos/` ou `01_ORGANOGRAMA.md` |
 | `docs/BASE_CONHECIMENTO.md`, `docs/diretor/FUNCOES.md` | `referencias/` |
-| `docs/diretor/auditoria_1212/1_consistencia.md`, `docs/diretor/ecossistema/revisao_2212/relatorio.md` | `orion/` (registros antigos: troco só o caminho) |
+| `docs/diretor/auditoria_1212/1_consistencia.md`, `docs/diretor/ecossistema/revisao_2212/relatorio.md` | `orion/` (registros antigos: troco só o caminho; só se `orion/` entrar) |
+| `docs/diretor/ecossistema/revisao_2212/relatorio.md` | `BRIEFING_v3` |
 
 Handovers e os próprios arquivos arquivados não são corrigidos: são registro do que foi.
 
@@ -105,7 +113,21 @@ Não agora. Espera o lembrete de 02/01, a prova dos três modelos que espera o P
 4. As skills pipo-diretor, pipo-producao e pipo-publicacao são reescritas para a regra atual antes de arquivar o que elas chamam (lotes 2 e 3). Eu preparo o texto novo; quem salva a skill é o Lucas.
 5. Lote 4 depois de 11/01.
 
-## Para o Órion conferir antes do lote 1
+## Como roda o lote 1 (sábado 02/01, 13h30 a 18h)
+
+1. Atualizar com o `main` e criar `docs/orion/EM_USO.md` no `main`: quem, pastas do lote, início e fim previsto. Só esse arquivo vai direto ao `main`.
+2. Ramo `organizacao/lote-1` a partir do `main` mais novo.
+3. Commit 1: só `git mv` para `docs/arquivo/` e a linha de cada item em `docs/arquivo/LEIA.md`.
+4. Commit 2: só as correções de link da tabela acima.
+5. Conferir: busca de texto sem nenhum caminho antigo fora de `docs/arquivo/` e dos handovers; `kit/testes/` igual a antes; `python3 kit/estado.py fila`, `python3 kit/calendario.py --dias 7` e `python3 kit/tem_trabalho.py fila` respondendo igual.
+6. Um merge único no `main`, apagando o `EM_USO.md` no mesmo envio. Deu conflito: paro e pergunto.
+7. Se a janela acabar antes do passo 6, nada entra no `main`; apago o `EM_USO.md` e aviso.
+
+## Conferência do Órion (01/01, 17h57)
+
+Tabela do lote 1 conferida: nenhum programa depende dos alvos. Pedidos dele já incorporados acima: três links a mais, a condição do `orion/`, o ramo `organizacao/lote-1` e a janela de sábado.
+
+## O que ele tinha para conferir
 
 1. A tabela do lote 1 contra `CHAMADAS_POR_CAMINHO.md` e contra o que o computador que publica chama, que eu não vejo daqui.
 2. Se arquivar `orion/` afeta alguma coisa no PC novo (o norte diz que ele não está instalado lá).
