@@ -76,7 +76,9 @@ def ficha(nome="Rosângela", **muda):
     return {**base, **muda}
 
 
-def test_corta_o_que_e_objetivo():
+def test_corta_o_que_e_objetivo(monkeypatch):
+    registrados = [p for p in fabrica.existentes() if p["nome"] in ("Dona Celma", "Brito", "Jurema")]
+    monkeypatch.setattr(fabrica, "existentes", lambda: registrados)
     fichas = [
         ficha(),
         ficha("Rosângela Dois", traco="trena sem fim", lugar="obra", acao="mede tudo"),

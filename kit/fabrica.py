@@ -29,7 +29,7 @@ JANELAS = ("24h", "72h")  # 1º dia; 72 h só se faltar a de 24 h, com a base na
 PEDIDO = """Crie 30 personagens para shorts em 2D, em português do Brasil, humor adulto e seco. Devolva só um JSON: lista de objetos com
 "nome", "traco" (um traço visual absurdo e fixo, legível em silhueta), "lugar" (fixo, do dia a dia brasileiro), "acao" (que se repete com
 resultado diferente), "narrador" (quem é e a relação com o personagem), "segredo" (nunca dito) e "episodios" (5 objetos com "titulo" e
-"desfecho", todos diferentes). Os 30 diferem entre si em traço, lugar e ação. Não copiar personagem, marca ou pessoa real.
+"desfecho", todos diferentes; cada desfecho traz um fato verdadeiro que dá para conferir em 2 fontes). Os 30 diferem entre si em traço, lugar e ação. Não copiar personagem, marca ou pessoa real.
 Nada de Wesley, cuia, escola, olho amarelo ou sorriso gigante.
 Não repetir nem imitar: {existentes}."""
 
