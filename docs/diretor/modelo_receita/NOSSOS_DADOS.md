@@ -16,9 +16,20 @@
 - 9 publicações do Instagram, 11 do Facebook e 6 do YouTube não casaram com uma pasta (antes de 24/11 ou sem legenda). Ficam sem formato.
 
 ## Nota de abertura nos nossos
-- **Nota grande (`quem_fica_v2`)**: não deu para rodar na nuvem, porque o modelo de imagem não baixa daqui. Falta ler os vídeos no PC (`codigo/pc/le_nossos.py`).
+- **Nota grande (`quem_fica_v2`)**, com os vídeos lidos no PC em 01/01 (`codigo/nota_grande_nossos.py`, regras commitadas antes de rodar; notas em `dados/nota_grande_nossos.csv`):
+
+| Reels | Correlação com segurar (pulo) | Chance de ser acaso |
+|---|---|---|
+| todos (86) | +0,01 | 46% |
+| antes de 20/12 (61) | -0,13 | 84% |
+| de 20/12 em diante (25) | +0,31 | 7% |
+
+  Terço de nota alta e terço de nota baixa pulam quase igual (30,2% x 30,9%). **Não prevê o pulo.**
+- **Ajuste com os nossos** (treino antes de 20/12, teste em 25 reels): com a nota e mais 11 itens, -0,23; com a imagem e o som como o modelo os enxerga, -0,16. Os dois erram mais que chutar a mediana. **Não usar.**
+- **Views** (conferência feita depois, fora das regras): a nota acompanha um pouco as views do Instagram (+0,22 descontando data e duração, 2% de acaso, 86 reels). É fraco e não foi testado em vídeos novos.
+- Próxima conferência sugerida: 08/02, quando os testes de janeiro terminam e há mais reels.
 - **Previsões guardadas em 25/12** (`previsao_2026-12-25.json`): só 3 das 11 têm pulo no Instagram. Nota 82 pulou 20,7%; 31 pulou 27,2%; 28 pulou 58,9%. Ordem certa, mas 3 vídeos não provam nada.
-- **Nota treinada só nos nossos** (`codigo/nota_nossa.py`, regras commitadas antes de rodar): 61 reels de treino, 25 de teste (a partir de 20/12). No teste, correlação de ordem -0,15 (esperado positivo) e erro de 7,66 pontos contra 7,54 chutando a mediana. **Não prevê. Não usar.**
+- **Nota treinada só nos nossos, sem o modelo de imagem** (`codigo/nota_nossa.py`, regras commitadas antes de rodar): 61 reels de treino, 25 de teste (a partir de 20/12). No teste, correlação de ordem -0,15 (esperado positivo) e erro de 7,66 pontos contra 7,54 chutando a mediana. **Não prevê. Não usar.**
 - O que ela não vê: a frase na tela, o personagem e o assunto. O resultado não descarta esses itens.
 
 ## Regra das primeiras horas
