@@ -139,3 +139,10 @@ Literal e motivos em `pedidos_lucas/2027-01-01_calendario_janeiro.md`. Vale de 1
 3. Série de personagem fixo (Dona Celma, Brito, Jurema): bíblia em `docs/diretor/series/personagens_fixos.md`, cartão `personagem-fixo`. Short próprio, sem cena final; o fecho é a ponta do personagem e emenda no 1º quadro. Legenda termina com "Personagens fictícios. O fato é real." [D]
 4. Dias de teste sem vídeo, bloco ou texto em inglês; a faixa de áudio EN do YouTube continua (§2.1). [D]
 5. Na publicação, registrar série, formato, capa, semeado e tradução no videos.jsonl. [D]
+
+## 13. Fábrica de personagens (Lucas, 02/01/2027: "acho legal implementarmos uma versão otmizada da fábrica no fluxo da pipo, sim")
+Literal em `pedidos_lucas/2027-01-02_fabrica_personagens.md`. É um plano ainda não testado com personagem de verdade; detalhe em `docs/diretor/fabrica/FABRICA.md`.
+1. Personagem novo passa por: gerar (`python3 kit/fabrica.py prompt`), cortar (`python3 kit/fabrica.py cortar fichas.json`), registrar em `docs/diretor/fabrica/personagens.json` e quadro parado aprovado pelo Lucas antes do render (§4.22). [T kit/fabrica.py, D]
+2. Piloto de personagem novo só depois de ~08/02, ou antes com palavra do Lucas (§12.2). O calendário e a regra da aposta 1 não mudam. [D]
+3. O `meta.json` de cada episódio leva `personagem` e `episodio`, e o `kit/dados.py video` grava no videos.jsonl. [T]
+4. Juiz em sombra: depois de coletar as métricas (rodada semanal e antes do julgamento de 26/01), rodar `python3 kit/fabrica.py sombra`. Só anota em `dados/personagens_sombra.jsonl`: não dobra, não mata e não decide nada. [D]

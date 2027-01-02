@@ -149,6 +149,9 @@ def caracteristicas(pasta):
         "foto_real": os.path.isdir(os.path.join(pasta, "img")),
         "meme": meta.get("meme"), "erro_proposital": meta.get("erro_proposital"),
         "serie": meta.get("serie"), "parte": meta.get("parte"),
+        # personagem fixo e fábrica (REGRAS §12.5 e §13): o juiz em sombra lê daqui
+        "personagem": meta.get("personagem"), "episodio": meta.get("episodio"),
+        "capa": meta.get("capa"), "semeado": meta.get("semeado"), "traducao_es": meta.get("traducao_es"),
         "nota_gemini": round(sum(notas) / len(notas), 2) if notas else None,
         "experimentos": meta.get("experimentos"),
         "registrado_em": datetime.now().isoformat(timespec="minutes"),
