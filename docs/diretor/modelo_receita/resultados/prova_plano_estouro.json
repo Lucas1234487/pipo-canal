@@ -1,0 +1,43 @@
+{
+ "alvo": "estouro",
+ "contas": {
+  "CatBoost que escolhe": 1,
+  "LightGBM que ordena (xendcg)": 1,
+  "LightGBM": 1,
+  "le_conv_0_juntas": 1,
+  "grande_razao": 1,
+  "regressao logistica (escolha entre 6)": 1,
+  "grande_tres": 1
+ },
+ "desvio": {
+  "CatBoost que escolhe": 0.9171513986154729,
+  "LightGBM": 0.9678915619918996,
+  "LightGBM que ordena (xendcg)": 0.9249864627664972,
+  "regressao logistica (escolha entre 6)": 0.6455979406247655,
+  "grande_razao": 0.6607753294163969,
+  "grande_tres": 0.6290337050461263,
+  "le_conv_0_juntas": 1.4780748546708178
+ },
+ "esperado": {
+  "acerto": 0.6537309404938605,
+  "topo": 0.32411280528943465,
+  "nossa": 0.6789127324749642,
+  "erro": 0.004578296962746789
+ },
+ "sozinhas": {
+  "CatBoost que escolhe": 0.6491,
+  "LightGBM": 0.6452,
+  "LightGBM que ordena (xendcg)": 0.6461,
+  "LDA": 0.6432,
+  "regressao logistica (escolha entre 6)": 0.6402,
+  "logistica com curvas": 0.635,
+  "nucleo por ondas aleatorias": 0.6383,
+  "XGBoost que ordena": 0.6339,
+  "grande_razao": 0.6336,
+  "grande_tres": 0.6395,
+  "grande_estouro": 0.6333,
+  "le_media_0_juntas": 0.5989,
+  "le_conv_0_juntas": 0.5989,
+  "le_atencao_0_juntas": 0.5887
+ }
+}
