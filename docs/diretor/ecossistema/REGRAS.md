@@ -146,3 +146,4 @@ Literal em `pedidos_lucas/2027-01-02_fabrica_personagens.md`. É um plano ainda 
 2. Piloto de personagem novo só depois de ~08/02, ou antes com palavra do Lucas (§12.2). O calendário e a regra da aposta 1 não mudam. [D]
 3. O `meta.json` de cada episódio leva `personagem` e `episodio`, e o `kit/dados.py video` grava no videos.jsonl. [T]
 4. Juiz em sombra: depois de coletar as métricas (rodada semanal e antes do julgamento de 26/01), rodar `python3 kit/fabrica.py sombra`. Só anota em `dados/personagens_sombra.jsonl`: não dobra, não mata e não decide nada. [D]
+5. Produção religada só no PC novo (Lucas, 02/01: "Pode religar sim, no PC novo"; `pedidos_lucas/2027-01-02_religar_producao.md`). Texto: `docs/diretor/prompts/producao_pc.md`. As rotinas de produção e pauta da nuvem seguem desligadas. [D]
