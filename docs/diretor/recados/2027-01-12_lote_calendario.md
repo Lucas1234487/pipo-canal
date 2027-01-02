@@ -79,3 +79,12 @@ A "repostagem de janeiro inverte as versões" dos 4 temas de dezembro (`modelo_r
 **Quem faz:** produção e publicação. **Quando:** de 12 a 21/01.
 
 O short do teste de duração 25 x 55 s (`testes/2027-01_duracao_25x55.md`) sai no **YouTube às 15:00**, não às 18:03, porque a T1 da série de personagens fica com as 18:00. Instagram e Facebook seguem às 18:03. De 08 a 11/01 nada muda. Escolha do Lucas em 02/01 ("Pode usar sua sugestão"; `pedidos_lucas/2027-01-02_duracao_15h.md`). Cada aval de 12 a 21/01 diz a duração do dia.
+
+## (h) Calendário por bancada, de 12/01 em diante (Lucas, 02/01 00:10, "Pode aplicar o negócio do calendário")
+**Quem faz:** produção e publicação. **Quando:** de 12/01 a 08/02. Detalhe em `CALENDARIO_BANCADAS_2027-01.md`; o dia a dia está nos avals.
+
+- **TikTok:** a T1 e a T2 não vão mais inteiras. Às 12:10 e 21:35 sai o TK1: um recorte de até 10 s (gancho e virada) e um de 25 s das mesmas histórias, como cada aval diz. Os cortes K1 seguem às 15:05 (item a) e os novos às 18:05.
+- **Facebook:** de 12 a 14/01 ainda leva a T1 e a T2 do dia. De 15/01, às 12:07 e 15:07, repete os 2 melhores das vagas T dos 3 dias anteriores (mesmo arquivo). Os cortes seguem às 13:37 (item b) e 17:07. O Kwai, se existir, leva o mesmo que o Facebook.
+- **Pilotos da fábrica:** 15 a 20/01 no YouTube às 09:00 e no Instagram só como Trial Reel às 14:00, com 2 aberturas. 2º episódio dos 3 melhores de 23 a 25/01. Cada quadro parado precisa do ok do Lucas antes do render; sem ok, o piloto passa para o próximo dia livre.
+- **Confirmação:** vídeo acima de 3x a mediana da rede no 1º dia vai no dia seguinte para a rede irmã (YouTube ou Instagram), se ainda não tiver ido, e para o Facebook.
+- Nada disso reagenda o que já está na fila até 11/01.

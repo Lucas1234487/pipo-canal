@@ -1,5 +1,7 @@
 # Proposta: um vídeo a mais por dia para testar os pilotos antes de 08/02 (02/01/2027)
 
+> **Substituída em 02/01 às 00:10 pelo calendário por bancada** (Lucas: "Pode aplicar o negócio do calendário"; `CALENDARIO_BANCADAS_2027-01.md`, REGRAS §12.6): os pilotos saem de **15 a 20/01** (Bira, Márcia, Lurdes, Rosângela, Zuleide, Horácio, nessa ordem) no YouTube às 09:00 e no Instagram só como Trial Reel às 14:00; 2º episódio dos 3 melhores de 23 a 25/01. A religação da produção já foi feita à parte (PC novo).
+
 Lucas, 02/01 às 02:36 UTC: "Sim gera, mas não quero que demore sim, com a quantidade de vídeos que estamos fazendo e testando, acho que da pra gente postar mais vídeos por dia". **Nada foi agendado, reagendado ou publicado.** Responda "tudo sim" ou por número.
 
 ## Antes: a produção está parada
