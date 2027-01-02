@@ -14,8 +14,9 @@ from collections import defaultdict
 CHANCE_ACERTO = 0.13  # 4 acertos em 30+ personagens (BuzzFeed Animation Lab, 2021)
 COMUM = (0.0, 0.3)  # media e desvio do efeito, em log
 ACERTO = (math.log(5), 0.6)
-# Calibrado no nosso canal: os videos quase nunca passam de 1,5x o normal para cima, e os tombos
-# grandes sao da distribuicao, nao do personagem. Num perfil que oscila muito para cima: RUIDO 1.0, PISO -9.
+# Escolhidos depois de testar 4 combinacoes na propria simulacao. Valem so para alcance no Instagram e views
+# no YouTube (la quase nada passa de 1,5x o normal); no Facebook 4 de 14 passaram de 2,7x, entao nao usar
+# com Facebook ou TikTok. Num perfil que oscila muito para cima: RUIDO 1.0, PISO -9.
 RUIDO = 0.7  # desvio entre episodios do mesmo personagem, em log
 PISO = -0.7  # nota minima (metade do normal)
 DOBRA, MATA = 0.80, 0.05

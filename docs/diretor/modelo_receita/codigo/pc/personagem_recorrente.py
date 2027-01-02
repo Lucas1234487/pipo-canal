@@ -2,8 +2,9 @@
 
   python personagem_recorrente.py        (usa o que o estouro_base.py ja baixou em pipo_ml/estouro)
 
-Marca propria = palavra que quase so um canal usa e que ele repete. E um substituto para "personagem":
-pega nome e bordao escrito, nao pega personagem que so aparece na imagem.
+Marca propria = palavra que quase so um canal usa e que ele repete. E um substituto FRACO para "personagem":
+pode ser erro de digitacao ou nome de lugar (conferir os exemplos), e nao pega personagem que so aparece na imagem.
+O grupo "manteve" e puxado para cima: o canal continua usando o que deu certo. Serve de pista, nao de chance real.
 Baseline = mediana dos 20 videos anteriores a 1a aparicao. A parte 4 (trancada) nunca e lida nos resultados."""
 import json
 import math
@@ -29,7 +30,8 @@ def palavras(desc, tela, tags):
 
 
 def eventos(ini, fold, fin, textos):
-    """Um evento por canal: a 1a marca propria com pelo menos 10 videos antes dela."""
+    """Por canal, a 1a marca mantida (4+ usos) e a 1a largada (2 ou 3), com pelo menos 10 videos antes.
+    Separadas para um erro de digitacao repetido nao esconder o nome que o canal de fato usou."""
     canais = [(a, z) for a, z in zip(ini[:-1], ini[1:]) if fold[a] < 4]
     toks = {a: [palavras(*(t[i] for t in textos)) for i in range(a, z)] for a, z in canais}
     usam = Counter(p for v in toks.values() for p in set().union(*v))
@@ -40,20 +42,23 @@ def eventos(ini, fold, fin, textos):
                 if usam[p] <= MAX_CANAIS:
                     onde[p].append(k)
         cand = sorted((v[0], -len(v), p) for p, v in onde.items() if v[0] >= 10 and len(v) >= 2)
-        if not cand:
-            continue
-        inicio, _, marca = cand[0]
-        antes = fin[a + max(0, inicio - 20):a + inicio]
-        antes = antes[np.isfinite(antes)]
-        if len(antes) < 10 or np.median(antes) < 100:
-            continue
-        base = float(np.median(antes))
-        com = [a + k for k in onde[marca][:EPISODIOS]]
-        sem = [i for i in range(com[0], com[-1] + 1) if i - a not in set(onde[marca])]
-        nota = lambda ids: [math.log((fin[i] + 1) / base) for i in ids if np.isfinite(fin[i])]
-        y = nota(com)
-        if len(y) >= 2:
-            yield dict(marca=marca, usos=len(onde[marca]), com=y, sem=nota(sem))
+        for grupo in ([c for c in cand if -c[1] >= 4], [c for c in cand if -c[1] < 4]):
+            if grupo:
+                yield from evento(a, fin, onde, grupo[0][0], grupo[0][2])
+
+
+def evento(a, fin, onde, inicio, marca):
+    antes = fin[a + max(0, inicio - 20):a + inicio]
+    antes = antes[np.isfinite(antes)]
+    if len(antes) < 10 or np.median(antes) < 100:
+        return
+    base = float(np.median(antes))
+    com = [a + k for k in onde[marca][:EPISODIOS]]
+    sem = [i for i in range(com[0], com[-1] + 1) if i - a not in set(onde[marca])]
+    nota = lambda ids: [math.log((fin[i] + 1) / base) for i in ids if np.isfinite(fin[i])]
+    y = nota(com)
+    if len(y) >= 2:
+        yield dict(marca=marca, usos=len(onde[marca]), com=y, sem=nota(sem))
 
 
 def resume(ev):

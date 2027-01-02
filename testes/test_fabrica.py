@@ -43,7 +43,8 @@ def test_marca_recorrente_so_le_partes_0_a_3(tmp_path):
             fold.append(4 if canal == 9 else canal % 4)
             ep = i >= 20
             nome = {0: "zubirela", 9: "trancadinho"}.get(canal, f"unico{chr(97 + canal) * 3}")
-            D.append(f"video comum {nome if ep else ''}")
+            erro = "ziburela" if canal == 0 and i in (11, 12) else ""   # palavra rara antes do nome
+            D.append(f"video comum {nome if ep else ''} {erro}")
             fin.append(1000 * (6 if ep and canal == 0 else 1) * rng.uniform(0.9, 1.1))
     n = len(au)
     np.savez(casa / "chave.npz", ids=np.arange(n), au=np.array(au), ct=np.zeros(n, "datetime64[s]"), du=np.zeros(n), o=np.arange(n))
@@ -57,3 +58,4 @@ def test_marca_recorrente_so_le_partes_0_a_3(tmp_path):
                        capture_output=True, text=True, check=True)
     assert "zubirela" in r.stdout and "trancadinho" not in r.stdout
     assert '"canais": 9' in r.stdout and '"pegou_3x": 0.111' in r.stdout
+    assert '"eventos": 10' in r.stdout
