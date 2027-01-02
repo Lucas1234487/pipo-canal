@@ -75,5 +75,7 @@ Pasta `reserva/2026-12-06_C_raptor` (pronto desde 06/12, rascunho no Metricool, 
 
 A "repostagem de janeiro inverte as versões" dos 4 temas de dezembro (`modelo_receita/CICLO_2026-12-28.md`, `PADRAO.md`) não entra antes de 23/01, quando a aposta 2 é julgada, para os dois não medirem o pulo 3 s ao mesmo tempo. Também guardadas até lá: as capas de aviso do vírus ("NÃO DEIXA ELE ENTRAR"), do Gelo x Vulcão ("SAI DE CIMA DO GELO") e do Sol ("QUEM ESTÁ ESMAGANDO O SOL?"), que só saem na repostagem de 3 semanas depois (`series/repost_gancho.md`, a partir de 25/01) e só se a capa A vencer a aposta 2.
 
-## Pendência sem dono no lote
-O teste de duração 25 x 55 s (`testes/2027-01_duracao_25x55.md`, aprovado pelo Lucas em 26/12) põe um short próprio às 18:03 de 08 a 21/01. De 12 a 21/01 ele cai 3 minutos depois da T1 do YouTube (18:00) e também olha o pulo 3 s do IG. O lote não tratou disso: o Diretor leva ao Lucas antes de 12/01.
+## (g) Teste de duração: YouTube às 15:00 de 12 a 21/01
+**Quem faz:** produção e publicação. **Quando:** de 12 a 21/01.
+
+O short do teste de duração 25 x 55 s (`testes/2027-01_duracao_25x55.md`) sai no **YouTube às 15:00**, não às 18:03, porque a T1 da série de personagens fica com as 18:00. Instagram e Facebook seguem às 18:03. De 08 a 11/01 nada muda. Escolha do Lucas em 02/01 ("Pode usar sua sugestão"; `pedidos_lucas/2027-01-02_duracao_15h.md`). Cada aval de 12 a 21/01 diz a duração do dia.
