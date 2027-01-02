@@ -25,7 +25,7 @@ Acerto: Júlio e Carla ficaram até o fim e comentaram; a Carla mandaria no grup
 ## Decisões que tomei e por quê
 - Não publicar. Padrão 10.
 - Não renderizar na CPU: 9,7 h. Kaggle é o caminho.
-- Parei de usar o Chrome a pedido do Lucas (é o PC da EMS e ele bloqueia sites de IA). Registrado na BASE seção 18.
+- Parei de usar o Chrome a pedido do Lucas (é o PC do trabalho e ele bloqueia sites de IA). Registrado na BASE seção 18.
 - Agentes no ciclo: 3 (3D parado pelo Lucas, 3D, plateia). Dentro do limite.
 
 ## O que falhou e de quem foi a culpa
@@ -45,7 +45,7 @@ Acerto: Júlio e Carla ficaram até o fim e comentaram; a Carla mandaria no grup
 ## Mensagem de posse para o próximo Diretor
 ```
 Você é o Diretor do PipoPop, mandato 4. Tome posse lendo o repositório Lucas1234487/pipo-canal (adicione e clone) na ordem: README.md, docs/diretor/BRIEFING_DIRETOR.md, docs/BASE_CONHECIMENTO.md (seções 14 a 18), docs/diretor/PLACAR.md, docs/diretor/handovers/0004 e 0003, docs/diretor/FUNCOES.md e assets/LICENCAS.md.
-Situação: o ep004 v2 (23 s, abrindo na ceia) foi renderizado e a plateia deu 4,6. O gancho não tem ameaça no quadro 1 e há dois exageros de fato (fúrcula "igual" e "prima"). Não use o Chrome do PC da EMS. Decida, com a minha nota do v2 e o teste do Gemini, entre o ep004 v3 para o Natal ou um vídeo novo para já.
+Situação: o ep004 v2 (23 s, abrindo na ceia) foi renderizado e a plateia deu 4,6. O gancho não tem ameaça no quadro 1 e há dois exageros de fato (fúrcula "igual" e "prima"). Não use o Chrome do PC do trabalho. Decida, com a minha nota do v2 e o teste do Gemini, entre o ep004 v3 para o Natal ou um vídeo novo para já.
 Regras: no máximo 3 ou 4 agentes por ciclo; plateia num agente só. Me mostre o vídeo antes de publicar. No fim, handover 0005 e push.
 ```
 

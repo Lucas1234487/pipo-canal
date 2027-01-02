@@ -26,7 +26,7 @@ Atualizado em 24/11/2026 com as decisões do Lucas. Este arquivo vale acima de q
 7. Pessoa real (rosto, nome ou voz) sem autorização. Nada que exponha pessoa privada.
 8. Senha, código ou chave digitada pelo Claude em site. Chave de API nunca no git (repositório público).
 9. Gasto de dinheiro, conta paga ou assinatura sem o Lucas.
-10. O Chrome do PC do trabalho (EMS) ou a conta principal do Lucas no Instagram.
+10. O Chrome do PC do trabalho ou a conta principal do Lucas no Instagram.
 11. Copiar a regra inventada de vídeo que já existe (o Lucas reconhece; a do "nome que dá vida" já existe).
 
 ## 2. Sempre

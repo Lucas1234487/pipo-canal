@@ -53,8 +53,8 @@ Só entra aqui o que é drástico para o negócio (dinheiro, mudar identidade do
 - O sorteio da Mega da Virada de 2026 é em 1º/01/2027, às 11h, e não na noite do dia 31.
 - O cutucador é o único que o Facebook marcou como 18+ (deslogado pede login; a Página segue "Recomendável" e sem problema). Não repostar esse arquivo lá; a história volta ao Facebook dentro do longo das 7 profissões.
 
-## 02/01/2027: quantos cortes por longo (espera o Lucas)
+## 02/01/2027: quantos cortes por longo (DECIDIDO pelo Lucas em 02/01, 12h43: "2 ok", opção A)
 A §3.3 da REGRAS manda publicar 5 por longo; a tabela da §5.7, mais nova (24/12), só tem vaga para 3. Os cortes recortados do longo perdem gente no começo (pulo de 40% contra 31% dos próprios) e os de cena própria em pé, não (29%). São 11 cortes medidos. Detalhe em `aprendizado/LEIA.md`.
 - **A) 3 por longo, todos com cena própria em pé (recomendação).** São os 3 shorts que a §4.16 já pede. As vagas que sobram recebem short próprio. Menos peças e mais render em cada uma.
 - **B) 5 por longo**, com os recortados passando pela arrumação da abertura antes de sair.
-Enquanto isso: 5, como está. Vale só para longo novo; nada agendado muda. O final com pedido de curtir e seguir fica igual: nenhum número aponta contra ele.
+Vale só para longo novo; nada agendado muda. O final com pedido de curtir e seguir fica igual: nenhum número aponta contra ele.

@@ -12,7 +12,8 @@ ids de trecho (CnTk) das decupagem_capNN.json. Os tempos vêm dos trechos (inici
 publicado | descartado. Regra fixa: o corte não contém o capítulo final (o payoff do loop grande).
 
 Datas (19/12, Lucas: "Perfeito sobre os cortes, pode ser 20 por semana"; regras R23 a R28 e 42_shorts_distribuicao.md §1.3):
-- cada longo marca 6 cortes candidatos e publica 5 (o 6º é reserva, sem data, para quando o QA reprovar um);
+- cada longo marca 6 cortes candidatos e publica 3 (Lucas, 02/01/2027; eram 5), de preferência os de cena própria em pé na abertura
+  ("cena_propria": true); os outros são reserva, sem data. Longo de qua/sex/sáb/dom segue a tabela da REGRAS §5.7 (datas_agenda);
 - meta.json do longo grava "rotatividade": "alta" (viral do momento) ou "normal";
 - alta: 2 cortes no dia do lançamento e os outros até +3 dias, um por dia;
 - normal: 1 corte no dia do lançamento e os outros espalhados até +6, no máximo 1 por dia do mesmo longo depois do 1º dia;
@@ -30,7 +31,8 @@ sys.path.insert(0, AQUI)
 ARQ = os.path.join(RAIZ, "dados", "cortes.jsonl")
 STATUS = ("candidato", "aprovado", "na_fila", "publicado", "descartado")
 CONSENSO_MIN = 0.5          # sobreposição entre marcações de revisores diferentes
-MARCADOS, PUBLICADOS = 6, 5  # 19/12: 6 candidatos no roteiro, 5 publicados (1 de reserva)
+MARCADOS, PUBLICADOS = 6, 3  # 02/01/2027: 6 candidatos no roteiro, 3 publicados (eram 5 desde 19/12)
+AGENDA = {2: (0, 1, 2), 4: (0, 1, 3), 5: (0, 1, 3), 6: (0, 1, 3)}  # REGRAS §5.7: dias depois do longo, por dia da semana do longo
 ROTATIVIDADES = ("alta", "normal")
 PRAZO = {"alta": 3, "normal": 6}   # último corte até +3 (alta) ou +6 (normal; o teto do Lucas é uma semana)
 NO_DIA = {"alta": 2, "normal": 1}  # cortes no dia do lançamento do longo
@@ -84,7 +86,8 @@ def junta_marcacoes(marcas):
             if sobreposicao((a["ini"], a["fim"]), (b["ini"], b["fim"])) >= CONSENSO_MIN:
                 grupo.append(b); usadas.add(j)
         cortes.append({"ids": [g["id"] for g in grupo], "ini": min(g["ini"] for g in grupo), "fim": max(g["fim"] for g in grupo),
-                       "revisores": sorted({g["revisor"] for g in grupo}), "consenso": len({g["revisor"] for g in grupo}) > 1, "base": grupo[0]})
+                       "revisores": sorted({g["revisor"] for g in grupo}), "consenso": len({g["revisor"] for g in grupo}) > 1,
+                       "cena_propria": any((g.get("c") or {}).get("cena_propria") is True for g in grupo), "base": grupo[0]})
     return sorted(cortes, key=lambda c: c["ini"])
 
 
@@ -109,9 +112,18 @@ def datas_alvo(data_longo, n, rotatividade="normal"):
     return [(d0 + timedelta(days=x)).isoformat() for x in dias]
 
 
+def datas_agenda(data_longo, n, rotatividade="normal"):
+    """Datas pela tabela da REGRAS §5.7 (nunca 2 cortes do mesmo longo no mesmo dia). Fora dela (outro dia da semana, mais de 3): datas_alvo."""
+    d0 = data_longo if isinstance(data_longo, date) else date.fromisoformat(str(data_longo)[:10])
+    dias = AGENDA.get(d0.weekday())
+    if not dias or n > len(dias):
+        return datas_alvo(d0, n, rotatividade)
+    return [(d0 + timedelta(days=x)).isoformat() for x in dias[:n]]
+
+
 def escolhe_publicados(cortes, n=PUBLICADOS):
-    """(publicados, reserva): prioridade para o consenso dos 2 revisores, depois a ordem do longo; os publicados voltam na ordem da história."""
-    pri = sorted(cortes, key=lambda c: (not c.get("consenso"), c["ini"]))
+    """(publicados, reserva): primeiro os de cena própria em pé, depois o consenso dos 2 revisores, depois a ordem do longo; os publicados voltam na ordem da história."""
+    pri = sorted(cortes, key=lambda c: (not c.get("cena_propria"), not c.get("consenso"), c["ini"]))
     pub = sorted(pri[:n], key=lambda c: c["ini"])
     return pub, pri[n:]
 
@@ -149,9 +161,9 @@ def checa_grade(linhas, segunda):
         d = str(l.get("data_alvo") or "")[:10]
         if d in cont and l.get("status") != "descartado":
             cont[d] += 1
-    falhas = [f"{d}: {c} corte(s) (piso de {PISO_DIA} por dia)" for d, c in cont.items() if c < PISO_DIA]
+    falhas = [f"{d}: {c} corte(s) (piso de {PISO_DIA} shorts por dia: complete com short próprio)" for d, c in cont.items() if c < PISO_DIA]
     tot = sum(cont.values())
-    avisos = [f"{tot} cortes na semana (meta de {META_SEMANA})"] if tot < META_SEMANA else []
+    avisos = [f"{tot} cortes na semana (meta de {META_SEMANA} shorts: complete com short próprio)"] if tot < META_SEMANA else []
     return falhas, avisos
 
 
@@ -198,9 +210,12 @@ def registra(work, arq=ARQ):
     longo = os.path.basename(os.path.normpath(work)); d0 = data_do_longo(work)
     rot = rotatividade(work)
     if len(cortes) < MARCADOS:
-        avisos.append(f"{len(cortes)} corte(s) depois do consenso: marque {MARCADOS} candidatos ({PUBLICADOS} publicam, 1 de reserva)")
+        avisos.append(f"{len(cortes)} corte(s) depois do consenso: marque {MARCADOS} candidatos ({PUBLICADOS} publicam, o resto é reserva)")
     pub, reserva = escolhe_publicados(cortes)
-    alvos = {id(c): a for c, a in zip(pub, datas_alvo(d0, len(pub), rot))}
+    sem = [c["ids"][0] for c in pub if not c["cena_propria"]]
+    if sem:
+        avisos.append(f"sem cena própria em pé na abertura: {', '.join(sem)}. Dê uma abertura nossa antes de produzir; sem isso o corte não sai (REGRAS §3.3)")
+    alvos = {id(c): a for c, a in zip(pub, datas_agenda(d0, len(pub), rot))}
     base = ler(arq); por_id = {l["corte"]: l for l in base}
     novas = []
     for c in sorted(cortes, key=lambda c: c["ini"]):
@@ -208,7 +223,7 @@ def registra(work, arq=ARQ):
         b = c["base"]; cid = f"{longo}#{c['ids'][0]}"
         linha = {"corte": cid, "longo": longo, "de": b["de"], "ate": b["ate"], "inicio_s": round(c["ini"], 2), "fim_s": round(c["fim"], 2),
                  "revisores": c["revisores"], "consenso": c["consenso"], "marcacoes": c["ids"], "status": "candidato", "data_alvo": alvo,
-                 "redes": None, "short": None, "related_video": None, "rotatividade": rot, "reserva": alvo is None,
+                 "redes": None, "short": None, "related_video": None, "rotatividade": rot, "reserva": alvo is None, "cena_propria": c["cena_propria"],
                  "abertura": b["c"].get("abertura"), "fecho": b["c"].get("fecho"), "por_que": b["c"].get("por_que")}
         ant = por_id.get(cid)
         if ant:                  # reregistrar não desfaz a decisão do Diretor

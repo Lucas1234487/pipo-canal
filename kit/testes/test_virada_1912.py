@@ -160,12 +160,22 @@ def test_datas_fluxo_normal():
     assert C.datas_alvo("2026-12-25", 5) == ds                            # normal é o padrão
 
 
-def test_marca_6_publica_5():
-    assert C.MARCADOS == 6 and C.PUBLICADOS == 5
+def test_marca_6_publica_3():
+    assert C.MARCADOS == 6 and C.PUBLICADOS == 3
     cortes = [{"ini": float(i), "consenso": i in (2, 4)} for i in range(6)]
     pub, res = C.escolhe_publicados(cortes)
-    assert len(pub) == 5 and len(res) == 1 and not res[0]["consenso"]
+    assert len(pub) == 3 and len(res) == 3 and not any(c["consenso"] for c in res)
     assert [c["ini"] for c in pub] == sorted(c["ini"] for c in pub)       # ordem da história
+    cortes = [{"ini": float(i), "consenso": i in (0, 1), "cena_propria": i in (3, 4, 5)} for i in range(6)]
+    assert [c["ini"] for c in C.escolhe_publicados(cortes)[0]] == [3.0, 4.0, 5.0]   # cena própria vem antes do consenso
+
+
+def test_datas_dos_3_cortes_seguem_a_tabela_5_7():
+    assert C.datas_agenda("2027-01-06", 3) == ["2027-01-06", "2027-01-07", "2027-01-08"]           # quarta: qua, qui, sex
+    assert C.datas_agenda("2027-01-08", 3, "alta") == ["2027-01-08", "2027-01-09", "2027-01-11"]   # sexta: sex, sáb, seg
+    assert C.datas_agenda("2027-01-09", 3) == ["2027-01-09", "2027-01-10", "2027-01-12"]           # sábado: sáb, dom, ter
+    assert C.datas_agenda("2027-01-10", 3) == ["2027-01-10", "2027-01-11", "2027-01-13"]           # domingo: dom, seg, qua
+    assert C.datas_agenda("2027-01-05", 3) == C.datas_alvo("2027-01-05", 3)                         # fora da tabela
 
 
 def test_grade_da_semana_piso_2_por_dia_e_meta_20():

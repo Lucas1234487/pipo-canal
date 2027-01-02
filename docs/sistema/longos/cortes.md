@@ -2,6 +2,8 @@
 
 > **19/12 (Lucas): as datas mudaram.** 6 cortes marcados, 5 publicados; alta rotatividade: 2 no dia do longo e o resto até +3; normal: 1 no dia e o resto até +6, um por dia; meta de 20 por semana e piso de 2 por dia; o 1º corte só depois do longo público; cena final de 3 s chamando para seguir e para o produto do momento (REGRAS §5.2). O item 4 abaixo ("1º em +3, nunca 2 no mesmo dia") e a publicação "YouTube em EN com faixa PT" estão superados: ver `README.md` (seção de 19/12) e `kit/cortes.py`.
 
+> **02/01/2027 (Lucas): publica 3 por longo, não 5,** todos com cena própria em pé, nas datas da REGRAS §5.7.
+
 > **02/01/2027: antes de produzir, `python3 kit/aprender.py cortes <pasta do longo>`** (REGRAS §15). Cada candidato leva também `topo` (frase escrita no alto) e `cena_propria` (true se a abertura é cena nossa em pé). Corte com imagem só recortada do longo, ou que abre dizendo lugar e data, volta para arrumar a abertura.
 
 Projeto de 07/12. Base: `README.md` desta pasta ("Cortes dos longos"), `juiz_longo.md` ("Marcação dos cortes"), `decisoes_sabatina_0712.md` item 20 e `motor_16x9.md`.

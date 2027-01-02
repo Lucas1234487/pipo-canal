@@ -18,7 +18,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 5. "Made for kids". Público: 18 anos que quer aprender e o de ~35 que se sente com 25. [T buffer.py]
 6. Senha, chave, e-mail, telefone ou documento no repo, no painel ou em mensagem. [T guard.py, a ampliar]
 7. Commit, PR ou comentário com autoria que não seja "Lucas Costa Oliveira" + noreply do GitHub, ou com Co-Authored-By, "Claude" ou "Generated with Claude Code". [T gancho de commit, a criar]
-8. Chrome do PC da EMS, ou digitar senha em site.
+8. Chrome do PC do trabalho, ou digitar senha em site.
 
 ## 2. O que o canal é
 1. Canal PipoPop, em português nas 3 redes; o YouTube leva faixa de áudio EN em todo vídeo, longo e short (09:46, 12:57). [T checa_idioma_pt, faixa EN = FALHA]

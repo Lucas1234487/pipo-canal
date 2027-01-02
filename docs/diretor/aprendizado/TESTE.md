@@ -25,3 +25,9 @@ Já estão agendados e ninguém mexe neles. São 9 recortados do longo (02, 03, 
 - **Previsão:** no Instagram, o pulo mediano dos recortados fica 4 pontos ou mais acima do dos shorts próprios dos mesmos dias (sem reprise).
 - **Se der menos de 2 pontos,** a trava da imagem recortada sai do `kit/aprender.py`.
 - **Ler em 13/01** com `cortes_contra_proprios.py`, trocando o período.
+
+## Previsão registrada em 02/01/2027, antes de publicar: as 9 amostras do laboratório
+O Lucas viu as 9 antes do público, gostou mais do coelho que some e não entendeu muito as outras 8. Saem todas sem mudança ("Não mude os 8, poste assim, vamos testar").
+- **Previsão:** no Instagram, o coelho tem pulo menor que a mediana das outras 8, cada uma medida contra a mediana dos 14 reels anteriores a ela, com 48 h ou mais.
+- **Leitura:** quando as 9 tiverem 48 h (o Confete de Sol sai perto de 06/02; sem ele, lê com 8 e marca como parcial).
+- **Quanto vale:** é 1 vídeo contra 8. Acertar só por sorte acontece em cerca de metade das vezes. Serve para somar às outras notas dele, não vira regra sozinho.

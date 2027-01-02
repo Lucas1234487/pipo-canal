@@ -220,7 +220,7 @@ Galinha come milho. Quando o vídeo revela que a galinha é dinossauro, a Pipo (
 - Cuidado de fato: não dizer nem mostrar que a galinha "escapou" da extinção ou descende do T. rex; o certo é "os ancestrais das aves sobreviveram" e "a galinha é prima do T. rex". A fúrcula fica no alto do peito, entre os ombros.
 
 ## 18. Mandato 3 (23/11/2026)
-- NUNCA usar o Chrome do PC do trabalho do Lucas (EMS) para o canal. Ele bloqueia sites de IA por política da empresa, e o Lucas decidiu (23/11, 08h22) parar de usar esse Chrome. Kaggle, Studio e publicação só num Chrome pessoal ou com o Lucas fazendo o clique.
+- NUNCA usar o Chrome do PC do trabalho do Lucas para o canal. Ele bloqueia sites de IA por política da empresa, e o Lucas decidiu (23/11, 08h22) parar de usar esse Chrome. Kaggle, Studio e publicação só num Chrome pessoal ou com o Lucas fazendo o clique.
 - O .gitignore tinha "sfx/" e escondia assets/sfx: os ~280 efeitos CC0 nunca tinham entrado no repo. Corrigido para "kit/sfx/"; efeitos baixados de novo com a licença CC0 conferida na página (proveniencia.tsv).
 - kit/tts.py: opção "trim": true corta o silêncio que o edge-tts deixa no fim de cada frase (o mesmo texto caiu de 28 s para 22 s). Usar sempre.
 - Mãos CC0 com rig: assets/modelos/maos_arms_lowpoly (DevMops, OpenGameArt). Texturas da galinha Kelgar recuperadas do blend do v1 para assets/modelos/galinha_kelgar/textures.

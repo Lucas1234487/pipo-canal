@@ -34,6 +34,8 @@ O alvo é o **pulo nos 3 s no Instagram**, contra a mediana dos 14 reels anterio
 - "Reprovou" antes de publicar: não sai. Sempre foi assim.
 - "Gostou" conta a favor, e nos nossos combina com o público: os 5 que ele gostou e têm número perderam 9 pontos a menos de gente no começo que a régua do dia. Os 5 que ele reprovou também foram normais (−2). São poucos; `LICOES.md` refaz a conta a cada leitura.
 
+- Amostra que ainda não tem pasta na fila entra como `amostra_<nome>`. Quando ganhar pasta e sair igual, registre de novo com o nome da pasta e as mesmas palavras, para a nota encontrar os números. Se a amostra mudou, ele vê de novo e a nota é outra.
+
 ## Os cortes
 Medidos em 02/01 por `cortes_contra_proprios.py` (20 a 31/12). O YouTube só tem 3 cortes medidos: a última leitura de lá é de 28/12.
 
@@ -53,3 +55,5 @@ Com os 2 de 01/01, os de cena própria ficam em 5, com pulo mediano de 29,2%. No
 Nos 11 cortes já medidos, a trava teria deixado passar 5 (pulo mediano 29%) e mandado arrumar 6 (40%). Ela foi escrita **depois** de ver esses números: a prova é a dos cortes de 02 a 10/01, em `TESTE.md`.
 
 Corte que não passa ganha abertura nova. Se nem assim, não sai.
+
+**Quantos:** 3 por longo novo, todos com cena própria em pé (Lucas, 02/01/2027). Continuam 6 marcados, e saem os 3 melhores (`kit/cortes.py`), nas datas da REGRAS §5.7.

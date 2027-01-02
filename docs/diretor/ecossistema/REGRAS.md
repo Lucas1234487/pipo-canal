@@ -18,7 +18,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 5. "Made for kids". Público: 18 anos que quer aprender e o de ~35 que se sente com 25. [T buffer.py]
 6. Senha, chave, e-mail, telefone ou documento no repo, no painel ou em mensagem. [T guard.py, a ampliar]
 7. Commit, PR ou comentário com autoria que não seja "Lucas Costa Oliveira" + noreply do GitHub, ou com Co-Authored-By, "Claude" ou "Generated with Claude Code". [T gancho de commit, a criar]
-8. Chrome do PC da EMS, ou digitar senha em site.
+8. Chrome do PC do trabalho, ou digitar senha em site.
 9. Deixar aba aberta no Chrome do Lucas depois de usar: no máximo 1 ou 2 abas e cada uma fechada na hora em que parar de usar (22/12). [D]
 
 ## 2. O que o canal é
@@ -31,7 +31,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 ## 3. Grade
 1. 4 longos por semana às 11:00, 8 a 10,5 min (480 a 630 s): quarta dark (`_LD`), sexta animação séria (`_LA`), sábado 3D simples e bonito (`_L3`), domingo curta cinematográfico (`_LF`). [T LONGOS, LIMITES_LONGO] Dentro da faixa a duração é livre (P9).
 2. Shorts todo dia, sem exceção, no mínimo 2 por dia; meta 20 por semana. Acabaram os 3 shorts por dia gerados do nada. [T checa_grade, a ligar no portão]
-3. Todo longo marca 6 cortes e publica 5. Cada corte é trecho real do longo. Rotatividade alta: 2 no dia e o resto até +3; normal: 1 no dia e o resto até +6, 1 por dia. O 1º corte só depois do longo público. [T cortes.py]
+3. Todo longo novo marca 6 cortes e publica os 3 melhores, todos com cena própria em pé na abertura (Lucas, 02/01/2027; eram 5). Cada corte é trecho real do longo. Datas pela tabela da §5.7. O 1º corte só depois do longo público. As outras vagas do dia são de short próprio. [T cortes.py]
 4. Segunda, terça e quinta: 1 short extra próprio, em loop, sem cena final. [T contrato_roteiro]
 5. Transição: até a base de cortes cobrir o piso, completa-se com short extra em loop. Sábado sem pipeline 3D pronta = 2D sério, até a data que o Diretor marcar no ESTADO. [D]
 
@@ -80,7 +80,7 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
    - Facebook: link do longo NO FACEBOOK na 1ª linha da legenda e no 1º comentário. Link para fora da Meta pode ter teto de 2 por mês por página, contando comentário; link do próprio Facebook não conta.
 5. Cena final = `kit2d/cena_final_v2.py --estilo charmosa --troca` (22/12, aprovada): a Pipo chega andando, vira a cabeça suave, acena, estoura em pipoca e fecha em iris-out; o título da tela é do próprio vídeo (`cena_final.tela`), a legenda é a fala gravada e o cartão mostra o produto mais recente ligado ao tema. [T]
 6. Short que SAI DE LONGO termina pedindo curtir e seguir (no Facebook, sem "curte"). O short AVULSO, sem longo junto, continua em loop e sem pedido (correção do Lucas, 24/12 07:39). [D]
-7. Agenda dos cortes (Lucas, 24/12 07:44): 3 shorts por dia, nunca 2 cortes do mesmo longo no mesmo dia, e corte só depois do longo dele no ar. Longos A quarta, B sexta, C sábado, D domingo. [T a criar]
+7. Agenda dos cortes (Lucas, 24/12 07:44): 3 shorts por dia, nunca 2 cortes do mesmo longo no mesmo dia, e corte só depois do longo dele no ar. Longos A quarta, B sexta, C sábado, D domingo. [T cortes.datas_agenda]
    | dia | cortes | autorais |
    |---|---|---|
    | qua | A1, D3 | 1 |
@@ -155,4 +155,4 @@ Literal em `pedidos_lucas/2027-01-02_aprender_com_os_videos.md`; como funciona e
 2. A produção lê `LICOES.md` e passa as aberturas por `kit/aprender.py escolher` antes de escrever. A nota ordena, não reprova: no teste com os vídeos já publicados ela não acertou o bastante. [T, D]
 3. Um resultado isolado nunca vira regra. Lição pede 8 vídeos, 95% de chance e confirmação em vídeo publicado depois; a que deixa de se confirmar cai, com data. [T]
 4. Corte de longo passa pela mesma seleção antes de ser produzido (`kit/aprender.py cortes`): cena própria em pé na abertura e 1ª fala que já diz o que acontece. O que não passar ganha abertura nova. [T]
-5. Quantos cortes por longo: seguem os 5 da §3.3 até o Lucas escolher (`DECISOES_LUCAS.md`). Não muda o calendário de 12/01 a 08/02 nem o que já está agendado. [D]
+5. Quantos cortes por longo: 3, com cena própria (Lucas, 02/01/2027, "2 ok"; §3.3). Vale para longo novo. Não muda o calendário de 12/01 a 08/02 nem o que já está agendado. Longo com menos de 3 bons: arruma a abertura do próximo candidato; se nem assim, sai com menos e a vaga vira short próprio. [T, D]

@@ -62,7 +62,7 @@ As regras de gancho se contradizem entre si: o quadro 0 pede rosto com emoção 
 | `kit/contrato_roteiro.py:168` | "compartilhar" não é chamada aceita | depende da P4 |
 
 ### 1.7 Ganchos do Órion (orion/plugin/hooks)
-Funcionam: Haiku negado, teto de agentes, `git add` amplo, push forçado, chave com formato de token, `buffer.py agendar` sem pasta, apagar pasta `_M/_H/_C`, Chrome da EMS. Furos testados:
+Funcionam: Haiku negado, teto de agentes, `git add` amplo, push forçado, chave com formato de token, `buffer.py agendar` sem pasta, apagar pasta `_M/_H/_C`, Chrome do trabalho. Furos testados:
 - `rm -rf fila/AAAA-MM-DD_LD` (e `_LA`, `_L3`, `_LF`, cortes, a fila inteira) passa: o guarda só conhece `_M/_H/_C`.
 - `python kit\buffer.py agendar` com barra do Windows passa sem `--pasta`.
 - Agendar pelo Metricool (createScheduledPost) pula o portão `guardrails.py`.

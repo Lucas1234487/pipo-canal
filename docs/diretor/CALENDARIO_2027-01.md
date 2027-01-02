@@ -8,7 +8,7 @@ Base (na pasta de pesquisa do Diretor, fora do repo): 20_sintese.md (apostas 1 a
 
 ## 0. Regras do calendário
 
-- Longos (qua a dom 11:00) e os 5 cortes de cada longo seguem como estão. Os testes ocupam as vagas de short autoral (a vaga extra de seg/ter/qui vira vaga de teste todo dia) e, onde a tabela diz, uma 2ª vaga de teste.
+- Longos (qua a dom 11:00) e os cortes de cada longo (3 nos longos novos desde 02/01, REGRAS §3.3) seguem como estão. Os testes ocupam as vagas de short autoral (a vaga extra de seg/ter/qui vira vaga de teste todo dia) e, onde a tabela diz, uma 2ª vaga de teste.
 - Vaga T1 (aposta 1, depois vencedor): YouTube 18:00, Instagram 21:30, TikTok 21:35, Facebook 15:07.
 - Vaga T2 (aposta 2, depois F1/F2/F4/P1): YouTube 12:00, Instagram 19:30, TikTok 12:10, Facebook 12:07.
 - Teste de duração 25 x 55 s (de 08 a 21/01, `testes/2027-01_duracao_25x55.md`): de 12 a 21/01 o YouTube sai às 15:00, para a T1 ficar com as 18:00; Instagram e Facebook às 18:03 (escolha do Lucas em 02/01).

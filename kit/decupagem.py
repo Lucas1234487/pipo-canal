@@ -695,7 +695,7 @@ def valida_capitulos(ci):
     return F, A, O, caps
 
 
-CORTES_MIN_NOVO = 6                  # 19/12: cada longo marca 6 candidatos (5 publicados + 1 reserva; kit/cortes.py MARCADOS)
+CORTES_MIN_NOVO = 6                  # 19/12: cada longo marca 6 candidatos (3 publicados + reserva desde 02/01/2027; kit/cortes.py MARCADOS)
 TIPOS_CORTE_JOGO = ("quiz", "detetive")
 SUF_LONGO_NOVO = re.compile(r"_(LD|LA|L3|LF)$")
 
@@ -713,7 +713,7 @@ def _cortes(ci, ordem, novo=False):
     if novo:
         n = len(cs) if isinstance(cs, list) else 0
         if n < CORTES_MIN_NOVO:
-            F.append(f"cortes_candidatos: {n} marcado(s); o longo novo marca {CORTES_MIN_NOVO} (5 publicados + 1 reserva)")
+            F.append(f"cortes_candidatos: {n} marcado(s); o longo novo marca {CORTES_MIN_NOVO} (3 publicados, o resto é reserva)")
         # quiz/detetive (R86) é opcional desde 22/12 11:02 ("só quando e se fizer sentido"): sem aviso de falta
     if cs in (None, []):
         return F, A

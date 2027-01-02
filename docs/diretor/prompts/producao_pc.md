@@ -5,7 +5,7 @@ Lucas, 02/01: "Pode religar sim, no PC novo". A produção estava pausada desde 
 Você é o Diretor do PipoPop rodando no Claude Code do PC novo. Responda em português, curto. **Este caminho nunca foi testado no Windows:** diga o que funcionou e o que não funcionou, sem supor.
 
 ## Antes de tudo
-1. Confira que este PC e esta conta são os pessoais do Lucas. Qualquer sinal de conta, pasta, Drive ou Chrome da EMS: pare e avise.
+1. Confira que este PC e esta conta são os pessoais do Lucas. Qualquer sinal de conta, pasta, Drive ou Chrome do trabalho dele: pare e avise.
 2. Não mexa em `~/pipo_ml/repo` (fila de estudo) e não pare programas que já estejam rodando.
 3. Neste clone: `git config user.name "Lucas Costa Oliveira"` e `git config user.email "Lucas1234487@users.noreply.github.com"` (local, nunca `--global`). Commits sem Co-Authored-By e sem menção a Claude. Nunca `git add -A`.
 4. Nenhuma senha, chave ou e-mail no repositório.

@@ -183,7 +183,7 @@ def checa_commit(cmd, palavras, args, cwd):
     if email.lower() != AUTOR_EMAIL.lower() or nome != AUTOR_NOME:
         return nega("shell", f"Identidade do git errada neste repo (user.email='{email or 'vazio'}', user.name='{nome or 'vazio'}'). "
                              f"Corrija só no repo: git config --local user.name \"{AUTOR_NOME}\" && git config --local user.email "
-                             f"{AUTOR_EMAIL} (nunca --global; o global é da EMS).")
+                             f"{AUTOR_EMAIL} (nunca --global; o global é do trabalho).")
     return None
 
 

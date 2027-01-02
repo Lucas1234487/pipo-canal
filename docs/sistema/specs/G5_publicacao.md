@@ -14,7 +14,7 @@
 Missão: pôr no ar tudo o que está na fila, nos horários de pico, com metadados completos, sem tocar em conta errada.
 
 ## Pré-condições
-- Claude in Chrome conectado ao Chrome PESSOAL do Lucas (conta luc2015oli). Se a página aberta mostrar bloqueio corporativo ou conta da EMS, pare na hora e registre: é o PC do trabalho.
+- Claude in Chrome conectado ao Chrome PESSOAL do Lucas (conta luc2015oli). Se a página aberta mostrar bloqueio corporativo ou conta da empresa, pare na hora e registre: é o PC do trabalho.
 - Canal no Studio: PipoPop (@pipopo.88). Se a conta não estiver logada, deixe a tela de login aberta e avise; nunca digite senha.
 
 ## Passos

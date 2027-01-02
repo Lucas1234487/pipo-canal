@@ -1,6 +1,6 @@
 {
- "atualizado": "2027-01-02 11:17",
- "videos": 83,
+ "atualizado": "2027-01-02 15:48",
+ "videos": 85,
  "regua_pulo": 30.65,
  "licoes": {
   "situacao": {
@@ -8,7 +8,7 @@
    "chance": 0.99,
    "efeito": -3.6,
    "com": 9,
-   "sem": 74,
+   "sem": 76,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
@@ -23,10 +23,10 @@
   },
   "perto": {
    "lado": "ajuda",
-   "chance": 0.59,
-   "efeito": -0.3,
-   "com": 53,
-   "sem": 30,
+   "chance": 0.5,
+   "efeito": -0.0,
+   "com": 54,
+   "sem": 31,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
@@ -44,8 +44,8 @@
    "chance": 0.8,
    "efeito": -1.2,
    "com": 19,
-   "sem": 64,
-   "desde": "2027-01-02 11:11",
+   "sem": 66,
+   "desde": "2027-01-02 15:48",
    "historico": [
     {
      "em": "2027-01-02 11:11",
@@ -53,16 +53,23 @@
      "lado": "ajuda",
      "efeito": -1.2,
      "com": 19
+    },
+    {
+     "em": "2027-01-02 15:48",
+     "estado": "indicio",
+     "lado": "ajuda",
+     "efeito": -1.2,
+     "com": 19
     }
    ],
-   "estado": "sem sinal"
+   "estado": "indicio"
   },
   "numero": {
    "lado": "atrapalha",
-   "chance": 0.91,
-   "efeito": 2.2,
-   "com": 7,
-   "sem": 76,
+   "chance": 0.95,
+   "efeito": 2.6,
+   "com": 8,
+   "sem": 77,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
@@ -80,7 +87,7 @@
    "chance": 0.5,
    "efeito": 0.0,
    "com": 0,
-   "sem": 83,
+   "sem": 85,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
@@ -95,10 +102,10 @@
   },
   "recorte": {
    "lado": "atrapalha",
-   "chance": 0.69,
-   "efeito": 0.9,
-   "com": 4,
-   "sem": 79,
+   "chance": 0.78,
+   "efeito": 1.4,
+   "com": 5,
+   "sem": 80,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
@@ -114,10 +121,10 @@
   "corte": {
    "lado": "atrapalha",
    "chance": 0.8,
-   "efeito": 1.5,
-   "com": 6,
+   "efeito": 1.4,
+   "com": 8,
    "sem": 77,
-   "desde": "2027-01-02 11:11",
+   "desde": "2027-01-02 15:48",
    "historico": [
     {
      "em": "2027-01-02 11:11",
@@ -125,16 +132,23 @@
      "lado": "atrapalha",
      "efeito": 1.5,
      "com": 6
+    },
+    {
+     "em": "2027-01-02 15:48",
+     "estado": "sem sinal",
+     "lado": "atrapalha",
+     "efeito": 1.4,
+     "com": 8
     }
    ],
-   "estado": "indicio"
+   "estado": "sem sinal"
   },
   "comprido": {
    "lado": "ajuda",
    "chance": 0.97,
    "efeito": -2.5,
    "com": 22,
-   "sem": 61,
+   "sem": 63,
    "desde": "2027-01-02 11:11",
    "historico": [
     {
