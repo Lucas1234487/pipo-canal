@@ -1,8 +1,8 @@
 # Fábrica de personagens (01/01/2027)
 
-**Estado: plano não testado.** Nenhum personagem passou por ele. São dois programas pequenos e uma lista de regras, e os números vêm de suposições.
+**Estado: no fluxo desde 02/01 (REGRAS §13), ainda não testado.** Nenhum personagem passou por ele do começo ao fim, e os números vêm de suposições.
 
-Pedido do Lucas: mais casos como o do Wesley, um modelo de IA e um fluxo para criar personagens nossos. Nada aqui muda o calendário, a produção ou a regra de julgamento dos personagens atuais. Nada foi publicado.
+Pedido do Lucas: mais casos como o do Wesley, um modelo de IA e um fluxo para criar personagens nossos. Não muda o calendário, a agenda nem a regra de julgamento dos personagens atuais. Nada foi publicado.
 
 ## 1. Resposta curta
 
@@ -49,9 +49,9 @@ Conferi as fontes das tabelas por uma ferramenta que resume a página, sem abrir
 
 Quatro peças. Nenhuma está treinada: só a última seria, e ainda não tem dado para isso.
 
-1. **Gerador** (LLM grátis): recebe a ficha em branco (seção 6) e devolve 30 candidatos diferentes entre si.
+1. **Gerador** (LLM grátis): recebe o pedido da seção 6 e devolve 30 candidatos diferentes entre si.
 2. **Porteiro**: lista de cortes objetivos (seção 4, etapa 2). Não dá nota de sucesso. A melhor conta que temos, com o histórico do canal, acerta 65,5% ao apontar qual vídeo estoura contra um comum, e nunca viu personagem.
-3. **Juiz** (`juiz.py`): depois de cada episódio, diz a chance de o personagem ser um acerto.
+3. **Juiz** (`juiz.py`): depois de cada episódio, diz a chance de o personagem ser um acerto. No fluxo ele roda só em sombra: anota e não decide.
    - Nota do episódio: log das views do 1º dia sobre a mediana dos 20 anteriores, média das redes, com piso de metade do normal (tombo grande é distribuição).
    - Parte de 13% de chance e atualiza: comum fica perto de 1 vez o normal, acerto perto de 5 vezes.
    - Dobra acima de 80%, mata abaixo de 5%, nunca decide com 1 episódio. Na simulação, os vídeos extras são sorteados com mais peso para quem tem mais chance; o `juiz.py` sozinho não distribui nada.
@@ -85,42 +85,42 @@ Num perfil que oscila muito para cima (desvio 1,0, normal), a regra "2 de 4 pass
 
 ## 4. Fluxo de desenvolvimento
 
-| Etapa | O que sai | Passa se | Quem |
+| Etapa | Como | Passa se | Quem |
 |---|---|---|---|
-| 1. Gerar | 30 fichas | não repete nome, traço nem motor de episódio | IA |
-| 2. Cortar | 6 fichas | todos os cortes abaixo | IA |
-| 3. Desenhar | 1 quadro parado por personagem | reconhecível em silhueta preta no tamanho do celular; Lucas aprova (REGRAS §4.22) | IA e Lucas |
-| 4. Piloto | 1 short de 15 a 30 s por personagem, mesmo formato e horário | passou no portão | IA; Lucas aprova o post |
-| 5. Julgar | chance de cada um em 72 h | metade de cima ganha o 2º e o 3º episódio | juiz |
-| 6. Dobrar | 1 por dia por 2 semanas, situação e desfecho sempre novos | 3 seguidos abaixo da própria média: entra um 2º personagem ou descansa | juiz e Lucas |
-| 7. Registrar | personagem, episódio e notas no `videos.jsonl` | sempre, também os que morreram | IA |
+| 1. Gerar | `python3 kit/fabrica.py prompt` e colar numa IA grátis; salvar o JSON | 30 fichas | IA |
+| 2. Cortar | `python3 kit/fabrica.py cortar fichas.json` | regras abaixo | script |
+| 3. Escolher e registrar | 6 fichas em `personagens.json`, cada uma abrindo 20 episódios diferentes | o script não mede graça, originalidade nem nome de marca: conferir à mão | IA |
+| 4. Desenhar | 3 direções visuais e 1 quadro parado (REGRAS §4.22) | reconhecível em silhueta; Lucas aprova | IA e Lucas |
+| 5. Piloto | 1 short de 15 a 30 s por personagem, mesmo formato e horário; só depois de ~08/02 (REGRAS §12.2) | portão; Lucas aprova o post | IA e Lucas |
+| 6. Medir | `meta.json` com `personagem` e `episodio`; `kit/dados.py video`; métricas de 24 h; `python3 kit/fabrica.py sombra` | só anota | script |
+| 7. Decidir | pela regra escrita antes do piloto; o juiz é só consulta | situação e desfecho sempre novos | Diretor e Lucas |
 
-Cortes da etapa 2:
-- um traço absurdo fixo, uma ação fixa e um lugar;
-- dá para listar 20 episódios diferentes, com desfechos diferentes (o YouTube não monetiza "personagens na mesma situação repetidas vezes com o mesmo desfecho");
-- nada de Wesley, cuia, escola, olho amarelo ou sorriso gigante, nem parecido com marca ou pessoa real;
-- nunca política, religião ou futebol; humor adulto, não infantil;
-- dá para desenhar no `kit2d` em camadas, que mantém o personagem igual de graça e deixa prova de autoria.
+O corte tira, sem dar nota:
+- ficha sem traço, lugar, ação, narrador, segredo ou 5 episódios;
+- título ou desfecho repetido (o YouTube não monetiza "personagens na mesma situação repetidas vezes com o mesmo desfecho");
+- Wesley, cuia, escola, olho amarelo ou sorriso gigante;
+- nome, traço, lugar ou ação parecidos com os de um personagem já registrado (compara palavras, não pega sinônimo).
 
 Trial Reels pode ajudar no piloto (vai só para não seguidores, métricas em cerca de 24 h), se a conta for elegível.
 
 ## 5. Como isso encaixa nos personagens atuais
 
 - Dona Celma, Brito e Jurema: 12 episódios de 12 a 23/01, decisão em 26/01 pela regra já escrita. Nada muda.
-- O juiz roda **em sombra**: registrado aqui antes do 1º episódio, com `RUIDO = 0.7`, `PISO = -0.7` e 13%. Depois de cada episódio anota a chance, sem decidir nada.
-- Validação sem a parte 4: comparar em 26/01 e depois o que o juiz disse no 2º episódio com o que o personagem fez no 3º e no 4º. É dado novo, que ninguém viu.
-- Depois de 26/01: a fila nova entra por esta fábrica, no lugar de quem perder.
-- Pista com dados reais: `modelo_receita/codigo/pc/personagem_recorrente.py` olha, só nas partes 0 a 3 da base do TikTok, canais que passaram a repetir uma palavra própria (nome, bordão) e o que aconteceu com as views. **Não dá a chance real de um personagem pegar:** a palavra pode não ser um personagem, quem manteve é puxado para cima (continua quem deu certo) e a conta usa views de 14 dias. Conferir os exemplos antes de acreditar. Nunca rodou com dado real. Para rodar no PC novo quando a prova final terminar:
+- O juiz roda **em sombra** (`kit/fabrica.py sombra`), com `RUIDO = 0.7`, `PISO = -0.7` e 13% fixados antes do 1º episódio. Cada anotação vai para `dados/personagens_sombra.jsonl` com a data e não é reescrita.
+- Compara cada episódio com a mediana dos 20 shorts anteriores (sem personagem, sem inglês) no alcance do Instagram e nas views do YouTube, em 24 h; se faltar, usa 72 h dos dois lados. Precisa de pelo menos 5 vídeos anteriores medidos.
+- É assim que a chance real **no nosso canal** começa a ser medida: o que o juiz anotou no 2º episódio contra o que o personagem fez no 3º e no 4º. Com 3 personagens é pouco dado para qualquer conclusão.
+- Fila nova: pode ser gerada e cortada a qualquer hora; piloto só depois de ~08/02, ou antes com palavra do Lucas.
+- Pista com dados reais: `modelo_receita/codigo/pc/personagem_recorrente.py` olha, só nas partes 0 a 3 da base do TikTok, canais que passaram a repetir uma palavra própria (nome, bordão) e o que aconteceu com as views. **Não dá a chance real de um personagem pegar:** a palavra pode não ser um personagem, quem manteve é puxado para cima (continua quem deu certo) e a conta usa views de 14 dias. Conferir os exemplos antes de acreditar. Nunca rodou com dado real. Mora no ramo `claude/project-thread-q31kxi`, fora do main. Para rodar no PC novo:
   ```
-  cd C:\Users\Lucas\pipo_ml\repo\docs\diretor\modelo_receita\codigo\pc
-  python personagem_recorrente.py
+  cd C:\Users\Lucas\pipo_ml\repo
+  git fetch origin claude/project-thread-q31kxi
+  git restore --source=FETCH_HEAD --worktree -- docs/diretor/modelo_receita/codigo/pc/personagem_recorrente.py
+  & "$HOME/pipo_ml/venv/Scripts/python.exe" docs/diretor/modelo_receita/codigo/pc/personagem_recorrente.py
   ```
 
-## 6. Ficha em branco (entrada do gerador)
+## 6. Pedido do gerador
 
-> Crie 30 personagens para shorts em 2D, em português do Brasil, humor adulto e seco. Para cada um: nome; traço visual absurdo e fixo que se reconhece em silhueta; lugar fixo do dia a dia brasileiro; ação fixa que se repete com resultado diferente; quem narra e que relação tem com o personagem; segredo que nunca é dito; o que o público vai discutir nos comentários; 5 títulos de episódio, cada um com desfecho diferente. Proibido copiar personagem existente, marca ou pessoa real; nada de política, religião ou futebol; os 30 precisam ser diferentes entre si em traço, lugar e ação.
-
-Exemplos de saída, ainda sem conferir nome nem originalidade:
+O texto em uso é o que `python3 kit/fabrica.py prompt` imprime, já com os personagens que não podem se repetir. Exemplos de saída, ainda sem conferir nome nem originalidade:
 
 | Nome | Traço | Lugar | Ação fixa |
 |---|---|---|---|

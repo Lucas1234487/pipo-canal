@@ -1,4 +1,5 @@
 """Fabrica de personagens: juiz e busca de marca recorrente, com dados inventados."""
+import json
 import math
 import os
 import pickle
@@ -7,6 +8,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "docs/diretor/fabrica"))
@@ -32,6 +34,8 @@ def test_le_csv_junta_redes(tmp_path):
     assert abs(juiz.le(p)["A"][0]) < 1e-9
 
 
+@pytest.mark.skipif(not (RAIZ / "docs/diretor/modelo_receita/codigo/pc/personagem_recorrente.py").exists(),
+                    reason="o teste do PC mora no ramo claude/project-thread-q31kxi")
 def test_marca_recorrente_so_le_partes_0_a_3(tmp_path):
     casa = tmp_path / "estouro"
     casa.mkdir()
@@ -59,3 +63,61 @@ def test_marca_recorrente_so_le_partes_0_a_3(tmp_path):
     assert "zubirela" in r.stdout and "trancadinho" not in r.stdout
     assert '"canais": 9' in r.stdout and '"pegou_3x": 0.111' in r.stdout
     assert '"eventos": 10' in r.stdout
+
+
+sys.path.insert(0, str(RAIZ / "kit"))
+import fabrica  # noqa: E402
+
+
+def ficha(nome="Rosângela", **muda):
+    base = dict(nome=nome, traco="carimbo maior que o braço", lugar="cartório de bairro", acao="carimba a mentira na testa",
+                narrador="estagiário", segredo="nunca errou",
+                episodios=[{"titulo": f"t{i}", "desfecho": f"d{i}"} for i in range(5)])
+    return {**base, **muda}
+
+
+def test_corta_o_que_e_objetivo():
+    fichas = [
+        ficha(),
+        ficha("Rosângela Dois", traco="trena sem fim", lugar="obra", acao="mede tudo"),
+        ficha("Nivaldo", traco="cuia na cabeça", lugar="obra", acao="mede tudo"),
+        ficha("Cleide", traco="headset", lugar="sala", acao="abre protocolo", episodios=[{"titulo": f"t{i}", "desfecho": "ri"} for i in range(5)]),
+        ficha("Val", traco="pochete amarela do tamanho de uma mala", lugar="feira", acao="troca pedidos"),
+        ficha("Zeca", traco="x", lugar="y", acao="z", segredo=""),
+    ]
+    passou, caiu = fabrica.cortar(fichas)
+    assert [p["nome"] for p in passou] == ["Rosângela"]
+    motivos = dict(caiu)
+    assert "nome" in motivos["Rosângela Dois"] and "cuia" in motivos["Nivaldo"] and "desfecho" in motivos["Cleide"]
+    assert "Brito" in motivos["Val"] and "segredo" in motivos["Zeca"]
+
+
+def grava(caminho, linhas):
+    caminho.write_text("".join(json.dumps(l) + "\n" for l in linhas), encoding="utf-8")
+
+
+def met(video, rede, campo, valor, janela="24h"):
+    return {"video": video, "rede": rede, "janela": janela, "metricas": {campo: valor}}
+
+
+def test_sombra_compara_com_o_normal_e_nao_reescreve(tmp_path):
+    videos = [{"video": f"2027-01-0{i}_A"} for i in range(1, 7)] + [{"video": "2027-01-12_T1", "personagem": "Dona Celma"}]
+    metricas = [met(v["video"], "youtube", "views", 1000) for v in videos[:6]]
+    metricas += [met("2027-01-12_T1", "youtube", "views", 3000), met("2027-01-12_T1", "tiktok", "views", 99999)]
+    grava(tmp_path / "videos.jsonl", videos)
+    grava(tmp_path / "metricas.jsonl", metricas)
+    quadro, novas = fabrica.sombra(str(tmp_path))
+    assert novas == 1 and quadro[0]["vezes_o_normal"] == 3.0 and quadro[0]["redes"] == [["youtube"]]
+    grava(tmp_path / "metricas.jsonl", metricas + [met("2027-01-12_T1", "youtube", "views", 9000)])
+    _, novas = fabrica.sombra(str(tmp_path))
+    linhas = (tmp_path / "personagens_sombra.jsonl").read_text(encoding="utf-8").splitlines()
+    assert novas == 0 and len(linhas) == 1 and json.loads(linhas[0])["vezes_o_normal"] == 3.0
+
+
+def test_registro_guarda_o_personagem(tmp_path):
+    import dados
+    pasta = tmp_path / "2027-01-12_T1"
+    pasta.mkdir()
+    (pasta / "meta.json").write_text(json.dumps({"personagem": "Brito", "episodio": "B1", "semeado": False}), encoding="utf-8")
+    c = dados.caracteristicas(str(pasta))
+    assert (c["personagem"], c["episodio"], c["semeado"]) == ("Brito", "B1", False)
