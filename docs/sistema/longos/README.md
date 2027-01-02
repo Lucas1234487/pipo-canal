@@ -29,7 +29,7 @@ Texto literal: `docs/diretor/pedidos_lucas/2026-12-19_ecossistema.md`. Regras: `
 
 ### Cortes (`kit/cortes.py`, `kit/contrato_roteiro.py`)
 - 6 marcados, 3 publicados por longo desde 02/01/2027 (os outros são reserva, sem data), com cena própria em pé e datas da REGRAS §5.7. Meta de 20 shorts por semana e piso de 2 por dia, somando os próprios (`checa_grade`).
-- Alta rotatividade: 2 cortes no dia do lançamento e o resto até +3, um por dia. Normal: 1 no dia e o resto até +6, um por dia.
+- Só para longo fora de qua, sex, sáb e dom: alta rotatividade: 2 cortes no dia do lançamento e o resto até +3, um por dia. Normal: 1 no dia e o resto até +6, um por dia.
 - O 1º corte só sai depois do longo público (`checa_corte_apos_longo`).
 - **Cena final de 3 s** só no corte (roteiro com `"corte_de"` e `"cena_final": {"dur_s": 3, "chamada", "fala", "tela", "fala_fb"}`): chamada para seguir e para o produto do momento (REGRAS §5.2, P4): `chamada` = siga, curtir, comentar, guia ou loja; siga pode vir junto de guia ou loja, e comentar vale junto de guia ou loja. No Facebook sem "curte/curtir" falado (`fala_fb`). Gancho e corpo do corte sem verbo de pedido. Corte não precisa de loop.
 - Dias sem longo (segunda, terça, quinta): 1 short extra em loop, sem cena final.
