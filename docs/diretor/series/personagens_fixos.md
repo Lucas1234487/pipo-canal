@@ -1,6 +1,6 @@
 # Bíblia dos personagens fixos (aposta 1, janeiro de 2027)
 
-Série de shorts com 3 personagens fixos próprios: Dona Celma (síndica do coque), Brito (cobrador da pochete) e Jurema (padeira da nuvem). Aprovada pelo Lucas em 01/01/2027 junto com o calendário (`docs/diretor/CALENDARIO_2027-01.md`; pedido literal em `docs/diretor/pedidos_lucas/2027-01-01_calendario_janeiro.md`). Base: `pesquisa/20_sintese.md` §4, aposta 1 (fora do repo, na pasta de pesquisa do Diretor). Cartão do formato: `docs/sistema/roteiro/cartoes/personagem-fixo.md`.
+Série de shorts com 3 personagens fixos próprios: Dona Celma (síndica do coque), Brito (cobrador da pochete) e Jurema (padeira da nuvem). Aprovada pelo Lucas em 01/01/2027 junto com o calendário (`docs/diretor/CALENDARIO_2027-01.md`; pedido literal em `docs/diretor/pedidos_lucas/2027-01-01_calendario_janeiro.md`). Em 02/01/2027 o Lucas aprovou empurrar o calendário 8 dias (`docs/diretor/pedidos_lucas/2027-01-02_lote_calendario.md`): os 12 episódios saem de 12 a 23/01 e a decisão da aposta 1 é em 26/01; as datas abaixo já estão corrigidas (no texto copiado do roteirista, só as datas mudaram). Base: `pesquisa/20_sintese.md` §4, aposta 1 (fora do repo, na pasta de pesquisa do Diretor). Cartão do formato: `sistema/roteiro/cartoes/personagem-fixo.md`.
 
 Vale REGRAS.md em tudo. Esta bíblia só fixa o que é da série.
 
@@ -17,7 +17,7 @@ Vale REGRAS.md em tudo. Esta bíblia só fixa o que é da série.
 9. Português em tudo; nenhum vídeo ou texto em inglês nos dias de teste. A faixa de áudio EN do YouTube segue a REGRAS §2.1.
 10. Fogo, gás e raio: só o perigo explicado, nunca o passo a passo (C1, C2, J3, C4).
 11. Nomes inventados (Celma, Brito, Jurema, Caio, Luana, Dudu, Padaria Pão de Ouro, Condomínio Jardim das Acácias, linha 7): o portão confere se algum bate com perfil, marca ou pessoa real antes de publicar (REGRAS §1.3 e §1.4). Nada de Wesley, cuia, escola, olho amarelo ou sorriso gigante (não copiar a referência).
-12. Direção de arte (REGRAS §4.22): a ficha visual abaixo é a direção escolhida da série; o motivo escrito para reusar a cara entre episódios é ser série de personagem fixo (a âncora visual é o que se testa). Antes do 1º render de cada personagem, 1 quadro parado no tamanho do celular vai ao Lucas (C1 em 03/01, B1 em 04/01, J1 em 05/01). Cenário novo de cada episódio segue a Biblioteca de lugares (1 lugar novo por semana; a série fixa 3 lugares: prédio, ônibus 7, padaria).
+12. Direção de arte (REGRAS §4.22): a ficha visual abaixo é a direção escolhida da série; o motivo escrito para reusar a cara entre episódios é ser série de personagem fixo (a âncora visual é o que se testa). Antes do 1º render de cada personagem, 1 quadro parado no tamanho do celular vai ao Lucas (C1 até 11/01, B1 até 12/01, J1 até 13/01; datas de 02/01, depois do calendário +8 dias). Cenário novo de cada episódio segue a Biblioteca de lugares (1 lugar novo por semana; a série fixa 3 lugares: prédio, ônibus 7, padaria).
 13. Camadas e física pela REGRAS §11, com os números de camada de cada ficha. O produtor grava `camadas_produtor.json`; o QA grava o dele sem abrir o do produtor.
 
 ## 2. Vozes (kit/idioma.py VOZES pt, +8 de velocidade, REGRAS §9.2)
@@ -46,7 +46,7 @@ A voz de cada narrador não muda nos 4 episódios. Fala dos personagens-título:
 
 ## 4. Capas (aposta 2 dentro da aposta 1)
 
-Palavra gigante em grotesca pesada, no máximo 5 palavras, rosto do personagem com a âncora visual ocupando 1/3 do quadro e a cena estranha já visível. Capa A = aviso/ordem; B = como a casa faz hoje. Semana 1 (04 a 10/01): A no Instagram, B no YouTube; semana 2 (11 a 15/01): invertido. As capas estão na tabela do §5 de cada episódio e no §4 da fonte, copiadas abaixo.
+Palavra gigante em grotesca pesada, no máximo 5 palavras, rosto do personagem com a âncora visual ocupando 1/3 do quadro e a cena estranha já visível. Capa A = aviso/ordem; B = como a casa faz hoje. Semana 1 (12 a 18/01): A no Instagram, B no YouTube; semana 2 (19 a 23/01): invertido. As capas estão na tabela do §5 de cada episódio e no §4 da fonte, copiadas abaixo.
 
 ## 5. Personagens e episódios (texto do roteirista, 01/01/2027, copiado sem mudança de conteúdo)
 
@@ -106,7 +106,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 
 ---
 
-### C1 · A síndica proibiu água (seg 04/01)
+### C1 · A síndica proibiu água (ter 12/01)
 
 - **Capa A:** NÃO DEIXA NA JANELA
 - **Capa B:** Garrafa d'água pode pegar fogo?
@@ -129,7 +129,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "O que a Dona Celma guarda no coque? A) um extintor B) o prédio inteiro C) a planta do apartamento sem número. Personagens fictícios. O fato é real."
 - **Estampa:** a garrafa PET no parapeito com o raio de luz virando um ponto, silhueta do coque ao fundo; texto "NÃO DEIXA NA JANELA".
 
-### B1 · O cobrador não deixa ler (ter 05/01)
+### B1 · O cobrador não deixa ler (qua 13/01)
 
 - **Capa A:** NÃO LÊ NO ÔNIBUS
 - **Capa B:** Por que ler no ônibus dá enjoo?
@@ -152,7 +152,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Há quanto tempo o Brito é cobrador do 7? A) desde 1979 B) desde sempre C) ele é o ônibus. Personagens fictícios. O fato é real."
 - **Estampa:** Brito de perfil com o braço sumindo na pochete amarela e o amanhecer na janela; texto "NÃO LÊ NO ÔNIBUS".
 
-### J1 · Pão francês, não (qua 06/01)
+### J1 · Pão francês, não (qui 14/01)
 
 - **Capa A:** NÃO PEDE ESSE PÃO
 - **Capa B:** Pão francês é francês?
@@ -175,7 +175,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Quem é a mulher da foto de 1962? A) a avó da Jurema B) a própria Jurema C) ninguém, é farinha. Personagens fictícios. O fato é real."
 - **Estampa:** pãozinho francês gigante com boina e bandeira do Brasil, em halftone, texto "NÃO É FRANCÊS".
 
-### C2 · O balde do 203 (qui 07/01)
+### C2 · O balde do 203 (sex 15/01)
 
 - **Capa A:** NÃO MISTURA ISSO
 - **Capa B:** Água sanitária com vinagre limpa mais?
@@ -198,7 +198,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Como a Dona Celma sabia do balde antes de eu comprar? A) câmera B) ela lê o futuro C) ela é o prédio. Personagens fictícios. O fato é real."
 - **Estampa:** dois frascos se olhando como num duelo de faroeste com uma nuvem verde entre eles; texto "NÃO MISTURA".
 
-### B2 · Os pontinhos da janela (sex 08/01)
+### B2 · Os pontinhos da janela (sáb 16/01)
 
 - **Capa A:** NÃO RASPA ISSO
 - **Capa B:** Pra que servem esses pontinhos?
@@ -221,7 +221,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "O que mais o Brito guarda do ônibus de 1979? A) o motorista B) a linha inteira C) os passageiros. Personagens fictícios. O fato é real."
 - **Estampa:** janela de ônibus em halftone com o degradê de pontos formando o número 7; texto "NÃO RASPA".
 
-### J2 · A geladeira proibida (sáb 09/01)
+### J2 · A geladeira proibida (dom 17/01)
 
 - **Capa A:** NÃO BOTA NA GELADEIRA
 - **Capa B:** Pão na geladeira dura mais?
@@ -244,7 +244,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Como a pegada da Jurema foi parar a 2 metros do chão? A) ela flutua B) ela andou na parede C) não é dela. Personagens fictícios. O fato é real."
 - **Estampa:** geladeira com corrente e cadeado, pãozinho preso dentro olhando pela janela; texto "PÃO AQUI NÃO".
 
-### C3 · Pratinho seco também (dom 10/01)
+### C3 · Pratinho seco também (seg 18/01)
 
 - **Capa A:** NÃO GUARDA ESSE PRATINHO
 - **Capa B:** Ovo de mosquito vive 1 ano?
@@ -267,7 +267,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Há quanto tempo a Dona Celma é síndica? A) 5 anos B) desde 1986 C) desde antes do prédio. Personagens fictícios. O fato é real."
 - **Estampa:** pratinho de vaso visto de cima com os ovinhos formando um relógio; texto "SECO NÃO BASTA".
 
-### B3 · O troco de um centavo (seg 11/01)
+### B3 · O troco de um centavo (ter 19/01)
 
 - **Capa A:** NÃO JOGA ESSA MOEDA
 - **Capa B:** Moeda de 1 centavo ainda vale?
@@ -290,7 +290,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "O que tem no fundo da pochete do Brito? A) moedas do futuro B) o troco de todo mundo desde 1979 C) outra linha 7. Personagens fictícios. O fato é real."
 - **Estampa:** moeda de 1 centavo gigante em halftone cor de cobre, com uma pochete amarela pequena ao lado; texto "NÃO JOGA FORA".
 
-### J3 · Ninguém acende vela (ter 12/01)
+### J3 · Ninguém acende vela (qua 20/01)
 
 - **Capa A:** NÃO ACENDE AQUI
 - **Capa B:** Farinha pode explodir?
@@ -313,7 +313,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Por que a Jurema nunca sai da padaria? A) a nuvem não deixa B) ela é a nuvem C) ela mora no forno. Personagens fictícios. O fato é real."
 - **Estampa:** nuvem de farinha em forma de cogumelo saindo de um saco de farinha, estilo pôster antigo; texto "NÃO ACENDE AQUI".
 
-### C4 · Banho proibido (qua 13/01)
+### C4 · Banho proibido (qui 21/01)
 
 - **Capa A:** NÃO TOMA BANHO AGORA
 - **Capa B:** Raio entra pela tomada?
@@ -336,7 +336,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "A Dona Celma A) vê a previsão do tempo B) manda na previsão do tempo C) é a previsão do tempo. Personagens fictícios. O fato é real."
 - **Estampa:** silhueta do coque recortada contra um céu roxo, com um raio caindo exatamente no para-raios espetado nele; texto "TIRA DA TOMADA".
 
-### B4 · As setinhas da roda (qui 14/01)
+### B4 · As setinhas da roda (sex 22/01)
 
 - **Capa A:** OLHA ESSA SETA
 - **Capa B:** Pra que servem essas setinhas?
@@ -359,7 +359,7 @@ Estrutura de tempo comum: 0,0 a 1,0 s tum-pim + marca Eco; 0 a 4 s pergunta; 4 a
 - **Legenda:** "Pra onde o Brito vai depois do ponto final? A) de volta pro começo B) pra 1979 C) pra dentro da pochete. Personagens fictícios. O fato é real."
 - **Estampa:** roda vista de frente com as setinhas amarelas formando um círculo perfeito, uma fora; texto "OLHA A SETA".
 
-### J4 · Ela sabe o seu pedido (sex 15/01)
+### J4 · Ela sabe o seu pedido (sáb 23/01)
 
 - **Capa A:** NÃO PEDE NADA
 - **Capa B:** Cheiro de pão muda as pessoas?
@@ -410,12 +410,12 @@ Sugestão de uso: capa A no Instagram e B no YouTube na 1ª semana, invertendo n
 3. J3 e C1 mostram fogo e isqueiro: só perigo explicado, sem passo a passo; portão confere tom.
 4. Os nomes (Celma, Brito, Jurema, Caio, Luana, Dudu, Padaria Pão de Ouro, Jardim das Acácias, linha 7) são inventados; checar no portão se algum bate com perfil ou marca famosa antes de publicar (REGRAS 1.3 e 1.4).
 5. Vozes: uma voz por narrador (Caio, Luana, Dudu), fixa nos 4 episódios; os personagens-título quase não falam (Celma e Jurema nunca mais que 3 palavras; Brito frases curtas).
-6. Critério da aposta 1 (20 §4, escrito antes): um personagem vence se 2 dos 4 episódios passam de 3.000 de alcance no IG ou 3.000 views no YT no 1º dia, ou envios acima de 1/mil. Decisão em 18/01/2027.
+6. Critério da aposta 1 (20 §4, escrito antes): um personagem vence se 2 dos 4 episódios passam de 3.000 de alcance no IG ou 3.000 views no YT no 1º dia, ou envios acima de 1/mil. Decisão em 26/01/2027.
 
 ## 6. Correções do Diretor ao texto do roteirista (01/01/2027)
 
 - C1: 2ª fonte achada. Observador (Portugal), 07/06/2019, sobre demonstração dos bombeiros de Bainbridge (Geórgia, EUA): garrafa com água sobre papel passou de 120 °C em poucos segundos (https://observador.pt/2019/06/07/uma-garrafa-de-agua-pode-incendiar-o-seu-carro/). A fala dos 38 a 45 s fica genérica ("Bombeiros nos Estados Unidos queimaram papel com uma garrafinha dessas, só pra provar"), o que as duas fontes sustentam.
 - C3, B3, J4 e C4: produção só depois da 2ª fonte pedida no §5 da fonte (pendências 1 e 2). Sem ela, o episódio troca de ordem com o seguinte do mesmo personagem ou vira short normal; nunca sai com fonte única.
 - J1: a fala já diz "a história mais contada"; a 2ª fonte (Wikipedia) confirma que a origem é incerta.
-- Estrutura de aposta: critério da aposta 1 (escrito antes): um personagem vence se 2 dos 4 episódios passam de 3.000 de alcance no IG ou 3.000 views no YT no 1º dia, ou envios acima de 1/mil. Decisão em 18/01/2027 (EXPERIMENTOS.md).
-- C1, Pipo: no texto do roteirista ela reage na fumaça, mas a síndica (e a prancheta) não está no apartamento nessa hora. A reação com tum-pim passa para a porta, no fim, na prancheta debaixo do braço dela. Última fala ajustada para "Ela estava na porta antes de eu ouvir a campainha." e último quadro igual ao quadro 0 (emenda). Semente em `docs/diretor/series/personagens/2027-01-04_T1/`.
+- Estrutura de aposta: critério da aposta 1 (escrito antes): um personagem vence se 2 dos 4 episódios passam de 3.000 de alcance no IG ou 3.000 views no YT no 1º dia, ou envios acima de 1/mil. Decisão em 26/01/2027 (EXPERIMENTOS.md).
+- C1, Pipo: no texto do roteirista ela reage na fumaça, mas a síndica (e a prancheta) não está no apartamento nessa hora. A reação com tum-pim passa para a porta, no fim, na prancheta debaixo do braço dela. Última fala ajustada para "Ela estava na porta antes de eu ouvir a campainha." e último quadro igual ao quadro 0 (emenda). Semente em `docs/diretor/series/personagens/2027-01-12_T1/`.

@@ -133,9 +133,9 @@ Como ler: cada linha é regra. [T] = o código confere (arquivo). [D] = o Direto
 25. LONGO NÃO VAI PARA O INSTAGRAM (Lucas, 25/12): lá não dá visualização nem engajamento. Longo sai no YouTube e no Facebook; no Instagram vão só os verticais. Legenda de corte no Instagram não aponta para "reel vinculado" do longo.
 
 ## 12. Calendário de testes de janeiro de 2027 (Lucas, 01/01/2027: "gosto de todas as ideias", "aprovo o calendario")
-Literal e motivos em `pedidos_lucas/2027-01-01_calendario_janeiro.md`. Vale de 04/01 a 31/01/2027; depois, só com nova palavra dele.
-1. O calendário `docs/diretor/CALENDARIO_2027-01.md` manda nos shorts autorais: vaga T1 e T2 todo dia (T3 de 22 a 28/01). Longos e cortes seguem a §3. [D]
-2. O limite de 12/12 ("só 2 experimentos por vez") fica suspenso para os testes do calendário; vale a regra do próprio calendário: nunca dois testes que medem a mesma coisa no mesmo período, braços equilibrados, critério escrito antes (EXPERIMENTOS.md). Fora do calendário, nenhum experimento novo em janeiro. [D]
+Literal e motivos em `pedidos_lucas/2027-01-01_calendario_janeiro.md`. Vale de 12/01 a ~08/02/2027 (lote aprovado pelo Lucas em 02/01/2027 às 00:46, "Pode ser": calendário +8 dias; `pedidos_lucas/2027-01-02_lote_calendario.md`); de 04 a 11/01 é a semana 0, com os agendados como estão (sem vaga de teste; só D1 nos vídeos sem teste e Kwai). Depois de ~08/02, só com nova palavra dele.
+1. O calendário `docs/diretor/CALENDARIO_2027-01.md` manda nos shorts autorais: vaga T1 e T2 todo dia de 12/01 em diante (T3 de 30/01 a 05/02). Longos e cortes seguem a §3. [D]
+2. O limite de 12/12 ("só 2 experimentos por vez") fica suspenso para os testes do calendário; vale a regra do próprio calendário: nunca dois testes que medem a mesma coisa no mesmo período, braços equilibrados, critério escrito antes (EXPERIMENTOS.md). Fora do calendário, nenhum experimento novo até ~08/02. [D]
 3. Série de personagem fixo (Dona Celma, Brito, Jurema): bíblia em `docs/diretor/series/personagens_fixos.md`, cartão `personagem-fixo`. Short próprio, sem cena final; o fecho é a ponta do personagem e emenda no 1º quadro. Legenda termina com "Personagens fictícios. O fato é real." [D]
 4. Dias de teste sem vídeo, bloco ou texto em inglês; a faixa de áudio EN do YouTube continua (§2.1). [D]
 5. Na publicação, registrar série, formato, capa, semeado e tradução no videos.jsonl. [D]
