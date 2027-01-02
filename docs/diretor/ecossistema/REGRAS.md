@@ -153,7 +153,7 @@ Literal em `pedidos_lucas/2027-01-02_fabrica_personagens.md`. É um plano ainda 
 Literal em `pedidos_lucas/2027-01-02_nota_de_corte.md`; números em `docs/diretor/modelo_receita/COMITE.md`.
 1. **Ainda não está em uso.** Falta o programa que dá a nota da mistura a uma ideia nossa: hoje ela só dá nota a vídeos da base pública, no PC. Até ele existir e ser conferido, a pauta segue como hoje. [D]
 2. A nota é a da mistura da prova final (7 modelos, `modelo_receita/resultados/prova_plano_estouro.json`), não um voto. [D]
-3. A nota só vale dentro do mesmo canal: cada ideia é comparada com 5 vídeos comuns nossos, os mesmos 5 para todas as ideias do lote. Passa quem ficar no corte ou acima (`modelo_receita/codigo/pc/corte.py`, os 2,13% do topo nas partes 0 a 3). [D]
+3. A nota só vale dentro do mesmo canal: cada ideia é comparada com 5 vídeos comuns nossos, os mesmos 5 para todas as ideias do lote. Passa quem ficar no corte ou acima (`modelo_receita/codigo/pc/corte.py`, corte 2,319, os 2,15% do topo nas partes 0 a 3). [D]
 4. Serve para escolher entre muitas ideias ou roteiros antes de produzir, não entre vídeos prontos. [D]
-5. Os ~49% de acerto são de mesas em que 1 de 6 estourou, **não** a chance de um vídeo nosso. Na proporção real (1 em 73) a estimativa é passar 1 ideia em cada 75 e uns 6% das aprovadas estourarem, provavelmente menos. Nunca foi testada nos nossos vídeos. [D]
+5. Os ~49% de acerto (53% em canal do nosso tamanho) são de mesas em que 1 de 6 estourou, **não** a chance de um vídeo nosso. Na proporção real (1 em 73), em canal do nosso tamanho, passa 1 ideia em cada 84 e uns 7% das aprovadas estourariam, provavelmente menos. Nunca foi testada nos nossos vídeos. [D]
 6. Não muda o calendário de 12/01 a 08/02 nem os pilotos: não tira, troca nem atrasa vídeo. Vaga sem ideia aprovada segue como já estava. [D]

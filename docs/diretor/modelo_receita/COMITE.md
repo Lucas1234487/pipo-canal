@@ -20,6 +20,13 @@ Comparação justa: o voto aprova N vídeos e a mistura aprova os N de maior not
 - Imagem e som não entraram: não achei base pública com o vídeo e o resultado dele no canal.
 
 ## Nota de corte
-Regra em `../ecossistema/REGRAS.md` §14. O número do corte e o que esperar dele saem de `codigo/pc/corte.py` (partes 0 a 3, ainda não rodado).
+Regra em `../ecossistema/REGRAS.md` §14. Medida com `codigo/pc/corte.py` no PC dele em 02/01 (partes 0 a 3; o corte tirado de 3 partes e medido na 4ª). Corte: **2,319** (entre 2,303 e 2,351 nas 4 partes). Passam 2,15% dos vídeos.
 
-Estimativa feita a partir da tabela acima (49,2% nos 2,13% do topo), trocando a proporção das mesas (1 em 6) pela real (1 em 73): passa perto de 1 ideia em cada 75, e uns 6% das aprovadas estourariam, contra 1,4% sem filtro. Provavelmente menos que isso, porque as mesas não têm vídeos entre 3 e 10 vezes o costume. Nada disso foi testado nos nossos vídeos.
+| | Estoura nas mesas (1 em 6) | Na proporção real (1 em 73) | Passa 1 ideia a cada |
+|---|---|---|---|
+| Todos os canais | 49,4% | uns 6,4% | 73 |
+| Canal do nosso tamanho | 53,1% | uns 7,3% | 84 |
+
+Por parte: 47,7%, 48,6%, 51,4% e 49,7%. A proporção real é uma conta a partir das mesas, e as mesas não têm vídeos entre 3 e 10 vezes o costume, então o número de verdade tende a ser menor.
+
+Nos nossos vídeos (`dados/tabela_videos.csv`, até 01/01), nenhum chegou a estouro (10 vezes o costume e 10 mil views). Então testar a nota neles não mostra se ela acha estouro; só se ela põe na frente os que tiveram mais views.
