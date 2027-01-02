@@ -23,3 +23,14 @@ Pedido do Lucas: procurar relações além de ideia, tema e horário, nas bases 
 
 ## Teste do programa antes da base real
 Em dados inventados (2.500 canais): com um efeito plantado em "perdeu e mudou a duração", ele achou 1,87 e conferiu 1,90; as outras relações de duração também acenderam, porque andam juntas com o efeito plantado. Sem efeito plantado, nada passou.
+
+## Resultado na base real (02/01/2027, rodado no PC do Lucas)
+**Nenhuma das 24 relações passou na busca.** 485.666 vídeos (38.065 passaram de 3x): 236.245 para achar e 249.421 para conferir. Parte 4 não lida.
+
+- Contra o que as MLs do estouro já previam, nenhuma teve ao mesmo tempo q < 0,05 e efeito de 10% ou mais nas partes de busca.
+- Os três placebos ficaram em 1,00 a 1,01 na busca e 0,97 a 1,02 na conferência.
+- Texto bem maior ou bem menor que o anterior mexe contra o histórico simples (1,26 e 0,78 na conferência), mas quase some contra as MLs (1,07 e 0,99): elas já sabiam disso.
+- Perdeu e trocou o tipo de som deu 0,85 na busca e 1,32 na conferência: direções opostas, não vale.
+- Poucos casos em "mesmo som do anterior" (intervalo de 0,20 a 1,11) e "perdeu e trocou o tipo de som": nesses dois a conta não descarta um efeito grande. Na maioria das outras, o intervalo da conferência fica abaixo de uns 15% para cada lado.
+
+**Uso:** nada muda na produção e nada vira teste a partir daqui. O arquivo completo ficou no PC, em `pipo_ml\relacoes_ocultas.md` e `.json`.
