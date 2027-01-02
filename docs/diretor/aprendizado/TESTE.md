@@ -10,3 +10,18 @@
 - **YouTube:** a mesma conta com "escolheram assistir", só para conferir.
 
 **O que já era conhecido:** os números dos cortes foram vistos antes de escrever as marcas `recorte`, `contexto`, `corte` e `comprido`. Nelas o teste não é prova limpa; só os próximos cortes provam.
+
+## Resultado (02/01/2027, `python3 kit/aprender.py testar`)
+| Instagram, 77 previsões | Correlação | Escolher 1 de 4 | Acaso |
+|---|---|---|---|
+| Só a base pública | +0,11 | −2,0 pontos de pulo | 11% |
+| Só os nossos | +0,10 | −0,9 | 32% |
+| Base corrigida pelos nossos | +0,17 | −0,2 | 48% |
+
+**Não teria ajudado**, pela regra escrita antes. A base sozinha foi a que chegou mais perto, e os nossos números ainda não somam. No YouTube (45 previsões), a base sozinha escolheu 4,3 pontos melhor (acaso de 6%) e a corrigida, 3,2 (14%): mesmo recado. Por isso a nota só ordena, e não reprova ideia sozinha. Refazer quando houver mais 30 reels.
+
+## Previsão escrita antes: cortes de 02 a 10/01
+Já estão agendados e ninguém mexe neles. São 9 recortados do longo (02, 03, 04, 05, 06, 07, 08, 09 e 10/01, todos `_K1`) e 2 com cena própria (`2027-01-02_K2` e `2027-01-04_K2`).
+- **Previsão:** no Instagram, o pulo mediano dos recortados fica 4 pontos ou mais acima do dos shorts próprios dos mesmos dias (sem reprise).
+- **Se der menos de 2 pontos,** a trava da imagem recortada sai do `kit/aprender.py`.
+- **Ler em 13/01** com `cortes_contra_proprios.py`, trocando o período.

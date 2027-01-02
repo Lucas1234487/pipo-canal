@@ -148,3 +148,11 @@ Literal em `pedidos_lucas/2027-01-02_fabrica_personagens.md`. É um plano ainda 
 3. O `meta.json` de cada episódio leva `personagem` e `episodio`, e o `kit/dados.py video` grava no videos.jsonl. [T]
 4. Juiz em sombra: depois de coletar as métricas (rodada semanal e antes do julgamento de 26/01), rodar `python3 kit/fabrica.py sombra`. Só anota em `dados/personagens_sombra.jsonl`: não dobra, não mata e não decide nada. [D]
 5. Produção religada só no PC novo (Lucas, 02/01: "Pode religar sim, no PC novo"; `pedidos_lucas/2027-01-02_religar_producao.md`). Texto: `docs/diretor/prompts/producao_pc.md`. As rotinas de produção e pauta da nuvem seguem desligadas. [D]
+
+## 15. Aprender com os vídeos (Lucas, 02/01/2027: "ele aprender o que é melhor, sabe? Ele só fazer coisa baseada nisso")
+Literal em `pedidos_lucas/2027-01-02_aprender_com_os_videos.md`; como funciona em `docs/diretor/aprendizado/LEIA.md`.
+1. O que o Lucas diz de um vídeo é registrado na hora, com as palavras dele; os números entram todo dia; as lições se refazem sozinhas em `aprendizado/LICOES.md`. [T kit/aprender.py]
+2. A produção lê `LICOES.md` e passa as aberturas por `kit/aprender.py escolher` antes de escrever. A nota ordena, não reprova: no teste com os vídeos já publicados ela não acertou o bastante. [T, D]
+3. Um resultado isolado nunca vira regra. Lição pede 8 vídeos, 95% de chance e confirmação em vídeo publicado depois; a que deixa de se confirmar cai, com data. [T]
+4. Corte de longo passa pela mesma seleção antes de ser produzido (`kit/aprender.py cortes`): cena própria em pé na abertura e 1ª fala que já diz o que acontece. O que não passar ganha abertura nova. [T]
+5. Quantos cortes por longo: seguem os 5 da §3.3 até o Lucas escolher (`DECISOES_LUCAS.md`). Não muda o calendário de 12/01 a 08/02 nem o que já está agendado. [D]

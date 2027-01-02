@@ -19,7 +19,11 @@ AUTORIA DOS COMMITS (regra dura): logo depois de clonar, git config user.name "L
 5. Se o Claude in Chrome responder (Chrome pessoal do Lucas, nunca o da EMS; sempre sem som; tela de login: deixe aberta e pare, nunca digite senha), em UM lote:
    a) FAIXA EN: cada pasta com faixa_en.mp3 e "faixa_en": {"publicada": false} no agendado.json cujo vídeo já está no YouTube: suba no Studio pela receita "FAIXA EM INGLÊS" de docs/sistema/specs/G5_publicacao.md e grave "faixa_en": {"publicada": true, "em": ISO} (ou false com o motivo).
    b) Comentários pendentes da fila inteira (mais antigos primeiro): fixar o comentario_fixado, curtir e responder em português, na voz do canal (🌽🍿, nada fora de contexto, ambíguo ou indecente; comentário político é respondido como os outros).
-6. DADOS: métricas 24 h, 72 h e 7 d por rede com python3 kit/dados.py metrica (Metricool getAnalyticsDataByMetrics e Buffer). Vídeo 3x acima da média: anote no handover.
+6. DADOS E APRENDIZADO (pedido do Lucas de 02/01; docs/diretor/aprendizado/LEIA.md):
+   a) Metricool getAnalyticsDataByMetrics, marca 8272438, só os últimos 8 dias: reels do Instagram (IGRE02, IGRE06, IGRE23, IGRE11, IGRE30, IGRE24, IGRE21, IGRE12, IGRE10, IGRE07) e do Facebook (FBRE02, FBRE06, FBRE10, FBRE13, FBRE08). Salve cada resposta num arquivo em /tmp e rode python3 kit/aprender.py importar instagram <arquivo> e importar facebook <arquivo>. O que sair como "sem pasta", anote no handover.
+   b) Fala nova do Lucas sobre um vídeo (agendado.json "aprovado", avaliacoes_lucas/): python3 kit/aprender.py avaliar <pasta> --veredito gostou|normal|reprovou --palavras "<o que ele disse>". Nunca invente nota.
+   c) python3 kit/aprender.py ler. Depois olhe 5 quadros (0, 1, 2, 3 e 5 s) do melhor e do pior reel lido pela 1ª vez e escreva 1 linha para cada em docs/diretor/aprendizado/hipoteses.md.
+   d) Commit de dados/publicacoes.csv, dados/aberturas.json, dados/avaliacoes_lucas.jsonl, dados/licoes_video.json e docs/diretor/aprendizado/. Vídeo 3x acima da média: anote no handover.
 7. Commit e push (fila e main), 1 linha no handover do dia com o custo e quantas faixas EN subiram. SendUserMessage SEMPRE que algo ficou sem publicar (L013), faixa EN ficou sem subir ou um vídeo estourou (até 3 linhas).
 
 === FIM DO TEXTO DA ROTINA ===

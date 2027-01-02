@@ -43,7 +43,7 @@ Não há longo publicado para o retroteste às cegas do `juiz.md`: **a calibrar 
 3. Meta inicial de leitura: APV ≥30% (faixa 5-15 min da AIR, pesquisa 01). Os números do canal entram aqui quando existirem.
 
 ## Marcação dos cortes (item 20 da sabatina)
-Na revisão de cada longo aprovado, DOIS revisores em contextos separados (um com esta rubrica, um com `juiz.md` de short) marcam os trechos que viram corte: `{"de": "C2T3", "ate": "C2T9", "revisor": "longo"|"short", "por_que": "..."}`, em `capitulos.json` → `cortes_candidatos`. O trecho precisa ter um começo que se sustente sozinho (o corte ganha abertura própria, loop e gesto final depois). Pipeline e fila com data: item 3 do A FAZER dos longos.
+Na revisão de cada longo aprovado, DOIS revisores em contextos separados (um com esta rubrica, um com `juiz.md` de short) marcam os trechos que viram corte: `{"de": "C2T3", "ate": "C2T9", "revisor": "longo"|"short", "por_que": "...", "abertura": "1ª fala", "topo": "frase no alto", "cena_propria": true|false}`, em `capitulos.json` → `cortes_candidatos`. O trecho precisa ter um começo que se sustente sozinho (o corte ganha abertura própria, loop e gesto final depois). Pipeline e fila com data: item 3 do A FAZER dos longos.
 
 ---
 
